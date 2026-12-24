@@ -4,11 +4,13 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 ## Estado do projeto
 
-A página pública é provisória. A Etapa 02A contém uma [amostra de nove tópicos de Matemática do ENEM 2026](research/enem/2026.md) no catálogo, com evidências e decisões pedagógicas. A [metodologia](docs/CURRICULUM_AUDIT.md) orienta a revisão. O [inventário dos quatro exames](docs/SOURCES.md) registra pendências de acesso da FUVEST e de verificação das bases da UNESP. A cobertura integral, as trilhas, as aulas, as questões e o progresso local continuam no [roteiro](docs/ROADMAP.md).
+A [auditoria de Matemática do ENEM 2026](research/enem/2026.md) mapeou as 33 unidades identificadas no anexo da matriz para 61 tópicos e subtópicos. O catálogo registra as sete competências e as trinta habilidades da área. A cobertura mede a documentação curricular. A página continua provisória, sem aulas ou questões cadastradas.
+
+Consulte a [metodologia](docs/CURRICULUM_AUDIT.md), o [inventário dos quatro exames](docs/SOURCES.md) e o [roteiro](docs/ROADMAP.md). A conferência opcional do PDF está descrita no relatório da auditoria.
 
 ## Desenvolvimento local
 
-Use Git, Node.js 24 LTS a partir de 24.14 e npm 11. O Astro gera HTML e CSS estáticos. TypeScript estrito e Zod validam o modelo e as entradas JSON. Os testes usam o executor do Node. Python 3 será usado em scripts futuros.
+Use Git, Node.js 24 LTS a partir de 24.14 e npm 11. O Astro gera HTML e CSS estáticos. TypeScript estrito e Zod validam o modelo e as entradas JSON. Os testes usam o executor do Node. A conferência opcional da matriz usa Python 3 e pdftotext (Poppler).
 
 ```sh
 git clone https://github.com/Nosremekk/vestibular-livre.git

@@ -17,7 +17,7 @@ Em `research/<vestibular>/`, agrupe metadados comuns e registre por documento o 
 | --- | --- | --- |
 | Competência oficial | Desempenho amplo nomeado pela banca | `competencias`, código e fonte |
 | Habilidade oficial | Ação observável na competência indicada pelo documento | `habilidades`, referência à competência e localizador |
-| Objeto de conhecimento | Conteúdo enumerado ou delimitado no programa | Expressão de origem e seção no relatório e no localizador |
+| Objeto de conhecimento | Conteúdo enumerado ou delimitado no programa | `objetos`, grupo e referência à passagem |
 | Disciplina | Agrupamento reutilizável adotado pelo projeto | `disciplinas` |
 | Tópico | Unidade de estudo com escopo delimitado | `topicos`, nome canônico compartilhado |
 | Subtópico | Parte de outra unidade de estudo | `pai`, somente quando o escopo estiver contido no do pai |
@@ -25,15 +25,23 @@ Em `research/<vestibular>/`, agrupe metadados comuns e registre por documento o 
 | Complemento | Recomendação editorial que excede a evidência oficial | `complementar` e justificativa |
 | Ocorrência | Uso observado em questão real consultada | `prova` com edição, caderno e número |
 
-## 3. Mapear uma amostra
+## 3. Inventariar e mapear
 
 - Registre área, grupo, expressão do objeto e limites da passagem antes de propor nomes. Confira a numeração das habilidades sob cada competência. Marque sínteses em linguagem própria.
-- Escolha um grupo com conceitos relacionados. Busque sinônimos no catálogo e reutilize IDs existentes. Crie um tópico apenas quando o estudante puder distingui-lo de outro pelo que precisa compreender ou fazer. Não gere um tópico para cada palavra.
+- Delimite os grupos da auditoria. Busque sinônimos no catálogo e reutilize IDs existentes. Crie um tópico apenas quando o estudante puder distingui-lo de outro pelo que precisa compreender ou fazer. Não gere um tópico para cada palavra.
 - Para um desdobramento, registre no relatório o trecho de origem, os IDs resultantes e o critério de separação. Indique quais nomes ou vínculos são editoriais. Use `programa` apenas se cada parte conservar escopo explícito na fonte. Um método particular de resolução não se torna exigência por ser útil ao tema.
-- Para cada habilidade, compare **ação e objeto**. Registre a relação se explícita ou sustentada por ambos, explicando no segundo caso a interpretação. Sem sustentação, mantenha `habilidades: []`. A proximidade no texto e o pertencimento à área são insuficientes.
+- Para cada habilidade, compare **ação e objeto**. Quando ambos sustentarem a relação, indique a associação interpretativa e registre o motivo. Sem sustentação, mantenha `habilidades: []`. A proximidade no texto e o pertencimento à área são insuficientes.
 - Separe inclusão temática de ordem de estudo. Para cada pré-requisito, identifique a operação que depende dele. Não imponha uma sequência quando houver só afinidade. Não deduza frequência de cobrança nem converta uma ocorrência isolada em programa.
 
-## 4. Revisar e publicar
+## 4. Medir a cobertura documental
+
+Declare no relatório o critério de segmentação. Preserve grupo, expressões coordenadas e qualificadores. Confira se é possível recompor o trecho de origem, inclusive os termos entre parênteses. O número de objetos depende dessa segmentação quando a banca não fornece uma lista numerada.
+
+Classifique cada objeto como mapeado ou pendente. A revisão exige conferir todas as partes de uma expressão composta antes de considerá-la coberta. Se uma parte essencial continuar sem interpretação defensável, mantenha a unidade pendente com motivo e aguarde antes de publicar o mapeamento.
+
+Calcule **100 × objetos mapeados / objetos inventariados** no mesmo recorte. Conte cada ID uma vez, mesmo com vários tópicos. Um universo vazio fica sem percentual. A validação exige vínculo de programa para o estado mapeado. A avaliação da suficiência do vínculo é humana. Aulas, questões, habilidades isoladas e complementos não aumentam essa medida.
+
+## 5. Revisar e publicar
 
 Um revisor deve conseguir partir do ID de cobertura, chegar à edição e ao trecho exato e refazer a decisão sem consultar material comercial. Confira a cadeia de aplicabilidade, o sentido de cada recorte, a numeração oficial, as duplicidades conceituais e os pré-requisitos. Anote dúvidas e exclusões. Não publique um vínculo que dependa de uma lacuna em aberto.
 
