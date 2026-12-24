@@ -30,77 +30,44 @@
       "nome": "Matemática"
     }
   ],
-  "topicos": [
+  "documentos": [
     {
-      "id": "operacoes-em-conjuntos-numericos",
-      "nome": "Operações em conjuntos numéricos",
-      "disciplina": "matematica",
-      "requisitos": []
-    },
-    {
-      "id": "razoes",
-      "nome": "Razões",
-      "disciplina": "matematica",
-      "requisitos": []
-    },
-    {
-      "id": "proporcoes",
-      "nome": "Proporções",
-      "disciplina": "matematica",
-      "requisitos": [
-        "razoes"
-      ]
-    },
-    {
-      "id": "porcentagem",
-      "nome": "Porcentagem",
-      "disciplina": "matematica",
-      "requisitos": [
-        "razoes"
-      ]
-    },
-    {
-      "id": "juros",
-      "nome": "Juros",
-      "disciplina": "matematica",
-      "requisitos": [
-        "porcentagem"
-      ]
-    },
-    {
-      "id": "dependencia-entre-grandezas",
-      "nome": "Dependência entre grandezas",
-      "disciplina": "matematica",
-      "requisitos": []
-    },
-    {
-      "id": "proporcionalidade-direta",
-      "nome": "Proporcionalidade direta",
-      "disciplina": "matematica",
-      "requisitos": [
-        "proporcoes"
-      ],
-      "pai": "dependencia-entre-grandezas"
-    },
-    {
-      "id": "proporcionalidade-inversa",
-      "nome": "Proporcionalidade inversa",
-      "disciplina": "matematica",
-      "requisitos": [
-        "proporcoes"
-      ],
-      "pai": "dependencia-entre-grandezas"
-    },
-    {
-      "id": "principios-de-contagem",
-      "nome": "Princípios de contagem",
-      "disciplina": "matematica",
-      "requisitos": []
+      "id": "enem-2026-matriz",
+      "nome": "Matriz de Referência ENEM",
+      "orgao": "Inep",
+      "edicao": "enem-2026",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf",
+      "consulta": "2026-12-24",
+      "sha256": "6b56d523ccb85f74f7ed33e0cd679f3dd178ed6f13a5b0948bcfdfe8964ce6a1",
+      "aplicabilidade": {
+        "ato": "Edital Inep nº 64, de 21 de maio de 2026",
+        "item": "3.1",
+        "publicacao": "2026-05-22",
+        "url": "https://mecnormas.mec.gov.br/pesquisa/detalhar/11900",
+        "retificacoes": [
+          {
+            "publicacao": "2026-06-05",
+            "url": "https://mecnormas.mec.gov.br/pesquisa/detalhar/12113",
+            "itens": "1 e 4"
+          },
+          {
+            "publicacao": "2026-10-07",
+            "url": "https://mecnormas.mec.gov.br/pesquisa/detalhar/15620",
+            "itens": "5"
+          },
+          {
+            "publicacao": "2026-11-10",
+            "url": "https://mecnormas.mec.gov.br/pesquisa/detalhar/15959",
+            "itens": "13"
+          }
+        ]
+      }
     }
   ],
   "competencias": [
     {
       "id": "enem-2026-mat-c1",
+      "codigo": "C1",
       "nome": "Significados dos números naturais, inteiros, racionais e reais",
       "fonte": {
         "documento": "enem-2026-matriz",
@@ -108,17 +75,64 @@
       }
     },
     {
+      "id": "enem-2026-mat-c2",
+      "codigo": "C2",
+      "nome": "Leitura e representação do espaço por meio da geometria",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 2"
+      }
+    },
+    {
+      "id": "enem-2026-mat-c3",
+      "codigo": "C3",
+      "nome": "Grandezas e medidas para compreender e resolver problemas cotidianos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 3"
+      }
+    },
+    {
       "id": "enem-2026-mat-c4",
+      "codigo": "C4",
       "nome": "Variação de grandezas em situações cotidianas",
       "fonte": {
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 4"
+      }
+    },
+    {
+      "id": "enem-2026-mat-c5",
+      "codigo": "C5",
+      "nome": "Modelagem algébrica de problemas socioeconômicos ou técnico-científicos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 5"
+      }
+    },
+    {
+      "id": "enem-2026-mat-c6",
+      "codigo": "C6",
+      "nome": "Interpretação de gráficos e tabelas, tendências, extrapolação e interpolação",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 6"
+      }
+    },
+    {
+      "id": "enem-2026-mat-c7",
+      "codigo": "C7",
+      "nome": "Aleatoriedade em fenômenos naturais e sociais, medidas, amostragem e probabilidade na interpretação de distribuições",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 7, Matemática e suas Tecnologias, competência de área 7"
       }
     }
   ],
   "habilidades": [
     {
       "id": "enem-2026-mat-h1",
+      "codigo": "H1",
       "nome": "Reconhecer significados e representações de números e operações em contexto social",
       "competencia": "enem-2026-mat-c1",
       "fonte": {
@@ -128,6 +142,7 @@
     },
     {
       "id": "enem-2026-mat-h2",
+      "codigo": "H2",
       "nome": "Identificar padrões numéricos ou princípios de contagem",
       "competencia": "enem-2026-mat-c1",
       "fonte": {
@@ -136,7 +151,128 @@
       }
     },
     {
+      "id": "enem-2026-mat-h3",
+      "codigo": "H3",
+      "nome": "Resolver problemas com conhecimentos numéricos",
+      "competencia": "enem-2026-mat-c1",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 1, H3"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h4",
+      "codigo": "H4",
+      "nome": "Avaliar a razoabilidade de resultados em argumentos quantitativos",
+      "competencia": "enem-2026-mat-c1",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 1, H4"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h5",
+      "codigo": "H5",
+      "nome": "Avaliar propostas de intervenção com conhecimentos numéricos",
+      "competencia": "enem-2026-mat-c1",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 1, H5"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h6",
+      "codigo": "H6",
+      "nome": "Interpretar posição e movimento no espaço e sua representação no plano",
+      "competencia": "enem-2026-mat-c2",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 2, H6"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h7",
+      "codigo": "H7",
+      "nome": "Identificar características de figuras planas ou espaciais",
+      "competencia": "enem-2026-mat-c2",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 2, H7"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h8",
+      "codigo": "H8",
+      "nome": "Resolver problemas de espaço e forma",
+      "competencia": "enem-2026-mat-c2",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 2, H8"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h9",
+      "codigo": "H9",
+      "nome": "Usar geometria na seleção de argumentos para resolver problemas cotidianos",
+      "competencia": "enem-2026-mat-c2",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 2, H9"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h10",
+      "codigo": "H10",
+      "nome": "Identificar relações entre grandezas e unidades de medida",
+      "competencia": "enem-2026-mat-c3",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 3, H10"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h11",
+      "codigo": "H11",
+      "nome": "Usar escalas na leitura de representações do cotidiano",
+      "competencia": "enem-2026-mat-c3",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 3, H11"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h12",
+      "codigo": "H12",
+      "nome": "Resolver problemas que envolvam medidas de grandezas",
+      "competencia": "enem-2026-mat-c3",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 3, H12"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h13",
+      "codigo": "H13",
+      "nome": "Avaliar resultados de medições para sustentar argumentos",
+      "competencia": "enem-2026-mat-c3",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 3, H13"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h14",
+      "codigo": "H14",
+      "nome": "Avaliar intervenções com conhecimentos geométricos de grandezas e medidas",
+      "competencia": "enem-2026-mat-c3",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 3, H14"
+      }
+    },
+    {
       "id": "enem-2026-mat-h15",
+      "codigo": "H15",
       "nome": "Identificar relações de dependência entre grandezas",
       "competencia": "enem-2026-mat-c4",
       "fonte": {
@@ -146,132 +282,1736 @@
     },
     {
       "id": "enem-2026-mat-h16",
+      "codigo": "H16",
       "nome": "Resolver problemas de variação direta ou inversamente proporcional",
       "competencia": "enem-2026-mat-c4",
       "fonte": {
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 4, H16"
       }
+    },
+    {
+      "id": "enem-2026-mat-h17",
+      "codigo": "H17",
+      "nome": "Analisar a variação de grandezas para construir argumentos",
+      "competencia": "enem-2026-mat-c4",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 4, H17"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h18",
+      "codigo": "H18",
+      "nome": "Avaliar intervenções que envolvam variação de grandezas",
+      "competencia": "enem-2026-mat-c4",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 4, H18"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h19",
+      "codigo": "H19",
+      "nome": "Identificar representações algébricas de relações entre grandezas",
+      "competencia": "enem-2026-mat-c5",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 5, H19"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h20",
+      "codigo": "H20",
+      "nome": "Interpretar relações entre grandezas em gráficos cartesianos",
+      "competencia": "enem-2026-mat-c5",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 5, H20"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h21",
+      "codigo": "H21",
+      "nome": "Resolver problemas por modelagem algébrica",
+      "competencia": "enem-2026-mat-c5",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 5, H21"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h22",
+      "codigo": "H22",
+      "nome": "Construir argumentos com conhecimentos algébricos e geométricos",
+      "competencia": "enem-2026-mat-c5",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 5, H22"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h23",
+      "codigo": "H23",
+      "nome": "Avaliar propostas de intervenção com conhecimentos algébricos",
+      "competencia": "enem-2026-mat-c5",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 5, H23"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h24",
+      "codigo": "H24",
+      "nome": "Fazer inferências a partir de gráficos ou tabelas",
+      "competencia": "enem-2026-mat-c6",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 6, H24"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h25",
+      "codigo": "H25",
+      "nome": "Resolver problemas com dados apresentados em gráficos ou tabelas",
+      "competencia": "enem-2026-mat-c6",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 6, H25"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h26",
+      "codigo": "H26",
+      "nome": "Analisar informações de gráficos ou tabelas para construir argumentos",
+      "competencia": "enem-2026-mat-c6",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 6, H26"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h27",
+      "codigo": "H27",
+      "nome": "Calcular medidas de tendência central ou dispersão a partir de gráficos ou tabelas de frequências com dados agrupados sem classes",
+      "competencia": "enem-2026-mat-c7",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 7, Matemática e suas Tecnologias, competência de área 7, H27"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h28",
+      "codigo": "H28",
+      "nome": "Resolver problemas de estatística e probabilidade",
+      "competencia": "enem-2026-mat-c7",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 7, Matemática e suas Tecnologias, competência de área 7, H28"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h29",
+      "codigo": "H29",
+      "nome": "Usar estatística e probabilidade na construção de argumentos",
+      "competencia": "enem-2026-mat-c7",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 7, Matemática e suas Tecnologias, competência de área 7, H29"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h30",
+      "codigo": "H30",
+      "nome": "Avaliar intervenções com conhecimentos de estatística e probabilidade",
+      "competencia": "enem-2026-mat-c7",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 7, Matemática e suas Tecnologias, competência de área 7, H30"
+      }
     }
   ],
-  "documentos": [
+  "objetos": [
     {
-      "id": "enem-2026-matriz",
-      "nome": "Matriz de Referência ENEM",
-      "orgao": "Inep",
-      "edicao": "enem-2026",
-      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+      "id": "enem-2026-mat-operacoes",
+      "nome": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+      "grupo": "Conhecimentos numéricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-desigualdades",
+      "nome": "desigualdades",
+      "grupo": "Conhecimentos numéricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-divisibilidade",
+      "nome": "divisibilidade",
+      "grupo": "Conhecimentos numéricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-fatoracao",
+      "nome": "fatoração",
+      "grupo": "Conhecimentos numéricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-razoes-proporcoes",
+      "nome": "razões e proporções",
+      "grupo": "Conhecimentos numéricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-porcentagem-juros",
+      "nome": "porcentagem e juros",
+      "grupo": "Conhecimentos numéricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-dependencia",
+      "nome": "relações de dependência entre grandezas",
+      "grupo": "Conhecimentos numéricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-sequencias-progressoes",
+      "nome": "sequências e progressões",
+      "grupo": "Conhecimentos numéricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-contagem",
+      "nome": "princípios de contagem",
+      "grupo": "Conhecimentos numéricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-figuras",
+      "nome": "características das figuras geométricas planas e espaciais",
+      "grupo": "Conhecimentos geométricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-grandezas",
+      "nome": "grandezas, unidades de medida e escalas",
+      "grupo": "Conhecimentos geométricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-medidas",
+      "nome": "comprimentos, áreas e volumes",
+      "grupo": "Conhecimentos geométricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-angulos",
+      "nome": "ângulos",
+      "grupo": "Conhecimentos geométricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-posicoes",
+      "nome": "posições de retas",
+      "grupo": "Conhecimentos geométricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-simetrias",
+      "nome": "simetrias de figuras planas ou espaciais",
+      "grupo": "Conhecimentos geométricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-triangulos",
+      "nome": "congruência e semelhança de triângulos",
+      "grupo": "Conhecimentos geométricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-tales",
+      "nome": "teorema de Tales",
+      "grupo": "Conhecimentos geométricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-relacoes-metricas",
+      "nome": "relações métricas nos triângulos",
+      "grupo": "Conhecimentos geométricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-circunferencias-planas",
+      "nome": "circunferências",
+      "grupo": "Conhecimentos geométricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-angulo-agudo",
+      "nome": "trigonometria do ângulo agudo",
+      "grupo": "Conhecimentos geométricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-dados",
+      "nome": "representação e análise de dados",
+      "grupo": "Conhecimentos de estatística e probabilidade",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-tendencia-central",
+      "nome": "medidas de tendência central (médias, moda e mediana)",
+      "grupo": "Conhecimentos de estatística e probabilidade",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-dispersao",
+      "nome": "desvios e variância",
+      "grupo": "Conhecimentos de estatística e probabilidade",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-probabilidade",
+      "nome": "noções de probabilidade",
+      "grupo": "Conhecimentos de estatística e probabilidade",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-graficos-funcoes",
+      "nome": "gráficos e funções",
+      "grupo": "Conhecimentos algébricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-familias-funcoes",
+      "nome": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+      "grupo": "Conhecimentos algébricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-equacoes-inequacoes",
+      "nome": "equações e inequações",
+      "grupo": "Conhecimentos algébricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-trigonometria",
+      "nome": "relações no ciclo trigonométrico e funções trigonométricas",
+      "grupo": "Conhecimentos algébricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-plano",
+      "nome": "plano cartesiano",
+      "grupo": "Conhecimentos algébricos/geométricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-retas",
+      "nome": "retas",
+      "grupo": "Conhecimentos algébricos/geométricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-circunferencia-cartesiana",
+      "nome": "circunferências",
+      "grupo": "Conhecimentos algébricos/geométricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-direcoes",
+      "nome": "paralelismo e perpendicularidade",
+      "grupo": "Conhecimentos algébricos/geométricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-mat-sistemas",
+      "nome": "sistemas de equações",
+      "grupo": "Conhecimentos algébricos/geométricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
+      },
+      "revisao": "mapeado"
+    }
+  ],
+  "topicos": [
+    {
+      "id": "operacoes-em-conjuntos-numericos",
+      "nome": "Operações em conjuntos numéricos",
+      "disciplina": "matematica",
+      "eixo": "Aritmética",
+      "requisitos": []
+    },
+    {
+      "id": "operacoes-com-naturais",
+      "nome": "Operações com números naturais",
+      "disciplina": "matematica",
+      "eixo": "Aritmética",
+      "requisitos": [],
+      "pai": "operacoes-em-conjuntos-numericos"
+    },
+    {
+      "id": "operacoes-com-inteiros",
+      "nome": "Operações com números inteiros",
+      "disciplina": "matematica",
+      "eixo": "Aritmética",
+      "requisitos": [],
+      "pai": "operacoes-em-conjuntos-numericos"
+    },
+    {
+      "id": "operacoes-com-racionais",
+      "nome": "Operações com números racionais",
+      "disciplina": "matematica",
+      "eixo": "Aritmética",
+      "requisitos": [],
+      "pai": "operacoes-em-conjuntos-numericos"
+    },
+    {
+      "id": "operacoes-com-reais",
+      "nome": "Operações com números reais",
+      "disciplina": "matematica",
+      "eixo": "Aritmética",
+      "requisitos": [],
+      "pai": "operacoes-em-conjuntos-numericos"
+    },
+    {
+      "id": "desigualdades",
+      "nome": "Ordem e desigualdades numéricas",
+      "disciplina": "matematica",
+      "eixo": "Aritmética",
+      "requisitos": []
+    },
+    {
+      "id": "divisibilidade",
+      "nome": "Divisibilidade",
+      "disciplina": "matematica",
+      "eixo": "Aritmética",
+      "requisitos": []
+    },
+    {
+      "id": "fatoracao-numerica",
+      "nome": "Fatoração numérica",
+      "disciplina": "matematica",
+      "eixo": "Aritmética",
+      "requisitos": [
+        {
+          "topico": "divisibilidade",
+          "motivo": "Reconhecer divisores para decompor o número em fatores."
+        }
+      ]
+    },
+    {
+      "id": "razoes",
+      "nome": "Razões",
+      "disciplina": "matematica",
+      "eixo": "Razão e proporcionalidade",
+      "requisitos": []
+    },
+    {
+      "id": "proporcoes",
+      "nome": "Proporções",
+      "disciplina": "matematica",
+      "eixo": "Razão e proporcionalidade",
+      "requisitos": [
+        {
+          "topico": "razoes",
+          "motivo": "Comparar duas razões para estabelecer sua igualdade."
+        }
+      ]
+    },
+    {
+      "id": "porcentagem",
+      "nome": "Porcentagem",
+      "disciplina": "matematica",
+      "eixo": "Matemática financeira",
+      "requisitos": [
+        {
+          "topico": "razoes",
+          "motivo": "Interpretar uma taxa como razão por cem."
+        }
+      ]
+    },
+    {
+      "id": "juros",
+      "nome": "Juros",
+      "disciplina": "matematica",
+      "eixo": "Matemática financeira",
+      "requisitos": [
+        {
+          "topico": "porcentagem",
+          "motivo": "Aplicar uma taxa percentual a um capital."
+        }
+      ]
+    },
+    {
+      "id": "dependencia-entre-grandezas",
+      "nome": "Dependência entre grandezas",
+      "disciplina": "matematica",
+      "eixo": "Razão e proporcionalidade",
+      "requisitos": []
+    },
+    {
+      "id": "proporcionalidade-direta",
+      "nome": "Proporcionalidade direta",
+      "disciplina": "matematica",
+      "eixo": "Razão e proporcionalidade",
+      "requisitos": [
+        {
+          "topico": "proporcoes",
+          "motivo": "Comparar razões na resolução por proporções."
+        }
+      ],
+      "pai": "dependencia-entre-grandezas"
+    },
+    {
+      "id": "proporcionalidade-inversa",
+      "nome": "Proporcionalidade inversa",
+      "disciplina": "matematica",
+      "eixo": "Razão e proporcionalidade",
+      "requisitos": [
+        {
+          "topico": "proporcoes",
+          "motivo": "Comparar razões na resolução por proporções."
+        }
+      ],
+      "pai": "dependencia-entre-grandezas"
+    },
+    {
+      "id": "sequencias",
+      "nome": "Sequências numéricas",
+      "disciplina": "matematica",
+      "eixo": "Sequências e progressões",
+      "requisitos": []
+    },
+    {
+      "id": "progressoes",
+      "nome": "Progressões",
+      "disciplina": "matematica",
+      "eixo": "Sequências e progressões",
+      "requisitos": [],
+      "pai": "sequencias"
+    },
+    {
+      "id": "principios-de-contagem",
+      "nome": "Princípios de contagem",
+      "disciplina": "matematica",
+      "eixo": "Análise combinatória",
+      "requisitos": []
+    },
+    {
+      "id": "figuras-planas",
+      "nome": "Características de figuras planas",
+      "disciplina": "matematica",
+      "eixo": "Geometria plana",
+      "requisitos": []
+    },
+    {
+      "id": "figuras-espaciais",
+      "nome": "Características de figuras espaciais",
+      "disciplina": "matematica",
+      "eixo": "Geometria espacial",
+      "requisitos": []
+    },
+    {
+      "id": "grandezas-unidades",
+      "nome": "Grandezas e unidades de medida",
+      "disciplina": "matematica",
+      "eixo": "Grandezas e medidas",
+      "requisitos": []
+    },
+    {
+      "id": "escalas",
+      "nome": "Escalas",
+      "disciplina": "matematica",
+      "eixo": "Grandezas e medidas",
+      "requisitos": [
+        {
+          "topico": "razoes",
+          "motivo": "Comparar a medida representada com a real na mesma unidade."
+        }
+      ]
+    },
+    {
+      "id": "comprimentos",
+      "nome": "Medidas de comprimento",
+      "disciplina": "matematica",
+      "eixo": "Grandezas e medidas",
+      "requisitos": []
+    },
+    {
+      "id": "areas",
+      "nome": "Áreas de figuras planas",
+      "disciplina": "matematica",
+      "eixo": "Geometria plana",
+      "requisitos": []
+    },
+    {
+      "id": "volumes",
+      "nome": "Volumes de sólidos",
+      "disciplina": "matematica",
+      "eixo": "Geometria espacial",
+      "requisitos": []
+    },
+    {
+      "id": "angulos",
+      "nome": "Ângulos",
+      "disciplina": "matematica",
+      "eixo": "Geometria plana",
+      "requisitos": []
+    },
+    {
+      "id": "posicoes-de-retas",
+      "nome": "Posições relativas de retas",
+      "disciplina": "matematica",
+      "eixo": "Geometria plana",
+      "requisitos": []
+    },
+    {
+      "id": "simetria-plana",
+      "nome": "Simetria de figuras planas",
+      "disciplina": "matematica",
+      "eixo": "Geometria plana",
+      "requisitos": []
+    },
+    {
+      "id": "simetria-espacial",
+      "nome": "Simetria de figuras espaciais",
+      "disciplina": "matematica",
+      "eixo": "Geometria espacial",
+      "requisitos": []
+    },
+    {
+      "id": "congruencia-triangulos",
+      "nome": "Congruência de triângulos",
+      "disciplina": "matematica",
+      "eixo": "Geometria plana",
+      "requisitos": []
+    },
+    {
+      "id": "semelhanca-triangulos",
+      "nome": "Semelhança de triângulos",
+      "disciplina": "matematica",
+      "eixo": "Geometria plana",
+      "requisitos": [
+        {
+          "topico": "proporcoes",
+          "motivo": "Comparar lados correspondentes por razões iguais."
+        }
+      ]
+    },
+    {
+      "id": "teorema-de-tales",
+      "nome": "Teorema de Tales",
+      "disciplina": "matematica",
+      "eixo": "Geometria plana",
+      "requisitos": [
+        {
+          "topico": "proporcoes",
+          "motivo": "Relacionar segmentos determinados por paralelas em transversais."
+        }
+      ]
+    },
+    {
+      "id": "relacoes-metricas-triangulos",
+      "nome": "Relações métricas nos triângulos",
+      "disciplina": "matematica",
+      "eixo": "Geometria plana",
+      "requisitos": []
+    },
+    {
+      "id": "circunferencia",
+      "nome": "Circunferência e seus elementos",
+      "disciplina": "matematica",
+      "eixo": "Geometria plana",
+      "requisitos": []
+    },
+    {
+      "id": "trigonometria-angulo-agudo",
+      "nome": "Trigonometria do ângulo agudo",
+      "disciplina": "matematica",
+      "eixo": "Trigonometria",
+      "requisitos": [
+        {
+          "topico": "razoes",
+          "motivo": "Interpretar quocientes de medidas dos lados."
+        },
+        {
+          "topico": "angulos",
+          "motivo": "Distinguir os lados em relação ao ângulo de referência."
+        }
+      ]
+    },
+    {
+      "id": "representacao-dados",
+      "nome": "Representação de dados em tabelas e gráficos",
+      "disciplina": "matematica",
+      "eixo": "Estatística",
+      "requisitos": []
+    },
+    {
+      "id": "analise-dados",
+      "nome": "Análise de dados em tabelas e gráficos",
+      "disciplina": "matematica",
+      "eixo": "Estatística",
+      "requisitos": []
+    },
+    {
+      "id": "medias",
+      "nome": "Médias",
+      "disciplina": "matematica",
+      "eixo": "Estatística",
+      "requisitos": []
+    },
+    {
+      "id": "moda",
+      "nome": "Moda",
+      "disciplina": "matematica",
+      "eixo": "Estatística",
+      "requisitos": []
+    },
+    {
+      "id": "mediana",
+      "nome": "Mediana",
+      "disciplina": "matematica",
+      "eixo": "Estatística",
+      "requisitos": []
+    },
+    {
+      "id": "desvios",
+      "nome": "Desvios em relação à média",
+      "disciplina": "matematica",
+      "eixo": "Estatística",
+      "requisitos": [
+        {
+          "topico": "medias",
+          "motivo": "Comparar cada valor com a média do conjunto."
+        }
+      ]
+    },
+    {
+      "id": "variancia",
+      "nome": "Variância",
+      "disciplina": "matematica",
+      "eixo": "Estatística",
+      "requisitos": [
+        {
+          "topico": "desvios",
+          "motivo": "Combinar os quadrados dos desvios em relação à média."
+        }
+      ]
+    },
+    {
+      "id": "probabilidade",
+      "nome": "Noções de probabilidade",
+      "disciplina": "matematica",
+      "eixo": "Probabilidade",
+      "requisitos": []
+    },
+    {
+      "id": "funcoes",
+      "nome": "Conceito de função e relação entre variáveis",
+      "disciplina": "matematica",
+      "eixo": "Funções",
+      "requisitos": []
+    },
+    {
+      "id": "graficos-de-funcoes",
+      "nome": "Gráficos de funções",
+      "disciplina": "matematica",
+      "eixo": "Funções",
+      "requisitos": [
+        {
+          "topico": "plano-cartesiano",
+          "motivo": "Localizar os pares de valores no plano."
+        }
+      ]
+    },
+    {
+      "id": "funcoes-primeiro-grau",
+      "nome": "Funções do primeiro grau",
+      "disciplina": "matematica",
+      "eixo": "Funções",
+      "requisitos": [],
+      "pai": "funcoes"
+    },
+    {
+      "id": "funcoes-segundo-grau",
+      "nome": "Funções do segundo grau",
+      "disciplina": "matematica",
+      "eixo": "Funções",
+      "requisitos": [],
+      "pai": "funcoes"
+    },
+    {
+      "id": "funcoes-polinomiais",
+      "nome": "Funções polinomiais",
+      "disciplina": "matematica",
+      "eixo": "Funções",
+      "requisitos": [],
+      "pai": "funcoes"
+    },
+    {
+      "id": "funcoes-racionais",
+      "nome": "Funções racionais",
+      "disciplina": "matematica",
+      "eixo": "Funções",
+      "requisitos": [],
+      "pai": "funcoes"
+    },
+    {
+      "id": "funcoes-exponenciais",
+      "nome": "Funções exponenciais",
+      "disciplina": "matematica",
+      "eixo": "Funções",
+      "requisitos": [],
+      "pai": "funcoes"
+    },
+    {
+      "id": "funcoes-logaritmicas",
+      "nome": "Funções logarítmicas",
+      "disciplina": "matematica",
+      "eixo": "Funções",
+      "requisitos": [],
+      "pai": "funcoes"
+    },
+    {
+      "id": "equacoes",
+      "nome": "Equações e conjuntos de soluções",
+      "disciplina": "matematica",
+      "eixo": "Álgebra",
+      "requisitos": []
+    },
+    {
+      "id": "inequacoes",
+      "nome": "Inequações",
+      "disciplina": "matematica",
+      "eixo": "Álgebra",
+      "requisitos": [
+        {
+          "topico": "desigualdades",
+          "motivo": "Interpretar a condição de ordem imposta à incógnita."
+        }
+      ]
+    },
+    {
+      "id": "ciclo-trigonometrico",
+      "nome": "Relações no ciclo trigonométrico",
+      "disciplina": "matematica",
+      "eixo": "Trigonometria",
+      "requisitos": [
+        {
+          "topico": "angulos",
+          "motivo": "Localizar ângulos orientados no ciclo."
+        }
+      ]
+    },
+    {
+      "id": "funcoes-trigonometricas",
+      "nome": "Funções trigonométricas",
+      "disciplina": "matematica",
+      "eixo": "Trigonometria",
+      "requisitos": [
+        {
+          "topico": "ciclo-trigonometrico",
+          "motivo": "Interpretar valores e periodicidade por meio do ciclo."
+        }
+      ]
+    },
+    {
+      "id": "plano-cartesiano",
+      "nome": "Plano cartesiano",
+      "disciplina": "matematica",
+      "eixo": "Geometria analítica",
+      "requisitos": []
+    },
+    {
+      "id": "reta-cartesiana",
+      "nome": "Representação cartesiana da reta",
+      "disciplina": "matematica",
+      "eixo": "Geometria analítica",
+      "requisitos": [
+        {
+          "topico": "plano-cartesiano",
+          "motivo": "Relacionar pontos da reta a pares ordenados."
+        }
+      ]
+    },
+    {
+      "id": "circunferencia-cartesiana",
+      "nome": "Equação da circunferência",
+      "disciplina": "matematica",
+      "eixo": "Geometria analítica",
+      "requisitos": [
+        {
+          "topico": "plano-cartesiano",
+          "motivo": "Descrever o centro e os pontos por coordenadas."
+        },
+        {
+          "topico": "circunferencia",
+          "motivo": "Interpretar o raio como distância fixa ao centro."
+        }
+      ]
+    },
+    {
+      "id": "paralelismo",
+      "nome": "Paralelismo de retas no plano cartesiano",
+      "disciplina": "matematica",
+      "eixo": "Geometria analítica",
+      "requisitos": [],
+      "pai": "reta-cartesiana"
+    },
+    {
+      "id": "perpendicularidade",
+      "nome": "Perpendicularidade de retas no plano cartesiano",
+      "disciplina": "matematica",
+      "eixo": "Geometria analítica",
+      "requisitos": [],
+      "pai": "reta-cartesiana"
+    },
+    {
+      "id": "sistemas-de-equacoes",
+      "nome": "Sistemas de equações",
+      "disciplina": "matematica",
+      "eixo": "Álgebra",
+      "requisitos": [
+        {
+          "topico": "equacoes",
+          "motivo": "Verificar se uma solução satisfaz simultaneamente as equações."
+        }
+      ]
     }
   ],
   "cobertura": [
     {
       "id": "enem-2026-operacoes-em-conjuntos-numericos",
-      "topico": "operacoes-em-conjuntos-numericos",
       "edicao": "enem-2026",
+      "topico": "operacoes-em-conjuntos-numericos",
       "origem": "programa",
+      "objeto": "enem-2026-mat-operacoes",
+      "tratamento": "explicito",
       "habilidades": [
-        "enem-2026-mat-h1"
-      ],
-      "fonte": {
-        "documento": "enem-2026-matriz",
-        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias, Conhecimentos numéricos, operações em conjuntos numéricos (naturais, inteiros, racionais e reais)"
-      }
+        {
+          "id": "enem-2026-mat-h1",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer representações das operações e dos números em situações sociais."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-operacoes-com-naturais",
+      "edicao": "enem-2026",
+      "topico": "operacoes-com-naturais",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-operacoes",
+      "tratamento": "desdobramento",
+      "justificativa": "Isola o domínio dos naturais para estudar as operações e seus limites nesse conjunto.",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-operacoes-com-inteiros",
+      "edicao": "enem-2026",
+      "topico": "operacoes-com-inteiros",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-operacoes",
+      "tratamento": "desdobramento",
+      "justificativa": "Isola o domínio dos inteiros para estudar as operações e seus limites nesse conjunto.",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-operacoes-com-racionais",
+      "edicao": "enem-2026",
+      "topico": "operacoes-com-racionais",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-operacoes",
+      "tratamento": "desdobramento",
+      "justificativa": "Isola o domínio dos racionais para estudar as operações e seus limites nesse conjunto.",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-operacoes-com-reais",
+      "edicao": "enem-2026",
+      "topico": "operacoes-com-reais",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-operacoes",
+      "tratamento": "desdobramento",
+      "justificativa": "Isola o domínio dos reais para estudar as operações e seus limites nesse conjunto.",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-desigualdades",
+      "edicao": "enem-2026",
+      "topico": "desigualdades",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-desigualdades",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-divisibilidade",
+      "edicao": "enem-2026",
+      "topico": "divisibilidade",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-divisibilidade",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fatoracao-numerica",
+      "edicao": "enem-2026",
+      "topico": "fatoracao-numerica",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-fatoracao",
+      "tratamento": "explicito",
+      "habilidades": []
     },
     {
       "id": "enem-2026-razoes",
-      "topico": "razoes",
       "edicao": "enem-2026",
+      "topico": "razoes",
       "origem": "programa",
-      "habilidades": [],
-      "fonte": {
-        "documento": "enem-2026-matriz",
-        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias, Conhecimentos numéricos, razões e proporções"
-      }
+      "objeto": "enem-2026-mat-razoes-proporcoes",
+      "tratamento": "explicito",
+      "habilidades": []
     },
     {
       "id": "enem-2026-proporcoes",
-      "topico": "proporcoes",
       "edicao": "enem-2026",
+      "topico": "proporcoes",
       "origem": "programa",
-      "habilidades": [],
-      "fonte": {
-        "documento": "enem-2026-matriz",
-        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias, Conhecimentos numéricos, razões e proporções"
-      }
+      "objeto": "enem-2026-mat-razoes-proporcoes",
+      "tratamento": "explicito",
+      "habilidades": []
     },
     {
       "id": "enem-2026-porcentagem",
-      "topico": "porcentagem",
       "edicao": "enem-2026",
+      "topico": "porcentagem",
       "origem": "programa",
-      "habilidades": [],
-      "fonte": {
-        "documento": "enem-2026-matriz",
-        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias, Conhecimentos numéricos, porcentagem e juros"
-      }
+      "objeto": "enem-2026-mat-porcentagem-juros",
+      "tratamento": "explicito",
+      "habilidades": []
     },
     {
       "id": "enem-2026-juros",
-      "topico": "juros",
       "edicao": "enem-2026",
+      "topico": "juros",
       "origem": "programa",
-      "habilidades": [],
-      "fonte": {
-        "documento": "enem-2026-matriz",
-        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias, Conhecimentos numéricos, porcentagem e juros"
-      }
+      "objeto": "enem-2026-mat-porcentagem-juros",
+      "tratamento": "explicito",
+      "habilidades": []
     },
     {
       "id": "enem-2026-dependencia-entre-grandezas",
-      "topico": "dependencia-entre-grandezas",
       "edicao": "enem-2026",
+      "topico": "dependencia-entre-grandezas",
       "origem": "programa",
+      "objeto": "enem-2026-mat-dependencia",
+      "tratamento": "explicito",
       "habilidades": [
-        "enem-2026-mat-h15"
-      ],
-      "fonte": {
-        "documento": "enem-2026-matriz",
-        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias, Conhecimentos numéricos, relações de dependência entre grandezas"
-      }
+        {
+          "id": "enem-2026-mat-h15",
+          "natureza": "interpretativa",
+          "motivo": "Identificar como uma grandeza depende de outra."
+        }
+      ]
     },
     {
       "id": "enem-2026-proporcionalidade-direta",
-      "topico": "proporcionalidade-direta",
       "edicao": "enem-2026",
+      "topico": "proporcionalidade-direta",
       "origem": "programa",
+      "objeto": "enem-2026-mat-dependencia",
+      "tratamento": "desdobramento",
+      "justificativa": "Separa a variação direta indicada em H16 pelo critério de razão constante.",
       "habilidades": [
-        "enem-2026-mat-h16"
-      ],
-      "fonte": {
-        "documento": "enem-2026-matriz",
-        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias, Conhecimentos numéricos, relações de dependência entre grandezas e PDF p. 6, competência de área 4, H16"
-      }
+        {
+          "id": "enem-2026-mat-h16",
+          "natureza": "interpretativa",
+          "motivo": "Resolver problemas de grandezas em proporcionalidade direta."
+        }
+      ]
     },
     {
       "id": "enem-2026-proporcionalidade-inversa",
-      "topico": "proporcionalidade-inversa",
       "edicao": "enem-2026",
+      "topico": "proporcionalidade-inversa",
       "origem": "programa",
+      "objeto": "enem-2026-mat-dependencia",
+      "tratamento": "desdobramento",
+      "justificativa": "Separa a variação inversa indicada em H16 pelo critério de produto constante.",
       "habilidades": [
-        "enem-2026-mat-h16"
-      ],
-      "fonte": {
-        "documento": "enem-2026-matriz",
-        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias, Conhecimentos numéricos, relações de dependência entre grandezas e PDF p. 6, competência de área 4, H16"
-      }
+        {
+          "id": "enem-2026-mat-h16",
+          "natureza": "interpretativa",
+          "motivo": "Resolver problemas de grandezas em proporcionalidade inversa."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-sequencias",
+      "edicao": "enem-2026",
+      "topico": "sequencias",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-sequencias-progressoes",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-mat-h2",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer padrões nos termos de uma sequência."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-progressoes",
+      "edicao": "enem-2026",
+      "topico": "progressoes",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-sequencias-progressoes",
+      "tratamento": "explicito",
+      "habilidades": []
     },
     {
       "id": "enem-2026-principios-de-contagem",
-      "topico": "principios-de-contagem",
       "edicao": "enem-2026",
+      "topico": "principios-de-contagem",
       "origem": "programa",
+      "objeto": "enem-2026-mat-contagem",
+      "tratamento": "explicito",
       "habilidades": [
-        "enem-2026-mat-h2"
-      ],
-      "fonte": {
-        "documento": "enem-2026-matriz",
-        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias, Conhecimentos numéricos, princípios de contagem"
-      }
+        {
+          "id": "enem-2026-mat-h2",
+          "natureza": "interpretativa",
+          "motivo": "Identificar o princípio de contagem aplicável."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-figuras-planas",
+      "edicao": "enem-2026",
+      "topico": "figuras-planas",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-figuras",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-mat-h7",
+          "natureza": "interpretativa",
+          "motivo": "Identificar propriedades das figuras no plano."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-figuras-espaciais",
+      "edicao": "enem-2026",
+      "topico": "figuras-espaciais",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-figuras",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-mat-h7",
+          "natureza": "interpretativa",
+          "motivo": "Identificar propriedades de sólidos geométricos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-grandezas-unidades",
+      "edicao": "enem-2026",
+      "topico": "grandezas-unidades",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-grandezas",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-mat-h10",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar cada grandeza a unidades adequadas."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-escalas",
+      "edicao": "enem-2026",
+      "topico": "escalas",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-grandezas",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-mat-h11",
+          "natureza": "interpretativa",
+          "motivo": "Usar a escala na leitura de uma representação."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-comprimentos",
+      "edicao": "enem-2026",
+      "topico": "comprimentos",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-medidas",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-mat-h12",
+          "natureza": "interpretativa",
+          "motivo": "Resolver problemas de medição de comprimentos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-areas",
+      "edicao": "enem-2026",
+      "topico": "areas",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-medidas",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-mat-h12",
+          "natureza": "interpretativa",
+          "motivo": "Resolver problemas de medida de superfícies planas."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-volumes",
+      "edicao": "enem-2026",
+      "topico": "volumes",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-medidas",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-mat-h12",
+          "natureza": "interpretativa",
+          "motivo": "Determinar a medida do espaço ocupado por sólidos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-angulos",
+      "edicao": "enem-2026",
+      "topico": "angulos",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-angulos",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-posicoes-de-retas",
+      "edicao": "enem-2026",
+      "topico": "posicoes-de-retas",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-posicoes",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-simetria-plana",
+      "edicao": "enem-2026",
+      "topico": "simetria-plana",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-simetrias",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-simetria-espacial",
+      "edicao": "enem-2026",
+      "topico": "simetria-espacial",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-simetrias",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-congruencia-triangulos",
+      "edicao": "enem-2026",
+      "topico": "congruencia-triangulos",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-triangulos",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-semelhanca-triangulos",
+      "edicao": "enem-2026",
+      "topico": "semelhanca-triangulos",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-triangulos",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-teorema-de-tales",
+      "edicao": "enem-2026",
+      "topico": "teorema-de-tales",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-tales",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-relacoes-metricas-triangulos",
+      "edicao": "enem-2026",
+      "topico": "relacoes-metricas-triangulos",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-relacoes-metricas",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-circunferencia",
+      "edicao": "enem-2026",
+      "topico": "circunferencia",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-circunferencias-planas",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-trigonometria-angulo-agudo",
+      "edicao": "enem-2026",
+      "topico": "trigonometria-angulo-agudo",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-angulo-agudo",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-representacao-dados",
+      "edicao": "enem-2026",
+      "topico": "representacao-dados",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-dados",
+      "tratamento": "desdobramento",
+      "justificativa": "As formas de representação são especificadas em C6.",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-analise-dados",
+      "edicao": "enem-2026",
+      "topico": "analise-dados",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-dados",
+      "tratamento": "desdobramento",
+      "justificativa": "Delimita a leitura de dados pelas representações de C6.",
+      "habilidades": [
+        {
+          "id": "enem-2026-mat-h24",
+          "natureza": "interpretativa",
+          "motivo": "Inferir conclusões a partir dos dados."
+        },
+        {
+          "id": "enem-2026-mat-h25",
+          "natureza": "interpretativa",
+          "motivo": "Resolver problemas a partir de valores apresentados."
+        },
+        {
+          "id": "enem-2026-mat-h26",
+          "natureza": "interpretativa",
+          "motivo": "Sustentar argumentos com os dados observados."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-medias",
+      "edicao": "enem-2026",
+      "topico": "medias",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-tendencia-central",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-mat-h27",
+          "natureza": "interpretativa",
+          "motivo": "Calcular a medida de tendência central com dados de gráficos ou frequências sem classes."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-moda",
+      "edicao": "enem-2026",
+      "topico": "moda",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-tendencia-central",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-mat-h27",
+          "natureza": "interpretativa",
+          "motivo": "Calcular a medida de tendência central com dados de gráficos ou frequências sem classes."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-mediana",
+      "edicao": "enem-2026",
+      "topico": "mediana",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-tendencia-central",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-mat-h27",
+          "natureza": "interpretativa",
+          "motivo": "Calcular a medida de tendência central com dados de gráficos ou frequências sem classes."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-desvios",
+      "edicao": "enem-2026",
+      "topico": "desvios",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-dispersao",
+      "tratamento": "desdobramento",
+      "justificativa": "Adota a média como referência para estudar dispersão.",
+      "habilidades": [
+        {
+          "id": "enem-2026-mat-h27",
+          "natureza": "interpretativa",
+          "motivo": "Calcular dispersão a partir dos desvios em dados de gráficos ou frequências sem classes."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-variancia",
+      "edicao": "enem-2026",
+      "topico": "variancia",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-dispersao",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-mat-h27",
+          "natureza": "interpretativa",
+          "motivo": "Calcular a variância em dados de gráficos ou frequências sem classes."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-probabilidade",
+      "edicao": "enem-2026",
+      "topico": "probabilidade",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-probabilidade",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-mat-h28",
+          "natureza": "interpretativa",
+          "motivo": "Resolver problemas envolvendo probabilidades."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-funcoes",
+      "edicao": "enem-2026",
+      "topico": "funcoes",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-graficos-funcoes",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-mat-h19",
+          "natureza": "interpretativa",
+          "motivo": "Identificar expressões algébricas que relacionam as variáveis."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-graficos-de-funcoes",
+      "edicao": "enem-2026",
+      "topico": "graficos-de-funcoes",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-graficos-funcoes",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-mat-h20",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar no gráfico a relação entre duas grandezas."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-funcoes-primeiro-grau",
+      "edicao": "enem-2026",
+      "topico": "funcoes-primeiro-grau",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-familias-funcoes",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-funcoes-segundo-grau",
+      "edicao": "enem-2026",
+      "topico": "funcoes-segundo-grau",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-familias-funcoes",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-funcoes-polinomiais",
+      "edicao": "enem-2026",
+      "topico": "funcoes-polinomiais",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-familias-funcoes",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-funcoes-racionais",
+      "edicao": "enem-2026",
+      "topico": "funcoes-racionais",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-familias-funcoes",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-funcoes-exponenciais",
+      "edicao": "enem-2026",
+      "topico": "funcoes-exponenciais",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-familias-funcoes",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-funcoes-logaritmicas",
+      "edicao": "enem-2026",
+      "topico": "funcoes-logaritmicas",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-familias-funcoes",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-equacoes",
+      "edicao": "enem-2026",
+      "topico": "equacoes",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-equacoes-inequacoes",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-inequacoes",
+      "edicao": "enem-2026",
+      "topico": "inequacoes",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-equacoes-inequacoes",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-ciclo-trigonometrico",
+      "edicao": "enem-2026",
+      "topico": "ciclo-trigonometrico",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-trigonometria",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-funcoes-trigonometricas",
+      "edicao": "enem-2026",
+      "topico": "funcoes-trigonometricas",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-trigonometria",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-plano-cartesiano",
+      "edicao": "enem-2026",
+      "topico": "plano-cartesiano",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-plano",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-reta-cartesiana",
+      "edicao": "enem-2026",
+      "topico": "reta-cartesiana",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-retas",
+      "tratamento": "desdobramento",
+      "justificativa": "Distingue a representação por coordenadas das posições de retas na geometria plana.",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-circunferencia-cartesiana",
+      "edicao": "enem-2026",
+      "topico": "circunferencia-cartesiana",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-circunferencia-cartesiana",
+      "tratamento": "desdobramento",
+      "justificativa": "O enfoque algébrico relaciona as coordenadas ao centro e ao raio.",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-paralelismo",
+      "edicao": "enem-2026",
+      "topico": "paralelismo",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-direcoes",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-perpendicularidade",
+      "edicao": "enem-2026",
+      "topico": "perpendicularidade",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-direcoes",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-sistemas-de-equacoes",
+      "edicao": "enem-2026",
+      "topico": "sistemas-de-equacoes",
+      "origem": "programa",
+      "objeto": "enem-2026-mat-sistemas",
+      "tratamento": "explicito",
+      "habilidades": []
     }
   ],
   "materiais": [],

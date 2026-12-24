@@ -1,109 +1,157 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import dados from '../data/catalogo.json' with { type: 'json' }
-import { validar, type Catalogo } from '../src/lib/catalogo.ts'
+import { coberturaDocumental, validar, type Catalogo } from '../src/lib/catalogo.ts'
 
-// Isole os testes negativos das referências do catálogo publicado.
-const vazio: Catalogo = {
-  vestibulares: dados.vestibulares, edicoes: [], disciplinas: [], topicos: [],
-  competencias: [], habilidades: [], documentos: [], cobertura: [],
-  materiais: [], questoes: [], gabaritos: [], listas: [],
+const matriz = 'enem-2026-matriz'
+const edicao = 'enem-2026'
+const catalogo = validar(dados)
+
+function alterar(mudar: (base: Catalogo) => void) {
+  const base = structuredClone(catalogo)
+  mudar(base)
+  return validar(base)
 }
 
-test('aceita o catálogo e preserva o ENEM', () => {
-  assert.ok(validar(dados).vestibulares.some(v => v.id === 'enem'))
-})
-
-test('recusa IDs duplicados', () => {
-  const vestibulares = [...dados.vestibulares, ...dados.vestibulares]
-  assert.throws(() => validar({ ...dados, vestibulares }), /duplicado/)
-})
-
-test('recusa edição sem vestibular cadastrado', () => {
-  const edicoes = [{ id: 'teste', nome: 'Teste', vestibular: 'ausente' }]
-  assert.throws(() => validar({ ...vazio, edicoes }), /inexistente/)
-})
-
-test('exige evidência oficial e justificativa editorial', () => {
-  const item = { id: 'teste', nome: 'Teste' }
-  const base = {
-    ...vazio,
-    edicoes: [{ ...item, vestibular: 'enem' }],
-    disciplinas: [item],
-    topicos: [{ ...item, disciplina: item.id, requisitos: [] }],
-  }
-  const registro = { id: item.id, topico: item.id, edicao: item.id, habilidades: [] }
-  const conferir = (origem: string) => validar({ ...base, cobertura: [{ ...registro, origem }] })
-  assert.throws(() => conferir('programa'), /sem fonte/)
-  assert.throws(() => conferir('prova'), /sem fonte/)
-  assert.throws(() => conferir('complementar'), /sem justificativa/)
-})
-
-function amostra(): Catalogo {
-  return {
-    ...vazio,
-    disciplinas: [{ id: 'd', nome: 'D' }],
-    topicos: ['a', 'b', 'c'].map(id => ({ id, nome: id, disciplina: 'd', requisitos: [] })),
-    edicoes: ['v1', 'v2'].map(id => ({ id, nome: id, vestibular: 'enem' })),
-    documentos: ['v1', 'v2'].map(id => ({
-      id, nome: id, edicao: id, orgao: 'Teste', url: 'https://example.org/' + id,
-    })),
-    competencias: [{ id: 'c', nome: 'C', fonte: { documento: 'v1' } }],
-    habilidades: [{ id: 'h', nome: 'H', competencia: 'c', fonte: { documento: 'v1' } }],
-    cobertura: [{
-      id: 'v1-a', edicao: 'v1', topico: 'a', origem: 'programa',
-      habilidades: ['h'], fonte: { documento: 'v1' },
-    }],
-  }
+function outraEdicao(base: Catalogo) {
+  base.edicoes.push({ id: 'outra', nome: 'Teste', vestibular: 'enem' })
+  base.documentos.push({ ...base.documentos[0], id: 'outra-matriz', edicao: 'outra' })
 }
 
-test('verifica hierarquia e pré-requisitos de forma independente', () => {
-  const base = amostra()
-  const [a, b, c] = base.topicos
-  b.pai = a.id
-  c.pai = b.id
-  a.requisitos = [b.id, c.id]
-  b.requisitos = [c.id]
-  assert.doesNotThrow(() => validar(base))
-  a.pai = c.id
-  assert.throws(() => validar(base), /Ciclo em pai/)
-  delete a.pai
-  c.requisitos = [a.id]
-  assert.throws(() => validar(base), /Ciclo em requisitos/)
-})
-
-test('confere edição da competência e da habilidade na cobertura', () => {
-  const base = amostra()
-  base.habilidades[0].fonte.documento = 'v2'
-  assert.throws(() => validar(base), /Competência de outra edição/)
-  base.competencias[0].fonte.documento = 'v2'
-  assert.throws(() => validar(base), /Habilidade de outra edição/)
-})
-
-test('a amostra do ENEM 2026 tem tópicos distintos e localizadores revisáveis', () => {
-  const catalogo = validar(dados)
-  const registros = catalogo.cobertura.filter(c =>
-    c.edicao === 'enem-2026' && c.fonte?.documento === 'enem-2026-matriz' &&
-    c.fonte.localizador?.includes('Conhecimentos numéricos')
-  )
-  const topicos = new Map(catalogo.topicos.map(t => [t.id, t]))
-  const habilidades = new Map(catalogo.habilidades.map(h => [h.id, h]))
-  const nomes = new Set<string>()
-  assert.ok(registros.length >= 5)
-  for (const registro of registros) {
-    const topico = topicos.get(registro.topico)!
+test('mantém os nove vínculos de 02A, inclusive as associações e os requisitos', () => {
+  const originais: [string, number?, string?][] = [
+    ['operacoes-em-conjuntos-numericos', 1], ['razoes'], ['proporcoes', undefined, 'razoes'],
+    ['porcentagem', undefined, 'razoes'], ['juros', undefined, 'porcentagem'],
+    ['dependencia-entre-grandezas', 15], ['proporcionalidade-direta', 16, 'proporcoes'],
+    ['proporcionalidade-inversa', 16, 'proporcoes'], ['principios-de-contagem', 2],
+  ]
+  for (const [id, h, requisito] of originais) {
+    const topico = catalogo.topicos.find(t => t.id === id)!
+    const c = catalogo.cobertura.find(c => c.id === edicao + '-' + id)!
+    assert.ok(c.origem === 'programa')
+    const objeto = catalogo.objetos.find(o => o.id === c.objeto)!
+    assert.equal(objeto.fonte.documento, matriz)
+    assert.equal(objeto.grupo, 'Conhecimentos numéricos')
+    assert.equal(c.topico, id)
+    assert.equal(c.edicao, edicao)
     assert.equal(topico.disciplina, 'matematica')
-    assert.equal(registro.origem, 'programa')
-    assert.match(registro.fonte!.localizador!, /p\. 16, Anexo, 2\./)
-    nomes.add(topico.nome.normalize('NFC').toLowerCase())
-    for (const id of registro.habilidades) {
-      const habilidade = habilidades.get(id)!
-      const competencia = catalogo.competencias.find(c => c.id === habilidade.competencia)!
-      assert.equal(habilidade.fonte.documento, registro.fonte!.documento)
-      assert.equal(competencia.fonte.documento, registro.fonte!.documento)
-      assert.match(habilidade.fonte.localizador!, /H\d+$/)
-      assert.ok(competencia.fonte.localizador)
+    assert.deepEqual(topico.requisitos.map(r => r.topico), requisito ? [requisito] : [])
+    if (h === 16) assert.equal(topico.pai, 'dependencia-entre-grandezas')
+    assert.deepEqual(c.habilidades.map(a => a.id), h ? [edicao + '-mat-h' + h] : [])
+  }
+})
+
+test('confere os códigos e a distribuição oficial das habilidades nas páginas 5 a 7', () => {
+  const competencias = catalogo.competencias.filter(c => c.id.startsWith('enem-2026-mat-'))
+  const habilidades = catalogo.habilidades.filter(h => h.id.startsWith('enem-2026-mat-'))
+  assert.equal(competencias.length, 7)
+  assert.equal(habilidades.length, 30)
+  let numero = 1
+  for (const [i, fim] of [5, 9, 14, 18, 23, 26, 30].entries()) {
+    const c = competencias.find(c => c.codigo === 'C' + (i + 1))!
+    const pagina = i < 3 ? 5 : i < 6 ? 6 : 7
+    assert.equal(c.id, 'enem-2026-mat-c' + (i + 1))
+    assert.equal(c.fonte.documento, matriz)
+    assert.equal(c.fonte.localizador, 'PDF p. ' + pagina + ', Matemática e suas Tecnologias, competência de área ' + (i + 1))
+    for (; numero <= fim; numero++) {
+      const h = habilidades.find(h => h.codigo === 'H' + numero)!
+      assert.equal(h.id, 'enem-2026-mat-h' + numero)
+      assert.equal(h.competencia, c.id)
+      assert.equal(h.fonte.documento, matriz)
+      assert.equal(h.fonte.localizador, c.fonte.localizador + ', ' + h.codigo)
     }
   }
-  assert.equal(nomes.size, registros.length)
+})
+
+test('a cobertura conta objetos distintos e preserva os cinco grupos da página 16', () => {
+  const objetos = catalogo.objetos.filter(o => o.fonte.documento === matriz)
+  const grupos = new Map<string, number>()
+  for (const o of objetos) {
+    assert.match(o.fonte.localizador, /p\. 16, Anexo, 2\./)
+    grupos.set(o.grupo, (grupos.get(o.grupo) ?? 0) + 1)
+  }
+  assert.deepEqual(Object.fromEntries(grupos), {
+    'Conhecimentos numéricos': 9, 'Conhecimentos geométricos': 11,
+    'Conhecimentos de estatística e probabilidade': 4, 'Conhecimentos algébricos': 4,
+    'Conhecimentos algébricos/geométricos': 5,
+  })
+  assert.deepEqual(coberturaDocumental(catalogo, matriz), { total: 33, mapeados: 33, percentual: 100 })
+  const nomes = catalogo.topicos.map(t => t.disciplina + '/' + t.nome.normalize('NFC').toLowerCase())
+  assert.equal(new Set(nomes).size, nomes.length)
+})
+
+test('pendência justificada reduz a cobertura mesmo com recomendação complementar', () => {
+  const parcial = alterar(base => {
+    const o = base.objetos[0]
+    base.cobertura = base.cobertura.filter(c => c.origem !== 'programa' || c.objeto !== o.id)
+    o.revisao = 'pendente'
+    o.justificativa = 'Revisão necessária'
+    base.cobertura.push({
+      id: 'teste', edicao, topico: base.topicos[0].id, origem: 'complementar',
+      justificativa: 'Sugestão editorial', habilidades: [],
+    })
+    outraEdicao(base)
+  })
+  assert.deepEqual(coberturaDocumental(parcial, matriz), { total: 33, mapeados: 32, percentual: 3200 / 33 })
+  assert.equal(coberturaDocumental(parcial, 'outra-matriz').percentual, null)
+})
+
+test('recusa objetos sem vínculo ou justificativa e pendências já mapeadas', () => {
+  assert.throws(() => alterar(b => { b.cobertura = [] }), /Mapeamento incoerente/)
+  assert.throws(() => alterar(b => {
+    b.objetos[0].revisao = 'pendente'
+  }), /Pendência sem justificativa/)
+  assert.throws(() => alterar(b => {
+    b.objetos[0].revisao = 'pendente'
+    b.objetos[0].justificativa = 'Teste'
+  }), /Mapeamento incoerente/)
+})
+
+test('recusa referências inexistentes, IDs e vínculos duplicados', () => {
+  assert.throws(() => alterar(b => { b.vestibulares.push(b.vestibulares[0]) }), /ID duplicado/)
+  assert.throws(() => alterar(b => { b.objetos.push(b.objetos[0]) }), /ID duplicado/)
+  assert.throws(() => alterar(b => { b.objetos[0].fonte.documento = 'ausente' }), /documentos: ID inexistente/)
+  assert.throws(() => alterar(b => { b.edicoes[0].vestibular = 'ausente' }), /vestibulares: ID inexistente/)
+  assert.throws(() => alterar(b => { b.objetos.shift() }), /objetos: ID inexistente/)
+  assert.throws(() => alterar(b => { b.cobertura.push({ ...b.cobertura[0], id: 'copia' }) }), /Vínculo duplicado/)
+})
+
+test('recusa mistura de edições entre objeto, cobertura, habilidade e competência', () => {
+  assert.throws(() => alterar(b => {
+    outraEdicao(b)
+    b.objetos[0].fonte.documento = 'outra-matriz'
+  }), /Objeto de outra edição/)
+  assert.throws(() => alterar(b => {
+    outraEdicao(b)
+    b.habilidades[0].fonte.documento = 'outra-matriz'
+  }), /Competência de outra edição/)
+  assert.throws(() => alterar(b => {
+    outraEdicao(b)
+    b.cobertura.find(c => c.habilidades.length)!.edicao = 'outra'
+  }), /Habilidade de outra edição/)
+})
+
+test('distingue programa, ocorrência e complemento e exige justificativa dos recortes', () => {
+  const base = { id: 'teste', topico: 'razoes', edicao, habilidades: [] }
+  for (const origem of ['programa', 'complementar', 'prova']) {
+    assert.throws(() => validar({ ...dados, cobertura: [...dados.cobertura, { ...base, origem }] }), /invalid_type|invalid_value/)
+  }
+  assert.throws(() => alterar(b => {
+    const c = b.cobertura.find(c => c.origem === 'programa' && c.tratamento === 'desdobramento')!
+    if (c.origem === 'programa') delete c.justificativa
+  }), /Desdobramento sem justificativa/)
+  assert.throws(() => alterar(b => { b.documentos[0].sha256 = 'inválido' }), /sha256/)
+})
+
+test('verifica ciclos indiretos de hierarquia e de pré-requisitos separadamente', () => {
+  for (const relacao of ['pai', 'requisitos']) {
+    assert.throws(() => alterar(b => {
+      const ciclo = b.topicos.slice(0, 3)
+      ciclo.forEach((t, i) => {
+        const proximo = ciclo[(i + 1) % ciclo.length].id
+        if (relacao === 'pai') t.pai = proximo
+        else t.requisitos = [{ topico: proximo, motivo: 'Teste' }]
+      })
+    }), new RegExp('Ciclo em ' + relacao))
+  }
 })

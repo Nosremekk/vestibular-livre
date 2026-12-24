@@ -8,21 +8,48 @@ const arquivo = z.string().regex(/^[a-zA-Z0-9_-]+(\/[a-zA-Z0-9_-]+)*\.pdf$/)
 const fonte = z.strictObject({ documento: id, localizador: texto.optional() })
 const tabela = <T extends z.ZodRawShape>(campos: T) => z.array(z.strictObject(campos))
 
+const referencia = z.strictObject({ documento: id, localizador: texto })
+const descritor = { ...nomeado, codigo: texto, fonte: referencia }
+const ato = z.strictObject({
+  ato: texto, item: texto, publicacao: z.iso.date().optional(), url,
+  retificacoes: tabela({ publicacao: z.iso.date(), itens: texto, url }),
+})
+
+const vinculo = {
+  id, topico: id, edicao: id,
+  habilidades: tabela({ id, natureza: z.literal('interpretativa'), motivo: texto }),
+}
+const cobertura = z.discriminatedUnion('origem', [
+  z.strictObject({
+    ...vinculo, origem: z.literal('programa'), objeto: id,
+    tratamento: z.enum(['explicito', 'desdobramento']), justificativa: texto.optional(),
+  }),
+  z.strictObject({ ...vinculo, origem: z.literal('prova'), fonte: referencia }),
+  z.strictObject({
+    ...vinculo, origem: z.literal('complementar'), justificativa: texto, fonte: fonte.optional(),
+  }),
+])
+
 const esquema = z.strictObject({
   vestibulares: tabela(nomeado),
   edicoes: tabela({ ...nomeado, vestibular: id }),
   disciplinas: tabela(nomeado),
   topicos: tabela({
-    ...nomeado, disciplina: id, pai: id.optional(), requisitos: id.array(),
+    ...nomeado, disciplina: id, eixo: texto, pai: id.optional(),
+    requisitos: tabela({ topico: id, motivo: texto }),
   }),
-  competencias: tabela({ ...nomeado, fonte }),
-  habilidades: tabela({ ...nomeado, competencia: id, fonte }),
-  documentos: tabela({ ...nomeado, orgao: texto, edicao: id, url }),
-  cobertura: tabela({
-    id, topico: id, edicao: id, habilidades: id.array(),
-    origem: z.enum(['programa', 'prova', 'complementar']),
-    fonte: fonte.optional(), justificativa: texto.optional(),
+  competencias: tabela(descritor),
+  habilidades: tabela({ ...descritor, competencia: id }),
+  documentos: tabela({
+    ...nomeado, orgao: texto, edicao: id, url, consulta: z.iso.date(),
+    publicacao: z.iso.date().optional(), versao: texto.optional(),
+    sha256: z.string().regex(/^[a-f0-9]{64}$/).optional(), aplicabilidade: ato.optional(),
   }),
+  objetos: tabela({
+    ...nomeado, grupo: texto, fonte: referencia,
+    revisao: z.enum(['mapeado', 'pendente']), justificativa: texto.optional(),
+  }),
+  cobertura: cobertura.array(),
   materiais: tabela({
     ...nomeado, topicos: id.array().min(1),
     tipo: z.enum(['videoaula', 'playlist', 'artigo', 'livro', 'apostila',
@@ -49,13 +76,17 @@ function verificarCiclos(topicos: Catalogo['topicos'], relacao: 'pai' | 'requisi
     if (relacao === 'pai') {
       if (topico.pai) visitar(topico.pai)
     } else {
-      for (const requisito of topico.requisitos) visitar(requisito)
+      for (const requisito of topico.requisitos) visitar(requisito.topico)
     }
     caminho.delete(id)
     visitados.add(id)
   }
 
   for (const topico of topicos) visitar(topico.id)
+}
+
+function exigirUnicos(valores: string[], contexto: string) {
+  if (new Set(valores).size !== valores.length) throw Error('Vínculo duplicado em ' + contexto)
 }
 
 export function validar(entrada: unknown): Catalogo {
@@ -83,9 +114,11 @@ export function validar(entrada: unknown): Catalogo {
   for (const d of dados.documentos) conferir('edicoes', d.edicao)
   for (const t of dados.topicos) {
     conferir('disciplinas', t.disciplina)
-    conferir('topicos', ...t.requisitos)
+    const requisitos = t.requisitos.map(r => r.topico)
+    exigirUnicos(requisitos, t.id)
+    conferir('topicos', ...requisitos)
     if (t.pai) conferir('topicos', t.pai)
-    if (t.pai === t.id || t.requisitos.includes(t.id)) throw Error('Autorreferência em ' + t.id)
+    if (t.pai === t.id || requisitos.includes(t.id)) throw Error('Autorreferência em ' + t.id)
   }
   verificarCiclos(dados.topicos, 'pai')
   verificarCiclos(dados.topicos, 'requisitos')
@@ -98,17 +131,35 @@ export function validar(entrada: unknown): Catalogo {
     if (competencias.get(h.competencia) !== edicao) throw Error('Competência de outra edição em ' + h.id)
     habilidades.set(h.id, edicao)
   }
+  const objetos = new Map(dados.objetos.map(o => [o.id, edicaoDa(o.fonte)]))
+  const mapeados = new Set<string>()
+  const pares = new Set<string>()
   for (const c of dados.cobertura) {
     conferir('topicos', c.topico)
     conferir('edicoes', c.edicao)
-    conferir('habilidades', ...c.habilidades)
-    if (c.habilidades.some(id => habilidades.get(id) !== c.edicao)) {
+    const ids = c.habilidades.map(h => h.id)
+    exigirUnicos(ids, c.id)
+    conferir('habilidades', ...ids)
+    if (ids.some(id => habilidades.get(id) !== c.edicao)) {
       throw Error('Habilidade de outra edição em ' + c.id)
     }
-    if (c.fonte && edicaoDa(c.fonte) !== c.edicao) throw Error('Edição divergente em ' + c.id)
-    if (c.origem === 'complementar') {
-      if (!c.justificativa) throw Error('Recomendação sem justificativa')
-    } else if (!c.fonte) throw Error('Cobertura oficial sem fonte')
+    if (c.origem === 'programa') {
+      conferir('objetos', c.objeto)
+      if (objetos.get(c.objeto) !== c.edicao) throw Error('Objeto de outra edição em ' + c.id)
+      if (c.tratamento === 'desdobramento' && !c.justificativa) {
+        throw Error('Desdobramento sem justificativa em ' + c.id)
+      }
+      const par = c.objeto + '/' + c.topico
+      if (pares.has(par)) throw Error('Vínculo duplicado em ' + c.id)
+      pares.add(par)
+      mapeados.add(c.objeto)
+    } else if (c.fonte && edicaoDa(c.fonte) !== c.edicao) {
+      throw Error('Edição divergente em ' + c.id)
+    }
+  }
+  for (const o of dados.objetos) {
+    if (o.revisao === 'pendente' && !o.justificativa) throw Error('Pendência sem justificativa em ' + o.id)
+    if (mapeados.has(o.id) !== (o.revisao === 'mapeado')) throw Error('Mapeamento incoerente em ' + o.id)
   }
   for (const m of dados.materiais) {
     conferir('topicos', ...m.topicos)
@@ -127,4 +178,12 @@ export function validar(entrada: unknown): Catalogo {
   }
   for (const l of dados.listas) conferir('questoes', ...l.questoes)
   return dados
+}
+
+// Recebe um catálogo validado. Apenas objetos do documento selecionado entram na base.
+export function coberturaDocumental(dados: Catalogo, documento: string) {
+  const objetos = dados.objetos.filter(o => o.fonte.documento === documento)
+  const total = objetos.length
+  const mapeados = objetos.filter(o => o.revisao === 'mapeado').length
+  return { total, mapeados, percentual: total ? 100 * mapeados / total : null }
 }
