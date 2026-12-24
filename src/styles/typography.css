@@ -1,6 +1,9 @@
 body {
-  font: var(--texto)/1.6 system-ui, sans-serif;
+  font: var(--texto)/1.55 system-ui, sans-serif;
   overflow-wrap: anywhere;
 }
-
-h1 { font: bold var(--titulo)/1.15 Georgia, serif; }
+h1, h2 { font-family: var(--serifa); line-height: 1.12; text-wrap: pretty; }
+h1 { font-size: var(--titulo); letter-spacing: -.035em; }
+h2 { font-size: var(--subtitulo); }
+a { color: var(--destaque); text-underline-offset: var(--xs); }
+a:hover { text-decoration-thickness: 2px; }

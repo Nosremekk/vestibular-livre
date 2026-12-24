@@ -1,0 +1,40 @@
+---
+import Pagina from '../../../layouts/Pagina.astro'
+import Topicos from '../../../components/Topicos.astro'
+import Progresso from '../../../components/Progresso.astro'
+import Seta from '../../../components/Seta.astro'
+import { exames, type Disciplina, type Exame } from '../../../lib/navegacao'
+
+export function getStaticPaths() {
+  return exames.flatMap(exame => exame.disciplinas.map(disciplina => ({
+    params: { vestibular: exame.id, disciplina: disciplina.id }, props: { exame, disciplina },
+  })))
+}
+interface Props { exame: Exame, disciplina: Disciplina }
+const { exame, disciplina } = Astro.props
+const caminho = [{ nome: 'Vestibulares', url: '/' }, { nome: exame.edicao!.nome, url: exame.url }]
+---
+<Pagina titulo={disciplina.nome} caminho={caminho}>
+  <h1>{disciplina.nome}</h1>
+  <Progresso itens={disciplina.itens} nome={disciplina.nome} />
+  <noscript>Ative o JavaScript para marcar seu progresso.</noscript>
+  <div class="lista">
+    {disciplina.grupos.map((g, i) => (
+      <details open={i === 0} id={'eixo-' + g.raizes[0].id}>
+        <summary>
+          <span class="nome">{g.nome}</span>
+          <Progresso itens={g.itens} nome={g.nome} compacto />
+          <Seta direcao="baixo"/>
+        </summary>
+        <Topicos exame={exame} itens={g.raizes} membros={g.itens} />
+      </details>
+    ))}
+  </div>
+</Pagina>
+<style>
+  h1 { margin-bottom: var(--lg); }
+  details { border-bottom: var(--borda); }
+  details[open] { padding-bottom: var(--intervalo); }
+  summary { display: flex; align-items: center; gap: var(--intervalo); padding-block: var(--lg); color: var(--destaque); }
+  summary .nome { flex: 1; font: bold var(--subtitulo)/1.2 var(--serifa); }
+</style>

@@ -1,0 +1,19 @@
+---
+import type { Topico } from '../lib/navegacao'
+interface Props { topico: Topico, completo?: boolean }
+const { topico, completo } = Astro.props
+---
+<label class:list={['linha', { completo }]}>
+  <input type="checkbox" data-topico value={topico.id} disabled aria-label={'Marcar como concluído — ' + topico.nome} />
+  {completo && <><span>Marcar como concluído</span><span>Concluído</span></>}
+</label>
+<script>
+  import '../scripts/progresso'
+</script>
+<style>
+  label { min-height: var(--alvo); min-width: var(--alvo); justify-content: center; }
+  input { flex: none; width: 1.2rem; height: 1.2rem; accent-color: var(--destaque); }
+  .completo { width: fit-content; margin-top: var(--lg); padding: var(--sm) var(--intervalo); border: 1px solid var(--destaque); border-radius: var(--raio); color: var(--destaque); font-weight: 600; }
+  .completo:hover, .completo:has(:checked) { background: var(--suave); }
+  :checked + span, :not(:checked) + span + span { display: none; }
+</style>

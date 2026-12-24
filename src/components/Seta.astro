@@ -1,0 +1,12 @@
+---
+interface Props { direcao?: 'esquerda' | 'direita' | 'baixo' | 'externa' }
+const { direcao = 'direita' } = Astro.props
+---
+<svg class:list={['seta', direcao]} aria-hidden="true" width="1.25em" height="1.25em" viewBox="0 0 24 24"
+  stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d={direcao === 'baixo' ? 'm6 9 6 6 6-6' : 'M3 12h17m-7-7 7 7-7 7'} />
+</svg>
+<style>
+  .esquerda { transform: rotate(180deg); }
+  .externa { transform: rotate(-45deg); width: 1em; }
+</style>

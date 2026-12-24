@@ -1,0 +1,35 @@
+---
+import Pagina from '../../layouts/Pagina.astro'
+import Seta from '../../components/Seta.astro'
+import Progresso from '../../components/Progresso.astro'
+import { exames, type Exame } from '../../lib/navegacao'
+
+export function getStaticPaths() {
+  return exames.map(exame => ({ params: { vestibular: exame.id }, props: { exame } }))
+}
+interface Props { exame: Exame }
+const { exame } = Astro.props
+const titulo = exame.edicao?.nome ?? exame.nome
+---
+<Pagina titulo={titulo} caminho={[{ nome: 'Vestibulares', url: '/' }]}>
+  <h1>{titulo}</h1>
+  {exame.edicao ? (
+    <ul class="lista">
+      {exame.disciplinas.map(d => (
+        <li>
+          <a class="item" href={d.url}>
+            <div>
+              <strong>{d.nome}</strong>
+              <Progresso itens={d.itens} nome={d.nome} />
+            </div>
+            <Seta />
+          </a>
+        </li>
+      ))}
+    </ul>
+  ) : <p class="secundario">Currículo em preparação.</p>}
+</Pagina>
+<style>
+  p, strong { display: block; margin-block: var(--intervalo); }
+  .item div { flex: 1; }
+</style>

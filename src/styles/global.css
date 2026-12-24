@@ -5,4 +5,30 @@
 body {
   background: var(--papel);
   color: var(--tinta);
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
 }
+:focus-visible { outline: var(--foco); outline-offset: var(--xs); }
+[hidden] { display: none !important; }
+.linha {
+  display: flex;
+  align-items: center;
+  gap: var(--sm);
+}
+.lista { margin-top: var(--xl); border-top: var(--regua); }
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--intervalo);
+  padding-block: var(--lg);
+  border-bottom: var(--borda);
+  color: var(--destaque);
+  text-decoration: none;
+}
+.item:hover, .linha:hover a, summary:hover, button:hover { text-decoration: underline; text-underline-offset: var(--xs); }
+.item strong { font: bold var(--nome)/1.2 var(--serifa); }
+.secundario { color: var(--secundaria); }
+details[open] > summary .seta { transform: rotate(180deg); }
