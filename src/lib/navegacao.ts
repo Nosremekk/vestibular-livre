@@ -43,3 +43,11 @@ export type Disciplina = Exame['disciplinas'][number]
 export function rota(exame: Exame, topico: Topico) {
   return exame.url + topico.disciplina + '/' + topico.id + '/'
 }
+
+export function materiaisDoTopico(base: Catalogo, topico: string) {
+  const ordem = { principal: 0, alternativa: 1, complementar: 2 }
+  return base.materiais.flatMap(material => {
+    const vinculo = material.associacoes.find(a => a.topico === topico)
+    return vinculo ? [{ material, ordem: ordem[vinculo.prioridade] }] : []
+  }).sort((a, b) => a.ordem - b.ordem).map(item => item.material)
+}

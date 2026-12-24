@@ -3,7 +3,7 @@ import Pagina from '../../../layouts/Pagina.astro'
 import Conclusao from '../../../components/Conclusao.astro'
 import Fontes from '../../../components/Fontes.astro'
 import Seta from '../../../components/Seta.astro'
-import { catalogo, exames, rota, type Exame, type Disciplina, type Topico } from '../../../lib/navegacao'
+import { catalogo, exames, materiaisDoTopico, rota, type Exame, type Disciplina, type Topico } from '../../../lib/navegacao'
 
 export function getStaticPaths() {
   return exames.flatMap(exame => exame.disciplinas.flatMap(disciplina =>
@@ -17,7 +17,7 @@ interface Props { exame: Exame, disciplina: Disciplina, topico: Topico }
 const { exame, disciplina, topico } = Astro.props
 const caminho = [{ nome: 'Vestibulares', url: '/' }, { nome: exame.edicao!.nome, url: exame.url },
   { nome: disciplina.nome, url: disciplina.url + '#topico-' + topico.id }]
-const materiais = catalogo.materiais.filter(m => m.topicos.includes(topico.id))
+const materiais = materiaisDoTopico(catalogo, topico.id)
 const indice = disciplina.itens.findIndex(t => t.id === topico.id)
 const anterior = disciplina.itens[indice - 1]
 const proximo = disciplina.itens[indice + 1]
@@ -48,9 +48,19 @@ const pai = exame.topicos.find(t => t.id === topico.pai)
   {materiais.length ? (
     <section>
       <h2>Materiais</h2>
-      <ul>{materiais.map(m => (
-        <li><a href={/^https?:/i.test(m.endereco) ? m.endereco : '/acervo/' + m.endereco}>{m.nome}</a></li>
-      ))}</ul>
+      <ul class="materiais">{materiais.map(m => {
+        const externo = /^https?:/i.test(m.endereco)
+        return (
+          <li>
+            <a href={externo ? m.endereco : '/acervo/' + m.endereco}
+              aria-label={externo ? m.nome + ' (link externo)' : undefined}
+              rel={externo ? 'external noreferrer' : undefined}>
+              {m.nome}{externo && <Seta direcao="externa" />}
+            </a>
+            <span class="secundario">{m.autor}</span>
+          </li>
+        )
+      })}</ul>
     </section>
   ) : <p class="vazio secundario">Materiais ainda não cadastrados.</p>}
   <Fontes exame={exame} topico={topico} />
@@ -69,6 +79,10 @@ const pai = exame.topicos.find(t => t.id === topico.pai)
   section { padding-top: var(--lg); border-top: var(--borda); }
   h2 { margin-bottom: var(--sm); }
   li a { display: inline-block; padding-block: var(--sm); }
+  .materiais li + li { margin-top: var(--intervalo); }
+  .materiais span { display: block; font-size: var(--pequeno); }
+  .materiais a { display: inline-flex; align-items: baseline; gap: var(--xs); padding-bottom: var(--xs); }
+  .materiais :global(.seta) { flex: none; align-self: center; }
   .vizinhos { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--lg); border-top: var(--regua); padding-top: var(--lg); margin-top: var(--xl); }
   .vizinhos a { text-decoration: none; font-weight: 600; }
   .vizinhos a:hover { text-decoration: underline; }

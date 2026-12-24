@@ -15,12 +15,18 @@ O [catálogo](../data/catalogo.json) reúne entidades globais. O [esquema execut
 | disciplinas | Áreas de estudo reutilizáveis |
 | topicos | Disciplina, eixo editorial, nome, pai opcional e requisitos pedagógicos |
 | cobertura | Evidência para um tópico de uma edição e possíveis associações a habilidades |
-| materiais | Nome, tipo, endereço, direitos, tópicos e fonte quando oficial |
+| materiais | Publicação, autoria, verificação, direitos e associações aos tópicos |
 | questoes | Número no caderno, tópicos e fonte da prova |
 | gabaritos | Questão, resposta publicada e fonte do gabarito da mesma edição |
 | listas | Nome e sequência ordenada de IDs de questões |
 
-Uma videoaula é um material de tipo `videoaula`. Associe um único registro a vários tópicos. O endereço aceita URL HTTP(S) ou caminho relativo de PDF sob o acervo. Registre direitos e a fonte de materiais oficiais.
+## Materiais
+
+Cada registro tem `id`, `nome` da publicação, `tipo`, `autor` (pessoa, canal ou instituição), `endereco`, `direitos`, data de `verificacao` em AAAA-MM-DD e `associacoes`. Informe `fonte` quando houver documento oficial. O endereço admite HTTP(S) ou caminho relativo de PDF sob o acervo. Para `videoaula` e `playlist`, exija `plataforma` e link HTTPS para a publicação. Endereços são únicos, sem credenciais. Fragmentos que identificam aulas diferentes no mesmo módulo são significativos.
+
+A coleção estava vazia antes da Etapa 04A. A antiga lista de IDs `materiais[].topicos` deu lugar a uma ou mais associações com `topico`, `prioridade` e `justificativa` pedagógica. Cada par material e tópico é único. Cada tópico admite no máximo um material `principal`, seguido de `alternativa` e `complementar`. Um mesmo material pode ter prioridades distintas por tópico. Os vínculos são independentes de `cobertura`.
+
+Somente publicações selecionadas entram no catálogo. A data registra a consulta à publicação. A profundidade da revisão e as pendências ficam no [relatório de pesquisa](../research/enem/videoaulas-04a.md). Nenhuma duração pôde ser confirmada nesta rodada, por isso não há campo de duração.
 
 ## Procedência
 

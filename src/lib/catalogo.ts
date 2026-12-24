@@ -51,7 +51,10 @@ const esquema = z.strictObject({
   }),
   cobertura: cobertura.array(),
   materiais: tabela({
-    ...nomeado, topicos: id.array().min(1),
+    ...nomeado, autor: texto, plataforma: texto.optional(), verificacao: z.iso.date(),
+    associacoes: tabela({
+      topico: id, prioridade: z.enum(['principal', 'alternativa', 'complementar']), justificativa: texto,
+    }).min(1),
     tipo: z.enum(['videoaula', 'playlist', 'artigo', 'livro', 'apostila',
       'pdf', 'exercicio', 'prova', 'gabarito']),
     endereco: z.union([url, arquivo]), direitos: texto, fonte: fonte.optional(),
@@ -161,8 +164,28 @@ export function validar(entrada: unknown): Catalogo {
     if (o.revisao === 'pendente' && !o.justificativa) throw Error('Pendência sem justificativa em ' + o.id)
     if (mapeados.has(o.id) !== (o.revisao === 'mapeado')) throw Error('Mapeamento incoerente em ' + o.id)
   }
+  const enderecos = new Set<string>()
+  const principais = new Set<string>()
   for (const m of dados.materiais) {
-    conferir('topicos', ...m.topicos)
+    const link = /^https?:/i.test(m.endereco) ? new URL(m.endereco) : undefined
+    if (link?.username || link?.password) throw Error('Credenciais no endereço de ' + m.id)
+    if (m.tipo === 'videoaula' || m.tipo === 'playlist') {
+      if (!m.plataforma || link?.protocol !== 'https:' || /\.pdf$/i.test(link.pathname)) {
+        throw Error('Vídeo sem plataforma ou publicação HTTPS em ' + m.id)
+      }
+    }
+    // O fragmento pode identificar uma aula específica dentro de um módulo.
+    const endereco = link?.href ?? m.endereco
+    if (enderecos.has(endereco)) throw Error('Endereço duplicado em ' + m.id)
+    enderecos.add(endereco)
+    const topicos = m.associacoes.map(a => a.topico)
+    conferir('topicos', ...topicos)
+    exigirUnicos(topicos, m.id)
+    for (const a of m.associacoes) {
+      if (a.prioridade !== 'principal') continue
+      if (principais.has(a.topico)) throw Error('Mais de um material principal em ' + a.topico)
+      principais.add(a.topico)
+    }
     if (m.fonte) edicaoDa(m.fonte)
   }
   const questoes = new Map(dados.questoes.map(q => [q.id, q]))

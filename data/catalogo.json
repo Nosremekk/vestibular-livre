@@ -2014,7 +2014,302 @@
       "habilidades": []
     }
   ],
-  "materiais": [],
+  "materiais": [
+    {
+      "id": "obmep-v1654",
+      "nome": "Algoritmo da Adição",
+      "tipo": "videoaula",
+      "autor": "Fabio Henrique",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=196#v1654",
+      "verificacao": "2026-12-24",
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "operacoes-com-naturais",
+          "prioridade": "principal",
+          "justificativa": "Explica o algoritmo da adição pelo valor posicional dos algarismos."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1659",
+      "nome": "A subtração",
+      "tipo": "videoaula",
+      "autor": "Fabio Henrique",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=196#v1659",
+      "verificacao": "2026-12-24",
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "operacoes-com-naturais",
+          "prioridade": "complementar",
+          "justificativa": "Mostra como reagrupar dezenas e centenas quando a subtração exige trocas."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v191",
+      "nome": "Adição de Números Inteiros",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinicius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=22#v191",
+      "verificacao": "2026-12-24",
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "operacoes-com-inteiros",
+          "prioridade": "principal",
+          "justificativa": "Usa uma representação geométrica para explicar a soma de inteiros."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v192",
+      "nome": "Multiplicação de Números Inteiros",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinicius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=22#v192",
+      "verificacao": "2026-12-24",
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "operacoes-com-inteiros",
+          "prioridade": "complementar",
+          "justificativa": "Apresenta a regra de sinais na multiplicação e estende seu uso à divisão de inteiros."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2703",
+      "nome": "Operações com Frações – Soma",
+      "tipo": "videoaula",
+      "autor": "Bruno Vianna",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=28#v2703",
+      "verificacao": "2026-12-24",
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "operacoes-com-racionais",
+          "prioridade": "principal",
+          "justificativa": "Relaciona frações equivalentes a uma representação geométrica antes de somar com denominadores diferentes."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2711",
+      "nome": "Dividindo Frações",
+      "tipo": "videoaula",
+      "autor": "Bruno Vianna",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=28#v2711",
+      "verificacao": "2026-12-24",
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "operacoes-com-racionais",
+          "prioridade": "complementar",
+          "justificativa": "Introduz a divisão de frações por uma sequência de problemas."
+        }
+      ]
+    },
+    {
+      "id": "dge-valores-exatos",
+      "nome": "Valores exatos",
+      "tipo": "videoaula",
+      "autor": "#EstudoEmCasa e RTP",
+      "plataforma": "#EstudoEmCasa@",
+      "endereco": "https://estudoemcasaapoia.dge.mec.pt/recurso/valores-exatos",
+      "verificacao": "2026-12-24",
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "operacoes-com-reais",
+          "prioridade": "principal",
+          "justificativa": "Trabalha cálculos com diferentes representações de valores exatos e estimativas."
+        },
+        {
+          "topico": "operacoes-em-conjuntos-numericos",
+          "prioridade": "complementar",
+          "justificativa": "Compara propriedades operatórias nos racionais e nos reais. O recorte não inclui todos os conjuntos."
+        }
+      ]
+    },
+    {
+      "id": "dge-uma-questao-de-ordem",
+      "nome": "Uma questão de ordem",
+      "tipo": "videoaula",
+      "autor": "#EstudoEmCasa e RTP",
+      "plataforma": "#EstudoEmCasa@",
+      "endereco": "https://estudoemcasaapoia.dge.mec.pt/recurso/uma-questao-de-ordem",
+      "verificacao": "2026-12-24",
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "desigualdades",
+          "prioridade": "principal",
+          "justificativa": "Aborda a relação de ordem nos reais e suas propriedades, base para comparar números."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2541",
+      "nome": "Divisores",
+      "tipo": "videoaula",
+      "autor": "Fabio Henrique",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=23#v2541",
+      "verificacao": "2026-12-24",
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "divisibilidade",
+          "prioridade": "principal",
+          "justificativa": "Parte da definição de divisor e mostra como listar os divisores de um número."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2546",
+      "nome": "Quantos são os divisores…?",
+      "tipo": "videoaula",
+      "autor": "Fabio Henrique",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=23#v2546",
+      "verificacao": "2026-12-24",
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fatoracao-numerica",
+          "prioridade": "principal",
+          "justificativa": "Aplica a decomposição em fatores primos à contagem dos divisores de um número."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v630",
+      "nome": "Razões",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinicius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=57#v630",
+      "verificacao": "2026-12-24",
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "razoes",
+          "prioridade": "principal",
+          "justificativa": "Compara grandezas em exemplos de escala, velocidade média e densidade."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v634",
+      "nome": "Proporções",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinicius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=57#v634",
+      "verificacao": "2026-12-24",
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "proporcoes",
+          "prioridade": "principal",
+          "justificativa": "Mostra formas equivalentes de escrever uma proporção e identifica meios e extremos."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v335",
+      "nome": "Funções: Conceitos Básicos",
+      "tipo": "videoaula",
+      "autor": "Gustavo Adolfo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=34#v335",
+      "verificacao": "2026-12-24",
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "dependencia-entre-grandezas",
+          "prioridade": "principal",
+          "justificativa": "Parte de grandezas e exemplos de dependência para introduzir a ideia de função. A formalização de domínio e imagem aprofunda o recorte."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v639",
+      "nome": "Números Diretamente Proporcionais",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinicius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=57#v639",
+      "verificacao": "2026-12-24",
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "proporcionalidade-direta",
+          "prioridade": "principal",
+          "justificativa": "Usa propriedades das proporções em um sistema de equações para introduzir números diretamente proporcionais."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v640",
+      "nome": "Números Inversamente Proporcionais",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinicius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=57#v640",
+      "verificacao": "2026-12-24",
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "proporcionalidade-inversa",
+          "prioridade": "principal",
+          "justificativa": "Contrasta números inversamente proporcionais com os diretamente proporcionais e aplica a distinção em um exemplo."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v239",
+      "nome": "Porcentagem",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinicius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=26#v239",
+      "verificacao": "2026-12-24",
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "porcentagem",
+          "prioridade": "principal",
+          "justificativa": "Introduz o conceito e aplica a representação percentual em um problema contextualizado."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v243",
+      "nome": "Juros Simples e Juros Compostos",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinicius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=26#v243",
+      "verificacao": "2026-12-24",
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "juros",
+          "prioridade": "principal",
+          "justificativa": "Compara o crescimento de um mesmo capital à mesma taxa nos regimes simples e composto."
+        }
+      ]
+    }
+  ],
   "questoes": [],
   "gabaritos": [],
   "listas": []

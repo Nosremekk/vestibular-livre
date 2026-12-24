@@ -155,3 +155,43 @@ test('verifica ciclos indiretos de hierarquia e de pré-requisitos separadamente
     }), new RegExp('Ciclo em ' + relacao))
   }
 })
+
+test('aceita catálogo sem materiais e permite reutilização entre tópicos', () => {
+  const vazio = alterar(b => { b.materiais = [] })
+  const compartilhado = alterar(b => {
+    const [aula] = b.materiais
+    b.materiais = [aula]
+    aula.associacoes = b.topicos.slice(0, 2).map(t => ({
+      topico: t.id, prioridade: 'principal', justificativa: 'Teste de reutilização',
+    }))
+  })
+  assert.equal(compartilhado.materiais[0].associacoes.length, 2)
+  assert.deepEqual(coberturaDocumental(vazio, matriz), coberturaDocumental(catalogo, matriz))
+})
+
+test('recusa endereços, associações e destaques duplicados', () => {
+  assert.throws(() => alterar(b => {
+    b.materiais.push({ ...b.materiais[0], id: 'copia' })
+  }), /Endereço duplicado/)
+  assert.throws(() => alterar(b => {
+    const a = b.materiais[0].associacoes
+    a.push({ ...a[0], prioridade: 'alternativa' })
+  }), /Vínculo duplicado/)
+  assert.throws(() => alterar(b => {
+    b.materiais[1].associacoes = b.materiais[0].associacoes = [{
+      topico: b.topicos[0].id, prioridade: 'principal', justificativa: 'Teste de prioridade',
+    }]
+  }), /Mais de um material principal/)
+})
+
+test('exige referência válida, justificativa e dados da verificação', () => {
+  assert.throws(() => alterar(b => { b.materiais[0].associacoes = [] }))
+  assert.throws(() => alterar(b => { b.materiais[0].associacoes[0].topico = 'ausente' }), /ID inexistente/)
+  assert.throws(() => alterar(b => { b.materiais[0].associacoes[0].justificativa = ' ' }))
+  assert.throws(() => alterar(b => { b.materiais[0].verificacao = '2026-02-30' }))
+  assert.throws(() => alterar(b => { b.materiais[0].autor = '' }))
+  assert.throws(() => alterar(b => { delete b.materiais[0].plataforma }), /plataforma/)
+  for (const endereco of ['aula.pdf', 'https://example.org/aula.pdf', 'http://example.org/']) {
+    assert.throws(() => alterar(b => { b.materiais[0].endereco = endereco }), /HTTPS/)
+  }
+})
