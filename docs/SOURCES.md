@@ -1,12 +1,16 @@
 # Registro de fontes oficiais
 
-Pontos de partida institucionais para localizar documentos por edição.
+## Inventário da Etapa 02A
 
-| Vestibular | Responsável e portal | Procurar |
+Consulta em 24/12/2026. Os inventários registram URLs diretas, instituições, datas identificáveis, alterações, passagens aplicáveis e lacunas. A verificação se limita aos trechos descritos.
+
+| Exame | Edição e fundamento | Inventário e pendências |
 | --- | --- | --- |
-| ENEM | [Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem) | Edital, matrizes, provas e gabaritos |
-| FUVEST | [Fuvest](https://www.fuvest.br/) | Programa, manual e acervo de provas |
-| UNESP | [Fundação Vunesp](https://www.vunesp.com.br/) | Seleção da Unesp, manual e provas |
-| UNICAMP | [Comvest](https://www.comvest.unicamp.br/) | Edital, programas e provas anteriores |
+| ENEM | 2026, edital regular nº 64, item 3.1 | [Inep e MEC](../research/enem/2026.md). Matriz, edital e três retificações conferidos. Amostra de Matemática vinculada ao PDF do edital. |
+| FUVEST | Ingresso em 2027 identificado pela PRG-USP | [USP e FUVEST](../research/fuvest/2027.md). Dois links oficiais localizados. Originais e programa ainda pendentes. |
+| UNESP | Ingresso em 2027, Resolução nº 26, art. 13 | [Unesp e Vunesp](../research/unesp/2027.md). Programa por remissão a três bases, com verificação parcial dessas versões. |
+| UNICAMP | Ingresso em 2027, Resolução GR-022, art. 18 | [Unicamp e Comvest](../research/unicamp/2027.md). Programa, alteração, manual, leituras e redação conferidos nos trechos descritos. |
 
-Ainda não há documentos auditados por edição. Na pesquisa, anote data de consulta, versão e eventuais retificações. Cadastre o endereço direto do documento, órgão e edição antes de vincular evidências. Evite citar apenas a página inicial de um portal.
+As edições estaduais foram pesquisadas para o vestibular regular. Apenas os documentos que sustentam diretamente um vínculo curricular entram no [catálogo](../data/catalogo.json). As demais fontes ficam no inventário, inclusive os atos que demonstram vigência.
+
+Para atualizar o registro, siga a [metodologia](CURRICULUM_AUDIT.md). Registre as limitações de consulta separadamente da ausência confirmada de um documento. Preserve os originais nas instituições responsáveis.

@@ -25,4 +25,10 @@ Registre cada vínculo curricular em `cobertura`. Use `programa` para previsão 
 
 Uma videoaula é um material de tipo `videoaula`. Reutilize o mesmo registro em vários tópicos pelo vetor `topicos`. O endereço aceita URL HTTP(S) ou caminho relativo de PDF sob o acervo. Informe direitos e vincule a fonte ao cadastrar material oficial.
 
-`npm run validate` verifica formato, unicidade, referências e regras básicas de evidência. A revisão humana confere páginas, permissões, duplicidade semântica, coerência entre habilidades e edições e ciclos indiretos de pré-requisitos.
+## Limites e verificações da auditoria
+
+`npm run validate` verifica formato, IDs únicos, referências, evidência obrigatória e coerência de edição entre cobertura, habilidade e competência. A hierarquia e os pré-requisitos são verificados em separado para detectar ciclos indiretos. Uma relação de inclusão não determina a ordem de estudo.
+
+O esquema não possui uma coleção de objetos de conhecimento, uma cadeia de versões documentais ou um campo específico para a autoria de cada associação. Para a [auditoria experimental](CURRICULUM_AUDIT.md), guarde a expressão oficial em `fonte.localizador` e a análise de aplicabilidade, o desdobramento e a natureza editorial das relações no relatório por edição, indexado pelos IDs. Uma fonte de cobertura identifica a passagem que sustenta o tópico. O ato que torna essa passagem aplicável deve ser citado no relatório.
+
+A revisão humana continua responsável pela validade documental, pela correspondência semântica das habilidades e pela identificação de tópicos equivalentes com nomes distintos. Não crie um novo ID para representar um sinônimo.

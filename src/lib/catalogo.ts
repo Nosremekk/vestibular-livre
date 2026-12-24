@@ -36,6 +36,28 @@ const esquema = z.strictObject({
 
 export type Catalogo = z.infer<typeof esquema>
 
+function verificarCiclos(topicos: Catalogo['topicos'], relacao: 'pai' | 'requisitos') {
+  const indice = new Map(topicos.map(t => [t.id, t]))
+  const caminho = new Set<string>()
+  const visitados = new Set<string>()
+
+  function visitar(id: string) {
+    if (visitados.has(id)) return
+    if (caminho.has(id)) throw Error('Ciclo em ' + relacao + ': ' + id)
+    caminho.add(id)
+    const topico = indice.get(id)!
+    if (relacao === 'pai') {
+      if (topico.pai) visitar(topico.pai)
+    } else {
+      for (const requisito of topico.requisitos) visitar(requisito)
+    }
+    caminho.delete(id)
+    visitados.add(id)
+  }
+
+  for (const topico of topicos) visitar(topico.id)
+}
+
 export function validar(entrada: unknown): Catalogo {
   const dados = esquema.parse(entrada)
   const indices = new Map<string, Set<string>>()
@@ -65,15 +87,24 @@ export function validar(entrada: unknown): Catalogo {
     if (t.pai) conferir('topicos', t.pai)
     if (t.pai === t.id || t.requisitos.includes(t.id)) throw Error('Autorreferência em ' + t.id)
   }
-  for (const c of dados.competencias) edicaoDa(c.fonte)
+  verificarCiclos(dados.topicos, 'pai')
+  verificarCiclos(dados.topicos, 'requisitos')
+
+  const competencias = new Map(dados.competencias.map(c => [c.id, edicaoDa(c.fonte)]))
+  const habilidades = new Map<string, string>()
   for (const h of dados.habilidades) {
     conferir('competencias', h.competencia)
-    edicaoDa(h.fonte)
+    const edicao = edicaoDa(h.fonte)
+    if (competencias.get(h.competencia) !== edicao) throw Error('Competência de outra edição em ' + h.id)
+    habilidades.set(h.id, edicao)
   }
   for (const c of dados.cobertura) {
     conferir('topicos', c.topico)
     conferir('edicoes', c.edicao)
     conferir('habilidades', ...c.habilidades)
+    if (c.habilidades.some(id => habilidades.get(id) !== c.edicao)) {
+      throw Error('Habilidade de outra edição em ' + c.id)
+    }
     if (c.fonte && edicaoDa(c.fonte) !== c.edicao) throw Error('Edição divergente em ' + c.id)
     if (c.origem === 'complementar') {
       if (!c.justificativa) throw Error('Recomendação sem justificativa')
