@@ -1,13 +1,37 @@
 # Arquitetura
 
-O Astro compila `src/pages/` em HTML estático. O Nginx serve `dist/`. A página provisória não envia JavaScript de aplicação. A geração estática permite hospedar uma cópia sem banco, autenticação, API ou processo Node permanente.
+O Astro compila `src/pages/` em HTML estático. O Nginx serve `dist/`. A geração estática permite hospedar uma cópia sem banco, autenticação, API ou processo Node permanente.
 
 ## Fluxo de dados
 
 1. A curadoria atualiza `data/catalogo.json` seguindo o [contrato](DATA_SCHEMA.md).
 2. `src/lib/catalogo.ts` define o esquema Zod e infere o tipo TypeScript estrito. Assim, a mesma definição verifica entradas externas e orienta o código. `src/lib/validate.ts` interrompe o build se o catálogo for inválido.
-3. Quando houver conteúdo revisado, as páginas devem consumir registros validados durante a compilação. Componentes receberão dados por propriedades. A apresentação fica em Astro e CSS puro.
-4. Interações futuras usarão JavaScript nativo. Para progresso, guardar apenas IDs e estado em uma chave versionada de `localStorage`. Prever limpeza, armazenamento bloqueado e perda dos dados ao trocar de navegador. Não transmitir progresso ou adicionar rastreadores.
+3. `src/lib/navegacao.ts` calcula os percursos na compilação. Para cada vestibular, usa a primeira edição na ordem do JSON que tenha cobertura. O conjunto de IDs da edição seleciona os tópicos, sem duplicar um tópico que tenha várias evidências. As disciplinas vazias ficam de fora.
+4. Dentro da disciplina, os eixos seguem a ordem de primeira ocorrência no catálogo. A lista e os links anterior e próximo usam a mesma ordem, com filhos imediatamente após o pai. Um filho cujo pai não integra o mesmo grupo aparece na raiz desse grupo.
+5. O Astro entrega HTML e CSS. Apenas as páginas com progresso carregam o módulo de navegador. A validação, o catálogo completo e o cálculo de rotas ficam no build.
+
+## Rotas e componentes
+
+| Rota na raiz do domínio | Conteúdo |
+| --- | --- |
+| `/` | Vestibulares e disponibilidade |
+| `/{vestibular}/` | Disciplinas da edição ou estado de preparação |
+| `/{vestibular}/{disciplina}/` | Eixos expansíveis, hierarquia e progresso |
+| `/{vestibular}/{disciplina}/{topico}/` | Tópico, relações, materiais, fontes e navegação |
+
+Os segmentos são IDs permanentes. Por exemplo, `/enem/matematica/proporcoes/`. A edição ativa é informada no caminho de navegação. Ainda não há seletor de edições anteriores.
+
+`layouts/Pagina.astro` reúne cabeçalho, informações do projeto, caminho contextual e rodapé. Em `components/`, `Topicos` renderiza a hierarquia, `Conclusao` separa a marcação do link, `Progresso` exibe totais, `Fontes` resolve evidências em uma seção recolhível e `Seta` sinaliza ações. O navegador controla os grupos com `details` e `summary`.
+
+## Progresso local
+
+`src/scripts/progresso.ts` usa a chave `vestibular-livre:progresso:v1` em `localStorage`. O valor é um vetor JSON de IDs concluídos, por exemplo `["razoes","proporcoes"]`. O ID global permite compartilhar marcações entre exames. O numerador é a interseção dos concluídos com o conjunto de tópicos exibido na disciplina ou eixo. Cada tópico e subtópico conta uma vez, independentemente do pai.
+
+A leitura descarta dados malformados. IDs desconhecidos não entram no indicador atual. O módulo relê o estado em mudanças, no retorno à página e em eventos de armazenamento de outras abas. Se a leitura ou escrita falhar, usa memória da página e exibe um aviso. Não há cookies, transmissão, conta ou sincronização entre dispositivos.
+
+## Ampliação do catálogo
+
+Siga o [contrato](DATA_SCHEMA.md). Registre vestibular, edição e disciplina, reutilize os IDs de tópicos aplicáveis e ligue cada tópico à edição por cobertura. Ordene as edições com a desejada primeiro. Cadastre os materiais com seus vínculos em `topicos`. URLs externas são usadas diretamente e caminhos relativos apontam para `/acervo/`. Veja a [política de conteúdo](CONTENT_POLICY.md). Execute `npm run verify` e confira as novas rotas em `npm run preview`.
 
 O executor nativo do Node lê os testes TypeScript em `tests/`. A verificação estática usa `@astrojs/check`, TypeScript e tipos do Node. O GitHub Actions repete o fluxo local em pushes e pedidos de alteração.
 
@@ -23,5 +47,5 @@ Crie cada diretório quando houver o primeiro arquivo útil.
 
 - `data/{exams,subjects,topics,resources,questions}/` para particionar o catálogo por entidade se o volume exigir. Preserve um índice central e a validação entre arquivos.
 - `scripts/{import,validate}/` para futuras rotinas de importação, classificação e conferência de lotes.
-- `src/components/` e `src/layouts/` para elementos e estruturas recorrentes. `src/types/` para contratos compartilhados que não sejam inferidos do esquema.
+- `src/types/` para contratos compartilhados que não sejam inferidos do esquema.
 - `public/` para arquivos servidos sem transformação, inclusive o acervo opcional descrito no [guia de implantação](DEPLOYMENT.md).

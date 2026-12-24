@@ -1,7 +1,7 @@
 # Roteiro
 
-1. **Fundação concluída.** Projeto estático, página provisória, contrato de dados, documentação e verificações locais e automatizadas.
-2. **Auditoria curricular.** Amostra da Etapa 02A revisada e integrada. Inventário de [Matemática do ENEM 2026](../research/enem/2026.md) da Etapa 02B mapeado e em revisão. Permanecem as [lacunas documentais](SOURCES.md) da FUVEST e da UNESP.
-3. **Catálogo compartilhado.** Revisar a taxonomia, pré-requisitos e evidências. Ampliar o mapeamento para FUVEST, UNESP e UNICAMP.
-4. **Curadoria.** Avaliar materiais gratuitos, licenças e acessibilidade. Relacionar provas, questões e gabaritos autorizados.
-5. **Interface e estudo.** Validar navegação acessível, listas e progresso local com estudantes. Revisar privacidade e preparar a implantação independente.
+1. **Fundação concluída.** Projeto estático, documentação, contrato de dados e verificações locais e automatizadas.
+2. **Auditoria curricular integrada.** Amostra revisada e inventário de [Matemática do ENEM 2026](../research/enem/2026.md) mapeado. Permanecem as [lacunas documentais](SOURCES.md) da FUVEST e da UNESP.
+3. **Interface do MVP em revisão.** Navegação estática pelo catálogo, fontes e acompanhamento individual no navegador.
+4. **Expansão planejada.** Ampliar a cobertura de disciplinas e vestibulares, avaliar materiais gratuitos e verificar licenças e acessibilidade.
+5. **Prática planejada.** Relacionar provas, questões e gabaritos autorizados e validar a experiência de estudo com estudantes.
