@@ -1,0 +1,33 @@
+---
+import { catalogo, type Exame, type Topico } from '../lib/navegacao'
+import Seta from './Seta.astro'
+interface Props { exame: Exame, topico: Topico }
+const { exame, topico } = Astro.props
+const vinculos = exame.vinculos.filter(c => c.topico === topico.id)
+---
+<details>
+  <summary class="linha">Fonte curricular <Seta direcao="baixo" /></summary>
+  {vinculos.map(c => {
+    const objeto = c.origem === 'programa' ? catalogo.objetos.find(o => o.id === c.objeto) : undefined
+    const fonte = c.origem === 'programa' ? objeto?.fonte : c.fonte
+    const documento = catalogo.documentos.find(d => d.id === fonte?.documento)
+    return (
+      <div>
+        {documento && <p><a href={documento.url}>{documento.nome}</a> · {documento.orgao} · {fonte?.localizador}</p>}
+        {objeto && <p>{objeto.grupo} — {objeto.nome}</p>}
+        {c.origem === 'programa' && c.tratamento === 'desdobramento' && <p>Recorte editorial — {c.justificativa}</p>}
+        {c.origem === 'complementar' && <p>Recomendação do projeto — {c.justificativa}</p>}
+        {c.origem === 'prova' && <p>Ocorrência em prova anterior.</p>}
+        {c.habilidades.map(associacao => {
+          const h = catalogo.habilidades.find(h => h.id === associacao.id)!
+          return <p>Associação editorial com {h.codigo} — {associacao.motivo} ({h.fonte.localizador})</p>
+        })}
+      </div>
+    )
+  })}
+</details>
+<style>
+  details { margin-top: var(--xl); font-size: var(--pequeno); color: var(--secundaria); }
+  summary { min-height: var(--alvo); width: fit-content; color: var(--destaque); }
+  p { margin-block: var(--sm); }
+</style>

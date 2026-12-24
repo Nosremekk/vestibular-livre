@@ -1,0 +1,81 @@
+---
+import Pagina from '../../../layouts/Pagina.astro'
+import Conclusao from '../../../components/Conclusao.astro'
+import Fontes from '../../../components/Fontes.astro'
+import Seta from '../../../components/Seta.astro'
+import { catalogo, exames, rota, type Exame, type Disciplina, type Topico } from '../../../lib/navegacao'
+
+export function getStaticPaths() {
+  return exames.flatMap(exame => exame.disciplinas.flatMap(disciplina =>
+    disciplina.itens.map(topico => ({
+      params: { vestibular: exame.id, disciplina: disciplina.id, topico: topico.id },
+      props: { exame, disciplina, topico },
+    }))
+  ))
+}
+interface Props { exame: Exame, disciplina: Disciplina, topico: Topico }
+const { exame, disciplina, topico } = Astro.props
+const caminho = [{ nome: 'Vestibulares', url: '/' }, { nome: exame.edicao!.nome, url: exame.url },
+  { nome: disciplina.nome, url: disciplina.url + '#topico-' + topico.id }]
+const materiais = catalogo.materiais.filter(m => m.topicos.includes(topico.id))
+const indice = disciplina.itens.findIndex(t => t.id === topico.id)
+const anterior = disciplina.itens[indice - 1]
+const proximo = disciplina.itens[indice + 1]
+const filhos = exame.topicos.filter(t => t.pai === topico.id)
+const pai = exame.topicos.find(t => t.id === topico.pai)
+---
+<Pagina titulo={topico.nome} caminho={caminho}>
+  <p class="eixo secundario">{topico.eixo}{pai && <> · <a href={rota(exame, pai)}>{pai.nome}</a></>}</p>
+  <h1>{topico.nome}</h1>
+  <Conclusao topico={topico} completo />
+  <noscript>Ative o JavaScript para marcar seu progresso.</noscript>
+  {topico.requisitos.length > 0 && (
+    <section>
+      <h2>Pré-requisitos</h2>
+      <ul>{topico.requisitos.map(r => {
+        const item = catalogo.topicos.find(t => t.id === r.topico)!
+        return <li>{exame.topicos.some(t => t.id === item.id)
+          ? <a href={rota(exame, item)}>{item.nome}</a> : item.nome}</li>
+      })}</ul>
+    </section>
+  )}
+  {filhos.length > 0 && (
+    <section>
+      <h2>Subtópicos</h2>
+      <ul>{filhos.map(t => <li><a href={rota(exame, t)}>{t.nome}</a></li>)}</ul>
+    </section>
+  )}
+  {materiais.length ? (
+    <section>
+      <h2>Materiais</h2>
+      <ul>{materiais.map(m => (
+        <li><a href={/^https?:/i.test(m.endereco) ? m.endereco : '/acervo/' + m.endereco}>{m.nome}</a></li>
+      ))}</ul>
+    </section>
+  ) : <p class="vazio secundario">Materiais ainda não cadastrados.</p>}
+  <Fontes exame={exame} topico={topico} />
+  <nav aria-label="Tópicos" class="vizinhos">
+    {anterior && <a href={rota(exame, anterior)} rel="prev">
+      <span class="linha"><Seta direcao="esquerda" />Anterior</span>{anterior.nome}
+    </a>}
+    {proximo && <a href={rota(exame, proximo)} rel="next">
+      <span class="linha">Próximo<Seta /></span>{proximo.nome}
+    </a>}
+  </nav>
+</Pagina>
+<style>
+  .eixo, .vizinhos span { font-size: var(--pequeno); margin-bottom: var(--sm); }
+  section, .vazio { margin-top: var(--xl); }
+  section { padding-top: var(--lg); border-top: var(--borda); }
+  h2 { margin-bottom: var(--sm); }
+  li a { display: inline-block; padding-block: var(--sm); }
+  .vizinhos { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--lg); border-top: var(--regua); padding-top: var(--lg); margin-top: var(--xl); }
+  .vizinhos a { text-decoration: none; font-weight: 600; }
+  .vizinhos a:hover { text-decoration: underline; }
+  .vizinhos span { font-weight: 400; color: var(--secundaria); }
+  [rel=next] { grid-column: 2; text-align: right; }
+  [rel=next] span { justify-content: flex-end; }
+  @media (max-width: 32rem) {
+    .vizinhos { display: flex; flex-direction: column; gap: var(--intervalo); }
+  }
+</style>

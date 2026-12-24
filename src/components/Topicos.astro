@@ -1,0 +1,28 @@
+---
+import Conclusao from './Conclusao.astro'
+import Seta from './Seta.astro'
+import { rota, type Exame, type Topico } from '../lib/navegacao'
+interface Props { exame: Exame, itens: Topico[], membros: Topico[] }
+const { exame, itens, membros } = Astro.props
+---
+<ul>
+  {itens.map(topico => {
+    const filhos = membros.filter(t => t.pai === topico.id)
+    return (
+      <li>
+        <div class="linha">
+          <Conclusao topico={topico} />
+          <a id={'topico-' + topico.id} href={rota(exame, topico)}>{topico.nome}<Seta /></a>
+        </div>
+        {filhos.length > 0 && <Astro.self exame={exame} itens={filhos} membros={membros} />}
+      </li>
+    )
+  })}
+</ul>
+<style>
+  li ul { margin-left: var(--lg); border-left: var(--borda); }
+  .linha { gap: 0; }
+  a { display: flex; flex: 1; justify-content: space-between; align-items: center; min-height: var(--alvo); padding: var(--sm) 0; gap: var(--sm); color: var(--tinta); text-decoration: none; }
+  a :global(svg) { color: var(--secundaria); width: var(--intervalo); }
+  .linha:has(:checked) a { color: var(--secundaria); text-decoration: line-through; }
+</style>

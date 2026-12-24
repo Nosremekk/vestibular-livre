@@ -1,0 +1,90 @@
+---
+import '../styles/global.css'
+import Seta from '../components/Seta.astro'
+
+interface Props {
+  titulo: string
+  caminho?: { nome: string, url: string }[]
+}
+const { titulo, caminho = [] } = Astro.props
+const repo = 'https://github.com/Nosremekk/vestibular-livre'
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{[titulo, ...caminho.slice(1).reverse().map(c => c.nome), 'Vestibular Livre'].join(' · ')}</title>
+    <noscript><style is:inline>[data-progresso], label:has(input[data-topico]) { display: none; }</style></noscript>
+  </head>
+  <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+    <header>
+      <div class="faixa">
+        <a href="/" class="marca linha">
+          <svg width="36" height="32" viewBox="0 0 36 32" fill="currentColor" aria-hidden="true">
+            <path d="M1 7c6 0 10 2 15 6v16C11 25 6 23 1 23zM35 7c-6 0-10 2-15 6v16c5-4 10-6 15-6zM7 1c5 1 8 3 11 6 3-3 6-5 11-6v4c-4 1-8 3-11 6-3-3-7-5-11-6z"/>
+          </svg>
+          Vestibular Livre
+        </a>
+        <button popovertarget="sobre">Sobre<span> o projeto</span></button>
+      </div>
+      <section id="sobre" popover="auto" aria-labelledby="titulo-sobre">
+        <div class="linha">
+          <h2 id="titulo-sobre">Sobre o projeto</h2>
+          <button popovertarget="sobre" popovertargetaction="hide">Fechar</button>
+        </div>
+        <p>O Vestibular Livre organiza os conteúdos dos vestibulares a partir de documentos oficiais. É gratuito e de código aberto.</p>
+        <p>Seu progresso fica neste navegador. Limpar os dados do site apaga as marcações.</p>
+        <a href={repo + '/blob/main/docs/SOURCES.md'}>Fontes do currículo</a>
+      </section>
+    </header>
+    <main id="conteudo">
+      {caminho.length > 0 && (
+        <nav aria-label="Caminho">
+          <ol class="linha">
+            {caminho.map(c => <li><a href={c.url}>{c.nome}</a></li>)}
+          </ol>
+        </nav>
+      )}
+      <slot />
+      <p id="aviso" role="status" hidden>Armazenamento indisponível. As alterações valem apenas nesta página.</p>
+    </main>
+    <footer class="faixa">
+      <a class="linha" href={repo}>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+          <path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.8 1.4 3.5 1.1.1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.3-5.5-6a4.7 4.7 0 0 1 1.3-3.2c-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.3 11.3 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.9.1 3.2a4.7 4.7 0 0 1 1.3 3.2c0 4.7-2.9 5.7-5.6 6 .5.4.9 1.2.9 2.4v3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/>
+        </svg>
+        GitHub <Seta direcao="externa"/>
+      </a>
+      <a href={repo + '/blob/main/LICENSE'}>Licença MIT</a>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .pular { position: absolute; left: var(--intervalo); top: -10rem; background: var(--papel); }
+  .pular:focus { top: var(--intervalo); }
+  header { border-bottom: var(--borda); }
+  .faixa, main { width: min(var(--largura), 100% - 2 * var(--margem)); margin-inline: auto; }
+  .faixa { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sm); padding-block: var(--intervalo); }
+  .marca { color: var(--destaque); font: bold var(--subtitulo)/1.1 var(--serifa); letter-spacing: -.035em; }
+  .marca svg { width: 1.35em; }
+  .faixa a, button { min-height: var(--alvo); text-decoration: none; }
+  .faixa a:hover { text-decoration: underline; }
+  button, footer, nav, #aviso { font-size: var(--pequeno); }
+  footer { border-top: var(--borda); }
+  footer a, button, nav a { color: var(--secundaria); }
+  footer a { display: inline-flex; align-items: center; }
+  main { max-width: var(--coluna); padding-block: var(--respiro); flex: 1; }
+  main:has(nav) { padding-top: var(--xl); }
+  ol { flex-wrap: wrap; margin-bottom: var(--lg); }
+  li + li::before { content: '/'; margin-right: var(--sm); color: var(--secundaria); }
+  nav a { display: inline-block; padding-block: var(--xs); }
+  #sobre { margin: auto; background: var(--papel); color: var(--tinta); border: var(--borda); padding: var(--lg); width: min(28rem, 92%); }
+  #sobre::backdrop { background: rgb(18 30 24 / 32%); }
+  #sobre div { justify-content: space-between; }
+  #sobre p { margin-block: var(--intervalo); }
+  #aviso { position: sticky; bottom: 0; background: var(--suave); padding: var(--sm); }
+  @media (max-width: 28rem) { button span { display: none; } }
+</style>

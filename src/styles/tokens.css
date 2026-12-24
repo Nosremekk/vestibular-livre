@@ -1,11 +1,31 @@
 :root {
-  --papel: #faf9f5;
-  --tinta: #202925;
-  --destaque: #235641;
-  --filete: 3px solid var(--destaque);
+  --papel: #fafaf7;
+  --tinta: #202923;
+  --secundaria: #57625b;
+  --destaque: #16583f;
+  --suave: #e9f1eb;
+  --linha: #d6dcd5;
+  --borda: 1px solid var(--linha);
+  --regua: 2px solid var(--destaque);
+  --foco: 3px solid var(--destaque);
+  --raio: .2rem;
+  --xs: .25rem;
+  --sm: .5rem;
+  --md: .75rem;
   --intervalo: 1rem;
-  --margem: clamp(1rem, 6vw, 4rem);
+  --lg: 1.5rem;
+  --xl: 2rem;
+  --xxl: 3rem;
+  --margem: clamp(1rem, 5vw, 3rem);
+  --respiro: clamp(2rem, 6vw, 5rem);
   --coluna: 52rem;
+  --largura: 70rem;
+  --alvo: 2.75rem;
+  --pequeno: .875rem;
   --texto: 1rem;
-  --titulo: clamp(2rem, 6vw, 3.5rem);
+  --medio: 1.125rem;
+  --subtitulo: clamp(1.3rem, 3vw, 1.625rem);
+  --nome: clamp(1.5rem, 3vw, 2rem);
+  --titulo: clamp(2.25rem, 6vw, 3.625rem);
+  --serifa: Georgia, 'Times New Roman', serif;
 }

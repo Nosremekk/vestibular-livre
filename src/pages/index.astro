@@ -1,27 +1,35 @@
 ---
-import '../styles/global.css'
+import Pagina from '../layouts/Pagina.astro'
+import Seta from '../components/Seta.astro'
+import { exames } from '../lib/navegacao'
 ---
-<!doctype html>
-<html lang="pt-BR">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Vestibular Livre</title>
-  </head>
-  <body>
-    <main>
-      <h1>Vestibular Livre</h1>
-      <p>Catálogo em preparação.</p>
-    </main>
-  </body>
-</html>
+<Pagina titulo="Vestibulares">
+  <h1>Vestibulares</h1>
+  <ul class="lista">
+    {exames.map(exame => (
+      <li>
+        <a class:list={['item', { secundario: !exame.edicao }]} href={exame.url}>
+          <strong>{exame.nome}</strong>
+          <span class="linha">
+            {exame.edicao
+              ? exame.disciplinas.length === 1 ? exame.disciplinas[0].nome : exame.disciplinas.length + ' disciplinas'
+              : 'Em preparação'}
+            <Seta />
+          </span>
+        </a>
+      </li>
+    ))}
+  </ul>
+</Pagina>
 
 <style>
-  main {
-    max-width: var(--coluna);
-    margin-inline: auto;
-    padding: var(--margem);
-    border-top: var(--filete);
+  .lista { margin-top: var(--xxl); }
+  .item { padding: var(--xl) var(--lg); }
+  .item:not(.secundario) { background: var(--suave); font-weight: 600; }
+  span { gap: var(--lg); }
+  @media (max-width: 36rem) {
+    .lista { margin-top: var(--lg); }
+    .item { padding: var(--lg) var(--sm); gap: var(--xs); flex-wrap: wrap; }
+    span { font-size: var(--pequeno); gap: var(--sm); }
   }
-  p { margin-top: var(--intervalo); }
 </style>
