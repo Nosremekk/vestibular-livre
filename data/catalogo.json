@@ -1,0 +1,19 @@
+{
+  "vestibulares": [
+    { "id": "enem", "nome": "ENEM" },
+    { "id": "fuvest", "nome": "FUVEST" },
+    { "id": "unesp", "nome": "UNESP" },
+    { "id": "unicamp", "nome": "UNICAMP" }
+  ],
+  "edicoes": [],
+  "disciplinas": [],
+  "topicos": [],
+  "competencias": [],
+  "habilidades": [],
+  "documentos": [],
+  "cobertura": [],
+  "materiais": [],
+  "questoes": [],
+  "gabaritos": [],
+  "listas": []
+}

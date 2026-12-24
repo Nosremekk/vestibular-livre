@@ -1,0 +1,11 @@
+:root {
+  --papel: #faf9f5;
+  --tinta: #202925;
+  --destaque: #235641;
+  --filete: 3px solid var(--destaque);
+  --intervalo: 1rem;
+  --margem: clamp(1rem, 6vw, 4rem);
+  --coluna: 52rem;
+  --texto: 1rem;
+  --titulo: clamp(2rem, 6vw, 3.5rem);
+}

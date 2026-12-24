@@ -1,0 +1,24 @@
+{
+  "name": "vestibular-livre",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.14 <25"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "preview": "astro preview",
+    "build": "npm run validate && astro build",
+    "validate": "node src/lib/validate.ts",
+    "test": "node --test tests/*.test.ts",
+    "check": "astro check",
+    "verify": "npm run check && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@types/node": "24.19.5",
+    "astro": "7.5.3",
+    "typescript": "5.9.3",
+    "zod": "4.6.7"
+  }
+}

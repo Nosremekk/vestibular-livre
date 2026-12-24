@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.astro/
+.env*
+*.log
+*.pem
+*.key
+*.p12
+*.sqlite*
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+.venv/
+public/acervo/
