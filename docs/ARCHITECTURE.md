@@ -13,13 +13,15 @@ O executor nativo do Node lê os testes TypeScript em `tests/`. A verificação 
 
 ## Pesquisa
 
-Os registros em [research](SOURCES.md) guardam o inventário por exame e edição e as decisões de interpretação. Apenas os dados validados do catálogo integram o fluxo de compilação.
+O [inventário](SOURCES.md) registra a vigência por edição. O objeto guarda a passagem oficial. A cobertura liga o objeto ao tópico canônico e qualifica as interpretações sobre habilidades. Essa direção permite reutilizar tópicos sem manter índices recíprocos. O validador calcula a cobertura sobre os objetos de cada documento após conferir o estado de revisão e os vínculos.
+
+A conferência opcional em `scripts/audit/enem_matematica.py` compara uma cópia local com os registros da área. O build e os testes de rotina funcionam sem PDF, Python, Poppler ou acesso aos portais.
 
 ## Diretórios reservados
 
 Crie cada diretório quando houver o primeiro arquivo útil.
 
 - `data/{exams,subjects,topics,resources,questions}/` para particionar o catálogo por entidade se o volume exigir. Preserve um índice central e a validação entre arquivos.
-- `scripts/{audit,import,validate}/` para futuras rotinas Python 3 de auditoria, importação, classificação e conferência de lotes.
+- `scripts/{import,validate}/` para futuras rotinas de importação, classificação e conferência de lotes.
 - `src/components/` e `src/layouts/` para elementos e estruturas recorrentes. `src/types/` para contratos compartilhados que não sejam inferidos do esquema.
 - `public/` para arquivos servidos sem transformação, inclusive o acervo opcional descrito no [guia de implantação](DEPLOYMENT.md).

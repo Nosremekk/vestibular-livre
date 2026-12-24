@@ -1,12 +1,12 @@
 # Registro de fontes oficiais
 
-## Inventário da Etapa 02A
+## Inventário por edição
 
 Consulta em 24/12/2026. Os inventários registram URLs diretas, instituições, datas identificáveis, alterações, passagens aplicáveis e lacunas. A verificação se limita aos trechos descritos.
 
 | Exame | Edição e fundamento | Inventário e pendências |
 | --- | --- | --- |
-| ENEM | 2026, edital regular nº 64, item 3.1 | [Inep e MEC](../research/enem/2026.md). Matriz, edital e três retificações conferidos. Amostra de Matemática vinculada ao PDF do edital. |
+| ENEM | 2026, edital regular nº 64, item 3.1 | [Inep e MEC](../research/enem/2026.md). Matriz, edital e três retificações conferidos. Inventário de Matemática vinculado ao PDF do edital. |
 | FUVEST | Ingresso em 2027 identificado pela PRG-USP | [USP e FUVEST](../research/fuvest/2027.md). Dois links oficiais localizados. Originais e programa ainda pendentes. |
 | UNESP | Ingresso em 2027, Resolução nº 26, art. 13 | [Unesp e Vunesp](../research/unesp/2027.md). Programa por remissão a três bases, com verificação parcial dessas versões. |
 | UNICAMP | Ingresso em 2027, Resolução GR-022, art. 18 | [Unicamp e Comvest](../research/unicamp/2027.md). Programa, alteração, manual, leituras e redação conferidos nos trechos descritos. |

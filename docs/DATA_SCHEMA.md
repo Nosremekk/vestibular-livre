@@ -1,34 +1,43 @@
 # Contrato do catálogo
 
-O arquivo [catalogo.json](../data/catalogo.json) contém coleções globais. O [esquema executável](../src/lib/catalogo.ts) define campos e tipos. Cada ID é único na coleção, permanente, em minúsculas ASCII com dígitos e hífens entre segmentos. Use nomes estáveis e inclua o ciclo no ID de uma edição. Nunca reutilize IDs removidos ou derive referências da posição na lista.
+O [catálogo](../data/catalogo.json) reúne entidades globais. O [esquema executável](../src/lib/catalogo.ts) tipa e valida os registros. Cada ID é único na coleção, permanente, em minúsculas ASCII com dígitos e hífens entre segmentos. Não derive IDs da posição na lista. Mantenha o ciclo em identificadores de edição e evidências. Um tópico mantém o mesmo ID em exames diferentes.
 
-| Coleção | Relações e significado |
+## Entidades
+
+| Coleção | Responsabilidade |
 | --- | --- |
-| vestibulares | Sigla e nome de exibição |
-| edicoes | Ciclo identificado por nome e referência a vestibular |
-| disciplinas | Áreas compartilhadas por todos os exames |
-| topicos | Disciplina, pai opcional para subtópicos e lista de IDs de pré-requisitos |
-| competencias | Nome e fonte oficial |
-| habilidades | Competência associada e fonte oficial |
-| documentos | Título, órgão emissor, edição e URL oficial |
-| cobertura | Associação de tópico, edição, habilidades e origem da evidência |
+| vestibulares | Identidade do exame |
+| edicoes | Ciclo associado a um vestibular |
+| documentos | Título, órgão, edição, URL e metadados de consulta |
+| competencias | Código, síntese da competência e fonte |
+| habilidades | Código, síntese, competência e fonte |
+| objetos | Expressão oficial, grupo, fonte e estado da revisão |
+| disciplinas | Áreas de estudo reutilizáveis |
+| topicos | Disciplina, eixo editorial, nome, pai opcional e requisitos pedagógicos |
+| cobertura | Evidência para um tópico de uma edição e possíveis associações a habilidades |
 | materiais | Nome, tipo, endereço, direitos, tópicos e fonte quando oficial |
-| questoes | Número no caderno, tópicos e fonte que identifica a prova |
-| gabaritos | Questão, resposta publicada e fonte do gabarito na mesma edição |
+| questoes | Número no caderno, tópicos e fonte da prova |
+| gabaritos | Questão, resposta publicada e fonte do gabarito da mesma edição |
 | listas | Nome e sequência ordenada de IDs de questões |
 
-## Evidência
+Uma videoaula é um material de tipo `videoaula`. Associe um único registro a vários tópicos. O endereço aceita URL HTTP(S) ou caminho relativo de PDF sob o acervo. Registre direitos e a fonte de materiais oficiais.
 
-Uma fonte aponta para `documento` e inclui `localizador` com página, seção ou item sempre que disponível. O documento fornece edição, órgão e endereço eletrônico. Identifique a versão do caderno no título do documento. Mantenha uma referência por edição mesmo quando o órgão reutilizar a mesma URL.
+## Procedência
 
-Registre cada vínculo curricular em `cobertura`. Use `programa` para previsão explícita, `prova` para ocorrência observada e `complementar` para recomendação editorial justificada. As duas primeiras exigem fonte da edição. Uma ocorrência isolada não comprova previsão no programa. Registre evidências distintas em vínculos próprios, mantendo um único tópico.
+Uma fonte curricular exige `documento` e `localizador`. A edição do objeto é obtida por `fonte.documento → documentos.edicao`. Cadastre um documento por edição mesmo se o órgão reutilizar a URL. Para provas, identifique a versão do caderno no título.
 
-Uma videoaula é um material de tipo `videoaula`. Reutilize o mesmo registro em vários tópicos pelo vetor `topicos`. O endereço aceita URL HTTP(S) ou caminho relativo de PDF sob o acervo. Informe direitos e vincule a fonte ao cadastrar material oficial.
+Em `documentos`, registre `consulta` em AAAA-MM-DD. Inclua `publicacao`, `versao` e `sha256` quando conhecidos. O hash identifica os bytes consultados e não comprova vigência. O bloco opcional `aplicabilidade` indica o ato que remete ao documento, item, URL, publicação e retificações com data, URL e itens afetados. A data do edital pertence ao ato. Não a use como publicação da matriz.
 
-## Limites e verificações da auditoria
+## Relações e revisão
 
-`npm run validate` verifica formato, IDs únicos, referências, evidência obrigatória e coerência de edição entre cobertura, habilidade e competência. A hierarquia e os pré-requisitos são verificados em separado para detectar ciclos indiretos. Uma relação de inclusão não determina a ordem de estudo.
+- Um objeto `mapeado` exige ao menos um vínculo de programa. Um objeto `pendente` exige justificativa e não admite esse vínculo até a revisão. Preserve os pendentes no denominador.
+- Para `origem: programa`, informe `objeto`. Obtenha a fonte por esse ID. `tratamento: explicito` identifica conteúdo nomeado no original. `desdobramento` exige justificativa editorial e delimita uma parte do objeto. Não atribua ao órgão a organização escolhida.
+- Para `prova`, informe fonte e localização da questão efetivamente consultada. Para `complementar`, justifique a recomendação. Ambas as origens ficam fora do cálculo documental.
+- Cada entrada de `cobertura.habilidades` aponta para um ID de habilidade e registra `natureza: interpretativa` e `motivo`. O descritor possui fonte própria. A relação oficial entre habilidade e competência fica em `habilidades.competencia`. Use uma lista vazia quando faltar respaldo para relacionar o tópico.
+- O eixo e o pai são classificações pedagógicas. Cada requisito registra `topico` e `motivo` definidos pelo projeto. Requisitos são orientações de estudo de acesso livre.
 
-O esquema não possui uma coleção de objetos de conhecimento, uma cadeia de versões documentais ou um campo específico para a autoria de cada associação. Para a [auditoria experimental](CURRICULUM_AUDIT.md), guarde a expressão oficial em `fonte.localizador` e a análise de aplicabilidade, o desdobramento e a natureza editorial das relações no relatório por edição, indexado pelos IDs. Uma fonte de cobertura identifica a passagem que sustenta o tópico. O ato que torna essa passagem aplicável deve ser citado no relatório.
+## Migração da Etapa 02A
 
-A revisão humana continua responsável pela validade documental, pela correspondência semântica das habilidades e pela identificação de tópicos equivalentes com nomes distintos. Não crie um novo ID para representar um sinônimo.
+Os IDs foram preservados. As fontes de programa passaram dos vínculos aos objetos. As listas de IDs de habilidades e requisitos passaram a guardar relações justificadas. Para consultar os tópicos de um objeto, filtre `cobertura` por `origem === 'programa'` e pelo ID do objeto. O par objeto e tópico é único. O mesmo tópico pode aparecer em vários objetos sem uma lista recíproca.
+
+`npm run validate` confere o formato, os IDs, as referências, as edições, as evidências e os estados de revisão. Verifica ciclos de hierarquia e pré-requisitos em separado. A [metodologia](CURRICULUM_AUDIT.md) orienta a conferência de granularidade, sentido e completude.
