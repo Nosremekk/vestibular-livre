@@ -2022,7 +2022,12 @@
       "autor": "Fabio Henrique",
       "plataforma": "Portal da OBMEP",
       "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=196#v1654",
-      "verificacao": "2026-12-24",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
       "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
       "associacoes": [
         {
@@ -2039,7 +2044,12 @@
       "autor": "Fabio Henrique",
       "plataforma": "Portal da OBMEP",
       "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=196#v1659",
-      "verificacao": "2026-12-24",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
       "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
       "associacoes": [
         {
@@ -2050,13 +2060,62 @@
       ]
     },
     {
+      "id": "obmep-v1655",
+      "nome": "Multiplicação",
+      "tipo": "videoaula",
+      "autor": "Fabio Henrique",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=196#v1655",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "operacoes-com-naturais",
+          "prioridade": "complementar",
+          "justificativa": "Introduz a multiplicação por agrupamento decimal e explica o papel do valor posicional no algoritmo."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2540",
+      "nome": "Divisão como a operação inversa da multiplicação",
+      "tipo": "videoaula",
+      "autor": "Fabio Henrique",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=23#v2540",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "operacoes-com-naturais",
+          "prioridade": "complementar",
+          "justificativa": "Retoma a multiplicação para introduzir sua operação inversa, a divisão."
+        }
+      ]
+    },
+    {
       "id": "obmep-v191",
       "nome": "Adição de Números Inteiros",
       "tipo": "videoaula",
       "autor": "Sandro Vinicius",
       "plataforma": "Portal da OBMEP",
       "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=22#v191",
-      "verificacao": "2026-12-24",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
       "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
       "associacoes": [
         {
@@ -2067,13 +2126,40 @@
       ]
     },
     {
+      "id": "dge-subtracao-inteiros",
+      "nome": "Números inteiros: Subtração. Adição algébrica. Simplificação da escrita",
+      "tipo": "videoaula",
+      "autor": "#EstudoEmCasa e RTP",
+      "plataforma": "#EstudoEmCasa@",
+      "endereco": "https://estudoemcasaapoia.dge.mec.pt/recurso/numeros-inteiros-subtracao-adicao-algebrica-simplificacao-da-escrita",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "operacoes-com-inteiros",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona a subtração de inteiros à adição algébrica e à simplificação da escrita com sinais."
+        }
+      ]
+    },
+    {
       "id": "obmep-v192",
       "nome": "Multiplicação de Números Inteiros",
       "tipo": "videoaula",
       "autor": "Sandro Vinicius",
       "plataforma": "Portal da OBMEP",
       "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=22#v192",
-      "verificacao": "2026-12-24",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
       "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
       "associacoes": [
         {
@@ -2090,7 +2176,12 @@
       "autor": "Bruno Vianna",
       "plataforma": "Portal da OBMEP",
       "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=28#v2703",
-      "verificacao": "2026-12-24",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
       "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
       "associacoes": [
         {
@@ -2101,13 +2192,84 @@
       ]
     },
     {
+      "id": "obmep-v2705",
+      "nome": "Subtraindo Frações",
+      "tipo": "videoaula",
+      "autor": "Bruno Vianna",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=28#v2705",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "operacoes-com-racionais",
+          "prioridade": "complementar",
+          "justificativa": "Introduz a subtração com denominadores iguais por meio de diagramas."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2706",
+      "nome": "Subtraindo Frações - Parte II",
+      "tipo": "videoaula",
+      "autor": "Bruno Vianna",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=28#v2706",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "operacoes-com-racionais",
+          "prioridade": "complementar",
+          "justificativa": "Estende a subtração a denominadores diferentes por meio de frações equivalentes e exemplos."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2709",
+      "nome": "Multiplicando Frações",
+      "tipo": "videoaula",
+      "autor": "Bruno Vianna",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=28#v2709",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "operacoes-com-racionais",
+          "prioridade": "complementar",
+          "justificativa": "Usa exemplos para explicar a multiplicação de frações antes de abordar a divisão."
+        }
+      ]
+    },
+    {
       "id": "obmep-v2711",
       "nome": "Dividindo Frações",
       "tipo": "videoaula",
       "autor": "Bruno Vianna",
       "plataforma": "Portal da OBMEP",
       "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=28#v2711",
-      "verificacao": "2026-12-24",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
       "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
       "associacoes": [
         {
@@ -2124,7 +2286,12 @@
       "autor": "#EstudoEmCasa e RTP",
       "plataforma": "#EstudoEmCasa@",
       "endereco": "https://estudoemcasaapoia.dge.mec.pt/recurso/valores-exatos",
-      "verificacao": "2026-12-24",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
       "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
       "associacoes": [
         {
@@ -2146,7 +2313,12 @@
       "autor": "#EstudoEmCasa e RTP",
       "plataforma": "#EstudoEmCasa@",
       "endereco": "https://estudoemcasaapoia.dge.mec.pt/recurso/uma-questao-de-ordem",
-      "verificacao": "2026-12-24",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
       "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
       "associacoes": [
         {
@@ -2163,7 +2335,12 @@
       "autor": "Fabio Henrique",
       "plataforma": "Portal da OBMEP",
       "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=23#v2541",
-      "verificacao": "2026-12-24",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
       "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
       "associacoes": [
         {
@@ -2174,18 +2351,45 @@
       ]
     },
     {
+      "id": "dge-fatores-primos-coluna",
+      "nome": "Decomposição em fatores primos: esquema em coluna",
+      "tipo": "videoaula",
+      "autor": "#EstudoEmCasa@",
+      "plataforma": "#EstudoEmCasa@",
+      "endereco": "https://estudoemcasaapoia.dge.mec.pt/recurso/decomposicao-em-fatores-primos-esquema-em-coluna",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fatoracao-numerica",
+          "prioridade": "principal",
+          "justificativa": "Ensina a escrever um número composto como produto de primos pelo esquema em coluna, antes da aplicação à contagem de divisores."
+        }
+      ]
+    },
+    {
       "id": "obmep-v2546",
       "nome": "Quantos são os divisores…?",
       "tipo": "videoaula",
       "autor": "Fabio Henrique",
       "plataforma": "Portal da OBMEP",
       "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=23#v2546",
-      "verificacao": "2026-12-24",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
       "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
       "associacoes": [
         {
           "topico": "fatoracao-numerica",
-          "prioridade": "principal",
+          "prioridade": "complementar",
           "justificativa": "Aplica a decomposição em fatores primos à contagem dos divisores de um número."
         }
       ]
@@ -2197,7 +2401,12 @@
       "autor": "Sandro Vinicius",
       "plataforma": "Portal da OBMEP",
       "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=57#v630",
-      "verificacao": "2026-12-24",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
       "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
       "associacoes": [
         {
@@ -2214,7 +2423,12 @@
       "autor": "Sandro Vinicius",
       "plataforma": "Portal da OBMEP",
       "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=57#v634",
-      "verificacao": "2026-12-24",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
       "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
       "associacoes": [
         {
@@ -2231,7 +2445,12 @@
       "autor": "Gustavo Adolfo",
       "plataforma": "Portal da OBMEP",
       "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=34#v335",
-      "verificacao": "2026-12-24",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
       "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
       "associacoes": [
         {
@@ -2248,7 +2467,12 @@
       "autor": "Sandro Vinicius",
       "plataforma": "Portal da OBMEP",
       "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=57#v639",
-      "verificacao": "2026-12-24",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
       "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
       "associacoes": [
         {
@@ -2265,7 +2489,12 @@
       "autor": "Sandro Vinicius",
       "plataforma": "Portal da OBMEP",
       "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=57#v640",
-      "verificacao": "2026-12-24",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
       "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
       "associacoes": [
         {
@@ -2282,7 +2511,12 @@
       "autor": "Sandro Vinicius",
       "plataforma": "Portal da OBMEP",
       "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=26#v239",
-      "verificacao": "2026-12-24",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
       "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
       "associacoes": [
         {
@@ -2293,13 +2527,40 @@
       ]
     },
     {
+      "id": "obmep-v240",
+      "nome": "Aumentos e Descontos",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinicius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=26#v240",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "porcentagem",
+          "prioridade": "complementar",
+          "justificativa": "Aplica fatores de correção a problemas de aumento e desconto percentual."
+        }
+      ]
+    },
+    {
       "id": "obmep-v243",
       "nome": "Juros Simples e Juros Compostos",
       "tipo": "videoaula",
       "autor": "Sandro Vinicius",
       "plataforma": "Portal da OBMEP",
       "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=26#v243",
-      "verificacao": "2026-12-24",
+      "verificacao": {
+        "data": "2026-12-24",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
       "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
       "associacoes": [
         {
@@ -2312,5 +2573,82 @@
   ],
   "questoes": [],
   "gabaritos": [],
-  "listas": []
+  "listas": [],
+  "revisoesMateriais": [
+    {
+      "id": "operacoes-em-conjuntos-numericos",
+      "suficiencia": "parcial",
+      "justificativa": "Os quatro subtópicos organizam o estudo por conjunto e Valores exatos compara racionais e reais. Dispensa outra introdução geral. Persiste a lacuna de divisão com resto nos naturais."
+    },
+    {
+      "id": "operacoes-com-naturais",
+      "suficiencia": "parcial",
+      "justificativa": "Há explicações para as quatro operações. A divisão aparece como inversa da multiplicação, sem evidência específica do algoritmo com quociente e resto."
+    },
+    {
+      "id": "operacoes-com-inteiros",
+      "suficiencia": "prevista",
+      "justificativa": "A soma geométrica, a subtração como adição algébrica e as regras de sinais do produto e da divisão permitem introduzir as quatro operações. Em inteiros, considerar quocientes exatos e divisor não nulo."
+    },
+    {
+      "id": "operacoes-com-racionais",
+      "suficiencia": "prevista",
+      "justificativa": "A sequência cobre adição, subtração com denominadores iguais e distintos, multiplicação e divisão de frações. A distinção entre os dois casos de subtração justifica a quinta aula."
+    },
+    {
+      "id": "operacoes-com-reais",
+      "suficiencia": "prevista",
+      "justificativa": "O recorte relaciona propriedades dos racionais ao cálculo com reais, representações exatas e estimativas."
+    },
+    {
+      "id": "desigualdades",
+      "suficiencia": "prevista",
+      "justificativa": "A relação de ordem nos reais e suas propriedades fornecem a base para comparar valores e interpretar desigualdades numéricas."
+    },
+    {
+      "id": "divisibilidade",
+      "suficiencia": "parcial",
+      "justificativa": "A definição e a lista de divisores introduzem a divisibilidade. Falta confirmar uma explicação de como aplicar critérios a números sem listar todos os divisores."
+    },
+    {
+      "id": "fatoracao-numerica",
+      "suficiencia": "prevista",
+      "justificativa": "A decomposição em coluna ensina o procedimento antes de usar os expoentes dos fatores primos na contagem de divisores."
+    },
+    {
+      "id": "razoes",
+      "suficiencia": "prevista",
+      "justificativa": "Os exemplos de escala, velocidade e densidade dão contexto à comparação de grandezas e à razão inversa."
+    },
+    {
+      "id": "proporcoes",
+      "suficiencia": "prevista",
+      "justificativa": "A definição, os meios e extremos e as formas equivalentes permitem reconhecer a igualdade entre razões."
+    },
+    {
+      "id": "dependencia-entre-grandezas",
+      "suficiencia": "parcial",
+      "justificativa": "A introdução a funções parte de grandezas e exemplos. Falta evidência de leitura da dependência em tabelas ou situações cotidianas antes da formalização."
+    },
+    {
+      "id": "proporcionalidade-direta",
+      "suficiencia": "prevista",
+      "justificativa": "A definição e o exemplo com equações sustentam a identificação de números diretamente proporcionais. Convém revisar proporções antes do sistema."
+    },
+    {
+      "id": "proporcionalidade-inversa",
+      "suficiencia": "prevista",
+      "justificativa": "A definição, o contraste com a proporcionalidade direta e o exemplo apoiam a distinção dos dois tipos de variação."
+    },
+    {
+      "id": "porcentagem",
+      "suficiencia": "prevista",
+      "justificativa": "A introdução contextualizada é seguida de aumentos e descontos por fatores de correção. Variações sucessivas ficam como aprofundamento."
+    },
+    {
+      "id": "juros",
+      "suficiencia": "prevista",
+      "justificativa": "Comparar capital e taxa iguais nos dois regimes permite distinguir juros simples de compostos."
+    }
+  ]
 }

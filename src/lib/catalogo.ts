@@ -51,13 +51,21 @@ const esquema = z.strictObject({
   }),
   cobertura: cobertura.array(),
   materiais: tabela({
-    ...nomeado, autor: texto, plataforma: texto.optional(), verificacao: z.iso.date(),
+    ...nomeado, autor: texto, plataforma: texto.optional(),
+    verificacao: z.strictObject({
+      data: z.iso.date(), publicacao: z.literal('confirmada'),
+      reproducao: z.enum(['pendente', 'confirmada']).optional(),
+      metodo: z.enum(['descricao', 'capitulos', 'transcricao', 'trecho', 'integral']),
+    }),
     associacoes: tabela({
       topico: id, prioridade: z.enum(['principal', 'alternativa', 'complementar']), justificativa: texto,
     }).min(1),
     tipo: z.enum(['videoaula', 'playlist', 'artigo', 'livro', 'apostila',
       'pdf', 'exercicio', 'prova', 'gabarito']),
     endereco: z.union([url, arquivo]), direitos: texto, fonte: fonte.optional(),
+  }),
+  revisoesMateriais: tabela({
+    id, suficiencia: z.enum(['pendente', 'parcial', 'prevista', 'confirmada']), justificativa: texto,
   }),
   questoes: tabela({ id, numero: texto, topicos: id.array().min(1), fonte }),
   gabaritos: tabela({ id, questao: id, resposta: texto, fonte }),
@@ -166,14 +174,23 @@ export function validar(entrada: unknown): Catalogo {
   }
   const enderecos = new Set<string>()
   const principais = new Set<string>()
+  const topicosComVideo = new Set<string>()
+  const topicosComRevisaoIncompleta = new Set<string>()
   for (const m of dados.materiais) {
     const link = /^https?:/i.test(m.endereco) ? new URL(m.endereco) : undefined
     if (link?.username || link?.password) throw Error('Credenciais no endereço de ' + m.id)
-    if (m.tipo === 'videoaula' || m.tipo === 'playlist') {
+    const video = m.tipo === 'videoaula' || m.tipo === 'playlist'
+    const { reproducao, metodo } = m.verificacao
+    if (video) {
+      if (!reproducao) throw Error('Falta estado de reprodução em ' + m.id)
+      if ((metodo === 'trecho' || metodo === 'integral') && reproducao !== 'confirmada') {
+        throw Error('Avaliação audiovisual sem reprodução em ' + m.id)
+      }
       if (!m.plataforma || link?.protocol !== 'https:' || /\.pdf$/i.test(link.pathname)) {
         throw Error('Vídeo sem plataforma ou publicação HTTPS em ' + m.id)
       }
     }
+    if (!video && reproducao) throw Error('Reprodução em material não audiovisual: ' + m.id)
     // O fragmento pode identificar uma aula específica dentro de um módulo.
     const endereco = link?.href ?? m.endereco
     if (enderecos.has(endereco)) throw Error('Endereço duplicado em ' + m.id)
@@ -182,11 +199,24 @@ export function validar(entrada: unknown): Catalogo {
     conferir('topicos', ...topicos)
     exigirUnicos(topicos, m.id)
     for (const a of m.associacoes) {
+      if (video) {
+        topicosComVideo.add(a.topico)
+        if (metodo !== 'integral') topicosComRevisaoIncompleta.add(a.topico)
+      }
       if (a.prioridade !== 'principal') continue
       if (principais.has(a.topico)) throw Error('Mais de um material principal em ' + a.topico)
       principais.add(a.topico)
     }
     if (m.fonte) edicaoDa(m.fonte)
+  }
+  // Cada parecer avalia o conjunto de aulas do tópico, independentemente da edição.
+  conferir('revisoesMateriais', ...topicosComVideo)
+  for (const r of dados.revisoesMateriais) {
+    conferir('topicos', r.id)
+    if (!topicosComVideo.has(r.id)) throw Error('Parecer sem videoaula ou playlist em ' + r.id)
+    if (r.suficiencia === 'confirmada' && topicosComRevisaoIncompleta.has(r.id)) {
+      throw Error('Suficiência confirmada sem revisão integral em ' + r.id)
+    }
   }
   const questoes = new Map(dados.questoes.map(q => [q.id, q]))
   for (const q of dados.questoes) {
