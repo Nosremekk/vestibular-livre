@@ -9,17 +9,30 @@
 
 ## Evidências de revisão
 
-Registre separadamente no relatório de pesquisa o que foi possível conferir.
+Registre os [estados estruturados](DATA_SCHEMA.md#materiais) no catálogo e detalhe no relatório as fontes consultadas e limitações comuns à rodada.
 
 - **Publicação.** Página pública do responsável, com a aula identificável e seu controle ou reprodutor. Uma página inicial, um resultado de busca ou um código HTTP isolado são insuficientes.
 - **Adequação pedagógica.** Leia a descrição substantiva, capítulos ou transcrição, ou assista à aula. Anote qual evidência sustenta o vínculo e os limites do recorte. Confira exemplos e correção matemática até onde o material consultado permitir. Um título isolado é insuficiente.
 - **Reprodução e acessibilidade.** Quando possível, teste o início da reprodução sem conta, a leitura móvel, legendas e transcrição. Distinga a abertura da página, a reprodução de um trecho e a revisão integral. Documente restrições de rede e verificações pendentes.
 
-Inclua no catálogo somente publicações confirmadas com evidência pedagógica. Se faltar uma dessas condições, mantenha a candidata pendente apenas em `research/`. Uma restrição local ao reprodutor deve constar na revisão mesmo quando a instituição apresenta a aula e documenta seu conteúdo. Se houver indicação de remoção, bloqueio ao público ou exigência de assinatura, suspenda o link até esclarecer o caso.
+Inclua no catálogo somente publicações confirmadas com evidência pedagógica. Se faltar uma dessas condições, mantenha a candidata pendente apenas em `research/`. Uma restrição local ao reprodutor deve constar na revisão mesmo quando a instituição apresenta a aula e documenta seu conteúdo. Confirme uma suspeita de remoção, bloqueio ao público ou exigência de assinatura na fonte. Suspenda a indicação ao comprovar a indisponibilidade pública. Um bloqueio da rede de consulta mantém a reprodução pendente.
 
 ## Decisão por tópico
 
-Escolha uma aula `principal` como ponto de partida. Use `alternativa` para outra explicação do mesmo conteúdo e `complementar` para uma abordagem que acrescente uma operação, aplicação ou recorte distinto. Justifique cada vínculo e evite mais de duas indicações sem uma necessidade específica. Permita somente um complemento quando faltar uma introdução adequada.
+Escolha uma aula `principal` como ponto de partida. Use `alternativa` para outra explicação do mesmo conteúdo e `complementar` para uma abordagem que acrescente uma operação, aplicação ou recorte distinto. Prefira até duas indicações. Se o objetivo exigir várias operações ou casos distintos, compare com uma aula abrangente ou playlist específica. Aceite mais aulas quando cada uma cobrir uma necessidade identificada. Justifique o conjunto e ordene os complementos no catálogo. Um tópico superior pode funcionar como índice quando os subtópicos já organizam a aprendizagem.
+
+### Suficiência do conjunto
+
+Defina o que o estudante deve conseguir fazer e compare com as evidências de todas as aulas vinculadas. Examine também os subtópicos quando o objetivo for integrador. Registre o recorte e qualquer lacuna, sem atribuir à aula o que só consta no título do módulo.
+
+| Estado | Decisão editorial |
+| --- | --- |
+| `pendente` | Ainda falta avaliar o conjunto. |
+| `parcial` | Há uma lacuna identificada no objetivo. Especifique o que falta. |
+| `prevista` | As evidências disponíveis contemplam o recorte proposto, sujeito a conferência audiovisual. |
+| `confirmada` | Após revisão integral de todas as aulas vinculadas, o revisor confirmou explicações corretas e suficientes para o objetivo. |
+
+A reprodução confirmada significa que o vídeo começou a tocar sem conta ou assinatura. O método `integral` exige assistir ao conteúdo completo. O validador rejeita suficiência confirmada se algum vídeo vinculado ainda não teve revisão integral. A decisão pedagógica exige conferência humana. Reavalie o conjunto ao substituir ou retirar links.
 
 Compare URLs, IDs do vídeo na publicação, títulos e autoria para identificar versões da mesma aula. Reutilize o registro e acrescente o vínculo conforme o [contrato](DATA_SCHEMA.md). Siga a [política de direitos](CONTENT_POLICY.md). Use apenas links diretos, sem cópia da mídia, incorporação ou parâmetros de rastreamento. Não presuma que a licença do portal cobre vídeos de terceiros.
 

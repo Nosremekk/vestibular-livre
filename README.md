@@ -6,7 +6,7 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 A [auditoria de Matemática do ENEM 2026](research/enem/2026.md) mapeou as 33 unidades identificadas no anexo da matriz para 61 tópicos e subtópicos. O catálogo registra as sete competências e as trinta habilidades da área. A cobertura mede a documentação curricular. A interface permite navegar pelo currículo e marcar tópicos concluídos no navegador. Ainda não há questões cadastradas.
 
-A [curadoria inicial](research/enem/videoaulas-04a.md) reúne 17 videoaulas em 15 tópicos de Aritmética, Razão e proporcionalidade e Matemática financeira. Os links levam às publicações das instituições. A seleção se baseia nas descrições pedagógicas. A reprodução ainda precisa de conferência.
+A [curadoria inicial](research/enem/videoaulas-04a.md) reúne 25 videoaulas em 15 tópicos de Aritmética, Razão e proporcionalidade e Matemática financeira. Os links levam às publicações das instituições. A [revisão de suficiência](research/enem/videoaulas-04a.md#suficiência-por-tópico) identificou lacunas em quatro tópicos. Os pareceres usam as descrições das instituições. A reprodução e a revisão integral permanecem pendentes.
 
 Consulte a [metodologia](docs/CURRICULUM_AUDIT.md), o [inventário dos quatro exames](docs/SOURCES.md) e o [roteiro](docs/ROADMAP.md). A conferência opcional do PDF está descrita no relatório da auditoria.
 
