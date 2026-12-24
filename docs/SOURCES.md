@@ -1,18 +1,16 @@
 # Registro de fontes oficiais
 
-## Inventário preliminar da Etapa 02A
+## Inventário da Etapa 02A
 
-Em 24/12/2026, o proxy de rede recusou a conexão HTTPS aos seis endereços de partida com código 403 no túnel CONNECT. O bloqueio ocorreu antes de receber qualquer resposta dos portais. A data registra a tentativa de acesso. Não houve consulta ao conteúdo dos originais.
+Consulta em 24/12/2026. Os inventários registram URLs diretas, instituições, datas identificáveis, alterações, passagens aplicáveis e lacunas. A verificação se limita aos trechos descritos.
 
-| Exame | Edição investigada | Instituição de partida | Situação e lacunas |
-| --- | --- | --- | --- |
-| ENEM | 2026 e busca de edição posterior | Inep | [Matriz e ato de aplicação inacessíveis](../research/enem/2026.md) |
-| FUVEST | Ingresso em 2027 | Fuvest e USP | [Programa e atos pendentes](../research/fuvest/2027.md) |
-| UNESP | Ingresso em 2027 | Fundação Vunesp e Unesp | [Processo e anexos pendentes](../research/unesp/2027.md) |
-| UNICAMP | Ingresso em 2027 | Comvest e Unicamp | [Programa e leituras pendentes](../research/unicamp/2027.md) |
+| Exame | Edição e fundamento | Inventário e pendências |
+| --- | --- | --- |
+| ENEM | 2026, edital regular nº 64, item 3.1 | [Inep e MEC](../research/enem/2026.md). Matriz, edital e três retificações conferidos. Amostra de Matemática vinculada ao PDF do edital. |
+| FUVEST | Ingresso em 2027 identificado pela PRG-USP | [USP e FUVEST](../research/fuvest/2027.md). Dois links oficiais localizados. Originais e programa ainda pendentes. |
+| UNESP | Ingresso em 2027, Resolução nº 26, art. 13 | [Unesp e Vunesp](../research/unesp/2027.md). Programa por remissão a três bases, com verificação parcial dessas versões. |
+| UNICAMP | Ingresso em 2027, Resolução GR-022, art. 18 | [Unicamp e Comvest](../research/unicamp/2027.md). Programa, alteração, manual, leituras e redação conferidos nos trechos descritos. |
 
-Os anos orientam a busca. Nenhuma edição foi validada como a mais recente aplicável. Nenhum documento foi autenticado. Não foi possível determinar se há retificações ou outras publicações posteriores. Uma tentativa bloqueada não permite concluir que uma fonte não foi publicada.
+As edições estaduais foram pesquisadas para o vestibular regular. Apenas os documentos que sustentam diretamente um vínculo curricular entram no [catálogo](../data/catalogo.json). As demais fontes ficam no inventário, inclusive os atos que demonstram vigência.
 
-## Registro por original
-
-Seguir a [metodologia](CURRICULUM_AUDIT.md) e manter cada ficha no inventário do vestibular. Registrar título oficial, exame, edição, instituição, tipo, publicação quando identificada, consulta, URL direta, retificações e respectivos efeitos, situação da leitura, aplicabilidade e contribuição para a definição do programa. Vincular o ID do catálogo se o documento for usado na amostra. Manter as URLs de descoberta separadas das referências efetivamente usadas.
+Para atualizar o registro, siga a [metodologia](CURRICULUM_AUDIT.md). Registre as limitações de consulta separadamente da ausência confirmada de um documento. Preserve os originais nas instituições responsáveis.

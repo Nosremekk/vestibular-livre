@@ -1,17 +1,279 @@
 {
   "vestibulares": [
-    { "id": "enem", "nome": "ENEM" },
-    { "id": "fuvest", "nome": "FUVEST" },
-    { "id": "unesp", "nome": "UNESP" },
-    { "id": "unicamp", "nome": "UNICAMP" }
+    {
+      "id": "enem",
+      "nome": "ENEM"
+    },
+    {
+      "id": "fuvest",
+      "nome": "FUVEST"
+    },
+    {
+      "id": "unesp",
+      "nome": "UNESP"
+    },
+    {
+      "id": "unicamp",
+      "nome": "UNICAMP"
+    }
   ],
-  "edicoes": [],
-  "disciplinas": [],
-  "topicos": [],
-  "competencias": [],
-  "habilidades": [],
-  "documentos": [],
-  "cobertura": [],
+  "edicoes": [
+    {
+      "id": "enem-2026",
+      "nome": "ENEM 2026",
+      "vestibular": "enem"
+    }
+  ],
+  "disciplinas": [
+    {
+      "id": "matematica",
+      "nome": "Matemática"
+    }
+  ],
+  "topicos": [
+    {
+      "id": "operacoes-em-conjuntos-numericos",
+      "nome": "Operações em conjuntos numéricos",
+      "disciplina": "matematica",
+      "requisitos": []
+    },
+    {
+      "id": "razoes",
+      "nome": "Razões",
+      "disciplina": "matematica",
+      "requisitos": []
+    },
+    {
+      "id": "proporcoes",
+      "nome": "Proporções",
+      "disciplina": "matematica",
+      "requisitos": [
+        "razoes"
+      ]
+    },
+    {
+      "id": "porcentagem",
+      "nome": "Porcentagem",
+      "disciplina": "matematica",
+      "requisitos": [
+        "razoes"
+      ]
+    },
+    {
+      "id": "juros",
+      "nome": "Juros",
+      "disciplina": "matematica",
+      "requisitos": [
+        "porcentagem"
+      ]
+    },
+    {
+      "id": "dependencia-entre-grandezas",
+      "nome": "Dependência entre grandezas",
+      "disciplina": "matematica",
+      "requisitos": []
+    },
+    {
+      "id": "proporcionalidade-direta",
+      "nome": "Proporcionalidade direta",
+      "disciplina": "matematica",
+      "requisitos": [
+        "proporcoes"
+      ],
+      "pai": "dependencia-entre-grandezas"
+    },
+    {
+      "id": "proporcionalidade-inversa",
+      "nome": "Proporcionalidade inversa",
+      "disciplina": "matematica",
+      "requisitos": [
+        "proporcoes"
+      ],
+      "pai": "dependencia-entre-grandezas"
+    },
+    {
+      "id": "principios-de-contagem",
+      "nome": "Princípios de contagem",
+      "disciplina": "matematica",
+      "requisitos": []
+    }
+  ],
+  "competencias": [
+    {
+      "id": "enem-2026-mat-c1",
+      "nome": "Significados dos números naturais, inteiros, racionais e reais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 1"
+      }
+    },
+    {
+      "id": "enem-2026-mat-c4",
+      "nome": "Variação de grandezas em situações cotidianas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 4"
+      }
+    }
+  ],
+  "habilidades": [
+    {
+      "id": "enem-2026-mat-h1",
+      "nome": "Reconhecer significados e representações de números e operações em contexto social",
+      "competencia": "enem-2026-mat-c1",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 1, H1"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h2",
+      "nome": "Identificar padrões numéricos ou princípios de contagem",
+      "competencia": "enem-2026-mat-c1",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 1, H2"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h15",
+      "nome": "Identificar relações de dependência entre grandezas",
+      "competencia": "enem-2026-mat-c4",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 4, H15"
+      }
+    },
+    {
+      "id": "enem-2026-mat-h16",
+      "nome": "Resolver problemas de variação direta ou inversamente proporcional",
+      "competencia": "enem-2026-mat-c4",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 4, H16"
+      }
+    }
+  ],
+  "documentos": [
+    {
+      "id": "enem-2026-matriz",
+      "nome": "Matriz de Referência ENEM",
+      "orgao": "Inep",
+      "edicao": "enem-2026",
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf"
+    }
+  ],
+  "cobertura": [
+    {
+      "id": "enem-2026-operacoes-em-conjuntos-numericos",
+      "topico": "operacoes-em-conjuntos-numericos",
+      "edicao": "enem-2026",
+      "origem": "programa",
+      "habilidades": [
+        "enem-2026-mat-h1"
+      ],
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias, Conhecimentos numéricos, operações em conjuntos numéricos (naturais, inteiros, racionais e reais)"
+      }
+    },
+    {
+      "id": "enem-2026-razoes",
+      "topico": "razoes",
+      "edicao": "enem-2026",
+      "origem": "programa",
+      "habilidades": [],
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias, Conhecimentos numéricos, razões e proporções"
+      }
+    },
+    {
+      "id": "enem-2026-proporcoes",
+      "topico": "proporcoes",
+      "edicao": "enem-2026",
+      "origem": "programa",
+      "habilidades": [],
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias, Conhecimentos numéricos, razões e proporções"
+      }
+    },
+    {
+      "id": "enem-2026-porcentagem",
+      "topico": "porcentagem",
+      "edicao": "enem-2026",
+      "origem": "programa",
+      "habilidades": [],
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias, Conhecimentos numéricos, porcentagem e juros"
+      }
+    },
+    {
+      "id": "enem-2026-juros",
+      "topico": "juros",
+      "edicao": "enem-2026",
+      "origem": "programa",
+      "habilidades": [],
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias, Conhecimentos numéricos, porcentagem e juros"
+      }
+    },
+    {
+      "id": "enem-2026-dependencia-entre-grandezas",
+      "topico": "dependencia-entre-grandezas",
+      "edicao": "enem-2026",
+      "origem": "programa",
+      "habilidades": [
+        "enem-2026-mat-h15"
+      ],
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias, Conhecimentos numéricos, relações de dependência entre grandezas"
+      }
+    },
+    {
+      "id": "enem-2026-proporcionalidade-direta",
+      "topico": "proporcionalidade-direta",
+      "edicao": "enem-2026",
+      "origem": "programa",
+      "habilidades": [
+        "enem-2026-mat-h16"
+      ],
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias, Conhecimentos numéricos, relações de dependência entre grandezas e PDF p. 6, competência de área 4, H16"
+      }
+    },
+    {
+      "id": "enem-2026-proporcionalidade-inversa",
+      "topico": "proporcionalidade-inversa",
+      "edicao": "enem-2026",
+      "origem": "programa",
+      "habilidades": [
+        "enem-2026-mat-h16"
+      ],
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias, Conhecimentos numéricos, relações de dependência entre grandezas e PDF p. 6, competência de área 4, H16"
+      }
+    },
+    {
+      "id": "enem-2026-principios-de-contagem",
+      "topico": "principios-de-contagem",
+      "edicao": "enem-2026",
+      "origem": "programa",
+      "habilidades": [
+        "enem-2026-mat-h2"
+      ],
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias, Conhecimentos numéricos, princípios de contagem"
+      }
+    }
+  ],
   "materiais": [],
   "questoes": [],
   "gabaritos": [],

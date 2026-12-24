@@ -11,11 +11,14 @@ O Astro compila `src/pages/` em HTML estático. O Nginx serve `dist/`. A página
 
 O executor nativo do Node lê os testes TypeScript em `tests/`. A verificação estática usa `@astrojs/check`, TypeScript e tipos do Node. O GitHub Actions repete o fluxo local em pushes e pedidos de alteração.
 
+## Pesquisa
+
+Os registros em [research](SOURCES.md) guardam o inventário por exame e edição e as decisões de interpretação. Apenas os dados validados do catálogo integram o fluxo de compilação.
+
 ## Diretórios reservados
 
 Crie cada diretório quando houver o primeiro arquivo útil.
 
-- `research/{enem,fuvest,unesp,unicamp}/` para análises por edição e notas de proveniência.
 - `data/{exams,subjects,topics,resources,questions}/` para particionar o catálogo por entidade se o volume exigir. Preserve um índice central e a validação entre arquivos.
 - `scripts/{audit,import,validate}/` para futuras rotinas Python 3 de auditoria, importação, classificação e conferência de lotes.
 - `src/components/` e `src/layouts/` para elementos e estruturas recorrentes. `src/types/` para contratos compartilhados que não sejam inferidos do esquema.

@@ -4,7 +4,7 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 ## Estado do projeto
 
-O projeto tem uma página provisória e um catálogo que identifica ENEM (prioridade), FUVEST, UNESP e UNICAMP. A Etapa 02A definiu a [metodologia de auditoria](docs/CURRICULUM_AUDIT.md) e reforçou os validadores. A [verificação das fontes](docs/SOURCES.md) e a [amostra de Matemática](research/enem/2026.md) estão pendentes. Trilhas, aulas, questões e progresso local permanecem no [roteiro](docs/ROADMAP.md).
+A página pública é provisória. A Etapa 02A contém uma [amostra de nove tópicos de Matemática do ENEM 2026](research/enem/2026.md) no catálogo, com evidências e decisões pedagógicas. A [metodologia](docs/CURRICULUM_AUDIT.md) orienta a revisão. O [inventário dos quatro exames](docs/SOURCES.md) registra pendências de acesso da FUVEST e de verificação das bases da UNESP. A cobertura integral, as trilhas, as aulas, as questões e o progresso local continuam no [roteiro](docs/ROADMAP.md).
 
 ## Desenvolvimento local
 
