@@ -1,12 +1,18 @@
 # Registro de fontes oficiais
 
-Pontos de partida institucionais para localizar documentos por edição.
+## Inventário preliminar da Etapa 02A
 
-| Vestibular | Responsável e portal | Procurar |
-| --- | --- | --- |
-| ENEM | [Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem) | Edital, matrizes, provas e gabaritos |
-| FUVEST | [Fuvest](https://www.fuvest.br/) | Programa, manual e acervo de provas |
-| UNESP | [Fundação Vunesp](https://www.vunesp.com.br/) | Seleção da Unesp, manual e provas |
-| UNICAMP | [Comvest](https://www.comvest.unicamp.br/) | Edital, programas e provas anteriores |
+Em 24/12/2026, o proxy de rede recusou a conexão HTTPS aos seis endereços de partida com código 403 no túnel CONNECT. O bloqueio ocorreu antes de receber qualquer resposta dos portais. A data registra a tentativa de acesso. Não houve consulta ao conteúdo dos originais.
 
-Ainda não há documentos auditados por edição. Na pesquisa, anote data de consulta, versão e eventuais retificações. Cadastre o endereço direto do documento, órgão e edição antes de vincular evidências. Evite citar apenas a página inicial de um portal.
+| Exame | Edição investigada | Instituição de partida | Situação e lacunas |
+| --- | --- | --- | --- |
+| ENEM | 2026 e busca de edição posterior | Inep | [Matriz e ato de aplicação inacessíveis](../research/enem/2026.md) |
+| FUVEST | Ingresso em 2027 | Fuvest e USP | [Programa e atos pendentes](../research/fuvest/2027.md) |
+| UNESP | Ingresso em 2027 | Fundação Vunesp e Unesp | [Processo e anexos pendentes](../research/unesp/2027.md) |
+| UNICAMP | Ingresso em 2027 | Comvest e Unicamp | [Programa e leituras pendentes](../research/unicamp/2027.md) |
+
+Os anos orientam a busca. Nenhuma edição foi validada como a mais recente aplicável. Nenhum documento foi autenticado. Não foi possível determinar se há retificações ou outras publicações posteriores. Uma tentativa bloqueada não permite concluir que uma fonte não foi publicada.
+
+## Registro por original
+
+Seguir a [metodologia](CURRICULUM_AUDIT.md) e manter cada ficha no inventário do vestibular. Registrar título oficial, exame, edição, instituição, tipo, publicação quando identificada, consulta, URL direta, retificações e respectivos efeitos, situação da leitura, aplicabilidade e contribuição para a definição do programa. Vincular o ID do catálogo se o documento for usado na amostra. Manter as URLs de descoberta separadas das referências efetivamente usadas.

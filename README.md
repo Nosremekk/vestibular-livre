@@ -4,7 +4,7 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 ## Estado do projeto
 
-A Etapa 01 entrega a estrutura técnica, o modelo de dados e uma página provisória. O cadastro inicial identifica ENEM (prioridade), FUVEST, UNESP e UNICAMP. A cobertura curricular, as trilhas, as aulas, as questões e o progresso local estão [planejados](docs/ROADMAP.md).
+O projeto tem uma página provisória e um catálogo que identifica ENEM (prioridade), FUVEST, UNESP e UNICAMP. A Etapa 02A definiu a [metodologia de auditoria](docs/CURRICULUM_AUDIT.md) e reforçou os validadores. A [verificação das fontes](docs/SOURCES.md) e a [amostra de Matemática](research/enem/2026.md) estão pendentes. Trilhas, aulas, questões e progresso local permanecem no [roteiro](docs/ROADMAP.md).
 
 ## Desenvolvimento local
 
