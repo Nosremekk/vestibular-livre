@@ -2899,6 +2899,302 @@
           "justificativa": "Explica o efeito de uma condição pela redução do espaço amostral."
         }
       ]
+    },
+    {
+      "id": "obmep-v1240",
+      "nome": "Conceitos Básicos",
+      "tipo": "videoaula",
+      "autor": "Maurício Carvalho",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=99#v1240",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "representacao-dados",
+          "prioridade": "principal",
+          "justificativa": "Trabalha a organização dos valores e a tabela de frequências absolutas e relativas."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1241",
+      "nome": "Representação Gráfica",
+      "tipo": "videoaula",
+      "autor": "Maurício Carvalho",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=99#v1241",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "representacao-dados",
+          "prioridade": "complementar",
+          "justificativa": "Mostra maneiras diferentes de representar a mesma informação em gráficos."
+        }
+      ]
+    },
+    {
+      "id": "dge-ler-e-interpretar-graficos-e-tabelas-medidas-de-localizacao-media-moda-e-percentis",
+      "nome": "Ler e interpretar gráficos e tabelas; Medidas de localização: Média, moda e percentis",
+      "tipo": "videoaula",
+      "autor": "#EstudoEmCasa e RTP",
+      "plataforma": "#EstudoEmCasa@",
+      "endereco": "https://estudoemcasaapoia.dge.mec.pt/recurso/ler-e-interpretar-graficos-e-tabelas-medidas-de-localizacao-media-moda-e-percentis",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "analise-dados",
+          "prioridade": "principal",
+          "justificativa": "Relaciona a interpretação de tabelas e gráficos às medidas de localização."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1242",
+      "nome": "O Gráfico de Setores",
+      "tipo": "videoaula",
+      "autor": "Maurício Carvalho",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=99#v1242",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "analise-dados",
+          "prioridade": "complementar",
+          "justificativa": "Compara gráficos de setores com todos os votos e com apenas os votos válidos, mudando o denominador."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1243",
+      "nome": "A Média Aritmética",
+      "tipo": "videoaula",
+      "autor": "Maurício Carvalho",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=99#v1243",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "medias",
+          "prioridade": "principal",
+          "justificativa": "Introduz a média aritmética como medida de posição do cotidiano."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1244",
+      "nome": "A Média Aritmética Ponderada",
+      "tipo": "videoaula",
+      "autor": "Maurício Carvalho",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=99#v1244",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "medias",
+          "prioridade": "complementar",
+          "justificativa": "Explica como a ponderação modifica a média aritmética."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v756",
+      "nome": "Aula 3: Fixação I",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinicius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=64#v756",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "medias",
+          "prioridade": "complementar",
+          "justificativa": "Aplica média e mediana a dois exercícios e discute a diferença entre essas medidas."
+        },
+        {
+          "topico": "mediana",
+          "prioridade": "complementar",
+          "justificativa": "Compara a mediana à média aritmética por meio de dois exercícios."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1245",
+      "nome": "Mediana e Moda",
+      "tipo": "videoaula",
+      "autor": "Maurício Carvalho",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=99#v1245",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "moda",
+          "prioridade": "principal",
+          "justificativa": "Apresenta a moda entre as medidas de posição e distingue o conceito de mediana."
+        },
+        {
+          "topico": "mediana",
+          "prioridade": "principal",
+          "justificativa": "Introduz o conceito de mediana entre as medidas de posição."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v757",
+      "nome": "Aula 04:Fixação II",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinicius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=64#v757",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "moda",
+          "prioridade": "complementar",
+          "justificativa": "Exercita a identificação da moda em conjunto com o cálculo das demais medidas centrais."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1248",
+      "nome": "Desvio Médio",
+      "tipo": "videoaula",
+      "autor": "Maurício Carvalho",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=99#v1248",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "desvios",
+          "prioridade": "principal",
+          "justificativa": "Introduz o desvio médio como medida de dispersão."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1247",
+      "nome": "Amplitude e Distância Interquartil",
+      "tipo": "videoaula",
+      "autor": "Maurício Carvalho",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=99#v1247",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "desvios",
+          "prioridade": "complementar",
+          "justificativa": "Mostra por que amostras com a mesma média, moda e mediana podem ter dispersões distintas."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1249",
+      "nome": "Variância e Desvio Padrão",
+      "tipo": "videoaula",
+      "autor": "Maurício Carvalho",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=99#v1249",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "variancia",
+          "prioridade": "principal",
+          "justificativa": "Apresenta variância e desvio padrão no estudo da dispersão."
+        }
+      ]
+    },
+    {
+      "id": "dge-variancia-e-desvio-padrao-com-recurso-calculadora",
+      "nome": "Variância e desvio padrão com recurso à calculadora",
+      "tipo": "videoaula",
+      "autor": "#EstudoEmCasa e RTP",
+      "plataforma": "#EstudoEmCasa@",
+      "endereco": "https://estudoemcasaapoia.dge.mec.pt/recurso/variancia-e-desvio-padrao-com-recurso-calculadora",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "variancia",
+          "prioridade": "complementar",
+          "justificativa": "Trabalha o cálculo das duas medidas com recurso à calculadora."
+        }
+      ]
     }
   ],
   "questoes": [],
@@ -2999,6 +3295,41 @@
       "id": "probabilidade",
       "suficiencia": "prevista",
       "justificativa": "A sequência distingue eventos, modelos finitos e equiprobabilidade. Os complementos tratam de problemas, união de eventos disjuntos, complemento e restrição do espaço amostral."
+    },
+    {
+      "id": "representacao-dados",
+      "suficiencia": "prevista",
+      "justificativa": "O aluno pode organizar frequências em tabela e comparar representações dos mesmos dados em barras, segmentos e setores."
+    },
+    {
+      "id": "analise-dados",
+      "suficiencia": "prevista",
+      "justificativa": "A leitura de tabelas e gráficos é seguida da comparação de duas bases de cálculo para uma mesma eleição."
+    },
+    {
+      "id": "medias",
+      "suficiencia": "prevista",
+      "justificativa": "A média aritmética e sua forma ponderada são apresentadas separadamente. Os exercícios contrastam a média simples com a mediana."
+    },
+    {
+      "id": "moda",
+      "suficiencia": "prevista",
+      "justificativa": "O conceito é seguido de exercícios que confrontam moda, média e mediana no mesmo contexto."
+    },
+    {
+      "id": "mediana",
+      "suficiencia": "prevista",
+      "justificativa": "A definição e os problemas de comparação com a média dão suporte ao cálculo e à interpretação da mediana."
+    },
+    {
+      "id": "desvios",
+      "suficiencia": "parcial",
+      "justificativa": "A comparação de amostras motiva o estudo da dispersão e a aula de desvio médio introduz a medida agregada. Falta evidência de cálculo e interpretação de cada diferença com sinal em relação à média."
+    },
+    {
+      "id": "variancia",
+      "suficiencia": "parcial",
+      "justificativa": "Há introdução à variância e ao desvio padrão e apoio ao cálculo com calculadora. Falta confirmar um exemplo de cálculo manual a partir dos desvios quadráticos e sua interpretação."
     }
   ]
 }
