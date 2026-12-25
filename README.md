@@ -6,7 +6,7 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 A [auditoria de Matemática do ENEM 2026](research/enem/2026.md) mapeou as 33 unidades identificadas no anexo da matriz para 61 tópicos e subtópicos. O catálogo registra as sete competências e as trinta habilidades da área. A cobertura mede a documentação curricular. A interface permite navegar pelo currículo e marcar tópicos concluídos no navegador. Ainda não há questões cadastradas.
 
-A [curadoria inicial](research/enem/videoaulas-04a.md) reúne 25 videoaulas em 15 tópicos de Aritmética, Razão e proporcionalidade e Matemática financeira. Os links levam às publicações das instituições. A [revisão de suficiência](research/enem/videoaulas-04a.md#suficiência-por-tópico) identificou lacunas em quatro tópicos. Os pareceres usam as descrições das instituições. A reprodução e a revisão integral permanecem pendentes.
+A [curadoria de videoaulas](research/enem/videoaulas-04b.md) reúne 140 publicações para os 61 tópicos. Há 59 tópicos com indicação principal e dois apenas com complemento. Pelas descrições institucionais, a suficiência é prevista em 54 tópicos e parcial em sete. A reprodução e a revisão integral das aulas ainda estão pendentes.
 
 Consulte a [metodologia](docs/CURRICULUM_AUDIT.md), o [inventário dos quatro exames](docs/SOURCES.md) e o [roteiro](docs/ROADMAP.md). A conferência opcional do PDF está descrita no relatório da auditoria.
 
@@ -21,7 +21,7 @@ npm ci
 npm run dev
 ```
 
-Abra o endereço indicado pelo Astro e siga **ENEM → Matemática**. Abra um eixo, marque a caixa de um tópico e recarregue para conferir o progresso. Abra **Operações com números inteiros** para conferir as aulas e **Sequências numéricas** para ver um tópico sem material.
+Abra o endereço indicado pelo Astro e siga **ENEM → Matemática**. Abra um eixo, marque a caixa de um tópico e recarregue para conferir o progresso. Consulte **Progressões** para ver a sequência de aulas de PA e PG. Cada link leva à publicação original.
 
 Para visualizar a versão estática, execute `npm run build` e depois `npm run preview`. Use o endereço impresso no terminal. Desenvolvimento e prévia normalmente usam portas diferentes e, nesse caso, mantêm históricos separados. Consulte as [rotas e instruções para incluir conteúdo](docs/ARCHITECTURE.md).
 
