@@ -1,0 +1,43 @@
+# Curadoria de questões
+
+O [índice histórico](../research/enem/questoes.md) registra onde localizar cada item e como a equipe o relaciona aos tópicos. O [contrato](DATA_SCHEMA.md) define os campos. A prova e o gabarito são fontes distintas. A classificação é editorial e não altera a matriz ou a cobertura de programa.
+
+## Seleção dos documentos
+
+1. Abra a edição no [acervo de provas e gabaritos do Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/). Procure o segundo dia da aplicação regular impressa nacional. Exclua aplicações regionais, digitais, reaplicações, PPL e versões adaptadas.
+2. Use um único caderno de referência por edição, modalidade e dia. De 2022 a 2026 foi o 7 azul. Confira o cabeçalho da seção, a capa, os rodapés, a área, a faixa numérica e o cabeçalho do gabarito. Uma cor diferente pode reordenar itens. Não faça uma segunda importação por cor nem associe números de cadernos diferentes sem uma correspondência oficial.
+3. Salve o par em diretório temporário fora do repositório com os nomes originais. Registre os endereços dos links efetivamente publicados, data e SHA-256. Confira retificações no acervo. Se o conteúdo mudar, interrompa a atualização, compare as versões e documente a alteração antes de substituir o hash.
+4. Só inclua código de item após confirmar a correspondência oficial. O número impresso e o ID interno não são códigos do Inep. Não houve necessidade de consultar microdados para construir este índice. Não importe registros de participantes.
+
+## Extração local
+
+Use Python 3.10 ou superior e `pdftotext` do Poppler. Na raiz do projeto, indique o diretório que contém o par de PDFs. O exemplo confere uma edição já catalogada.
+
+```sh
+ano=2026
+pasta=/tmp/enem
+python3 scripts/audit/questoes_enem.py "$ano" \
+  "$pasta/${ano}_PV_impresso_D2_CD7.pdf" \
+  "$pasta/${ano}_GB_impresso_D2_CD7.pdf" \
+  --conferir data/catalogo.json > "$pasta/$ano.json"
+```
+
+Para uma edição nova, omita `--conferir data/catalogo.json` na primeira leitura. A saída JSON temporária contém os hashes, a edição, os números, os localizadores e o gabarito. O script não grava no catálogo. Uma falha produz código de saída diferente de zero. Descarte saídas incompletas.
+
+- O extrator reconhece o formato auditado de 136 a 180 pela capa. Localiza cabeçalhos mesmo com letras espaçadas. Usa a ordem dos números porque a extração por linha intercala colunas.
+- `inicio` e `fimExclusivo` usam página física do PDF, linha e coluna do texto em modo layout, a partir de 1. O próximo cabeçalho delimita o fim lógico. Para a última questão, o limite é o início da contracapa. As coordenadas não servem para recortar texto linearmente. Mudanças de coluna podem fazer a linha diminuir na mesma página.
+- O gabarito vem da última coluna numerada de cada linha. Vincule por número. Nunca complete uma lacuna por cálculo. Preserve a anulação sem alternativa, inclusive quando a questão admitir classificação temática.
+- Cabeçalhos ou respostas ausentes, repetidos, fora da faixa ou saltos de páginas exigem investigação. Confira a capa visualmente mesmo com extração bem-sucedida. Em 2023 o ano da prova não aparece na camada de texto.
+- Abra as páginas originais e confira todos os limites, as duas colunas, figuras, tabelas, fórmulas, unidades e alternativas. Nas cinco provas cada questão coube numa página. O modo de conferência exige essa condição e compara o par de hashes, números, páginas, situação e resposta com o catálogo. Para um novo formato ou item em várias páginas, revise o extrator e os testes antes de importar.
+
+## Classificação e revisão
+
+Escolha o tópico mais específico que descreve a operação decisiva. Por exemplo, se o gráfico fornece os dados para calcular a mediana, priorize mediana. Registre análise de dados como secundária apenas quando a construção da série também exigir uma decisão relevante. Um cálculo incidental não basta.
+
+Registre a ação matemática em uma frase própria. Se duas leituras forem razoáveis, explique a escolha em `ambiguidade`. Quando a taxonomia não sustentar uma escolha, mantenha o item pendente com justificativa e sem tópicos. Classificar uma anulada descreve a tarefa, sem propor resposta ou motivo oficial. Não atribua habilidade, dificuldade ou nota TRI por inferência.
+
+Para incorporar um lote, reutilize ou crie a edição, identifique o par de documentos e registre as questões e os gabaritos. Não acrescente vínculos a `cobertura` por causa do índice. Conte separadamente os itens impressos, as anulações e as pendências. Atualize o relatório anual e a distribuição dos principais. Compare a coluna do PDF com a transcrição ordenada e atualize o teste de regressão apenas após essa conferência. Execute novamente o script com `--conferir` e rode `npm run verify`. Na revisão do PR, uma segunda pessoa deve conferir os vínculos, sobretudo anulações, escolhas ambíguas e pendências.
+
+## Direitos e localização
+
+Use a URL da prova com o fragmento `#page=N` e indique ano, caderno e número para leitores que ignoram o fragmento. O índice não incorpora os PDFs, textos, alternativas ou ilustrações. A publicação no acervo não resolve os direitos das obras citadas. Para eventual hospedagem na VPS, verifique a autorização ou outra base jurídica para o documento e os elementos de terceiros, preserve créditos e condições e arquive os comprovantes fora do Git. Use o [acervo separado](DEPLOYMENT.md) somente depois dessa análise. Em caso de dúvida, mantenha o link institucional conforme a [política de conteúdo](CONTENT_POLICY.md).
