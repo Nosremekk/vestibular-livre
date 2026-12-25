@@ -2402,7 +2402,7 @@
       "plataforma": "Portal da OBMEP",
       "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=57#v630",
       "verificacao": {
-        "data": "2026-12-24",
+        "data": "2026-12-25",
         "publicacao": "confirmada",
         "reproducao": "pendente",
         "metodo": "descricao"
@@ -2413,6 +2413,11 @@
           "topico": "razoes",
           "prioridade": "principal",
           "justificativa": "Compara grandezas em exemplos de escala, velocidade média e densidade."
+        },
+        {
+          "topico": "escalas",
+          "prioridade": "complementar",
+          "justificativa": "Situa a escala entre exemplos de razões e introduz a razão inversa."
         }
       ]
     },
@@ -3349,6 +3354,566 @@
           "justificativa": "Resolve problemas de função afim com interpretação de gráfico e tabela."
         }
       ]
+    },
+    {
+      "id": "obmep-v621",
+      "nome": "Figuras planas e espaciais",
+      "tipo": "videoaula",
+      "autor": "Bruno Vianna",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=56#v621",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "figuras-planas",
+          "prioridade": "principal",
+          "justificativa": "Contrasta figuras planas e espaciais e apresenta a representação de objetos no plano."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v125",
+      "nome": "Classificação de triângulos",
+      "tipo": "videoaula",
+      "autor": "Marcos Paulo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=17#v125",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "figuras-planas",
+          "prioridade": "complementar",
+          "justificativa": "Classifica triângulos pelos lados e pelos ângulos."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v304",
+      "nome": "Paralelogramos especiais",
+      "tipo": "videoaula",
+      "autor": "Marcos Paulo / Maurício Carvalho",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=31#v304",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "figuras-planas",
+          "prioridade": "complementar",
+          "justificativa": "Distingue paralelogramos especiais por propriedades e definições equivalentes."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v164",
+      "nome": "Área de Figuras Planas – Parte 1: Retângulos",
+      "tipo": "videoaula",
+      "autor": "Gustavo Adolfo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=20#v164",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "areas",
+          "prioridade": "principal",
+          "justificativa": "Introduz área e calcula a de quadrados e retângulos."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v165",
+      "nome": "Área de Figuras Planas – Parte 2: Paralelogramos e Triângulos",
+      "tipo": "videoaula",
+      "autor": "Gustavo Adolfo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=20#v165",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "areas",
+          "prioridade": "complementar",
+          "justificativa": "Deduz formas de calcular áreas de paralelogramos e triângulos."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v166",
+      "nome": "Área de Figuras Planas – Parte 3: Losangos, Trapézios, Polígonos Regulares de n Lados e Círculos",
+      "tipo": "videoaula",
+      "autor": "Gustavo Adolfo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=20#v166",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "areas",
+          "prioridade": "complementar",
+          "justificativa": "Estende o cálculo a losangos, trapézios e polígonos regulares e relaciona estes últimos ao círculo."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v113",
+      "nome": "Ângulos",
+      "tipo": "videoaula",
+      "autor": "Marcos Paulo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=17#v113",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "angulos",
+          "prioridade": "principal",
+          "justificativa": "Relaciona volta completa e meia volta às medidas de ângulos em graus."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v114",
+      "nome": "Ângulos Consecutivos e Adjacentes. Ângulos Suplementares",
+      "tipo": "videoaula",
+      "autor": "Marcos Paulo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=17#v114",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "angulos",
+          "prioridade": "complementar",
+          "justificativa": "Distingue ângulos consecutivos, adjacentes e suplementares."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v115",
+      "nome": "Ângulos Opostos pelo Vértice. Bissetriz de um Ângulo",
+      "tipo": "videoaula",
+      "autor": "Marcos Paulo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=17#v115",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "angulos",
+          "prioridade": "complementar",
+          "justificativa": "Trata de ângulos opostos pelo vértice, bissetriz e complementaridade."
+        },
+        {
+          "topico": "posicoes-de-retas",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona perpendicularidade e ângulo reto."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v112",
+      "nome": "Posição Relativa entre Retas",
+      "tipo": "videoaula",
+      "autor": "Marcos Paulo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=17#v112",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "posicoes-de-retas",
+          "prioridade": "principal",
+          "justificativa": "Distingue retas paralelas de concorrentes e aborda a posição de um ponto em relação à reta."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v130",
+      "nome": "Congruência de triângulos",
+      "tipo": "videoaula",
+      "autor": "Marcos Paulo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=30#v130",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "congruencia-triangulos",
+          "prioridade": "principal",
+          "justificativa": "Introduz o que significa dois triângulos serem congruentes."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v131",
+      "nome": "Caso de congruência LLL",
+      "tipo": "videoaula",
+      "autor": "Marcos Paulo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=30#v131",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "congruencia-triangulos",
+          "prioridade": "complementar",
+          "justificativa": "Examina o critério lado-lado-lado construindo um triângulo a partir das três medidas."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v132",
+      "nome": "Casos de congruência LAL e ALA",
+      "tipo": "videoaula",
+      "autor": "Marcos Paulo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=30#v132",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "congruencia-triangulos",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta os critérios lado-ângulo-lado e ângulo-lado-ângulo."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v18",
+      "nome": "Semelhança de Triângulos",
+      "tipo": "videoaula",
+      "autor": "Gustavo Adolfo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=10#v18",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "semelhanca-triangulos",
+          "prioridade": "principal",
+          "justificativa": "Apresenta critérios para decidir se dois triângulos são semelhantes e exemplifica seu uso."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v13",
+      "nome": "Aplicações do Teorema de Tales",
+      "tipo": "videoaula",
+      "autor": "Gustavo Adolfo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=10#v13",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "teorema-de-tales",
+          "prioridade": "principal",
+          "justificativa": "Apresenta o teorema e aplicações para além do enunciado."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v22",
+      "nome": "Relações Métricas no Triângulo Retângulo – Parte 1",
+      "tipo": "videoaula",
+      "autor": "Gustavo Adolfo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=10#v22",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "relacoes-metricas-triangulos",
+          "prioridade": "principal",
+          "justificativa": "Obtém o teorema de Pitágoras a partir de relações métricas no triângulo retângulo."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v29",
+      "nome": "Lei dos Cossenos",
+      "tipo": "videoaula",
+      "autor": "Gustavo Adolfo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=11#v29",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "relacoes-metricas-triangulos",
+          "prioridade": "complementar",
+          "justificativa": "Deduz e aplica a lei dos cossenos na solução de um problema."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v31",
+      "nome": "Lei dos Senos",
+      "tipo": "videoaula",
+      "autor": "Gustavo Adolfo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=11#v31",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "relacoes-metricas-triangulos",
+          "prioridade": "complementar",
+          "justificativa": "Justifica a lei dos senos e retoma o problema que motivou a fórmula."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v311",
+      "nome": "Elementos da circunferência",
+      "tipo": "videoaula",
+      "autor": "Marcos Paulo / Maurício Carvalho",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=31#v311",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "circunferencia",
+          "prioridade": "principal",
+          "justificativa": "Identifica centro, raio, corda, arco e ângulo central e discute a posição de uma reta perante a circunferência."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1284",
+      "nome": "Apresentando o número pi",
+      "tipo": "videoaula",
+      "autor": "Marcos Paulo / Maurício Carvalho",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=31#v1284",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "circunferencia",
+          "prioridade": "complementar",
+          "justificativa": "Define pi pela razão entre o comprimento e o diâmetro e explica aproximações por polígonos."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1286",
+      "nome": "Comprimento de arcos de circunferência",
+      "tipo": "videoaula",
+      "autor": "Marcos Paulo / Maurício Carvalho",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=31#v1286",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "circunferencia",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona o comprimento de um arco ao ângulo correspondente."
+        },
+        {
+          "topico": "comprimentos",
+          "prioridade": "complementar",
+          "justificativa": "Aplica proporcionalidade ao comprimento de um arco."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v452",
+      "nome": "Sistema de Unidades de Medida",
+      "tipo": "videoaula",
+      "autor": "Bruno Vianna",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=43#v452",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "grandezas-unidades",
+          "prioridade": "principal",
+          "justificativa": "Apresenta sistemas de unidades, conversões e exemplos cotidianos."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v623",
+      "nome": "Unidades de capacidade e conversões",
+      "tipo": "videoaula",
+      "autor": "Bruno Vianna",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=56#v623",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "grandezas-unidades",
+          "prioridade": "complementar",
+          "justificativa": "Diferencia volume e capacidade e exemplifica conversões envolvendo o litro."
+        }
+      ]
+    },
+    {
+      "id": "dge-resolucao-de-proporcionalidade-direta-escalas",
+      "nome": "Resolução de proporcionalidade direta. Escalas",
+      "tipo": "videoaula",
+      "autor": "#EstudoEmCasa e RTP",
+      "plataforma": "#EstudoEmCasa@",
+      "endereco": "https://estudoemcasaapoia.dge.mec.pt/recurso/resolucao-de-proporcionalidade-direta-escalas",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "escalas",
+          "prioridade": "principal",
+          "justificativa": "Trata da resolução de situações de proporcionalidade direta e do estudo de escalas."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v591",
+      "nome": "Unidades de Medida de Comprimento",
+      "tipo": "videoaula",
+      "autor": "Bruno Vianna",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=54#v591",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "comprimentos",
+          "prioridade": "principal",
+          "justificativa": "Exemplifica conversões de comprimento e o perímetro de figuras planas."
+        }
+      ]
     }
   ],
   "questoes": [],
@@ -3484,6 +4049,66 @@
       "id": "variancia",
       "suficiencia": "parcial",
       "justificativa": "Há introdução à variância e ao desvio padrão e apoio ao cálculo com calculadora. Falta confirmar um exemplo de cálculo manual a partir dos desvios quadráticos e sua interpretação."
+    },
+    {
+      "id": "figuras-planas",
+      "suficiencia": "prevista",
+      "justificativa": "A distinção entre plano e espaço é seguida da classificação por lados e ângulos em triângulos e das propriedades que diferenciam retângulos, losangos e quadrados."
+    },
+    {
+      "id": "areas",
+      "suficiencia": "prevista",
+      "justificativa": "A sequência parte da unidade conceitual de área, passa de retângulos a triângulos e paralelogramos e estende o cálculo aos demais polígonos e ao círculo."
+    },
+    {
+      "id": "angulos",
+      "suficiencia": "prevista",
+      "justificativa": "As aulas distinguem medida e posição dos ângulos, relacionam pares suplementares e complementares e justificam a congruência de opostos pelo vértice."
+    },
+    {
+      "id": "posicoes-de-retas",
+      "suficiencia": "prevista",
+      "justificativa": "O estudo das posições relativas de duas retas inclui o caso particular do encontro em ângulo reto."
+    },
+    {
+      "id": "congruencia-triangulos",
+      "suficiencia": "prevista",
+      "justificativa": "A definição de congruência precede três critérios, com construções para relacionar dados conhecidos à determinação de um triângulo."
+    },
+    {
+      "id": "semelhanca-triangulos",
+      "suficiencia": "prevista",
+      "justificativa": "Conceito, critérios de reconhecimento e aplicações formam uma introdução autônoma à semelhança."
+    },
+    {
+      "id": "teorema-de-tales",
+      "suficiencia": "prevista",
+      "justificativa": "O enunciado e as aplicações introduzem o uso do teorema em problemas de proporcionalidade geométrica."
+    },
+    {
+      "id": "relacoes-metricas-triangulos",
+      "suficiencia": "prevista",
+      "justificativa": "As relações do triângulo retângulo conduzem ao teorema de Pitágoras. As leis dos cossenos e dos senos ampliam o estudo a triângulos quaisquer."
+    },
+    {
+      "id": "circunferencia",
+      "suficiencia": "prevista",
+      "justificativa": "O reconhecimento dos elementos e das posições de uma reta é complementado pela relação entre diâmetro e comprimento e pela proporcionalidade entre arco e ângulo."
+    },
+    {
+      "id": "grandezas-unidades",
+      "suficiencia": "prevista",
+      "justificativa": "Sistemas de medida, conversão de unidades e exemplos de capacidade relacionam a escolha da unidade à grandeza medida."
+    },
+    {
+      "id": "escalas",
+      "suficiencia": "prevista",
+      "justificativa": "A escala é introduzida como razão e aplicada no contexto da proporcionalidade direta."
+    },
+    {
+      "id": "comprimentos",
+      "suficiencia": "prevista",
+      "justificativa": "A conversão de unidades e os exemplos de perímetro são estendidos ao cálculo de comprimentos curvos."
     }
   ]
 }
