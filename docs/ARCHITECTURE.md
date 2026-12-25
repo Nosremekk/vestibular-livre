@@ -31,7 +31,9 @@ A leitura descarta dados malformados. IDs desconhecidos não entram no indicador
 
 ## Ampliação do catálogo
 
-Siga o [contrato](DATA_SCHEMA.md). Registre vestibular, edição e disciplina, reutilize os IDs de tópicos aplicáveis e ligue cada tópico à edição por cobertura. Ordene as edições com a desejada primeiro. Cadastre os materiais com seus vínculos em `topicos`. URLs externas são usadas diretamente e caminhos relativos apontam para `/acervo/`. Veja a [política de conteúdo](CONTENT_POLICY.md). Execute `npm run verify` e confira as novas rotas em `npm run preview`.
+Siga o [contrato](DATA_SCHEMA.md). Registre vestibular, edição e disciplina, reutilize os IDs de tópicos aplicáveis e ligue cada tópico à edição por cobertura. Ordene as edições com a desejada primeiro.
+
+Siga a [curadoria de materiais](RESOURCE_CURATION.md) e preencha `materiais[].associacoes`. Na compilação, `materiaisDoTopico` filtra por ID global e ordena por prioridade local, preservando a ordem do catálogo em empates. A página gera links diretos com autoria e indicação de saída. Caminhos relativos apontam para `/acervo/`. O build valida os pareceres em `revisoesMateriais`. Os estados de verificação, pareceres e justificativas ficam fora do HTML. O site não incorpora mídia nem consulta plataformas externas. Execute `npm run verify` e confira as novas rotas em `npm run preview`.
 
 O executor nativo do Node lê os testes TypeScript em `tests/`. A verificação estática usa `@astrojs/check`, TypeScript e tipos do Node. O GitHub Actions repete o fluxo local em pushes e pedidos de alteração.
 

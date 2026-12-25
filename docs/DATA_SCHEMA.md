@@ -15,12 +15,28 @@ O [catálogo](../data/catalogo.json) reúne entidades globais. O [esquema execut
 | disciplinas | Áreas de estudo reutilizáveis |
 | topicos | Disciplina, eixo editorial, nome, pai opcional e requisitos pedagógicos |
 | cobertura | Evidência para um tópico de uma edição e possíveis associações a habilidades |
-| materiais | Nome, tipo, endereço, direitos, tópicos e fonte quando oficial |
+| materiais | Publicação, autoria, verificação, direitos e associações aos tópicos |
+| revisoesMateriais | Parecer sobre o conjunto de videoaulas e playlists de um tópico |
 | questoes | Número no caderno, tópicos e fonte da prova |
 | gabaritos | Questão, resposta publicada e fonte do gabarito da mesma edição |
 | listas | Nome e sequência ordenada de IDs de questões |
 
-Uma videoaula é um material de tipo `videoaula`. Associe um único registro a vários tópicos. O endereço aceita URL HTTP(S) ou caminho relativo de PDF sob o acervo. Registre direitos e a fonte de materiais oficiais.
+## Materiais
+
+Cada registro tem `id`, `nome` da publicação, `tipo`, `autor` (pessoa, canal ou instituição), `endereco`, `direitos`, bloco de `verificacao` e `associacoes`. Informe `fonte` quando houver documento oficial. O endereço admite HTTP(S) ou caminho relativo de PDF sob o acervo. Para `videoaula` e `playlist`, exija `plataforma` e link HTTPS para a publicação. Endereços são únicos, sem credenciais. Fragmentos que identificam aulas diferentes no mesmo módulo são significativos.
+
+A coleção estava vazia antes da Etapa 04A. A antiga lista de IDs `materiais[].topicos` deu lugar a uma ou mais associações com `topico`, `prioridade` e `justificativa` pedagógica. Cada par material e tópico é único. Cada tópico admite no máximo um material `principal`, seguido de `alternativa` e `complementar`. Um mesmo material pode ter prioridades distintas por tópico. Os vínculos são independentes de `cobertura`.
+
+Na revisão 04A.1, a antiga data de consulta foi preservada em `verificacao.data`. O bloco distingue quatro campos.
+
+| Campo | Regra |
+| --- | --- |
+| `data` | Data da consulta à publicação em AAAA-MM-DD |
+| `publicacao` | Somente `confirmada` entra no catálogo. Candidatas sem confirmação ficam em pesquisa. |
+| `reproducao` | Obrigatória só para videoaula e playlist. Use `pendente` ou `confirmada` conforme o teste real de reprodução. |
+| `metodo` | Evidência usada no parecer. Escolha `descricao`, `capitulos`, `transcricao`, `trecho` ou `integral`. Os dois últimos exigem reprodução confirmada para vídeo. |
+
+`revisoesMateriais` contém exatamente uma entrada por tópico com vídeo ou playlist. O `id` é o próprio ID do tópico. Registre `suficiencia` e `justificativa` sobre o conjunto, sem repetir o parecer em cada vínculo. A [metodologia](RESOURCE_CURATION.md) distingue `pendente`, `parcial`, `prevista` e `confirmada`. Atualize o parecer quando mudar o conjunto. Remova a entrada ao retirar o último vídeo ou playlist. A revisão independe do progresso do estudante e da cobertura curricular.
 
 ## Procedência
 

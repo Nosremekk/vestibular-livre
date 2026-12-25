@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { catalogo, exames, montarIndice, rota } from '../src/lib/navegacao.ts'
+import { catalogo, exames, materiaisDoTopico, montarIndice, rota } from '../src/lib/navegacao.ts'
 
 test('a ordem de leitura contém os 61 tópicos em 14 eixos, com os filhos após o pai', () => {
   const exame = exames.find(e => e.id === 'enem')!
@@ -33,4 +33,23 @@ test('isola edições e usa a mesma identidade de tópico em exames distintos', 
   assert.notEqual(rota(a, topico), rota(b, topico))
   assert.equal(vazio.disciplinas.length, 0)
   assert.equal(vazio.edicao, undefined)
+})
+
+test('ordena cada tópico pela prioridade do vínculo e mantém o estado vazio', () => {
+  const base = structuredClone(catalogo)
+  const [a, b, c] = base.materiais
+  base.materiais = [a, b, c]
+  const [x, y] = base.topicos.map(t => t.id)
+  a.associacoes = [
+    { topico: x, prioridade: 'complementar', justificativa: 'Teste de ordem' },
+    { topico: y, prioridade: 'principal', justificativa: 'Teste de ordem' },
+  ]
+  b.associacoes = [
+    { topico: x, prioridade: 'principal', justificativa: 'Teste de ordem' },
+    { topico: y, prioridade: 'alternativa', justificativa: 'Teste de ordem' },
+  ]
+  c.associacoes = [{ topico: x, prioridade: 'alternativa', justificativa: 'Teste de ordem' }]
+  assert.deepEqual(materiaisDoTopico(base, x), [b, c, a])
+  assert.deepEqual(materiaisDoTopico(base, y), [a, b])
+  assert.deepEqual(materiaisDoTopico({ ...base, materiais: [] }, x), [])
 })

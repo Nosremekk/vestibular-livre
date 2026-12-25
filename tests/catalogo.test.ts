@@ -155,3 +155,84 @@ test('verifica ciclos indiretos de hierarquia e de pré-requisitos separadamente
     }), new RegExp('Ciclo em ' + relacao))
   }
 })
+
+test('aceita catálogo sem materiais e permite reutilização entre tópicos', () => {
+  const vazio = alterar(b => {
+    b.materiais = []
+    b.revisoesMateriais = []
+  })
+  const compartilhado = alterar(b => {
+    const [aula] = b.materiais
+    b.materiais = [aula]
+    b.revisoesMateriais = b.revisoesMateriais.slice(0, 2)
+    aula.associacoes = b.revisoesMateriais.map(t => ({
+      topico: t.id, prioridade: 'principal', justificativa: 'Teste de reutilização',
+    }))
+  })
+  assert.equal(compartilhado.materiais[0].associacoes.length, 2)
+  assert.deepEqual(coberturaDocumental(vazio, matriz), coberturaDocumental(catalogo, matriz))
+})
+
+test('recusa endereços, associações e destaques duplicados', () => {
+  assert.throws(() => alterar(b => {
+    b.materiais.push({ ...b.materiais[0], id: 'copia' })
+  }), /Endereço duplicado/)
+  assert.throws(() => alterar(b => {
+    const a = b.materiais[0].associacoes
+    a.push({ ...a[0], prioridade: 'alternativa' })
+  }), /Vínculo duplicado/)
+  assert.throws(() => alterar(b => {
+    b.materiais[1].associacoes = b.materiais[0].associacoes = [{
+      topico: b.topicos[0].id, prioridade: 'principal', justificativa: 'Teste de prioridade',
+    }]
+  }), /Mais de um material principal/)
+})
+
+test('exige referência válida, justificativa e dados da verificação', () => {
+  assert.throws(() => alterar(b => { b.materiais[0].associacoes = [] }))
+  assert.throws(() => alterar(b => { b.materiais[0].associacoes[0].topico = 'ausente' }), /ID inexistente/)
+  assert.throws(() => alterar(b => { b.materiais[0].associacoes[0].justificativa = ' ' }))
+  assert.throws(() => alterar(b => { b.materiais[0].verificacao.data = '2026-02-30' }))
+  assert.throws(() => alterar(b => { b.materiais[0].autor = '' }))
+  assert.throws(() => alterar(b => { delete b.materiais[0].plataforma }), /plataforma/)
+  for (const endereco of ['aula.pdf', 'https://example.org/aula.pdf', 'http://example.org/']) {
+    assert.throws(() => alterar(b => { b.materiais[0].endereco = endereco }), /HTTPS/)
+  }
+})
+
+test('publicação, reprodução e método de avaliação têm evidências distintas', () => {
+  assert.throws(() => alterar(b => { delete b.materiais[0].verificacao.reproducao }), /estado de reprodução/)
+  for (const metodo of ['trecho', 'integral'] as const) {
+    assert.throws(() => alterar(b => {
+      b.materiais[0].verificacao = { ...b.materiais[0].verificacao, metodo, reproducao: 'pendente' }
+    }), /sem reprodução/)
+  }
+  const base = structuredClone(catalogo)
+  Object.assign(base.materiais[0].verificacao, { publicacao: 'pendente' })
+  assert.throws(() => validar(base))
+})
+
+test('exige um parecer por tópico com vídeo e evidência para confirmar suficiência', () => {
+  assert.throws(() => alterar(b => { b.revisoesMateriais.pop() }), /revisoesMateriais/)
+  assert.throws(() => alterar(b => { b.revisoesMateriais.push(b.revisoesMateriais[0]) }), /ID duplicado/)
+  assert.throws(() => alterar(b => { b.materiais = [] }), /Parecer sem videoaula/)
+  assert.throws(() => alterar(b => { b.revisoesMateriais[0].justificativa = ' ' }))
+  assert.throws(() => alterar(b => {
+    for (const m of b.materiais) m.verificacao.metodo = 'descricao'
+    const [primeira, segunda] = b.materiais
+    primeira.verificacao = { ...primeira.verificacao, metodo: 'integral', reproducao: 'confirmada' }
+    const id = primeira.associacoes[0].topico
+    if (!segunda.associacoes.some(a => a.topico === id)) {
+      segunda.associacoes.push({ topico: id, prioridade: 'complementar', justificativa: 'Teste de revisão' })
+    }
+    b.revisoesMateriais.find(r => r.id === id)!.suficiencia = 'confirmada'
+  }), /sem revisão integral/)
+  const base = alterar(b => {
+    const parecer = b.revisoesMateriais[0]
+    parecer.suficiencia = 'confirmada'
+    for (const m of b.materiais.filter(m => m.associacoes.some(a => a.topico === parecer.id))) {
+      m.verificacao = { ...m.verificacao, metodo: 'integral', reproducao: 'confirmada' }
+    }
+  })
+  assert.equal(base.revisoesMateriais[0].suficiencia, 'confirmada')
+})
