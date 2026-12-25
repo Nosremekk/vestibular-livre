@@ -30,6 +30,23 @@ const cobertura = z.discriminatedUnion('origem', [
   }),
 ])
 
+const caderno = z.strictObject({
+  tipo: z.enum(['prova', 'gabarito']), modalidade: z.literal('regular'),
+  dia: z.literal(2), numero: z.int().positive(), cor: id, retificacoes: texto,
+})
+const classificacao = z.discriminatedUnion('estado', [
+  z.strictObject({
+    estado: z.literal('classificada'), principal: id, secundarios: id.array(),
+    justificativa: texto, ambiguidade: texto.optional(),
+  }),
+  z.strictObject({ estado: z.literal('pendente'), justificativa: texto }),
+])
+const chave = { id, questao: id, fonte: z.strictObject({ documento: id, pagina: z.int().positive() }) }
+const gabarito = z.discriminatedUnion('situacao', [
+  z.strictObject({ ...chave, situacao: z.literal('valida'), resposta: z.enum(['A', 'B', 'C', 'D', 'E']) }),
+  z.strictObject({ ...chave, situacao: z.literal('anulada') }),
+])
+
 const esquema = z.strictObject({
   vestibulares: tabela(nomeado),
   edicoes: tabela({ ...nomeado, vestibular: id }),
@@ -44,6 +61,7 @@ const esquema = z.strictObject({
     ...nomeado, orgao: texto, edicao: id, url, consulta: z.iso.date(),
     publicacao: z.iso.date().optional(), versao: texto.optional(),
     sha256: z.string().regex(/^[a-f0-9]{64}$/).optional(), aplicabilidade: ato.optional(),
+    caderno: caderno.optional(),
   }),
   objetos: tabela({
     ...nomeado, grupo: texto, fonte: referencia,
@@ -67,8 +85,11 @@ const esquema = z.strictObject({
   revisoesMateriais: tabela({
     id, suficiencia: z.enum(['pendente', 'parcial', 'prevista', 'confirmada']), justificativa: texto,
   }),
-  questoes: tabela({ id, numero: texto, topicos: id.array().min(1), fonte }),
-  gabaritos: tabela({ id, questao: id, resposta: texto, fonte }),
+  questoes: tabela({
+    id, numero: z.int().positive(), classificacao,
+    fonte: z.strictObject({ documento: id, paginas: z.array(z.int().positive()).min(1) }),
+  }),
+  gabaritos: gabarito.array(),
   listas: tabela({ ...nomeado, questoes: id.array().min(1) }),
 })
 
@@ -218,17 +239,49 @@ export function validar(entrada: unknown): Catalogo {
       throw Error('Suficiência confirmada sem revisão integral em ' + r.id)
     }
   }
-  const questoes = new Map(dados.questoes.map(q => [q.id, q]))
-  for (const q of dados.questoes) {
-    conferir('topicos', ...q.topicos)
-    edicaoDa(q.fonte)
-  }
-  for (const g of dados.gabaritos) {
-    conferir('questoes', g.questao)
-    if (edicaoDa(g.fonte) !== edicaoDa(questoes.get(g.questao)!.fonte)) {
-      throw Error('Gabarito de outra edição')
+  const referencias = new Set<string>()
+  for (const d of dados.documentos) {
+    if (!d.caderno) continue
+    const { tipo, modalidade, dia } = d.caderno
+    const referencia = [d.edicao, modalidade, dia, tipo].join('/')
+    if (referencias.has(referencia)) throw Error('Caderno de referência duplicado em ' + d.edicao)
+    referencias.add(referencia)
+    const link = new URL(d.url)
+    if (link.origin !== 'https://download.inep.gov.br' || link.username || link.password || !d.sha256) {
+      throw Error('Fonte do Inep ou hash inválido em ' + d.id)
     }
   }
+  function identificar(documento: string, tipo: 'prova' | 'gabarito') {
+    conferir('documentos', documento)
+    const { edicao, caderno } = documentos.get(documento)!
+    if (caderno?.tipo !== tipo) throw Error('Documento incompatível com ' + tipo)
+    const { modalidade, dia, cor, numero } = caderno
+    return { edicao, prefixo: edicao + '-' + modalidade + '-dia' + dia + '-' + cor, numero }
+  }
+  const provas = new Map<string, ReturnType<typeof identificar>>()
+  for (const q of dados.questoes) {
+    const prova = identificar(q.fonte.documento, 'prova')
+    if (q.id !== prova.prefixo + '-' + q.numero) throw Error('Identidade divergente em ' + q.id)
+    const paginas = q.fonte.paginas
+    if (paginas.some((p, i) => p !== paginas[0] + i)) throw Error('Páginas descontínuas em ' + q.id)
+    provas.set(q.id, prova)
+    const c = q.classificacao
+    if (c.estado === 'pendente') continue
+    const temas = [c.principal, ...c.secundarios]
+    conferir('topicos', ...temas)
+    exigirUnicos(temas, q.id)
+  }
+  exigirUnicos(dados.gabaritos.map(g => g.questao), 'gabaritos')
+  for (const g of dados.gabaritos) {
+    conferir('questoes', g.questao)
+    const prova = provas.get(g.questao)!
+    const chave = identificar(g.fonte.documento, 'gabarito')
+    if (prova.edicao !== chave.edicao) throw Error('Gabarito de outra edição')
+    if (prova.prefixo !== chave.prefixo || prova.numero !== chave.numero) {
+      throw Error('Gabarito de outro caderno em ' + g.questao)
+    }
+  }
+  if (dados.gabaritos.length !== dados.questoes.length) throw Error('Questão sem gabarito')
   for (const l of dados.listas) conferir('questoes', ...l.questoes)
   return dados
 }
