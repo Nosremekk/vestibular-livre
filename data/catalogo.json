@@ -37,6 +37,11 @@
       "id": "enem-2023",
       "nome": "ENEM 2023",
       "vestibular": "enem"
+    },
+    {
+      "id": "enem-2022",
+      "nome": "ENEM 2022",
+      "vestibular": "enem"
     }
   ],
   "disciplinas": [
@@ -205,6 +210,40 @@
       "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2023_GB_impresso_D2_CD7.pdf",
       "consulta": "2026-12-25",
       "sha256": "cf40c0c8b19145440132673b11ec682ceef2e047eb1cfa1a2f19a0f908c12410",
+      "caderno": {
+        "tipo": "gabarito",
+        "modalidade": "regular",
+        "dia": 2,
+        "numero": 7,
+        "cor": "azul",
+        "retificacoes": "Sem indicação de retificação deste documento na página da edição consultada."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-prova",
+      "nome": "ENEM 2022 — Prova do 2º dia, caderno 7 azul (aplicação regular)",
+      "orgao": "Inep",
+      "edicao": "enem-2022",
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2022_PV_impresso_D2_CD7.pdf",
+      "consulta": "2026-12-25",
+      "sha256": "ab4cdea89504ab1bfc9435addacea482417cd82e9f220abaa6a317a10bd0b0f9",
+      "caderno": {
+        "tipo": "prova",
+        "modalidade": "regular",
+        "dia": 2,
+        "numero": 7,
+        "cor": "azul",
+        "retificacoes": "Sem indicação de retificação deste documento na página da edição consultada."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-gabarito",
+      "nome": "ENEM 2022 — Gabarito do 2º dia, caderno 7 azul (aplicação regular)",
+      "orgao": "Inep",
+      "edicao": "enem-2022",
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2022_GB_impresso_D2_CD7.pdf",
+      "consulta": "2026-12-25",
+      "sha256": "1b4b0cd0978bfc6c862d9631c4f8a5c25091938d09acfd2bd8c8b510764cb118",
       "caderno": {
         "tipo": "gabarito",
         "modalidade": "regular",
@@ -8297,6 +8336,747 @@
         "secundarios": [],
         "justificativa": "Compara médias de precipitação em pares consecutivos de meses."
       }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-136",
+      "numero": 136,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "graficos-de-funcoes",
+        "secundarios": [
+          "equacoes"
+        ],
+        "justificativa": "Conta no gráfico as ocorrências das temperaturas que zeram a expressão."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-137",
+      "numero": 137,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "probabilidade",
+        "secundarios": [
+          "principios-de-contagem"
+        ],
+        "justificativa": "Pondera sequências de vitórias sob condição do primeiro resultado."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-138",
+      "numero": 138,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "mediana",
+        "secundarios": [
+          "analise-dados"
+        ],
+        "justificativa": "Ordena apenas os saldos positivos obtidos das barras mensais."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-139",
+      "numero": 139,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          18
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "escalas",
+        "secundarios": [],
+        "justificativa": "Recupera medidas reais da planta e desconta folgas."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-140",
+      "numero": 140,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          18
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "progressoes",
+        "secundarios": [],
+        "justificativa": "Determina o último dia pela sequência de rodadas igualmente espaçadas."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-141",
+      "numero": 141,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          18
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "probabilidade",
+        "secundarios": [],
+        "justificativa": "Identifica eventos de vitória em até duas retiradas sem reposição."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-142",
+      "numero": 142,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          19
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "principios-de-contagem",
+        "secundarios": [],
+        "justificativa": "Combina escolhas independentes e subconjuntos de opcionais para atingir um mínimo."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-143",
+      "numero": 143,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          19
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "figuras-espaciais",
+        "secundarios": [],
+        "justificativa": "Identifica faces que compartilham um vértice após dobrar a planificação."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-144",
+      "numero": 144,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          19
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "operacoes-com-naturais",
+        "secundarios": [],
+        "justificativa": "Calcula o resto de uma divisão após soma ponderada de dígitos."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-145",
+      "numero": 145,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          20
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "proporcoes",
+        "secundarios": [],
+        "justificativa": "Conserva a proporção entre duas quantidades ao redimensionar o pacote."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-146",
+      "numero": 146,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          20
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "sistemas-de-equacoes",
+        "secundarios": [],
+        "justificativa": "Determina comprimentos por duas relações entre voltas e distâncias."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-147",
+      "numero": 147,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          20
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "porcentagem",
+        "secundarios": [
+          "proporcionalidade-direta"
+        ],
+        "justificativa": "Projeta conversões proporcionais ao investimento e compara o crescimento percentual."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-148",
+      "numero": 148,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "dependencia-entre-grandezas",
+        "secundarios": [],
+        "justificativa": "Avalia o efeito combinado de variar duas grandezas elevadas a potências distintas."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-149",
+      "numero": 149,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "mediana",
+        "secundarios": [],
+        "justificativa": "Localiza as posições centrais pelas frequências acumuladas."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-150",
+      "numero": 150,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "funcoes-segundo-grau",
+        "secundarios": [],
+        "justificativa": "Obtém a altura máxima pelo vértice com ajuste do referencial."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-151",
+      "numero": 151,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "porcentagem",
+        "secundarios": [
+          "proporcionalidade-direta"
+        ],
+        "justificativa": "Reverte o acréscimo percentual para relacionar perda e duração."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-152",
+      "numero": 152,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "comprimentos",
+        "secundarios": [],
+        "justificativa": "Conta intervalos entre fileiras no comprimento útil da sala."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-153",
+      "numero": 153,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "volumes",
+        "secundarios": [
+          "porcentagem"
+        ],
+        "justificativa": "Determina o raio após redução percentual de volume a altura constante."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-154",
+      "numero": 154,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "porcentagem",
+        "secundarios": [],
+        "justificativa": "Recupera o valor inicial anterior à queda percentual."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-155",
+      "numero": 155,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "principios-de-contagem",
+        "secundarios": [],
+        "justificativa": "Combina pares elegíveis por andar sem distinguir a ordem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-156",
+      "numero": 156,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "simetria-plana",
+        "secundarios": [],
+        "justificativa": "Reconstrói um recorte pelas reflexões nos eixos de dobra."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-157",
+      "numero": 157,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "funcoes-primeiro-grau",
+        "secundarios": [],
+        "justificativa": "Modela a comissão por expressões afins em duas faixas.",
+        "ambiguidade": "O modelo é afim em cada trecho, não globalmente."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-158",
+      "numero": 158,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "funcoes-segundo-grau",
+        "secundarios": [],
+        "justificativa": "Localiza o intervalo que contém o vértice de máximo."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-159",
+      "numero": 159,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "sequencias",
+        "secundarios": [],
+        "justificativa": "Determina a posição de uma semana em um padrão periódico."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-160",
+      "numero": 160,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "figuras-espaciais",
+        "secundarios": [],
+        "justificativa": "Projeta o percurso sobre faces do cubo no plano da base."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-161",
+      "numero": 161,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "escalas",
+        "secundarios": [
+          "areas"
+        ],
+        "justificativa": "Calcula a área real de uma região em L na planta."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-162",
+      "numero": 162,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "funcoes-primeiro-grau",
+        "secundarios": [],
+        "justificativa": "Prolonga duas tendências lineares para comparar vendas acumuladas com a meta."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-163",
+      "numero": 163,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "medias",
+        "secundarios": [
+          "porcentagem"
+        ],
+        "justificativa": "Limita o reajuste de um grupo pela média salarial ponderada."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-164",
+      "numero": 164,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "grandezas-unidades",
+        "secundarios": [],
+        "justificativa": "Converte dias em minutos para contar acionamentos e repartir o volume."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-165",
+      "numero": 165,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "grandezas-unidades",
+        "secundarios": [],
+        "justificativa": "Converte a duração de um ano entre sistemas de unidades de tempo."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-166",
+      "numero": 166,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "graficos-de-funcoes",
+        "secundarios": [],
+        "justificativa": "Interpreta mudanças de ordem nas interseções de curvas de distância."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-167",
+      "numero": 167,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "porcentagem",
+        "secundarios": [],
+        "justificativa": "Compara taxas sucessivas sobre bases distintas com uma variação única."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-168",
+      "numero": 168,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "angulos",
+        "secundarios": [],
+        "justificativa": "Interpreta giros de um quarto de volta em relação ao sentido do deslocamento.",
+        "ambiguidade": "A orientação na malha também permite leitura por coordenadas."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-169",
+      "numero": 169,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "volumes",
+        "secundarios": [],
+        "justificativa": "Compara volumes cilíndricos variando altura, área de base ou raio."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-170",
+      "numero": 170,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "razoes",
+        "secundarios": [],
+        "justificativa": "Compara razões entre aluguéis e preços de venda em duas séries."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-171",
+      "numero": 171,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "medias",
+        "secundarios": [],
+        "justificativa": "Determina o valor faltante para alcançar uma média fixa."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-172",
+      "numero": 172,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "areas",
+        "secundarios": [],
+        "justificativa": "Minimiza a área somada do fundo e das paredes."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-173",
+      "numero": 173,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "razoes",
+        "secundarios": [],
+        "justificativa": "Recupera os totais por curso pela razão de candidatos por vaga."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-174",
+      "numero": 174,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "volumes",
+        "secundarios": [],
+        "justificativa": "Relaciona volumes de cilindro e esfera por conservação do material."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-175",
+      "numero": 175,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "operacoes-com-racionais",
+        "secundarios": [],
+        "justificativa": "Expande uma quantidade decimal multiplicada por um bilhão."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-176",
+      "numero": 176,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "plano-cartesiano",
+        "secundarios": [
+          "relacoes-metricas-triangulos"
+        ],
+        "justificativa": "Compara somas de distâncias entre pontos da malha por Pitágoras.",
+        "ambiguidade": "Uma reflexão também permite localizar o menor caminho."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-177",
+      "numero": 177,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "operacoes-com-naturais",
+        "secundarios": [],
+        "justificativa": "Compara custos pela soma de transporte e pagamento por horas."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-178",
+      "numero": 178,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "volumes",
+        "secundarios": [],
+        "justificativa": "Aplica a variação cúbica do volume com o diâmetro das esferas."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-179",
+      "numero": 179,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "medias",
+        "secundarios": [],
+        "justificativa": "Recupera um valor da série pela média de anos adjacentes."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-180",
+      "numero": 180,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "figuras-espaciais",
+        "secundarios": [],
+        "justificativa": "Projeta arcos de meridianos e do equador sobre um plano paralelo."
+      }
     }
   ],
   "gabaritos": [
@@ -10096,6 +10876,455 @@
       },
       "situacao": "valida",
       "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-136-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-136",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-137-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-137",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-138-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-138",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-139-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-139",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-140-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-140",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-141-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-141",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-142-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-142",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-143-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-143",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-144-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-144",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-145-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-145",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-146-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-146",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-147-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-147",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-148-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-148",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-149-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-149",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-150-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-150",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-151-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-151",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-152-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-152",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-153-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-153",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-154-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-154",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-155-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-155",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-156-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-156",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-157-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-157",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "anulada"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-158-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-158",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-159-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-159",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-160-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-160",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-161-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-161",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-162-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-162",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-163-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-163",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-164-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-164",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-165-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-165",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-166-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-166",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-167-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-167",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-168-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-168",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-169-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-169",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-170-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-170",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-171-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-171",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-172-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-172",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-173-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-173",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-174-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-174",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-175-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-175",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-176-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-176",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-177-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-177",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-178-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-178",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-179-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-179",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-180-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-180",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
     }
   ],
   "listas": [],
