@@ -2451,7 +2451,7 @@
       "plataforma": "Portal da OBMEP",
       "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=34#v335",
       "verificacao": {
-        "data": "2026-12-24",
+        "data": "2026-12-25",
         "publicacao": "confirmada",
         "reproducao": "pendente",
         "metodo": "descricao"
@@ -2462,6 +2462,11 @@
           "topico": "dependencia-entre-grandezas",
           "prioridade": "principal",
           "justificativa": "Parte de grandezas e exemplos de dependência para introduzir a ideia de função. A formalização de domínio e imagem aprofunda o recorte."
+        },
+        {
+          "topico": "funcoes",
+          "prioridade": "principal",
+          "justificativa": "Parte de grandezas, formaliza a relação funcional e usa exemplos para apresentar os conjuntos envolvidos."
         }
       ]
     },
@@ -3352,6 +3357,11 @@
           "topico": "dependencia-entre-grandezas",
           "prioridade": "complementar",
           "justificativa": "Resolve problemas de função afim com interpretação de gráfico e tabela."
+        },
+        {
+          "topico": "graficos-de-funcoes",
+          "prioridade": "complementar",
+          "justificativa": "Aplica leitura gráfica e tabular em dois problemas com funções afins."
         }
       ]
     },
@@ -4381,6 +4391,336 @@
           "justificativa": "Esboça a tangente e contrasta seu período com os do seno e do cosseno."
         }
       ]
+    },
+    {
+      "id": "obmep-v337",
+      "nome": "Função Real de Variável Real, Plano Cartesiano e Gráfico",
+      "tipo": "videoaula",
+      "autor": "Gustavo Adolfo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=34#v337",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "graficos-de-funcoes",
+          "prioridade": "principal",
+          "justificativa": "Introduz a representação de uma função real de variável real no plano cartesiano."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v345",
+      "nome": "Função Afim: Definição e Propriedades Básicas",
+      "tipo": "videoaula",
+      "autor": "Gustavo Adolfo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=35#v345",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-primeiro-grau",
+          "prioridade": "principal",
+          "justificativa": "Um problema motiva o estudo da função afim e a classificação do comportamento conforme a taxa de variação."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v347",
+      "nome": "Gráfico da Função Afim",
+      "tipo": "videoaula",
+      "autor": "Gustavo Adolfo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=35#v347",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-primeiro-grau",
+          "prioridade": "complementar",
+          "justificativa": "Justifica por que o gráfico de uma função afim é uma reta."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v672",
+      "nome": "Função Quadrática: Definição, Máximos e Mínimos",
+      "tipo": "videoaula",
+      "autor": "Gustavo Adolfo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=61#v672",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-segundo-grau",
+          "prioridade": "principal",
+          "justificativa": "Usa a forma canônica para estudar máximos e mínimos em uma situação-problema."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v676",
+      "nome": "Gráfico de uma Função Quadrática – Parte 1",
+      "tipo": "videoaula",
+      "autor": "Gustavo Adolfo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=61#v676",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-segundo-grau",
+          "prioridade": "complementar",
+          "justificativa": "Apresenta a parábola e justifica sua relação com o gráfico da função quadrática."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v677",
+      "nome": "Gráfico de uma Função Quadrática – Parte 2",
+      "tipo": "videoaula",
+      "autor": "Gustavo Adolfo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=61#v677",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-segundo-grau",
+          "prioridade": "complementar",
+          "justificativa": "Analisa o efeito dos coeficientes na representação gráfica."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1096",
+      "nome": "Funções polinomiais e equações algébricas",
+      "tipo": "videoaula",
+      "autor": "Priscilla Guez Rabelo Amaral",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=89#v1096",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-polinomiais",
+          "prioridade": "principal",
+          "justificativa": "Introduz a função polinomial e seu grau a partir do volume de uma caixa."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1097",
+      "nome": "Valor numérico e raiz de uma função polinomial",
+      "tipo": "videoaula",
+      "autor": "Priscilla Guez Rabelo Amaral",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=89#v1097",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-polinomiais",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona o valor numérico ao conceito de raiz e aborda a igualdade de funções polinomiais."
+        }
+      ]
+    },
+    {
+      "id": "dge-funcoes-racionais-representacao-grafica-e-conceito-intuitivo-de-assintota",
+      "nome": "Funções racionais: representação gráfica e conceito intuitivo de assíntota",
+      "tipo": "videoaula",
+      "autor": "#EstudoEmCasa e RTP",
+      "plataforma": "#EstudoEmCasa@",
+      "endereco": "https://estudoemcasaapoia.dge.mec.pt/recurso/funcoes-racionais-representacao-grafica-e-conceito-intuitivo-de-assintota",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-racionais",
+          "prioridade": "principal",
+          "justificativa": "Trata da representação gráfica de funções racionais e introduz a noção de assíntota."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1171",
+      "nome": "Definição e Propriedades da Função Exponencial",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinícius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=94#v1171",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-exponenciais",
+          "prioridade": "principal",
+          "justificativa": "Define a função exponencial e apresenta suas propriedades básicas."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1169",
+      "nome": "Motivação do Estudo da Função Exponencial",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinícius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=94#v1169",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-exponenciais",
+          "prioridade": "complementar",
+          "justificativa": "Contextualiza o modelo exponencial com o problema da meia-vida."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1182",
+      "nome": "Análise Gráfica",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinícius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=94#v1182",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-exponenciais",
+          "prioridade": "complementar",
+          "justificativa": "Explora no GeoGebra o comportamento do gráfico da função exponencial."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1199",
+      "nome": "Definição de Logaritmo",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinícius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=96#v1199",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-logaritmicas",
+          "prioridade": "principal",
+          "justificativa": "Introduz o logaritmo a partir da exponencial e apresenta exemplos de cálculo."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1208",
+      "nome": "Função Logarítmica",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinícius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=96#v1208",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-logaritmicas",
+          "prioridade": "complementar",
+          "justificativa": "Formaliza a função logarítmica como inversa da função exponencial."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1209",
+      "nome": "Gráfico da Função Logarítmica",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinícius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=96#v1209",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-logaritmicas",
+          "prioridade": "complementar",
+          "justificativa": "Constrói e analisa o gráfico logarítmico a partir do exponencial."
+        }
+      ]
     }
   ],
   "questoes": [],
@@ -4611,6 +4951,46 @@
       "id": "funcoes-trigonometricas",
       "suficiencia": "prevista",
       "justificativa": "A sequência compara as três funções por gráficos e períodos e distingue as restrições de domínio da tangente."
+    },
+    {
+      "id": "funcoes",
+      "suficiencia": "prevista",
+      "justificativa": "Da relação entre grandezas chega-se à definição de função e à distinção entre domínio, contradomínio e imagem."
+    },
+    {
+      "id": "graficos-de-funcoes",
+      "suficiencia": "prevista",
+      "justificativa": "O plano cartesiano dá base à representação gráfica. Problemas de função afim conectam a leitura de tabelas e gráficos."
+    },
+    {
+      "id": "funcoes-primeiro-grau",
+      "suficiencia": "prevista",
+      "justificativa": "A taxa de variação orienta a análise de crescimento e a interpretação da reta. O recorte do primeiro grau exige coeficiente angular não nulo."
+    },
+    {
+      "id": "funcoes-segundo-grau",
+      "suficiencia": "prevista",
+      "justificativa": "A forma canônica dá acesso aos extremos e o estudo da parábola relaciona expressão, coeficientes e gráfico."
+    },
+    {
+      "id": "funcoes-polinomiais",
+      "suficiencia": "prevista",
+      "justificativa": "A modelagem do volume de uma caixa dá sentido ao grau e os exemplos seguintes tratam de avaliar a expressão e reconhecer raízes."
+    },
+    {
+      "id": "funcoes-racionais",
+      "suficiencia": "parcial",
+      "justificativa": "A representação gráfica e a aproximação intuitiva às assíntotas são explícitas. Falta verificar como obter o domínio pelas restrições do denominador, inclusive após simplificações."
+    },
+    {
+      "id": "funcoes-exponenciais",
+      "suficiencia": "prevista",
+      "justificativa": "Uma situação de decaimento motiva a família. A definição e as propriedades são acompanhadas da exploração gráfica."
+    },
+    {
+      "id": "funcoes-logaritmicas",
+      "suficiencia": "prevista",
+      "justificativa": "O cálculo de logaritmos antecede a caracterização pela inversa da exponencial e a construção gráfica."
     }
   ]
 }
