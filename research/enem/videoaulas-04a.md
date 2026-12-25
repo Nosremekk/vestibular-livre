@@ -1,6 +1,6 @@
 # Videoaulas de Matemática do ENEM 2026 · Etapas 04A e 04A.1
 
-Consulta e revisão em 24/12/2026. Selecionamos os tópicos de Matemática vinculados a `enem-2026` nos três eixos abaixo. A [metodologia](../../docs/RESOURCE_CURATION.md) distingue a publicação original, a reprodução, a avaliação pedagógica e a suficiência do conjunto.
+Registro histórico de 24/12/2026. Consulte a [Etapa 04B](videoaulas-04b.md) para os pareceres atualizados. Selecionamos os tópicos de Matemática vinculados a `enem-2026` nos três eixos abaixo. A [metodologia](../../docs/RESOURCE_CURATION.md) distingue a publicação original, a reprodução, a avaliação pedagógica e a suficiência do conjunto.
 
 | Eixo | Tópicos | Com publicação | Sem material | Aulas distintas | Associações |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -13,7 +13,7 @@ A revisão passou de 17 para 25 aulas e de 18 para 26 vínculos (14 principais e
 
 ## Suficiência por tópico
 
-A tabela resume os pareceres de `revisoesMateriais` no [catálogo](../../data/catalogo.json). As descrições sustentam suficiência **prevista em 11 tópicos**. Quatro têm lacunas concretas. Nenhum conjunto teve suficiência confirmada por revisão integral.
+A tabela resume os pareceres de `revisoesMateriais` no [catálogo](https://github.com/Nosremekk/vestibular-livre/blob/f09a74541efd2df6abe6f318ead266de82914525/data/catalogo.json). As descrições sustentam suficiência **prevista em 11 tópicos**. Quatro têm lacunas concretas. Nenhum conjunto teve suficiência confirmada por revisão integral.
 
 | Tópico | Suficiência | Principal | Complementos em ordem de estudo |
 | --- | --- | --- | --- |
