@@ -27,6 +27,11 @@
       "id": "enem-2025",
       "nome": "ENEM 2025",
       "vestibular": "enem"
+    },
+    {
+      "id": "enem-2024",
+      "nome": "ENEM 2024",
+      "vestibular": "enem"
     }
   ],
   "disciplinas": [
@@ -127,6 +132,40 @@
       "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_GB_impresso_D2_CD7.pdf",
       "consulta": "2026-12-25",
       "sha256": "9e2d470af35378df532173414ec7077c3ce4df38c084a5f1258579fdf9270aef",
+      "caderno": {
+        "tipo": "gabarito",
+        "modalidade": "regular",
+        "dia": 2,
+        "numero": 7,
+        "cor": "azul",
+        "retificacoes": "Sem indicação de retificação deste documento na página da edição consultada."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-prova",
+      "nome": "ENEM 2024 — Prova do 2º dia, caderno 7 azul (aplicação regular)",
+      "orgao": "Inep",
+      "edicao": "enem-2024",
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D2_CD7.pdf",
+      "consulta": "2026-12-25",
+      "sha256": "0993ae687a93dfbcda8e95ce8708883be9d5a55cabbe1f1a06b81a50c18c6cdc",
+      "caderno": {
+        "tipo": "prova",
+        "modalidade": "regular",
+        "dia": 2,
+        "numero": 7,
+        "cor": "azul",
+        "retificacoes": "Sem indicação de retificação deste documento na página da edição consultada."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-gabarito",
+      "nome": "ENEM 2024 — Gabarito do 2º dia, caderno 7 azul (aplicação regular)",
+      "orgao": "Inep",
+      "edicao": "enem-2024",
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D2_CD7.pdf",
+      "consulta": "2026-12-25",
+      "sha256": "8d27b5a447061e9a1c181d00a916d10f45e1c6c1da68d628b3ae8bdfedbf5c92",
       "caderno": {
         "tipo": "gabarito",
         "modalidade": "regular",
@@ -6725,6 +6764,750 @@
         "secundarios": [],
         "justificativa": "Expressa o saldo após incrementos constantes por rodada."
       }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-136",
+      "numero": 136,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "grandezas-unidades",
+        "secundarios": [
+          "desigualdades"
+        ],
+        "justificativa": "Compatibiliza unidades para comparar ampliações com um limite de visibilidade."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-137",
+      "numero": 137,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "medias",
+        "secundarios": [],
+        "justificativa": "Reconstrói a média pelo efeito da troca do divisor."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-138",
+      "numero": 138,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "principios-de-contagem",
+        "secundarios": [],
+        "justificativa": "Conta sequências ordenadas de dígitos e letras sem repetição."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-139",
+      "numero": 139,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "operacoes-com-naturais",
+        "secundarios": [],
+        "justificativa": "Soma custos das quantidades requeridas em cada loja."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-140",
+      "numero": 140,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "porcentagem",
+        "secundarios": [],
+        "justificativa": "Calcula uma redução relativa e enquadra os percentuais em faixas."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-141",
+      "numero": 141,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "graficos-de-funcoes",
+        "secundarios": [
+          "dependencia-entre-grandezas"
+        ],
+        "justificativa": "Compõe dois gráficos por trechos para localizar um máximo."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-142",
+      "numero": 142,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          18
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "progressoes",
+        "secundarios": [],
+        "justificativa": "Identifica o termo de uma progressão por duplicações."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-143",
+      "numero": 143,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          18
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "porcentagem",
+        "secundarios": [
+          "medias"
+        ],
+        "justificativa": "Recalcula lucro percentual e gasto médio após mudança nas vendas."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-144",
+      "numero": 144,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          18
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "figuras-espaciais",
+        "secundarios": [],
+        "justificativa": "Identifica o sólido de revolução gerado por um trapézio."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-145",
+      "numero": 145,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          18
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "areas",
+        "secundarios": [],
+        "justificativa": "Calcula a diferença entre áreas retangulares."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-146",
+      "numero": 146,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          19
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "funcoes-segundo-grau",
+        "secundarios": [
+          "areas"
+        ],
+        "justificativa": "Maximiza a área quadrática sob orçamento fixo."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-147",
+      "numero": 147,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          19
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "operacoes-com-racionais",
+        "secundarios": [],
+        "justificativa": "Reconhece representações equivalentes de números racionais."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-148",
+      "numero": 148,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          19
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "funcoes-exponenciais",
+        "secundarios": [
+          "graficos-de-funcoes"
+        ],
+        "justificativa": "Determina parâmetros do decaimento exponencial usando pontos do gráfico."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-149",
+      "numero": 149,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          19
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "volumes",
+        "secundarios": [],
+        "justificativa": "Relaciona a capacidade do cilindro ao cubo da nova aresta."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-150",
+      "numero": 150,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          20
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "comprimentos",
+        "secundarios": [
+          "inequacoes"
+        ],
+        "justificativa": "Limita a soma dos vãos e diâmetros para comparar orçamentos."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-151",
+      "numero": 151,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          20
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "escalas",
+        "secundarios": [],
+        "justificativa": "Converte área real para a maquete pelo quadrado da escala."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-152",
+      "numero": 152,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          20
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "analise-dados",
+        "secundarios": [],
+        "justificativa": "Ordena diferenças entre duas séries em datas específicas."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-153",
+      "numero": 153,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          20
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "porcentagem",
+        "secundarios": [],
+        "justificativa": "Converte taxa percentual em representação decimal."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-154",
+      "numero": 154,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "medias",
+        "secundarios": [],
+        "justificativa": "Calcula e arredonda a média dos tempos de leitura."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-155",
+      "numero": 155,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "areas",
+        "secundarios": [],
+        "justificativa": "Compara áreas de setores circulares sob cobertura mínima."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-156",
+      "numero": 156,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "dependencia-entre-grandezas",
+        "secundarios": [],
+        "justificativa": "Modela a tarifa com parcela fixa e duas grandezas variáveis."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-157",
+      "numero": 157,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "equacoes",
+        "secundarios": [],
+        "justificativa": "Iguala os custos antes e depois da mudança de tarifa."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-158",
+      "numero": 158,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "razoes",
+        "secundarios": [],
+        "justificativa": "Compara custos por área coberta considerando a condição da promoção."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-159",
+      "numero": 159,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "grandezas-unidades",
+        "secundarios": [
+          "proporcionalidade-inversa"
+        ],
+        "justificativa": "Compõe a unidade de fluxo dividindo a vazão pela área."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-160",
+      "numero": 160,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "razoes",
+        "secundarios": [
+          "porcentagem"
+        ],
+        "justificativa": "Calcula a vazão após aumento percentual no tempo disponível."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-161",
+      "numero": 161,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "graficos-de-funcoes",
+        "secundarios": [
+          "volumes"
+        ],
+        "justificativa": "Relaciona inclinações e patamares aos volumes preenchidos em cada compartimento."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-162",
+      "numero": 162,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "progressoes",
+        "secundarios": [],
+        "justificativa": "Analisa parcelas em progressão geométrica e a periodicidade das isenções."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-163",
+      "numero": 163,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "circunferencia",
+        "secundarios": [
+          "angulos"
+        ],
+        "justificativa": "Determina arcos de contato das polias pelos ângulos centrais."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-164",
+      "numero": 164,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "relacoes-metricas-triangulos",
+        "secundarios": [],
+        "justificativa": "Calcula a distância do centro aos vértices de um triângulo equilátero."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-165",
+      "numero": 165,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "probabilidade",
+        "secundarios": [],
+        "justificativa": "Usa o produto das probabilidades de eventos independentes."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-166",
+      "numero": 166,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "razoes",
+        "secundarios": [],
+        "justificativa": "Relaciona densidades por meio das frações de população e área."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-167",
+      "numero": 167,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "operacoes-com-racionais",
+        "secundarios": [],
+        "justificativa": "Subtrai medidas expressas como números mistos."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-168",
+      "numero": 168,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "funcoes-trigonometricas",
+        "secundarios": [],
+        "justificativa": "Distingue amplitudes de oscilações senoidais em intervalos sucessivos."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-169",
+      "numero": 169,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "probabilidade",
+        "secundarios": [],
+        "justificativa": "Trata de eventos sucessivos sem reposição."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-170",
+      "numero": 170,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "funcoes-logaritmicas",
+        "secundarios": [],
+        "justificativa": "Compara magnitudes em escala logarítmica pela razão entre energias."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-171",
+      "numero": 171,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "areas",
+        "secundarios": [],
+        "justificativa": "Compara áreas de polígonos regulares com perímetro fixo."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-172",
+      "numero": 172,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "proporcoes",
+        "secundarios": [],
+        "justificativa": "Relaciona distâncias percorridas no mesmo tempo às velocidades para localizar o encontro."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-173",
+      "numero": 173,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "probabilidade",
+        "secundarios": [
+          "porcentagem"
+        ],
+        "justificativa": "Compara probabilidades ponderando percentuais pelas populações de cada setor."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-174",
+      "numero": 174,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "figuras-espaciais",
+        "secundarios": [],
+        "justificativa": "Reconstrói a projeção horizontal de um trajeto no espaço."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-175",
+      "numero": 175,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "volumes",
+        "secundarios": [
+          "circunferencia"
+        ],
+        "justificativa": "Compara volumes deduzindo os raios pelos contornos das bases."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-176",
+      "numero": 176,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "funcoes-primeiro-grau",
+        "secundarios": [],
+        "justificativa": "Extrapola a receita pela taxa de variação da reta de tendência."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-177",
+      "numero": 177,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "funcoes-primeiro-grau",
+        "secundarios": [],
+        "justificativa": "Interpola custos a partir de uma taxa constante e parcela fixa."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-178",
+      "numero": 178,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "mediana",
+        "secundarios": [],
+        "justificativa": "Ordena medições mensais e combina os dois valores centrais."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-179",
+      "numero": 179,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "proporcionalidade-direta",
+        "secundarios": [],
+        "justificativa": "Distribui a verba proporcionalmente às horas trabalhadas."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-180",
+      "numero": 180,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "principios-de-contagem",
+        "secundarios": [],
+        "justificativa": "Soma combinações de equipes por composição admissível."
+      }
     }
   ],
   "gabaritos": [
@@ -7625,6 +8408,456 @@
       },
       "situacao": "valida",
       "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-136-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-136",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-137-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-137",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-138-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-138",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-139-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-139",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-140-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-140",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-141-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-141",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-142-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-142",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-143-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-143",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-144-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-144",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-145-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-145",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-146-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-146",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-147-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-147",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-148-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-148",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-149-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-149",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-150-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-150",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-151-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-151",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-152-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-152",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-153-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-153",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-154-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-154",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-155-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-155",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-156-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-156",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-157-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-157",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-158-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-158",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-159-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-159",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-160-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-160",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-161-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-161",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-162-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-162",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-163-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-163",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-164-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-164",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-165-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-165",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-166-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-166",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-167-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-167",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-168-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-168",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-169-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-169",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-170-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-170",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-171-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-171",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-172-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-172",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-173-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-173",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-174-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-174",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-175-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-175",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-176-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-176",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-177-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-177",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-178-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-178",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-179-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-179",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-180-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-180",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
     }
   ],
   "listas": [],
