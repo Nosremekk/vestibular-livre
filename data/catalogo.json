@@ -2569,6 +2569,336 @@
           "justificativa": "Compara o crescimento de um mesmo capital à mesma taxa nos regimes simples e composto."
         }
       ]
+    },
+    {
+      "id": "obmep-v968",
+      "nome": "Aula 01 - Sequências",
+      "tipo": "videoaula",
+      "autor": "Maurício Carvalho",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=79#v968",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sequencias",
+          "prioridade": "principal",
+          "justificativa": "Introduz o conceito de sequência antes do estudo das progressões."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v996",
+      "nome": "Aula 1 – Sequências definidas por recorrências",
+      "tipo": "videoaula",
+      "autor": "Fábio Henrique",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=82#v996",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sequencias",
+          "prioridade": "complementar",
+          "justificativa": "Distingue obter o termo pela posição de construí-lo a partir de termos anteriores."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v969",
+      "nome": "Aula 02 - Progressão Aritmética, o início",
+      "tipo": "videoaula",
+      "autor": "Maurício Carvalho",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=79#v969",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "progressoes",
+          "prioridade": "principal",
+          "justificativa": "Apresenta a progressão aritmética e enfatiza a lei de formação."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v972",
+      "nome": "Aula 05 - Soma dos Termos de uma PA",
+      "tipo": "videoaula",
+      "autor": "Maurício Carvalho",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=79#v972",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "progressoes",
+          "prioridade": "complementar",
+          "justificativa": "Generaliza uma estratégia de soma para uma quantidade finita de termos de uma PA."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v976",
+      "nome": "Aula 1: A Progressão Geométrica",
+      "tipo": "videoaula",
+      "autor": "Maurício Carvalho",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=80#v976",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "progressoes",
+          "prioridade": "complementar",
+          "justificativa": "Parte de exemplos para definir formalmente a progressão geométrica."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v978",
+      "nome": "Aula 3: A Lei de Formação de uma PG",
+      "tipo": "videoaula",
+      "autor": "Maurício Carvalho",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=80#v978",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "progressoes",
+          "prioridade": "complementar",
+          "justificativa": "Deduz a expressão do termo geral de uma PG."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v982",
+      "nome": "Aula 07 - Soma dos Termos de uma PG Finita",
+      "tipo": "videoaula",
+      "autor": "Maurício Carvalho",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=80#v982",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "progressoes",
+          "prioridade": "complementar",
+          "justificativa": "Estende o cálculo de uma soma em um exemplo ao caso geral de PG finita."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v76",
+      "nome": "Princípio Fundamental da Contagem",
+      "tipo": "videoaula",
+      "autor": "Josimar Silva",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=15#v76",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "principios-de-contagem",
+          "prioridade": "principal",
+          "justificativa": "Introduz a contagem de possibilidades em etapas sucessivas."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v79",
+      "nome": "Fatorial e Permutação Simples",
+      "tipo": "videoaula",
+      "autor": "Josimar Silva",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=15#v79",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "principios-de-contagem",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona fatorial à ordenação de objetos distintos e resolve problemas de permutação."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v85",
+      "nome": "Combinação",
+      "tipo": "videoaula",
+      "autor": "Josimar Silva",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=15#v85",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "principios-de-contagem",
+          "prioridade": "complementar",
+          "justificativa": "Compara arranjos e combinações ao estudar seleções de objetos."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v491",
+      "nome": "Probabilidade - Introdução - Parte 01",
+      "tipo": "videoaula",
+      "autor": "Josimar Silva",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=46#v491",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "probabilidade",
+          "prioridade": "principal",
+          "justificativa": "Define experimento aleatório, espaço amostral e evento."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v493",
+      "nome": "Probabilidade - Introdução - Parte 03",
+      "tipo": "videoaula",
+      "autor": "Josimar Silva",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=46#v493",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "probabilidade",
+          "prioridade": "complementar",
+          "justificativa": "Introduz o cálculo em espaços finitos e discute o caso não equiprovável."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v494",
+      "nome": "Probabilidade - Probabilidade em espaço amostral finito e equiprovável",
+      "tipo": "videoaula",
+      "autor": "Josimar Silva",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=46#v494",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "probabilidade",
+          "prioridade": "complementar",
+          "justificativa": "Aplica a contagem de casos em problemas e delimita quando usar a razão entre casos favoráveis e possíveis."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v498",
+      "nome": "Probabilidade - Ferramentas Básicas - Parte 01",
+      "tipo": "videoaula",
+      "autor": "Josimar Silva",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=46#v498",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "probabilidade",
+          "prioridade": "complementar",
+          "justificativa": "Desenvolve o cálculo de eventos complementares e da união de eventos mutuamente exclusivos."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v506",
+      "nome": "Probabilidade Condicional",
+      "tipo": "videoaula",
+      "autor": "Josimar Silva",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=47#v506",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "probabilidade",
+          "prioridade": "complementar",
+          "justificativa": "Explica o efeito de uma condição pela redução do espaço amostral."
+        }
+      ]
     }
   ],
   "questoes": [],
@@ -2649,6 +2979,26 @@
       "id": "juros",
       "suficiencia": "prevista",
       "justificativa": "Comparar capital e taxa iguais nos dois regimes permite distinguir juros simples de compostos."
+    },
+    {
+      "id": "sequencias",
+      "suficiencia": "prevista",
+      "justificativa": "A definição e a comparação entre fórmula explícita e recorrência permitem reconhecer e descrever padrões. O segundo vídeo pode ser retomado depois de progressões."
+    },
+    {
+      "id": "progressoes",
+      "suficiencia": "prevista",
+      "justificativa": "As duas famílias têm introdução, lei de formação e soma finita. Cada complemento cobre uma operação ou uma família diferente."
+    },
+    {
+      "id": "principios-de-contagem",
+      "suficiencia": "parcial",
+      "justificativa": "O princípio multiplicativo, as permutações, os arranjos e as combinações cobrem decisões sucessivas e o papel da ordem. Falta explicitação da soma de casos disjuntos."
+    },
+    {
+      "id": "probabilidade",
+      "suficiencia": "prevista",
+      "justificativa": "A sequência distingue eventos, modelos finitos e equiprobabilidade. Os complementos tratam de problemas, união de eventos disjuntos, complemento e restrição do espaço amostral."
     }
   ]
 }
