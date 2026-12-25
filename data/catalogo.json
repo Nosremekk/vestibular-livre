@@ -3195,6 +3195,160 @@
           "justificativa": "Trabalha o cálculo das duas medidas com recurso à calculadora."
         }
       ]
+    },
+    {
+      "id": "obmep-v330",
+      "nome": "Teorema da Divisão Euclidiana",
+      "tipo": "videoaula",
+      "autor": "Cristiano Marcell",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=33#v330",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "operacoes-com-naturais",
+          "prioridade": "complementar",
+          "justificativa": "Complementa a divisão como inversa da multiplicação com o teorema da divisão euclidiana e suas aplicações."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2557",
+      "nome": "Critérios de Divisibilidade por 2",
+      "tipo": "videoaula",
+      "autor": "Fabio Henrique",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=23#v2557",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "divisibilidade",
+          "prioridade": "complementar",
+          "justificativa": "Introduz o teste de divisibilidade por 2."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2558",
+      "nome": "Critérios de Divisibilidade por 3",
+      "tipo": "videoaula",
+      "autor": "Fabio Henrique",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=23#v2558",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "divisibilidade",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta o teste de divisibilidade por 3."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2559",
+      "nome": "Critérios de Divisibilidade por 4",
+      "tipo": "videoaula",
+      "autor": "Fabio Henrique",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=23#v2559",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "divisibilidade",
+          "prioridade": "complementar",
+          "justificativa": "Apresenta o caso da divisibilidade por 4, que exige mais do que verificar a paridade."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2560",
+      "nome": "Critérios de Divisibilidade: exercícios",
+      "tipo": "videoaula",
+      "autor": "Fabio Henrique",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=23#v2560",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "divisibilidade",
+          "prioridade": "complementar",
+          "justificativa": "Consolida o uso dos critérios em exercícios resolvidos na aula."
+        }
+      ]
+    },
+    {
+      "id": "dge-proporcionalidade-direta",
+      "nome": "Proporcionalidade direta",
+      "tipo": "videoaula",
+      "autor": "#EstudoEmCasa@",
+      "plataforma": "#EstudoEmCasa@",
+      "endereco": "https://estudoemcasaapoia.dge.mec.pt/recurso/proporcionalidade-direta",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "dependencia-entre-grandezas",
+          "prioridade": "complementar",
+          "justificativa": "Explora a relação multiplicativa entre quantidades de mesas e cadeiras. O roteiro também propõe uma tabela sobre uma viagem."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v351",
+      "nome": "Função Afim: Resolução de Exercícios – Parte 4",
+      "tipo": "videoaula",
+      "autor": "Gustavo Adolfo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=35#v351",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "dependencia-entre-grandezas",
+          "prioridade": "complementar",
+          "justificativa": "Resolve problemas de função afim com interpretação de gráfico e tabela."
+        }
+      ]
     }
   ],
   "questoes": [],
@@ -3203,13 +3357,13 @@
   "revisoesMateriais": [
     {
       "id": "operacoes-em-conjuntos-numericos",
-      "suficiencia": "parcial",
-      "justificativa": "Os quatro subtópicos organizam o estudo por conjunto e Valores exatos compara racionais e reais. Dispensa outra introdução geral. Persiste a lacuna de divisão com resto nos naturais."
+      "suficiencia": "prevista",
+      "justificativa": "Os quatro subtópicos tratam das operações por conjunto, incluindo quociente e resto nos naturais. Valores exatos articula racionais e reais, sem exigir uma segunda introdução geral."
     },
     {
       "id": "operacoes-com-naturais",
-      "suficiencia": "parcial",
-      "justificativa": "Há explicações para as quatro operações. A divisão aparece como inversa da multiplicação, sem evidência específica do algoritmo com quociente e resto."
+      "suficiencia": "prevista",
+      "justificativa": "As quatro operações incluem agora a divisão euclidiana, que dá sentido ao quociente e ao resto mesmo quando a divisão não é exata."
     },
     {
       "id": "operacoes-com-inteiros",
@@ -3233,8 +3387,8 @@
     },
     {
       "id": "divisibilidade",
-      "suficiencia": "parcial",
-      "justificativa": "A definição e a lista de divisores introduzem a divisibilidade. Falta confirmar uma explicação de como aplicar critérios a números sem listar todos os divisores."
+      "suficiencia": "prevista",
+      "justificativa": "A listagem de divisores é complementada por três critérios distintos e uma aula de aplicação para escolher e usar os testes."
     },
     {
       "id": "fatoracao-numerica",
@@ -3253,8 +3407,8 @@
     },
     {
       "id": "dependencia-entre-grandezas",
-      "suficiencia": "parcial",
-      "justificativa": "A introdução a funções parte de grandezas e exemplos. Falta evidência de leitura da dependência em tabelas ou situações cotidianas antes da formalização."
+      "suficiencia": "prevista",
+      "justificativa": "A introdução a funções é acompanhada de um exemplo concreto de dependência e da análise de tabelas e gráficos no caso afim."
     },
     {
       "id": "proporcionalidade-direta",
