@@ -4721,6 +4721,407 @@
           "justificativa": "Constrói e analisa o gráfico logarítmico a partir do exponencial."
         }
       ]
+    },
+    {
+      "id": "obmep-v460",
+      "nome": "Equações",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinicius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=44#v460",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "equacoes",
+          "prioridade": "principal",
+          "justificativa": "Define universo, conjunto verdade, raízes e equivalência por meio de exemplo."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v462",
+      "nome": "Resolução de Equações 1",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinicius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=44#v462",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "equacoes",
+          "prioridade": "complementar",
+          "justificativa": "Aplica os princípios aditivo e multiplicativo à resolução de equações do primeiro grau."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v229",
+      "nome": "Equação do 2º Grau – Parte 4: Fórmula Resolvente da Equação do Segundo Grau",
+      "tipo": "videoaula",
+      "autor": "Gustavo Adolfo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=25#v229",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "equacoes",
+          "prioridade": "complementar",
+          "justificativa": "Deduz a fórmula das raízes de uma equação quadrática pelo completamento de quadrados."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v469",
+      "nome": "Conceito de Inequação",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinicius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=44#v469",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "inequacoes",
+          "prioridade": "principal",
+          "justificativa": "Introduz e formaliza inequações com um exemplo contextualizado."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1225",
+      "nome": "Inequações do Primeiro Grau e Funções Afins",
+      "tipo": "videoaula",
+      "autor": "Priscilla Guez Rabelo Amaral",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=98#v1225",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "inequacoes",
+          "prioridade": "complementar",
+          "justificativa": "Resolve inequações de primeiro grau pelo sinal da função afim."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1227",
+      "nome": "Introdução às Inequações Produto",
+      "tipo": "videoaula",
+      "autor": "Priscilla Guez Rabelo Amaral",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=98#v1227",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "inequacoes",
+          "prioridade": "complementar",
+          "justificativa": "Estende o estudo dos sinais a produtos de fatores do primeiro grau."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v532",
+      "nome": "Resolução de Sistemas de Equações do Primeiro Grau com duas Variáveis",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinicius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=49#v532",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sistemas-de-equacoes",
+          "prioridade": "principal",
+          "justificativa": "Interpreta geometricamente a resolução de um sistema de duas equações com duas incógnitas."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v533",
+      "nome": "Métodos da Adição e Substituição",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinicius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=49#v533",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sistemas-de-equacoes",
+          "prioridade": "complementar",
+          "justificativa": "Mostra em exemplos como empregar os métodos de adição e substituição."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v537",
+      "nome": "Discussão de Sistemas de Equações",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinicius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=49#v537",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sistemas-de-equacoes",
+          "prioridade": "complementar",
+          "justificativa": "Distingue solução única, infinitas soluções e ausência de solução com exemplos gráficos."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v913",
+      "nome": "Aula 12 – Escalonamento",
+      "tipo": "videoaula",
+      "autor": "Vander Martins",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=75#v913",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sistemas-de-equacoes",
+          "prioridade": "complementar",
+          "justificativa": "Amplia os métodos de resolução de sistemas lineares com a representação matricial e o escalonamento."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v530",
+      "nome": "Plano Cartesiano",
+      "tipo": "videoaula",
+      "autor": "Sandro Vinicius",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=49#v530",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "plano-cartesiano",
+          "prioridade": "principal",
+          "justificativa": "Ensina a localizar pontos e a ler suas coordenadas no plano cartesiano."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v431",
+      "nome": "Equação Geral da Reta",
+      "tipo": "videoaula",
+      "autor": "Vander Martins",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=41#v431",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "reta-cartesiana",
+          "prioridade": "principal",
+          "justificativa": "Deduz a equação geral de uma reta a partir da condição de alinhamento."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v432",
+      "nome": "Equação Reduzida da Reta",
+      "tipo": "videoaula",
+      "autor": "Vander Martins",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=41#v432",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "reta-cartesiana",
+          "prioridade": "complementar",
+          "justificativa": "Interpreta os coeficientes angular e linear na representação reduzida de uma reta não vertical."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v547",
+      "nome": "Circunferência",
+      "tipo": "videoaula",
+      "autor": "Vander Martins",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=50#v547",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "circunferencia-cartesiana",
+          "prioridade": "principal",
+          "justificativa": "Deduz a forma reduzida e relaciona seus parâmetros às coordenadas do centro e ao raio."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v548",
+      "nome": "Equação geral da circunferência",
+      "tipo": "videoaula",
+      "autor": "Vander Martins",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=50#v548",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "circunferencia-cartesiana",
+          "prioridade": "complementar",
+          "justificativa": "Usa o completamento de quadrados para reconhecer circunferências na forma geral."
+        }
+      ]
+    },
+    {
+      "id": "dge-retas-paralelas-e-igualdade-de-declive",
+      "nome": "Retas paralelas e igualdade de declive",
+      "tipo": "videoaula",
+      "autor": "#EstudoEmCasa e RTP",
+      "plataforma": "#EstudoEmCasa@",
+      "endereco": "https://estudoemcasaapoia.dge.mec.pt/recurso/retas-paralelas-e-igualdade-de-declive",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "paralelismo",
+          "prioridade": "principal",
+          "justificativa": "Relaciona retas paralelas à igualdade de declive, termo português para coeficiente angular."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v436",
+      "nome": "Exercícios sobre Paralelismo e Perpendicularismo",
+      "tipo": "videoaula",
+      "autor": "Vander Martins",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=41#v436",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "paralelismo",
+          "prioridade": "complementar",
+          "justificativa": "Aplica paralelismo e perpendicularidade a exercícios de geometria analítica."
+        },
+        {
+          "topico": "perpendicularidade",
+          "prioridade": "complementar",
+          "justificativa": "Trabalha o reconhecimento da perpendicularidade e do paralelismo em exercícios."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v435",
+      "nome": "Paralelismo e Perpendicularismo entre Retas",
+      "tipo": "videoaula",
+      "autor": "Vander Martins",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=41#v435",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "perpendicularidade",
+          "prioridade": "principal",
+          "justificativa": "Deduz que o produto dos coeficientes angulares de duas retas perpendiculares não verticais é menos um."
+        }
+      ]
     }
   ],
   "questoes": [],
@@ -4991,6 +5392,46 @@
       "id": "funcoes-logaritmicas",
       "suficiencia": "prevista",
       "justificativa": "O cálculo de logaritmos antecede a caracterização pela inversa da exponencial e a construção gráfica."
+    },
+    {
+      "id": "equacoes",
+      "suficiencia": "prevista",
+      "justificativa": "A distinção entre universo e conjunto solução é aplicada a equações do primeiro e do segundo graus."
+    },
+    {
+      "id": "inequacoes",
+      "suficiencia": "prevista",
+      "justificativa": "A definição contextualizada precede a análise de sinal de uma expressão afim e de um produto de fatores lineares."
+    },
+    {
+      "id": "sistemas-de-equacoes",
+      "suficiencia": "prevista",
+      "justificativa": "A interpretação geométrica é seguida de duas técnicas algébricas, da classificação pelo número de soluções e do escalonamento."
+    },
+    {
+      "id": "plano-cartesiano",
+      "suficiencia": "prevista",
+      "justificativa": "Os exemplos trabalham os dois sentidos da correspondência entre pontos e coordenadas."
+    },
+    {
+      "id": "reta-cartesiana",
+      "suficiencia": "prevista",
+      "justificativa": "O tratamento geral comporta retas verticais e a forma reduzida permite interpretar os coeficientes das demais."
+    },
+    {
+      "id": "circunferencia-cartesiana",
+      "suficiencia": "prevista",
+      "justificativa": "A forma reduzida identifica centro e raio. Completar quadrados permite decidir se a equação geral representa uma circunferência."
+    },
+    {
+      "id": "paralelismo",
+      "suficiencia": "parcial",
+      "justificativa": "A igualdade dos coeficientes angulares é associada a exercícios. Falta confirmar o tratamento de retas verticais e a distinção explícita entre paralelas distintas e coincidentes."
+    },
+    {
+      "id": "perpendicularidade",
+      "suficiencia": "parcial",
+      "justificativa": "A dedução e os exercícios sustentam o critério para duas retas de inclinação definida. Falta confirmar o caso de uma reta vertical e outra horizontal."
     }
   ]
 }
