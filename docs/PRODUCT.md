@@ -6,10 +6,10 @@ O Vestibular Livre organiza conteúdos para estudantes brasileiros que se prepar
 
 Ao selecionar o ENEM, o estudante encontra Matemática, consulta seu progresso e abre os eixos para escolher um tópico. A caixa de seleção registra a conclusão individual. O nome abre a página correspondente. Pré-requisitos são sugestões e nunca bloqueiam o acesso. Concluir o tópico superior mantém as marcações dos filhos e vice-versa.
 
-A página de tópico reúne os vínculos de estudo, os itens vizinhos e a fonte curricular recolhida. Quando há videoaulas, a lista mostra título, autoria e link para a publicação original. Abrir uma aula não altera o progresso. Ainda não há questões. FUVEST, UNESP e UNICAMP informam que os currículos estão em preparação.
+A página de tópico reúne os vínculos de estudo, os itens vizinhos e a fonte curricular recolhida. Quando há videoaulas, a lista mostra título, autoria e link para a publicação original. Abrir uma aula não altera o progresso. O índice histórico de questões está disponível apenas no repositório. FUVEST, UNESP e UNICAMP informam que os currículos estão em preparação.
 
 O progresso é privado e restrito ao navegador. Trocar de navegador, perfil ou domínio não transfere o histórico. Limpar os dados do site apaga as marcações. Sem armazenamento disponível, as mudanças valem apenas para a página aberta. Sem JavaScript, é possível consultar o currículo e as fontes.
 
 ## Escopo futuro
 
-Está prevista a ampliação dos materiais gratuitos e a inclusão de questões referenciadas. ITA, IME e UERJ são possibilidades futuras. Produção de aulas, contas de usuário, publicidade e pagamentos ficam fora do escopo.
+Está prevista a ampliação dos materiais gratuitos e a apresentação de questões referenciadas na interface. ITA, IME e UERJ são possibilidades futuras. Produção de aulas, contas de usuário, publicidade e pagamentos ficam fora do escopo.

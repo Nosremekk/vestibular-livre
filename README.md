@@ -4,7 +4,9 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 ## Estado do projeto
 
-A [auditoria de Matemática do ENEM 2026](research/enem/2026.md) mapeou as 33 unidades identificadas no anexo da matriz para 61 tópicos e subtópicos. O catálogo registra as sete competências e as trinta habilidades da área. A cobertura mede a documentação curricular. A interface permite navegar pelo currículo e marcar tópicos concluídos no navegador. Ainda não há questões cadastradas.
+A [auditoria de Matemática do ENEM 2026](research/enem/2026.md) mapeou as 33 unidades identificadas no anexo da matriz para 61 tópicos e subtópicos. O catálogo registra as sete competências e as trinta habilidades da área. A cobertura mede a documentação curricular. A interface permite navegar pelo currículo e marcar tópicos concluídos no navegador.
+
+O [índice de questões de Matemática](research/enem/questoes.md) localiza 225 itens das provas regulares do ENEM de 2022 a 2026. Há 224 classificações editoriais e uma pendência. Os gabaritos registram quatro anulações. O índice está disponível no catálogo, sem enunciados ou tela de resolução. Consulte a [metodologia de conferência](docs/QUESTION_CURATION.md).
 
 A [curadoria de videoaulas](research/enem/videoaulas-04b.md) reúne 140 publicações para os 61 tópicos. Há 59 tópicos com indicação principal e dois apenas com complemento. Pelas descrições institucionais, a suficiência é prevista em 54 tópicos e parcial em sete. A reprodução e a revisão integral das aulas ainda estão pendentes.
 
@@ -12,7 +14,7 @@ Consulte a [metodologia](docs/CURRICULUM_AUDIT.md), o [inventário dos quatro ex
 
 ## Desenvolvimento local
 
-Use Git, Node.js 24 LTS a partir de 24.14 e npm 11. O Astro gera HTML e CSS estáticos. TypeScript estrito e Zod validam o modelo e as entradas JSON. Os testes usam o executor do Node. A conferência opcional da matriz usa Python 3 e pdftotext (Poppler).
+Use Git, Node.js 24 LTS a partir de 24.14 e npm 11. O Astro gera HTML e CSS estáticos. TypeScript estrito e Zod validam o modelo e as entradas JSON. Os testes usam o executor do Node. A conferência opcional da matriz e das provas usa Python 3.10 ou superior e pdftotext (Poppler).
 
 ```sh
 git clone https://github.com/Nosremekk/vestibular-livre.git

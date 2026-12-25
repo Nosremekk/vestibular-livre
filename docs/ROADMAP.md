@@ -5,5 +5,6 @@
 3. **Interface do MVP integrada.** Navegação estática pelo catálogo, fontes e acompanhamento individual no navegador.
 4. **Curadoria inicial integrada (04A e 04A.1).** [Primeiros 15 tópicos e revisão da metodologia](../research/enem/videoaulas-04a.md).
 5. **Curadoria de Matemática em revisão (04B).** [Indicações para os 46 tópicos restantes e revisão de quatro lacunas](../research/enem/videoaulas-04b.md). Restam sete pareceres parciais e a verificação da reprodução, acessibilidade e correção das explicações.
-6. **Expansão planejada.** Ampliar a cobertura de disciplinas e vestibulares, avaliar materiais gratuitos e verificar licenças e acessibilidade.
-7. **Prática planejada.** Relacionar provas, questões e gabaritos autorizados e validar a experiência de estudo com estudantes.
+6. **Índice de questões em revisão (05).** [Matemática de 2022 a 2026](../research/enem/questoes.md), com fontes, localizadores, gabaritos e classificação editorial. Pendente a classificação da questão 151 de 2025.
+7. **Expansão planejada.** Ampliar a cobertura de disciplinas e vestibulares, avaliar materiais gratuitos e verificar licenças e acessibilidade.
+8. **Prática planejada.** Avaliar o uso do índice na interface e validar a experiência de estudo com estudantes.

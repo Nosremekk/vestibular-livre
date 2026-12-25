@@ -41,7 +41,9 @@ O executor nativo do Node lê os testes TypeScript em `tests/`. A verificação 
 
 O [inventário](SOURCES.md) registra a vigência por edição. O objeto guarda a passagem oficial. A cobertura liga o objeto ao tópico canônico e qualifica as interpretações sobre habilidades. Essa direção permite reutilizar tópicos sem manter índices recíprocos. O validador calcula a cobertura sobre os objetos de cada documento após conferir o estado de revisão e os vínculos.
 
-A conferência opcional em `scripts/audit/enem_matematica.py` compara uma cópia local com os registros da área. O build e os testes de rotina funcionam sem PDF, Python, Poppler ou acesso aos portais.
+A conferência opcional em `scripts/audit/enem_matematica.py` compara uma cópia local com os registros da área. O [extrator de questões](QUESTION_CURATION.md) processa localmente provas e gabaritos do Inep. Os metadados revistos entram no catálogo. A classificação histórica não cria registros de cobertura nem rotas. Assim, as edições históricas não interferem no currículo ativo ou no progresso.
+
+O build e os testes de rotina funcionam sem PDF, Python, Poppler ou acesso aos portais.
 
 ## Diretórios reservados
 

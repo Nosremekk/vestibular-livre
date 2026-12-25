@@ -11,6 +11,6 @@ Consulta em 24/12/2026. Os inventários registram URLs diretas, instituições, 
 | UNESP | Ingresso em 2027, Resolução nº 26, art. 13 | [Unesp e Vunesp](../research/unesp/2027.md). Programa por remissão a três bases, com verificação parcial dessas versões. |
 | UNICAMP | Ingresso em 2027, Resolução GR-022, art. 18 | [Unicamp e Comvest](../research/unicamp/2027.md). Programa, alteração, manual, leituras e redação conferidos nos trechos descritos. |
 
-As edições estaduais foram pesquisadas para o vestibular regular. Apenas os documentos que sustentam diretamente um vínculo curricular entram no [catálogo](../data/catalogo.json). As demais fontes ficam no inventário, inclusive os atos que demonstram vigência.
+As edições estaduais foram pesquisadas para o vestibular regular. O [catálogo](../data/catalogo.json) inclui as fontes dos vínculos curriculares e os pares de prova e gabarito do [índice de Matemática do ENEM de 2022 a 2026](../research/enem/questoes.md), consultados em 25/12/2026. As demais fontes ficam no inventário, inclusive os atos que demonstram vigência.
 
 Para atualizar o registro, siga a [metodologia](CURRICULUM_AUDIT.md). Registre as limitações de consulta separadamente da ausência confirmada de um documento. Preserve os originais nas instituições responsáveis.
