@@ -3374,6 +3374,11 @@
           "topico": "figuras-planas",
           "prioridade": "principal",
           "justificativa": "Contrasta figuras planas e espaciais e apresenta a representação de objetos no plano."
+        },
+        {
+          "topico": "figuras-espaciais",
+          "prioridade": "complementar",
+          "justificativa": "Contrasta objetos espaciais e figuras planas e introduz a ideia de vistas."
         }
       ]
     },
@@ -3914,6 +3919,468 @@
           "justificativa": "Exemplifica conversões de comprimento e o perímetro de figuras planas."
         }
       ]
+    },
+    {
+      "id": "dge-solidos-geometricos-poliedros-e-nao-poliedros",
+      "nome": "Sólidos Geométricos: poliedros e não poliedros",
+      "tipo": "videoaula",
+      "autor": "#EstudoEmCasa e RTP",
+      "plataforma": "#EstudoEmCasa@",
+      "endereco": "https://estudoemcasaapoia.dge.mec.pt/recurso/solidos-geometricos-poliedros-e-nao-poliedros",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "figuras-espaciais",
+          "prioridade": "principal",
+          "justificativa": "Distingue poliedros dos demais sólidos geométricos."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v254",
+      "nome": "Poliedros – Relação de Euler",
+      "tipo": "videoaula",
+      "autor": "Eduardo Corrêa",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=27#v254",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "figuras-espaciais",
+          "prioridade": "complementar",
+          "justificativa": "Apresenta a relação de Euler para o estudo dos elementos de poliedros convexos."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v392",
+      "nome": "Volume de um paralelepípedo reto–retângulo",
+      "tipo": "videoaula",
+      "autor": "Eduardo Corrêa",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=40#v392",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "volumes",
+          "prioridade": "principal",
+          "justificativa": "Constrói a noção de volume pelo produto das três dimensões do paralelepípedo reto-retângulo."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v393",
+      "nome": "Princípio de Cavalieiri",
+      "tipo": "videoaula",
+      "autor": "Eduardo Corrêa",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=40#v393",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "volumes",
+          "prioridade": "complementar",
+          "justificativa": "Aplica o princípio de Cavalieri a um prisma qualquer, inclusive oblíquo."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v398",
+      "nome": "Volume de pirâmide – Parte 2",
+      "tipo": "videoaula",
+      "autor": "Eduardo Corrêa",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=40#v398",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "volumes",
+          "prioridade": "complementar",
+          "justificativa": "Deduz a fórmula do volume de pirâmide pela decomposição de um prisma triangular."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v476",
+      "nome": "Volume de um Cilindro",
+      "tipo": "videoaula",
+      "autor": "Eduardo Corrêa",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=45#v476",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "volumes",
+          "prioridade": "complementar",
+          "justificativa": "Deduz o volume de um cilindro a partir do raio da base e da altura."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v481",
+      "nome": "Volume do Cone",
+      "tipo": "videoaula",
+      "autor": "Eduardo Corrêa",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=45#v481",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "volumes",
+          "prioridade": "complementar",
+          "justificativa": "Compara o cone a uma pirâmide com a mesma altura e a mesma área de base."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v486",
+      "nome": "Volume da Esfera",
+      "tipo": "videoaula",
+      "autor": "Eduardo Corrêa",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=45#v486",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "volumes",
+          "prioridade": "complementar",
+          "justificativa": "Obtém a expressão do volume da esfera em função do raio por comparação de sólidos."
+        }
+      ]
+    },
+    {
+      "id": "dge-simetrias-0",
+      "nome": "Simetrias",
+      "tipo": "videoaula",
+      "autor": "#EstudoEmCasa e RTP",
+      "plataforma": "#EstudoEmCasa@",
+      "endereco": "https://estudoemcasaapoia.dge.mec.pt/recurso/simetrias-0",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "simetria-plana",
+          "prioridade": "principal",
+          "justificativa": "Introduz eixo e simetria de reflexão no reconhecimento de propriedades de figuras planas."
+        }
+      ]
+    },
+    {
+      "id": "dge-circunferencia-simetrias-na-circunferencia",
+      "nome": "Circunferência. Simetrias na circunferência",
+      "tipo": "videoaula",
+      "autor": "#EstudoEmCasa e RTP",
+      "plataforma": "#EstudoEmCasa@",
+      "endereco": "https://estudoemcasaapoia.dge.mec.pt/recurso/circunferencia-simetrias-na-circunferencia",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "simetria-plana",
+          "prioridade": "complementar",
+          "justificativa": "Aplica a identificação de simetrias à circunferência."
+        }
+      ]
+    },
+    {
+      "id": "dge-alfabeto-do-ponto-pontos-simetricos-ao-ppp-plano-de-perfil-de-projecao",
+      "nome": "Alfabeto do Ponto: Pontos simétricos ao PPP (Plano de Perfil de Projeção)",
+      "tipo": "videoaula",
+      "autor": "#EstudoEmCasa@",
+      "plataforma": "#EstudoEmCasa@",
+      "endereco": "https://estudoemcasaapoia.dge.mec.pt/recurso/alfabeto-do-ponto-pontos-simetricos-ao-ppp-plano-de-perfil-de-projecao",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "simetria-espacial",
+          "prioridade": "complementar",
+          "justificativa": "Trabalha a simetria espacial de pontos em relação ao plano de perfil, com projeções e a mudança de sinal de uma coordenada."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v26",
+      "nome": "Razões Trigonométricas no Triângulo Retângulo",
+      "tipo": "videoaula",
+      "autor": "Gustavo Adolfo",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=11#v26",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "trigonometria-angulo-agudo",
+          "prioridade": "principal",
+          "justificativa": "Calcula seno, cosseno e tangente para 30, 45 e 60 graus a partir do triângulo retângulo."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v282",
+      "nome": "Graus e radianos",
+      "tipo": "videoaula",
+      "autor": "Kity Guedes",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=29#v282",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "ciclo-trigonometrico",
+          "prioridade": "principal",
+          "justificativa": "Converte medidas entre graus e radianos nos dois sentidos."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v283",
+      "nome": "Circunferência trigonométrica",
+      "tipo": "videoaula",
+      "autor": "Kity Guedes",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=29#v283",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "ciclo-trigonometrico",
+          "prioridade": "complementar",
+          "justificativa": "Localiza ângulos na circunferência a partir de medidas em radianos."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v289",
+      "nome": "Seno e cosseno na circunferência trigonométrica",
+      "tipo": "videoaula",
+      "autor": "Kity Guedes",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=29#v289",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "ciclo-trigonometrico",
+          "prioridade": "complementar",
+          "justificativa": "Estende seno e cosseno do triângulo retângulo aos ângulos do ciclo."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2533",
+      "nome": "Tangente na circunferência Trigonométrica",
+      "tipo": "videoaula",
+      "autor": "Kity Guedes",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=29#v2533",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "ciclo-trigonometrico",
+          "prioridade": "complementar",
+          "justificativa": "Define geometricamente a tangente e apresenta o eixo das tangentes."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v291",
+      "nome": "Relação Fundamental da Trigonometria",
+      "tipo": "videoaula",
+      "autor": "Kity Guedes",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=29#v291",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "ciclo-trigonometrico",
+          "prioridade": "complementar",
+          "justificativa": "Deduz a relação fundamental entre seno e cosseno usando o teorema de Pitágoras."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2750",
+      "nome": "Função Seno - gráfico",
+      "tipo": "videoaula",
+      "autor": "Kity Guedes",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=42#v2750",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-trigonometricas",
+          "prioridade": "principal",
+          "justificativa": "Constrói a senoide com valores notáveis e identifica seu período."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2755",
+      "nome": "Função Cosseno",
+      "tipo": "videoaula",
+      "autor": "Kity Guedes",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=42#v2755",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-trigonometricas",
+          "prioridade": "complementar",
+          "justificativa": "Obtém o gráfico do cosseno como translação do gráfico do seno."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2758",
+      "nome": "Função Tangente",
+      "tipo": "videoaula",
+      "autor": "Kity Guedes",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=42#v2758",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-trigonometricas",
+          "prioridade": "complementar",
+          "justificativa": "Examina a imagem e os pontos em que a função tangente não está definida."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2759",
+      "nome": "Gráficos - Função Tangente",
+      "tipo": "videoaula",
+      "autor": "Kity Guedes",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=42#v2759",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-trigonometricas",
+          "prioridade": "complementar",
+          "justificativa": "Esboça a tangente e contrasta seu período com os do seno e do cosseno."
+        }
+      ]
     }
   ],
   "questoes": [],
@@ -4109,6 +4576,41 @@
       "id": "comprimentos",
       "suficiencia": "prevista",
       "justificativa": "A conversão de unidades e os exemplos de perímetro são estendidos ao cálculo de comprimentos curvos."
+    },
+    {
+      "id": "figuras-espaciais",
+      "suficiencia": "prevista",
+      "justificativa": "A classificação por superfícies é seguida da relação entre faces, arestas e vértices. A representação de objetos sob diferentes pontos de vista liga o sólido ao desenho."
+    },
+    {
+      "id": "volumes",
+      "suficiencia": "prevista",
+      "justificativa": "O paralelepípedo introduz volume e o princípio de Cavalieri estende o cálculo a prismas. Os demais vídeos distinguem as fórmulas de pirâmide, cilindro, cone e esfera."
+    },
+    {
+      "id": "simetria-plana",
+      "suficiencia": "parcial",
+      "justificativa": "Há introdução à reflexão por eixo e um caso em circunferências. Falta evidência sobre a identificação de simetrias de rotação em figuras planas."
+    },
+    {
+      "id": "simetria-espacial",
+      "suficiencia": "parcial",
+      "justificativa": "O caso de pontos refletidos em um plano é uma base para comparar vértices. Ainda falta uma aula que identifique planos de simetria e eixos de rotação de sólidos completos."
+    },
+    {
+      "id": "trigonometria-angulo-agudo",
+      "suficiencia": "prevista",
+      "justificativa": "As três razões do triângulo retângulo são aplicadas aos ângulos agudos notáveis."
+    },
+    {
+      "id": "ciclo-trigonometrico",
+      "suficiencia": "prevista",
+      "justificativa": "As aulas passam da unidade de medida à localização no ciclo, estendem seno e cosseno, situam a tangente e demonstram a identidade fundamental."
+    },
+    {
+      "id": "funcoes-trigonometricas",
+      "suficiencia": "prevista",
+      "justificativa": "A sequência compara as três funções por gráficos e períodos e distingue as restrições de domínio da tangente."
     }
   ]
 }
