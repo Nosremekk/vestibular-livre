@@ -2757,6 +2757,28 @@
       ]
     },
     {
+      "id": "obmep-v806",
+      "nome": "Aula 1 - Princípio Aditivo",
+      "tipo": "videoaula",
+      "autor": "Marcelo Hilário",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=69#v806",
+      "verificacao": {
+        "data": "2026-12-25",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "principios-de-contagem",
+          "prioridade": "complementar",
+          "justificativa": "Aplica o princípio aditivo em exercícios, complementando a contagem por etapas sucessivas."
+        }
+      ]
+    },
+    {
       "id": "obmep-v79",
       "nome": "Fatorial e Permutação Simples",
       "tipo": "videoaula",
@@ -4917,6 +4939,11 @@
           "topico": "sistemas-de-equacoes",
           "prioridade": "complementar",
           "justificativa": "Distingue solução única, infinitas soluções e ausência de solução com exemplos gráficos."
+        },
+        {
+          "topico": "paralelismo",
+          "prioridade": "complementar",
+          "justificativa": "Usa a representação gráfica de sistemas sem solução ou com infinitas soluções para comparar posições de retas no plano."
         }
       ]
     },
@@ -5215,8 +5242,8 @@
     },
     {
       "id": "principios-de-contagem",
-      "suficiencia": "parcial",
-      "justificativa": "O princípio multiplicativo, as permutações, os arranjos e as combinações cobrem decisões sucessivas e o papel da ordem. Falta explicitação da soma de casos disjuntos."
+      "suficiencia": "prevista",
+      "justificativa": "O contraste entre etapas sucessivas e casos disjuntos orienta a escolha entre multiplicar e somar. Fatorial, permutações, arranjos e combinações introduzem a importância da ordem."
     },
     {
       "id": "probabilidade",
@@ -5426,7 +5453,7 @@
     {
       "id": "paralelismo",
       "suficiencia": "parcial",
-      "justificativa": "A igualdade dos coeficientes angulares é associada a exercícios. Falta confirmar o tratamento de retas verticais e a distinção explícita entre paralelas distintas e coincidentes."
+      "justificativa": "A igualdade dos coeficientes angulares e a interpretação dos sistemas permitem comparar retas paralelas distintas e coincidentes. Falta confirmar o tratamento de retas verticais."
     },
     {
       "id": "perpendicularidade",
