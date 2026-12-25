@@ -17,8 +17,8 @@ O [catálogo](../data/catalogo.json) reúne entidades globais. O [esquema execut
 | cobertura | Evidência para um tópico de uma edição e possíveis associações a habilidades |
 | materiais | Publicação, autoria, verificação, direitos e associações aos tópicos |
 | revisoesMateriais | Parecer sobre o conjunto de videoaulas e playlists de um tópico |
-| questoes | Número no caderno, tópicos e fonte da prova |
-| gabaritos | Questão, resposta publicada e fonte do gabarito da mesma edição |
+| questoes | Número, páginas da prova e classificação editorial |
+| gabaritos | Questão, situação, alternativa se válida e fonte do mesmo caderno |
 | listas | Nome e sequência ordenada de IDs de questões |
 
 ## Materiais
@@ -43,6 +43,17 @@ Na revisão 04A.1, a antiga data de consulta foi preservada em `verificacao.data
 Uma fonte curricular exige `documento` e `localizador`. A edição do objeto é obtida por `fonte.documento → documentos.edicao`. Cadastre um documento por edição mesmo se o órgão reutilizar a URL. Para provas, identifique a versão do caderno no título.
 
 Em `documentos`, registre `consulta` em AAAA-MM-DD. Inclua `publicacao`, `versao` e `sha256` quando conhecidos. O hash identifica os bytes consultados e não comprova vigência. O bloco opcional `aplicabilidade` indica o ato que remete ao documento, item, URL, publicação e retificações com data, URL e itens afetados. A data do edital pertence ao ato. Não a use como publicação da matriz.
+
+## Índice histórico de questões
+
+As coleções vazias de questões e gabaritos passaram a usar o formato abaixo. Os IDs anteriores do catálogo permanecem válidos.
+
+- `documentos.caderno` identifica `tipo` (prova ou gabarito), `modalidade` (regular), `dia` (2), `numero`, `cor` e `retificacoes`. Cada tipo tem um único documento de referência por edição, modalidade e dia. Os documentos do recorte exigem URL HTTPS do servidor de downloads do Inep e `sha256`. A edição remete ao vestibular.
+- `questoes.id` segue o padrão `{edicao}-{modalidade}-dia{dia}-{cor}-{numero da questão}`, por exemplo `enem-2026-regular-dia2-azul-136`. O campo `numero` é inteiro positivo. A fonte indica `documento` da prova e `paginas` físicas consecutivas, começando pela página inicial e contando a capa como 1.
+- `classificacao` exige `justificativa`. Com `estado` igual a `classificada`, informe `principal`, `secundarios` (pode ser vazio) e, se necessário, `ambiguidade`. Use IDs existentes e distintos. Em `pendente`, explique a lacuna sem atribuir tópicos. O estado indica uma decisão editorial, sem certificação pelo Inep.
+- Em `gabaritos`, `questao` aponta para o item e `id` acrescenta `-gabarito` ao ID dele. Há exatamente um registro por questão. A fonte informa `documento` e `pagina` no gabarito do mesmo caderno e edição. Com `situacao` igual a `valida`, `resposta` exige uma letra de A a E. Em `anulada`, esse campo é proibido. A situação independe da classificação.
+
+Consulte a [metodologia de curadoria](QUESTION_CURATION.md) para conferir os PDFs. Uma ocorrência histórica no índice não gera automaticamente uma associação em `cobertura`.
 
 ## Relações e revisão
 
