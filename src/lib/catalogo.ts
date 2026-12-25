@@ -274,6 +274,7 @@ export function validar(entrada: unknown): Catalogo {
   exigirUnicos(dados.gabaritos.map(g => g.questao), 'gabaritos')
   for (const g of dados.gabaritos) {
     conferir('questoes', g.questao)
+    if (g.id !== g.questao + '-gabarito') throw Error('Identidade divergente em ' + g.id)
     const prova = provas.get(g.questao)!
     const chave = identificar(g.fonte.documento, 'gabarito')
     if (prova.edicao !== chave.edicao) throw Error('Gabarito de outra edição')

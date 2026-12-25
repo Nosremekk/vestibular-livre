@@ -26,10 +26,14 @@ def ler(pdf, tipo, ano):
     capa = normalizar(paginas[0])
     # Em algumas edições a identificação só está em texto nos rodapés.
     texto = normalizar("".join(paginas))
-    if "2DIA" not in capa or "CADERNO7" not in texto or "AZUL" not in texto:
+    identificacao = "CADERNO7AZUL" in texto or (tipo == "GB" and "AZUL2DIACADERNO7" in capa)
+    if "2DIA" not in capa or not identificacao or "MATEMATICA" not in capa:
         raise ValueError(f"Dia, caderno ou cor ilegíveis em {pdf}")
     if tipo == "GB" and f"GABARITO{ano}" not in capa:
         raise ValueError("Ano do gabarito divergente")
+    # Em 2023 o ano da prova só aparece graficamente. Confirmar a capa e o hash.
+    if tipo == "PV" and ano != 2023 and str(ano) not in texto:
+        raise ValueError("Ano da prova ausente ou divergente")
     return paginas
 
 
@@ -71,11 +75,15 @@ def extrair(ano, prova, gabarito):
         if faltam:
             raise ValueError(f"Falha de extração em {origem}: {faltam}")
     # A ordem de leitura é numérica. Duas colunas podem compartilhar a mesma linha.
+    # Nos cadernos auditados, a contracapa delimita a última questão.
+    if inicios[numeros[-1]]["pagina"] != len(paginas) - 1:
+        raise ValueError("Rever fim da seção de Matemática")
+    contracapa = dict(pagina=len(paginas), linha=1, coluna=1)
     itens = []
     for n in numeros:
         inicio = inicios[n]
-        fim = inicios.get(n + 1)
-        if fim and fim["pagina"] - inicio["pagina"] not in (0, 1):
+        fim = inicios.get(n + 1, contracapa)
+        if fim["pagina"] - inicio["pagina"] not in (0, 1):
             raise ValueError(f"Rever transição de páginas após {n}")
         itens.append(dict(numero=n, inicio=inicio, fimExclusivo=fim, gabarito=respostas[n]))
     return {
