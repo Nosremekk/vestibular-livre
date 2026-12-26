@@ -1,4 +1,6 @@
 ---
+import { filtrar } from '../../../lib/listas'
+import { banco } from '../../../lib/banco'
 import Pagina from '../../../layouts/Pagina.astro'
 import Conclusao from '../../../components/Conclusao.astro'
 import Fontes from '../../../components/Fontes.astro'
@@ -17,6 +19,9 @@ interface Props { exame: Exame, disciplina: Disciplina, topico: Topico }
 const { exame, disciplina, topico } = Astro.props
 const caminho = [{ nome: 'Vestibulares', url: '/' }, { nome: exame.edicao!.nome, url: exame.url },
   { nome: disciplina.nome, url: disciplina.url + '#topico-' + topico.id }]
+const pratica = { vestibulares: [exame.id], topicos: [topico.id] }
+const total = filtrar(banco, { ...pratica, secundarios: true }).length
+const parametros = new URLSearchParams({ vestibular: exame.id, topico: topico.id })
 const materiais = materiaisDoTopico(catalogo, topico.id)
 const indice = disciplina.itens.findIndex(t => t.id === topico.id)
 const anterior = disciplina.itens[indice - 1]
@@ -63,6 +68,14 @@ const pai = exame.topicos.find(t => t.id === topico.pai)
       })}</ul>
     </section>
   ) : <p class="vazio secundario">Materiais ainda não cadastrados.</p>}
+  <section>
+    <h2>Exercícios</h2>
+    {total ? (
+      <a class="linha exercicios" href={'/listas/?' + parametros}>
+        {total === 1 ? '1 questão relacionada' : total + ' questões relacionadas'} <Seta />
+      </a>
+    ) : <p class="secundario">Ainda não há questões disponíveis para este tópico.</p>}
+  </section>
   <Fontes exame={exame} topico={topico} />
   <nav aria-label="Tópicos" class="vizinhos">
     {anterior && <a href={rota(exame, anterior)} rel="prev">
@@ -74,6 +87,7 @@ const pai = exame.topicos.find(t => t.id === topico.pai)
   </nav>
 </Pagina>
 <style>
+  .exercicios { width: fit-content; min-height: var(--alvo); }
   .eixo, .vizinhos span { font-size: var(--pequeno); margin-bottom: var(--sm); }
   section, .vazio { margin-top: var(--xl); }
   section { padding-top: var(--lg); border-top: var(--borda); }

@@ -1,0 +1,120 @@
+---
+import Pagina from '../layouts/Pagina.astro'
+import Seta from '../components/Seta.astro'
+import { banco } from '../lib/banco'
+import { predefinida, resumo } from '../lib/listas'
+import projeto from '../../data/projeto.json'
+import '../styles/listas.css'
+
+const anos = [...new Set(banco.questoes.map(q => q.ano))].sort()
+const eixos = [...new Set(banco.topicos.map(t => t.eixo))]
+const comentado = banco.questoes.some(q => q.comentario)
+---
+<Pagina titulo="Listas de exercícios">
+  <div id="montagem">
+    <h1>Listas de exercícios</h1>
+    <div class="colunas">
+      <noscript>Ative o JavaScript para montar uma lista personalizada ou acesse os PDFs disponíveis.</noscript>
+      <form id="filtros" hidden>
+        <div class="linha topo">
+          <h2>Montar lista</h2>
+          <button type="reset">Limpar filtros</button>
+        </div>
+        <div class="par">
+          {[['Vestibular', 'vestibulares'], ['Disciplina', 'disciplinas']].map(([rotulo, chave]) => (
+            <fieldset>
+              <legend>{rotulo}</legend>
+              {banco[chave as 'vestibulares' | 'disciplinas'].map(item => (
+                <label class="linha"><input type="checkbox" name={chave} value={item.id} checked />{item.nome}</label>
+              ))}
+            </fieldset>
+          ))}
+        </div>
+        <fieldset class="anos">
+          <legend>Anos</legend>
+          <div class="linha">
+            {anos.map(ano => <label class="linha"><input name="anos" type="checkbox" value={ano} checked />{ano}</label>)}
+          </div>
+        </fieldset>
+        <details id="eixos">
+          <summary class="linha">Eixos <span class="secundario">Todos</span><Seta direcao="baixo"/></summary>
+          <div class="opcoes">
+            {eixos.map(e => <label class="linha"><input name="eixos" type="checkbox" value={e} />{e}</label>)}
+          </div>
+        </details>
+        <details id="topicos">
+          <summary class="linha">Tópicos <span class="secundario">Todos</span><Seta direcao="baixo"/></summary>
+          <div class="opcoes">
+            {banco.topicos.map(t => <label class="linha"><input name="topicos" type="checkbox" value={t.id} />{t.nome}</label>)}
+          </div>
+        </details>
+        <label class="linha secundarios"><input name="secundarios" type="checkbox" />Incluir tópicos secundários</label>
+        <div class="ajustes">
+          <label>Quantidade
+            <input name="quantidade" type="number" min="1" value="10" required />
+          </label>
+          <label>Ordem
+            <select name="ordem">
+              <option value="cronologica">Cronológica</option>
+              <option value="aleatoria">Aleatória</option>
+            </select>
+          </label>
+          <label>Gabarito
+            <select name="gabarito">
+              <option value="simples">Simples</option>
+              <option value="sem">Sem gabarito</option>
+              {comentado && <option value="comentado">Comentado</option>}
+            </select>
+          </label>
+        </div>
+        <div class="linha gerar">
+          <output aria-live="polite"></output>
+          <button type="submit" class="acao linha">Gerar lista <Seta /></button>
+        </div>
+      </form>
+      <aside>
+        <h2>Listas prontas</h2>
+        <ul>
+          {banco.listas.map(lista => (
+            <li class="linha">
+              <div>
+                <button type="button" data-lista={lista.id} disabled>{lista.nome}</button>
+                <p class="secundario">{resumo(banco, predefinida(banco, lista.id))} · {lista.questoes.length} questões</p>
+              </div>
+              <a href={'/listas/' + lista.id + '.pdf'} aria-label={'PDF de ' + lista.nome + ' com gabarito'} class="linha">
+                <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M10 2v11m-5-5 5 5 5-5M3 13v4h14v-4" />
+                </svg>PDF
+              </a>
+            </li>
+          ))}
+        </ul>
+        <details>
+          <summary class="linha">Provas e gabaritos oficiais <Seta direcao="baixo"/></summary>
+          <ul>
+            {banco.documentos.map(doc => <li><a href={doc.url} rel="external noreferrer">{doc.nome} <Seta direcao="externa"/></a></li>)}
+          </ul>
+        </details>
+      </aside>
+    </div>
+  </div>
+  <article id="resultado" hidden>
+    <div class="linha ferramentas">
+      <button id="voltar" class="linha"><Seta direcao="esquerda" />Voltar às listas</button>
+      <button id="imprimir" class="acao">Imprimir ou salvar PDF</button>
+    </div>
+    <div class="impressao">Vestibular Livre {projeto.site}</div>
+    <h1 tabindex="-1"></h1>
+    <p id="resumo" class="secundario"></p>
+    <ol id="questoes"></ol>
+    <details id="respostas">
+      <summary class="linha">Gabarito <Seta direcao="baixo" /></summary>
+      <ol></ol>
+      <div></div>
+    </details>
+  </article>
+  <script type="application/json" id="banco" is:inline set:html={JSON.stringify(banco).replaceAll('<', '\\u003c')}></script>
+  <script>
+    import '../scripts/listas'
+  </script>
+</Pagina>

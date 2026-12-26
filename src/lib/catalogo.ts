@@ -253,7 +253,7 @@ export function validar(entrada: unknown): Catalogo {
     const edicao = dados.edicoes.find(e => e.id === d.edicao)!
     if (!edicao.ano) throw Error('Falta o ano da edição em ' + d.id)
     const origemIncorreta = edicao.vestibular === 'enem' && link.origin !== 'https://download.inep.gov.br'
-    if (origemIncorreta || link.protocol !== 'https:' || link.username || link.password || !d.sha256) {
+    if (origemIncorreta || link.protocol !== 'https:' || link.username || link.password || link.hash || !d.sha256) {
       throw Error('Fonte ou hash inválido em ' + d.id)
     }
   }

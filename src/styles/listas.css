@@ -1,0 +1,99 @@
+#montagem .colunas {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: var(--respiro);
+  margin-block: var(--xxl);
+}
+#montagem :is(aside, form) { border-top: var(--regua); }
+#montagem h2 { padding-block: var(--lg); }
+#montagem :is(summary, .topo, .gerar, li), .ferramentas { justify-content: space-between; }
+#montagem :is(button, a, summary), #resultado button { color: var(--destaque); }
+#montagem :is(button, summary), #resultado :is(button, summary) { min-height: var(--alvo); }
+#montagem fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+#montagem :is(legend, summary, .ajustes label) { font-weight: 600; padding: 0; }
+#montagem .par, #montagem .ajustes { display: grid; gap: var(--intervalo); }
+#montagem .par { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#montagem input[type=checkbox] { width: var(--texto); height: var(--texto); flex: none; accent-color: var(--destaque); }
+#montagem .anos { margin-block: var(--intervalo); }
+#montagem .anos > div { flex-wrap: wrap; column-gap: var(--lg); }
+#montagem label.linha { min-height: var(--alvo); }
+#montagem .opcoes { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--intervalo); padding-bottom: var(--intervalo); }
+#montagem :is(details, li, .secundarios) { border-top: var(--borda); }
+#montagem summary { padding-block: var(--intervalo); }
+#montagem summary span { margin-left: auto; font-weight: normal; text-align: right; }
+#montagem .secundarios { padding-block: var(--intervalo); }
+#montagem .ajustes { grid-template-columns: 1fr 1.6fr 1.6fr; margin-top: var(--sm); }
+#montagem :is(select, input[type=number]) {
+  display: block;
+  margin-top: var(--sm);
+  width: 100%;
+  height: var(--alvo);
+  color: var(--tinta);
+  font: normal var(--texto) system-ui, sans-serif;
+  border: 1px solid var(--secundaria);
+  padding-inline: var(--sm);
+  border-radius: var(--raio);
+  background: var(--papel);
+}
+#montagem .gerar { flex-wrap: wrap; margin-top: var(--xl); }
+#montagem output { font-weight: 600; color: var(--destaque); }
+:is(#montagem, #resultado) .acao {
+  background: var(--destaque);
+  color: var(--papel);
+  font-weight: 600;
+  padding: var(--md) var(--lg);
+  border-radius: var(--raio);
+}
+#montagem .acao:disabled { background: var(--suave); color: var(--secundaria); cursor: default; }
+#montagem li { padding-block: var(--intervalo); gap: var(--intervalo); }
+#montagem :is(li p, li a, .topo button) { font-size: var(--pequeno); }
+#montagem li button { text-align: left; font: bold var(--subtitulo)/1.2 var(--serifa); }
+#montagem li a.linha { flex: none; white-space: nowrap; min-height: var(--alvo); text-decoration: none; font-weight: 600; }
+#montagem li a:hover { text-decoration: underline; }
+#montagem aside summary { margin-top: var(--sm); }
+#resultado .ferramentas { margin-bottom: var(--xl); flex-wrap: wrap; }
+#resultado h1:focus { outline: none; }
+#resumo { margin-block: var(--sm) var(--xl); }
+#questoes { border-top: var(--regua); }
+#questoes li { display: grid; grid-template-columns: 2.5em 1fr auto; padding-block: var(--lg); border-bottom: var(--borda); }
+#questoes span { color: var(--destaque); font: bold var(--subtitulo)/1.1 var(--serifa); }
+#questoes div:last-child { text-align: right; }
+#questoes p { font-size: var(--pequeno); color: var(--secundaria); }
+#respostas { margin-top: var(--xl); }
+#respostas summary { color: var(--destaque); font: bold var(--subtitulo)/1 var(--serifa); }
+#respostas ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(5em, 1fr)); margin-top: var(--intervalo); }
+#respostas li { padding-block: var(--md); border-top: var(--borda); }
+#respostas a { font-weight: bold; padding: var(--xs); }
+#respostas p { margin-top: var(--md); }
+.impressao { display: none; }
+@media screen and (max-width: 54rem) {
+  #montagem .colunas { grid-template-columns: minmax(0, 1fr); margin-top: var(--xl); }
+}
+@media screen and (max-width: 36rem) {
+  #montagem :is(.ajustes, .opcoes) { grid-template-columns: minmax(0, 1fr); }
+  #montagem .gerar, #montagem .topo { flex-wrap: wrap; }
+  #montagem .gerar button { width: 100%; justify-content: center; }
+  #questoes li { grid-template-columns: 2em 1fr; }
+  #questoes div:last-child { grid-column: 2; text-align: left; margin-top: var(--sm); }
+  #questoes a { display: inline-block; padding-block: var(--sm); }
+}
+@media print {
+  @page {
+    size: A4;
+    margin: 17mm;
+    @bottom-left { content: "Vestibular Livre"; font: 10pt sans-serif; }
+    @bottom-right { content: counter(page); font: 10pt sans-serif; }
+  }
+  body:has(#resultado:not([hidden])) { display: block; background: white; font-size: 11pt; }
+  body:has(#resultado:not([hidden])) :is(header, footer, .ferramentas, .pular, svg) { display: none; }
+  body:has(#resultado:not([hidden])) main { width: 100%; padding: 0; }
+  #resultado h1 { font-size: 27pt; }
+  .impressao { display: block; color: var(--destaque); border-bottom: var(--regua); font: bold 17pt var(--serifa); padding-bottom: 8pt; margin-bottom: 14pt; }
+  #resumo { margin-bottom: 14pt; }
+  #questoes li { break-inside: avoid; padding-block: 10pt; }
+  #questoes p { font-size: 10pt; }
+  #respostas { margin-top: 14pt; }
+  #respostas summary { break-after: avoid; }
+  #respostas li { break-inside: avoid; }
+  #respostas ol { grid-template-columns: repeat(8, 1fr); }
+}
