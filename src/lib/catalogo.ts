@@ -32,7 +32,7 @@ const cobertura = z.discriminatedUnion('origem', [
 
 const caderno = z.strictObject({
   tipo: z.enum(['prova', 'gabarito']), modalidade: z.literal('regular'),
-  dia: z.literal(2), numero: z.int().positive(), cor: id, retificacoes: texto,
+  dia: z.int().positive(), numero: z.int().positive(), cor: id, retificacoes: texto,
 })
 const classificacao = z.discriminatedUnion('estado', [
   z.strictObject({
@@ -43,13 +43,16 @@ const classificacao = z.discriminatedUnion('estado', [
 ])
 const chave = { id, questao: id, fonte: z.strictObject({ documento: id, pagina: z.int().positive() }) }
 const gabarito = z.discriminatedUnion('situacao', [
-  z.strictObject({ ...chave, situacao: z.literal('valida'), resposta: z.enum(['A', 'B', 'C', 'D', 'E']) }),
+  z.strictObject({
+    ...chave, situacao: z.literal('valida'), resposta: z.enum(['A', 'B', 'C', 'D', 'E']),
+    resolucao: z.strictObject({ estado: z.enum(['gerada', 'revisada', 'aprovada']), texto }).optional(),
+  }),
   z.strictObject({ ...chave, situacao: z.literal('anulada') }),
 ])
 
 const esquema = z.strictObject({
   vestibulares: tabela(nomeado),
-  edicoes: tabela({ ...nomeado, vestibular: id }),
+  edicoes: tabela({ ...nomeado, vestibular: id, ano: z.int().min(1000).max(9999).optional() }),
   disciplinas: tabela(nomeado),
   topicos: tabela({
     ...nomeado, disciplina: id, eixo: texto, pai: id.optional(),
@@ -247,8 +250,11 @@ export function validar(entrada: unknown): Catalogo {
     if (referencias.has(referencia)) throw Error('Caderno de referência duplicado em ' + d.edicao)
     referencias.add(referencia)
     const link = new URL(d.url)
-    if (link.origin !== 'https://download.inep.gov.br' || link.username || link.password || !d.sha256) {
-      throw Error('Fonte do Inep ou hash inválido em ' + d.id)
+    const edicao = dados.edicoes.find(e => e.id === d.edicao)!
+    if (!edicao.ano) throw Error('Falta o ano da edição em ' + d.id)
+    const origemIncorreta = edicao.vestibular === 'enem' && link.origin !== 'https://download.inep.gov.br'
+    if (origemIncorreta || link.protocol !== 'https:' || link.username || link.password || !d.sha256) {
+      throw Error('Fonte ou hash inválido em ' + d.id)
     }
   }
   function identificar(documento: string, tipo: 'prova' | 'gabarito') {
@@ -283,7 +289,12 @@ export function validar(entrada: unknown): Catalogo {
     }
   }
   if (dados.gabaritos.length !== dados.questoes.length) throw Error('Questão sem gabarito')
-  for (const l of dados.listas) conferir('questoes', ...l.questoes)
+  const aptas = new Set(questoesDePratica(dados).map(q => q.id))
+  for (const l of dados.listas) {
+    conferir('questoes', ...l.questoes)
+    exigirUnicos(l.questoes, l.id)
+    if (l.questoes.some(q => !aptas.has(q))) throw Error('Questão indisponível em ' + l.id)
+  }
   return dados
 }
 
@@ -293,4 +304,9 @@ export function coberturaDocumental(dados: Catalogo, documento: string) {
   const total = objetos.length
   const mapeados = objetos.filter(o => o.revisao === 'mapeado').length
   return { total, mapeados, percentual: total ? 100 * mapeados / total : null }
+}
+
+export function questoesDePratica(dados: Catalogo) {
+  const validas = new Set(dados.gabaritos.filter(g => g.situacao === 'valida').map(g => g.questao))
+  return dados.questoes.filter(q => q.classificacao.estado === 'classificada' && validas.has(q.id))
 }
