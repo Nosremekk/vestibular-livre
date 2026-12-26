@@ -7,3 +7,9 @@ São elegíveis videoaulas públicas, playlists, artigos, livros, apostilas, PDF
 Registre em `direitos` a condição de uso e a referência à licença ou autorização. Acesso gratuito por si só não concede direito de redistribuição. Hospede apenas material próprio, de domínio público verificado ou com permissão expressa compatível. Preserve atribuição e condições. Guarde comprovantes privados fora do Git.
 
 Em caso de dúvida, mantenha apenas o link original. Suspenda arquivos contestados até concluir a revisão. Para correções, informe o ID e a evidência pública em uma issue, sem enviar documentos pessoais. A licença do software não se estende ao acervo de terceiros.
+
+## Listas de questões
+
+O [acervo do Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/) indica [CC BY-ND 3.0](https://creativecommons.org/licenses/by-nd/3.0/deed.pt_BR) no rodapé das páginas de edição consultadas. Esse aviso geral é insuficiente para confirmar o direito de recortar, recompor e redistribuir cada questão e as obras citadas. Nos cadernos e gabaritos de 2022 a 2026 não identificamos permissão específica suficiente para essa publicação. As listas públicas usam identificação bibliográfica, links e letras dos gabaritos.
+
+Antes de qualquer reprodução integral, confira a abrangência territorial, o prazo, os meios de distribuição, a possibilidade de recorte e os créditos de cada texto, ilustração, gráfico, fotografia e tabela. Registre o fundamento da questão e de cada elemento no [manifesto local](LIST_GENERATION.md). Uma aprovação de conteúdo não substitui essa análise. Mantenha as listas por referência quando faltar comprovação. Não envie arquivos de pesquisa ou manifestos privados para o site ou GitHub.
