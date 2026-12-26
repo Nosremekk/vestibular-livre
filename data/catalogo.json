@@ -21,27 +21,32 @@
     {
       "id": "enem-2026",
       "nome": "ENEM 2026",
-      "vestibular": "enem"
+      "vestibular": "enem",
+      "ano": 2026
     },
     {
       "id": "enem-2025",
       "nome": "ENEM 2025",
-      "vestibular": "enem"
+      "vestibular": "enem",
+      "ano": 2025
     },
     {
       "id": "enem-2024",
       "nome": "ENEM 2024",
-      "vestibular": "enem"
+      "vestibular": "enem",
+      "ano": 2024
     },
     {
       "id": "enem-2023",
       "nome": "ENEM 2023",
-      "vestibular": "enem"
+      "vestibular": "enem",
+      "ano": 2023
     },
     {
       "id": "enem-2022",
       "nome": "ENEM 2022",
-      "vestibular": "enem"
+      "vestibular": "enem",
+      "ano": 2022
     }
   ],
   "disciplinas": [
@@ -9128,7 +9133,11 @@
         "pagina": 1
       },
       "situacao": "valida",
-      "resposta": "C"
+      "resposta": "C",
+      "resolucao": {
+        "estado": "gerada",
+        "texto": "Mediana. Há seis observações. Em ordem crescente, os termos centrais são 48 e 52. A média desses dois termos é (48 + 52) / 2 = 50, correspondente à alternativa C."
+      }
     },
     {
       "id": "enem-2026-regular-dia2-azul-141-gabarito",
@@ -9168,7 +9177,11 @@
         "pagina": 1
       },
       "situacao": "valida",
-      "resposta": "B"
+      "resposta": "B",
+      "resolucao": {
+        "estado": "gerada",
+        "texto": "Número misto. A parte fracionária equivale a 3 / 4 = 0,75. Somando a parte inteira, temos 22 + 0,75 = 22,75 polegadas, alternativa B."
+      }
     },
     {
       "id": "enem-2026-regular-dia2-azul-145-gabarito",
@@ -11327,7 +11340,64 @@
       "resposta": "E"
     }
   ],
-  "listas": [],
+  "listas": [
+    {
+      "id": "geometria-plana",
+      "nome": "Geometria plana",
+      "questoes": [
+        "enem-2022-regular-dia2-azul-156",
+        "enem-2022-regular-dia2-azul-172",
+        "enem-2023-regular-dia2-azul-145",
+        "enem-2023-regular-dia2-azul-154",
+        "enem-2024-regular-dia2-azul-145",
+        "enem-2024-regular-dia2-azul-164",
+        "enem-2025-regular-dia2-azul-173",
+        "enem-2026-regular-dia2-azul-153"
+      ]
+    },
+    {
+      "id": "funcoes",
+      "nome": "Funções",
+      "questoes": [
+        "enem-2022-regular-dia2-azul-136",
+        "enem-2022-regular-dia2-azul-150",
+        "enem-2023-regular-dia2-azul-159",
+        "enem-2023-regular-dia2-azul-162",
+        "enem-2024-regular-dia2-azul-148",
+        "enem-2024-regular-dia2-azul-170",
+        "enem-2025-regular-dia2-azul-145",
+        "enem-2026-regular-dia2-azul-157"
+      ]
+    },
+    {
+      "id": "probabilidade-estatistica",
+      "nome": "Probabilidade e estatística",
+      "questoes": [
+        "enem-2022-regular-dia2-azul-137",
+        "enem-2022-regular-dia2-azul-149",
+        "enem-2023-regular-dia2-azul-137",
+        "enem-2023-regular-dia2-azul-168",
+        "enem-2024-regular-dia2-azul-165",
+        "enem-2025-regular-dia2-azul-152",
+        "enem-2026-regular-dia2-azul-140",
+        "enem-2026-regular-dia2-azul-169"
+      ]
+    },
+    {
+      "id": "razao-proporcionalidade",
+      "nome": "Razão e proporcionalidade",
+      "questoes": [
+        "enem-2022-regular-dia2-azul-145",
+        "enem-2022-regular-dia2-azul-170",
+        "enem-2023-regular-dia2-azul-144",
+        "enem-2024-regular-dia2-azul-172",
+        "enem-2024-regular-dia2-azul-179",
+        "enem-2025-regular-dia2-azul-150",
+        "enem-2026-regular-dia2-azul-137",
+        "enem-2026-regular-dia2-azul-139"
+      ]
+    }
+  ],
   "revisoesMateriais": [
     {
       "id": "operacoes-em-conjuntos-numericos",

@@ -46,14 +46,20 @@ Em `documentos`, registre `consulta` em AAAA-MM-DD. Inclua `publicacao`, `versao
 
 ## Índice histórico de questões
 
-As coleções vazias de questões e gabaritos passaram a usar o formato abaixo. Os IDs anteriores do catálogo permanecem válidos.
+Informe `edicoes[].ano` como inteiro de quatro dígitos nas edições com caderno. O filtro considera esse valor, independentemente do formato do nome.
 
-- `documentos.caderno` identifica `tipo` (prova ou gabarito), `modalidade` (regular), `dia` (2), `numero`, `cor` e `retificacoes`. Cada tipo tem um único documento de referência por edição, modalidade e dia. Os documentos do recorte exigem URL HTTPS do servidor de downloads do Inep e `sha256`. A edição remete ao vestibular.
+- `documentos.caderno` identifica `tipo` (prova ou gabarito), `modalidade` (regular), `dia` (inteiro positivo), `numero`, `cor` e `retificacoes`. Cada tipo tem um único documento de referência por edição, modalidade e dia. Os cadernos exigem `sha256` e URL HTTPS sem credenciais ou fragmento. Para o ENEM, a origem obrigatória é `https://download.inep.gov.br`. A edição remete ao vestibular.
 - `questoes.id` segue o padrão `{edicao}-{modalidade}-dia{dia}-{cor}-{numero da questão}`, por exemplo `enem-2026-regular-dia2-azul-136`. O campo `numero` é inteiro positivo. A fonte indica `documento` da prova e `paginas` físicas consecutivas, começando pela página inicial e contando a capa como 1.
 - `classificacao` exige `justificativa`. Com `estado` igual a `classificada`, informe `principal`, `secundarios` (pode ser vazio) e, se necessário, `ambiguidade`. Use IDs existentes e distintos. Em `pendente`, explique a lacuna sem atribuir tópicos. O estado indica uma decisão editorial, sem certificação pelo Inep.
 - Em `gabaritos`, `questao` aponta para o item e `id` acrescenta `-gabarito` ao ID dele. Há exatamente um registro por questão. A fonte informa `documento` e `pagina` no gabarito do mesmo caderno e edição. Com `situacao` igual a `valida`, `resposta` exige uma letra de A a E. Em `anulada`, esse campo é proibido. A situação independe da classificação.
 
 Consulte a [metodologia de curadoria](QUESTION_CURATION.md) para conferir os PDFs. Uma ocorrência histórica no índice não gera automaticamente uma associação em `cobertura`.
+
+## Listas e comentários
+
+`listas[]` exige `id`, `nome` e `questoes` com um ou mais IDs distintos na ordem de apresentação. Cada questão deve estar classificada e ter gabarito válido. Títulos de assuntos, documentos, números e respostas são resolvidos pelo ID durante a geração. Listas personalizadas não alteram o catálogo.
+
+Apenas gabaritos válidos admitem `resolucao`, um objeto opcional com `texto` original e `estado` entre `gerada`, `revisada` e `aprovada`. Somente o último estado permite exibição. O [guia de listas](LIST_GENERATION.md) descreve a revisão e o manifesto de recortes, mantido separadamente.
 
 ## Relações e revisão
 

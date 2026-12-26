@@ -8,7 +8,7 @@ O Astro compila `src/pages/` em HTML estático. O Nginx serve `dist/`. A geraç�
 2. `src/lib/catalogo.ts` define o esquema Zod e infere o tipo TypeScript estrito. Assim, a mesma definição verifica entradas externas e orienta o código. `src/lib/validate.ts` interrompe o build se o catálogo for inválido.
 3. `src/lib/navegacao.ts` calcula os percursos na compilação. Para cada vestibular, usa a primeira edição na ordem do JSON que tenha cobertura. O conjunto de IDs da edição seleciona os tópicos, sem duplicar um tópico que tenha várias evidências. As disciplinas vazias ficam de fora.
 4. Dentro da disciplina, os eixos seguem a ordem de primeira ocorrência no catálogo. A lista e os links anterior e próximo usam a mesma ordem, com filhos imediatamente após o pai. Um filho cujo pai não integra o mesmo grupo aparece na raiz desse grupo.
-5. O Astro entrega HTML e CSS. Apenas as páginas com progresso carregam o módulo de navegador. A validação, o catálogo completo e o cálculo de rotas ficam no build.
+5. O Astro entrega HTML e CSS. Há módulos de navegador separados para o progresso e a montagem de listas. A validação, o catálogo completo e o cálculo de rotas ficam no build.
 
 ## Rotas e componentes
 
@@ -17,11 +17,18 @@ O Astro compila `src/pages/` em HTML estático. O Nginx serve `dist/`. A geraç�
 | `/` | Vestibulares e disponibilidade |
 | `/{vestibular}/` | Disciplinas da edição ou estado de preparação |
 | `/{vestibular}/{disciplina}/` | Eixos expansíveis, hierarquia e progresso |
-| `/{vestibular}/{disciplina}/{topico}/` | Tópico, relações, materiais, fontes e navegação |
+| `/{vestibular}/{disciplina}/{topico}/` | Tópico, relações, materiais, exercícios, fontes e navegação |
+| `/listas/` | Listas prontas, filtros, impressão e consulta aos documentos |
 
 Os segmentos são IDs permanentes. Por exemplo, `/enem/matematica/proporcoes/`. A edição ativa é informada no caminho de navegação. Ainda não há seletor de edições anteriores.
 
 `layouts/Pagina.astro` reúne cabeçalho, informações do projeto, caminho contextual e rodapé. Em `components/`, `Topicos` renderiza a hierarquia, `Conclusao` separa a marcação do link, `Progresso` exibe totais, `Fontes` resolve evidências em uma seção recolhível e `Seta` sinaliza ações. O navegador controla os grupos com `details` e `summary`.
+
+## Listas estáticas
+
+`src/lib/pratica.ts` projeta o catálogo validado em questões elegíveis, fontes e opções de filtro. `src/lib/banco.ts` prepara essa projeção no build. Só a página de listas recebe o JSON reduzido. Os tópicos recebem contagens e links com os parâmetros `vestibular` e `topico`. A seleção fica na memória da página.
+
+`src/lib/listas.ts` implementa a seleção e a apresentação compartilhadas por `src/scripts/listas.ts` e pelo adaptador local `scripts/lists/select.ts`. O navegador imprime a seleção via CSS. O [gerador Python](LIST_GENERATION.md) compõe PDFs fora do Astro. A pasta `public/listas/` contém apenas os PDFs prontos de referência, copiados para o build sem transformação.
 
 ## Progresso local
 
@@ -43,7 +50,7 @@ O [inventário](SOURCES.md) registra a vigência por edição. O objeto guarda a
 
 A conferência opcional em `scripts/audit/enem_matematica.py` compara uma cópia local com os registros da área. O [extrator de questões](QUESTION_CURATION.md) processa localmente provas e gabaritos do Inep. Os metadados revistos entram no catálogo. A classificação histórica não cria registros de cobertura nem rotas. Assim, as edições históricas não interferem no currículo ativo ou no progresso.
 
-O build e os testes de rotina funcionam sem PDF, Python, Poppler ou acesso aos portais.
+O build e os testes do site dispensam os PDFs de origem, Python, Poppler e acesso aos portais. A integração contínua também testa o gerador com arte própria.
 
 ## Diretórios reservados
 
@@ -52,4 +59,4 @@ Crie cada diretório quando houver o primeiro arquivo útil.
 - `data/{exams,subjects,topics,resources,questions}/` para particionar o catálogo por entidade se o volume exigir. Preserve um índice central e a validação entre arquivos.
 - `scripts/{import,validate}/` para futuras rotinas de importação, classificação e conferência de lotes.
 - `src/types/` para contratos compartilhados que não sejam inferidos do esquema.
-- `public/` para arquivos servidos sem transformação, inclusive o acervo opcional descrito no [guia de implantação](DEPLOYMENT.md).
+- `public/acervo/` para o acervo opcional descrito no [guia de implantação](DEPLOYMENT.md).

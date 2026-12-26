@@ -6,7 +6,7 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 A [auditoria de Matemática do ENEM 2026](research/enem/2026.md) mapeou as 33 unidades identificadas no anexo da matriz para 61 tópicos e subtópicos. O catálogo registra as sete competências e as trinta habilidades da área. A cobertura mede a documentação curricular. A interface permite navegar pelo currículo e marcar tópicos concluídos no navegador.
 
-O [índice de questões de Matemática](research/enem/questoes.md) localiza 225 itens das provas regulares do ENEM de 2022 a 2026. Há 224 classificações editoriais e uma pendência. Os gabaritos registram quatro anulações. O índice está disponível no catálogo, sem enunciados ou tela de resolução. Consulte a [metodologia de conferência](docs/QUESTION_CURATION.md).
+O [índice de questões de Matemática](research/enem/questoes.md) localiza 225 itens das provas regulares do ENEM de 2022 a 2026. Há 224 classificações editoriais e uma pendência. Os gabaritos registram quatro anulações. A página **Listas** permite selecionar 220 questões classificadas com gabarito válido. Há quatro listas prontas com oito questões cada. Os links abrem as provas originais na página indicada. Consulte a [metodologia de conferência](docs/QUESTION_CURATION.md).
 
 A [curadoria de videoaulas](research/enem/videoaulas-04b.md) reúne 140 publicações para os 61 tópicos. Há 59 tópicos com indicação principal e dois apenas com complemento. Pelas descrições institucionais, a suficiência é prevista em 54 tópicos e parcial em sete. A reprodução e a revisão integral das aulas ainda estão pendentes.
 
@@ -25,6 +25,8 @@ npm run dev
 
 Abra o endereço indicado pelo Astro e siga **ENEM → Matemática**. Abra um eixo, marque a caixa de um tópico e recarregue para conferir o progresso. Consulte **Progressões** para ver a sequência de aulas de PA e PG. Cada link leva à publicação original.
 
+Em **Listas**, escolha os anos e assuntos e confira a contagem antes de gerar. Use **Imprimir ou salvar PDF** para exportar. Também é possível começar pela seção **Exercícios** de cada tópico. Acesse o [guia de geração de listas](docs/LIST_GENERATION.md) para instalar o gerador local e reproduzir os PDFs.
+
 Para visualizar a versão estática, execute `npm run build` e depois `npm run preview`. Use o endereço impresso no terminal. Desenvolvimento e prévia normalmente usam portas diferentes e, nesse caso, mantêm históricos separados. Consulte as [rotas e instruções para incluir conteúdo](docs/ARCHITECTURE.md).
 
 Execute os comandos na raiz do projeto.
@@ -33,10 +35,12 @@ Execute os comandos na raiz do projeto.
 | --- | --- |
 | `npm run check` | Verificar TypeScript e arquivos Astro |
 | `npm run validate` | Conferir o catálogo e suas referências |
-| `npm test` | Testar o catálogo e a navegação |
+| `npm test` | Testar o catálogo, a navegação e a seleção de questões |
 | `npm run build` | Validar os dados e gerar `dist/` |
 | `npm run preview` | Servir o último build localmente |
-| `npm run verify` | Executar as verificações da integração contínua e gerar o build |
+| `npm run verify` | Verificar o site, testar e gerar o build |
+
+O GitHub Actions também executa os testes de composição dos PDFs em Python, separados do build estático.
 
 ## Hospedagem e colaboração
 

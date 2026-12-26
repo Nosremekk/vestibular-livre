@@ -27,7 +27,10 @@ const repo = 'https://github.com/Nosremekk/vestibular-livre'
           </svg>
           Vestibular Livre
         </a>
-        <button popovertarget="sobre">Sobre<span> o projeto</span></button>
+        <nav class="linha principal" aria-label="Principal">
+          <a href="/listas/" aria-current={Astro.url.pathname === '/listas/' ? 'page' : undefined}>Listas</a>
+          <button popovertarget="sobre">Sobre<span> o projeto</span></button>
+        </nav>
       </div>
       <section id="sobre" popover="auto" aria-labelledby="titulo-sobre">
         <div class="linha">
@@ -68,6 +71,10 @@ const repo = 'https://github.com/Nosremekk/vestibular-livre'
   header { border-bottom: var(--borda); }
   .faixa, main { width: min(var(--largura), 100% - 2 * var(--margem)); margin-inline: auto; }
   .faixa { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sm); padding-block: var(--intervalo); }
+  .principal { gap: var(--lg); }
+  .principal a { display: flex; align-items: center; }
+  .principal [aria-current] { color: var(--destaque); font-weight: bold; }
+  main:has(#montagem:not([hidden])) { max-width: var(--largura); }
   .marca { color: var(--destaque); font: bold var(--subtitulo)/1.1 var(--serifa); letter-spacing: -.035em; }
   .marca svg { width: 1.35em; }
   .faixa a, button { min-height: var(--alvo); text-decoration: none; }
@@ -86,5 +93,9 @@ const repo = 'https://github.com/Nosremekk/vestibular-livre'
   #sobre div { justify-content: space-between; }
   #sobre p { margin-block: var(--intervalo); }
   #aviso { position: sticky; bottom: 0; background: var(--suave); padding: var(--sm); }
-  @media (max-width: 28rem) { button span { display: none; } }
+  @media (max-width: 28rem) {
+    button span { display: none; }
+    .principal { gap: var(--md); }
+    .marca { font-size: var(--medio); }
+  }
 </style>

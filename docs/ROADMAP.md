@@ -4,7 +4,8 @@
 2. **Auditoria curricular integrada.** Amostra revisada e inventário de [Matemática do ENEM 2026](../research/enem/2026.md) mapeado. Permanecem as [lacunas documentais](SOURCES.md) da FUVEST e da UNESP.
 3. **Interface do MVP integrada.** Navegação estática pelo catálogo, fontes e acompanhamento individual no navegador.
 4. **Curadoria inicial integrada (04A e 04A.1).** [Primeiros 15 tópicos e revisão da metodologia](../research/enem/videoaulas-04a.md).
-5. **Curadoria de Matemática em revisão (04B).** [Indicações para os 46 tópicos restantes e revisão de quatro lacunas](../research/enem/videoaulas-04b.md). Restam sete pareceres parciais e a verificação da reprodução, acessibilidade e correção das explicações.
-6. **Índice de questões em revisão (05).** [Matemática de 2022 a 2026](../research/enem/questoes.md), com fontes, localizadores, gabaritos e classificação editorial. Pendente a classificação da questão 151 de 2025.
-7. **Expansão planejada.** Ampliar a cobertura de disciplinas e vestibulares, avaliar materiais gratuitos e verificar licenças e acessibilidade.
-8. **Prática planejada.** Avaliar o uso do índice na interface e validar a experiência de estudo com estudantes.
+5. **Curadoria de Matemática integrada (04B).** [Indicações para os 46 tópicos restantes e revisão de quatro lacunas](../research/enem/videoaulas-04b.md). Restam sete pareceres parciais e a verificação da reprodução, acessibilidade e correção das explicações.
+6. **Índice de questões integrado (05).** [Matemática de 2022 a 2026](../research/enem/questoes.md), com fontes, localizadores, gabaritos e classificação editorial. Pendente a classificação da questão 151 de 2025.
+7. **Listas temáticas em revisão (06).** [Seleção, impressão e PDFs](LIST_GENERATION.md) com referências às provas e gabarito opcional. A aprovação de comentários e a autorização de reprodução integral continuam pendentes.
+8. **Expansão planejada.** Ampliar a cobertura de disciplinas e vestibulares, avaliar materiais gratuitos e verificar licenças e acessibilidade.
+9. **Avaliação planejada.** Validar a experiência de estudo com estudantes.

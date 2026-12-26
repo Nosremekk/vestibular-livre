@@ -13,3 +13,5 @@ dist/
 __pycache__/
 .venv/
 public/acervo/
+output/
+assets/questions/
