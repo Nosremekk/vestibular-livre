@@ -6,6 +6,7 @@
 4. **Curadoria inicial integrada (04A e 04A.1).** [Primeiros 15 tópicos e revisão da metodologia](../research/enem/videoaulas-04a.md).
 5. **Curadoria de Matemática integrada (04B).** [Indicações para os 46 tópicos restantes e revisão de quatro lacunas](../research/enem/videoaulas-04b.md). Restam sete pareceres parciais e a verificação da reprodução, acessibilidade e correção das explicações.
 6. **Índice de questões integrado (05).** [Matemática de 2022 a 2026](../research/enem/questoes.md), com fontes, localizadores, gabaritos e classificação editorial. Pendente a classificação da questão 151 de 2025.
-7. **Listas temáticas em revisão (06).** [Seleção, impressão e PDFs](LIST_GENERATION.md) com referências às provas e gabarito opcional. A aprovação de comentários e a autorização de reprodução integral continuam pendentes.
-8. **Expansão planejada.** Ampliar a cobertura de disciplinas e vestibulares, avaliar materiais gratuitos e verificar licenças e acessibilidade.
-9. **Avaliação planejada.** Validar a experiência de estudo com estudantes.
+7. **Listas temáticas integradas (06).** [Seleção, impressão e PDFs](LIST_GENERATION.md) com referências às provas e gabarito opcional. A aprovação de comentários e a autorização de reprodução integral continuam pendentes.
+8. **Preparação da beta em revisão (07A).** [Auditoria e limitações da v0.1.0-beta.1](BETA.md), [pacote estático e procedimento de reversão](DEPLOYMENT.md). Sem publicação em produção.
+9. **Expansão planejada.** Ampliar a cobertura de disciplinas e vestibulares, avaliar materiais gratuitos e verificar licenças e acessibilidade.
+10. **Avaliação planejada.** Validar a experiência de estudo com estudantes.

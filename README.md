@@ -2,6 +2,10 @@
 
 Projeto brasileiro gratuito e de código aberto para organizar materiais de estudo já disponíveis na internet. O objetivo é ajudar estudantes a identificar o que estudar e encontrar a publicação original de cada recurso.
 
+## Beta v0.1.0-beta.1
+
+Somente Matemática do ENEM está disponível. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
+
 ## Estado do projeto
 
 A [auditoria de Matemática do ENEM 2026](research/enem/2026.md) mapeou as 33 unidades identificadas no anexo da matriz para 61 tópicos e subtópicos. O catálogo registra as sete competências e as trinta habilidades da área. A cobertura mede a documentação curricular. A interface permite navegar pelo currículo e marcar tópicos concluídos no navegador.
@@ -39,12 +43,13 @@ Execute os comandos na raiz do projeto.
 | `npm run build` | Validar os dados e gerar `dist/` |
 | `npm run preview` | Servir o último build localmente |
 | `npm run verify` | Verificar o site, testar e gerar o build |
+| `npm run pacote` | Conferir o build pronto e gerar o arquivo público e a soma SHA-256 em `output/` com GNU tar |
 
 O GitHub Actions também executa os testes de composição dos PDFs em Python, separados do build estático.
 
 ## Hospedagem e colaboração
 
-Sirva o conteúdo de `dist/` na raiz de um domínio. Consulte o [guia de Nginx e HTTPS](docs/DEPLOYMENT.md). O servidor de produção dispensa Node.js.
+Configure a URL pública em `data/projeto.json` quando definida e regenere os PDFs e o site. Sirva o conteúdo de `dist/` na raiz do domínio. Consulte o [guia de Nginx e HTTPS](docs/DEPLOYMENT.md). O servidor de produção dispensa Node.js.
 
 Leia a [arquitetura](docs/ARCHITECTURE.md) e o [guia de contribuição](CONTRIBUTING.md). Para falhas de segurança, siga [SECURITY.md](SECURITY.md).
 

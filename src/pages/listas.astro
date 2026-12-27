@@ -3,14 +3,14 @@ import Pagina from '../layouts/Pagina.astro'
 import Seta from '../components/Seta.astro'
 import { banco } from '../lib/banco'
 import { predefinida, resumo } from '../lib/listas'
-import projeto from '../../data/projeto.json'
+import { site } from '../lib/projeto'
 import '../styles/listas.css'
 
 const anos = [...new Set(banco.questoes.map(q => q.ano))].sort()
 const eixos = [...new Set(banco.topicos.map(t => t.eixo))]
 const comentado = banco.questoes.some(q => q.comentario)
 ---
-<Pagina titulo="Listas de exercícios">
+<Pagina titulo="Listas de exercícios" descricao="Selecione questões por assunto, ano e vestibular. Imprima listas com referências às provas oficiais e gabarito opcional.">
   <div id="montagem">
     <h1>Listas de exercícios</h1>
     <div class="colunas">
@@ -103,7 +103,7 @@ const comentado = banco.questoes.some(q => q.comentario)
       <button id="voltar" class="linha"><Seta direcao="esquerda" />Voltar às listas</button>
       <button id="imprimir" class="acao">Imprimir ou salvar PDF</button>
     </div>
-    <div class="impressao">Vestibular Livre {projeto.site}</div>
+    <div class="impressao">Vestibular Livre {site}</div>
     <h1 tabindex="-1"></h1>
     <p id="resumo" class="secundario"></p>
     <ol id="questoes"></ol>

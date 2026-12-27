@@ -14,7 +14,7 @@ interface Props { exame: Exame, disciplina: Disciplina }
 const { exame, disciplina } = Astro.props
 const caminho = [{ nome: 'Vestibulares', url: '/' }, { nome: exame.edicao!.nome, url: exame.url }]
 ---
-<Pagina titulo={disciplina.nome} caminho={caminho}>
+<Pagina titulo={disciplina.nome} descricao={'Eixos, tópicos e progresso em ' + disciplina.nome + ' para ' + exame.edicao!.nome + '.'} caminho={caminho}>
   <h1>{disciplina.nome}</h1>
   <Progresso itens={disciplina.itens} nome={disciplina.nome} />
   <noscript>Ative o JavaScript para marcar seu progresso.</noscript>

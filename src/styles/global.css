@@ -32,3 +32,6 @@ body {
 .item strong { font: bold var(--nome)/1.2 var(--serifa); }
 .secundario { color: var(--secundaria); }
 details[open] > summary .seta { transform: rotate(180deg); }
+@media (scripting: none) {
+  [data-progresso], label:has(input[data-topico]) { display: none !important; }
+}

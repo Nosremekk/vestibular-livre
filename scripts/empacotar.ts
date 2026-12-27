@@ -1,0 +1,66 @@
+// Executar na raiz depois de gerar os PDFs e verificar o build.
+import { execFileSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
+import { lstatSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import { catalogo, exames } from '../src/lib/navegacao.ts'
+import { site, versao } from '../src/lib/projeto.ts'
+
+const rotas = ['/', '/listas/']
+for (const exame of exames) {
+  rotas.push(exame.url)
+  for (const disciplina of exame.disciplinas) {
+    rotas.push(disciplina.url)
+    for (const t of disciplina.itens) rotas.push(disciplina.url + t.id + '/')
+  }
+}
+const esperados = new Set([
+  '404.html', 'favicon.svg', 'robots.txt', ...rotas.map(r => r.slice(1) + 'index.html'),
+  ...catalogo.listas.map(l => 'listas/' + l.id + '.pdf'),
+])
+if (site) esperados.add('sitemap.xml')
+
+const acervo = new Set(catalogo.materiais
+  .filter(m => !/^https?:/i.test(m.endereco)).map(m => 'acervo/' + m.endereco))
+const ler = (nome: string) => readFileSync('dist/' + nome, 'utf8')
+const arquivos: string[] = []
+if (!lstatSync('dist').isDirectory()) throw Error('Build ausente ou inseguro')
+for (const nome of readdirSync('dist', { recursive: true, encoding: 'utf8' }).sort()) {
+  const info = lstatSync('dist/' + nome)
+  if (info.isDirectory()) continue
+  const recurso = /^_astro\/[\w.-]+\.[\w-]{8}\.(js|css)$/.test(nome)
+  if (!info.isFile() || !info.size || (!esperados.delete(nome) && !recurso)) {
+    throw Error('Arquivo inesperado, vazio ou não regular em dist/' + nome)
+  }
+  arquivos.push(nome)
+}
+if (esperados.size) throw Error('Arquivos ausentes: ' + [...esperados].join(', '))
+
+for (const rota of rotas) {
+  const html = ler(rota.slice(1) + 'index.html')
+  if (!html.includes(versao) || !html.includes('name="description"') ||
+      (site ? !html.includes('rel="canonical" href="' + site + rota + '"') : html.includes('rel="canonical"'))) {
+    throw Error('Metadados desatualizados em ' + rota)
+  }
+  if (/<style\b|<script(?![^>]*(?:src="\/_astro\/|type="application\/json"))/i.test(html)) {
+    throw Error('Conteúdo incompatível com a política de segurança em ' + rota)
+  }
+  for (const [, url] of html.matchAll(/(?:href|src)="\/(?!\/)([^"#?]*)/g)) {
+    const arquivo = !url || url.endsWith('/') ? url + 'index.html' : url
+    if (!arquivos.includes(arquivo) && !acervo.has(arquivo)) throw Error('Referência ausente em ' + rota + ': ' + url)
+  }
+}
+if (site) {
+  const xml = ler('sitemap.xml')
+  if (!ler('robots.txt').includes('Sitemap: ' + site + '/sitemap.xml') ||
+      xml.match(/<loc>/g)?.length !== rotas.length ||
+      !rotas.every(r => xml.includes('<loc>' + site + r + '</loc>'))) throw Error('Sitemap divergente')
+}
+
+const nome = 'vestibular-livre-' + versao + '.tar.gz'
+const destino = 'output/' + nome
+mkdirSync('output', { recursive: true })
+execFileSync('tar', ['--owner=0', '--group=0', '--numeric-owner', '--mode=0644',
+  '-czf', destino, '-C', 'dist', '--', ...arquivos])
+const hash = createHash('sha256').update(readFileSync(destino)).digest('hex')
+writeFileSync(destino + '.sha256', hash + '  ' + nome + '\n')
+console.log(destino, arquivos.length, 'arquivos públicos. SHA-256', hash)

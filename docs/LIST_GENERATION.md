@@ -28,7 +28,7 @@ O ambiente testado usa Python 3.12. As versões ficam fixadas nos arquivos de re
 | Pillow 13.0.0 | Recortes PNG em memória e suporte de imagem do ReportLab | MIT-CMU |
 | charset-normalizer 3.5.2 | Dependência do ReportLab | MIT |
 | Poppler, utilitário pdftoppm | Renderização local para o modo integral e seus testes | GPL, com componentes sob outras licenças |
-| pypdf 6.21.4 | Leitura independente dos PDFs nos testes | BSD de três cláusulas |
+| pypdf 7.4.2 | Leitura independente dos PDFs nos testes | BSD de três cláusulas |
 
 Instale o Poppler da distribuição para os testes e os recortes. No Debian ou Ubuntu, use `sudo apt-get install poppler-utils`. Confira `pdftoppm -v` e a configuração de fontes se houver avisos de renderização. O projeto não distribui os executáveis. A geração por referência dispensa o Poppler.
 
