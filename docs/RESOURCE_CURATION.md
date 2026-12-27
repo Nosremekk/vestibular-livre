@@ -38,7 +38,7 @@ Compare URLs, IDs do vídeo na publicação, títulos e autoria para identificar
 
 ## Revisão e manutenção
 
-No pull request, indique o recorte, links, data, método, justificativas, recusas e pendências. Outro colaborador deve abrir os links, conferir as evidências, testar o que ficou pendente quando tiver acesso e revisar por amostragem a correspondência entre explicações e tópicos. Execute `npm run verify` e confira telas com e sem materiais, teclado, progresso e requisições de rede. O build valida dados localmente e não testa a disponibilidade externa.
+No pull request, indique o recorte, links, data, método, justificativas, recusas e pendências. Outro colaborador deve abrir os links, conferir as evidências, testar o que ficou pendente quando tiver acesso e revisar por amostragem a correspondência entre explicações e tópicos. Execute `npm run verify` e confira telas com e sem materiais, teclado, progresso e requisições de rede. Confira também se a publicação abre em nova aba e preserva o tópico de origem. O build valida dados localmente e não testa a disponibilidade externa.
 
 Ao receber relato de falha, confira o link sem login e procure a mesma publicação na fonte original. Para indisponibilidade transitória, registre data e motivo para nova consulta. Se o endereço mudou, atualize-o preservando o ID. Se a aula saiu do ar, retire a indicação, registre a decisão e submeta uma substituta ao mesmo processo, com novo ID se for outra aula. Revise todos os vínculos afetados.
 

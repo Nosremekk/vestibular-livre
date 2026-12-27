@@ -10,7 +10,7 @@ Somente Matemática do ENEM está disponível. FUVEST, UNESP e UNICAMP estão em
 
 A [auditoria de Matemática do ENEM 2026](research/enem/2026.md) mapeou as 33 unidades identificadas no anexo da matriz para 61 tópicos e subtópicos. O catálogo registra as sete competências e as trinta habilidades da área. A cobertura mede a documentação curricular. A interface permite navegar pelo currículo e marcar tópicos concluídos no navegador.
 
-O [índice de questões de Matemática](research/enem/questoes.md) localiza 225 itens das provas regulares do ENEM de 2022 a 2026. Há 224 classificações editoriais e uma pendência. Os gabaritos registram quatro anulações. A página **Listas** permite selecionar 220 questões classificadas com gabarito válido. Há quatro listas prontas com oito questões cada. Os links abrem as provas originais na página indicada. Consulte a [metodologia de conferência](docs/QUESTION_CURATION.md).
+O [índice de questões de Matemática](research/enem/questoes.md) localiza 225 itens das provas regulares do ENEM de 2022 a 2026. Há 224 classificações editoriais e uma pendência. Os gabaritos registram quatro anulações. A página **Listas** permite selecionar 220 questões classificadas com gabarito válido. Há quatro listas prontas com oito questões cada. Os links abrem as provas originais em outra aba, na página indicada. Consulte a [metodologia de conferência](docs/QUESTION_CURATION.md).
 
 A [curadoria de videoaulas](research/enem/videoaulas-04b.md) reúne 140 publicações para os 61 tópicos. Há 59 tópicos com indicação principal e dois apenas com complemento. Pelas descrições institucionais, a suficiência é prevista em 54 tópicos e parcial em sete. A reprodução e a revisão integral das aulas ainda estão pendentes.
 
@@ -29,7 +29,7 @@ npm run dev
 
 Abra o endereço indicado pelo Astro e siga **ENEM → Matemática**. Abra um eixo, marque a caixa de um tópico e recarregue para conferir o progresso. Consulte **Progressões** para ver a sequência de aulas de PA e PG. Cada link leva à publicação original.
 
-Em **Listas**, escolha os anos e assuntos e confira a contagem antes de gerar. Use **Imprimir ou salvar PDF** para exportar. Também é possível começar pela seção **Exercícios** de cada tópico. Acesse o [guia de geração de listas](docs/LIST_GENERATION.md) para instalar o gerador local e reproduzir os PDFs.
+Em **Listas**, selecione temas ou tópicos e confira a contagem. Abra **Mais filtros** para ajustar anos, quantidade, ordem, tópicos secundários e gabarito. Em **Listas prontas**, escolha o título para consultar ou **Baixar PDF** para salvar a referência. Use **Imprimir ou salvar PDF** para exportar. Também é possível começar pela seção **Exercícios** de cada tópico. Acesse o [guia de geração de listas](docs/LIST_GENERATION.md) para instalar o gerador local e reproduzir os PDFs.
 
 Para visualizar a versão estática, execute `npm run build` e depois `npm run preview`. Use o endereço impresso no terminal. Desenvolvimento e prévia normalmente usam portas diferentes e, nesse caso, mantêm históricos separados. Consulte as [rotas e instruções para incluir conteúdo](docs/ARCHITECTURE.md).
 
@@ -52,6 +52,8 @@ O GitHub Actions gera os PDFs antes do build, executa os testes de Python e do s
 ## Hospedagem e colaboração
 
 A origem oficial em [data/projeto.json](data/projeto.json) é compartilhada pelo site e pelos PDFs. Para hospedar uma cópia, ajuste a origem, regenere ambos e sirva `dist/` na raiz do domínio.
+
+A [beta em produção](https://vestibular.nosreme.cloud) usa a [distribuição automática](docs/reports/07d-production-deployment.md). Consulte a [auditoria da interface e as capturas comparativas](docs/reports/08-experiencia.md).
 
 O [guia de implantação](docs/DEPLOYMENT.md) descreve a instalação autorizada do atualizador com systemd, Caddy e Docker Compose. A distribuição pelo GitHub e a instalação na VPS são operações separadas. Consulte o [relatório 07C](docs/reports/07c-automatic-deployment.md) e a [alternativa manual com Nginx](docs/DEPLOYMENT_NGINX.md). A produção dispensa processos permanentes de Node.js ou Python.
 

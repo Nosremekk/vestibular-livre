@@ -23,7 +23,7 @@ O [catálogo](../data/catalogo.json) reúne entidades globais. O [esquema execut
 
 ## Materiais
 
-Cada registro tem `id`, `nome` da publicação, `tipo`, `autor` (pessoa, canal ou instituição), `endereco`, `direitos`, bloco de `verificacao` e `associacoes`. Informe `fonte` quando houver documento oficial. O endereço admite HTTP(S) ou caminho relativo de PDF sob o acervo. Para `videoaula` e `playlist`, exija `plataforma` e link HTTPS para a publicação. Endereços são únicos, sem credenciais. Fragmentos que identificam aulas diferentes no mesmo módulo são significativos.
+Cada registro tem `id`, `nome` da publicação, `tipo`, `autor` (pessoa, canal ou instituição), `endereco`, `direitos`, bloco de `verificacao` e `associacoes`. Informe `fonte` quando houver documento oficial. O endereço admite HTTP(S) ou caminho relativo de PDF sob o acervo. Para `videoaula` e `playlist`, exija `plataforma` e link HTTPS para a publicação. Endereços são únicos, sem credenciais. Fragmentos que identificam aulas diferentes no mesmo módulo são significativos. A apresentação em nova aba é definida pela interface. Mantenha a autoria de cada registro mesmo quando a página agrupar autores iguais.
 
 A coleção estava vazia antes da Etapa 04A. A antiga lista de IDs `materiais[].topicos` deu lugar a uma ou mais associações com `topico`, `prioridade` e `justificativa` pedagógica. Cada par material e tópico é único. Cada tópico admite no máximo um material `principal`, seguido de `alternativa` e `complementar`. Um mesmo material pode ter prioridades distintas por tópico. Os vínculos são independentes de `cobertura`.
 

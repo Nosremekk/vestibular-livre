@@ -34,7 +34,9 @@ O pacote identificado pelo commit é o limite entre build e produção. O job de
 
 ## Listas estáticas
 
-`src/lib/pratica.ts` projeta o catálogo validado em questões elegíveis, fontes e opções de filtro. `src/lib/banco.ts` prepara essa projeção no build. Só a página de listas recebe o JSON reduzido. Os tópicos recebem contagens e links com os parâmetros `vestibular` e `topico`. A seleção fica na memória da página.
+`src/lib/pratica.ts` projeta o catálogo validado em questões elegíveis, fontes e opções de filtro. `src/lib/banco.ts` prepara essa projeção no build. Só a página de listas recebe o JSON reduzido. Os tópicos recebem contagens e links com os parâmetros `vestibular` e `topico`. A seleção fica na memória da página. O formulário usa `details` para os temas, tópicos e ajustes. A lógica de seleção independe do estado aberto ou fechado dos grupos.
+
+`LinkExterno.astro` renderiza as saídas estáticas. O componente e os links de prova e gabarito criados no navegador usam `novaAba` de `src/lib/links.ts` para definir alvo, isolamento e nome acessível. As rotas internas não recebem esses atributos. O link para cada PDF pronto usa `download`.
 
 `src/lib/listas.ts` implementa a seleção e a apresentação compartilhadas por `src/scripts/listas.ts` e pelo adaptador local `scripts/lists/select.ts`. O navegador imprime a seleção via CSS. O [gerador Python](LIST_GENERATION.md) compõe PDFs fora do Astro. A pasta `public/listas/` contém apenas os PDFs prontos de referência, copiados para o build sem transformação.
 

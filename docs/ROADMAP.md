@@ -9,6 +9,7 @@
 7. **Listas temáticas integradas (06).** [Seleção, impressão e PDFs](LIST_GENERATION.md) com referências às provas e gabarito opcional. A aprovação de comentários e a autorização de reprodução integral continuam pendentes.
 8. **Preparação da beta integrada (07A).** [Auditoria e limitações da v0.1.0-beta.1](BETA.md), [pacote estático e procedimento de reversão](DEPLOYMENT_NGINX.md).
 9. **Auditoria de pré-implantação integrada (07B).** [Infraestrutura e pendências de DNS](reports/07b-deployment.md).
-10. **Distribuição automática em revisão (07C).** [Pacotes assinados por commit e testes](reports/07c-automatic-deployment.md). A [instalação na VPS](DEPLOYMENT.md) ainda depende de autorização e validação do ambiente.
-11. **Expansão planejada.** Ampliar a cobertura de disciplinas e vestibulares, avaliar materiais gratuitos e verificar licenças e acessibilidade.
-12. **Avaliação planejada.** Validar a experiência de estudo com estudantes.
+10. **Distribuição e implantação concluídas (07C e 07D).** [Pacotes assinados](reports/07c-automatic-deployment.md) e [primeiro ciclo em produção](reports/07d-production-deployment.md).
+11. **Experiência de uso em revisão (08A a 08C).** [Auditoria, simplificação das listas e navegação externa](reports/08-experiencia.md). Curadoria adicional e PDFs integrais permanecem em etapas independentes.
+12. **Expansão planejada.** Ampliar a cobertura de disciplinas e vestibulares, avaliar materiais gratuitos e verificar licenças e acessibilidade.
+13. **Avaliação planejada.** Validar a experiência de estudo com estudantes.

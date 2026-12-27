@@ -14,6 +14,12 @@ Não reformule títulos em subtítulos, repita informações em descrições ou 
 
 Por exemplo, após o título “Matemática”, apresente diretamente os conteúdos. Em estados vazios, informe apenas o que está indisponível ou a próxima ação útil.
 
+## Controles e links
+
+- Deixe a ação principal e os critérios essenciais visíveis. Agrupe ajustes opcionais em controles nativos expansíveis. Indique seleções e permita corrigir erros mesmo após recolher o grupo.
+- Mantenha a navegação interna na aba atual. Sinalize links externos com seta de saída e informe a abertura em nova aba no nome acessível. Para arquivos próprios disponíveis para download, use uma ação explícita como “Baixar PDF”.
+- Apresente uma autoria comum uma única vez quando valer para toda a lista de materiais. Identifique cada item quando houver autores diferentes.
+
 ## Implementação e revisão
 
 - Centralize cores, espaçamentos, tamanhos tipográficos e bordas em `src/styles/tokens.css`. Mantenha reset e tipografia separados, importados por `global.css`.
