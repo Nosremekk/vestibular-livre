@@ -1,0 +1,175 @@
+"""Ensaio opcional em Chromium sobre o build local. Veja docs/reports/08-experiencia.md."""
+
+import json
+import re
+import sys
+from io import BytesIO
+from pathlib import Path
+from shutil import which
+from urllib.parse import urlsplit
+
+from playwright.sync_api import expect, sync_playwright
+from pypdf import PdfReader
+
+RAIZ = Path(__file__).resolve().parents[1]
+TELAS = [(320, 640), (390, 844), (768, 1024), (1440, 900)]
+
+
+def conferir_largura(pagina):
+    assert pagina.evaluate("document.documentElement.scrollWidth <= innerWidth"), pagina.url
+
+
+def conferir_links(pagina):
+    invalidos = pagina.locator("a[href]").evaluate_all("""links => links.filter(a =>
+      a.origin === location.origin ? a.target !== '' :
+        a.target !== '_blank' || !a.relList.contains('noopener') || !a.relList.contains('noreferrer') ||
+        !a.getAttribute('aria-label')?.includes('nova aba')
+    ).map(a => a.href)""")
+    assert not invalidos, (pagina.url, invalidos)
+
+
+def abrir_externo(pagina, link):
+    origem = pagina.url
+    with pagina.context.expect_page() as evento:
+        link.click()
+    aba = evento.value
+    aba.wait_for_load_state()
+    assert aba.url == link.get_attribute("href")
+    assert aba.evaluate("window.opener === null && document.referrer === ''")
+    aba.close()
+    assert pagina.url == origem
+
+
+def conferir_banco(pagina):
+    dados = json.loads((RAIZ / "data/catalogo.json").read_text())
+    documentos = {d["id"]: d["url"] for d in dados["documentos"]}
+    chaves = {g["questao"]: g for g in dados["gabaritos"]}
+    itens = {q["id"]: q for q in dados["questoes"] if q["classificacao"]["estado"] == "classificada"
+             and chaves[q["id"]]["situacao"] == "valida"}
+    questoes = pagina.locator("#questoes li").evaluate_all("""itens => itens.map(li =>
+        [li.querySelector('strong').textContent, li.querySelector('a').href])""")
+    respostas = pagina.locator("#respostas a").evaluate_all("itens => itens.map(a => [a.textContent.trim(), a.href])")
+    assert len(questoes) == len(respostas) == len(itens)
+    for (titulo, prova), (letra, chave) in zip(questoes, respostas):
+        ano, numero = re.findall(r"\d+", titulo)
+        identificador = f"enem-{ano}-regular-dia2-azul-{numero}"
+        fonte = itens.pop(identificador)["fonte"]
+        gabarito = chaves[identificador]
+        assert prova == documentos[fonte["documento"]] + "#page=" + str(fonte["paginas"][0])
+        assert letra == gabarito["resposta"]
+        assert chave == documentos[gabarito["fonte"]["documento"]] + "#page=" + str(gabarito["fonte"]["pagina"])
+    assert not itens
+
+
+def exercitar(pagina, base):
+    pagina.goto(base + "/listas/")
+    localizar = pagina.locator
+    gerar = localizar("[type=submit]")
+    mais = localizar("#mais summary")
+    quantidade = localizar("[name=quantidade]")
+    expect(gerar).to_be_in_viewport(ratio=1)
+    expect(quantidade).to_be_hidden()
+    expect(localizar("output")).to_contain_text("220")
+    mais.focus()
+    pagina.keyboard.press("Enter")
+    pagina.keyboard.press("Tab")
+    expect(localizar("[name=anos]").first).to_be_focused()
+    for ano in localizar("[name=anos]").all():
+        ano.uncheck()
+    expect(gerar).to_be_disabled()
+    localizar("[name=anos]").first.check()
+    quantidade.fill("0")
+    mais.click()
+    gerar.click()
+    expect(quantidade).to_be_visible()
+    expect(quantidade).to_be_focused()
+    quantidade.fill("3")
+    localizar("[name=ordem]").select_option("aleatoria")
+    localizar("[name=gabarito]").select_option("sem")
+    mais.click()
+    gerar.click()
+    expect(localizar("#questoes li")).to_have_count(3)
+    expect(localizar("#respostas")).to_be_hidden()
+    assert all("Gabarito" not in p.extract_text() for p in PdfReader(BytesIO(pagina.pdf())).pages)
+    localizar("#voltar").click()
+    expect(gerar).to_be_focused()
+    expect(quantidade).to_have_value("3")
+    localizar("[type=reset]").click()
+    expect(localizar("output")).to_contain_text("220")
+    localizar("#eixos summary").click()
+    localizar('[value="Estatística"]').check()
+    localizar('[value="Probabilidade"]').check()
+    localizar("#topicos summary").click()
+    localizar('[value="probabilidade"]').check()
+    mais.click()
+    localizar("[name=secundarios]").check()
+    conferir_largura(pagina)
+    gerar.click()
+    expect(localizar("#resultado h1")).to_have_text("Noções de probabilidade")
+    localizar("#voltar").click()
+    localizar("[type=reset]").click()
+    expect(mais).to_contain_text("10")
+    mais.click()
+    quantidade.fill("225")
+    gerar.click()
+    conferir_banco(pagina)
+    conferir_links(pagina)
+    conferir_largura(pagina)
+    if pagina.viewport_size["width"] == 390:
+        abrir_externo(pagina, localizar("#questoes a").first)
+        localizar("#respostas summary").click()
+        abrir_externo(pagina, localizar("#respostas a").first)
+        conferir_banco(pagina)
+        localizar("#respostas summary").click()
+        impresso = PdfReader(BytesIO(pagina.pdf(prefer_css_page_size=True)))
+        texto = "\n".join(p.extract_text() for p in impresso.pages)
+        assert texto.count("Gabarito") == 1 and texto.index("Gabarito") > texto.rindex("Questão")
+        expect(localizar("#respostas ol")).to_be_hidden()
+
+
+def testar(base):
+    assert urlsplit(base).hostname in {"127.0.0.1", "localhost"}
+    with sync_playwright() as p:
+        navegador = p.chromium.launch(executable_path=which("chromium"))
+        contexto = navegador.new_context(locale="pt-BR")
+        # Testar a navegação real entre abas sem depender dos provedores.
+        contexto.route("https://**", lambda rota: rota.fulfill(content_type="text/html", body="<title>Destino</title>"))
+        pagina = contexto.new_page()
+        erros = []
+        pagina.on("pageerror", lambda erro: erros.append(str(erro)))
+        for largura, altura in TELAS:
+            pagina.set_viewport_size(dict(width=largura, height=altura))
+            exercitar(pagina, base)
+            print(largura, "px OK")
+
+        for caminho in (RAIZ / "dist").rglob("*.html"):
+            rota = caminho.relative_to(RAIZ / "dist").as_posix().removesuffix("index.html")
+            pagina.goto(base + "/" + rota)
+            conferir_links(pagina)
+            conferir_largura(pagina)
+
+        pagina.goto(base + "/enem/matematica/areas/")
+        controle = pagina.locator("[data-topico]")
+        controle.check()
+        pagina.reload()
+        expect(controle).to_be_checked()
+        abrir_externo(pagina, pagina.locator(".materiais a").first)
+        pagina.locator("main details summary").click()
+        abrir_externo(pagina, pagina.locator("main details a").first)
+        pagina.locator(".exercicios").click()
+        expect(pagina.locator("[name=topicos]:checked")).to_have_value("areas")
+        expect(pagina.locator("[name=secundarios]")).to_be_checked()
+        pdfs = pagina.locator("aside a[download]")
+        expect(pdfs).to_have_count(4)
+        for link in pdfs.all():
+            with pagina.expect_download() as evento:
+                link.click()
+            referencia = RAIZ / "public" / link.get_attribute("href").lstrip("/")
+            assert evento.value.path().read_bytes() == referencia.read_bytes()
+        assert not erros, erros
+        print("Páginas, progresso, novas abas e downloads OK")
+        navegador.close()
+
+
+if __name__ == "__main__":
+    testar(sys.argv[1].rstrip("/"))

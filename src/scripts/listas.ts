@@ -1,3 +1,4 @@
+import { novaAba } from '../lib/links'
 import type { Banco } from '../lib/pratica'
 import { apresentar, filtrar, ordenar, predefinida, resumo, titulo, type Filtros } from '../lib/listas'
 
@@ -5,10 +6,15 @@ const banco: Banco = JSON.parse(document.querySelector('#banco')!.textContent!)
 const montagem = document.querySelector<HTMLElement>('#montagem')!
 const form = document.querySelector<HTMLFormElement>('#filtros')!
 const resultado = document.querySelector<HTMLElement>('#resultado')!
+const setaExterna = document.querySelector<HTMLTemplateElement>('#seta-externa')!
 const respostas = document.querySelector<HTMLDetailsElement>('#respostas')!
 const quantidade = form.querySelector<HTMLInputElement>('[name=quantidade]')!
 const gerar = form.querySelector<HTMLButtonElement>('[type=submit]')!
 const secundarios = form.querySelector<HTMLInputElement>('[name=secundarios]')!
+const mais = form.querySelector<HTMLDetailsElement>('#mais')!
+const limpar = form.querySelector<HTMLButtonElement>('[type=reset]')!
+const opcoes = [...form.querySelectorAll<HTMLInputElement>('input[type=checkbox]')]
+const seletores = [...form.querySelectorAll('select')]
 const temas = new Map(banco.topicos.map(t => [t.id, t]))
 const campos = (nome: string) => [...form.querySelectorAll<HTMLInputElement>('[name=' + nome + ']')]
 const marcados = (nome: string) => campos(nome).filter(c => c.checked).map(c => c.value)
@@ -46,11 +52,20 @@ function atualizar() {
   const total = filtrar(banco, f).length
   gerar.disabled = total === 0
   const desejadas = quantidade.valueAsNumber
+  mais.querySelector('summary span')!.textContent = quantidade.validity.valid ? 'Até ' + plural(desejadas) : ''
+  limpar.hidden = opcoes.every(c => c.checked === c.defaultChecked)
+    && quantidade.value === quantidade.defaultValue
+    && seletores.every(c => c.selectedIndex === 0)
+
   const aviso = total && desejadas > total ? ' · A lista terá ' + plural(total) : ''
-  const semResultados = !total && !f.secundarios && filtrar(banco, { ...f, secundarios: true }).length
-    ? 'Há questões apenas como tópico secundário' : 'Nenhuma questão encontrada'
-  form.querySelector('output')!.textContent = total === 0 ? semResultados
-    : plural(total) + (total === 1 ? ' encontrada' : ' encontradas') + aviso
+  let mensagem = plural(total) + (total === 1 ? ' encontrada' : ' encontradas') + aviso
+  if (!total) {
+    if (!f.anos?.length) mensagem = 'Selecione um ano em Mais filtros.'
+    else if (!f.secundarios && filtrar(banco, { ...f, secundarios: true }).length) {
+      mensagem = 'Inclua tópicos secundários em Mais filtros.'
+    } else mensagem = 'Nenhuma questão encontrada'
+  }
+  form.querySelector('output')!.textContent = mensagem
 }
 
 function criar<K extends keyof HTMLElementTagNameMap>(tag: K, texto = '') {
@@ -59,10 +74,11 @@ function criar<K extends keyof HTMLElementTagNameMap>(tag: K, texto = '') {
   return el
 }
 
-function link(texto: string, url: string) {
+function link(texto: string, url: string, nome: string) {
   const a = criar('a', texto)
   a.href = url
-  a.rel = 'external noreferrer'
+  for (const [chave, valor] of Object.entries(novaAba(nome))) a.setAttribute(chave, valor)
+  a.append(setaExterna.content.cloneNode(true))
   return a
 }
 
@@ -82,15 +98,13 @@ function exibir(itens: Banco['questoes'], nome: string, modo: string) {
     info.append(criar('strong', q.nome), criar('p', q.assunto))
     const fonte = criar('div')
     const pagina = 'p. ' + q.paginas.join(', ')
-    const prova = link('Abrir prova · ' + pagina, q.url)
-    prova.setAttribute('aria-label', q.nome + ', abrir prova, ' + pagina)
+    const prova = link('Abrir prova · ' + pagina, q.url, 'Abrir prova, ' + pagina + ', ' + q.nome)
     fonte.append(prova, criar('p', q.caderno))
     li.append(criar('span', (i + 1) + '.'), info, fonte)
     questoes.append(li)
     if (modo === 'sem') return
     const resposta = criar('li', (i + 1) + '. ')
-    const oficial = link(q.resposta, q.chave)
-    oficial.setAttribute('aria-label', q.resposta + ', abrir gabarito oficial de ' + q.nome)
+    const oficial = link(q.resposta, q.chave, q.resposta + ', abrir gabarito oficial de ' + q.nome)
     resposta.append(oficial)
     chave.append(resposta)
     if (modo === 'comentado' && q.comentario) comentarios.append(criar('p', (i + 1) + '. ' + q.comentario))
@@ -101,10 +115,14 @@ function exibir(itens: Banco['questoes'], nome: string, modo: string) {
   window.scrollTo(0, 0)
 }
 
+quantidade.addEventListener('invalid', () => { mais.open = true })
 form.addEventListener('input', atualizar)
 form.addEventListener('reset', () => {
   for (const grupo of form.querySelectorAll('details')) grupo.open = false
-  requestAnimationFrame(atualizar)
+  requestAnimationFrame(() => {
+    atualizar()
+    form.querySelector<HTMLInputElement>('input')!.focus()
+  })
 })
 form.addEventListener('submit', evento => {
   evento.preventDefault()

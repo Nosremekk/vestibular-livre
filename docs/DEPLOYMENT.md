@@ -1,6 +1,6 @@
 # Distribuição automática com Caddy e systemd
 
-O site é estático. O GitHub compila, testa e distribui os arquivos. A VPS consulta o canal público a cada cinco minutos com um serviço de execução única. O Caddy serve apenas o diretório público ativo. O [relatório 07B](reports/07b-deployment.md) é uma fotografia anterior à implantação. O [relatório 07C](reports/07c-automatic-deployment.md) descreve o protocolo e os ensaios. O [guia Nginx](DEPLOYMENT_NGINX.md) é uma alternativa para instalações independentes. Não instale outro servidor HTTP na VPS compartilhada.
+O site é estático. O GitHub compila, testa e distribui os arquivos. A VPS consulta o canal público a cada cinco minutos com um serviço de execução única. O Caddy serve apenas o diretório público ativo. O [registro da primeira instalação](reports/07d-production-deployment.md) descreve a produção ativa. O [relatório 07B](reports/07b-deployment.md) é uma fotografia anterior à implantação. O [relatório 07C](reports/07c-automatic-deployment.md) descreve o protocolo e os ensaios. O [guia Nginx](DEPLOYMENT_NGINX.md) é uma alternativa para instalações independentes. Não instale outro servidor HTTP na VPS compartilhada.
 
 ## Conferir a distribuição sem implantar
 

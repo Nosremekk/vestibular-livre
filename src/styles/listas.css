@@ -12,17 +12,25 @@
 #montagem fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
 #montagem :is(legend, summary, .ajustes label) { font-weight: 600; padding: 0; }
 #montagem .par, #montagem .ajustes { display: grid; gap: var(--intervalo); }
-#montagem .par { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#montagem .par { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: var(--intervalo); }
 #montagem input[type=checkbox] { width: var(--texto); height: var(--texto); flex: none; accent-color: var(--destaque); }
-#montagem .anos { margin-block: var(--intervalo); }
+#montagem .anos { margin-top: var(--sm); }
 #montagem .anos > div { flex-wrap: wrap; column-gap: var(--lg); }
 #montagem label.linha { min-height: var(--alvo); }
-#montagem .opcoes { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--intervalo); padding-bottom: var(--intervalo); }
-#montagem :is(details, li, .secundarios) { border-top: var(--borda); }
-#montagem summary { padding-block: var(--intervalo); }
-#montagem summary span { margin-left: auto; font-weight: normal; text-align: right; }
-#montagem .secundarios { padding-block: var(--intervalo); }
-#montagem .ajustes { grid-template-columns: 1fr 1.6fr 1.6fr; margin-top: var(--sm); }
+#montagem .opcoes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--intervalo);
+  padding-block: var(--sm);
+  max-height: 40svh;
+  overflow-y: auto;
+}
+#montagem .opcoes label { padding-inline: var(--sm); }
+#montagem :is(details, li) { border-top: var(--borda); }
+#montagem details summary { padding-block: var(--md); }
+#montagem summary span { min-width: 0; font-size: var(--pequeno); margin-left: auto; font-weight: normal; text-align: right; }
+#montagem .secundarios { margin-block: var(--sm); }
+#montagem .ajustes { grid-template-columns: 1fr 1.6fr 1.6fr; margin-block: var(--sm) var(--intervalo); }
 #montagem :is(select, input[type=number]) {
   display: block;
   margin-top: var(--sm);
@@ -35,7 +43,7 @@
   border-radius: var(--raio);
   background: var(--papel);
 }
-#montagem .gerar { flex-wrap: wrap; margin-top: var(--xl); }
+#montagem .gerar { flex-wrap: wrap; border-top: var(--borda); padding-top: var(--lg); }
 #montagem output { font-weight: 600; color: var(--destaque); }
 :is(#montagem, #resultado) .acao {
   background: var(--destaque);
@@ -45,9 +53,9 @@
   border-radius: var(--raio);
 }
 #montagem .acao:disabled { background: var(--suave); color: var(--secundaria); cursor: default; }
-#montagem li { padding-block: var(--intervalo); gap: var(--intervalo); }
+#montagem li { padding-block: var(--md); gap: var(--intervalo); }
 #montagem :is(li p, li a, .topo button) { font-size: var(--pequeno); }
-#montagem li button { text-align: left; font: bold var(--subtitulo)/1.2 var(--serifa); }
+#montagem li button { text-align: left; font: 600 var(--medio)/1.3 system-ui, sans-serif; }
 #montagem li a.linha { flex: none; white-space: nowrap; min-height: var(--alvo); text-decoration: none; font-weight: 600; }
 #montagem li a:hover { text-decoration: underline; }
 #montagem aside summary { margin-top: var(--sm); }
@@ -63,7 +71,8 @@
 #respostas summary { color: var(--destaque); font: bold var(--subtitulo)/1 var(--serifa); }
 #respostas ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(5em, 1fr)); margin-top: var(--intervalo); }
 #respostas li { padding-block: var(--md); border-top: var(--borda); }
-#respostas a { font-weight: bold; padding: var(--xs); }
+#resultado a { display: inline-flex; align-items: center; gap: var(--xs); min-height: var(--alvo); }
+#respostas a { font-weight: bold; padding-inline: var(--xs); }
 #respostas p { margin-top: var(--md); }
 .impressao { display: none; }
 @media screen and (max-width: 54rem) {
@@ -71,11 +80,14 @@
 }
 @media screen and (max-width: 36rem) {
   #montagem :is(.ajustes, .opcoes) { grid-template-columns: minmax(0, 1fr); }
-  #montagem .gerar, #montagem .topo { flex-wrap: wrap; }
+  #montagem .topo { flex-wrap: wrap; }
   #montagem .gerar button { width: 100%; justify-content: center; }
   #questoes li { grid-template-columns: 2em 1fr; }
   #questoes div:last-child { grid-column: 2; text-align: left; margin-top: var(--sm); }
-  #questoes a { display: inline-block; padding-block: var(--sm); }
+}
+@media screen and (max-width: 24rem) {
+  #montagem li { gap: var(--sm); }
+  #montagem a[download] svg { display: none; }
 }
 @media print {
   @page {
@@ -90,6 +102,7 @@
   #resultado h1 { font-size: 27pt; }
   .impressao { display: block; color: var(--destaque); border-bottom: var(--regua); font: bold 17pt var(--serifa); padding-bottom: 8pt; margin-bottom: 14pt; }
   #resumo { margin-bottom: 14pt; }
+  #resultado a { display: inline; }
   #questoes li { break-inside: avoid; padding-block: 10pt; }
   #questoes p { font-size: 10pt; }
   #respostas { margin-top: 14pt; }

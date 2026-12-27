@@ -2,11 +2,11 @@
 
 ## Uso no site
 
-Abra `/listas/` ou siga o link em **Exercícios** na página de um tópico. O atalho seleciona o vestibular e o tópico, inclui vínculos secundários e ajusta a quantidade para o total disponível. A página geral começa com todos os anos, apenas tópicos principais e até dez itens. Marque anos consecutivos para um intervalo ou combine anos avulsos.
+Abra `/listas/` ou siga o link em **Exercícios** na página de um tópico. O atalho seleciona o vestibular e o tópico, inclui vínculos secundários e ajusta a quantidade para o total disponível. A página geral começa com todos os anos, apenas tópicos principais e até dez itens. Escolha **Temas** para filtrar por eixo ou **Tópicos** para restringir o recorte. **Mais filtros** reúne anos, inclusão de tópicos secundários, quantidade, ordem e gabarito. Marque anos consecutivos para um intervalo ou combine anos avulsos. **Limpar filtros** aparece quando a seleção difere do padrão.
 
 Confira o total antes de gerar. **Voltar às listas** preserva os filtros durante a consulta. A geração não modifica o progresso. Escolha **Sem gabarito** para excluir as respostas inclusive da impressão. Se solicitar gabarito, ele aparece ao final da impressão mesmo recolhido na tela. A paginação e os rodapés do navegador dependem do suporte a CSS de impressão. Use A4 e desative os cabeçalhos automáticos do navegador se duplicarem informações.
 
-As listas prontas abrem na página ou pelo link PDF. Sem JavaScript, os PDFs e os links para provas e gabaritos continuam disponíveis. As referências incluem caderno, número original e página física para leitores que ignoram `#page=`. É preciso acessar os documentos oficiais para ler os enunciados.
+Nas listas prontas, o título abre a seleção na página. **Baixar PDF** salva o arquivo referencial com gabarito. Provas e gabaritos oficiais abrem em outra aba para manter a lista disponível. Sem JavaScript, os PDFs e os links para provas e gabaritos continuam disponíveis. As referências incluem caderno, número original e página física para leitores que ignoram `#page=`. É preciso acessar os documentos oficiais para ler os enunciados.
 
 ## Instalação local
 
