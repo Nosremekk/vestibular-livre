@@ -1,0 +1,11 @@
+[Unit]
+Description=Consultar a distribuição do Vestibular Livre a cada cinco minutos
+
+[Timer]
+OnCalendar=*-*-* *:00/5:00
+AccuracySec=10s
+Persistent=true
+Unit=vestibular-livre.service
+
+[Install]
+WantedBy=timers.target
