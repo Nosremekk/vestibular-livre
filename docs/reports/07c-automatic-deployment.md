@@ -46,8 +46,11 @@ A extração é temporária e ocorre na mesma árvore de armazenamento. O regist
 - O Cosign 3.1.7 verificou o arquivo de somas da própria distribuição e um [exemplo assinado por GitHub Actions](https://github.com/goreleaser/goreleaser/releases/tag/v2.20.7). O segundo ensaio usou `checksums.txt` e seu bundle, certificado de `release.yml` da tag, evento push e SHA `e30a3e02f04f0ee596546ab8b78932ee714721b7`. A alteração isolada de identidade, emissor, evento, SHA ou conteúdo causou rejeição nos cinco casos. A função `autenticar` aceitou o controle com a identidade do exemplo configurada em memória e recusou o mesmo bundle com a identidade exigida pelo Vestibular Livre.
 - Chromium acessou o Caddy local em 320, 390 e 1440 pixels. Foram conferidos largura, teclado, persistência de progresso ao navegar, seleção e filtros, impressão, destinos e gabaritos das 220 questões elegíveis, listas prontas, PDFs e contagens das 61 páginas de tópicos. A validação dos links oficiais comparou destinos com o catálogo. A reprodução externa das videoaulas ficou fora deste ensaio.
 
-
 O ensaio local utilizou Caddy 2.6.2 com configuração temporária e certificado de teste. Uma primeira versão do modelo revalidava também os recursos com hash. A separação dos seletores corrigiu o cache. O modelo final devolveu 200 para o início e o PDF, 404 para caminho ausente e cache de um ano nos recursos com hash. A mesclagem do fragmento de Compose com um projeto de teste preservou um segundo volume somente leitura. As unidades foram verificadas com `systemd-analyze` em busca de unidades isolada, sem iniciar o timer.
+
+## Verificação do pull request
+
+A [execução do GitHub Actions](https://github.com/Nosremekk/vestibular-livre/actions/runs/52158058502) do [PR #11](https://github.com/Nosremekk/vestibular-livre/pull/11) aceitou o workflow com `queue: max`. Na revisão `b451b1d`, o job `verificar` concluiu com sucesso, inclusive a geração dos PDFs, os testes, o build e a conferência do pacote. O GitHub marcou o envio do artefato e o job `publicar` como `skipped`. Nenhuma tag ou pré-release foi criada. A concorrência entre publicações na main continua sem ensaio real.
 
 ## Pendências antes da implantação
 
