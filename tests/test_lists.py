@@ -79,9 +79,19 @@ class TestListas(unittest.TestCase):
         for numero, p in enumerate(paginas, 1):
             self.assertAlmostEqual(p.mediabox.width, A4[0], places=2)
             self.assertAlmostEqual(p.mediabox.height, A4[1], places=2)
-            texto = p.extract_text()
-            self.assertEqual(texto.splitlines()[2], str(numero))
-            textos.append(texto)
+            # O extrator pode unir linhas. Confira o número na posição real do rodapé.
+            trechos, rodape = [], []
+
+            def ler_trecho(texto, matriz, posicao, fonte, tamanho):
+                x, y = matriz[4] + posicao[4], matriz[5] + posicao[5]
+                if texto.strip():
+                    trechos.append(texto.strip())
+                    if y < MARGEM and x > A4[0] * .75:
+                        rodape.append(texto.strip())
+
+            p.extract_text(visitor_text=ler_trecho)
+            self.assertEqual(rodape, [str(numero)])
+            textos.append("\n".join(trechos))
             for anotacao in p.get("/Annots", []):
                 a = anotacao.get_object()
                 x, y, direita, topo = a["/Rect"]
