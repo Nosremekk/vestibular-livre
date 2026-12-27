@@ -15,10 +15,10 @@ const comentado = banco.questoes.some(q => q.comentario)
     <h1>Listas de exercícios</h1>
     <div class="colunas">
       <noscript>Ative o JavaScript para montar uma lista personalizada ou acesse os PDFs disponíveis.</noscript>
-      <form id="filtros" hidden>
+      <form id="filtros" aria-labelledby="montar" hidden>
         <div class="linha topo">
-          <h2>Montar lista</h2>
-          <button type="reset">Limpar filtros</button>
+          <h2 id="montar">Montar lista</h2>
+          <button type="reset" hidden>Limpar filtros</button>
         </div>
         <div class="par">
           {[['Vestibular', 'vestibulares'], ['Disciplina', 'disciplinas']].map(([rotulo, chave]) => (
@@ -30,14 +30,8 @@ const comentado = banco.questoes.some(q => q.comentario)
             </fieldset>
           ))}
         </div>
-        <fieldset class="anos">
-          <legend>Anos</legend>
-          <div class="linha">
-            {anos.map(ano => <label class="linha"><input name="anos" type="checkbox" value={ano} checked />{ano}</label>)}
-          </div>
-        </fieldset>
         <details id="eixos">
-          <summary class="linha">Eixos <span class="secundario">Todos</span><Seta direcao="baixo"/></summary>
+          <summary class="linha">Temas <span class="secundario">Todos</span><Seta direcao="baixo"/></summary>
           <div class="opcoes">
             {eixos.map(e => <label class="linha"><input name="eixos" type="checkbox" value={e} />{e}</label>)}
           </div>
@@ -48,25 +42,34 @@ const comentado = banco.questoes.some(q => q.comentario)
             {banco.topicos.map(t => <label class="linha"><input name="topicos" type="checkbox" value={t.id} />{t.nome}</label>)}
           </div>
         </details>
-        <label class="linha secundarios"><input name="secundarios" type="checkbox" />Incluir tópicos secundários</label>
-        <div class="ajustes">
-          <label>Quantidade
-            <input name="quantidade" type="number" min="1" value="10" required />
-          </label>
-          <label>Ordem
-            <select name="ordem">
-              <option value="cronologica">Cronológica</option>
-              <option value="aleatoria">Aleatória</option>
-            </select>
-          </label>
-          <label>Gabarito
-            <select name="gabarito">
-              <option value="simples">Simples</option>
-              <option value="sem">Sem gabarito</option>
-              {comentado && <option value="comentado">Comentado</option>}
-            </select>
-          </label>
-        </div>
+        <details id="mais">
+          <summary class="linha">Mais filtros <span class="secundario"></span><Seta direcao="baixo"/></summary>
+          <fieldset class="anos">
+            <legend>Anos</legend>
+            <div class="linha">
+              {anos.map(ano => <label class="linha"><input name="anos" type="checkbox" value={ano} checked />{ano}</label>)}
+            </div>
+          </fieldset>
+          <label class="linha secundarios"><input name="secundarios" type="checkbox" />Incluir tópicos secundários</label>
+          <div class="ajustes">
+            <label>Quantidade
+              <input name="quantidade" type="number" min="1" value="10" required />
+            </label>
+            <label>Ordem
+              <select name="ordem">
+                <option value="cronologica">Cronológica</option>
+                <option value="aleatoria">Aleatória</option>
+              </select>
+            </label>
+            <label>Gabarito
+              <select name="gabarito">
+                <option value="simples">Simples</option>
+                <option value="sem">Sem gabarito</option>
+                {comentado && <option value="comentado">Comentado</option>}
+              </select>
+            </label>
+          </div>
+        </details>
         <div class="linha gerar">
           <output aria-live="polite"></output>
           <button type="submit" class="acao linha">Gerar lista <Seta /></button>

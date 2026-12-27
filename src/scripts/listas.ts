@@ -9,6 +9,10 @@ const respostas = document.querySelector<HTMLDetailsElement>('#respostas')!
 const quantidade = form.querySelector<HTMLInputElement>('[name=quantidade]')!
 const gerar = form.querySelector<HTMLButtonElement>('[type=submit]')!
 const secundarios = form.querySelector<HTMLInputElement>('[name=secundarios]')!
+const mais = form.querySelector<HTMLDetailsElement>('#mais')!
+const limpar = form.querySelector<HTMLButtonElement>('[type=reset]')!
+const opcoes = [...form.querySelectorAll<HTMLInputElement>('input[type=checkbox]')]
+const seletores = [...form.querySelectorAll('select')]
 const temas = new Map(banco.topicos.map(t => [t.id, t]))
 const campos = (nome: string) => [...form.querySelectorAll<HTMLInputElement>('[name=' + nome + ']')]
 const marcados = (nome: string) => campos(nome).filter(c => c.checked).map(c => c.value)
@@ -46,11 +50,20 @@ function atualizar() {
   const total = filtrar(banco, f).length
   gerar.disabled = total === 0
   const desejadas = quantidade.valueAsNumber
+  mais.querySelector('summary span')!.textContent = quantidade.validity.valid ? 'Até ' + plural(desejadas) : ''
+  limpar.hidden = opcoes.every(c => c.checked === c.defaultChecked)
+    && quantidade.value === quantidade.defaultValue
+    && seletores.every(c => c.selectedIndex === 0)
+
   const aviso = total && desejadas > total ? ' · A lista terá ' + plural(total) : ''
-  const semResultados = !total && !f.secundarios && filtrar(banco, { ...f, secundarios: true }).length
-    ? 'Há questões apenas como tópico secundário' : 'Nenhuma questão encontrada'
-  form.querySelector('output')!.textContent = total === 0 ? semResultados
-    : plural(total) + (total === 1 ? ' encontrada' : ' encontradas') + aviso
+  let mensagem = plural(total) + (total === 1 ? ' encontrada' : ' encontradas') + aviso
+  if (!total) {
+    if (!f.anos?.length) mensagem = 'Selecione um ano em Mais filtros.'
+    else if (!f.secundarios && filtrar(banco, { ...f, secundarios: true }).length) {
+      mensagem = 'Inclua tópicos secundários em Mais filtros.'
+    } else mensagem = 'Nenhuma questão encontrada'
+  }
+  form.querySelector('output')!.textContent = mensagem
 }
 
 function criar<K extends keyof HTMLElementTagNameMap>(tag: K, texto = '') {
@@ -101,10 +114,14 @@ function exibir(itens: Banco['questoes'], nome: string, modo: string) {
   window.scrollTo(0, 0)
 }
 
+quantidade.addEventListener('invalid', () => { mais.open = true })
 form.addEventListener('input', atualizar)
 form.addEventListener('reset', () => {
   for (const grupo of form.querySelectorAll('details')) grupo.open = false
-  requestAnimationFrame(atualizar)
+  requestAnimationFrame(() => {
+    atualizar()
+    form.querySelector<HTMLInputElement>('input')!.focus()
+  })
 })
 form.addEventListener('submit', evento => {
   evento.preventDefault()

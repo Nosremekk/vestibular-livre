@@ -23,6 +23,8 @@ const pratica = { vestibulares: [exame.id], topicos: [topico.id] }
 const total = filtrar(banco, { ...pratica, secundarios: true }).length
 const parametros = new URLSearchParams({ vestibular: exame.id, topico: topico.id })
 const materiais = materiaisDoTopico(catalogo, topico.id)
+const autorComum = materiais.length > 1 && materiais.every(m => m.autor === materiais[0].autor)
+  ? materiais[0].autor : undefined
 const indice = disciplina.itens.findIndex(t => t.id === topico.id)
 const anterior = disciplina.itens[indice - 1]
 const proximo = disciplina.itens[indice + 1]
@@ -53,6 +55,7 @@ const pai = exame.topicos.find(t => t.id === topico.pai)
   {materiais.length ? (
     <section>
       <h2>Materiais</h2>
+      {autorComum && <p class="autor secundario">{autorComum}</p>}
       <ul class="materiais">{materiais.map(m => {
         const externo = /^https?:/i.test(m.endereco)
         return (
@@ -62,7 +65,7 @@ const pai = exame.topicos.find(t => t.id === topico.pai)
               rel={externo ? 'external noreferrer' : undefined}>
               {m.nome}{externo && <Seta direcao="externa" />}
             </a>
-            <span class="secundario">{m.autor}</span>
+            {!autorComum && <span class="autor secundario">{m.autor}</span>}
           </li>
         )
       })}</ul>
@@ -93,8 +96,8 @@ const pai = exame.topicos.find(t => t.id === topico.pai)
   section { padding-top: var(--lg); border-top: var(--borda); }
   h2 { margin-bottom: var(--sm); }
   li a { display: inline-block; padding-block: var(--sm); }
-  .materiais li + li { margin-top: var(--intervalo); }
-  .materiais span { display: block; font-size: var(--pequeno); }
+  .materiais li + li { margin-top: var(--sm); }
+  .autor { display: block; font-size: var(--pequeno); }
   .materiais a { display: inline-flex; align-items: baseline; gap: var(--xs); padding-bottom: var(--xs); }
   .materiais :global(.seta) { flex: none; align-self: center; }
   .vizinhos { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--lg); border-top: var(--regua); padding-top: var(--lg); margin-top: var(--xl); }
