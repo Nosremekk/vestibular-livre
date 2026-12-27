@@ -29,7 +29,7 @@ const proximo = disciplina.itens[indice + 1]
 const filhos = exame.topicos.filter(t => t.pai === topico.id)
 const pai = exame.topicos.find(t => t.id === topico.pai)
 ---
-<Pagina titulo={topico.nome} caminho={caminho}>
+<Pagina titulo={topico.nome} descricao={topico.nome + ' em ' + disciplina.nome + ' para ' + exame.edicao!.nome + '. Consulte materiais e fontes curriculares.'} caminho={caminho}>
   <p class="eixo secundario">{topico.eixo}{pai && <> · <a href={rota(exame, pai)}>{pai.nome}</a></>}</p>
   <h1>{topico.nome}</h1>
   <Conclusao topico={topico} completo />

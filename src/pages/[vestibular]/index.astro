@@ -11,7 +11,9 @@ interface Props { exame: Exame }
 const { exame } = Astro.props
 const titulo = exame.edicao?.nome ?? exame.nome
 ---
-<Pagina titulo={titulo} caminho={[{ nome: 'Vestibulares', url: '/' }]}>
+<Pagina titulo={titulo} descricao={exame.edicao
+  ? 'Disciplinas disponíveis e progresso de estudo para ' + titulo + '.'
+  : 'O currículo de ' + titulo + ' está em preparação.'} caminho={[{ nome: 'Vestibulares', url: '/' }]}>
   <h1>{titulo}</h1>
   {exame.edicao ? (
     <ul class="lista">

@@ -1,4 +1,5 @@
 ---
+import ProgressoLocal from './ProgressoLocal.astro'
 import type { Topico } from '../lib/navegacao'
 interface Props { itens: Topico[], nome: string, compacto?: boolean }
 const { itens, nome, compacto = false } = Astro.props
@@ -11,9 +12,7 @@ const { itens, nome, compacto = false } = Astro.props
     </>
   )}
 </span>
-<script>
-  import '../scripts/progresso'
-</script>
+<ProgressoLocal />
 <style>
   .progresso { display: block; color: var(--secundaria); font: 400 var(--pequeno)/1.5 system-ui, sans-serif; font-variant-numeric: tabular-nums; }
   .compacto { white-space: nowrap; }

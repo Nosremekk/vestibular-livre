@@ -1,7 +1,7 @@
 // Adaptador sem Astro para reutilizar o seletor e as validações do catálogo.
 import { readFileSync } from 'node:fs'
 import dados from '../../data/catalogo.json' with { type: 'json' }
-import projeto from '../../data/projeto.json' with { type: 'json' }
+import { site } from '../../src/lib/projeto.ts'
 import { validar } from '../../src/lib/catalogo.ts'
 import { montarBanco } from '../../src/lib/pratica.ts'
 import { apresentar, filtrar, ordenar, predefinida, resumo, titulo, type Filtros } from '../../src/lib/listas.ts'
@@ -26,7 +26,7 @@ const saida = listas.map(id => {
   const itens = id ? predefinida(banco, id) : ordenar(filtrar(banco, f), f)
   if (!itens.length) throw Error('Nenhuma questão corresponde aos filtros')
   return {
-    id, titulo: lista?.nome ?? titulo(banco, f), resumo: resumo(banco, itens), site: projeto.site,
+    id, titulo: lista?.nome ?? titulo(banco, f), resumo: resumo(banco, itens), site,
     questoes: apresentar(banco, itens),
   }
 })
