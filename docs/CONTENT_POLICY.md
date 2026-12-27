@@ -13,3 +13,9 @@ Em caso de dúvida, mantenha apenas o link original. Suspenda arquivos contestad
 O [acervo do Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/) indica [CC BY-ND 3.0](https://creativecommons.org/licenses/by-nd/3.0/deed.pt_BR) no rodapé das páginas de edição consultadas. Esse aviso geral é insuficiente para confirmar o direito de recortar, recompor e redistribuir cada questão e as obras citadas. Nos cadernos e gabaritos de 2022 a 2026 não identificamos permissão específica suficiente para essa publicação. As listas públicas usam identificação bibliográfica, links e letras dos gabaritos.
 
 Antes de qualquer reprodução integral, confira a abrangência territorial, o prazo, os meios de distribuição, a possibilidade de recorte e os créditos de cada texto, ilustração, gráfico, fotografia e tabela. Registre o fundamento da questão e de cada elemento no [manifesto local](LIST_GENERATION.md). Uma aprovação de conteúdo não substitui essa análise. Mantenha as listas por referência quando faltar comprovação. Não envie arquivos de pesquisa ou manifestos privados para o site ou GitHub.
+
+## Privacidade
+
+O progresso fica no armazenamento local do navegador, restrito à origem do site. Só são gravados IDs de tópicos concluídos. Limpar os dados remove as marcações. Se a gravação falhar, as alterações valem apenas na página aberta. A seleção de exercícios permanece na memória da página. O site não transmite o progresso nem usa cookies de acompanhamento, anúncios ou análises de terceiros.
+
+Ao abrir uma publicação externa, o navegador passa a se comunicar com o provedor, que pode receber o endereço de rede e usar cookies conforme suas próprias políticas. O site solicita que o navegador omita a página de origem. Cada operador deve avaliar registros de infraestrutura, limitar acesso e retenção e informar os usuários sobre práticas adicionais da sua instância.

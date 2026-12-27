@@ -24,6 +24,12 @@ Os segmentos são IDs permanentes. Por exemplo, `/enem/matematica/proporcoes/`. 
 
 `layouts/Pagina.astro` reúne cabeçalho, informações do projeto, caminho contextual e rodapé. Em `components/`, `Topicos` renderiza a hierarquia, `Conclusao` separa a marcação do link, `Progresso` exibe totais, `Fontes` resolve evidências em uma seção recolhível e `Seta` sinaliza ações. O navegador controla os grupos com `details` e `summary`.
 
+## Publicação
+
+`src/lib/projeto.ts` lê a versão de `package.json` e valida a origem HTTPS de `data/projeto.json` para o site e a CLI. O layout fornece título, descrição, favicon e política de referência. O Astro escreve `robots.txt` ao final do build e gera o sitemap das páginas públicas apenas com origem configurada. A página `404.html` não é indexável. O Nginx a entrega com status 404.
+
+CSS e módulos do navegador são arquivos locais com hash. `ProgressoLocal.astro` compartilha um único ponto de entrada entre controles e indicadores. A página de listas incorpora dados JSON inertes. O [empacotamento](DEPLOYMENT.md) verifica as saídas esperadas e mantém ferramentas e relatórios fora da raiz pública.
+
 ## Listas estáticas
 
 `src/lib/pratica.ts` projeta o catálogo validado em questões elegíveis, fontes e opções de filtro. `src/lib/banco.ts` prepara essa projeção no build. Só a página de listas recebe o JSON reduzido. Os tópicos recebem contagens e links com os parâmetros `vestibular` e `topico`. A seleção fica na memória da página.

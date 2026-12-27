@@ -13,6 +13,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run verify
+      - run: npm run pacote
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
