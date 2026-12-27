@@ -4,6 +4,7 @@ import { banco } from '../../../lib/banco'
 import Pagina from '../../../layouts/Pagina.astro'
 import Conclusao from '../../../components/Conclusao.astro'
 import Fontes from '../../../components/Fontes.astro'
+import LinkExterno from '../../../components/LinkExterno.astro'
 import Seta from '../../../components/Seta.astro'
 import { catalogo, exames, materiaisDoTopico, rota, type Exame, type Disciplina, type Topico } from '../../../lib/navegacao'
 
@@ -60,11 +61,9 @@ const pai = exame.topicos.find(t => t.id === topico.pai)
         const externo = /^https?:/i.test(m.endereco)
         return (
           <li>
-            <a href={externo ? m.endereco : '/acervo/' + m.endereco}
-              aria-label={externo ? m.nome + ' (link externo)' : undefined}
-              rel={externo ? 'external noreferrer' : undefined}>
-              {m.nome}{externo && <Seta direcao="externa" />}
-            </a>
+            {externo
+              ? <LinkExterno href={m.endereco} nome={m.nome} />
+              : <a href={'/acervo/' + m.endereco}>{m.nome}</a>}
             {!autorComum && <span class="autor secundario">{m.autor}</span>}
           </li>
         )
@@ -98,7 +97,7 @@ const pai = exame.topicos.find(t => t.id === topico.pai)
   li a { display: inline-block; padding-block: var(--sm); }
   .materiais li + li { margin-top: var(--sm); }
   .autor { display: block; font-size: var(--pequeno); }
-  .materiais a { display: inline-flex; align-items: baseline; gap: var(--xs); padding-bottom: var(--xs); }
+  .materiais a { display: inline-flex; align-items: center; min-height: var(--alvo); gap: var(--xs); padding-bottom: var(--xs); }
   .materiais :global(.seta) { flex: none; align-self: center; }
   .vizinhos { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--lg); border-top: var(--regua); padding-top: var(--lg); margin-top: var(--xl); }
   .vizinhos a { text-decoration: none; font-weight: 600; }

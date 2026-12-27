@@ -1,0 +1,8 @@
+---
+import { novaAba } from '../lib/links'
+import Seta from './Seta.astro'
+
+interface Props { href: string, nome: string, class?: string }
+const { href, nome, ...atributos } = Astro.props
+---
+<a href={href} {...atributos} {...novaAba(nome)}><slot />{nome} <Seta direcao="externa" /></a>

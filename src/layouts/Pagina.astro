@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css'
 import { site, versao } from '../lib/projeto'
-import Seta from '../components/Seta.astro'
+import LinkExterno from '../components/LinkExterno.astro'
 
 interface Props {
   titulo: string
@@ -49,7 +49,7 @@ const repo = 'https://github.com/Nosremekk/vestibular-livre'
         <p>A beta inclui Matemática do ENEM. Os demais vestibulares estão em preparação.</p>
         <p>As videoaulas aguardam revisão audiovisual. As listas remetem às provas oficiais. Os gabaritos comentados aguardam aprovação.</p>
         <p>Seu progresso fica neste navegador. Limpar os dados do site apaga as marcações. Sites externos seguem as políticas de seus provedores.</p>
-        <a href={repo + '/blob/main/docs/SOURCES.md'}>Fontes do currículo</a>
+        <LinkExterno href={repo + '/blob/main/docs/SOURCES.md'} nome="Fontes do currículo" />
       </section>
     </header>
     <main id="conteudo">
@@ -64,13 +64,12 @@ const repo = 'https://github.com/Nosremekk/vestibular-livre'
       <p id="aviso" role="status" hidden>Armazenamento indisponível. As alterações valem apenas nesta página.</p>
     </main>
     <footer class="faixa">
-      <a class="linha" href={repo}>
+      <LinkExterno class="linha" href={repo} nome="GitHub">
         <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
           <path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.8 1.4 3.5 1.1.1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.3-5.5-6a4.7 4.7 0 0 1 1.3-3.2c-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.3 11.3 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.9.1 3.2a4.7 4.7 0 0 1 1.3 3.2c0 4.7-2.9 5.7-5.6 6 .5.4.9 1.2.9 2.4v3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/>
         </svg>
-        GitHub <Seta direcao="externa"/>
-      </a>
-      <a href={repo + '/blob/main/LICENSE'}>Licença MIT</a>
+      </LinkExterno>
+      <LinkExterno class="linha" href={repo + '/blob/main/LICENSE'} nome="Licença MIT" />
     </footer>
   </body>
 </html>

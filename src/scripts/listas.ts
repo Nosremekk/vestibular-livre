@@ -1,3 +1,4 @@
+import { novaAba } from '../lib/links'
 import type { Banco } from '../lib/pratica'
 import { apresentar, filtrar, ordenar, predefinida, resumo, titulo, type Filtros } from '../lib/listas'
 
@@ -5,6 +6,7 @@ const banco: Banco = JSON.parse(document.querySelector('#banco')!.textContent!)
 const montagem = document.querySelector<HTMLElement>('#montagem')!
 const form = document.querySelector<HTMLFormElement>('#filtros')!
 const resultado = document.querySelector<HTMLElement>('#resultado')!
+const setaExterna = document.querySelector<HTMLTemplateElement>('#seta-externa')!
 const respostas = document.querySelector<HTMLDetailsElement>('#respostas')!
 const quantidade = form.querySelector<HTMLInputElement>('[name=quantidade]')!
 const gerar = form.querySelector<HTMLButtonElement>('[type=submit]')!
@@ -72,10 +74,11 @@ function criar<K extends keyof HTMLElementTagNameMap>(tag: K, texto = '') {
   return el
 }
 
-function link(texto: string, url: string) {
+function link(texto: string, url: string, nome: string) {
   const a = criar('a', texto)
   a.href = url
-  a.rel = 'external noreferrer'
+  for (const [chave, valor] of Object.entries(novaAba(nome))) a.setAttribute(chave, valor)
+  a.append(setaExterna.content.cloneNode(true))
   return a
 }
 
@@ -95,15 +98,13 @@ function exibir(itens: Banco['questoes'], nome: string, modo: string) {
     info.append(criar('strong', q.nome), criar('p', q.assunto))
     const fonte = criar('div')
     const pagina = 'p. ' + q.paginas.join(', ')
-    const prova = link('Abrir prova · ' + pagina, q.url)
-    prova.setAttribute('aria-label', q.nome + ', abrir prova, ' + pagina)
+    const prova = link('Abrir prova · ' + pagina, q.url, 'Abrir prova, ' + pagina + ', ' + q.nome)
     fonte.append(prova, criar('p', q.caderno))
     li.append(criar('span', (i + 1) + '.'), info, fonte)
     questoes.append(li)
     if (modo === 'sem') return
     const resposta = criar('li', (i + 1) + '. ')
-    const oficial = link(q.resposta, q.chave)
-    oficial.setAttribute('aria-label', q.resposta + ', abrir gabarito oficial de ' + q.nome)
+    const oficial = link(q.resposta, q.chave, q.resposta + ', abrir gabarito oficial de ' + q.nome)
     resposta.append(oficial)
     chave.append(resposta)
     if (modo === 'comentado' && q.comentario) comentarios.append(criar('p', (i + 1) + '. ' + q.comentario))

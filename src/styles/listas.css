@@ -30,7 +30,7 @@
 #montagem details summary { padding-block: var(--md); }
 #montagem summary span { min-width: 0; font-size: var(--pequeno); margin-left: auto; font-weight: normal; text-align: right; }
 #montagem .secundarios { margin-block: var(--sm); }
-#montagem .ajustes { grid-template-columns: 1fr 1.6fr 1.6fr; margin-top: var(--sm); }
+#montagem .ajustes { grid-template-columns: 1fr 1.6fr 1.6fr; margin-block: var(--sm) var(--intervalo); }
 #montagem :is(select, input[type=number]) {
   display: block;
   margin-top: var(--sm);
@@ -71,7 +71,8 @@
 #respostas summary { color: var(--destaque); font: bold var(--subtitulo)/1 var(--serifa); }
 #respostas ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(5em, 1fr)); margin-top: var(--intervalo); }
 #respostas li { padding-block: var(--md); border-top: var(--borda); }
-#respostas a { font-weight: bold; padding: var(--xs); }
+#resultado a { display: inline-flex; align-items: center; gap: var(--xs); min-height: var(--alvo); }
+#respostas a { font-weight: bold; padding-inline: var(--xs); }
 #respostas p { margin-top: var(--md); }
 .impressao { display: none; }
 @media screen and (max-width: 54rem) {
@@ -83,7 +84,10 @@
   #montagem .gerar button { width: 100%; justify-content: center; }
   #questoes li { grid-template-columns: 2em 1fr; }
   #questoes div:last-child { grid-column: 2; text-align: left; margin-top: var(--sm); }
-  #questoes a { display: inline-block; padding-block: var(--sm); }
+}
+@media screen and (max-width: 24rem) {
+  #montagem li { gap: var(--sm); }
+  #montagem a[download] svg { display: none; }
 }
 @media print {
   @page {
@@ -98,6 +102,7 @@
   #resultado h1 { font-size: 27pt; }
   .impressao { display: block; color: var(--destaque); border-bottom: var(--regua); font: bold 17pt var(--serifa); padding-bottom: 8pt; margin-bottom: 14pt; }
   #resumo { margin-bottom: 14pt; }
+  #resultado a { display: inline; }
   #questoes li { break-inside: avoid; padding-block: 10pt; }
   #questoes p { font-size: 10pt; }
   #respostas { margin-top: 14pt; }

@@ -1,5 +1,6 @@
 ---
 import { catalogo, type Exame, type Topico } from '../lib/navegacao'
+import LinkExterno from './LinkExterno.astro'
 import Seta from './Seta.astro'
 interface Props { exame: Exame, topico: Topico }
 const { exame, topico } = Astro.props
@@ -13,7 +14,7 @@ const vinculos = exame.vinculos.filter(c => c.topico === topico.id)
     const documento = catalogo.documentos.find(d => d.id === fonte?.documento)
     return (
       <div>
-        {documento && <p><a href={documento.url}>{documento.nome}</a> · {documento.orgao} · {fonte?.localizador}</p>}
+        {documento && <p><LinkExterno href={documento.url} nome={documento.nome} /> · {documento.orgao} · {fonte?.localizador}</p>}
         {objeto && <p>{objeto.grupo} — {objeto.nome}</p>}
         {c.origem === 'programa' && c.tratamento === 'desdobramento' && <p>Recorte editorial — {c.justificativa}</p>}
         {c.origem === 'complementar' && <p>Recomendação do projeto — {c.justificativa}</p>}

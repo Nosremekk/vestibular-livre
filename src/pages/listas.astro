@@ -1,5 +1,6 @@
 ---
 import Pagina from '../layouts/Pagina.astro'
+import LinkExterno from '../components/LinkExterno.astro'
 import Seta from '../components/Seta.astro'
 import { banco } from '../lib/banco'
 import { predefinida, resumo } from '../lib/listas'
@@ -84,10 +85,11 @@ const comentado = banco.questoes.some(q => q.comentario)
                 <button type="button" data-lista={lista.id} disabled>{lista.nome}</button>
                 <p class="secundario">{resumo(banco, predefinida(banco, lista.id))} · {lista.questoes.length} questões</p>
               </div>
-              <a href={'/listas/' + lista.id + '.pdf'} aria-label={'PDF de ' + lista.nome + ' com gabarito'} class="linha">
+              <a href={'/listas/' + lista.id + '.pdf'} download
+                aria-label={'Baixar PDF de ' + lista.nome + ' com gabarito'} class="linha">
                 <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6">
                   <path d="M10 2v11m-5-5 5 5 5-5M3 13v4h14v-4" />
-                </svg>PDF
+                </svg>Baixar PDF
               </a>
             </li>
           ))}
@@ -95,7 +97,7 @@ const comentado = banco.questoes.some(q => q.comentario)
         <details>
           <summary class="linha">Provas e gabaritos oficiais <Seta direcao="baixo"/></summary>
           <ul>
-            {banco.documentos.map(doc => <li><a href={doc.url} rel="external noreferrer">{doc.nome} <Seta direcao="externa"/></a></li>)}
+            {banco.documentos.map(doc => <li><LinkExterno href={doc.url} nome={doc.nome} /></li>)}
           </ul>
         </details>
       </aside>
@@ -109,6 +111,7 @@ const comentado = banco.questoes.some(q => q.comentario)
     <div class="impressao">Vestibular Livre {site}</div>
     <h1 tabindex="-1"></h1>
     <p id="resumo" class="secundario"></p>
+    <template id="seta-externa"><Seta direcao="externa" /></template>
     <ol id="questoes"></ol>
     <details id="respostas">
       <summary class="linha">Gabarito <Seta direcao="baixo" /></summary>
