@@ -1,0 +1,11 @@
+# Fragmento para o serviço Caddy identificado no Compose em uso.
+# Mesclar apenas a entrada de volumes. Não substituir a lista ou o serviço.
+services:
+  SUBSTITUIR_SERVICO:
+    volumes:
+      - type: bind
+        source: /var/lib/vestibular-livre/publico
+        target: /srv/vestibular-livre
+        read_only: true
+        bind:
+          create_host_path: false

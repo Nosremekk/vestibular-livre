@@ -1,6 +1,6 @@
 # Arquitetura
 
-O Astro compila `src/pages/` em HTML estático. O Nginx serve `dist/`. A geração estática permite hospedar uma cópia sem banco, autenticação, API ou processo Node permanente.
+O Astro compila `src/pages/` em HTML estático. O Caddy serve a versão ativa de `dist/`. Uma instalação independente também pode usar Nginx. A geração estática permite hospedar uma cópia sem banco, autenticação, API ou processo Node permanente.
 
 ## Fluxo de dados
 
@@ -26,9 +26,11 @@ Os segmentos são IDs permanentes. Por exemplo, `/enem/matematica/proporcoes/`. 
 
 ## Publicação
 
-`src/lib/projeto.ts` lê a versão de `package.json` e valida a origem HTTPS de `data/projeto.json` para o site e a CLI. O layout fornece título, descrição, favicon e política de referência. O Astro escreve `robots.txt` ao final do build e gera o sitemap das páginas públicas apenas com origem configurada. A página `404.html` não é indexável. O Nginx a entrega com status 404.
+`src/lib/projeto.ts` lê a versão de `package.json` e valida a origem HTTPS de `data/projeto.json` para o site e a CLI. O layout fornece título, descrição, favicon e política de referência. O Astro escreve `robots.txt` ao final do build e gera o sitemap das páginas públicas apenas com origem configurada. A página `404.html` não é indexável. O servidor web a entrega com status 404.
 
 CSS e módulos do navegador são arquivos locais com hash. `ProgressoLocal.astro` compartilha um único ponto de entrada entre controles e indicadores. A página de listas incorpora dados JSON inertes. O [empacotamento](DEPLOYMENT.md) verifica as saídas esperadas e mantém ferramentas e relatórios fora da raiz pública.
+
+O pacote identificado pelo commit é o limite entre build e produção. O job de publicação recebe apenas a saída conferida, assina o manifesto e anexa a distribuição ao GitHub Releases. No servidor, o [consumidor](../deploy/atualizar.py) roda sob demanda pelo systemd. O estado e a configuração confiável ficam fora do volume público. O Caddy acessa um link relativo dentro da montagem somente para leitura. O [relatório 07C](reports/07c-automatic-deployment.md) descreve as garantias e os limites dessa separação.
 
 ## Listas estáticas
 
@@ -65,4 +67,4 @@ Crie cada diretório quando houver o primeiro arquivo útil.
 - `data/{exams,subjects,topics,resources,questions}/` para particionar o catálogo por entidade se o volume exigir. Preserve um índice central e a validação entre arquivos.
 - `scripts/{import,validate}/` para futuras rotinas de importação, classificação e conferência de lotes.
 - `src/types/` para contratos compartilhados que não sejam inferidos do esquema.
-- `public/acervo/` para o acervo opcional descrito no [guia de implantação](DEPLOYMENT.md).
+- `public/acervo/` para o acervo opcional descrito no [guia do acervo no Nginx](DEPLOYMENT_NGINX.md).

@@ -44,12 +44,16 @@ Execute os comandos na raiz do projeto.
 | `npm run preview` | Servir o último build localmente |
 | `npm run verify` | Verificar o site, testar e gerar o build |
 | `npm run pacote` | Conferir o build pronto e gerar o arquivo público e a soma SHA-256 em `output/` com GNU tar |
+| `npm run pacote -- --distribuir` | Gerar pacote e manifesto da revisão atual em `output/distribuicao/` com o domínio configurado |
+| `python -m deploy.conferir` | Conferir o manifesto, testar a extração e comparar os arquivos com `dist/` |
 
-O GitHub Actions também executa os testes de composição dos PDFs em Python, separados do build estático.
+O GitHub Actions gera os PDFs antes do build, executa os testes de Python e do site e confere o pacote. Em pull requests, a execução termina nessa conferência. Um push aprovado na `main` do repositório oficial habilita a publicação de uma pré-release por commit, com manifesto assinado pelo Cosign.
 
 ## Hospedagem e colaboração
 
-Configure a URL pública em `data/projeto.json` quando definida e regenere os PDFs e o site. Sirva o conteúdo de `dist/` na raiz do domínio. Consulte o [guia de Nginx e HTTPS](docs/DEPLOYMENT.md). O servidor de produção dispensa Node.js.
+A origem oficial em [data/projeto.json](data/projeto.json) é compartilhada pelo site e pelos PDFs. Para hospedar uma cópia, ajuste a origem, regenere ambos e sirva `dist/` na raiz do domínio.
+
+O [guia de implantação](docs/DEPLOYMENT.md) descreve a instalação autorizada do atualizador com systemd, Caddy e Docker Compose. A distribuição pelo GitHub e a instalação na VPS são operações separadas. Consulte o [relatório 07C](docs/reports/07c-automatic-deployment.md) e a [alternativa manual com Nginx](docs/DEPLOYMENT_NGINX.md). A produção dispensa processos permanentes de Node.js ou Python.
 
 Leia a [arquitetura](docs/ARCHITECTURE.md) e o [guia de contribuição](CONTRIBUTING.md). Para falhas de segurança, siga [SECURITY.md](SECURITY.md).
 

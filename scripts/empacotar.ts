@@ -56,11 +56,25 @@ if (site) {
       !rotas.every(r => xml.includes('<loc>' + site + r + '</loc>'))) throw Error('Sitemap divergente')
 }
 
-const nome = 'vestibular-livre-' + versao + '.tar.gz'
-const destino = 'output/' + nome
-mkdirSync('output', { recursive: true })
-execFileSync('tar', ['--owner=0', '--group=0', '--numeric-owner', '--mode=0644',
+const distribuir = process.argv.includes('--distribuir')
+const commit = distribuir ? execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim() : ''
+const execucao = Number(process.env.GITHUB_RUN_NUMBER ?? 1)
+if (distribuir && (!site || !Number.isSafeInteger(execucao) || execucao < 1 ||
+    (process.env.GITHUB_SHA && process.env.GITHUB_SHA !== commit))) {
+  throw Error('Origem pública, revisão ou execução inválida')
+}
+const pasta = distribuir ? 'output/distribuicao' : 'output'
+const nome = 'vestibular-livre-' + (commit || versao) + '.tar.gz'
+const destino = pasta + '/' + nome
+mkdirSync(pasta, { recursive: true })
+execFileSync('tar', ['--format=ustar', '--mtime=@0', '--owner=0', '--group=0', '--numeric-owner', '--mode=0644',
   '-czf', destino, '-C', 'dist', '--', ...arquivos])
 const hash = createHash('sha256').update(readFileSync(destino)).digest('hex')
 writeFileSync(destino + '.sha256', hash + '  ' + nome + '\n')
+if (distribuir) {
+  const manifesto = {
+    formato: 1, commit, execucao, site, arquivo: nome, sha256: hash, bytes: lstatSync(destino).size,
+  }
+  writeFileSync(pasta + '/manifesto.json', JSON.stringify(manifesto, null, 2) + '\n')
+}
 console.log(destino, arquivos.length, 'arquivos públicos. SHA-256', hash)

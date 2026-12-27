@@ -121,6 +121,9 @@ class TestListas(unittest.TestCase):
                     return [(p.extract_text(), [a.get_object()["/A"]["/URI"] for a in p["/Annots"]])
                             for p in PdfReader(pdf).pages]
                 self.assertEqual(conteudo(self.pdf), conteudo(publicado))
+                site = json.loads((RAIZ / "data/projeto.json").read_text())["site"]
+                if site:
+                    self.assertIn(site, PdfReader(publicado).pages[0].extract_text())
 
     def test_sorteio_completo(self):
         lista, = selecionar({"ordem": "aleatoria"})

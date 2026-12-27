@@ -58,7 +58,7 @@ Sem eixos ou tópicos marcados, todos participam. Desmarcar todos os vestibulare
 
 ## Composição e direitos
 
-O modelo usa A4, margem lateral de 48 pontos, cor de destaque do site, fontes padrão de PDF e rodapé numerado. As constantes visuais estão em `render_pdf.py` e as regras de impressão em `src/styles/listas.css`. Defina `site` em `data/projeto.json` somente com uma URL pública confirmada. O valor atual é `null`. Regenere os PDFs e o site após alterar a configuração.
+O modelo usa A4, margem lateral de 48 pontos, cor de destaque do site, fontes padrão de PDF e rodapé numerado. As constantes visuais estão em `render_pdf.py` e as regras de impressão em `src/styles/listas.css`. Defina `site` em `data/projeto.json` somente com uma URL pública confirmada. Em uma instalação independente sem origem definida, use `null` para omitir o endereço. Regenere os PDFs e o site após alterar a configuração.
 
 Por padrão, cada item é referencial. Para usar `--modo integral`, aplique antes a [política de conteúdo](CONTENT_POLICY.md). O gerador exige autorização individual, inventário completo e revisão humana. Não interpreta licenças nem infere se falta uma figura. A responsabilidade pela aprovação inclui comparar a página original com todos os recortes e confirmar legibilidade, créditos, ordem e direitos de terceiros.
 
