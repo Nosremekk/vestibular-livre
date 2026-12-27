@@ -46,3 +46,9 @@ A VPS compartilhada tinha 1 vCPU, 1,1 GiB de RAM em uso de 3,8 GiB, 2,7 GiB disp
 2. Seguir o [guia de instalação](../DEPLOYMENT.md), validar Compose e Caddy, preferir recarga nativa e confirmar TLS. Executar o primeiro ciclo manual do serviço. Se a primeira sonda falhar, conferir a remoção do link novo e restaurar as configurações anteriores.
 3. Só após aprovação dos testes, habilitar `vestibular-livre.timer`. A unidade prevê consulta a cada cinco minutos, com precisão de dez segundos. Conferir o próximo disparo, a ausência de reinstalação, a retenção de até cinco versões e os registros em `journalctl -u vestibular-livre.service`.
 4. Para reversão após instalação, suspender o timer com `sudo systemctl disable --now vestibular-livre.timer`, esperar o serviço terminar e executar o módulo gerenciado com `--rollback` conforme o guia, sob a conta dedicada. Não trocar o link manualmente. Conferir HTTPS, conteúdo e journal antes de retomar com `sudo systemctl enable --now vestibular-livre.timer`.
+
+## Retomada da 07D em 27/12/2026
+
+A main permaneceu no commit verificado. A nova consulta confirmou que o timer continua ausente e que a conexão TLS do subdomínio ainda falha. Os três endereços de referência mantiveram as respostas anteriores. A validação estática das unidades systemd passou novamente.
+
+A sessão de automação não dispõe de terminal interativo para autenticar o sudo. Foi preparado um diagnóstico local para execução pelo mantenedor em SSH, com consulta seletiva ao Docker e registro privado das montagens e da configuração ativa. A autenticação no terminal do mantenedor não concede privilégios à automação. O inventário ainda precisa ser confirmado antes de validar a configuração candidata na imagem em execução. Nenhuma permissão permanente foi concedida e nenhum serviço foi alterado.
