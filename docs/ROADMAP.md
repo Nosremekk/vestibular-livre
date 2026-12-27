@@ -7,6 +7,8 @@
 5. **Curadoria de Matemática integrada (04B).** [Indicações para os 46 tópicos restantes e revisão de quatro lacunas](../research/enem/videoaulas-04b.md). Restam sete pareceres parciais e a verificação da reprodução, acessibilidade e correção das explicações.
 6. **Índice de questões integrado (05).** [Matemática de 2022 a 2026](../research/enem/questoes.md), com fontes, localizadores, gabaritos e classificação editorial. Pendente a classificação da questão 151 de 2025.
 7. **Listas temáticas integradas (06).** [Seleção, impressão e PDFs](LIST_GENERATION.md) com referências às provas e gabarito opcional. A aprovação de comentários e a autorização de reprodução integral continuam pendentes.
-8. **Preparação da beta em revisão (07A).** [Auditoria e limitações da v0.1.0-beta.1](BETA.md), [pacote estático e procedimento de reversão](DEPLOYMENT.md). Sem publicação em produção.
-9. **Expansão planejada.** Ampliar a cobertura de disciplinas e vestibulares, avaliar materiais gratuitos e verificar licenças e acessibilidade.
-10. **Avaliação planejada.** Validar a experiência de estudo com estudantes.
+8. **Preparação da beta integrada (07A).** [Auditoria e limitações da v0.1.0-beta.1](BETA.md), [pacote estático e procedimento de reversão](DEPLOYMENT_NGINX.md).
+9. **Auditoria de pré-implantação integrada (07B).** [Infraestrutura e pendências de DNS](reports/07b-deployment.md).
+10. **Distribuição automática em revisão (07C).** [Pacotes assinados por commit e testes](reports/07c-automatic-deployment.md). A [instalação na VPS](DEPLOYMENT.md) ainda depende de autorização e validação do ambiente.
+11. **Expansão planejada.** Ampliar a cobertura de disciplinas e vestibulares, avaliar materiais gratuitos e verificar licenças e acessibilidade.
+12. **Avaliação planejada.** Validar a experiência de estudo com estudantes.
