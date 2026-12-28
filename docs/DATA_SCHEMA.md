@@ -38,14 +38,16 @@ Cada registro tem `id`, `nome` da publicação, `tipo`, `autor` (pessoa, canal o
 
 A coleção estava vazia antes da Etapa 04A. A antiga lista de IDs `materiais[].topicos` deu lugar a uma ou mais associações com `topico`, `prioridade` e `justificativa` pedagógica. Cada par material e tópico é único. Cada tópico admite no máximo um material `principal`, seguido de `alternativa`, `complementar` e `resolucao` (prática com questões resolvidas). Um mesmo material pode ter prioridades distintas por tópico. Os vínculos são independentes de `cobertura`.
 
+Para uma videoaula direta do YouTube use o endereço canônico `https://www.youtube.com/watch?v=ID` com o identificador original de 11 caracteres. Em cada associação, `capitulos` é opcional. Se presente, contém um ou mais pares de `nome` e `inicioSegundos` (inteiro não negativo, em ordem estritamente crescente no vínculo). A página gera um link por capítulo com `&t=289s` para um início em 00:04:49, por exemplo. Sem capítulos, usa o destino original. O mesmo trecho pode ser pertinente a outros tópicos. A contagem de materiais usa IDs distintos.
+
 Na revisão 04A.1, a antiga data de consulta foi preservada em `verificacao.data`. O bloco distingue quatro campos.
 
 | Campo | Regra |
 | --- | --- |
-| `data` | Data da consulta à publicação em AAAA-MM-DD |
-| `publicacao` | Somente `confirmada` entra no catálogo. Candidatas sem confirmação ficam em pesquisa. |
+| `data` | Data da consulta ou da pesquisa externa documentada em AAAA-MM-DD. |
+| `publicacao` | `confirmada` indica conferência documental na origem. Para vídeo com evidência externa qualificada use `documentada-externamente` com `reproducao` pendente e método `referencia-externa` ou `capitulos`. |
 | `reproducao` | Obrigatória só para videoaula e playlist. Use `pendente` ou `confirmada` conforme o teste real de reprodução. |
-| `metodo` | Evidência usada no parecer. Escolha `descricao`, `capitulos`, `transcricao`, `trecho` ou `integral`. Os dois últimos exigem reprodução confirmada para vídeo. |
+| `metodo` | Evidência usada no parecer. Escolha `referencia-externa` (parecer a partir de referência documentada), `descricao`, `capitulos`, `transcricao`, `trecho` ou `integral`. Os dois últimos exigem reprodução confirmada para vídeo. |
 
 `revisoesMateriais` contém exatamente uma entrada por tópico com vídeo ou playlist. O `id` é o próprio ID do tópico. Registre `suficiencia` e `justificativa` sobre o conjunto, sem repetir o parecer em cada vínculo. A [metodologia](RESOURCE_CURATION.md) distingue `pendente`, `parcial`, `prevista` e `confirmada`. Atualize o parecer quando mudar o conjunto. Remova a entrada ao retirar o último vídeo ou playlist. A revisão independe do progresso do estudante e da cobertura curricular.
 

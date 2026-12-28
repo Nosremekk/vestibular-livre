@@ -40,3 +40,7 @@
 ## 09B.1 — Complementação
 
 [Vídeos e leituras de Física](reports/09b1-lacunas-fisica.md). Cinco tópicos ainda sem vídeo.
+
+## 09D — Consolidação de Física
+
+[Pesquisa externa, capítulos e revisão de quatro questões](reports/09d-consolidacao-fisica.md). Os 83 tópicos têm indicação de vídeo. Restam 18 pareceres parciais, revisão audiovisual e três itens de Física sem classificação temática. Há 74 questões de Física disponíveis para prática. A próxima etapa prevista é a auditoria curricular de Química.

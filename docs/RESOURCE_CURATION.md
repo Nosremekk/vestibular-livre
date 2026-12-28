@@ -15,7 +15,7 @@ Registre os [estados estruturados](DATA_SCHEMA.md#materiais) no catálogo e deta
 - **Adequação pedagógica.** Leia a descrição substantiva, capítulos ou transcrição, ou assista à aula. Anote qual evidência sustenta o vínculo e os limites do recorte. Confira exemplos e correção matemática até onde o material consultado permitir. Um título isolado é insuficiente.
 - **Reprodução e acessibilidade.** Quando possível, teste o início da reprodução sem conta, a leitura móvel, legendas e transcrição. Distinga a abertura da página, a reprodução de um trecho e a revisão integral. Documente restrições de rede e verificações pendentes.
 
-Inclua no catálogo somente publicações confirmadas com evidência pedagógica. Se faltar uma dessas condições, mantenha a candidata pendente apenas em `research/`. Uma restrição local ao reprodutor deve constar na revisão mesmo quando a instituição apresenta a aula e documenta seu conteúdo. Confirme uma suspeita de remoção, bloqueio ao público ou exigência de assinatura na fonte. Suspenda a indicação ao comprovar a indisponibilidade pública. Um bloqueio da rede de consulta mantém a reprodução pendente.
+Exija identificação documental da publicação e evidência pedagógica. Quando o acesso direto estiver bloqueado, aplique o procedimento de pesquisa externa abaixo. Se faltar uma dessas condições, mantenha a candidata pendente apenas em `research/`. Uma restrição local ao reprodutor deve constar na revisão mesmo quando a instituição apresenta a aula e documenta seu conteúdo. Confirme uma suspeita de remoção, bloqueio ao público ou exigência de assinatura na fonte. Suspenda a indicação ao comprovar a indisponibilidade pública. Um bloqueio da rede de consulta mantém a reprodução pendente.
 
 ## Decisão por tópico
 
@@ -44,7 +44,7 @@ No pull request, indique o recorte, links, data, método, justificativas, recusa
 
 Ao receber relato de falha, confira o link sem login e procure a mesma publicação na fonte original. Para indisponibilidade transitória, registre data e motivo para nova consulta. Se o endereço mudou, atualize-o preservando o ID. Se a aula saiu do ar, retire a indicação, registre a decisão e submeta uma substituta ao mesmo processo, com novo ID se for outra aula. Revise todos os vínculos afetados.
 
-Calcule a cobertura de videoaulas dividindo o número de IDs distintos do recorte com ao menos uma publicação verificada pelo total de IDs do recorte. Conte aulas únicas e associações separadamente. A presença de um link não mede domínio, suficiência pedagógica, reprodução ou [cobertura documental](CURRICULUM_AUDIT.md).
+Calcule a cobertura de videoaulas dividindo o número de IDs distintos do recorte com ao menos uma indicação pelo total de IDs do recorte. Informe separadamente quantos tópicos têm publicação conferida na origem e quantos dependem apenas de pesquisa externa. Conte aulas únicas e associações separadamente. A presença de um link não mede domínio, suficiência pedagógica, reprodução ou [cobertura documental](CURRICULUM_AUDIT.md).
 
 Para trocar uma página por um link de vídeo, confronte o identificador do player com o da publicação, preserve a origem e confira o destino separadamente. Veja a [conferência de 40 vínculos](reports/08d1-curadoria.md).
 
@@ -53,3 +53,11 @@ Para trocar uma página por um link de vídeo, confronte o identificador do play
 Para novas indicações com acesso restrito ao YouTube, aceite como evidência de publicação a página do responsável com o vídeo individual ou o índice oficial do programa educacional com título, resumo substantivo e link individual. Registre a instituição como fonte editorial quando não houver crédito individual. Preserve no [inventário de Física](../research/enem/09b-fontes.json) o ID permanente, o endereço de origem e o ID exato do vídeo, inclusive maiúsculas e sinais. Use o destino direto sem parâmetros de playlist ou rastreamento. Verifique o ID no reprodutor ou no endereço fornecido pela instituição. Uma listagem apenas com títulos continua insuficiente.
 
 Nesse caso, a confirmação documental vale para a publicação institucional. O destino externo, o acesso sem conta e a reprodução exigem conferência separada. Registre a reprodução como pendente até o teste. Ao revisar, compare o título e o responsável com o inventário, teste áudio, imagens, fórmulas e exemplos, e documente o resultado antes de alterar a suficiência.
+
+### Pesquisa externa fornecida pelo mantenedor
+
+Aceite provisoriamente uma indicação de pesquisa identificada e datada quando houver autor, URL individual, identificador, recorte pedagógico e procedência da avaliação. Registre em inventário a ligação entre material, vídeo e fonte da pesquisa. Preserve o nome funcional informado e justifique o vínculo no catálogo. Mantenha fora do catálogo resultados genéricos, IDs conflitantes ou indicações sem fundamento para o tema.
+
+Use `documentada-externamente` e diferencie o resumo recebido dos capítulos transcritos da descrição. Não atribua exemplos, duração ou resultados de aprendizagem além do recorte documentado. Os capítulos são atalhos por tópico, sem multiplicar a contagem de vídeos. Avalie separadamente os subtópicos e a necessidade de uma aula específica. Veja o [inventário 09D](../research/enem/09d-fontes.json).
+
+Na conferência posterior, valide autoria, ID, nome, horário e condições de acesso na origem antes de promover a publicação a `confirmada`. Teste reprodução separadamente e só registre revisão integral após assistir a todo o conteúdo. Corrija horários ou suspenda destinos divergentes. Reavalie as prioridades e o parecer do tópico.
