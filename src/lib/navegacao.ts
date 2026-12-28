@@ -45,7 +45,7 @@ export function rota(exame: Exame, topico: Topico) {
 }
 
 export function materiaisDoTopico(base: Catalogo, topico: string) {
-  const ordem = { principal: 0, alternativa: 1, complementar: 2 }
+  const ordem = { principal: 0, alternativa: 1, complementar: 2, resolucao: 3 }
   return base.materiais.flatMap(material => {
     const vinculo = material.associacoes.find(a => a.topico === topico)
     return vinculo ? [{ material, ordem: ordem[vinculo.prioridade] }] : []

@@ -12,7 +12,7 @@ A [auditoria de Matemática do ENEM 2026](research/enem/2026.md) mapeou as 33 un
 
 O [índice de questões de Matemática](research/enem/questoes.md) localiza 225 itens das provas regulares do ENEM de 2022 a 2026. Há 224 classificações editoriais e uma pendência. Os gabaritos registram quatro anulações. A página **Listas** permite selecionar 220 questões classificadas com gabarito válido. Há quatro listas prontas com oito questões cada. Os links abrem as provas originais em outra aba, na página indicada. Consulte a [metodologia de conferência](docs/QUESTION_CURATION.md).
 
-A [curadoria de videoaulas](research/enem/videoaulas-04b.md) reúne 140 publicações para os 61 tópicos. Há 59 tópicos com indicação principal e dois apenas com complemento. Pelas descrições institucionais, a suficiência é prevista em 54 tópicos e parcial em sete. A reprodução e a revisão integral das aulas ainda estão pendentes.
+A [curadoria de videoaulas](docs/reports/08d-curadoria-matematica.md) reúne 181 publicações para os 61 tópicos. Há 59 tópicos com indicação principal e dois apenas com complemento. Pelas descrições institucionais, a suficiência é prevista em 54 tópicos e parcial em sete. A reprodução e a revisão integral das aulas ainda estão pendentes.
 
 Consulte a [metodologia](docs/CURRICULUM_AUDIT.md), o [inventário dos quatro exames](docs/SOURCES.md) e o [roteiro](docs/ROADMAP.md). A conferência opcional do PDF está descrita no relatório da auditoria.
 
@@ -27,7 +27,7 @@ npm ci
 npm run dev
 ```
 
-Abra o endereço indicado pelo Astro e siga **ENEM → Matemática**. Abra um eixo, marque a caixa de um tópico e recarregue para conferir o progresso. Consulte **Progressões** para ver a sequência de aulas de PA e PG. Cada link leva à publicação original.
+Abra o endereço indicado pelo Astro e siga **ENEM → Matemática**. Abra um eixo, marque a caixa de um tópico e recarregue para conferir o progresso. Abra **Mais aulas** em **Progressões** para ver a sequência de aulas de PA e PG. Cada link leva à publicação original.
 
 Em **Listas**, selecione temas ou tópicos e confira a contagem. Abra **Mais filtros** para ajustar anos, quantidade, ordem, tópicos secundários e gabarito. Em **Listas prontas**, escolha o título para consultar ou **Baixar PDF** para salvar a referência. Use **Imprimir ou salvar PDF** para exportar. Também é possível começar pela seção **Exercícios** de cada tópico. Acesse o [guia de geração de listas](docs/LIST_GENERATION.md) para instalar o gerador local e reproduzir os PDFs.
 

@@ -10,6 +10,7 @@
 8. **Preparação da beta integrada (07A).** [Auditoria e limitações da v0.1.0-beta.1](BETA.md), [pacote estático e procedimento de reversão](DEPLOYMENT_NGINX.md).
 9. **Auditoria de pré-implantação integrada (07B).** [Infraestrutura e pendências de DNS](reports/07b-deployment.md).
 10. **Distribuição e implantação concluídas (07C e 07D).** [Pacotes assinados](reports/07c-automatic-deployment.md) e [primeiro ciclo em produção](reports/07d-production-deployment.md).
-11. **Experiência de uso em revisão (08A a 08C).** [Auditoria, simplificação das listas e navegação externa](reports/08-experiencia.md). Curadoria adicional e PDFs integrais permanecem em etapas independentes.
-12. **Expansão planejada.** Ampliar a cobertura de disciplinas e vestibulares, avaliar materiais gratuitos e verificar licenças e acessibilidade.
-13. **Avaliação planejada.** Validar a experiência de estudo com estudantes.
+11. **Experiência de uso integrada (08A a 08C).** [Auditoria, simplificação das listas e navegação externa](reports/08-experiencia.md).
+12. **Curadoria em revisão (08D).** [Ampliação dos 14 eixos](reports/08d-curadoria-matematica.md), com sete lacunas parciais e revisão audiovisual pendente.
+13. **Expansão planejada.** Ampliar a cobertura de disciplinas e vestibulares, avaliar materiais gratuitos e verificar licenças e acessibilidade.
+14. **Avaliação planejada.** Validar a experiência de estudo com estudantes.

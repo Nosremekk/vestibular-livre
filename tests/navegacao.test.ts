@@ -53,3 +53,17 @@ test('ordena cada tópico pela prioridade do vínculo e mantém o estado vazio',
   assert.deepEqual(materiaisDoTopico(base, y), [a, b])
   assert.deepEqual(materiaisDoTopico({ ...base, materiais: [] }, x), [])
 })
+
+test('preserva as fontes de 04B e ordena resoluções depois das aulas do tópico', () => {
+  const originais = catalogo.materiais.slice(0, 140)
+  assert.equal(originais.filter(m => m.plataforma === 'Portal da OBMEP').length, 126)
+  assert.equal(originais.filter(m => m.autor.startsWith('#EstudoEmCasa')).length, 14)
+  const ordem = ['principal', 'alternativa', 'complementar', 'resolucao']
+  for (const t of catalogo.topicos) {
+    const itens = materiaisDoTopico(catalogo, t.id)
+    const posicoes = itens.map(m => ordem.indexOf(m.associacoes.find(a => a.topico === t.id)!.prioridade))
+    assert.deepEqual(posicoes, [...posicoes].sort((a, b) => a - b))
+    assert.ok(itens.some(m => originais.includes(m)))
+  }
+  assert.equal(materiaisDoTopico(catalogo, 'areas').at(-1)?.id, 'obmep-v602')
+})

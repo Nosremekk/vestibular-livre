@@ -79,7 +79,7 @@ const esquema = z.strictObject({
       metodo: z.enum(['descricao', 'capitulos', 'transcricao', 'trecho', 'integral']),
     }),
     associacoes: tabela({
-      topico: id, prioridade: z.enum(['principal', 'alternativa', 'complementar']), justificativa: texto,
+      topico: id, prioridade: z.enum(['principal', 'alternativa', 'complementar', 'resolucao']), justificativa: texto,
     }).min(1),
     tipo: z.enum(['videoaula', 'playlist', 'artigo', 'livro', 'apostila',
       'pdf', 'exercicio', 'prova', 'gabarito']),
