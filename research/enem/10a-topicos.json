@@ -1,0 +1,2891 @@
+[
+  {
+    "id": "quimica-propriedades",
+    "nome": "Propriedades dos materiais",
+    "eixo": {
+      "id": "quimica-materia",
+      "nome": "Matéria, propriedades e transformações"
+    },
+    "requisitos": [],
+    "escopo": "Usar medidas para comparar e identificar materiais em condições definidas.",
+    "conceitos": [
+      "densidade",
+      "massa",
+      "volume",
+      "propriedades específicas"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-3-1",
+        "nome": "Propriedades de materiais",
+        "grupo": "Materiais, suas propriedades e usos",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 1"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Propriedades dos materiais química ENEM",
+      "densidade massa volume propriedades específicas ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-estados",
+    "nome": "Estados físicos e mudanças de estado",
+    "eixo": {
+      "id": "quimica-materia",
+      "nome": "Matéria, propriedades e transformações"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar aquecimento e resfriamento em termos de fases e transições.",
+    "conceitos": [
+      "fusão",
+      "ebulição",
+      "temperatura",
+      "pressão"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-3-2",
+        "nome": "Estados físicos de materiais",
+        "grupo": "Materiais, suas propriedades e usos",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 2"
+      },
+      {
+        "id": "enem-2026-qui-3-3",
+        "nome": "Mudanças de estado",
+        "grupo": "Materiais, suas propriedades e usos",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 3"
+      }
+    ],
+    "ambiguidades": "Uma transição de fase não implica formação de outra substância.",
+    "buscas": [
+      "Estados físicos e mudanças de estado química ENEM",
+      "fusão ebulição temperatura pressão ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-substancias",
+    "nome": "Substâncias simples e compostas",
+    "eixo": {
+      "id": "quimica-materia",
+      "nome": "Matéria, propriedades e transformações"
+    },
+    "requisitos": [],
+    "escopo": "Classificar substâncias pela variedade de elementos que as constituem.",
+    "conceitos": [
+      "substância pura",
+      "elemento químico",
+      "composição"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-3-5",
+        "nome": "Substâncias químicas: classificação e características gerais",
+        "grupo": "Materiais, suas propriedades e usos",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 5"
+      }
+    ],
+    "ambiguidades": "Esse critério de classificação é uma escolha editorial.",
+    "buscas": [
+      "Substâncias simples e compostas química ENEM",
+      "substância pura elemento químico composição ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-misturas",
+    "nome": "Misturas, componentes e fases",
+    "eixo": {
+      "id": "quimica-materia",
+      "nome": "Matéria, propriedades e transformações"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir sistemas homogêneos e heterogêneos pelo número de fases.",
+    "conceitos": [
+      "componente",
+      "fase",
+      "mistura homogênea",
+      "mistura heterogênea"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-3-4",
+        "nome": "Misturas: tipos e métodos de separação",
+        "grupo": "Materiais, suas propriedades e usos",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 4"
+      }
+    ],
+    "ambiguidades": "Uma fase pode conter mais de um componente.",
+    "buscas": [
+      "Misturas, componentes e fases química ENEM",
+      "componente fase mistura homogênea mistura heterogênea ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-separacao",
+    "nome": "Separação de misturas",
+    "eixo": {
+      "id": "quimica-materia",
+      "nome": "Matéria, propriedades e transformações"
+    },
+    "requisitos": [
+      "quimica-misturas"
+    ],
+    "escopo": "Selecionar e ordenar métodos de separação conforme as propriedades dos componentes.",
+    "conceitos": [
+      "filtração",
+      "decantação",
+      "destilação",
+      "solubilidade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-3-4",
+        "nome": "Misturas: tipos e métodos de separação",
+        "grupo": "Materiais, suas propriedades e usos",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 4"
+      }
+    ],
+    "ambiguidades": "Os métodos são exemplos de aplicação do objeto amplo.",
+    "buscas": [
+      "Separação de misturas química ENEM",
+      "filtração decantação destilação solubilidade ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-reacoes",
+    "nome": "Evidências e interpretação de reações químicas",
+    "eixo": {
+      "id": "quimica-materia",
+      "nome": "Matéria, propriedades e transformações"
+    },
+    "requisitos": [],
+    "escopo": "Confrontar indícios observáveis com mudanças de composição e identificar reagentes e produtos.",
+    "conceitos": [
+      "transformação física",
+      "transformação química",
+      "formação de gás",
+      "precipitado"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-1-1",
+        "nome": "Evidências de transformações químicas",
+        "grupo": "Transformações Químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 1"
+      },
+      {
+        "id": "enem-2026-qui-1-2",
+        "nome": "Interpretando transformações químicas",
+        "grupo": "Transformações Químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 2"
+      },
+      {
+        "id": "enem-2026-qui-1-13",
+        "nome": "Reações químicas",
+        "grupo": "Transformações Químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 13"
+      }
+    ],
+    "ambiguidades": "Cor ou bolhas isoladas não bastam para provar uma reação.",
+    "buscas": [
+      "Evidências e interpretação de reações químicas química ENEM",
+      "transformação física transformação química formação de gás precipitado ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-modelos",
+    "nome": "Modelos da matéria e teoria atômica de Dalton",
+    "eixo": {
+      "id": "quimica-atomos",
+      "nome": "Estrutura atômica e tabela periódica"
+    },
+    "requisitos": [],
+    "escopo": "Explicar a constituição da matéria e o rearranjo de partículas nas transformações segundo Dalton.",
+    "conceitos": [
+      "partículas",
+      "átomos",
+      "modelo de Dalton"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-1-7",
+        "nome": "Modelo corpuscular da matéria",
+        "grupo": "Transformações Químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 7"
+      },
+      {
+        "id": "enem-2026-qui-1-8",
+        "nome": "Modelo atômico de Dalton",
+        "grupo": "Transformações Químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 8"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Modelos da matéria e teoria atômica de Dalton química ENEM",
+      "partículas átomos modelo de Dalton ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-modelos-eletricos",
+    "nome": "Modelos de Thomson, Rutherford e Rutherford-Bohr",
+    "pai": "quimica-modelos",
+    "eixo": {
+      "id": "quimica-atomos",
+      "nome": "Estrutura atômica e tabela periódica"
+    },
+    "requisitos": [],
+    "escopo": "Comparar as propostas sobre distribuição de carga, núcleo e níveis de energia.",
+    "conceitos": [
+      "elétron",
+      "núcleo",
+      "eletrosfera",
+      "níveis de energia"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-1-9",
+        "nome": "Natureza elétrica da matéria: Modelo Atômico de Thomson, Rutherford, Rutherford-Bohr",
+        "grupo": "Transformações Químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 9"
+      }
+    ],
+    "ambiguidades": "Tratar como modelos históricos com limites de aplicação.",
+    "buscas": [
+      "Modelos de Thomson, Rutherford e Rutherford-Bohr química ENEM",
+      "elétron núcleo eletrosfera níveis de energia ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-estrutura",
+    "nome": "Estrutura do átomo e dos íons",
+    "eixo": {
+      "id": "quimica-atomos",
+      "nome": "Estrutura atômica e tabela periódica"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar prótons, nêutrons e elétrons à carga de espécies químicas.",
+    "conceitos": [
+      "próton",
+      "nêutron",
+      "elétron",
+      "íon"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-1-10",
+        "nome": "Átomos e sua estrutura",
+        "grupo": "Transformações Químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 10"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Estrutura do átomo e dos íons química ENEM",
+      "próton nêutron elétron íon ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-isotopos",
+    "nome": "Número atômico, número de massa e isótopos",
+    "pai": "quimica-estrutura",
+    "eixo": {
+      "id": "quimica-atomos",
+      "nome": "Estrutura atômica e tabela periódica"
+    },
+    "requisitos": [
+      "quimica-estrutura"
+    ],
+    "escopo": "Ler a notação de um nuclídeo e comparar núcleos do mesmo elemento.",
+    "conceitos": [
+      "Z",
+      "A",
+      "isótopos",
+      "nêutrons"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-1-11",
+        "nome": "Número atômico, número de massa, isótopos, massa atômica",
+        "grupo": "Transformações Químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 11"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Número atômico, número de massa e isótopos química ENEM",
+      "Z A isótopos nêutrons ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-massa-atomica",
+    "nome": "Massa atômica e abundância isotópica",
+    "pai": "quimica-estrutura",
+    "eixo": {
+      "id": "quimica-atomos",
+      "nome": "Estrutura atômica e tabela periódica"
+    },
+    "requisitos": [
+      "quimica-isotopos"
+    ],
+    "escopo": "Interpretar a massa atômica média a partir das massas e proporções dos isótopos.",
+    "conceitos": [
+      "unidade de massa atômica",
+      "média ponderada",
+      "abundância isotópica"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-1-11",
+        "nome": "Número atômico, número de massa, isótopos, massa atômica",
+        "grupo": "Transformações Químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 11"
+      }
+    ],
+    "ambiguidades": "Distinguir a média das massas do número inteiro de núcleons.",
+    "buscas": [
+      "Massa atômica e abundância isotópica química ENEM",
+      "unidade de massa atômica média ponderada abundância isotópica ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-tabela",
+    "nome": "Elementos e organização da tabela periódica",
+    "eixo": {
+      "id": "quimica-atomos",
+      "nome": "Estrutura atômica e tabela periódica"
+    },
+    "requisitos": [],
+    "escopo": "Localizar elementos por número atômico e comparar famílias e períodos.",
+    "conceitos": [
+      "símbolos",
+      "grupos",
+      "períodos",
+      "número atômico"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-1-12",
+        "nome": "Elementos químicos e Tabela Periódica",
+        "grupo": "Transformações Químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 12"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Elementos e organização da tabela periódica química ENEM",
+      "símbolos grupos períodos número atômico ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-periodicidade",
+    "nome": "Tendências periódicas",
+    "pai": "quimica-tabela",
+    "eixo": {
+      "id": "quimica-atomos",
+      "nome": "Estrutura atômica e tabela periódica"
+    },
+    "requisitos": [
+      "quimica-tabela"
+    ],
+    "escopo": "Relacionar a posição na tabela a tendências de tamanho e atração por elétrons.",
+    "conceitos": [
+      "raio atômico",
+      "eletronegatividade",
+      "famílias"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-1-12",
+        "nome": "Elementos químicos e Tabela Periódica",
+        "grupo": "Transformações Químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 12"
+      }
+    ],
+    "ambiguidades": "O anexo nomeia a tabela sem enumerar propriedades periódicas.",
+    "buscas": [
+      "Tendências periódicas química ENEM",
+      "raio atômico eletronegatividade famílias ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-metalica",
+    "nome": "Ligação metálica, metais e ligas",
+    "eixo": {
+      "id": "quimica-ligacoes",
+      "nome": "Ligações e interações entre partículas"
+    },
+    "requisitos": [],
+    "escopo": "Explicar propriedades de ferro, cobre, alumínio e suas ligas pelo modelo metálico.",
+    "conceitos": [
+      "elétrons deslocalizados",
+      "condutividade",
+      "maleabilidade",
+      "liga metálica"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-3-6",
+        "nome": "Metais e Ligas metálicas",
+        "grupo": "Materiais, suas propriedades e usos",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 6"
+      },
+      {
+        "id": "enem-2026-qui-3-7",
+        "nome": "Ferro, cobre e alumínio",
+        "grupo": "Materiais, suas propriedades e usos",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 7"
+      },
+      {
+        "id": "enem-2026-qui-3-8",
+        "nome": "Ligações metálicas",
+        "grupo": "Materiais, suas propriedades e usos",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 8"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Ligação metálica, metais e ligas química ENEM",
+      "elétrons deslocalizados condutividade maleabilidade liga metálica ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-ionica",
+    "nome": "Ligação iônica e propriedades dos sólidos iônicos",
+    "eixo": {
+      "id": "quimica-ligacoes",
+      "nome": "Ligações e interações entre partículas"
+    },
+    "requisitos": [
+      "quimica-estrutura"
+    ],
+    "escopo": "Relacionar atração entre íons, organização do sólido e condução no estado fundido ou em solução.",
+    "conceitos": [
+      "cátions",
+      "ânions",
+      "retículo iônico",
+      "mobilidade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-3-9",
+        "nome": "Substâncias iônicas: características e propriedades",
+        "grupo": "Materiais, suas propriedades e usos",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 9"
+      },
+      {
+        "id": "enem-2026-qui-3-11",
+        "nome": "Ligação iônica",
+        "grupo": "Materiais, suas propriedades e usos",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 11"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Ligação iônica e propriedades dos sólidos iônicos química ENEM",
+      "cátions ânions retículo iônico mobilidade ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-covalente",
+    "nome": "Ligação covalente e substâncias moleculares",
+    "eixo": {
+      "id": "quimica-ligacoes",
+      "nome": "Ligações e interações entre partículas"
+    },
+    "requisitos": [],
+    "escopo": "Representar o compartilhamento de elétrons em H₂, O₂, N₂, Cl₂, NH₃, H₂O, HCl e CH₄ e comparar propriedades.",
+    "conceitos": [
+      "pares eletrônicos",
+      "moléculas",
+      "estruturas de Lewis"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-3-12",
+        "nome": "Substâncias moleculares: características e propriedades",
+        "grupo": "Materiais, suas propriedades e usos",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 12"
+      },
+      {
+        "id": "enem-2026-qui-3-13",
+        "nome": "Substâncias moleculares: H2, O2, N2, Cl2, NH3, H2O, HCl, CH4",
+        "grupo": "Materiais, suas propriedades e usos",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 13"
+      },
+      {
+        "id": "enem-2026-qui-3-14",
+        "nome": "Ligação Covalente",
+        "grupo": "Materiais, suas propriedades e usos",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 14"
+      }
+    ],
+    "ambiguidades": "Os diagramas são uma ferramenta de representação.",
+    "buscas": [
+      "Ligação covalente e substâncias moleculares química ENEM",
+      "pares eletrônicos moléculas estruturas de Lewis ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-polaridade",
+    "nome": "Geometria e polaridade molecular",
+    "eixo": {
+      "id": "quimica-ligacoes",
+      "nome": "Ligações e interações entre partículas"
+    },
+    "requisitos": [
+      "quimica-covalente"
+    ],
+    "escopo": "Combinar a polaridade das ligações e o arranjo espacial para prever o dipolo resultante.",
+    "conceitos": [
+      "eletronegatividade",
+      "dipolos",
+      "geometria molecular"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-3-15",
+        "nome": "Polaridade de moléculas",
+        "grupo": "Materiais, suas propriedades e usos",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 15"
+      }
+    ],
+    "ambiguidades": "Geometria é meio de analisar a polaridade. Evitar exigir uma classificação geométrica exaustiva.",
+    "buscas": [
+      "Geometria e polaridade molecular química ENEM",
+      "eletronegatividade dipolos geometria molecular ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-interacoes",
+    "nome": "Forças intermoleculares",
+    "eixo": {
+      "id": "quimica-ligacoes",
+      "nome": "Ligações e interações entre partículas"
+    },
+    "requisitos": [
+      "quimica-polaridade"
+    ],
+    "escopo": "Comparar a atração entre moléculas e prever tendências de ebulição e solubilidade.",
+    "conceitos": [
+      "dispersão de London",
+      "dipolo permanente",
+      "ligação de hidrogênio"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-3-16",
+        "nome": "Forças intermoleculares",
+        "grupo": "Materiais, suas propriedades e usos",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 16"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Forças intermoleculares química ENEM",
+      "dispersão de London dipolo permanente ligação de hidrogênio ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-aplicacoes",
+    "nome": "Estrutura, propriedades e escolha de materiais",
+    "eixo": {
+      "id": "quimica-ligacoes",
+      "nome": "Ligações e interações entre partículas"
+    },
+    "requisitos": [],
+    "escopo": "Justificar a escolha de um material para uma função com base na estrutura e nas propriedades observadas.",
+    "conceitos": [
+      "condutividade",
+      "resistência",
+      "solubilidade",
+      "aplicação tecnológica"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-3-17",
+        "nome": "Relação entre estruturas, propriedade e aplicação das substâncias",
+        "grupo": "Materiais, suas propriedades e usos",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 17"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Estrutura, propriedades e escolha de materiais química ENEM",
+      "condutividade resistência solubilidade aplicação tecnológica ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-formulas",
+    "nome": "Leitura e escrita de fórmulas químicas",
+    "eixo": {
+      "id": "quimica-quantidades",
+      "nome": "Representação e estequiometria"
+    },
+    "requisitos": [],
+    "escopo": "Identificar espécies e contar átomos ou íons por unidade de fórmula.",
+    "conceitos": [
+      "símbolos",
+      "índices",
+      "parênteses",
+      "proporção"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-2-1",
+        "nome": "Fórmulas químicas",
+        "grupo": "Representação das transformações químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 2, frase 1"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Leitura e escrita de fórmulas químicas química ENEM",
+      "símbolos índices parênteses proporção ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-balanceamento",
+    "nome": "Balanceamento de equações químicas",
+    "eixo": {
+      "id": "quimica-quantidades",
+      "nome": "Representação e estequiometria"
+    },
+    "requisitos": [
+      "quimica-formulas"
+    ],
+    "escopo": "Ajustar coeficientes para conservar a quantidade de átomos de cada elemento.",
+    "conceitos": [
+      "reagentes",
+      "produtos",
+      "coeficientes estequiométricos"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-2-2",
+        "nome": "Balanceamento de equações químicas",
+        "grupo": "Representação das transformações químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 2, frase 2"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Balanceamento de equações químicas química ENEM",
+      "reagentes produtos coeficientes estequiométricos ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-leis-ponderais",
+    "nome": "Leis ponderais das reações",
+    "eixo": {
+      "id": "quimica-quantidades",
+      "nome": "Representação e estequiometria"
+    },
+    "requisitos": [],
+    "escopo": "Comparar massas em sistemas fechados e verificar proporções constantes em compostos.",
+    "conceitos": [
+      "conservação da massa",
+      "Lavoisier",
+      "Proust"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-2-4",
+        "nome": "Leis ponderais das reações químicas",
+        "grupo": "Representação das transformações químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 2, frase 4"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Leis ponderais das reações química ENEM",
+      "conservação da massa Lavoisier Proust ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-mol",
+    "nome": "Mol, massa molar e constante de Avogadro",
+    "eixo": {
+      "id": "quimica-quantidades",
+      "nome": "Representação e estequiometria"
+    },
+    "requisitos": [],
+    "escopo": "Converter quantidade de matéria em massa ou número de entidades e relacionar massa e volume pela densidade.",
+    "conceitos": [
+      "mol",
+      "massa molar",
+      "constante de Avogadro",
+      "volume"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-2-6",
+        "nome": "Grandezas Químicas: massa, volume, mol, massa molar, constante de Avogadro",
+        "grupo": "Representação das transformações químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 2, frase 6"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Mol, massa molar e constante de Avogadro química ENEM",
+      "mol massa molar constante de Avogadro volume ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-determinacao",
+    "nome": "Determinação de fórmulas químicas",
+    "eixo": {
+      "id": "quimica-quantidades",
+      "nome": "Representação e estequiometria"
+    },
+    "requisitos": [
+      "quimica-mol"
+    ],
+    "escopo": "Obter proporções em mol a partir da composição e distinguir fórmula mínima de molecular.",
+    "conceitos": [
+      "composição percentual",
+      "fórmula empírica",
+      "massa molar"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-2-5",
+        "nome": "Determinação de fórmulas químicas",
+        "grupo": "Representação das transformações químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 2, frase 5"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Determinação de fórmulas químicas química ENEM",
+      "composição percentual fórmula empírica massa molar ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-estequiometria",
+    "nome": "Cálculos estequiométricos",
+    "eixo": {
+      "id": "quimica-quantidades",
+      "nome": "Representação e estequiometria"
+    },
+    "requisitos": [
+      "quimica-balanceamento",
+      "quimica-mol"
+    ],
+    "escopo": "Usar proporções da equação para prever consumo de reagentes e formação de produtos.",
+    "conceitos": [
+      "razão molar",
+      "massa",
+      "quantidade de matéria"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-2-3",
+        "nome": "Aspectos quantitativos das transformações químicas",
+        "grupo": "Representação das transformações químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 2, frase 3"
+      },
+      {
+        "id": "enem-2026-qui-2-7",
+        "nome": "Cálculos estequiométricos",
+        "grupo": "Representação das transformações químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 2, frase 7"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Cálculos estequiométricos química ENEM",
+      "razão molar massa quantidade de matéria ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-rendimento",
+    "nome": "Reagente limitante e rendimento",
+    "pai": "quimica-estequiometria",
+    "eixo": {
+      "id": "quimica-quantidades",
+      "nome": "Representação e estequiometria"
+    },
+    "requisitos": [
+      "quimica-estequiometria"
+    ],
+    "escopo": "Comparar a disponibilidade de reagentes e a produção real com o máximo teórico.",
+    "conceitos": [
+      "excesso",
+      "reagente limitante",
+      "rendimento percentual"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-2-7",
+        "nome": "Cálculos estequiométricos",
+        "grupo": "Representação das transformações químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 2, frase 7"
+      }
+    ],
+    "ambiguidades": "Recorte de cálculo com rendimento também mencionado em H25. Não constitui novo objeto.",
+    "buscas": [
+      "Reagente limitante e rendimento química ENEM",
+      "excesso reagente limitante rendimento percentual ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-leis-gases",
+    "nome": "Leis dos gases e teoria cinética",
+    "eixo": {
+      "id": "quimica-gases",
+      "nome": "Sistemas gasosos"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar as relações entre pressão, volume e temperatura pela movimentação das partículas.",
+    "conceitos": [
+      "temperatura absoluta",
+      "colisões",
+      "transformações gasosas"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-1-3",
+        "nome": "Sistemas Gasosos: Lei dos gases",
+        "grupo": "Transformações Químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 3"
+      },
+      {
+        "id": "enem-2026-qui-1-5",
+        "nome": "Teoria cinética dos gases",
+        "grupo": "Transformações Químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 5"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Leis dos gases e teoria cinética química ENEM",
+      "temperatura absoluta colisões transformações gasosas ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-avogadro",
+    "nome": "Princípio de Avogadro e volume molar",
+    "eixo": {
+      "id": "quimica-gases",
+      "nome": "Sistemas gasosos"
+    },
+    "requisitos": [
+      "quimica-mol"
+    ],
+    "escopo": "Comparar números de moléculas, massas molares e volumes de gases à mesma pressão e temperatura.",
+    "conceitos": [
+      "molécula",
+      "volume molar",
+      "princípio de Avogadro"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-1-4",
+        "nome": "Equação geral dos gases ideais, Princípio de Avogadro, conceito de molécula; massa molar, volume molar dos gases",
+        "grupo": "Transformações Químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 4"
+      }
+    ],
+    "ambiguidades": "O volume molar depende das condições do sistema.",
+    "buscas": [
+      "Princípio de Avogadro e volume molar química ENEM",
+      "molécula volume molar princípio de Avogadro ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-gases-ideais",
+    "nome": "Equação dos gases ideais",
+    "eixo": {
+      "id": "quimica-gases",
+      "nome": "Sistemas gasosos"
+    },
+    "requisitos": [
+      "quimica-mol"
+    ],
+    "escopo": "Calcular massa, quantidade de matéria ou volume com unidades compatíveis na equação de estado.",
+    "conceitos": [
+      "PV = nRT",
+      "constante dos gases",
+      "massa molar"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-1-4",
+        "nome": "Equação geral dos gases ideais, Princípio de Avogadro, conceito de molécula; massa molar, volume molar dos gases",
+        "grupo": "Transformações Químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 4"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Equação dos gases ideais química ENEM",
+      "PV = nRT constante dos gases massa molar ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-misturas-gasosas",
+    "nome": "Misturas gasosas",
+    "eixo": {
+      "id": "quimica-gases",
+      "nome": "Sistemas gasosos"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar composição em mol e contribuições dos componentes à pressão total.",
+    "conceitos": [
+      "fração molar",
+      "pressão parcial",
+      "pressão total"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-1-6",
+        "nome": "Misturas gasosas",
+        "grupo": "Transformações Químicas",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 6"
+      }
+    ],
+    "ambiguidades": "A soma das pressões parciais é tratada no modelo ideal.",
+    "buscas": [
+      "Misturas gasosas química ENEM",
+      "fração molar pressão parcial pressão total ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-agua",
+    "nome": "Estrutura, propriedades e importância da água",
+    "eixo": {
+      "id": "quimica-agua",
+      "nome": "Água e soluções"
+    },
+    "requisitos": [
+      "quimica-interacoes"
+    ],
+    "escopo": "Relacionar ocorrência, estrutura e propriedades da água ao seu papel na vida animal e vegetal.",
+    "conceitos": [
+      "polaridade",
+      "ligações de hidrogênio",
+      "solvente",
+      "transporte"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-4-1",
+        "nome": "Ocorrência e importância na vida animal e vegetal",
+        "grupo": "Água",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 1"
+      },
+      {
+        "id": "enem-2026-qui-4-2",
+        "nome": "Ligação, estrutura e propriedades",
+        "grupo": "Água",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 2"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Estrutura, propriedades e importância da água química ENEM",
+      "polaridade ligações de hidrogênio solvente transporte ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-dispersoes",
+    "nome": "Soluções, coloides e suspensões",
+    "eixo": {
+      "id": "quimica-agua",
+      "nome": "Água e soluções"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir dispersões aquosas pelo comportamento das partículas.",
+    "conceitos": [
+      "soluto",
+      "solvente",
+      "coloide",
+      "sedimentação",
+      "efeito Tyndall"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-4-3",
+        "nome": "Sistemas em Solução Aquosa: Soluções verdadeiras, soluções coloidais e suspensões",
+        "grupo": "Água",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 3"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Soluções, coloides e suspensões química ENEM",
+      "soluto solvente coloide sedimentação efeito Tyndall ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-solubilidade",
+    "nome": "Solubilidade e saturação",
+    "eixo": {
+      "id": "quimica-agua",
+      "nome": "Água e soluções"
+    },
+    "requisitos": [],
+    "escopo": "Ler curvas e prever dissolução e formação de corpo de fundo ao variar a temperatura.",
+    "conceitos": [
+      "coeficiente de solubilidade",
+      "saturação",
+      "cristalização"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-4-4",
+        "nome": "Solubilidade",
+        "grupo": "Água",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 4"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Solubilidade e saturação química ENEM",
+      "coeficiente de solubilidade saturação cristalização ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-concentracao",
+    "nome": "Concentração das soluções",
+    "eixo": {
+      "id": "quimica-agua",
+      "nome": "Água e soluções"
+    },
+    "requisitos": [],
+    "escopo": "Calcular teor de soluto e converter concentração em massa e em quantidade de matéria.",
+    "conceitos": [
+      "g/L",
+      "mol/L",
+      "porcentagem",
+      "volume"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-4-5",
+        "nome": "Concentração das soluções",
+        "grupo": "Água",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 5"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Concentração das soluções química ENEM",
+      "g/L mol/L porcentagem volume ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-diluicao",
+    "nome": "Diluição de soluções",
+    "pai": "quimica-concentracao",
+    "eixo": {
+      "id": "quimica-agua",
+      "nome": "Água e soluções"
+    },
+    "requisitos": [
+      "quimica-concentracao"
+    ],
+    "escopo": "Prever a concentração após adição de solvente, conservando a quantidade de soluto.",
+    "conceitos": [
+      "diluição",
+      "concentração inicial",
+      "volume final"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-4-5",
+        "nome": "Concentração das soluções",
+        "grupo": "Água",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 5"
+      }
+    ],
+    "ambiguidades": "O anexo cita concentração. Diluir é uma aplicação sem reação química.",
+    "buscas": [
+      "Diluição de soluções química ENEM",
+      "diluição concentração inicial volume final ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-coligativas",
+    "nome": "Propriedades coligativas",
+    "eixo": {
+      "id": "quimica-agua",
+      "nome": "Água e soluções"
+    },
+    "requisitos": [],
+    "escopo": "Comparar efeitos do número de partículas dissolvidas sobre vapor, ebulição, congelamento e osmose.",
+    "conceitos": [
+      "tonoscopia",
+      "ebulioscopia",
+      "crioscopia",
+      "osmose"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-4-6",
+        "nome": "Aspectos qualitativos das propriedades coligativas das soluções",
+        "grupo": "Água",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 6"
+      }
+    ],
+    "ambiguidades": "Respeitar o recorte qualitativo da matriz.",
+    "buscas": [
+      "Propriedades coligativas química ENEM",
+      "tonoscopia ebulioscopia crioscopia osmose ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-acidos",
+    "nome": "Ácidos e bases",
+    "eixo": {
+      "id": "quimica-inorganica",
+      "nome": "Funções inorgânicas"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir conceitos de ácido e base e classificar, formular e nomear espécies em meio aquoso.",
+    "conceitos": [
+      "ionização",
+      "dissociação",
+      "próton",
+      "nomenclatura"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-4-7",
+        "nome": "Ácidos, Bases, Sais e Óxidos: definição, classificação, propriedades, formulação e nomenclatura",
+        "grupo": "Água",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 7"
+      },
+      {
+        "id": "enem-2026-qui-4-8",
+        "nome": "Conceitos de ácidos e base",
+        "grupo": "Água",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 8"
+      }
+    ],
+    "ambiguidades": "Arrhenius e Brønsted-Lowry são abordagens de estudo. A matriz não lista teorias obrigatórias.",
+    "buscas": [
+      "Ácidos e bases química ENEM",
+      "ionização dissociação próton nomenclatura ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-indicadores",
+    "nome": "Indicadores, condutividade e reação com metais",
+    "pai": "quimica-acidos",
+    "eixo": {
+      "id": "quimica-inorganica",
+      "nome": "Funções inorgânicas"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar evidências de acidez e basicidade e comparar a reatividade de metais em meio ácido.",
+    "conceitos": [
+      "indicador ácido-base",
+      "íons móveis",
+      "desprendimento de hidrogênio"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-4-9",
+        "nome": "Principais propriedades dos ácidos e bases: indicadores, condutibilidade elétrica, reação com metais, reação de neutralização",
+        "grupo": "Água",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 9"
+      }
+    ],
+    "ambiguidades": "A reação com metais depende das espécies e das condições.",
+    "buscas": [
+      "Indicadores, condutividade e reação com metais química ENEM",
+      "indicador ácido-base íons móveis desprendimento de hidrogênio ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-neutralizacao",
+    "nome": "Reações de neutralização",
+    "pai": "quimica-acidos",
+    "eixo": {
+      "id": "quimica-inorganica",
+      "nome": "Funções inorgânicas"
+    },
+    "requisitos": [
+      "quimica-acidos"
+    ],
+    "escopo": "Representar a reação entre ácido e base e identificar os produtos.",
+    "conceitos": [
+      "neutralização",
+      "equação iônica",
+      "sal",
+      "água"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-4-9",
+        "nome": "Principais propriedades dos ácidos e bases: indicadores, condutibilidade elétrica, reação com metais, reação de neutralização",
+        "grupo": "Água",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 9"
+      }
+    ],
+    "ambiguidades": "Neutralização não garante pH final igual a sete.",
+    "buscas": [
+      "Reações de neutralização química ENEM",
+      "neutralização equação iônica sal água ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-sais",
+    "nome": "Sais e nomenclatura de compostos iônicos",
+    "eixo": {
+      "id": "quimica-inorganica",
+      "nome": "Funções inorgânicas"
+    },
+    "requisitos": [
+      "quimica-ionica"
+    ],
+    "escopo": "Formular, classificar e nomear sais pelas cargas dos íons, incluindo cloretos, carbonatos, nitratos e sulfatos.",
+    "conceitos": [
+      "cátion",
+      "ânion",
+      "eletroneutralidade",
+      "propriedades dos sais"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-4-7",
+        "nome": "Ácidos, Bases, Sais e Óxidos: definição, classificação, propriedades, formulação e nomenclatura",
+        "grupo": "Água",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 7"
+      },
+      {
+        "id": "enem-2026-qui-3-10",
+        "nome": "Substâncias iônicas do grupo: cloreto, carbonato, nitrato e sulfato",
+        "grupo": "Materiais, suas propriedades e usos",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 10"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Sais e nomenclatura de compostos iônicos química ENEM",
+      "cátion ânion eletroneutralidade propriedades dos sais ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-oxidos",
+    "nome": "Óxidos",
+    "eixo": {
+      "id": "quimica-inorganica",
+      "nome": "Funções inorgânicas"
+    },
+    "requisitos": [],
+    "escopo": "Escrever fórmulas, nomear e comparar o comportamento químico de óxidos.",
+    "conceitos": [
+      "óxido ácido",
+      "óxido básico",
+      "classificação",
+      "nomenclatura"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-4-7",
+        "nome": "Ácidos, Bases, Sais e Óxidos: definição, classificação, propriedades, formulação e nomenclatura",
+        "grupo": "Água",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 7"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Óxidos química ENEM",
+      "óxido ácido óxido básico classificação nomenclatura ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-calor",
+    "nome": "Calor de reação e entalpia",
+    "eixo": {
+      "id": "quimica-termoquimica",
+      "nome": "Termoquímica"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar trocas de calor e o sinal da variação de entalpia de uma reação.",
+    "conceitos": [
+      "endotérmica",
+      "exotérmica",
+      "sistema",
+      "pressão constante"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-5-1",
+        "nome": "Transformações químicas e energia calorífica",
+        "grupo": "Transformações Químicas e Energia",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 1"
+      },
+      {
+        "id": "enem-2026-qui-5-2",
+        "nome": "Calor de reação",
+        "grupo": "Transformações Químicas e Energia",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 2"
+      },
+      {
+        "id": "enem-2026-qui-5-3",
+        "nome": "Entalpia",
+        "grupo": "Transformações Químicas e Energia",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 3"
+      }
+    ],
+    "ambiguidades": "Relacionar calor e variação de entalpia sob pressão constante com apenas trabalho de expansão.",
+    "buscas": [
+      "Calor de reação e entalpia química ENEM",
+      "endotérmica exotérmica sistema pressão constante ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-equacoes-termicas",
+    "nome": "Equações termoquímicas",
+    "eixo": {
+      "id": "quimica-termoquimica",
+      "nome": "Termoquímica"
+    },
+    "requisitos": [
+      "quimica-calor"
+    ],
+    "escopo": "Relacionar o valor de ΔH às quantidades e aos estados físicos indicados na equação.",
+    "conceitos": [
+      "entalpia de reação",
+      "coeficientes",
+      "estados físicos"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-5-4",
+        "nome": "Equações termoquímicas",
+        "grupo": "Transformações Químicas e Energia",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 4"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Equações termoquímicas química ENEM",
+      "entalpia de reação coeficientes estados físicos ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-hess",
+    "nome": "Lei de Hess",
+    "eixo": {
+      "id": "quimica-termoquimica",
+      "nome": "Termoquímica"
+    },
+    "requisitos": [
+      "quimica-equacoes-termicas"
+    ],
+    "escopo": "Combinar equações e variações de entalpia para obter o balanço da reação global.",
+    "conceitos": [
+      "inversão de reação",
+      "soma de entalpias",
+      "função de estado"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-5-5",
+        "nome": "Lei de Hess",
+        "grupo": "Transformações Químicas e Energia",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 5"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Lei de Hess química ENEM",
+      "inversão de reação soma de entalpias função de estado ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-velocidade",
+    "nome": "Velocidade das reações",
+    "eixo": {
+      "id": "quimica-cinetica",
+      "nome": "Cinética química"
+    },
+    "requisitos": [],
+    "escopo": "Extrair taxas de consumo e formação em tabelas e gráficos de concentração por tempo.",
+    "conceitos": [
+      "velocidade média",
+      "concentração",
+      "intervalo de tempo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-6-1",
+        "nome": "Transformações Químicas e velocidade",
+        "grupo": "Dinâmica das Transformações Químicas",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 6, frase 1"
+      },
+      {
+        "id": "enem-2026-qui-6-2",
+        "nome": "Velocidade de reação",
+        "grupo": "Dinâmica das Transformações Químicas",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 6, frase 2"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Velocidade das reações química ENEM",
+      "velocidade média concentração intervalo de tempo ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-ativacao",
+    "nome": "Energia de ativação",
+    "eixo": {
+      "id": "quimica-cinetica",
+      "nome": "Cinética química"
+    },
+    "requisitos": [],
+    "escopo": "Identificar a barreira energética em um diagrama de reação e distingui-la da variação de entalpia.",
+    "conceitos": [
+      "complexo ativado",
+      "perfil energético",
+      "colisões"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-6-3",
+        "nome": "Energia de ativação",
+        "grupo": "Dinâmica das Transformações Químicas",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 6, frase 3"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Energia de ativação química ENEM",
+      "complexo ativado perfil energético colisões ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-fatores",
+    "nome": "Concentração, pressão e temperatura na cinética",
+    "eixo": {
+      "id": "quimica-cinetica",
+      "nome": "Cinética química"
+    },
+    "requisitos": [],
+    "escopo": "Explicar mudanças na frequência de colisões eficazes e na velocidade, inclusive em sistemas gasosos.",
+    "conceitos": [
+      "colisões eficazes",
+      "temperatura",
+      "concentração",
+      "pressão parcial"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-6-4",
+        "nome": "Fatores que alteram a velocidade de reação: concentração, pressão, temperatura e catalisador",
+        "grupo": "Dinâmica das Transformações Químicas",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 6, frase 4"
+      }
+    ],
+    "ambiguidades": "O efeito da pressão depende de como se altera o sistema.",
+    "buscas": [
+      "Concentração, pressão e temperatura na cinética química ENEM",
+      "colisões eficazes temperatura concentração pressão parcial ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-catalise",
+    "nome": "Catalisadores e velocidade de reação",
+    "eixo": {
+      "id": "quimica-cinetica",
+      "nome": "Cinética química"
+    },
+    "requisitos": [
+      "quimica-ativacao"
+    ],
+    "escopo": "Comparar caminhos com e sem catalisador e interpretar a redução da barreira energética.",
+    "conceitos": [
+      "catálise",
+      "caminho alternativo",
+      "energia de ativação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-6-4",
+        "nome": "Fatores que alteram a velocidade de reação: concentração, pressão, temperatura e catalisador",
+        "grupo": "Dinâmica das Transformações Químicas",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 6, frase 4"
+      }
+    ],
+    "ambiguidades": "Não confundir aumento de velocidade com mudança da constante de equilíbrio.",
+    "buscas": [
+      "Catalisadores e velocidade de reação química ENEM",
+      "catálise caminho alternativo energia de ativação ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-equilibrio",
+    "nome": "Equilíbrio dinâmico",
+    "eixo": {
+      "id": "quimica-equilibrio",
+      "nome": "Equilíbrio químico"
+    },
+    "requisitos": [],
+    "escopo": "Reconhecer o equilíbrio em reações reversíveis por velocidades e concentrações ao longo do tempo.",
+    "conceitos": [
+      "reação reversível",
+      "velocidades direta e inversa",
+      "composição constante"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-7-1",
+        "nome": "Caracterização do sistema em equilíbrio",
+        "grupo": "Transformação Química e Equilíbrio",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 7, frase 1"
+      }
+    ],
+    "ambiguidades": "As velocidades se igualam. As concentrações podem ser distintas.",
+    "buscas": [
+      "Equilíbrio dinâmico química ENEM",
+      "reação reversível velocidades direta e inversa composição constante ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-constante",
+    "nome": "Constante de equilíbrio",
+    "eixo": {
+      "id": "quimica-equilibrio",
+      "nome": "Equilíbrio químico"
+    },
+    "requisitos": [
+      "quimica-equilibrio"
+    ],
+    "escopo": "Construir e interpretar uma expressão de equilíbrio para uma reação dada.",
+    "conceitos": [
+      "Kc",
+      "concentrações de equilíbrio",
+      "coeficientes"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-7-2",
+        "nome": "Constante de equilíbrio",
+        "grupo": "Transformação Química e Equilíbrio",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 7, frase 2"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Constante de equilíbrio química ENEM",
+      "Kc concentrações de equilíbrio coeficientes ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-deslocamento",
+    "nome": "Deslocamento do equilíbrio",
+    "eixo": {
+      "id": "quimica-equilibrio",
+      "nome": "Equilíbrio químico"
+    },
+    "requisitos": [
+      "quimica-equilibrio"
+    ],
+    "escopo": "Prever a resposta a mudanças de concentração, pressão e temperatura.",
+    "conceitos": [
+      "Le Chatelier",
+      "perturbação",
+      "equilíbrio gasoso"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-7-5",
+        "nome": "Fatores que alteram o sistema em equilíbrio",
+        "grupo": "Transformação Química e Equilíbrio",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 7, frase 5"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Deslocamento do equilíbrio química ENEM",
+      "Le Chatelier perturbação equilíbrio gasoso ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-cotidiano",
+    "nome": "Velocidade e equilíbrio no cotidiano",
+    "eixo": {
+      "id": "quimica-equilibrio",
+      "nome": "Equilíbrio químico"
+    },
+    "requisitos": [
+      "quimica-velocidade",
+      "quimica-equilibrio"
+    ],
+    "escopo": "Distinguir tempo para atingir equilíbrio e composição final em situações como bebidas gaseificadas.",
+    "conceitos": [
+      "cinética",
+      "gás dissolvido",
+      "pressão",
+      "temperatura"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-7-6",
+        "nome": "Aplicação da velocidade e do equilíbrio químico no cotidiano",
+        "grupo": "Transformação Química e Equilíbrio",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 7, frase 6"
+      }
+    ],
+    "ambiguidades": "O exemplo da bebida é editorial.",
+    "buscas": [
+      "Velocidade e equilíbrio no cotidiano química ENEM",
+      "cinética gás dissolvido pressão temperatura ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-ph",
+    "nome": "Produto iônico da água e pH",
+    "eixo": {
+      "id": "quimica-ionico",
+      "nome": "Equilíbrios em solução aquosa"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar as concentrações de íons em água ao pH e à neutralidade em dada temperatura.",
+    "conceitos": [
+      "autoionização",
+      "Kw",
+      "hidrônio",
+      "hidróxido",
+      "pH"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-7-3",
+        "nome": "Produto iônico da água, equilíbrio ácido-base e pH",
+        "grupo": "Transformação Química e Equilíbrio",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 7, frase 3"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Produto iônico da água e pH química ENEM",
+      "autoionização Kw hidrônio hidróxido pH ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-equilibrio-acido",
+    "nome": "Equilíbrio de ácidos e bases",
+    "eixo": {
+      "id": "quimica-ionico",
+      "nome": "Equilíbrios em solução aquosa"
+    },
+    "requisitos": [
+      "quimica-constante",
+      "quimica-acidos"
+    ],
+    "escopo": "Relacionar ionização e força de ácidos e bases à composição da solução.",
+    "conceitos": [
+      "ácido fraco",
+      "base fraca",
+      "Ka",
+      "Kb"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-7-3",
+        "nome": "Produto iônico da água, equilíbrio ácido-base e pH",
+        "grupo": "Transformação Química e Equilíbrio",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 7, frase 3"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Equilíbrio de ácidos e bases química ENEM",
+      "ácido fraco base fraca Ka Kb ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-hidrolise",
+    "nome": "Hidrólise de sais",
+    "eixo": {
+      "id": "quimica-ionico",
+      "nome": "Equilíbrios em solução aquosa"
+    },
+    "requisitos": [
+      "quimica-equilibrio-acido"
+    ],
+    "escopo": "Prever o caráter ácido, básico ou neutro de soluções de sais pela interação dos íons com a água.",
+    "conceitos": [
+      "hidrólise",
+      "ácido conjugado",
+      "base conjugada"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-7-4",
+        "nome": "Solubilidade dos sais e hidrólise",
+        "grupo": "Transformação Química e Equilíbrio",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 7, frase 4"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Hidrólise de sais química ENEM",
+      "hidrólise ácido conjugado base conjugada ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-precipitacao",
+    "nome": "Equilíbrio de solubilidade dos sais",
+    "eixo": {
+      "id": "quimica-ionico",
+      "nome": "Equilíbrios em solução aquosa"
+    },
+    "requisitos": [
+      "quimica-solubilidade"
+    ],
+    "escopo": "Relacionar a dissolução de um sal pouco solúvel à possibilidade de precipitação.",
+    "conceitos": [
+      "solução saturada",
+      "produto de solubilidade",
+      "precipitado"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-7-4",
+        "nome": "Solubilidade dos sais e hidrólise",
+        "grupo": "Transformação Química e Equilíbrio",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 7, frase 4"
+      }
+    ],
+    "ambiguidades": "O produto de solubilidade é uma ferramenta para estudar o equilíbrio. O anexo não especifica o formalismo.",
+    "buscas": [
+      "Equilíbrio de solubilidade dos sais química ENEM",
+      "solução saturada produto de solubilidade precipitado ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-redox",
+    "nome": "Oxidação e redução",
+    "eixo": {
+      "id": "quimica-eletroquimica",
+      "nome": "Eletroquímica"
+    },
+    "requisitos": [],
+    "escopo": "Acompanhar transferência de elétrons em transformações químicas e identificar os agentes envolvidos.",
+    "conceitos": [
+      "número de oxidação",
+      "agente redutor",
+      "agente oxidante"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-5-7",
+        "nome": "Reação de oxirredução",
+        "grupo": "Transformações Químicas e Energia",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 7"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Oxidação e redução química ENEM",
+      "número de oxidação agente redutor agente oxidante ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-potenciais",
+    "nome": "Potenciais padrão de redução",
+    "eixo": {
+      "id": "quimica-eletroquimica",
+      "nome": "Eletroquímica"
+    },
+    "requisitos": [
+      "quimica-redox"
+    ],
+    "escopo": "Usar tabelas de potenciais para comparar tendências de redução e calcular a tensão padrão de uma célula.",
+    "conceitos": [
+      "semirreação",
+      "potencial de eletrodo",
+      "diferença de potencial"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-5-8",
+        "nome": "Potenciais padrão de redução",
+        "grupo": "Transformações Químicas e Energia",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 8"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Potenciais padrão de redução química ENEM",
+      "semirreação potencial de eletrodo diferença de potencial ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-pilhas",
+    "nome": "Pilhas e conversão de energia química",
+    "eixo": {
+      "id": "quimica-eletroquimica",
+      "nome": "Eletroquímica"
+    },
+    "requisitos": [
+      "quimica-redox"
+    ],
+    "escopo": "Explicar a produção de corrente pela reação espontânea e identificar os percursos de íons e elétrons.",
+    "conceitos": [
+      "ânodo",
+      "cátodo",
+      "ponte salina",
+      "circuito externo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-5-9",
+        "nome": "Pilha",
+        "grupo": "Transformações Químicas e Energia",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 9"
+      },
+      {
+        "id": "enem-2026-qui-5-6",
+        "nome": "Transformações químicas e energia elétrica",
+        "grupo": "Transformações Químicas e Energia",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 6"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Pilhas e conversão de energia química química ENEM",
+      "ânodo cátodo ponte salina circuito externo ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-eletrolise",
+    "nome": "Eletrólise",
+    "eixo": {
+      "id": "quimica-eletroquimica",
+      "nome": "Eletroquímica"
+    },
+    "requisitos": [
+      "quimica-redox"
+    ],
+    "escopo": "Explicar a ação da corrente na transformação de espécies e prever produtos em condições fornecidas.",
+    "conceitos": [
+      "eletrólise aquosa",
+      "eletrólise ígnea",
+      "eletrodos"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-5-10",
+        "nome": "Eletrólise",
+        "grupo": "Transformações Químicas e Energia",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 10"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Eletrólise química ENEM",
+      "eletrólise aquosa eletrólise ígnea eletrodos ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-faraday",
+    "nome": "Leis de Faraday",
+    "pai": "quimica-eletrolise",
+    "eixo": {
+      "id": "quimica-eletroquimica",
+      "nome": "Eletroquímica"
+    },
+    "requisitos": [
+      "quimica-eletrolise",
+      "quimica-mol"
+    ],
+    "escopo": "Calcular a quantidade de substância transformada a partir de corrente, tempo e carga por mol de elétrons.",
+    "conceitos": [
+      "carga elétrica",
+      "corrente",
+      "constante de Faraday",
+      "massa depositada"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-5-11",
+        "nome": "Leis de Faraday",
+        "grupo": "Transformações Químicas e Energia",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 11"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Leis de Faraday química ENEM",
+      "carga elétrica corrente constante de Faraday massa depositada ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-radioatividade",
+    "nome": "Radioatividade e transformações nucleares",
+    "eixo": {
+      "id": "quimica-nuclear",
+      "nome": "Radioatividade e transformações nucleares"
+    },
+    "requisitos": [
+      "quimica-isotopos"
+    ],
+    "escopo": "Distinguir alterações nucleares de químicas e interpretar emissões pelo balanço de carga e número de massa.",
+    "conceitos": [
+      "emissão alfa",
+      "beta",
+      "gama",
+      "núcleo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-5-12",
+        "nome": "Transformações nucleares",
+        "grupo": "Transformações Químicas e Energia",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 12"
+      },
+      {
+        "id": "enem-2026-qui-5-13",
+        "nome": "Conceitos fundamentais da radioatividade",
+        "grupo": "Transformações Químicas e Energia",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 13"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Radioatividade e transformações nucleares química ENEM",
+      "emissão alfa beta gama núcleo ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-decaimento",
+    "nome": "Desintegração radioativa e radioisótopos",
+    "pai": "quimica-radioatividade",
+    "eixo": {
+      "id": "quimica-nuclear",
+      "nome": "Radioatividade e transformações nucleares"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar a evolução temporal de uma amostra radioativa e relacionar a duração da atividade aos usos de radioisótopos.",
+    "conceitos": [
+      "decaimento",
+      "meia-vida",
+      "atividade",
+      "radioisótopos"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-5-15",
+        "nome": "Desintegração radioativa e radioisótopos",
+        "grupo": "Transformações Químicas e Energia",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 15"
+      }
+    ],
+    "ambiguidades": "Meia-vida é a ferramenta editorial para caracterizar a desintegração.",
+    "buscas": [
+      "Desintegração radioativa e radioisótopos química ENEM",
+      "decaimento meia-vida atividade radioisótopos ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-fissao",
+    "nome": "Fissão e fusão nuclear",
+    "eixo": {
+      "id": "quimica-nuclear",
+      "nome": "Radioatividade e transformações nucleares"
+    },
+    "requisitos": [],
+    "escopo": "Comparar divisão de núcleos pesados e combinação de núcleos leves quanto aos produtos e à liberação de energia.",
+    "conceitos": [
+      "fissão",
+      "fusão",
+      "energia nuclear"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-5-14",
+        "nome": "Reações de fissão e fusão nuclear",
+        "grupo": "Transformações Químicas e Energia",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 14"
+      }
+    ],
+    "ambiguidades": "Distinguir os dois processos das emissões espontâneas.",
+    "buscas": [
+      "Fissão e fusão nuclear química ENEM",
+      "fissão fusão energia nuclear ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-carbono",
+    "nome": "Compostos de carbono e cadeias carbônicas",
+    "eixo": {
+      "id": "quimica-organica",
+      "nome": "Química orgânica"
+    },
+    "requisitos": [],
+    "escopo": "Ler fórmulas estruturais e reconhecer a conectividade dos átomos de carbono.",
+    "conceitos": [
+      "tetravalência",
+      "cadeia carbônica",
+      "representação em bastão"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-8-1",
+        "nome": "Características gerais dos compostos orgânicos",
+        "grupo": "Compostos de Carbono",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 1"
+      }
+    ],
+    "ambiguidades": "A cadeia é um recorte das características gerais. Isomeria não é nomeada como unidade autônoma.",
+    "buscas": [
+      "Compostos de carbono e cadeias carbônicas química ENEM",
+      "tetravalência cadeia carbônica representação em bastão ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-funcoes",
+    "nome": "Reconhecimento de funções orgânicas",
+    "eixo": {
+      "id": "quimica-organica",
+      "nome": "Química orgânica"
+    },
+    "requisitos": [
+      "quimica-carbono"
+    ],
+    "escopo": "Identificar grupos funcionais em fórmulas estruturais e distinguir compostos com múltiplas funções.",
+    "conceitos": [
+      "grupo funcional",
+      "heteroátomo",
+      "fórmula estrutural"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-8-2",
+        "nome": "Principais funções orgânicas",
+        "grupo": "Compostos de Carbono",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 2"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Reconhecimento de funções orgânicas química ENEM",
+      "grupo funcional heteroátomo fórmula estrutural ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-hidrocarbonetos",
+    "nome": "Hidrocarbonetos",
+    "pai": "quimica-funcoes",
+    "eixo": {
+      "id": "quimica-organica",
+      "nome": "Química orgânica"
+    },
+    "requisitos": [],
+    "escopo": "Comparar estruturas, tipos de ligação e propriedades físicas de hidrocarbonetos.",
+    "conceitos": [
+      "alcanos",
+      "alcenos",
+      "alcinos",
+      "aromáticos"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-8-3",
+        "nome": "Estrutura e propriedades de Hidrocarbonetos",
+        "grupo": "Compostos de Carbono",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 3"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Hidrocarbonetos química ENEM",
+      "alcanos alcenos alcinos aromáticos ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-oxigenados",
+    "nome": "Compostos orgânicos oxigenados",
+    "pai": "quimica-funcoes",
+    "eixo": {
+      "id": "quimica-organica",
+      "nome": "Química orgânica"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir grupos oxigenados pela posição e ligações do oxigênio e comparar propriedades.",
+    "conceitos": [
+      "álcool",
+      "fenol",
+      "éter",
+      "aldeído",
+      "cetona",
+      "ácido carboxílico",
+      "éster"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-8-4",
+        "nome": "Estrutura e propriedades de compostos orgânicos oxigenados",
+        "grupo": "Compostos de Carbono",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 4"
+      }
+    ],
+    "ambiguidades": "Famílias usadas como exemplos. A matriz não enumera cada função.",
+    "buscas": [
+      "Compostos orgânicos oxigenados química ENEM",
+      "álcool fenol éter aldeído cetona ácido carboxílico éster ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-nitrogenados",
+    "nome": "Compostos orgânicos nitrogenados",
+    "pai": "quimica-funcoes",
+    "eixo": {
+      "id": "quimica-organica",
+      "nome": "Química orgânica"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar a estrutura de aminas e amidas a propriedades e usos.",
+    "conceitos": [
+      "amina",
+      "amida",
+      "basicidade",
+      "polaridade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-8-6",
+        "nome": "Estrutura e propriedades de compostos orgânicos nitrogenados",
+        "grupo": "Compostos de Carbono",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 6"
+      }
+    ],
+    "ambiguidades": "Aminas e amidas são recortes representativos da família.",
+    "buscas": [
+      "Compostos orgânicos nitrogenados química ENEM",
+      "amina amida basicidade polaridade ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-polimeros",
+    "nome": "Macromoléculas e polímeros",
+    "eixo": {
+      "id": "quimica-polimeros",
+      "nome": "Polímeros e materiais"
+    },
+    "requisitos": [],
+    "escopo": "Reconhecer unidades de repetição e comparar macromoléculas naturais e sintéticas.",
+    "conceitos": [
+      "monômero",
+      "polímero",
+      "cadeia",
+      "unidade de repetição"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-8-7",
+        "nome": "Macromoléculas naturais e sintéticas",
+        "grupo": "Compostos de Carbono",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 7"
+      },
+      {
+        "id": "enem-2026-qui-8-8",
+        "nome": "Noções básicas sobre polímeros",
+        "grupo": "Compostos de Carbono",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 8"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Macromoléculas e polímeros química ENEM",
+      "monômero polímero cadeia unidade de repetição ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-plasticos",
+    "nome": "Plásticos e fibras sintéticas",
+    "pai": "quimica-polimeros",
+    "eixo": {
+      "id": "quimica-polimeros",
+      "nome": "Polímeros e materiais"
+    },
+    "requisitos": [
+      "quimica-polimeros"
+    ],
+    "escopo": "Relacionar estrutura e uso de polietileno, poliestireno, PVC, Teflon e náilon.",
+    "conceitos": [
+      "polietileno",
+      "poliestireno",
+      "PVC",
+      "PTFE",
+      "poliamida"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-8-11",
+        "nome": "Polietileno, poliestireno, PVC, Teflon, náilon",
+        "grupo": "Compostos de Carbono",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 11"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Plásticos e fibras sintéticas química ENEM",
+      "polietileno poliestireno PVC PTFE poliamida ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-borracha",
+    "nome": "Borracha natural e sintética",
+    "pai": "quimica-polimeros",
+    "eixo": {
+      "id": "quimica-polimeros",
+      "nome": "Polímeros e materiais"
+    },
+    "requisitos": [],
+    "escopo": "Comparar a composição e a elasticidade de materiais de origem natural e sintética.",
+    "conceitos": [
+      "elastômero",
+      "cadeia polimérica",
+      "elasticidade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-8-10",
+        "nome": "Borracha natural e sintética",
+        "grupo": "Compostos de Carbono",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 10"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Borracha natural e sintética química ENEM",
+      "elastômero cadeia polimérica elasticidade ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-polissacarideos",
+    "nome": "Amido, glicogênio e celulose",
+    "eixo": {
+      "id": "quimica-bioquimica",
+      "nome": "Bioquímica e produtos do cotidiano"
+    },
+    "requisitos": [],
+    "escopo": "Comparar a organização das unidades de glicose e as funções de reserva e estrutura.",
+    "conceitos": [
+      "polissacarídeo",
+      "glicose",
+      "ramificação",
+      "ligações glicosídicas"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-8-9",
+        "nome": "Amido, glicogênio e celulose",
+        "grupo": "Compostos de Carbono",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 9"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Amido, glicogênio e celulose química ENEM",
+      "polissacarídeo glicose ramificação ligações glicosídicas ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-proteinas",
+    "nome": "Proteínas e enzimas",
+    "eixo": {
+      "id": "quimica-bioquimica",
+      "nome": "Bioquímica e produtos do cotidiano"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar aminoácidos e organização da proteína com a atividade catalítica de enzimas.",
+    "conceitos": [
+      "ligação peptídica",
+      "estrutura proteica",
+      "catálise",
+      "desnaturação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-8-13",
+        "nome": "Proteínas e enzimas",
+        "grupo": "Compostos de Carbono",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 13"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Proteínas e enzimas química ENEM",
+      "ligação peptídica estrutura proteica catálise desnaturação ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-fermentacao",
+    "nome": "Fermentação",
+    "eixo": {
+      "id": "quimica-bioquimica",
+      "nome": "Bioquímica e produtos do cotidiano"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar a transformação de açúcares em produtos de fermentação e reconhecer aplicações.",
+    "conceitos": [
+      "fermentação alcoólica",
+      "fermentação lática",
+      "etanol",
+      "gás carbônico"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-8-5",
+        "nome": "Fermentação",
+        "grupo": "Compostos de Carbono",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 5"
+      }
+    ],
+    "ambiguidades": "Exemplos de transformação. Evitar exigir uma via metabólica detalhada.",
+    "buscas": [
+      "Fermentação química ENEM",
+      "fermentação alcoólica fermentação lática etanol gás carbônico ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-lipidios",
+    "nome": "Óleos e gorduras",
+    "eixo": {
+      "id": "quimica-bioquimica",
+      "nome": "Bioquímica e produtos do cotidiano"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar insaturação e organização das cadeias às propriedades físicas dos lipídios.",
+    "conceitos": [
+      "triglicerídeo",
+      "ácido graxo",
+      "saturação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-8-12",
+        "nome": "Óleos e gorduras, sabões e detergentes sintéticos",
+        "grupo": "Compostos de Carbono",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 12"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Óleos e gorduras química ENEM",
+      "triglicerídeo ácido graxo saturação ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-saboes",
+    "nome": "Sabões e detergentes sintéticos",
+    "eixo": {
+      "id": "quimica-bioquimica",
+      "nome": "Bioquímica e produtos do cotidiano"
+    },
+    "requisitos": [
+      "quimica-polaridade"
+    ],
+    "escopo": "Explicar a remoção de gorduras pela dupla afinidade dos tensoativos e relacionar sabão a óleos e gorduras.",
+    "conceitos": [
+      "micela",
+      "tensoativo",
+      "saponificação",
+      "interação com água"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-8-12",
+        "nome": "Óleos e gorduras, sabões e detergentes sintéticos",
+        "grupo": "Compostos de Carbono",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 12"
+      }
+    ],
+    "ambiguidades": "A saponificação contextualiza os produtos. Não se infere um programa geral de reações orgânicas.",
+    "buscas": [
+      "Sabões e detergentes sintéticos química ENEM",
+      "micela tensoativo saponificação interação com água ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-producao",
+    "nome": "Produção industrial de substâncias",
+    "eixo": {
+      "id": "quimica-industria",
+      "nome": "Processos industriais e recursos minerais"
+    },
+    "requisitos": [],
+    "escopo": "Avaliar matérias-primas, eficiência, custos sociais e resíduos na escolha de processos produtivos.",
+    "conceitos": [
+      "insumos",
+      "rendimento",
+      "coprodutos",
+      "impacto ambiental"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-9-5",
+        "nome": "Aspectos científico-tecnológicos, socioeconômicos e ambientais associados à obtenção ou produção de substâncias químicas",
+        "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 5"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Produção industrial de substâncias química ENEM",
+      "insumos rendimento coprodutos impacto ambiental ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-cloro",
+    "nome": "Cloro e hidróxido de sódio",
+    "pai": "quimica-producao",
+    "eixo": {
+      "id": "quimica-industria",
+      "nome": "Processos industriais e recursos minerais"
+    },
+    "requisitos": [
+      "quimica-eletrolise"
+    ],
+    "escopo": "Relacionar eletrólise de salmoura a produtos industriais e seus usos.",
+    "conceitos": [
+      "salmoura",
+      "cloro",
+      "soda cáustica",
+      "hidrogênio"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-9-6",
+        "nome": "Indústria Química: obtenção e utilização do cloro, hidróxido de sódio, ácido sulfúrico, amônia e ácido nítrico",
+        "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 6"
+      }
+    ],
+    "ambiguidades": "A rota cloro-álcali reúne dois produtos citados no anexo.",
+    "buscas": [
+      "Cloro e hidróxido de sódio química ENEM",
+      "salmoura cloro soda cáustica hidrogênio ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-amonia",
+    "nome": "Amônia e ácido nítrico",
+    "pai": "quimica-producao",
+    "eixo": {
+      "id": "quimica-industria",
+      "nome": "Processos industriais e recursos minerais"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar a síntese de amônia à produção de ácido nítrico e ao uso de compostos de nitrogênio.",
+    "conceitos": [
+      "nitrogênio",
+      "hidrogênio",
+      "amônia",
+      "ácido nítrico",
+      "fertilizantes"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-9-6",
+        "nome": "Indústria Química: obtenção e utilização do cloro, hidróxido de sódio, ácido sulfúrico, amônia e ácido nítrico",
+        "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 6"
+      }
+    ],
+    "ambiguidades": "Haber-Bosch e Ostwald são rotas de estudo escolhidas pelo projeto.",
+    "buscas": [
+      "Amônia e ácido nítrico química ENEM",
+      "nitrogênio hidrogênio amônia ácido nítrico fertilizantes ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-sulfurico",
+    "nome": "Ácido sulfúrico",
+    "pai": "quimica-producao",
+    "eixo": {
+      "id": "quimica-industria",
+      "nome": "Processos industriais e recursos minerais"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar as etapas de obtenção a partir de óxidos de enxofre e identificar usos industriais.",
+    "conceitos": [
+      "processo de contato",
+      "óxidos de enxofre",
+      "ácido sulfúrico"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-9-6",
+        "nome": "Indústria Química: obtenção e utilização do cloro, hidróxido de sódio, ácido sulfúrico, amônia e ácido nítrico",
+        "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 6"
+      }
+    ],
+    "ambiguidades": "O processo de contato exemplifica a produção industrial.",
+    "buscas": [
+      "Ácido sulfúrico química ENEM",
+      "processo de contato óxidos de enxofre ácido sulfúrico ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-metalurgia",
+    "nome": "Mineração e metalurgia",
+    "eixo": {
+      "id": "quimica-industria",
+      "nome": "Processos industriais e recursos minerais"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir extração, beneficiamento e obtenção de metais e avaliar efeitos do aproveitamento do minério.",
+    "conceitos": [
+      "minério",
+      "redução",
+      "metal",
+      "rejeitos"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-9-7",
+        "nome": "Mineração e Metalurgia",
+        "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 7"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Mineração e metalurgia química ENEM",
+      "minério redução metal rejeitos ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-cotidiano-quimico",
+    "nome": "Produtos químicos no cotidiano",
+    "eixo": {
+      "id": "quimica-sociedade",
+      "nome": "Química, sociedade e ambiente"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar a composição de produtos de uso diário e relacionar suas propriedades aos usos e riscos.",
+    "conceitos": [
+      "rótulo",
+      "composição",
+      "produto de limpeza",
+      "uso seguro"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-9-1",
+        "nome": "Química no cotidiano",
+        "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 1"
+      }
+    ],
+    "ambiguidades": "Os rótulos são um contexto para analisar produtos.",
+    "buscas": [
+      "Produtos químicos no cotidiano química ENEM",
+      "rótulo composição produto de limpeza uso seguro ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-agricultura",
+    "nome": "Química na agricultura e na saúde",
+    "eixo": {
+      "id": "quimica-sociedade",
+      "nome": "Química, sociedade e ambiente"
+    },
+    "requisitos": [],
+    "escopo": "Analisar benefícios e riscos de substâncias empregadas na produção agrícola e na proteção da saúde.",
+    "conceitos": [
+      "fertilizante",
+      "defensivo",
+      "princípio ativo",
+      "exposição"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-9-2",
+        "nome": "Química na agricultura e na saúde",
+        "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 2"
+      }
+    ],
+    "ambiguidades": "Os exemplos não esgotam as duas áreas de aplicação.",
+    "buscas": [
+      "Química na agricultura e na saúde química ENEM",
+      "fertilizante defensivo princípio ativo exposição ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-alimentos",
+    "nome": "Química dos alimentos",
+    "eixo": {
+      "id": "quimica-sociedade",
+      "nome": "Química, sociedade e ambiente"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar composição e transformações de alimentos a conservação e qualidade.",
+    "conceitos": [
+      "nutrientes",
+      "oxidação",
+      "conservação",
+      "aditivos"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-9-3",
+        "nome": "Química nos alimentos",
+        "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 3"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Química dos alimentos química ENEM",
+      "nutrientes oxidação conservação aditivos ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-ambiente",
+    "nome": "Contaminação e proteção ambiental",
+    "eixo": {
+      "id": "quimica-sociedade",
+      "nome": "Química, sociedade e ambiente"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar fontes de contaminação, transporte e exposição e comparar medidas de prevenção.",
+    "conceitos": [
+      "contaminante",
+      "dispersão",
+      "exposição",
+      "prevenção"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-9-4",
+        "nome": "Química e ambiente",
+        "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 4"
+      },
+      {
+        "id": "enem-2026-qui-9-10",
+        "nome": "Contaminação e proteção do ambiente",
+        "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 10"
+      }
+    ],
+    "ambiguidades": null,
+    "buscas": [
+      "Contaminação e proteção ambiental química ENEM",
+      "contaminante dispersão exposição prevenção ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-tratamento",
+    "nome": "Poluição e tratamento de água",
+    "pai": "quimica-ambiente",
+    "eixo": {
+      "id": "quimica-sociedade",
+      "nome": "Química, sociedade e ambiente"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar contaminantes a processos de remoção e distinguir clarificação de desinfecção.",
+    "conceitos": [
+      "coagulação",
+      "floculação",
+      "filtração",
+      "desinfecção"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-9-8",
+        "nome": "Poluição e tratamento de água",
+        "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 8"
+      }
+    ],
+    "ambiguidades": "Etapas exemplificam um tratamento convencional. A escolha depende do contaminante.",
+    "buscas": [
+      "Poluição e tratamento de água química ENEM",
+      "coagulação floculação filtração desinfecção ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-atmosfera",
+    "nome": "Poluição atmosférica",
+    "pai": "quimica-ambiente",
+    "eixo": {
+      "id": "quimica-sociedade",
+      "nome": "Química, sociedade e ambiente"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar fontes, transformações no ar e efeitos de poluentes atmosféricos.",
+    "conceitos": [
+      "óxidos de nitrogênio",
+      "óxidos de enxofre",
+      "material particulado",
+      "chuva ácida"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-9-9",
+        "nome": "Poluição atmosférica",
+        "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 9"
+      }
+    ],
+    "ambiguidades": "Distinguir poluição local de alteração climática global.",
+    "buscas": [
+      "Poluição atmosférica química ENEM",
+      "óxidos de nitrogênio óxidos de enxofre material particulado chuva ácida ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-fosseis",
+    "nome": "Petróleo, gás natural e carvão",
+    "eixo": {
+      "id": "quimica-energia",
+      "nome": "Combustíveis e energia"
+    },
+    "requisitos": [],
+    "escopo": "Comparar composição e uso energético de combustíveis fósseis e distinguir hulha de madeira.",
+    "conceitos": [
+      "hidrocarbonetos",
+      "metano",
+      "carvão mineral",
+      "hulha"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-10-1",
+        "nome": "Petróleo, gás natural e carvão",
+        "grupo": "Energias Químicas no Cotidiano",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 10, frase 1"
+      },
+      {
+        "id": "enem-2026-qui-10-2",
+        "nome": "Madeira e hulha",
+        "grupo": "Energias Químicas no Cotidiano",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 10, frase 2"
+      }
+    ],
+    "ambiguidades": "A hulha é um tipo de carvão mineral. Madeira também é retomada como biomassa.",
+    "buscas": [
+      "Petróleo, gás natural e carvão química ENEM",
+      "hidrocarbonetos metano carvão mineral hulha ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-biomassa",
+    "nome": "Biomassa e biocombustíveis",
+    "eixo": {
+      "id": "quimica-energia",
+      "nome": "Combustíveis e energia"
+    },
+    "requisitos": [],
+    "escopo": "Comparar madeira, etanol e biodiesel segundo origem, transformação e uso.",
+    "conceitos": [
+      "madeira",
+      "matéria renovável",
+      "etanol",
+      "biodiesel"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-10-3",
+        "nome": "Biomassa",
+        "grupo": "Energias Químicas no Cotidiano",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 10, frase 3"
+      },
+      {
+        "id": "enem-2026-qui-10-4",
+        "nome": "Biocombustíveis",
+        "grupo": "Energias Químicas no Cotidiano",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 10, frase 4"
+      },
+      {
+        "id": "enem-2026-qui-10-2",
+        "nome": "Madeira e hulha",
+        "grupo": "Energias Químicas no Cotidiano",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 10, frase 2"
+      }
+    ],
+    "ambiguidades": "Renovabilidade não assegura impacto ambiental nulo.",
+    "buscas": [
+      "Biomassa e biocombustíveis química ENEM",
+      "madeira matéria renovável etanol biodiesel ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-combustao",
+    "nome": "Impactos ambientais dos combustíveis fósseis",
+    "eixo": {
+      "id": "quimica-energia",
+      "nome": "Combustíveis e energia"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar produtos da combustão à qualidade do ar e à intensificação do efeito estufa.",
+    "conceitos": [
+      "combustão completa e incompleta",
+      "CO₂",
+      "CO",
+      "emissão"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-10-5",
+        "nome": "Impactos ambientais de combustíveis fosseis",
+        "grupo": "Energias Químicas no Cotidiano",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 10, frase 5"
+      }
+    ],
+    "ambiguidades": "A combustão delimita o estudo dos impactos sem esgotar o ciclo de produção.",
+    "buscas": [
+      "Impactos ambientais dos combustíveis fósseis química ENEM",
+      "combustão completa e incompleta CO₂ CO emissão ensino médio"
+    ]
+  },
+  {
+    "id": "quimica-energia-nuclear",
+    "nome": "Geração nuclear e impactos dos rejeitos",
+    "eixo": {
+      "id": "quimica-energia",
+      "nome": "Combustíveis e energia"
+    },
+    "requisitos": [
+      "quimica-fissao"
+    ],
+    "escopo": "Comparar vantagens e desvantagens da produção de energia nuclear e discutir gestão de rejeitos.",
+    "conceitos": [
+      "urânio",
+      "fissão",
+      "geração térmica",
+      "resíduo radioativo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-qui-10-6",
+        "nome": "Energia nuclear",
+        "grupo": "Energias Químicas no Cotidiano",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 10, frase 6"
+      },
+      {
+        "id": "enem-2026-qui-10-7",
+        "nome": "Lixo atômico",
+        "grupo": "Energias Químicas no Cotidiano",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 10, frase 7"
+      },
+      {
+        "id": "enem-2026-qui-10-8",
+        "nome": "Vantagens e desvantagens do uso de energia nuclear",
+        "grupo": "Energias Químicas no Cotidiano",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 10, frase 8"
+      }
+    ],
+    "ambiguidades": "Distinguir consumo de combustível mineral de queima de combustível fóssil.",
+    "buscas": [
+      "Geração nuclear e impactos dos rejeitos química ENEM",
+      "urânio fissão geração térmica resíduo radioativo ensino médio"
+    ]
+  }
+]
