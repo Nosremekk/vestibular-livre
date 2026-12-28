@@ -90,3 +90,20 @@ test('exige ano da edição e URL de documento sem fragmento de página', () => 
   prova.url += '#page=1'
   assert.throws(() => validar(copia), /Fonte ou hash/)
 })
+
+test('confere resposta e exige registros separados de revisão e aprovação', () => {
+  const copia = structuredClone(catalogo)
+  const g = copia.gabaritos.find(g => g.situacao === 'valida' && g.resolucao)!
+  assert.ok(g.situacao === 'valida' && g.resolucao)
+  const r = g.resolucao
+  r.resposta = g.resposta === 'A' ? 'B' : 'A'
+  assert.throws(() => validar(copia), /Resolução divergente/)
+  r.resposta = g.resposta
+  r.estado = 'aprovada'
+  assert.throws(() => validar(copia), /revisão matemática/)
+  r.revisaoMatematica = 'parecer-1'
+  r.aprovacaoEditorial = 'parecer-1'
+  assert.throws(() => validar(copia), /aprovação editorial/)
+  r.aprovacaoEditorial = 'parecer-2'
+  assert.equal(montarBanco(validar(copia)).questoes.find(q => q.id === g.questao)?.comentario, r.texto)
+})

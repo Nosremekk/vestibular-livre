@@ -10133,7 +10133,12 @@
         "pagina": 1
       },
       "situacao": "valida",
-      "resposta": "B"
+      "resposta": "B",
+      "resolucao": {
+        "estado": "gerada",
+        "resposta": "B",
+        "texto": "A fração do grupo O é 1 − 0,25 − 0,25 − 0,30 = 0,20. A fração AB positivo é 0,30 × 0,60 = 0,18. A de O negativo é 0,20 × 0,40 = 0,08. Como os eventos são disjuntos, somam-se as probabilidades, obtendo 0,26."
+      }
     },
     {
       "id": "enem-2026-regular-dia2-azul-149-gabarito",
@@ -10143,7 +10148,12 @@
         "pagina": 1
       },
       "situacao": "valida",
-      "resposta": "A"
+      "resposta": "A",
+      "resolucao": {
+        "estado": "gerada",
+        "resposta": "A",
+        "texto": "Uma taxa média mede quanto foi transferido por unidade de tempo. Se V é o volume de dados e t a duração, a taxa é V/t. A unidade de dados fica no numerador e a de tempo no denominador."
+      }
     },
     {
       "id": "enem-2026-regular-dia2-azul-150-gabarito",
@@ -10153,7 +10163,12 @@
         "pagina": 1
       },
       "situacao": "valida",
-      "resposta": "A"
+      "resposta": "A",
+      "resolucao": {
+        "estado": "gerada",
+        "resposta": "A",
+        "texto": "Uma pirâmide de base com n lados tem n arestas na base e n laterais. Logo, 2n = 10 e n = 5. A pirâmide tem seis faces e o prisma tem sete. As duas bases coladas ficam internas. Restam 6 + 7 − 2 = 11 faces."
+      }
     },
     {
       "id": "enem-2026-regular-dia2-azul-151-gabarito",
@@ -10163,7 +10178,12 @@
         "pagina": 1
       },
       "situacao": "valida",
-      "resposta": "B"
+      "resposta": "B",
+      "resolucao": {
+        "estado": "gerada",
+        "resposta": "B",
+        "texto": "O lado de C a D tem vetor (−2, 4) e ponto médio (6, 5). Girando metade desse vetor em 90 graus para o interior, obtemos (−2, −1). O centro é (4, 4). O quadrado do raio até C é (7 − 4)² + (3 − 4)² = 10. A circunferência mínima passa pelos vértices e tem equação (x − 4)² + (y − 4)² = 10."
+      }
     },
     {
       "id": "enem-2026-regular-dia2-azul-152-gabarito",
@@ -10173,7 +10193,12 @@
         "pagina": 1
       },
       "situacao": "valida",
-      "resposta": "D"
+      "resposta": "D",
+      "resolucao": {
+        "estado": "gerada",
+        "resposta": "D",
+        "texto": "Se c e f são os preços por sabor, temos 6c + 15f = 780 e 5c + 8f = 470. Dividindo a primeira por 3 e multiplicando por 5, obtemos 10c + 25f = 1.300. Subtraindo o dobro da segunda, 9f = 360. Logo f = 40 e c = 30. José vendeu (520 − 4 × 30)/40 = 10 de frango e quatro de calabresa, totalizando 14."
+      }
     },
     {
       "id": "enem-2026-regular-dia2-azul-153-gabarito",
@@ -10342,7 +10367,12 @@
         "pagina": 1
       },
       "situacao": "valida",
-      "resposta": "B"
+      "resposta": "B",
+      "resolucao": {
+        "estado": "gerada",
+        "resposta": "B",
+        "texto": "As cinco distribuições são simétricas em torno de zero. Para cada nota entre −1 e 1, o quadrado do desvio até zero é no máximo 1. Só o usuário 2 concentra todas as notas nos extremos, metade em cada um. Sua variância é 1, a maior possível, e seu desvio padrão também é 1."
+      }
     },
     {
       "id": "enem-2026-regular-dia2-azul-170-gabarito",
@@ -10552,7 +10582,12 @@
         "pagina": 1
       },
       "situacao": "valida",
-      "resposta": "D"
+      "resposta": "D",
+      "resolucao": {
+        "estado": "gerada",
+        "resposta": "D",
+        "texto": "Compare a altura da curva em instantes sucessivos. Até t1 a altura é constante. Entre t1 e t2 ela diminui e depois permanece constante em um nível menor. A queda nesse intervalo não exige que a taxa de variação seja constante."
+      }
     },
     {
       "id": "enem-2025-regular-dia2-azul-146-gabarito",
@@ -10562,7 +10597,12 @@
         "pagina": 1
       },
       "situacao": "valida",
-      "resposta": "B"
+      "resposta": "B",
+      "resolucao": {
+        "estado": "gerada",
+        "resposta": "B",
+        "texto": "Alinhe as casas decimais. A diferença entre os tempos é 10,00 − 9,58 = 0,42 segundo, ou 42 centésimos de segundo."
+      }
     },
     {
       "id": "enem-2025-regular-dia2-azul-147-gabarito",
@@ -10582,7 +10622,12 @@
         "pagina": 1
       },
       "situacao": "valida",
-      "resposta": "C"
+      "resposta": "C",
+      "resolucao": {
+        "estado": "gerada",
+        "resposta": "C",
+        "texto": "Na escala 1 para n, multiplique o comprimento desenhado por n. Na ordem das figuras, os valores reais em centímetros são 9 × 100 = 900, 5 × 300 = 1.500, 5 × 600 = 3.000, 3 × 700 = 2.100 e 2 × 1.000 = 2.000. O maior é o terceiro."
+      }
     },
     {
       "id": "enem-2025-regular-dia2-azul-149-gabarito",
@@ -10702,7 +10747,12 @@
         "pagina": 1
       },
       "situacao": "valida",
-      "resposta": "E"
+      "resposta": "E",
+      "resolucao": {
+        "estado": "gerada",
+        "resposta": "E",
+        "texto": "As assíntotas consecutivas distam 2π. Para a tangente de argumento p(T + m), o período é π/|p|. O ramo crescente dá p = 1/2. O ponto médio entre as assíntotas é T = 5/2, com altura 30. Assim, D = 30 + tg((T − 5/2)/2)."
+      }
     },
     {
       "id": "enem-2025-regular-dia2-azul-161-gabarito",
@@ -10971,7 +11021,12 @@
         "pagina": 1
       },
       "situacao": "valida",
-      "resposta": "A"
+      "resposta": "A",
+      "resolucao": {
+        "estado": "gerada",
+        "resposta": "A",
+        "texto": "Cada colagem duplica a quantidade anterior. Como a primeira etapa já contém três figuras, até a vigésima ocorrem 19 duplicações. O termo pedido é 3 × 2^19."
+      }
     },
     {
       "id": "enem-2024-regular-dia2-azul-143-gabarito",
@@ -10981,7 +11036,12 @@
         "pagina": 1
       },
       "situacao": "valida",
-      "resposta": "D"
+      "resposta": "D",
+      "resolucao": {
+        "estado": "gerada",
+        "resposta": "D",
+        "texto": "A previsão de 500 × 0,60 = 300 meias passou a 300 × 1,50 = 450. Os ingressos renderam 450 × 65 + 50 × 130 = 35.750 reais. Descontando 34.350, sobram 1.400. Faltam 17.000 − 1.400 = 15.600 de lucro. Interpretando os 60% como margem sobre as vendas, cada pessoa deve gastar 15.600 / (0,60 × 500) = 52 reais. Aplicar a taxa ao custo daria outra margem."
+      }
     },
     {
       "id": "enem-2024-regular-dia2-azul-144-gabarito",
@@ -11001,7 +11061,12 @@
         "pagina": 1
       },
       "situacao": "valida",
-      "resposta": "D"
+      "resposta": "D",
+      "resolucao": {
+        "estado": "gerada",
+        "resposta": "D",
+        "texto": "Compare as áreas dos retângulos. A inicial era 110 × 75 = 8.250 m² e a final é 105 × 68 = 7.140 m². A redução foi de 8.250 − 7.140 = 1.110 m²."
+      }
     },
     {
       "id": "enem-2024-regular-dia2-azul-146-gabarito",
@@ -11870,7 +11935,12 @@
         "pagina": 1
       },
       "situacao": "valida",
-      "resposta": "B"
+      "resposta": "B",
+      "resolucao": {
+        "estado": "gerada",
+        "resposta": "B",
+        "texto": "Cada opcional pode estar presente ou ausente. São 2³ = 8 conjuntos, incluindo o vazio. Por cor, há 7 × 2 × 8 = 112 configurações. Oito cores dão 896 e nove dão 1.008. Portanto, nove é o mínimo para chegar a mil."
+      }
     },
     {
       "id": "enem-2022-regular-dia2-azul-143-gabarito",

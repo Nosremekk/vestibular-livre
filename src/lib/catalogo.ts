@@ -45,7 +45,11 @@ const chave = { id, questao: id, fonte: z.strictObject({ documento: id, pagina: 
 const gabarito = z.discriminatedUnion('situacao', [
   z.strictObject({
     ...chave, situacao: z.literal('valida'), resposta: z.enum(['A', 'B', 'C', 'D', 'E']),
-    resolucao: z.strictObject({ estado: z.enum(['gerada', 'revisada', 'aprovada']), texto }).optional(),
+    resolucao: z.strictObject({
+      estado: z.enum(['gerada', 'revisada', 'aprovada']), texto,
+      resposta: z.enum(['A', 'B', 'C', 'D', 'E']).optional(),
+      revisaoMatematica: texto.optional(), aprovacaoEditorial: texto.optional(),
+    }).optional(),
   }),
   z.strictObject({ ...chave, situacao: z.literal('anulada') }),
 ])
@@ -281,6 +285,16 @@ export function validar(entrada: unknown): Catalogo {
   for (const g of dados.gabaritos) {
     conferir('questoes', g.questao)
     if (g.id !== g.questao + '-gabarito') throw Error('Identidade divergente em ' + g.id)
+    if (g.situacao === 'valida' && g.resolucao) {
+      const r = g.resolucao
+      if (r.resposta && r.resposta !== g.resposta) throw Error('Resolução divergente em ' + g.id)
+      if (r.estado !== 'gerada' && (!r.resposta || !r.revisaoMatematica)) {
+        throw Error('Falta revisão matemática em ' + g.id)
+      }
+      if (r.estado === 'aprovada' && (!r.aprovacaoEditorial || r.aprovacaoEditorial === r.revisaoMatematica)) {
+        throw Error('Falta aprovação editorial independente em ' + g.id)
+      }
+    }
     const prova = provas.get(g.questao)!
     const chave = identificar(g.fonte.documento, 'gabarito')
     if (prova.edicao !== chave.edicao) throw Error('Gabarito de outra edição')
