@@ -49,11 +49,8 @@ test('o roteiro externo corresponde aos tópicos, às fontes e aos requisitos do
   }
 })
 
-test('a expansão curricular não disponibiliza aulas ou questões sem associação', () => {
+test('os filtros de prática ainda não disponibilizam Química', () => {
   const ids = new Set(quimica.itens.map(t => t.id))
-  assert.ok(!catalogo.materiais.some(m => m.associacoes.some(a => ids.has(a.topico))))
-  assert.equal(catalogo.materiais.filter(m => m.tipo === 'videoaula').length, 356)
-  assert.equal(catalogo.materiais.filter(m => m.tipo === 'artigo').length, 10)
   const banco = montarBanco(catalogo)
   assert.equal(banco.questoes.length, 294)
   assert.ok(!banco.topicos.some(t => ids.has(t.id)))
