@@ -6,7 +6,7 @@ O Astro compila `src/pages/` em HTML estático. O Caddy serve a versão ativa de
 
 1. A curadoria atualiza `data/catalogo.json` seguindo o [contrato](DATA_SCHEMA.md).
 2. `src/lib/catalogo.ts` define o esquema Zod e infere o tipo TypeScript estrito. Assim, a mesma definição verifica entradas externas e orienta o código. `src/lib/validate.ts` interrompe o build se o catálogo for inválido.
-3. `src/lib/navegacao.ts` calcula os percursos na compilação. Para cada vestibular, usa a primeira edição na ordem do JSON que tenha cobertura. O conjunto de IDs da edição seleciona os tópicos, sem duplicar um tópico que tenha várias evidências. As disciplinas vazias ficam de fora.
+3. `src/lib/navegacao.ts` calcula os percursos na compilação. Para cada vestibular, usa a edição marcada com `curricular: true`. O conjunto de IDs da edição seleciona os tópicos, sem duplicar um tópico que tenha várias evidências. As disciplinas vazias ficam de fora.
 4. Dentro da disciplina, os eixos seguem a ordem de primeira ocorrência no catálogo. A lista e os links anterior e próximo usam a mesma ordem, com filhos imediatamente após o pai. Um filho cujo pai não integra o mesmo grupo aparece na raiz desse grupo.
 5. O Astro entrega HTML e CSS. Há módulos de navegador separados para o progresso e a montagem de listas. A validação, o catálogo completo e o cálculo de rotas ficam no build.
 
@@ -48,7 +48,7 @@ A leitura descarta dados malformados. IDs desconhecidos não entram no indicador
 
 ## Ampliação do catálogo
 
-Siga o [contrato](DATA_SCHEMA.md). Registre vestibular, edição e disciplina, reutilize os IDs de tópicos aplicáveis e ligue cada tópico à edição por cobertura. Ordene as edições com a desejada primeiro.
+Siga o [contrato](DATA_SCHEMA.md). Registre vestibular, edição e disciplina, reutilize os IDs de tópicos aplicáveis e ligue cada tópico à edição por cobertura. Marque apenas a edição curricular vigente. A ordem do histórico não participa da escolha. Associe cada eixo à sua disciplina por ID. O mesmo rótulo pode aparecer em duas disciplinas sem compartilhar o filtro.
 
 Siga a [curadoria de materiais](RESOURCE_CURATION.md) e preencha `materiais[].associacoes`. Na compilação, `materiaisDoTopico` filtra por ID global e ordena por prioridade local, preservando a ordem do catálogo em empates. A primeira indicação é visível. As demais ficam em **Mais aulas**, agrupadas por prioridade, com resoluções ao final. A página gera links diretos com autoria e indicação de saída. Caminhos relativos apontam para `/acervo/`. O build valida os pareceres em `revisoesMateriais`. Os estados de verificação, pareceres e justificativas ficam fora do HTML. O site não incorpora mídia nem consulta plataformas externas. Execute `npm run verify` e confira as novas rotas em `npm run preview`.
 
@@ -58,7 +58,7 @@ O executor nativo do Node lê os testes TypeScript em `tests/`. A verificação 
 
 O [inventário](SOURCES.md) registra a vigência por edição. O objeto guarda a passagem oficial. A cobertura liga o objeto ao tópico canônico e qualifica as interpretações sobre habilidades. Essa direção permite reutilizar tópicos sem manter índices recíprocos. O validador calcula a cobertura sobre os objetos de cada documento após conferir o estado de revisão e os vínculos.
 
-A conferência opcional em `scripts/audit/enem_matematica.py` compara uma cópia local com os registros da área. O [extrator de questões](QUESTION_CURATION.md) processa localmente provas e gabaritos do Inep. Os metadados revistos entram no catálogo. A classificação histórica não cria registros de cobertura nem rotas. Assim, as edições históricas não interferem no currículo ativo ou no progresso.
+A conferência opcional em `scripts/audit/enem_matematica.py` compara uma cópia local com os registros da área. Para Física e os descritores compartilhados de Natureza, execute `python scripts/audit/enem_fisica.py CAMINHO_DO_PDF`. O [extrator de questões](QUESTION_CURATION.md) processa localmente provas e gabaritos do Inep. Os metadados revistos entram no catálogo. A classificação histórica não cria registros de cobertura nem rotas. Assim, as edições históricas não interferem no currículo ativo ou no progresso.
 
 O build e os testes do site dispensam os PDFs de origem, Python, Poppler e acesso aos portais. A integração contínua também testa o gerador com arte própria.
 

@@ -12,8 +12,8 @@ A interface, os IDs globais, o progresso e o seletor permitem reutilização. An
 
 ## O que precisa de adaptação
 
-- A navegação escolhe a primeira edição com cobertura. Garantir a edição curricular correta antes de acrescentar históricas. Evitar colisões globais de IDs e testar nomes iguais de eixo em disciplinas distintas. O lote atual agrupa pelo texto do eixo e pode misturá-los. Para expansão, usar a combinação disciplina e eixo ou um identificador próprio.
-- O extrator atual espera nomes de arquivos do segundo dia, caderno 7 e estrutura de Matemática. Separar parâmetros de documento e leitores por formato. Não copiar o catálogo, as rotas ou a lógica de progresso. O validador aceita uma referência por edição, modalidade, dia e tipo, respostas A–E ou anulação. Provas discursivas, cadernos alternativos e opções de língua exigem contrato e testes próprios.
+- A edição marcada como curricular rege a navegação. Os lotes usam IDs de eixo, inclusive para nomes iguais em disciplinas distintas. Preservar a marca de vigência ao acrescentar históricas.
+- O extrator atual espera nomes de arquivos do segundo dia, caderno 7 e reconhece as faixas de Matemática e Natureza pela capa. Novos formatos exigem conferir identificação, intervalos, colunas e localizadores. Não copiar o catálogo, as rotas ou a lógica de progresso. O validador aceita uma referência por edição, modalidade, dia e tipo, respostas A–E ou anulação. Provas discursivas, cadernos alternativos e opções de língua exigem contrato e testes próprios.
 - O compositor recorta regiões e a camada textual usa fontes PDF básicas. Validar símbolos, notação científica e quebras antes de liberar comentários. A seleção combinada foi testada com outra origem simulada. Ainda não há segundo vestibular real indexado.
 
 ## Matemática de 2009 a 2021

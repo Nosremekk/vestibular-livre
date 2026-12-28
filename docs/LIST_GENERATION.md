@@ -38,14 +38,14 @@ Instale o Poppler da distribuição para os testes e os recortes. No Debian ou U
 python -m scripts.lists.generate --predefinidas
 python -m scripts.lists.generate --lista geometria-plana --saida output/lists/geometria.pdf
 python -m scripts.lists.generate --vestibulares enem --disciplinas matematica \
-  --eixos "Probabilidade" "Estatística" --anos 2022 2024-2026 --quantidade 12 \
+  --eixos matematica-probabilidade matematica-estatistica --anos 2022 2024-2026 --quantidade 12 \
   --ordem aleatoria --secundarios --gabarito simples --saida output/lists/dados.pdf
 python -m scripts.lists.generate --topicos areas proporcoes --ordem cronologica \
   --modo integral --gabarito comentado --saida output/lists/revisao.pdf
 ```
 
 - `--predefinidas` gera os PDFs públicos de referência com gabarito simples em `public/listas/`. Para ensaiar, use `--saida` com outro diretório. `--lista` escolhe uma sequência pelo ID. As duas opções usam a ordem editorial do catálogo e excluem filtros adicionais.
-- A seleção personalizada aceita vários valores separados por espaços. Use IDs de vestibulares, disciplinas e tópicos e os nomes exatos dos eixos. Sem quantidade, a CLI inclui todos os resultados. Sem caminho, grava `output/lists/lista.pdf`. Evite reutilizar o caminho de um arquivo que deseja preservar.
+- A seleção personalizada aceita vários valores separados por espaços. Use IDs de vestibulares, disciplinas e tópicos e IDs de eixo. Nomes legados só são aceitos quando inequívocos entre as opções elegíveis selecionadas. Sem quantidade, a CLI inclui todos os resultados. Sem caminho, grava `output/lists/lista.pdf`. Evite reutilizar o caminho de um arquivo que deseja preservar.
 - O relatório local `*.revisao.json` associa número sequencial, ID, modo efetivo e motivo da referência. Fica ao lado do PDF ou em `output/revisao/` para o lote público. Os relatórios e os arquivos locais de pesquisa ficam fora do Git.
 
 ## Seleção compartilhada

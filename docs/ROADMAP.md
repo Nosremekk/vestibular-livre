@@ -26,3 +26,7 @@
 ## 08I — Consolidação de Matemática
 
 [Revisão automatizada das 16 resoluções, PDFs e produção](reports/08i-consolidacao.md) concluída. Permanecem pendentes revisão humana, aprovação editorial, direitos de reprodução e verificação audiovisual. O [plano de expansão](EXPANSION.md) inclui 2009–2021 sem importar provas.
+
+## 09A — Currículo de Física
+
+[Mapeamento de Física e adaptações para múltiplas disciplinas](reports/09a-fisica.md). Navegação e progresso disponíveis no build. As candidatas a videoaulas e a triagem de Natureza são preliminares. Aulas e banco de questões de Física ficam para revisão posterior.

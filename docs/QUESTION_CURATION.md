@@ -24,11 +24,15 @@ python3 scripts/audit/questoes_enem.py "$ano" \
 
 Para uma edição nova, omita `--conferir data/catalogo.json` na primeira leitura. A saída JSON temporária contém os hashes, a edição, os números, os localizadores e o gabarito. O script não grava no catálogo. Uma falha produz código de saída diferente de zero. Descarte saídas incompletas.
 
-- O extrator reconhece o formato auditado de 136 a 180 pela capa. Localiza cabeçalhos mesmo com letras espaçadas. Usa a ordem dos números porque a extração por linha intercala colunas.
-- `inicio` e `fimExclusivo` usam página física do PDF, linha e coluna do texto em modo layout, a partir de 1. O próximo cabeçalho delimita o fim lógico. Para a última questão, o limite é o início da contracapa. As coordenadas não servem para recortar texto linearmente. Mudanças de coluna podem fazer a linha diminuir na mesma página.
-- O gabarito vem da última coluna numerada de cada linha. Vincule por número. Nunca complete uma lacuna por cálculo. Preserve a anulação sem alternativa, inclusive quando a questão admitir classificação temática.
-- Cabeçalhos ou respostas ausentes, repetidos, fora da faixa ou saltos de páginas exigem investigação. Confira a capa visualmente mesmo com extração bem-sucedida. Em 2023 o ano da prova não aparece na camada de texto.
+- O extrator lê da capa a faixa de cada área. No recorte 2022–2026, `--area matematica` (padrão) usa 136–180 e `--area natureza` usa 91–135. Localiza cabeçalhos mesmo com letras espaçadas. Usa a ordem dos números porque a extração por linha intercala colunas.
+- `inicio` e `fimExclusivo` usam página física do PDF, linha e coluna do texto em modo layout, a partir de 1. O próximo cabeçalho delimita o fim lógico. Na transição entre áreas, o primeiro cabeçalho seguinte delimita o último item da área anterior. No fim do caderno vale a contracapa. As coordenadas não servem para recortar texto linearmente. Mudanças de coluna podem fazer a linha diminuir na mesma página.
+- O leitor percorre os pares número e resposta nas duas colunas e retém somente a faixa solicitada. Vincule por número. Nunca complete uma lacuna por cálculo. Preserve a anulação sem alternativa, inclusive quando a questão admitir classificação temática.
+- Cabeçalhos ou respostas ausentes ou repetidos dentro da faixa e saltos de páginas exigem investigação. Confira a capa visualmente mesmo com extração bem-sucedida. Em 2023 o ano da prova não aparece na camada de texto.
 - Abra as páginas originais e confira todos os limites, as duas colunas, figuras, tabelas, fórmulas, unidades e alternativas. Nas cinco provas cada questão coube numa página. O modo de conferência exige essa condição e compara o par de hashes, números, páginas, situação e resposta com o catálogo. Para um novo formato ou item em várias páginas, revise o extrator e os testes antes de importar.
+
+## Triagem de Ciências da Natureza
+
+Para a leitura exploratória troque `--conferir data/catalogo.json` por `--area natureza`. A saída é temporária. Cada ID inicia com triagem pendente. Opcionalmente forneça `--pareceres CAMINHO_JSON`, um objeto indexado pelo ID permanente. Cada valor contém `disciplinas` com um ou mais códigos distintos entre fisica, quimica e biologia, e `motivo` com a justificativa. Um código marca triagem disciplinar e vários marcam interdisciplinar. Não classificar pelo assunto superficial ou pela posição. Conferir o conhecimento necessário lendo o original. Não gravar a estrutura de triagem no catálogo. Após revisão futura, usar um tópico principal e os secundários essenciais na mesma questão, sem repetir o ID. O modo de conferência integral requer que toda a faixa esteja catalogada.
 
 ## Classificação e revisão
 
