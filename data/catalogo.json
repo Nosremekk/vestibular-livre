@@ -9358,6 +9358,2412 @@
           "justificativa": "Resolve um item do Enem comparando duas decomposições de uma figura em áreas conhecidas."
         }
       ]
+    },
+    {
+      "id": "fisica-video-4f786e763745574a423763",
+      "nome": "Notação científica",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Oxnv7EWJB7c",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-estimativas",
+          "prioridade": "principal",
+          "justificativa": "Reconhecimento de potências inteiras de dez em contextos aplicados."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-3735324b575756485f5655",
+      "nome": "Videoaula sobre Sistema Internacional de Unidades (SI)",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=752KWWVH_VU",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-unidades",
+          "prioridade": "principal",
+          "justificativa": "Explica a padronização de unidades de diferentes grandezas."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-5773757a75396170665263",
+      "nome": "Videoaula sobre Conversão de Unidades de Medida",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Wsuzu9apfRc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-unidades",
+          "prioridade": "complementar",
+          "justificativa": "Trabalha conversões na resolução de problemas de Física."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-65427a5031434c48516d63",
+      "nome": "Medições e incertezas associadas",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=eBzP1CLHQmc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-investigacao",
+          "prioridade": "principal",
+          "justificativa": "Trata da obtenção e comunicação de dados experimentais com incertezas."
+        },
+        {
+          "topico": "fisica-medidas",
+          "prioridade": "complementar",
+          "justificativa": "Introduz incertezas e tratamento estatístico das medições."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-756c4b304d6b54584b4c4d",
+      "nome": "Física - 1ª Série - Análise Movimento Uniforme",
+      "tipo": "videoaula",
+      "autor": "Sedu-ES · EscoLAR",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ulK0MkTXKLM",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-investigacao",
+          "prioridade": "complementar",
+          "justificativa": "Usa medidas do movimento uniforme para construir tabelas e gráficos."
+        },
+        {
+          "topico": "fisica-graficos",
+          "prioridade": "principal",
+          "justificativa": "Passa da demonstração de movimento uniforme para tabelas e gráficos."
+        },
+        {
+          "topico": "fisica-movimento",
+          "prioridade": "principal",
+          "justificativa": "Representa medidas do movimento uniforme por tabelas e gráficos."
+        },
+        {
+          "topico": "fisica-mu",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta análise tabular, gráficos e exercícios de fixação."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-7a4a585a313166305f4273",
+      "nome": "Medição de massas e volumes",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=zJXZ11f0_Bs",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-medidas",
+          "prioridade": "principal",
+          "justificativa": "Orienta a escolha de instrumentos para medir massa e volume."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-5679527849585956677859",
+      "nome": "Gráficos de velocidade-tempo. Aceleração. Unidades de aceleração",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=VyRxIXYVgxY",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-graficos",
+          "prioridade": "complementar",
+          "justificativa": "Propõe construir e interpretar gráficos de velocidade por tempo."
+        },
+        {
+          "topico": "fisica-aceleracao",
+          "prioridade": "complementar",
+          "justificativa": "Aplica aceleração média à interpretação de gráficos de velocidade."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-6c65786c58365075724955",
+      "nome": "Videoaula sobre Vetores",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=lexlX6PurIU",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-vetores",
+          "prioridade": "principal",
+          "justificativa": "Apresenta características das grandezas vetoriais."
+        },
+        {
+          "topico": "fisica-operacoes-vetores",
+          "prioridade": "complementar",
+          "justificativa": "Introduz propriedades usadas nas operações vetoriais."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-776f754868385773763955",
+      "nome": "Força. Grandezas escalares e vetoriais. Unidades de força.",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=wouHh8Wsv9U",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-vetores",
+          "prioridade": "complementar",
+          "justificativa": "Representa força por vetor e mede sua intensidade com dinamômetro."
+        },
+        {
+          "topico": "fisica-diagramas",
+          "prioridade": "complementar",
+          "justificativa": "Mostra como representar uma força por vetor."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-767862434159796a59706b",
+      "nome": "Física - 1ª Série - Conceitos básicos de Cinemática",
+      "tipo": "videoaula",
+      "autor": "Sedu-ES · EscoLAR",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=vxbCAYyjYpk",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-posicao",
+          "prioridade": "principal",
+          "justificativa": "Introduz referencial, trajetória, repouso e espaço."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-534951614c554a41355973",
+      "nome": "Rapidez média. Velocidade média. Unidades de velocidade",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=SIQaLUJA5Ys",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-posicao",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona distância e rapidez média em trajetos retilíneos."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-3736304f41524e50543667",
+      "nome": "Videoaula sobre velocidade relativa",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=760OARNPT6g",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-posicao",
+          "prioridade": "complementar",
+          "justificativa": "Discute o movimento relativo de dois corpos."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-45694b77767875496d5838",
+      "nome": "Física 1ª Série - Movimento Uniformemente Variado (MUV)",
+      "tipo": "videoaula",
+      "autor": "Sedu-ES · EscoLAR",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=EiKwvxuImX8",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-aceleracao",
+          "prioridade": "principal",
+          "justificativa": "Discute aceleração média, queda livre e movimentos retardados."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-3445514849504745615163",
+      "nome": "Física - 1ª Série - Função horária do Movimento Uniformemente Variado (MUV)",
+      "tipo": "videoaula",
+      "autor": "Sedu-ES · EscoLAR",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=4EQHIPGEaQc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-movimento",
+          "prioridade": "complementar",
+          "justificativa": "Apresenta funções de velocidade e posição com aceleração constante."
+        },
+        {
+          "topico": "fisica-muv",
+          "prioridade": "principal",
+          "justificativa": "Trabalha as funções horárias de posição e velocidade no MUV."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-45322d3358564363627263",
+      "nome": "Gráficos de velocidade-tempo. Movimentos retilíneos uniforme, acelerado e retardado",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=E2-3XVCcbrc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-movimento",
+          "prioridade": "complementar",
+          "justificativa": "Classifica movimentos retilíneos por gráficos de velocidade sem inversão de sentido."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-61465f4649593351493073",
+      "nome": "Física - 1ª Série - Função horária do Movimento Uniforme",
+      "tipo": "videoaula",
+      "autor": "Sedu-ES · EscoLAR",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=aF_FIY3QI0s",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-mu",
+          "prioridade": "principal",
+          "justificativa": "Constrói a função horária a partir de demonstração experimental."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-5056464f71413276636959",
+      "nome": "Videoaula sobre Equação de Torricelli",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=PVFOqA2vciY",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-muv",
+          "prioridade": "complementar",
+          "justificativa": "Aplica a equação de Torricelli sem depender do tempo."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-375676765676494f4d5138",
+      "nome": "Videoaula com Dicas para Resolver Exercícios de MUV e Queda Livre",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=7VvvVvIOMQ8",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-muv",
+          "prioridade": "complementar",
+          "justificativa": "Discute estratégias matemáticas para problemas de queda livre e MUV."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-4145673937683531556e4d",
+      "nome": "Videoaula sobre Primeira Lei de Newton - Inércia",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=AEg97h51UnM",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-inercia",
+          "prioridade": "principal",
+          "justificativa": "Apresenta a tendência de conservar o estado de movimento pela primeira lei."
+        },
+        {
+          "topico": "fisica-newton",
+          "prioridade": "complementar",
+          "justificativa": "Explica o princípio da inércia."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-796d396676386670395f77",
+      "nome": "Forças e Movimentos: Leis da Dinâmica de Newton",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ym9fv8fp9_w",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-newton",
+          "prioridade": "principal",
+          "justificativa": "Aplica as leis à previsão de movimentos e a dispositivos de segurança."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-6834795061765362694d77",
+      "nome": "Videoaula sobre Segunda Lei de Newton - Princípio Fundamental da Dinâmica",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=h4yPavSbiMw",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-newton",
+          "prioridade": "complementar",
+          "justificativa": "Desenvolve o princípio fundamental da dinâmica."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-356e774b576e7850676f51",
+      "nome": "Videoaula sobre Terceira Lei de Newton - Ação e Reação",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=5nwKWnxPgoQ",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-newton",
+          "prioridade": "complementar",
+          "justificativa": "Discute ação e reação e a identificação dos pares."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-5a6948383977586f446f45",
+      "nome": "Videoaula sobre força peso",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ZiH89wXoDoE",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-peso",
+          "prioridade": "principal",
+          "justificativa": "Explica a atuação do peso e sua relação com a gravidade."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-35796d71676c5571357a63",
+      "nome": "As forças gravíticas",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=5ymqglUq5zc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-peso",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona peso e massa experimentalmente e examina a distância ao centro da Terra."
+        },
+        {
+          "topico": "fisica-gravitacao",
+          "prioridade": "complementar",
+          "justificativa": "Investiga a redução do peso com a distância ao centro terrestre."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-6349764a73436739547573",
+      "nome": "Videoaula sobre força normal",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=cIvJsCg9Tus",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-contato",
+          "prioridade": "principal",
+          "justificativa": "Explica a reação normal de uma superfície comprimida."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-3149654457373149716359",
+      "nome": "Videoaula sobre força de atrito",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=1IeDW71IqcY",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-contato",
+          "prioridade": "complementar",
+          "justificativa": "Discute atrito e dissipação entre superfícies."
+        },
+        {
+          "topico": "fisica-forcas-energia",
+          "prioridade": "complementar",
+          "justificativa": "Exemplifica a dissipação pela força de atrito."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-5564574571656e376c7467",
+      "nome": "Videoaula sobre força de tração",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=UdWEqen7ltg",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-contato",
+          "prioridade": "complementar",
+          "justificativa": "Identifica a tração transmitida por fios, cabos e cordas."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-393869734c57306b51494d",
+      "nome": "Videoaula sobre Plano Inclinado / Parte 1",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=98isLW0kQIM",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-diagramas",
+          "prioridade": "complementar",
+          "justificativa": "Identifica forças em um plano inclinado e relaciona a resultante à aceleração."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-4162666873727934474645",
+      "nome": "Videoaula sobre força centrípeta",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Abfhsry4GFE",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-circular",
+          "prioridade": "principal",
+          "justificativa": "Relaciona a força dirigida ao centro à mudança de direção da velocidade."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-7a37524964736836633055",
+      "nome": "Videoaula sobre aceleração centrípeta",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=z7RIdsh6c0U",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-circular",
+          "prioridade": "complementar",
+          "justificativa": "Introduz a aceleração centrípeta como variação da velocidade."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-4a34795072506e4e2d4367",
+      "nome": "Videoaula sobre Quantidade de Movimento",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=J4yPrPnN-Cg",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-momento",
+          "prioridade": "principal",
+          "justificativa": "Apresenta a definição e o cálculo da quantidade de movimento."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-4c5033542d47344a734c45",
+      "nome": "Videoaula sobre Teorema do Impulso",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=LP3T-G4JsLE",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-impulso",
+          "prioridade": "principal",
+          "justificativa": "Relaciona o teorema do impulso à quantidade de movimento."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-2d4e585551715265615073",
+      "nome": "Tipos fundamentais de energia - Energia interna",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=-NXUQqReaPs",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-centro",
+          "prioridade": "complementar",
+          "justificativa": "Analisa transferências de energia quando um sistema pode ser reduzido ao centro de massa."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-4d375448786c696d515f49",
+      "nome": "Videoaula sobre Torque",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=M7THxlimQ_I",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-torque",
+          "prioridade": "principal",
+          "justificativa": "Usa simulação para explicar o momento de uma força."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-757567546f6568486a4e59",
+      "nome": "Videoaula: como um navio flutua?",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=uugToehHjNY",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-empuxo",
+          "prioridade": "principal",
+          "justificativa": "Parte da flutuação de um navio para explicar o empuxo."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-705377577a705759583638",
+      "nome": "A impulsão. A lei de Arquimedes.",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=pSwWzpWYX68",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-empuxo",
+          "prioridade": "alternativa",
+          "justificativa": "Verifica experimentalmente a lei de Arquimedes em condições de flutuação e afundamento."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-453666517a4472764a7763",
+      "nome": "Videoaula sobre trabalho de uma força",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=E6fQzDrvJwc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-trabalho",
+          "prioridade": "principal",
+          "justificativa": "Ensina a calcular e interpretar o trabalho de uma força."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-2d4159746c505444386c77",
+      "nome": "Transferência de energia. Calor. Trabalho",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=-AYtlPTD8lw",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-trabalho",
+          "prioridade": "complementar",
+          "justificativa": "Discute transferência de energia entre sistemas pela ação de forças."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-346941625f6b537a65456f",
+      "nome": "Forças, movimentos e energia: formas básicas de energia",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=4iAb_kSzeEo",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-energias",
+          "prioridade": "principal",
+          "justificativa": "Analisa transformações entre energia potencial gravitacional e cinética."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-397672694a5969546d6267",
+      "nome": "Videoaula sobre Física no Enem: Energia Mecânica",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=9vriJYiTmbg",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-energias",
+          "prioridade": "alternativa",
+          "justificativa": "Aborda conversões entre formas de energia mecânica."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-796f466538674943785773",
+      "nome": "Trabalho do peso e variação da energia potencial gravítica",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=yoFe8gICxWs",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-gravitacional",
+          "prioridade": "principal",
+          "justificativa": "Aplica a relação entre trabalho do peso e variação de energia potencial gravitacional."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-62524670644a6546316755",
+      "nome": "Videoaula sobre Conservação da Energia Mecânica",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=bRFpdJeF1gU",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-conservacao",
+          "prioridade": "principal",
+          "justificativa": "Explora a conservação da energia mecânica com um simulador."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-6a4a307045764f65505559",
+      "nome": "Forças não conservativas e variação da energia mecânica",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=jJ0pEvOePUY",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-conservacao",
+          "prioridade": "complementar",
+          "justificativa": "Examina variações da energia mecânica na presença de forças não conservativas."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-77385958455164595a6f59",
+      "nome": "Videoaula sobre Conservação de Energia Mecânica : Resolução de Exercícios",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=w8YXEQdYZoY",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-conservacao",
+          "prioridade": "resolucao",
+          "justificativa": "Resolve dois exercícios de conservação da energia mecânica."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-5337726359327756584741",
+      "nome": "Forças conservativas e não conservativas",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=S7rcY2wVXGA",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-forcas-energia",
+          "prioridade": "principal",
+          "justificativa": "Relaciona trabalho e variações de energia ao comparar forças conservativas e não conservativas."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-6967765a72503662675f34",
+      "nome": "Videoaula sobre Satélite Artificial",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=igvZrP6bg_4",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-gravitacao",
+          "prioridade": "complementar",
+          "justificativa": "Discute a velocidade de satélites e o lançamento em órbita."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-31644259697871496f5955",
+      "nome": "Videoaula sobre Leis de Kepler",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=1dBYixqIoYU",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-kepler",
+          "prioridade": "principal",
+          "justificativa": "Apresenta as três leis de Kepler em contexto histórico."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-796d69513537395a777130",
+      "nome": "O nosso Universo. Teoria do Big Bang. Galáxias. Via Láctea",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ymiQ579Zwq0",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-universo",
+          "prioridade": "principal",
+          "justificativa": "Descreve a origem e evolução do Universo pela teoria do Big Bang."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-7576377751465859494e59",
+      "nome": "Transferência de energia: calor e temperatura",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=uv7wQFXYINY",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-temperatura",
+          "prioridade": "principal",
+          "justificativa": "Distingue calor de temperatura por exemplos de transferência de energia."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-44413932586b57726b3351",
+      "nome": "Videoaula sobre Temperatura",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=DA92XkWrk3Q",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-temperatura",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona temperatura à construção de termômetros."
+        },
+        {
+          "topico": "fisica-escalas",
+          "prioridade": "complementar",
+          "justificativa": "Contextualiza as escalas pela construção de um termômetro."
+        },
+        {
+          "topico": "fisica-cotidiano",
+          "prioridade": "complementar",
+          "justificativa": "Explicita a construção de um instrumento de medida de temperatura."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-4a75465f636d46792d2d51",
+      "nome": "Videoaula sobre Conversão entre Escalas Termométricas",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=JuF_cmFy--Q",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-escalas",
+          "prioridade": "principal",
+          "justificativa": "Trabalha conversão de escalas e distingue temperatura de variação de temperatura."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-56635461735a3468775638",
+      "nome": "Sistemas termodinâmicos - Transferências de energia por calor",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=VcTasZ4hwV8",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-transferencia",
+          "prioridade": "principal",
+          "justificativa": "Apresenta sistemas termodinâmicos e mecanismos de transferência de energia."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-436751795164385f41514d",
+      "nome": "Videoaula sobre Transmissão de Calor",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=CgQyQd8_AQM",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-transferencia",
+          "prioridade": "complementar",
+          "justificativa": "Compara condução, convecção e irradiação."
+        },
+        {
+          "topico": "fisica-conducao",
+          "prioridade": "principal",
+          "justificativa": "Situa a condução frente à convecção e à irradiação."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-345a42755f5a576f6d7934",
+      "nome": "Videoaula sobre calor específico (termologia/calorimetria)",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=4ZBu_ZWomy4",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-calorimetria",
+          "prioridade": "principal",
+          "justificativa": "Introduz o conceito de calor específico."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-5950376f385a4e79475455",
+      "nome": "Primeira Lei da Termodinâmica",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=YP7o8ZNyGTU",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-calorimetria",
+          "prioridade": "complementar",
+          "justificativa": "Aplica o calor específico em balanços de energia."
+        },
+        {
+          "topico": "fisica-fase",
+          "prioridade": "complementar",
+          "justificativa": "Trabalha balanços de energia em transições de fase."
+        },
+        {
+          "topico": "fisica-leis-termo",
+          "prioridade": "principal",
+          "justificativa": "Trabalha balanços de energia pela primeira lei."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-534f6e5072444454353859",
+      "nome": "Condução, convecção e radiação",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=SOnPrDDT58Y",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-conducao",
+          "prioridade": "alternativa",
+          "justificativa": "Propõe distinguir os mecanismos de transferência por calor."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-68745a35774f4544395a45",
+      "nome": "Videoaula sobre Dilatação Térmica",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=htZ5wOED9ZE",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-dilatacao",
+          "prioridade": "principal",
+          "justificativa": "Explica dilatação linear e contração dos materiais."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-6e5a796d354b71316a7355",
+      "nome": "Videoaula sobre Dilatação Superficial e Volumétrica",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=nZym5Kq1jsU",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-dilatacao",
+          "prioridade": "complementar",
+          "justificativa": "Estende a discussão para área e volume."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-356c424f4c74496e355973",
+      "nome": "Videoaula sobre Lâminas Bimetálicas",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=5lBOLtIn5Ys",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-dilatacao",
+          "prioridade": "complementar",
+          "justificativa": "Aplica a dilatação ao encurvamento de lâminas bimetálicas."
+        },
+        {
+          "topico": "fisica-cotidiano",
+          "prioridade": "principal",
+          "justificativa": "Explica a curvatura de uma lâmina bimetálica com o aquecimento."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-624c3969572d486c484451",
+      "nome": "Videoaula sobre calor latente",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=bL9iW-HlHDQ",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-fase",
+          "prioridade": "principal",
+          "justificativa": "Relaciona calor latente à mudança de estado físico."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-4c7754586c354863364c51",
+      "nome": "Videoaula sobre Calor",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=LwTXl5Hc6LQ",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-fase",
+          "prioridade": "complementar",
+          "justificativa": "Contrasta calor sensível e latente."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-5a55684c563459374f6b51",
+      "nome": "Ciclo da água",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ZUhLV4Y7OkQ",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-agua",
+          "prioridade": "principal",
+          "justificativa": "Identifica as mudanças de estado que ocorrem no ciclo da água."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-67756833417866746e3430",
+      "nome": "Segunda Lei da Termodinâmica: degradação da energia e rendimento",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=guh3Axftn40",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-leis-termo",
+          "prioridade": "complementar",
+          "justificativa": "Discute espontaneidade, energia útil e rendimento pela segunda lei."
+        },
+        {
+          "topico": "fisica-maquinas",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona rendimento e degradação da energia."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-664c666430503445584859",
+      "nome": "Videoaula sobre Máquinas Térmicas e o Ciclo de Carnot",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=fLfd0P4EXHY",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-maquinas",
+          "prioridade": "principal",
+          "justificativa": "Explica características das máquinas térmicas e o ciclo de Carnot."
+        },
+        {
+          "topico": "fisica-carnot",
+          "prioridade": "principal",
+          "justificativa": "Apresenta o ciclo de Carnot no estudo das máquinas térmicas."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-745063726e4b7462563851",
+      "nome": "Videoaula sobre Classificação das Ondas",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=tPcrnKtbV8Q",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-ondas",
+          "prioridade": "principal",
+          "justificativa": "Introduz a noção de onda e suas classificações."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-4e4f554b62657839583467",
+      "nome": "O som: fenómenos ondulatórios, ondas sonoras, fontes e recetores de som",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=NOUKbex9X4g",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-ondas",
+          "prioridade": "complementar",
+          "justificativa": "Investiga como uma vibração se propaga na água, em cordas ou molas."
+        },
+        {
+          "topico": "fisica-som",
+          "prioridade": "principal",
+          "justificativa": "Relaciona vibração, fonte sonora e propagação de uma onda de pressão."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-6b6d5f7974503049536b4d",
+      "nome": "Videoaula sobre Elementos de uma Onda",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=km_ytP0ISkM",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-oscilacoes",
+          "prioridade": "principal",
+          "justificativa": "Explora elementos de uma onda por simulação."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-7a54694972474f42785841",
+      "nome": "Videoaula sobre Equação fundamental da ondulatória",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=zTiIrGOBxXA",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-oscilacoes",
+          "prioridade": "complementar",
+          "justificativa": "Aplica a frequência na equação de propagação."
+        },
+        {
+          "topico": "fisica-propagacao",
+          "prioridade": "principal",
+          "justificativa": "Relaciona frequência, comprimento de onda e velocidade em exemplos práticos."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-6d4e564a6e475470763249",
+      "nome": "Videoaula sobre velocidade do som",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=mNVJnGTpv2I",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-meios",
+          "prioridade": "principal",
+          "justificativa": "Compara a velocidade do som em diferentes meios."
+        },
+        {
+          "topico": "fisica-som",
+          "prioridade": "complementar",
+          "justificativa": "Examina a velocidade do som em diferentes meios e a ausência de propagação no vácuo."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-5f576947536c655456664d",
+      "nome": "A Luz: propagação e ondas",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=_WiGSleTVfM",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-meios",
+          "prioridade": "complementar",
+          "justificativa": "Contrasta a propagação da luz sem meio material com os exemplos mecânicos."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-38484f3137517562317934",
+      "nome": "Videoaula sobre Refração e Reflexão de Ondas em Cordas",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=8HO17Qub1y4",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-reflexao",
+          "prioridade": "principal",
+          "justificativa": "Usa simulação para distinguir reflexão e refração de ondas."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-375a79467659714773366b",
+      "nome": "Videoaula sobre Refração da Luz / Parte 1",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=7ZyFvYqGs6k",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-reflexao",
+          "prioridade": "complementar",
+          "justificativa": "Aplica refração à luz e introduz o índice de refração."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-4541665154626337454f77",
+      "nome": "Videoaula sobre reflexão da luz",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=EAfQTbc7EOw",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-reflexao",
+          "prioridade": "complementar",
+          "justificativa": "Explica os tipos e as leis de reflexão luminosa."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-633365322d354635693873",
+      "nome": "Videoaula sobre Interferência de Ondas",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=c3e2-5F5i8s",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-interferencia",
+          "prioridade": "principal",
+          "justificativa": "Introduz a interferência no encontro de duas ondas."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-45364d594d4242694a534d",
+      "nome": "Videoaula sobre Fenômeno da difração",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=E6MYMBBiJSM",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-interferencia",
+          "prioridade": "complementar",
+          "justificativa": "Discute como ocorre a difração e onde aparece no cotidiano."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-67396e2d67744c716b7838",
+      "nome": "Espelhos e lentes",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=g9n-gtLqkx8",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-espelhos",
+          "prioridade": "principal",
+          "justificativa": "Compara experimentalmente imagens em espelhos planos, côncavos e convexos."
+        },
+        {
+          "topico": "fisica-lentes",
+          "prioridade": "principal",
+          "justificativa": "Compara experimentalmente imagens de lentes convergentes e divergentes."
+        },
+        {
+          "topico": "fisica-instrumentos",
+          "prioridade": "principal",
+          "justificativa": "Aplica a formação de imagens a instrumentos com lentes e espelhos."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-4973454c524c495a71486f",
+      "nome": "Videoaula sobre espelhos planos",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=IsELRLIZqHo",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-espelhos",
+          "prioridade": "complementar",
+          "justificativa": "Detalha o funcionamento dos espelhos planos."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-7a6e674a58714531533667",
+      "nome": "Videoaula sobre espelhos esféricos: côncavos",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=zngJXqE1S6g",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-espelhos",
+          "prioridade": "complementar",
+          "justificativa": "Explora imagens em espelhos côncavos."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-2d584c5a706b62634f5645",
+      "nome": "Videoaula sobre espelhos esféricos: convexos",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=-XLZpkbcOVE",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-espelhos",
+          "prioridade": "complementar",
+          "justificativa": "Situa espelhos convexos em retrovisores e ambientes cotidianos."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-77536a5074325148707a51",
+      "nome": "Videoaula sobre Óptica: Visão",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=wSjPt2QHpzQ",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-lentes",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona lentes corretivas a anomalias da visão."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-714e4a44634473584f7a41",
+      "nome": "Videoaula sobre Carga Elétrica",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=qNJDcDsXOzA",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-carga",
+          "prioridade": "principal",
+          "justificativa": "Trata da detecção e do cálculo da carga elétrica."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-662d413337705062526667",
+      "nome": "Videoaula sobre Lei de Coulomb: Força Elétrica",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=f-A37pPbRfg",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-coulomb",
+          "prioridade": "principal",
+          "justificativa": "Discute propriedades da força elétrica entre pares de cargas pela lei de Coulomb."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-39674c68484f3852727955",
+      "nome": "Videoaula sobre Campo Elétrico",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=9gLhHO8RryU",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-campo",
+          "prioridade": "principal",
+          "justificativa": "Apresenta cálculo do campo elétrico e exercícios."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-3634456d466978584f5355",
+      "nome": "Física - 3ª Série - Eletromagnetismo",
+      "tipo": "videoaula",
+      "autor": "Sedu-ES · EscoLAR",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=64EmFixXOSU",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-potencial",
+          "prioridade": "principal",
+          "justificativa": "Introduz cálculos de potencial e energia potencial elétrica."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-44336137787775704c4d34",
+      "nome": "Videoaula sobre capacitores",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=D3a7xwupLM4",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-capacitores",
+          "prioridade": "principal",
+          "justificativa": "Relaciona armazenamento de cargas à diferença de potencial entre placas."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-44625045444e4267646951",
+      "nome": "Videoaula sobre Corrente Elétrica",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=DbPEDNBgdiQ",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-corrente",
+          "prioridade": "principal",
+          "justificativa": "Define corrente elétrica e exemplifica seu cálculo."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-63596b6947746351463673",
+      "nome": "Corrente elétrica e diferença de potencial elétrico",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=cYkiGtcQF6s",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-corrente",
+          "prioridade": "complementar",
+          "justificativa": "Distingue corrente e diferença de potencial."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-6259656c50376b39727145",
+      "nome": "Videoaula sobre 2ª Lei de Ohm",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=bYelP7k9rqE",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-resistencia",
+          "prioridade": "principal",
+          "justificativa": "Relaciona a segunda lei de Ohm à resistividade dos materiais."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-7868487556623039747673",
+      "nome": "Medição de grandezas físicas elétricas (2)",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=xhHuVb09tvs",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-resistencia",
+          "prioridade": "complementar",
+          "justificativa": "Apresenta a medição de resistência com instrumentos e unidades."
+        },
+        {
+          "topico": "fisica-medidores",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta a medição de resistência elétrica."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-785465494d35364e6b3067",
+      "nome": "Física - 3ª Série - 1ª Lei de OHM",
+      "tipo": "videoaula",
+      "autor": "Sedu-ES · EscoLAR",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=xTeIM56Nk0g",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-ohm",
+          "prioridade": "principal",
+          "justificativa": "Relaciona tensão, resistência e corrente em um circuito pela primeira lei."
+        },
+        {
+          "topico": "fisica-consumo",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona tensão e corrente em circuitos resistivos."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-6761625f79316c7845796f",
+      "nome": "Videoaula sobre 1ª Lei de Ohm",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=gab_y1lxEyo",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-ohm",
+          "prioridade": "alternativa",
+          "justificativa": "Explora a primeira lei pelo cálculo da resistência."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-6e454d4338306357597445",
+      "nome": "Videoaula sobre Efeito Joule",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=nEMC80cWYtE",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-joule",
+          "prioridade": "principal",
+          "justificativa": "Explica a dissipação de energia em forma de calor pela passagem de corrente."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-2d6639567979736e767967",
+      "nome": "Corrente elétrica",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=-f9Vyysnvyg",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-circuitos",
+          "prioridade": "principal",
+          "justificativa": "Propõe planejar, esquematizar e montar circuitos simples."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-4c3572665854695f43636f",
+      "nome": "Medição de grandezas físicas elétricas (1)",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=L5rfXTi_Cco",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-circuitos",
+          "prioridade": "complementar",
+          "justificativa": "Compara medidas de tensão e corrente em série e em paralelo."
+        },
+        {
+          "topico": "fisica-medidores",
+          "prioridade": "complementar",
+          "justificativa": "Orienta medições de tensão e corrente em circuitos."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-427450724157746747586b",
+      "nome": "Eletricidade",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=BtPrAWtgGXk",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-simbolos",
+          "prioridade": "principal",
+          "justificativa": "Passa da montagem ao esquema de circuitos e discute segurança."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-5a314133417a484e765855",
+      "nome": "Videoaula sobre Instrumentos de Medidas Elétricas",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Z1A3AzHNvXU",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-medidores",
+          "prioridade": "principal",
+          "justificativa": "Explica o funcionamento dos principais medidores elétricos."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-54694d5f69666435415f34",
+      "nome": "Videoaula sobre Consumo de Energia Elétrica de um Equipamento",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=TiM_ifd5A_4",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-consumo",
+          "prioridade": "principal",
+          "justificativa": "Ensina o cálculo do consumo de energia elétrica em kWh."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-5a444251394f566f2d7967",
+      "nome": "Videoaula sobre Introdução ao Magnetismo",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ZDBQ9OVo-yg",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-magnetico",
+          "prioridade": "complementar",
+          "justificativa": "Aborda a origem das interações magnéticas entre ímãs."
+        },
+        {
+          "topico": "fisica-imas",
+          "prioridade": "principal",
+          "justificativa": "Explica a atração e a repulsão entre ímãs."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-73794437756235424a4238",
+      "nome": "Videoaula sobre Magnetização ou Imantação de Corpos",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=syD7ub5BJB8",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-imas",
+          "prioridade": "complementar",
+          "justificativa": "Discute técnicas de magnetização e desmagnetização."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-6c3244344361516a5a3759",
+      "nome": "Terra, um planeta especial (5): campo magnético",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=l2D4CaQjZ7Y",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-terra",
+          "prioridade": "principal",
+          "justificativa": "Identifica o campo magnético da Terra ao estudar a dinâmica do planeta."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-43666d7767556a50664355",
+      "nome": "Videoaula sobre Auroras polares",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=CfmwgUjPfCU",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-terra",
+          "prioridade": "complementar",
+          "justificativa": "Apresenta a formação das auroras nas regiões polares."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-3950765a384759757a5f55",
+      "nome": "Videoaula sobre Efeito Fotoelétrico",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=9PvZ8GYuz_U",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-radiacao",
+          "prioridade": "principal",
+          "justificativa": "Apresenta o efeito fotoelétrico como interação entre radiação e matéria."
+        }
+      ]
+    },
+    {
+      "id": "fisica-video-6d536d487054315f49346f",
+      "nome": "Matéria e radiação",
+      "tipo": "videoaula",
+      "autor": "EstudoEmCasa e RTP (Portugal)",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=mSmHpT1_I4o",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-radiacao",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona energia dos fótons e frequência em regiões do espectro."
+        }
+      ]
     }
   ],
   "questoes": [
@@ -15789,6 +18195,356 @@
       "id": "perpendicularidade",
       "suficiencia": "parcial",
       "justificativa": "A dedução e os exercícios sustentam o critério para duas retas de inclinação definida. Falta confirmar o caso de uma reta vertical e outra horizontal."
+    },
+    {
+      "id": "fisica-estimativas",
+      "suficiencia": "parcial",
+      "justificativa": "Falta estimar a ordem de grandeza de medidas físicas."
+    },
+    {
+      "id": "fisica-unidades",
+      "suficiencia": "prevista",
+      "justificativa": "Combina a função do SI com a conversão de medidas."
+    },
+    {
+      "id": "fisica-investigacao",
+      "suficiencia": "parcial",
+      "justificativa": "Falta explicitar hipótese, controle de variáveis e identificação de regularidades."
+    },
+    {
+      "id": "fisica-medidas",
+      "suficiencia": "prevista",
+      "justificativa": "Articula escolha do instrumento, coleta, análise e comunicação de resultados."
+    },
+    {
+      "id": "fisica-graficos",
+      "suficiencia": "prevista",
+      "justificativa": "Permite representar medidas e interpretar variações em dois exemplos cinemáticos."
+    },
+    {
+      "id": "fisica-vetores",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confirmar a comparação explícita com grandezas escalares."
+    },
+    {
+      "id": "fisica-operacoes-vetores",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam exemplos documentados de soma, decomposição e produto por escalar."
+    },
+    {
+      "id": "fisica-posicao",
+      "suficiencia": "prevista",
+      "justificativa": "O conjunto situa a trajetória em um referencial e relaciona distância, tempo e velocidade."
+    },
+    {
+      "id": "fisica-aceleracao",
+      "suficiencia": "prevista",
+      "justificativa": "Liga a variação de velocidade ao intervalo de tempo e ao gráfico."
+    },
+    {
+      "id": "fisica-movimento",
+      "suficiencia": "prevista",
+      "justificativa": "Confronta representações algébricas e gráficas nos casos uniforme e variado."
+    },
+    {
+      "id": "fisica-mu",
+      "suficiencia": "prevista",
+      "justificativa": "Cobre modelo, observação experimental e leitura de dados."
+    },
+    {
+      "id": "fisica-muv",
+      "suficiencia": "prevista",
+      "justificativa": "Abrange as funções horárias e a relação independente do tempo, com aplicação à queda livre."
+    },
+    {
+      "id": "fisica-inercia",
+      "suficiencia": "parcial",
+      "justificativa": "Falta comparar referenciais inerciais e acelerados."
+    },
+    {
+      "id": "fisica-newton",
+      "suficiencia": "prevista",
+      "justificativa": "Combina aplicações com o estudo separado de cada lei."
+    },
+    {
+      "id": "fisica-peso",
+      "suficiencia": "prevista",
+      "justificativa": "Permite distinguir massa de peso e antecipar a mudança do peso com a gravidade."
+    },
+    {
+      "id": "fisica-contato",
+      "suficiencia": "prevista",
+      "justificativa": "As três forças têm exemplos físicos distintos."
+    },
+    {
+      "id": "fisica-diagramas",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confirmar a construção sistemática de diagramas de corpo livre."
+    },
+    {
+      "id": "fisica-circular",
+      "suficiencia": "prevista",
+      "justificativa": "Une interpretação dinâmica e cinemática da resultante radial."
+    },
+    {
+      "id": "fisica-momento",
+      "suficiencia": "parcial",
+      "justificativa": "Falta tratar explicitamente a massa como medida de inércia."
+    },
+    {
+      "id": "fisica-impulso",
+      "suficiencia": "prevista",
+      "justificativa": "A relação entre impulso e variação do momento é o objetivo central da aula."
+    },
+    {
+      "id": "fisica-centro",
+      "suficiencia": "parcial",
+      "justificativa": "Falta justificar a aproximação por ponto material e localizar o centro de massa."
+    },
+    {
+      "id": "fisica-torque",
+      "suficiencia": "prevista",
+      "justificativa": "A simulação trata diretamente do conceito de torque."
+    },
+    {
+      "id": "fisica-empuxo",
+      "suficiencia": "prevista",
+      "justificativa": "Combina aplicação cotidiana e verificação experimental do princípio."
+    },
+    {
+      "id": "fisica-trabalho",
+      "suficiencia": "prevista",
+      "justificativa": "Relaciona o cálculo à interpretação energética."
+    },
+    {
+      "id": "fisica-energias",
+      "suficiencia": "prevista",
+      "justificativa": "Há identificação das duas formas e discussão de conversões."
+    },
+    {
+      "id": "fisica-gravitacional",
+      "suficiencia": "prevista",
+      "justificativa": "O vínculo entre trabalho e variação de energia é desenvolvido em problemas."
+    },
+    {
+      "id": "fisica-conservacao",
+      "suficiencia": "prevista",
+      "justificativa": "Distingue conservação de variação por forças não conservativas e inclui prática."
+    },
+    {
+      "id": "fisica-forcas-energia",
+      "suficiencia": "prevista",
+      "justificativa": "Combina o critério energético com um exemplo de dissipação."
+    },
+    {
+      "id": "fisica-gravitacao",
+      "suficiencia": "parcial",
+      "justificativa": "Falta desenvolver a lei geral para duas massas e o inverso do quadrado da distância."
+    },
+    {
+      "id": "fisica-kepler",
+      "suficiencia": "prevista",
+      "justificativa": "O programa anunciado cobre as três leis das órbitas. Conferir a narrativa histórica na revisão."
+    },
+    {
+      "id": "fisica-universo",
+      "suficiencia": "parcial",
+      "justificativa": "Falta comparar os modelos históricos."
+    },
+    {
+      "id": "fisica-temperatura",
+      "suficiencia": "prevista",
+      "justificativa": "Permite distinguir o estado térmico do processo de transferência e reconhecer sua medição."
+    },
+    {
+      "id": "fisica-escalas",
+      "suficiencia": "prevista",
+      "justificativa": "Articula calibração, conversão e intervalos de temperatura."
+    },
+    {
+      "id": "fisica-transferencia",
+      "suficiencia": "parcial",
+      "justificativa": "Falta explicitar a condição de equilíbrio térmico."
+    },
+    {
+      "id": "fisica-calorimetria",
+      "suficiencia": "parcial",
+      "justificativa": "Falta distinguir capacidade térmica do corpo e calor específico do material."
+    },
+    {
+      "id": "fisica-conducao",
+      "suficiencia": "prevista",
+      "justificativa": "O recorte conceitual é reconhecer a condução entre as três formas de transmissão."
+    },
+    {
+      "id": "fisica-dilatacao",
+      "suficiencia": "prevista",
+      "justificativa": "Cobre uma, duas e três dimensões e inclui aplicação."
+    },
+    {
+      "id": "fisica-fase",
+      "suficiencia": "prevista",
+      "justificativa": "Distingue aquecimento e transição de fase, com aplicação quantitativa."
+    },
+    {
+      "id": "fisica-cotidiano",
+      "suficiencia": "prevista",
+      "justificativa": "Dois dispositivos ilustram aplicações das propriedades térmicas."
+    },
+    {
+      "id": "fisica-agua",
+      "suficiencia": "parcial",
+      "justificativa": "Revisão introdutória. Falta relacionar trocas de calor aos fenômenos climáticos."
+    },
+    {
+      "id": "fisica-leis-termo",
+      "suficiencia": "prevista",
+      "justificativa": "Cobre a conservação de energia e as restrições à conversão de calor em trabalho."
+    },
+    {
+      "id": "fisica-maquinas",
+      "suficiencia": "prevista",
+      "justificativa": "Combina funcionamento das máquinas e limites da conversão energética."
+    },
+    {
+      "id": "fisica-carnot",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confirmar o detalhamento das etapas do ciclo e o cálculo do rendimento ideal."
+    },
+    {
+      "id": "fisica-ondas",
+      "suficiencia": "parcial",
+      "justificativa": "Falta distinguir um pulso isolado de uma sucessão periódica."
+    },
+    {
+      "id": "fisica-oscilacoes",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confirmar a relação recíproca entre período e frequência."
+    },
+    {
+      "id": "fisica-propagacao",
+      "suficiencia": "prevista",
+      "justificativa": "A equação fundamental relaciona as três grandezas do tópico."
+    },
+    {
+      "id": "fisica-meios",
+      "suficiencia": "prevista",
+      "justificativa": "A comparação entre som e luz explicita a dependência do meio."
+    },
+    {
+      "id": "fisica-reflexao",
+      "suficiencia": "prevista",
+      "justificativa": "Abrange os dois fenômenos com aplicação óptica."
+    },
+    {
+      "id": "fisica-interferencia",
+      "suficiencia": "prevista",
+      "justificativa": "Cada fenômeno tem uma explicação própria."
+    },
+    {
+      "id": "fisica-som",
+      "suficiencia": "prevista",
+      "justificativa": "Combina origem da perturbação, natureza mecânica e papel do meio."
+    },
+    {
+      "id": "fisica-espelhos",
+      "suficiencia": "prevista",
+      "justificativa": "Os três tipos são comparados e exemplificados separadamente."
+    },
+    {
+      "id": "fisica-lentes",
+      "suficiencia": "prevista",
+      "justificativa": "Cobre a distinção entre as lentes e sua aplicação à visão."
+    },
+    {
+      "id": "fisica-instrumentos",
+      "suficiencia": "parcial",
+      "justificativa": "Falta identificar quais instrumentos são construídos e analisados em detalhe."
+    },
+    {
+      "id": "fisica-carga",
+      "suficiencia": "prevista",
+      "justificativa": "Cobre identificação e quantificação da carga."
+    },
+    {
+      "id": "fisica-coulomb",
+      "suficiencia": "prevista",
+      "justificativa": "O objetivo é caracterizar a interação elétrica entre cargas puntiformes."
+    },
+    {
+      "id": "fisica-campo",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confirmar a construção de linhas de campo."
+    },
+    {
+      "id": "fisica-potencial",
+      "suficiencia": "parcial",
+      "justificativa": "Falta representar superfícies equipotenciais."
+    },
+    {
+      "id": "fisica-capacitores",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confirmar o tratamento quantitativo da capacitância."
+    },
+    {
+      "id": "fisica-corrente",
+      "suficiencia": "parcial",
+      "justificativa": "Falta comparar correntes contínua e alternada."
+    },
+    {
+      "id": "fisica-resistencia",
+      "suficiencia": "prevista",
+      "justificativa": "Articula propriedade do material, resistência do condutor e medição."
+    },
+    {
+      "id": "fisica-ohm",
+      "suficiencia": "prevista",
+      "justificativa": "Combina relação entre grandezas e aplicação numérica."
+    },
+    {
+      "id": "fisica-joule",
+      "suficiencia": "prevista",
+      "justificativa": "O mecanismo de aquecimento elétrico está explícito na descrição."
+    },
+    {
+      "id": "fisica-circuitos",
+      "suficiencia": "prevista",
+      "justificativa": "Associa montagem e interpretação das medições em duas configurações."
+    },
+    {
+      "id": "fisica-simbolos",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confirmar o repertório de símbolos elétricos convencionais."
+    },
+    {
+      "id": "fisica-medidores",
+      "suficiencia": "prevista",
+      "justificativa": "Confronta o uso de instrumentos para três grandezas."
+    },
+    {
+      "id": "fisica-consumo",
+      "suficiencia": "parcial",
+      "justificativa": "Falta explicitar a potência em função de tensão e corrente e sua relação com o tempo de uso."
+    },
+    {
+      "id": "fisica-magnetico",
+      "suficiencia": "parcial",
+      "justificativa": "Falta representar o campo por linhas e determinar sua orientação."
+    },
+    {
+      "id": "fisica-imas",
+      "suficiencia": "prevista",
+      "justificativa": "Relaciona o comportamento de polos à imantação de corpos."
+    },
+    {
+      "id": "fisica-terra",
+      "suficiencia": "parcial",
+      "justificativa": "Falta verificar a ligação entre estrutura do campo, bússola e partículas solares."
+    },
+    {
+      "id": "fisica-radiacao",
+      "suficiencia": "parcial",
+      "justificativa": "Falta ampliar para absorção e efeitos da exposição a diferentes radiações."
     }
   ],
   "eixos": [
