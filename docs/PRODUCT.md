@@ -8,7 +8,7 @@ Ao selecionar o ENEM, o estudante encontra Matemática, Física e Química, cons
 
 A página de tópico reúne os vínculos de estudo, os itens vizinhos e a fonte curricular recolhida. Quando há videoaulas, a lista mostra título, autoria e link para a publicação original em nova aba. As leituras aparecem em seção própria. Abrir uma aula não altera o progresso. Em **Exercícios**, o estudante pode iniciar uma lista com as questões associadas ao tópico, inclusive como secundário. FUVEST, UNESP e UNICAMP informam que os currículos estão em preparação.
 
-Em **Listas**, há PDFs prontos, filtros de prática, consulta às provas e impressão com gabarito opcional ao final. A seleção atual usa questões de Matemática e Física do ENEM. Cada referência informa a localização no caderno. O estudante confere a resposta por conta própria e mantém suas marcações de progresso independentes da lista.
+Em **Listas**, há PDFs prontos, filtros de prática, consulta às provas e impressão com gabarito opcional ao final. A seleção atual usa questões de Matemática, Física e Química do ENEM. Cada referência informa a localização no caderno. O estudante confere a resposta por conta própria e mantém suas marcações de progresso independentes da lista.
 
 O progresso é privado e restrito ao navegador. Trocar de navegador, perfil ou domínio não transfere o histórico. Limpar os dados do site apaga as marcações. Sem armazenamento disponível, as mudanças valem apenas para a página aberta. Sem JavaScript, é possível consultar o currículo, as fontes e os PDFs prontos.
 
