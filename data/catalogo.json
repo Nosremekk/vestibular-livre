@@ -58,6 +58,10 @@
     {
       "id": "fisica",
       "nome": "Física"
+    },
+    {
+      "id": "quimica",
+      "nome": "Química"
     }
   ],
   "documentos": [
@@ -2338,6 +2342,1128 @@
         "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 7, frase 13"
       },
       "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-1-1",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas",
+      "nome": "Evidências de transformações químicas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-1-2",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas",
+      "nome": "Interpretando transformações químicas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-1-3",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas",
+      "nome": "Sistemas Gasosos: Lei dos gases",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-1-4",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas",
+      "nome": "Equação geral dos gases ideais, Princípio de Avogadro, conceito de molécula; massa molar, volume molar dos gases",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-1-5",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas",
+      "nome": "Teoria cinética dos gases",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-1-6",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas",
+      "nome": "Misturas gasosas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-1-7",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas",
+      "nome": "Modelo corpuscular da matéria",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-1-8",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas",
+      "nome": "Modelo atômico de Dalton",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 8"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-1-9",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas",
+      "nome": "Natureza elétrica da matéria: Modelo Atômico de Thomson, Rutherford, Rutherford-Bohr",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 9"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-1-10",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas",
+      "nome": "Átomos e sua estrutura",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 10"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-1-11",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas",
+      "nome": "Número atômico, número de massa, isótopos, massa atômica",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 11"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-1-12",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas",
+      "nome": "Elementos químicos e Tabela Periódica",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 12"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-1-13",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas",
+      "nome": "Reações químicas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 1, frase 13"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-2-1",
+      "disciplina": "quimica",
+      "grupo": "Representação das transformações químicas",
+      "nome": "Fórmulas químicas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 2, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-2-2",
+      "disciplina": "quimica",
+      "grupo": "Representação das transformações químicas",
+      "nome": "Balanceamento de equações químicas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 2, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-2-3",
+      "disciplina": "quimica",
+      "grupo": "Representação das transformações químicas",
+      "nome": "Aspectos quantitativos das transformações químicas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 2, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-2-4",
+      "disciplina": "quimica",
+      "grupo": "Representação das transformações químicas",
+      "nome": "Leis ponderais das reações químicas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 2, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-2-5",
+      "disciplina": "quimica",
+      "grupo": "Representação das transformações químicas",
+      "nome": "Determinação de fórmulas químicas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 2, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-2-6",
+      "disciplina": "quimica",
+      "grupo": "Representação das transformações químicas",
+      "nome": "Grandezas Químicas: massa, volume, mol, massa molar, constante de Avogadro",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 2, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-2-7",
+      "disciplina": "quimica",
+      "grupo": "Representação das transformações químicas",
+      "nome": "Cálculos estequiométricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 2, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-3-1",
+      "disciplina": "quimica",
+      "grupo": "Materiais, suas propriedades e usos",
+      "nome": "Propriedades de materiais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-3-2",
+      "disciplina": "quimica",
+      "grupo": "Materiais, suas propriedades e usos",
+      "nome": "Estados físicos de materiais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-3-3",
+      "disciplina": "quimica",
+      "grupo": "Materiais, suas propriedades e usos",
+      "nome": "Mudanças de estado",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-3-4",
+      "disciplina": "quimica",
+      "grupo": "Materiais, suas propriedades e usos",
+      "nome": "Misturas: tipos e métodos de separação",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-3-5",
+      "disciplina": "quimica",
+      "grupo": "Materiais, suas propriedades e usos",
+      "nome": "Substâncias químicas: classificação e características gerais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-3-6",
+      "disciplina": "quimica",
+      "grupo": "Materiais, suas propriedades e usos",
+      "nome": "Metais e Ligas metálicas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-3-7",
+      "disciplina": "quimica",
+      "grupo": "Materiais, suas propriedades e usos",
+      "nome": "Ferro, cobre e alumínio",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-3-8",
+      "disciplina": "quimica",
+      "grupo": "Materiais, suas propriedades e usos",
+      "nome": "Ligações metálicas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 8"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-3-9",
+      "disciplina": "quimica",
+      "grupo": "Materiais, suas propriedades e usos",
+      "nome": "Substâncias iônicas: características e propriedades",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 9"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-3-10",
+      "disciplina": "quimica",
+      "grupo": "Materiais, suas propriedades e usos",
+      "nome": "Substâncias iônicas do grupo: cloreto, carbonato, nitrato e sulfato",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 10"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-3-11",
+      "disciplina": "quimica",
+      "grupo": "Materiais, suas propriedades e usos",
+      "nome": "Ligação iônica",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 11"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-3-12",
+      "disciplina": "quimica",
+      "grupo": "Materiais, suas propriedades e usos",
+      "nome": "Substâncias moleculares: características e propriedades",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 12"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-3-13",
+      "disciplina": "quimica",
+      "grupo": "Materiais, suas propriedades e usos",
+      "nome": "Substâncias moleculares: H2, O2, N2, Cl2, NH3, H2O, HCl, CH4",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 13"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-3-14",
+      "disciplina": "quimica",
+      "grupo": "Materiais, suas propriedades e usos",
+      "nome": "Ligação Covalente",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 14"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-3-15",
+      "disciplina": "quimica",
+      "grupo": "Materiais, suas propriedades e usos",
+      "nome": "Polaridade de moléculas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 15"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-3-16",
+      "disciplina": "quimica",
+      "grupo": "Materiais, suas propriedades e usos",
+      "nome": "Forças intermoleculares",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 16"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-3-17",
+      "disciplina": "quimica",
+      "grupo": "Materiais, suas propriedades e usos",
+      "nome": "Relação entre estruturas, propriedade e aplicação das substâncias",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.2 Química, grupo 3, frase 17"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-4-1",
+      "disciplina": "quimica",
+      "grupo": "Água",
+      "nome": "Ocorrência e importância na vida animal e vegetal",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-4-2",
+      "disciplina": "quimica",
+      "grupo": "Água",
+      "nome": "Ligação, estrutura e propriedades",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-4-3",
+      "disciplina": "quimica",
+      "grupo": "Água",
+      "nome": "Sistemas em Solução Aquosa: Soluções verdadeiras, soluções coloidais e suspensões",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-4-4",
+      "disciplina": "quimica",
+      "grupo": "Água",
+      "nome": "Solubilidade",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-4-5",
+      "disciplina": "quimica",
+      "grupo": "Água",
+      "nome": "Concentração das soluções",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-4-6",
+      "disciplina": "quimica",
+      "grupo": "Água",
+      "nome": "Aspectos qualitativos das propriedades coligativas das soluções",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-4-7",
+      "disciplina": "quimica",
+      "grupo": "Água",
+      "nome": "Ácidos, Bases, Sais e Óxidos: definição, classificação, propriedades, formulação e nomenclatura",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-4-8",
+      "disciplina": "quimica",
+      "grupo": "Água",
+      "nome": "Conceitos de ácidos e base",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 8"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-4-9",
+      "disciplina": "quimica",
+      "grupo": "Água",
+      "nome": "Principais propriedades dos ácidos e bases: indicadores, condutibilidade elétrica, reação com metais, reação de neutralização",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 4, frase 9"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-5-1",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas e Energia",
+      "nome": "Transformações químicas e energia calorífica",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-5-2",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas e Energia",
+      "nome": "Calor de reação",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-5-3",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas e Energia",
+      "nome": "Entalpia",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-5-4",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas e Energia",
+      "nome": "Equações termoquímicas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-5-5",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas e Energia",
+      "nome": "Lei de Hess",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-5-6",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas e Energia",
+      "nome": "Transformações químicas e energia elétrica",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-5-7",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas e Energia",
+      "nome": "Reação de oxirredução",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-5-8",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas e Energia",
+      "nome": "Potenciais padrão de redução",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 8"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-5-9",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas e Energia",
+      "nome": "Pilha",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 9"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-5-10",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas e Energia",
+      "nome": "Eletrólise",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 10"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-5-11",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas e Energia",
+      "nome": "Leis de Faraday",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 11"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-5-12",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas e Energia",
+      "nome": "Transformações nucleares",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 12"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-5-13",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas e Energia",
+      "nome": "Conceitos fundamentais da radioatividade",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 13"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-5-14",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas e Energia",
+      "nome": "Reações de fissão e fusão nuclear",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 14"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-5-15",
+      "disciplina": "quimica",
+      "grupo": "Transformações Químicas e Energia",
+      "nome": "Desintegração radioativa e radioisótopos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 5, frase 15"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-6-1",
+      "disciplina": "quimica",
+      "grupo": "Dinâmica das Transformações Químicas",
+      "nome": "Transformações Químicas e velocidade",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 6, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-6-2",
+      "disciplina": "quimica",
+      "grupo": "Dinâmica das Transformações Químicas",
+      "nome": "Velocidade de reação",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 6, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-6-3",
+      "disciplina": "quimica",
+      "grupo": "Dinâmica das Transformações Químicas",
+      "nome": "Energia de ativação",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 6, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-6-4",
+      "disciplina": "quimica",
+      "grupo": "Dinâmica das Transformações Químicas",
+      "nome": "Fatores que alteram a velocidade de reação: concentração, pressão, temperatura e catalisador",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 6, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-7-1",
+      "disciplina": "quimica",
+      "grupo": "Transformação Química e Equilíbrio",
+      "nome": "Caracterização do sistema em equilíbrio",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 7, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-7-2",
+      "disciplina": "quimica",
+      "grupo": "Transformação Química e Equilíbrio",
+      "nome": "Constante de equilíbrio",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 7, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-7-3",
+      "disciplina": "quimica",
+      "grupo": "Transformação Química e Equilíbrio",
+      "nome": "Produto iônico da água, equilíbrio ácido-base e pH",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 7, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-7-4",
+      "disciplina": "quimica",
+      "grupo": "Transformação Química e Equilíbrio",
+      "nome": "Solubilidade dos sais e hidrólise",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 7, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-7-5",
+      "disciplina": "quimica",
+      "grupo": "Transformação Química e Equilíbrio",
+      "nome": "Fatores que alteram o sistema em equilíbrio",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 7, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-7-6",
+      "disciplina": "quimica",
+      "grupo": "Transformação Química e Equilíbrio",
+      "nome": "Aplicação da velocidade e do equilíbrio químico no cotidiano",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 7, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-8-1",
+      "disciplina": "quimica",
+      "grupo": "Compostos de Carbono",
+      "nome": "Características gerais dos compostos orgânicos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-8-2",
+      "disciplina": "quimica",
+      "grupo": "Compostos de Carbono",
+      "nome": "Principais funções orgânicas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-8-3",
+      "disciplina": "quimica",
+      "grupo": "Compostos de Carbono",
+      "nome": "Estrutura e propriedades de Hidrocarbonetos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-8-4",
+      "disciplina": "quimica",
+      "grupo": "Compostos de Carbono",
+      "nome": "Estrutura e propriedades de compostos orgânicos oxigenados",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-8-5",
+      "disciplina": "quimica",
+      "grupo": "Compostos de Carbono",
+      "nome": "Fermentação",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-8-6",
+      "disciplina": "quimica",
+      "grupo": "Compostos de Carbono",
+      "nome": "Estrutura e propriedades de compostos orgânicos nitrogenados",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-8-7",
+      "disciplina": "quimica",
+      "grupo": "Compostos de Carbono",
+      "nome": "Macromoléculas naturais e sintéticas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-8-8",
+      "disciplina": "quimica",
+      "grupo": "Compostos de Carbono",
+      "nome": "Noções básicas sobre polímeros",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 8"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-8-9",
+      "disciplina": "quimica",
+      "grupo": "Compostos de Carbono",
+      "nome": "Amido, glicogênio e celulose",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 9"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-8-10",
+      "disciplina": "quimica",
+      "grupo": "Compostos de Carbono",
+      "nome": "Borracha natural e sintética",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 10"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-8-11",
+      "disciplina": "quimica",
+      "grupo": "Compostos de Carbono",
+      "nome": "Polietileno, poliestireno, PVC, Teflon, náilon",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 11"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-8-12",
+      "disciplina": "quimica",
+      "grupo": "Compostos de Carbono",
+      "nome": "Óleos e gorduras, sabões e detergentes sintéticos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 12"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-8-13",
+      "disciplina": "quimica",
+      "grupo": "Compostos de Carbono",
+      "nome": "Proteínas e enzimas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 8, frase 13"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-9-1",
+      "disciplina": "quimica",
+      "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+      "nome": "Química no cotidiano",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-9-2",
+      "disciplina": "quimica",
+      "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+      "nome": "Química na agricultura e na saúde",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-9-3",
+      "disciplina": "quimica",
+      "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+      "nome": "Química nos alimentos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-9-4",
+      "disciplina": "quimica",
+      "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+      "nome": "Química e ambiente",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-9-5",
+      "disciplina": "quimica",
+      "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+      "nome": "Aspectos científico-tecnológicos, socioeconômicos e ambientais associados à obtenção ou produção de substâncias químicas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-9-6",
+      "disciplina": "quimica",
+      "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+      "nome": "Indústria Química: obtenção e utilização do cloro, hidróxido de sódio, ácido sulfúrico, amônia e ácido nítrico",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-9-7",
+      "disciplina": "quimica",
+      "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+      "nome": "Mineração e Metalurgia",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-9-8",
+      "disciplina": "quimica",
+      "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+      "nome": "Poluição e tratamento de água",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 8"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-9-9",
+      "disciplina": "quimica",
+      "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+      "nome": "Poluição atmosférica",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 9"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-9-10",
+      "disciplina": "quimica",
+      "grupo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+      "nome": "Contaminação e proteção do ambiente",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 9, frase 10"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-10-1",
+      "disciplina": "quimica",
+      "grupo": "Energias Químicas no Cotidiano",
+      "nome": "Petróleo, gás natural e carvão",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 10, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-10-2",
+      "disciplina": "quimica",
+      "grupo": "Energias Químicas no Cotidiano",
+      "nome": "Madeira e hulha",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 10, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-10-3",
+      "disciplina": "quimica",
+      "grupo": "Energias Químicas no Cotidiano",
+      "nome": "Biomassa",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 10, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-10-4",
+      "disciplina": "quimica",
+      "grupo": "Energias Químicas no Cotidiano",
+      "nome": "Biocombustíveis",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 10, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-10-5",
+      "disciplina": "quimica",
+      "grupo": "Energias Químicas no Cotidiano",
+      "nome": "Impactos ambientais de combustíveis fosseis",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 10, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-10-6",
+      "disciplina": "quimica",
+      "grupo": "Energias Químicas no Cotidiano",
+      "nome": "Energia nuclear",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 10, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-10-7",
+      "disciplina": "quimica",
+      "grupo": "Energias Químicas no Cotidiano",
+      "nome": "Lixo atômico",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 10, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-qui-10-8",
+      "disciplina": "quimica",
+      "grupo": "Energias Químicas no Cotidiano",
+      "nome": "Vantagens e desvantagens do uso de energia nuclear",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 10, frase 8"
+      },
+      "revisao": "mapeado"
     }
   ],
   "topicos": [
@@ -3569,6 +4695,866 @@
       "disciplina": "fisica",
       "eixo": "fisica-radiacao",
       "requisitos": []
+    },
+    {
+      "id": "quimica-propriedades",
+      "nome": "Propriedades dos materiais",
+      "disciplina": "quimica",
+      "eixo": "quimica-materia",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-estados",
+      "nome": "Estados físicos e mudanças de estado",
+      "disciplina": "quimica",
+      "eixo": "quimica-materia",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-substancias",
+      "nome": "Substâncias simples e compostas",
+      "disciplina": "quimica",
+      "eixo": "quimica-materia",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-misturas",
+      "nome": "Misturas, componentes e fases",
+      "disciplina": "quimica",
+      "eixo": "quimica-materia",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-separacao",
+      "nome": "Separação de misturas",
+      "disciplina": "quimica",
+      "eixo": "quimica-materia",
+      "requisitos": [
+        {
+          "topico": "quimica-misturas",
+          "motivo": "Identificar as fases e os componentes a separar."
+        }
+      ]
+    },
+    {
+      "id": "quimica-reacoes",
+      "nome": "Evidências e interpretação de reações químicas",
+      "disciplina": "quimica",
+      "eixo": "quimica-materia",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-modelos",
+      "nome": "Modelos da matéria e teoria atômica de Dalton",
+      "disciplina": "quimica",
+      "eixo": "quimica-atomos",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-modelos-eletricos",
+      "nome": "Modelos de Thomson, Rutherford e Rutherford-Bohr",
+      "disciplina": "quimica",
+      "eixo": "quimica-atomos",
+      "requisitos": [],
+      "pai": "quimica-modelos"
+    },
+    {
+      "id": "quimica-estrutura",
+      "nome": "Estrutura do átomo e dos íons",
+      "disciplina": "quimica",
+      "eixo": "quimica-atomos",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-isotopos",
+      "nome": "Número atômico, número de massa e isótopos",
+      "disciplina": "quimica",
+      "eixo": "quimica-atomos",
+      "requisitos": [
+        {
+          "topico": "quimica-estrutura",
+          "motivo": "Distinguir carga elétrica e composição do núcleo."
+        }
+      ],
+      "pai": "quimica-estrutura"
+    },
+    {
+      "id": "quimica-massa-atomica",
+      "nome": "Massa atômica e abundância isotópica",
+      "disciplina": "quimica",
+      "eixo": "quimica-atomos",
+      "requisitos": [
+        {
+          "topico": "quimica-isotopos",
+          "motivo": "Reconhecer quais núcleos correspondem ao mesmo elemento."
+        }
+      ],
+      "pai": "quimica-estrutura"
+    },
+    {
+      "id": "quimica-tabela",
+      "nome": "Elementos e organização da tabela periódica",
+      "disciplina": "quimica",
+      "eixo": "quimica-atomos",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-periodicidade",
+      "nome": "Tendências periódicas",
+      "disciplina": "quimica",
+      "eixo": "quimica-atomos",
+      "requisitos": [
+        {
+          "topico": "quimica-tabela",
+          "motivo": "Localizar os elementos comparados em grupos e períodos."
+        }
+      ],
+      "pai": "quimica-tabela"
+    },
+    {
+      "id": "quimica-metalica",
+      "nome": "Ligação metálica, metais e ligas",
+      "disciplina": "quimica",
+      "eixo": "quimica-ligacoes",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-ionica",
+      "nome": "Ligação iônica e propriedades dos sólidos iônicos",
+      "disciplina": "quimica",
+      "eixo": "quimica-ligacoes",
+      "requisitos": [
+        {
+          "topico": "quimica-estrutura",
+          "motivo": "Reconhecer as cargas que se atraem."
+        }
+      ]
+    },
+    {
+      "id": "quimica-covalente",
+      "nome": "Ligação covalente e substâncias moleculares",
+      "disciplina": "quimica",
+      "eixo": "quimica-ligacoes",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-polaridade",
+      "nome": "Geometria e polaridade molecular",
+      "disciplina": "quimica",
+      "eixo": "quimica-ligacoes",
+      "requisitos": [
+        {
+          "topico": "quimica-covalente",
+          "motivo": "Identificar as ligações da molécula."
+        }
+      ]
+    },
+    {
+      "id": "quimica-interacoes",
+      "nome": "Forças intermoleculares",
+      "disciplina": "quimica",
+      "eixo": "quimica-ligacoes",
+      "requisitos": [
+        {
+          "topico": "quimica-polaridade",
+          "motivo": "Reconhecer os dipolos permanentes das espécies."
+        }
+      ]
+    },
+    {
+      "id": "quimica-aplicacoes",
+      "nome": "Estrutura, propriedades e escolha de materiais",
+      "disciplina": "quimica",
+      "eixo": "quimica-ligacoes",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-formulas",
+      "nome": "Leitura e escrita de fórmulas químicas",
+      "disciplina": "quimica",
+      "eixo": "quimica-quantidades",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-balanceamento",
+      "nome": "Balanceamento de equações químicas",
+      "disciplina": "quimica",
+      "eixo": "quimica-quantidades",
+      "requisitos": [
+        {
+          "topico": "quimica-formulas",
+          "motivo": "Contar os átomos sem modificar índices."
+        }
+      ]
+    },
+    {
+      "id": "quimica-leis-ponderais",
+      "nome": "Leis ponderais das reações",
+      "disciplina": "quimica",
+      "eixo": "quimica-quantidades",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-mol",
+      "nome": "Mol, massa molar e constante de Avogadro",
+      "disciplina": "quimica",
+      "eixo": "quimica-quantidades",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-determinacao",
+      "nome": "Determinação de fórmulas químicas",
+      "disciplina": "quimica",
+      "eixo": "quimica-quantidades",
+      "requisitos": [
+        {
+          "topico": "quimica-mol",
+          "motivo": "Converter as massas de cada elemento em mol."
+        }
+      ]
+    },
+    {
+      "id": "quimica-estequiometria",
+      "nome": "Cálculos estequiométricos",
+      "disciplina": "quimica",
+      "eixo": "quimica-quantidades",
+      "requisitos": [
+        {
+          "topico": "quimica-balanceamento",
+          "motivo": "Obter as proporções válidas da reação."
+        },
+        {
+          "topico": "quimica-mol",
+          "motivo": "Converter medidas em quantidades de matéria."
+        }
+      ]
+    },
+    {
+      "id": "quimica-rendimento",
+      "nome": "Reagente limitante e rendimento",
+      "disciplina": "quimica",
+      "eixo": "quimica-quantidades",
+      "requisitos": [
+        {
+          "topico": "quimica-estequiometria",
+          "motivo": "Determinar a quantidade teórica de produto."
+        }
+      ],
+      "pai": "quimica-estequiometria"
+    },
+    {
+      "id": "quimica-leis-gases",
+      "nome": "Leis dos gases e teoria cinética",
+      "disciplina": "quimica",
+      "eixo": "quimica-gases",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-avogadro",
+      "nome": "Princípio de Avogadro e volume molar",
+      "disciplina": "quimica",
+      "eixo": "quimica-gases",
+      "requisitos": [
+        {
+          "topico": "quimica-mol",
+          "motivo": "Relacionar moléculas e massa à quantidade de matéria."
+        }
+      ]
+    },
+    {
+      "id": "quimica-gases-ideais",
+      "nome": "Equação dos gases ideais",
+      "disciplina": "quimica",
+      "eixo": "quimica-gases",
+      "requisitos": [
+        {
+          "topico": "quimica-mol",
+          "motivo": "Expressar a amostra em mol."
+        }
+      ]
+    },
+    {
+      "id": "quimica-misturas-gasosas",
+      "nome": "Misturas gasosas",
+      "disciplina": "quimica",
+      "eixo": "quimica-gases",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-agua",
+      "nome": "Estrutura, propriedades e importância da água",
+      "disciplina": "quimica",
+      "eixo": "quimica-agua",
+      "requisitos": [
+        {
+          "topico": "quimica-interacoes",
+          "motivo": "Relacionar as ligações entre moléculas às propriedades da água."
+        }
+      ]
+    },
+    {
+      "id": "quimica-dispersoes",
+      "nome": "Soluções, coloides e suspensões",
+      "disciplina": "quimica",
+      "eixo": "quimica-agua",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-solubilidade",
+      "nome": "Solubilidade e saturação",
+      "disciplina": "quimica",
+      "eixo": "quimica-agua",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-concentracao",
+      "nome": "Concentração das soluções",
+      "disciplina": "quimica",
+      "eixo": "quimica-agua",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-diluicao",
+      "nome": "Diluição de soluções",
+      "disciplina": "quimica",
+      "eixo": "quimica-agua",
+      "requisitos": [
+        {
+          "topico": "quimica-concentracao",
+          "motivo": "Relacionar concentração e volume à quantidade de soluto."
+        }
+      ],
+      "pai": "quimica-concentracao"
+    },
+    {
+      "id": "quimica-coligativas",
+      "nome": "Propriedades coligativas",
+      "disciplina": "quimica",
+      "eixo": "quimica-agua",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-acidos",
+      "nome": "Ácidos e bases",
+      "disciplina": "quimica",
+      "eixo": "quimica-inorganica",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-indicadores",
+      "nome": "Indicadores, condutividade e reação com metais",
+      "disciplina": "quimica",
+      "eixo": "quimica-inorganica",
+      "requisitos": [],
+      "pai": "quimica-acidos"
+    },
+    {
+      "id": "quimica-neutralizacao",
+      "nome": "Reações de neutralização",
+      "disciplina": "quimica",
+      "eixo": "quimica-inorganica",
+      "requisitos": [
+        {
+          "topico": "quimica-acidos",
+          "motivo": "Identificar as espécies que reagem."
+        }
+      ],
+      "pai": "quimica-acidos"
+    },
+    {
+      "id": "quimica-sais",
+      "nome": "Sais e nomenclatura de compostos iônicos",
+      "disciplina": "quimica",
+      "eixo": "quimica-inorganica",
+      "requisitos": [
+        {
+          "topico": "quimica-ionica",
+          "motivo": "Combinar cargas na proporção eletricamente neutra."
+        }
+      ]
+    },
+    {
+      "id": "quimica-oxidos",
+      "nome": "Óxidos",
+      "disciplina": "quimica",
+      "eixo": "quimica-inorganica",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-calor",
+      "nome": "Calor de reação e entalpia",
+      "disciplina": "quimica",
+      "eixo": "quimica-termoquimica",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-equacoes-termicas",
+      "nome": "Equações termoquímicas",
+      "disciplina": "quimica",
+      "eixo": "quimica-termoquimica",
+      "requisitos": [
+        {
+          "topico": "quimica-calor",
+          "motivo": "Interpretar o sinal da troca energética."
+        }
+      ]
+    },
+    {
+      "id": "quimica-hess",
+      "nome": "Lei de Hess",
+      "disciplina": "quimica",
+      "eixo": "quimica-termoquimica",
+      "requisitos": [
+        {
+          "topico": "quimica-equacoes-termicas",
+          "motivo": "Reescalonar a entalpia ao alterar os coeficientes."
+        }
+      ]
+    },
+    {
+      "id": "quimica-velocidade",
+      "nome": "Velocidade das reações",
+      "disciplina": "quimica",
+      "eixo": "quimica-cinetica",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-ativacao",
+      "nome": "Energia de ativação",
+      "disciplina": "quimica",
+      "eixo": "quimica-cinetica",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-fatores",
+      "nome": "Concentração, pressão e temperatura na cinética",
+      "disciplina": "quimica",
+      "eixo": "quimica-cinetica",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-catalise",
+      "nome": "Catalisadores e velocidade de reação",
+      "disciplina": "quimica",
+      "eixo": "quimica-cinetica",
+      "requisitos": [
+        {
+          "topico": "quimica-ativacao",
+          "motivo": "Comparar as barreiras de dois caminhos."
+        }
+      ]
+    },
+    {
+      "id": "quimica-equilibrio",
+      "nome": "Equilíbrio dinâmico",
+      "disciplina": "quimica",
+      "eixo": "quimica-equilibrio",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-constante",
+      "nome": "Constante de equilíbrio",
+      "disciplina": "quimica",
+      "eixo": "quimica-equilibrio",
+      "requisitos": [
+        {
+          "topico": "quimica-equilibrio",
+          "motivo": "Selecionar a composição no estado de equilíbrio."
+        }
+      ]
+    },
+    {
+      "id": "quimica-deslocamento",
+      "nome": "Deslocamento do equilíbrio",
+      "disciplina": "quimica",
+      "eixo": "quimica-equilibrio",
+      "requisitos": [
+        {
+          "topico": "quimica-equilibrio",
+          "motivo": "Comparar o estado inicial e o novo equilíbrio."
+        }
+      ]
+    },
+    {
+      "id": "quimica-cotidiano",
+      "nome": "Velocidade e equilíbrio no cotidiano",
+      "disciplina": "quimica",
+      "eixo": "quimica-equilibrio",
+      "requisitos": [
+        {
+          "topico": "quimica-velocidade",
+          "motivo": "Analisar o ritmo da transformação."
+        },
+        {
+          "topico": "quimica-equilibrio",
+          "motivo": "Reconhecer quando a composição se estabiliza."
+        }
+      ]
+    },
+    {
+      "id": "quimica-ph",
+      "nome": "Produto iônico da água e pH",
+      "disciplina": "quimica",
+      "eixo": "quimica-ionico",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-equilibrio-acido",
+      "nome": "Equilíbrio de ácidos e bases",
+      "disciplina": "quimica",
+      "eixo": "quimica-ionico",
+      "requisitos": [
+        {
+          "topico": "quimica-constante",
+          "motivo": "Interpretar o alcance da reação com a água."
+        },
+        {
+          "topico": "quimica-acidos",
+          "motivo": "Identificar os pares ácido-base."
+        }
+      ]
+    },
+    {
+      "id": "quimica-hidrolise",
+      "nome": "Hidrólise de sais",
+      "disciplina": "quimica",
+      "eixo": "quimica-ionico",
+      "requisitos": [
+        {
+          "topico": "quimica-equilibrio-acido",
+          "motivo": "Analisar a reação dos íons com a água."
+        }
+      ]
+    },
+    {
+      "id": "quimica-precipitacao",
+      "nome": "Equilíbrio de solubilidade dos sais",
+      "disciplina": "quimica",
+      "eixo": "quimica-ionico",
+      "requisitos": [
+        {
+          "topico": "quimica-solubilidade",
+          "motivo": "Reconhecer o limite de dissolução."
+        }
+      ]
+    },
+    {
+      "id": "quimica-redox",
+      "nome": "Oxidação e redução",
+      "disciplina": "quimica",
+      "eixo": "quimica-eletroquimica",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-potenciais",
+      "nome": "Potenciais padrão de redução",
+      "disciplina": "quimica",
+      "eixo": "quimica-eletroquimica",
+      "requisitos": [
+        {
+          "topico": "quimica-redox",
+          "motivo": "Identificar o sentido das semirreações."
+        }
+      ]
+    },
+    {
+      "id": "quimica-pilhas",
+      "nome": "Pilhas e conversão de energia química",
+      "disciplina": "quimica",
+      "eixo": "quimica-eletroquimica",
+      "requisitos": [
+        {
+          "topico": "quimica-redox",
+          "motivo": "Localizar oxidação e redução nos eletrodos."
+        }
+      ]
+    },
+    {
+      "id": "quimica-eletrolise",
+      "nome": "Eletrólise",
+      "disciplina": "quimica",
+      "eixo": "quimica-eletroquimica",
+      "requisitos": [
+        {
+          "topico": "quimica-redox",
+          "motivo": "Identificar as espécies que perdem e recebem elétrons."
+        }
+      ]
+    },
+    {
+      "id": "quimica-faraday",
+      "nome": "Leis de Faraday",
+      "disciplina": "quimica",
+      "eixo": "quimica-eletroquimica",
+      "requisitos": [
+        {
+          "topico": "quimica-eletrolise",
+          "motivo": "Identificar a semirreação do produto."
+        },
+        {
+          "topico": "quimica-mol",
+          "motivo": "Converter número de mols em massa."
+        }
+      ],
+      "pai": "quimica-eletrolise"
+    },
+    {
+      "id": "quimica-radioatividade",
+      "nome": "Radioatividade e transformações nucleares",
+      "disciplina": "quimica",
+      "eixo": "quimica-nuclear",
+      "requisitos": [
+        {
+          "topico": "quimica-isotopos",
+          "motivo": "Identificar a espécie pelos números atômico e de massa."
+        }
+      ]
+    },
+    {
+      "id": "quimica-decaimento",
+      "nome": "Desintegração radioativa e radioisótopos",
+      "disciplina": "quimica",
+      "eixo": "quimica-nuclear",
+      "requisitos": [],
+      "pai": "quimica-radioatividade"
+    },
+    {
+      "id": "quimica-fissao",
+      "nome": "Fissão e fusão nuclear",
+      "disciplina": "quimica",
+      "eixo": "quimica-nuclear",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-carbono",
+      "nome": "Compostos de carbono e cadeias carbônicas",
+      "disciplina": "quimica",
+      "eixo": "quimica-organica",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-funcoes",
+      "nome": "Reconhecimento de funções orgânicas",
+      "disciplina": "quimica",
+      "eixo": "quimica-organica",
+      "requisitos": [
+        {
+          "topico": "quimica-carbono",
+          "motivo": "Ler a conectividade dos átomos."
+        }
+      ]
+    },
+    {
+      "id": "quimica-hidrocarbonetos",
+      "nome": "Hidrocarbonetos",
+      "disciplina": "quimica",
+      "eixo": "quimica-organica",
+      "requisitos": [],
+      "pai": "quimica-funcoes"
+    },
+    {
+      "id": "quimica-oxigenados",
+      "nome": "Compostos orgânicos oxigenados",
+      "disciplina": "quimica",
+      "eixo": "quimica-organica",
+      "requisitos": [],
+      "pai": "quimica-funcoes"
+    },
+    {
+      "id": "quimica-nitrogenados",
+      "nome": "Compostos orgânicos nitrogenados",
+      "disciplina": "quimica",
+      "eixo": "quimica-organica",
+      "requisitos": [],
+      "pai": "quimica-funcoes"
+    },
+    {
+      "id": "quimica-polimeros",
+      "nome": "Macromoléculas e polímeros",
+      "disciplina": "quimica",
+      "eixo": "quimica-polimeros",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-plasticos",
+      "nome": "Plásticos e fibras sintéticas",
+      "disciplina": "quimica",
+      "eixo": "quimica-polimeros",
+      "requisitos": [
+        {
+          "topico": "quimica-polimeros",
+          "motivo": "Reconhecer unidades de repetição na cadeia."
+        }
+      ],
+      "pai": "quimica-polimeros"
+    },
+    {
+      "id": "quimica-borracha",
+      "nome": "Borracha natural e sintética",
+      "disciplina": "quimica",
+      "eixo": "quimica-polimeros",
+      "requisitos": [],
+      "pai": "quimica-polimeros"
+    },
+    {
+      "id": "quimica-polissacarideos",
+      "nome": "Amido, glicogênio e celulose",
+      "disciplina": "quimica",
+      "eixo": "quimica-bioquimica",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-proteinas",
+      "nome": "Proteínas e enzimas",
+      "disciplina": "quimica",
+      "eixo": "quimica-bioquimica",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-fermentacao",
+      "nome": "Fermentação",
+      "disciplina": "quimica",
+      "eixo": "quimica-bioquimica",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-lipidios",
+      "nome": "Óleos e gorduras",
+      "disciplina": "quimica",
+      "eixo": "quimica-bioquimica",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-saboes",
+      "nome": "Sabões e detergentes sintéticos",
+      "disciplina": "quimica",
+      "eixo": "quimica-bioquimica",
+      "requisitos": [
+        {
+          "topico": "quimica-polaridade",
+          "motivo": "Identificar as regiões polar e apolar."
+        }
+      ]
+    },
+    {
+      "id": "quimica-producao",
+      "nome": "Produção industrial de substâncias",
+      "disciplina": "quimica",
+      "eixo": "quimica-industria",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-cloro",
+      "nome": "Cloro e hidróxido de sódio",
+      "disciplina": "quimica",
+      "eixo": "quimica-industria",
+      "requisitos": [
+        {
+          "topico": "quimica-eletrolise",
+          "motivo": "Reconhecer os produtos nos eletrodos."
+        }
+      ],
+      "pai": "quimica-producao"
+    },
+    {
+      "id": "quimica-amonia",
+      "nome": "Amônia e ácido nítrico",
+      "disciplina": "quimica",
+      "eixo": "quimica-industria",
+      "requisitos": [],
+      "pai": "quimica-producao"
+    },
+    {
+      "id": "quimica-sulfurico",
+      "nome": "Ácido sulfúrico",
+      "disciplina": "quimica",
+      "eixo": "quimica-industria",
+      "requisitos": [],
+      "pai": "quimica-producao"
+    },
+    {
+      "id": "quimica-metalurgia",
+      "nome": "Mineração e metalurgia",
+      "disciplina": "quimica",
+      "eixo": "quimica-industria",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-cotidiano-quimico",
+      "nome": "Produtos químicos no cotidiano",
+      "disciplina": "quimica",
+      "eixo": "quimica-sociedade",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-agricultura",
+      "nome": "Química na agricultura e na saúde",
+      "disciplina": "quimica",
+      "eixo": "quimica-sociedade",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-alimentos",
+      "nome": "Química dos alimentos",
+      "disciplina": "quimica",
+      "eixo": "quimica-sociedade",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-ambiente",
+      "nome": "Contaminação e proteção ambiental",
+      "disciplina": "quimica",
+      "eixo": "quimica-sociedade",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-tratamento",
+      "nome": "Poluição e tratamento de água",
+      "disciplina": "quimica",
+      "eixo": "quimica-sociedade",
+      "requisitos": [],
+      "pai": "quimica-ambiente"
+    },
+    {
+      "id": "quimica-atmosfera",
+      "nome": "Poluição atmosférica",
+      "disciplina": "quimica",
+      "eixo": "quimica-sociedade",
+      "requisitos": [],
+      "pai": "quimica-ambiente"
+    },
+    {
+      "id": "quimica-fosseis",
+      "nome": "Petróleo, gás natural e carvão",
+      "disciplina": "quimica",
+      "eixo": "quimica-energia",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-biomassa",
+      "nome": "Biomassa e biocombustíveis",
+      "disciplina": "quimica",
+      "eixo": "quimica-energia",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-combustao",
+      "nome": "Impactos ambientais dos combustíveis fósseis",
+      "disciplina": "quimica",
+      "eixo": "quimica-energia",
+      "requisitos": []
+    },
+    {
+      "id": "quimica-energia-nuclear",
+      "nome": "Geração nuclear e impactos dos rejeitos",
+      "disciplina": "quimica",
+      "eixo": "quimica-energia",
+      "requisitos": [
+        {
+          "topico": "quimica-fissao",
+          "motivo": "Reconhecer a origem do calor no processo nuclear."
+        }
+      ]
     }
   ],
   "cobertura": [
@@ -5309,6 +7295,1248 @@
         }
       ],
       "justificativa": "Delimitar a radiação citada no título do grupo pela ação de H22, sem presumir um programa completo de física moderna."
+    },
+    {
+      "id": "enem-2026-quimica-propriedades-3-1",
+      "edicao": "enem-2026",
+      "topico": "quimica-propriedades",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-3-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-estados-3-2",
+      "edicao": "enem-2026",
+      "topico": "quimica-estados",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-3-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-estados-3-3",
+      "edicao": "enem-2026",
+      "topico": "quimica-estados",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-3-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-substancias-3-5",
+      "edicao": "enem-2026",
+      "topico": "quimica-substancias",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-3-5",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Classificar substâncias pela variedade de elementos que as constituem."
+    },
+    {
+      "id": "enem-2026-quimica-misturas-3-4",
+      "edicao": "enem-2026",
+      "topico": "quimica-misturas",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-3-4",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Distinguir sistemas homogêneos e heterogêneos pelo número de fases."
+    },
+    {
+      "id": "enem-2026-quimica-separacao-3-4",
+      "edicao": "enem-2026",
+      "topico": "quimica-separacao",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-3-4",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h8",
+          "natureza": "interpretativa",
+          "motivo": "Identificar as etapas de separação no processamento de uma matéria-prima."
+        }
+      ],
+      "justificativa": "Selecionar e ordenar métodos de separação conforme as propriedades dos componentes."
+    },
+    {
+      "id": "enem-2026-quimica-reacoes-1-1",
+      "edicao": "enem-2026",
+      "topico": "quimica-reacoes",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-1-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-reacoes-1-2",
+      "edicao": "enem-2026",
+      "topico": "quimica-reacoes",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-1-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-reacoes-1-13",
+      "edicao": "enem-2026",
+      "topico": "quimica-reacoes",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-1-13",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-modelos-1-7",
+      "edicao": "enem-2026",
+      "topico": "quimica-modelos",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-1-7",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-modelos-1-8",
+      "edicao": "enem-2026",
+      "topico": "quimica-modelos",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-1-8",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-modelos-eletricos-1-9",
+      "edicao": "enem-2026",
+      "topico": "quimica-modelos-eletricos",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-1-9",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-estrutura-1-10",
+      "edicao": "enem-2026",
+      "topico": "quimica-estrutura",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-1-10",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-isotopos-1-11",
+      "edicao": "enem-2026",
+      "topico": "quimica-isotopos",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-1-11",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Ler a notação de um nuclídeo e comparar núcleos do mesmo elemento."
+    },
+    {
+      "id": "enem-2026-quimica-massa-atomica-1-11",
+      "edicao": "enem-2026",
+      "topico": "quimica-massa-atomica",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-1-11",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Interpretar a massa atômica média a partir das massas e proporções dos isótopos."
+    },
+    {
+      "id": "enem-2026-quimica-tabela-1-12",
+      "edicao": "enem-2026",
+      "topico": "quimica-tabela",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-1-12",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-periodicidade-1-12",
+      "edicao": "enem-2026",
+      "topico": "quimica-periodicidade",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-1-12",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar a posição na tabela a tendências de tamanho e atração por elétrons."
+    },
+    {
+      "id": "enem-2026-quimica-metalica-3-6",
+      "edicao": "enem-2026",
+      "topico": "quimica-metalica",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-3-6",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-metalica-3-7",
+      "edicao": "enem-2026",
+      "topico": "quimica-metalica",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-3-7",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-metalica-3-8",
+      "edicao": "enem-2026",
+      "topico": "quimica-metalica",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-3-8",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-ionica-3-9",
+      "edicao": "enem-2026",
+      "topico": "quimica-ionica",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-3-9",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-ionica-3-11",
+      "edicao": "enem-2026",
+      "topico": "quimica-ionica",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-3-11",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-covalente-3-12",
+      "edicao": "enem-2026",
+      "topico": "quimica-covalente",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-3-12",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-covalente-3-13",
+      "edicao": "enem-2026",
+      "topico": "quimica-covalente",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-3-13",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-covalente-3-14",
+      "edicao": "enem-2026",
+      "topico": "quimica-covalente",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-3-14",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-polaridade-3-15",
+      "edicao": "enem-2026",
+      "topico": "quimica-polaridade",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-3-15",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Combinar a polaridade das ligações e o arranjo espacial para prever o dipolo resultante."
+    },
+    {
+      "id": "enem-2026-quimica-interacoes-3-16",
+      "edicao": "enem-2026",
+      "topico": "quimica-interacoes",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-3-16",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-aplicacoes-3-17",
+      "edicao": "enem-2026",
+      "topico": "quimica-aplicacoes",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-3-17",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h18",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar propriedades de materiais à finalidade de um produto."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-quimica-formulas-2-1",
+      "edicao": "enem-2026",
+      "topico": "quimica-formulas",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-2-1",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h24",
+          "natureza": "interpretativa",
+          "motivo": "Decodificar a fórmula para caracterizar a composição da substância."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-quimica-balanceamento-2-2",
+      "edicao": "enem-2026",
+      "topico": "quimica-balanceamento",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-2-2",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h24",
+          "natureza": "interpretativa",
+          "motivo": "Representar simbolicamente a transformação conservando os átomos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-quimica-leis-ponderais-2-4",
+      "edicao": "enem-2026",
+      "topico": "quimica-leis-ponderais",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-2-4",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-mol-2-6",
+      "edicao": "enem-2026",
+      "topico": "quimica-mol",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-2-6",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-determinacao-2-5",
+      "edicao": "enem-2026",
+      "topico": "quimica-determinacao",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-2-5",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-estequiometria-2-3",
+      "edicao": "enem-2026",
+      "topico": "quimica-estequiometria",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-2-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-estequiometria-2-7",
+      "edicao": "enem-2026",
+      "topico": "quimica-estequiometria",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-2-7",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-rendimento-2-7",
+      "edicao": "enem-2026",
+      "topico": "quimica-rendimento",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-2-7",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h25",
+          "natureza": "interpretativa",
+          "motivo": "Comparar produção efetiva e teórica na obtenção de uma substância."
+        }
+      ],
+      "justificativa": "Comparar a disponibilidade de reagentes e a produção real com o máximo teórico."
+    },
+    {
+      "id": "enem-2026-quimica-leis-gases-1-3",
+      "edicao": "enem-2026",
+      "topico": "quimica-leis-gases",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-1-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-leis-gases-1-5",
+      "edicao": "enem-2026",
+      "topico": "quimica-leis-gases",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-1-5",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-avogadro-1-4",
+      "edicao": "enem-2026",
+      "topico": "quimica-avogadro",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-1-4",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar números de moléculas, massas molares e volumes de gases à mesma pressão e temperatura."
+    },
+    {
+      "id": "enem-2026-quimica-gases-ideais-1-4",
+      "edicao": "enem-2026",
+      "topico": "quimica-gases-ideais",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-1-4",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Calcular massa, quantidade de matéria ou volume com unidades compatíveis na equação de estado."
+    },
+    {
+      "id": "enem-2026-quimica-misturas-gasosas-1-6",
+      "edicao": "enem-2026",
+      "topico": "quimica-misturas-gasosas",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-1-6",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-agua-4-1",
+      "edicao": "enem-2026",
+      "topico": "quimica-agua",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-4-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-agua-4-2",
+      "edicao": "enem-2026",
+      "topico": "quimica-agua",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-4-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-dispersoes-4-3",
+      "edicao": "enem-2026",
+      "topico": "quimica-dispersoes",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-4-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-solubilidade-4-4",
+      "edicao": "enem-2026",
+      "topico": "quimica-solubilidade",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-4-4",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h17",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar a curva de solubilidade aos dados de temperatura e composição de uma solução."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-quimica-concentracao-4-5",
+      "edicao": "enem-2026",
+      "topico": "quimica-concentracao",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-4-5",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-diluicao-4-5",
+      "edicao": "enem-2026",
+      "topico": "quimica-diluicao",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-4-5",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Prever a concentração após adição de solvente, conservando a quantidade de soluto."
+    },
+    {
+      "id": "enem-2026-quimica-coligativas-4-6",
+      "edicao": "enem-2026",
+      "topico": "quimica-coligativas",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-4-6",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-acidos-4-7",
+      "edicao": "enem-2026",
+      "topico": "quimica-acidos",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-4-7",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h24",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar fórmulas e nomes à classificação de ácidos e bases."
+        }
+      ],
+      "justificativa": "Distinguir conceitos de ácido e base e classificar, formular e nomear espécies em meio aquoso."
+    },
+    {
+      "id": "enem-2026-quimica-acidos-4-8",
+      "edicao": "enem-2026",
+      "topico": "quimica-acidos",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-4-8",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-indicadores-4-9",
+      "edicao": "enem-2026",
+      "topico": "quimica-indicadores",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-4-9",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Interpretar evidências de acidez e basicidade e comparar a reatividade de metais em meio ácido."
+    },
+    {
+      "id": "enem-2026-quimica-neutralizacao-4-9",
+      "edicao": "enem-2026",
+      "topico": "quimica-neutralizacao",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-4-9",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Representar a reação entre ácido e base e identificar os produtos."
+    },
+    {
+      "id": "enem-2026-quimica-sais-4-7",
+      "edicao": "enem-2026",
+      "topico": "quimica-sais",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-4-7",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h24",
+          "natureza": "interpretativa",
+          "motivo": "Aplicar a nomenclatura de sais para identificar os íons integrantes."
+        }
+      ],
+      "justificativa": "Formular, classificar e nomear sais pelas cargas dos íons, incluindo cloretos, carbonatos, nitratos e sulfatos."
+    },
+    {
+      "id": "enem-2026-quimica-sais-3-10",
+      "edicao": "enem-2026",
+      "topico": "quimica-sais",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-3-10",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-oxidos-4-7",
+      "edicao": "enem-2026",
+      "topico": "quimica-oxidos",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-4-7",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h24",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar o nome do óxido aos elementos e proporções de sua fórmula."
+        }
+      ],
+      "justificativa": "Escrever fórmulas, nomear e comparar o comportamento químico de óxidos."
+    },
+    {
+      "id": "enem-2026-quimica-calor-5-1",
+      "edicao": "enem-2026",
+      "topico": "quimica-calor",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-5-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-calor-5-2",
+      "edicao": "enem-2026",
+      "topico": "quimica-calor",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-5-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-calor-5-3",
+      "edicao": "enem-2026",
+      "topico": "quimica-calor",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-5-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-equacoes-termicas-5-4",
+      "edicao": "enem-2026",
+      "topico": "quimica-equacoes-termicas",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-5-4",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-hess-5-5",
+      "edicao": "enem-2026",
+      "topico": "quimica-hess",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-5-5",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h21",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar o balanço térmico de um processo pela adição de entalpias de reação."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-quimica-velocidade-6-1",
+      "edicao": "enem-2026",
+      "topico": "quimica-velocidade",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-6-1",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h17",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar dados tabulares e gráficos à taxa de transformação."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-quimica-velocidade-6-2",
+      "edicao": "enem-2026",
+      "topico": "quimica-velocidade",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-6-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-ativacao-6-3",
+      "edicao": "enem-2026",
+      "topico": "quimica-ativacao",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-6-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-fatores-6-4",
+      "edicao": "enem-2026",
+      "topico": "quimica-fatores",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-6-4",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Explicar mudanças na frequência de colisões eficazes e na velocidade, inclusive em sistemas gasosos."
+    },
+    {
+      "id": "enem-2026-quimica-catalise-6-4",
+      "edicao": "enem-2026",
+      "topico": "quimica-catalise",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-6-4",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar caminhos com e sem catalisador e interpretar a redução da barreira energética."
+    },
+    {
+      "id": "enem-2026-quimica-equilibrio-7-1",
+      "edicao": "enem-2026",
+      "topico": "quimica-equilibrio",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-7-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-constante-7-2",
+      "edicao": "enem-2026",
+      "topico": "quimica-constante",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-7-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-deslocamento-7-5",
+      "edicao": "enem-2026",
+      "topico": "quimica-deslocamento",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-7-5",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-cotidiano-7-6",
+      "edicao": "enem-2026",
+      "topico": "quimica-cotidiano",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-7-6",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-ph-7-3",
+      "edicao": "enem-2026",
+      "topico": "quimica-ph",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-7-3",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar as concentrações de íons em água ao pH e à neutralidade em dada temperatura."
+    },
+    {
+      "id": "enem-2026-quimica-equilibrio-acido-7-3",
+      "edicao": "enem-2026",
+      "topico": "quimica-equilibrio-acido",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-7-3",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar ionização e força de ácidos e bases à composição da solução."
+    },
+    {
+      "id": "enem-2026-quimica-hidrolise-7-4",
+      "edicao": "enem-2026",
+      "topico": "quimica-hidrolise",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-7-4",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Prever o caráter ácido, básico ou neutro de soluções de sais pela interação dos íons com a água."
+    },
+    {
+      "id": "enem-2026-quimica-precipitacao-7-4",
+      "edicao": "enem-2026",
+      "topico": "quimica-precipitacao",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-7-4",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar a dissolução de um sal pouco solúvel à possibilidade de precipitação."
+    },
+    {
+      "id": "enem-2026-quimica-redox-5-7",
+      "edicao": "enem-2026",
+      "topico": "quimica-redox",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-5-7",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-potenciais-5-8",
+      "edicao": "enem-2026",
+      "topico": "quimica-potenciais",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-5-8",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-pilhas-5-9",
+      "edicao": "enem-2026",
+      "topico": "quimica-pilhas",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-5-9",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h21",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar a conversão eletroquímica e o sentido da corrente por meio das semirreações."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-quimica-pilhas-5-6",
+      "edicao": "enem-2026",
+      "topico": "quimica-pilhas",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-5-6",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-eletrolise-5-10",
+      "edicao": "enem-2026",
+      "topico": "quimica-eletrolise",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-5-10",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-faraday-5-11",
+      "edicao": "enem-2026",
+      "topico": "quimica-faraday",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-5-11",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-radioatividade-5-12",
+      "edicao": "enem-2026",
+      "topico": "quimica-radioatividade",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-5-12",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-radioatividade-5-13",
+      "edicao": "enem-2026",
+      "topico": "quimica-radioatividade",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-5-13",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-decaimento-5-15",
+      "edicao": "enem-2026",
+      "topico": "quimica-decaimento",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-5-15",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-fissao-5-14",
+      "edicao": "enem-2026",
+      "topico": "quimica-fissao",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-5-14",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-carbono-8-1",
+      "edicao": "enem-2026",
+      "topico": "quimica-carbono",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-8-1",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Ler fórmulas estruturais e reconhecer a conectividade dos átomos de carbono."
+    },
+    {
+      "id": "enem-2026-quimica-funcoes-8-2",
+      "edicao": "enem-2026",
+      "topico": "quimica-funcoes",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-8-2",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h24",
+          "natureza": "interpretativa",
+          "motivo": "Usar códigos estruturais para caracterizar funções em moléculas orgânicas."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-quimica-hidrocarbonetos-8-3",
+      "edicao": "enem-2026",
+      "topico": "quimica-hidrocarbonetos",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-8-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-oxigenados-8-4",
+      "edicao": "enem-2026",
+      "topico": "quimica-oxigenados",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-8-4",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-nitrogenados-8-6",
+      "edicao": "enem-2026",
+      "topico": "quimica-nitrogenados",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-8-6",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-polimeros-8-7",
+      "edicao": "enem-2026",
+      "topico": "quimica-polimeros",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-8-7",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-polimeros-8-8",
+      "edicao": "enem-2026",
+      "topico": "quimica-polimeros",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-8-8",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-plasticos-8-11",
+      "edicao": "enem-2026",
+      "topico": "quimica-plasticos",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-8-11",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h18",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar propriedades dos polímeros com as aplicações de fibras e plásticos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-quimica-borracha-8-10",
+      "edicao": "enem-2026",
+      "topico": "quimica-borracha",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-8-10",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-polissacarideos-8-9",
+      "edicao": "enem-2026",
+      "topico": "quimica-polissacarideos",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-8-9",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-proteinas-8-13",
+      "edicao": "enem-2026",
+      "topico": "quimica-proteinas",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-8-13",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-fermentacao-8-5",
+      "edicao": "enem-2026",
+      "topico": "quimica-fermentacao",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-8-5",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-lipidios-8-12",
+      "edicao": "enem-2026",
+      "topico": "quimica-lipidios",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-8-12",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar insaturação e organização das cadeias às propriedades físicas dos lipídios."
+    },
+    {
+      "id": "enem-2026-quimica-saboes-8-12",
+      "edicao": "enem-2026",
+      "topico": "quimica-saboes",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-8-12",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Explicar a remoção de gorduras pela dupla afinidade dos tensoativos e relacionar sabão a óleos e gorduras."
+    },
+    {
+      "id": "enem-2026-quimica-producao-9-5",
+      "edicao": "enem-2026",
+      "topico": "quimica-producao",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-9-5",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h25",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar o rendimento e as consequências da obtenção de produtos químicos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-quimica-cloro-9-6",
+      "edicao": "enem-2026",
+      "topico": "quimica-cloro",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-9-6",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h8",
+          "natureza": "interpretativa",
+          "motivo": "Identificar etapas de transformação da salmoura em insumos industriais."
+        }
+      ],
+      "justificativa": "Relacionar eletrólise de salmoura a produtos industriais e seus usos."
+    },
+    {
+      "id": "enem-2026-quimica-amonia-9-6",
+      "edicao": "enem-2026",
+      "topico": "quimica-amonia",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-9-6",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h25",
+          "natureza": "interpretativa",
+          "motivo": "Caracterizar compostos nitrogenados pelas etapas de sua produção industrial."
+        }
+      ],
+      "justificativa": "Relacionar a síntese de amônia à produção de ácido nítrico e ao uso de compostos de nitrogênio."
+    },
+    {
+      "id": "enem-2026-quimica-sulfurico-9-6",
+      "edicao": "enem-2026",
+      "topico": "quimica-sulfurico",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-9-6",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h8",
+          "natureza": "interpretativa",
+          "motivo": "Identificar as etapas químicas que transformam compostos de enxofre em ácido."
+        }
+      ],
+      "justificativa": "Interpretar as etapas de obtenção a partir de óxidos de enxofre e identificar usos industriais."
+    },
+    {
+      "id": "enem-2026-quimica-metalurgia-9-7",
+      "edicao": "enem-2026",
+      "topico": "quimica-metalurgia",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-9-7",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h26",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar transformações envolvidas na produção de metais e implicações do uso dos recursos minerais."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-quimica-cotidiano-quimico-9-1",
+      "edicao": "enem-2026",
+      "topico": "quimica-cotidiano-quimico",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-9-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-agricultura-9-2",
+      "edicao": "enem-2026",
+      "topico": "quimica-agricultura",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-9-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-alimentos-9-3",
+      "edicao": "enem-2026",
+      "topico": "quimica-alimentos",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-9-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-ambiente-9-4",
+      "edicao": "enem-2026",
+      "topico": "quimica-ambiente",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-9-4",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h27",
+          "natureza": "interpretativa",
+          "motivo": "Comparar benefícios e riscos de medidas químicas de prevenção da contaminação."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-quimica-ambiente-9-10",
+      "edicao": "enem-2026",
+      "topico": "quimica-ambiente",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-9-10",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-tratamento-9-8",
+      "edicao": "enem-2026",
+      "topico": "quimica-tratamento",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-9-8",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h27",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar benefícios e limites de intervenções químicas na qualidade da água."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-quimica-atmosfera-9-9",
+      "edicao": "enem-2026",
+      "topico": "quimica-atmosfera",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-9-9",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h10",
+          "natureza": "interpretativa",
+          "motivo": "Identificar origem e efeitos de poluentes e suas transformações no ar."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-quimica-fosseis-10-1",
+      "edicao": "enem-2026",
+      "topico": "quimica-fosseis",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-10-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-fosseis-10-2",
+      "edicao": "enem-2026",
+      "topico": "quimica-fosseis",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-10-2",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar composição e uso energético de combustíveis fósseis e distinguir hulha de madeira."
+    },
+    {
+      "id": "enem-2026-quimica-biomassa-10-3",
+      "edicao": "enem-2026",
+      "topico": "quimica-biomassa",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-10-3",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h26",
+          "natureza": "interpretativa",
+          "motivo": "Comparar transformações e impactos de rotas de produção e uso de biocombustíveis."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-quimica-biomassa-10-4",
+      "edicao": "enem-2026",
+      "topico": "quimica-biomassa",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-10-4",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-biomassa-10-2",
+      "edicao": "enem-2026",
+      "topico": "quimica-biomassa",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-10-2",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar madeira, etanol e biodiesel segundo origem, transformação e uso."
+    },
+    {
+      "id": "enem-2026-quimica-combustao-10-5",
+      "edicao": "enem-2026",
+      "topico": "quimica-combustao",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-10-5",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h26",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar transformações na queima de combustíveis fósseis às consequências ambientais do consumo."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-quimica-energia-nuclear-10-6",
+      "edicao": "enem-2026",
+      "topico": "quimica-energia-nuclear",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-10-6",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h23",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar a geração de energia considerando as consequências ambientais da gestão dos rejeitos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-quimica-energia-nuclear-10-7",
+      "edicao": "enem-2026",
+      "topico": "quimica-energia-nuclear",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-10-7",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-quimica-energia-nuclear-10-8",
+      "edicao": "enem-2026",
+      "topico": "quimica-energia-nuclear",
+      "origem": "programa",
+      "objeto": "enem-2026-qui-10-8",
+      "tratamento": "explicito",
+      "habilidades": []
     }
   ],
   "materiais": [
@@ -26440,6 +29668,101 @@
       "id": "fisica-radiacao",
       "nome": "Radiação",
       "disciplina": "fisica"
+    },
+    {
+      "id": "quimica-materia",
+      "nome": "Matéria, propriedades e transformações",
+      "disciplina": "quimica"
+    },
+    {
+      "id": "quimica-atomos",
+      "nome": "Estrutura atômica e tabela periódica",
+      "disciplina": "quimica"
+    },
+    {
+      "id": "quimica-ligacoes",
+      "nome": "Ligações e interações entre partículas",
+      "disciplina": "quimica"
+    },
+    {
+      "id": "quimica-quantidades",
+      "nome": "Representação e estequiometria",
+      "disciplina": "quimica"
+    },
+    {
+      "id": "quimica-gases",
+      "nome": "Sistemas gasosos",
+      "disciplina": "quimica"
+    },
+    {
+      "id": "quimica-agua",
+      "nome": "Água e soluções",
+      "disciplina": "quimica"
+    },
+    {
+      "id": "quimica-inorganica",
+      "nome": "Funções inorgânicas",
+      "disciplina": "quimica"
+    },
+    {
+      "id": "quimica-termoquimica",
+      "nome": "Termoquímica",
+      "disciplina": "quimica"
+    },
+    {
+      "id": "quimica-cinetica",
+      "nome": "Cinética química",
+      "disciplina": "quimica"
+    },
+    {
+      "id": "quimica-equilibrio",
+      "nome": "Equilíbrio químico",
+      "disciplina": "quimica"
+    },
+    {
+      "id": "quimica-ionico",
+      "nome": "Equilíbrios em solução aquosa",
+      "disciplina": "quimica"
+    },
+    {
+      "id": "quimica-eletroquimica",
+      "nome": "Eletroquímica",
+      "disciplina": "quimica"
+    },
+    {
+      "id": "quimica-nuclear",
+      "nome": "Radioatividade e transformações nucleares",
+      "disciplina": "quimica"
+    },
+    {
+      "id": "quimica-organica",
+      "nome": "Química orgânica",
+      "disciplina": "quimica"
+    },
+    {
+      "id": "quimica-polimeros",
+      "nome": "Polímeros e materiais",
+      "disciplina": "quimica"
+    },
+    {
+      "id": "quimica-bioquimica",
+      "nome": "Bioquímica e produtos do cotidiano",
+      "disciplina": "quimica"
+    },
+    {
+      "id": "quimica-industria",
+      "nome": "Processos industriais e recursos minerais",
+      "disciplina": "quimica"
+    },
+    {
+      "id": "quimica-sociedade",
+      "nome": "Química, sociedade e ambiente",
+      "disciplina": "quimica"
+    },
+    {
+      "id": "quimica-energia",
+      "nome": "Combustíveis e energia",
+      "disciplina": "quimica"
     }
   ]
 }
