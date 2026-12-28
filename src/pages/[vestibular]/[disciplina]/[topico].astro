@@ -26,6 +26,12 @@ const parametros = new URLSearchParams({ vestibular: exame.id, topico: topico.id
 const materiais = materiaisDoTopico(catalogo, topico.id)
 const autorComum = materiais.length > 1 && materiais.every(m => m.autor === materiais[0].autor)
   ? materiais[0].autor : undefined
+const rotulos = {
+  principal: 'Aula principal', alternativa: 'Alternativas',
+  complementar: 'Complementos', resolucao: 'Resolução de questões',
+}
+const prioridade = (m: typeof materiais[number]) =>
+  m.associacoes.find(a => a.topico === topico.id)!.prioridade
 const indice = disciplina.itens.findIndex(t => t.id === topico.id)
 const anterior = disciplina.itens[indice - 1]
 const proximo = disciplina.itens[indice + 1]
@@ -55,19 +61,27 @@ const pai = exame.topicos.find(t => t.id === topico.pai)
   )}
   {materiais.length ? (
     <section>
-      <h2>Materiais</h2>
+      <h2>{prioridade(materiais[0]) === 'principal' ? rotulos.principal : 'Materiais'}</h2>
       {autorComum && <p class="autor secundario">{autorComum}</p>}
-      <ul class="materiais">{materiais.map(m => {
-        const externo = /^https?:/i.test(m.endereco)
+      {[[materiais[0]], materiais.slice(1)].map((grupo, i) => {
+        if (!grupo.length) return null
+        const Bloco = i ? 'details' : 'div'
         return (
-          <li>
-            {externo
-              ? <LinkExterno href={m.endereco} nome={m.nome} />
-              : <a href={'/acervo/' + m.endereco}>{m.nome}</a>}
-            {!autorComum && <span class="autor secundario">{m.autor}</span>}
-          </li>
+          <Bloco class="materiais">
+            {i === 1 && <summary class="linha">Mais aulas <Seta direcao="baixo" /></summary>}
+            {grupo.map((m, j) => (
+              <div class="material">
+                {i === 1 && (!j || prioridade(m) !== prioridade(grupo[j - 1])) &&
+                  <h3>{rotulos[prioridade(m)]}</h3>}
+                {/^https?:/i.test(m.endereco)
+                  ? <LinkExterno href={m.endereco} nome={m.nome} />
+                  : <a href={'/acervo/' + m.endereco}>{m.nome}</a>}
+                {!autorComum && <span class="autor secundario">{m.autor}</span>}
+              </div>
+            ))}
+          </Bloco>
         )
-      })}</ul>
+      })}
     </section>
   ) : <p class="vazio secundario">Materiais ainda não cadastrados.</p>}
   <section>
@@ -95,7 +109,9 @@ const pai = exame.topicos.find(t => t.id === topico.pai)
   section { padding-top: var(--lg); border-top: var(--borda); }
   h2 { margin-bottom: var(--sm); }
   li a { display: inline-block; padding-block: var(--sm); }
-  .materiais li + li { margin-top: var(--sm); }
+  .material + .material, .materiais summary { margin-top: var(--sm); }
+  .materiais summary { color: var(--destaque); min-height: var(--alvo); width: fit-content; }
+  .materiais h3 { font-size: var(--texto); margin: var(--intervalo) 0 var(--xs); }
   .autor { display: block; font-size: var(--pequeno); }
   .materiais a { display: inline-flex; align-items: center; min-height: var(--alvo); gap: var(--xs); padding-bottom: var(--xs); }
   .materiais :global(.seta) { flex: none; align-self: center; }
