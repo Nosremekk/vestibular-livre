@@ -218,7 +218,9 @@ test('exige um parecer por tópico com vídeo e evidência para confirmar sufici
   assert.throws(() => alterar(b => { b.materiais = [] }), /Parecer sem videoaula/)
   assert.throws(() => alterar(b => { b.revisoesMateriais[0].justificativa = ' ' }))
   assert.throws(() => alterar(b => {
-    for (const m of b.materiais) m.verificacao.metodo = 'descricao'
+    for (const m of b.materiais) {
+      if (m.verificacao.publicacao === 'confirmada') m.verificacao.metodo = 'descricao'
+    }
     const [primeira, segunda] = b.materiais
     primeira.verificacao = { ...primeira.verificacao, metodo: 'integral', reproducao: 'confirmada' }
     const id = primeira.associacoes[0].topico

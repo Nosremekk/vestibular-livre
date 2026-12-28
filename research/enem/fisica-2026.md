@@ -76,3 +76,9 @@ Triagem de acesso em 28/12/2026. Nenhum destes pontos de partida foi aprovado co
 - O [Departamento de Física da UFMG](https://www.fisica.ufmg.br/) e o [FisicaNET](https://www.fisica.net/) responderam. Buscar publicações originais gratuitas e adequadas ao ensino médio antes de qualquer associação. Não inferir vídeo disponível por uma página inicial.
 
 Aplicar a [política de curadoria](../../docs/RESOURCE_CURATION.md) por tópico. Distinguir confirmação de publicação, reprodução, exame pedagógico e suficiência do conjunto.
+
+## Revisão de incidência histórica em 09D
+
+A leitura conjunta da área de Natureza (H22, p. 10) e do grupo de ondas, óptica e radiação (anexo 3.1, p. 18) sustenta a classificação editorial do espalhamento da luz em gotículas em `fisica-radiacao`. O tópico já delimita a interação entre radiação e matéria. O fenômeno não ganhou o estatuto de objeto literal da matriz.
+
+H23 orienta a avaliação de fontes energéticas, mas a referência explícita a fissão e impactos do uso nuclear está em 3.2 (p. 19). O equilíbrio hidrostático em 3.1 (p. 17) tampouco fundamenta a continuidade no escoamento. Mantêm-se os 87 objetos e 83 tópicos. Consulte as [quatro decisões](../../docs/reports/09d-consolidacao-fisica.md#revisão-das-questões).
