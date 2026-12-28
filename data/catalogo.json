@@ -32396,6 +32396,62 @@
         "enem-2025-regular-dia2-azul-130",
         "enem-2026-regular-dia2-azul-112"
       ]
+    },
+    {
+      "id": "quimica-geral",
+      "nome": "Química geral e estequiometria",
+      "questoes": [
+        "enem-2026-regular-dia2-azul-92",
+        "enem-2023-regular-dia2-azul-121",
+        "enem-2025-regular-dia2-azul-106",
+        "enem-2024-regular-dia2-azul-97",
+        "enem-2023-regular-dia2-azul-96",
+        "enem-2022-regular-dia2-azul-108",
+        "enem-2025-regular-dia2-azul-131",
+        "enem-2026-regular-dia2-azul-115"
+      ]
+    },
+    {
+      "id": "quimica-fisico-quimica",
+      "nome": "Físico-química",
+      "questoes": [
+        "enem-2026-regular-dia2-azul-121",
+        "enem-2022-regular-dia2-azul-107",
+        "enem-2025-regular-dia2-azul-127",
+        "enem-2023-regular-dia2-azul-104",
+        "enem-2024-regular-dia2-azul-118",
+        "enem-2022-regular-dia2-azul-106",
+        "enem-2025-regular-dia2-azul-124",
+        "enem-2026-regular-dia2-azul-135"
+      ]
+    },
+    {
+      "id": "quimica-organica",
+      "nome": "Química orgânica e biomoléculas",
+      "questoes": [
+        "enem-2022-regular-dia2-azul-131",
+        "enem-2023-regular-dia2-azul-118",
+        "enem-2026-regular-dia2-azul-133",
+        "enem-2023-regular-dia2-azul-102",
+        "enem-2025-regular-dia2-azul-115",
+        "enem-2023-regular-dia2-azul-126",
+        "enem-2025-regular-dia2-azul-134",
+        "enem-2024-regular-dia2-azul-105"
+      ]
+    },
+    {
+      "id": "quimica-ambiental",
+      "nome": "Química ambiental e aplicações",
+      "questoes": [
+        "enem-2022-regular-dia2-azul-126",
+        "enem-2022-regular-dia2-azul-91",
+        "enem-2026-regular-dia2-azul-114",
+        "enem-2024-regular-dia2-azul-135",
+        "enem-2024-regular-dia2-azul-114",
+        "enem-2026-regular-dia2-azul-102",
+        "enem-2023-regular-dia2-azul-93",
+        "enem-2026-regular-dia2-azul-106"
+      ]
     }
   ],
   "revisoesMateriais": [

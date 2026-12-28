@@ -121,9 +121,14 @@ test('seleção de Natureza combina áreas, eixos, anos e vínculos sem duplica�
     eixos: ['fisica-eletrodinamica'], topicos: ['fisica-joule', 'fisica-magnetico'], secundarios: true,
   })
   assert.deepEqual(restrito.map(i => i.id), ['enem-2025-regular-dia2-azul-122'])
-  assert.equal(banco.listas.length, 8)
+  const quimica = filtrar(banco, { disciplinas: ['quimica'] })
+  assert.equal(banco.listas.length, 12)
+  const novas = banco.listas.filter(l => l.id.startsWith('quimica-'))
+  assert.equal(novas.length, 4)
+  assert.equal(new Set(novas.flatMap(l => l.questoes)).size, 32)
   for (const l of banco.listas) {
-    const base = l.id.startsWith('fisica-') ? fisica : matematica
+    assert.equal(l.questoes.length, 8)
+    const base = l.id.startsWith('quimica-') ? quimica : l.id.startsWith('fisica-') ? fisica : matematica
     assert.ok(l.questoes.every(id => base.some(q => q.id === id)))
   }
 })
