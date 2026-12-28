@@ -87,3 +87,5 @@ Para publicar uma nova lista, registre uma sequência de IDs únicos em `listas`
 Para outro vestibular, siga a [curadoria](QUESTION_CURATION.md), confira as origens oficiais e registre edição com ano, par de documentos, questões, classificação e gabaritos. A interface deriva as opções dos itens elegíveis. Outros formatos de caderno e de resposta podem exigir extensão do contrato e testes. A lógica de seleção não interpreta siglas nem decompõe IDs.
 
 A hospedagem é estática. A página não executa Python nem armazena combinações personalizadas. Uma futura geração sob demanda poderia receber os mesmos filtros, revalidar o catálogo e invocar a composição em ambiente isolado, sem aceitar caminhos de arquivos do cliente.
+
+Consulte o [plano para PDFs integrais autorizados](reports/08f-plano.md) antes de propor mudanças na distribuição.

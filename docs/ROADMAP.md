@@ -14,3 +14,7 @@
 12. **Curadoria em revisão (08D).** [Ampliação dos 14 eixos](reports/08d-curadoria-matematica.md), com sete lacunas parciais e revisão audiovisual pendente.
 13. **Expansão planejada.** Ampliar a cobertura de disciplinas e vestibulares, avaliar materiais gratuitos e verificar licenças e acessibilidade.
 14. **Avaliação planejada.** Validar a experiência de estudo com estudantes.
+
+## 08E — Direitos de reprodução
+
+[Triagem de 11 questões das cinco edições](reports/08e-direitos.md) concluída. Escopo da licença e autorizações individuais pendentes. Listas públicas permanecem referenciais.

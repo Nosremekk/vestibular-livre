@@ -19,3 +19,5 @@ Antes de qualquer reprodução integral, confira a abrangência territorial, o p
 O progresso fica no armazenamento local do navegador, restrito à origem do site. Só são gravados IDs de tópicos concluídos. Limpar os dados remove as marcações. Se a gravação falhar, as alterações valem apenas na página aberta. A seleção de exercícios permanece na memória da página. O site não transmite o progresso nem usa cookies de acompanhamento, anúncios ou análises de terceiros.
 
 Ao abrir uma publicação externa, o navegador passa a se comunicar com o provedor, que pode receber o endereço de rede e usar cookies conforme suas próprias políticas. Os links externos usam `target="_blank"` e `rel="noopener noreferrer"` para isolar a nova aba e omitir a página de origem. Cada operador deve avaliar registros de infraestrutura, limitar acesso e retenção e informar os usuários sobre práticas adicionais da sua instância.
+
+A [triagem de direitos do ENEM](reports/08e-direitos.md) orienta a aprovação por elemento e inclui minuta de consulta institucional.
