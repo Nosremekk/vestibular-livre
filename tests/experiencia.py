@@ -191,6 +191,8 @@ def testar(base):
                 link.click()
             referencia = RAIZ / "public" / link.get_attribute("href").lstrip("/")
             assert evento.value.path().read_bytes() == referencia.read_bytes()
+            # Espaçar cliques para respeitar o limite de downloads em rajada do Chromium.
+            pagina.wait_for_timeout(200)
         assert not erros, erros
         print("Páginas, progresso, novas abas e downloads OK")
         navegador.close()
