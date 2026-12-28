@@ -9376,7 +9376,7 @@
       "associacoes": [
         {
           "topico": "fisica-estimativas",
-          "prioridade": "principal",
+          "prioridade": "alternativa",
           "justificativa": "Reconhecimento de potências inteiras de dez em contextos aplicados."
         }
       ]
@@ -9839,7 +9839,7 @@
       "associacoes": [
         {
           "topico": "fisica-newton",
-          "prioridade": "principal",
+          "prioridade": "alternativa",
           "justificativa": "Aplica as leis à previsão de movimentos e a dispositivos de segurança."
         }
       ]
@@ -11141,7 +11141,7 @@
         },
         {
           "topico": "fisica-lentes",
-          "prioridade": "principal",
+          "prioridade": "alternativa",
           "justificativa": "Compara experimentalmente imagens de lentes convergentes e divergentes."
         },
         {
@@ -11946,7 +11946,7 @@
       "associacoes": [
         {
           "topico": "fisica-pressao",
-          "prioridade": "principal",
+          "prioridade": "complementar",
           "justificativa": "Ilustra pressão por meio de uma experiência com régua, folha e garrafa."
         }
       ]
@@ -11968,7 +11968,7 @@
       "associacoes": [
         {
           "topico": "fisica-stevin",
-          "prioridade": "principal",
+          "prioridade": "complementar",
           "justificativa": "Testa em um tubo a relação entre profundidade e pressão."
         }
       ]
@@ -12840,6 +12840,889 @@
           "topico": "fisica-terra",
           "prioridade": "complementar",
           "justificativa": "Discute o campo magnético da Terra."
+        }
+      ]
+    },
+    {
+      "id": "fisica-boaro-equilibrio",
+      "nome": "Equilíbrio de ponto material",
+      "autor": "Professor Boaro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=46CYw-ZYI40",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-equilibrio",
+          "prioridade": "principal",
+          "justificativa": "Introdução específica ao balanço de forças sobre uma partícula."
+        }
+      ]
+    },
+    {
+      "id": "fisica-boaro-rigidos",
+      "nome": "Equilíbrio de corpos rígidos I",
+      "autor": "Professor Boaro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=fFW6OLfWMyk",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-rigidos",
+          "prioridade": "principal",
+          "justificativa": "Primeira parte da sequência de equilíbrio de corpos extensos."
+        }
+      ]
+    },
+    {
+      "id": "fisica-boaro-rigidos-ii",
+      "nome": "Equilíbrio de corpos rígidos II",
+      "autor": "Professor Boaro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ztlhTx3PzDY",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-rigidos",
+          "prioridade": "complementar",
+          "justificativa": "Continuação da mesma sequência, sem atribuir métodos específicos a cada parte."
+        }
+      ]
+    },
+    {
+      "id": "fisica-boaro-pascal",
+      "nome": "Princípio de Pascal",
+      "autor": "Professor Boaro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=MgFKKbmkb3E",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-pascal",
+          "prioridade": "principal",
+          "justificativa": "Apresentação dedicada à transmissão de pressão nos fluidos."
+        }
+      ]
+    },
+    {
+      "id": "fisica-boaro-pressao",
+      "nome": "Densidade e pressão",
+      "autor": "Professor Boaro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=EUEuBwxAFWE",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-pressao",
+          "prioridade": "principal",
+          "justificativa": "Reúne as duas grandezas centrais antes da experiência sobre pressão."
+        }
+      ]
+    },
+    {
+      "id": "fisica-boaro-stevin",
+      "nome": "Teorema de Stevin",
+      "autor": "Professor Boaro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Bfn2Bed6nxk",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-stevin",
+          "prioridade": "principal",
+          "justificativa": "Ponto de partida teórico para o experimento de desnível no tubo."
+        }
+      ]
+    },
+    {
+      "id": "fisica-boaro-potencia",
+      "nome": "Potência mecânica",
+      "autor": "Professor Boaro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=HX_TtKmt7Tk",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-potencia",
+          "prioridade": "alternativa",
+          "justificativa": "Segunda exposição sobre potência no contexto de trabalho mecânico."
+        }
+      ]
+    },
+    {
+      "id": "fisica-boaro-conservacao-momento",
+      "nome": "Conservação da quantidade de movimento",
+      "autor": "Professor Boaro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=mWG1L98Tugw",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-conservacao-momento",
+          "prioridade": "alternativa",
+          "justificativa": "Retoma o princípio de conservação antes das aplicações em choques."
+        }
+      ]
+    },
+    {
+      "id": "fisica-boaro-gases",
+      "nome": "Transformações gasosas",
+      "autor": "Professor Boaro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=XQ1EJDTNKpI",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-gases",
+          "prioridade": "alternativa",
+          "justificativa": "Entrada pelas mudanças de estado do gás, para quem já conhece o modelo ideal."
+        }
+      ]
+    },
+    {
+      "id": "fisica-boaro-clapeyron",
+      "nome": "Equação de Clapeyron",
+      "autor": "Professor Boaro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=MBDr003b-Wo",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-gases",
+          "prioridade": "complementar",
+          "justificativa": "Continua a sequência com a equação de estado."
+        }
+      ]
+    },
+    {
+      "id": "fisica-boaro-posicao",
+      "nome": "Conceitos iniciais de cinemática",
+      "autor": "Professor Boaro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=0xb1dNV5Ybw",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-posicao",
+          "prioridade": "alternativa",
+          "justificativa": "Revisão introdutória da descrição de movimentos."
+        }
+      ]
+    },
+    {
+      "id": "fisica-boaro-velocidade-media",
+      "nome": "Velocidade média",
+      "autor": "Professor Boaro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=1szfg-VovbM",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-posicao",
+          "prioridade": "complementar",
+          "justificativa": "Aprofunda uma das grandezas da introdução à cinemática."
+        }
+      ]
+    },
+    {
+      "id": "fisica-boaro-fase",
+      "nome": "Calor latente",
+      "autor": "Professor Boaro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=V9khwIT1d0A",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-fase",
+          "prioridade": "alternativa",
+          "justificativa": "Outra explicação da energia envolvida na mudança de fase."
+        }
+      ]
+    },
+    {
+      "id": "fisica-boaro-ondas",
+      "nome": "Fenômenos ondulatórios",
+      "autor": "Professor Boaro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=QhXWKQ_wN_g",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-ondas",
+          "prioridade": "complementar",
+          "justificativa": "Visão geral após a introdução às ondas, sem inferir fenômenos particulares."
+        }
+      ]
+    },
+    {
+      "id": "fisica-boaro-circuitos",
+      "nome": "Associação de resistores",
+      "autor": "Professor Boaro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=UGd1kMQI8pA",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-circuitos",
+          "prioridade": "complementar",
+          "justificativa": "Recorte específico de componentes resistivos em circuitos."
+        }
+      ]
+    },
+    {
+      "id": "fisica-boaro-magnetico",
+      "nome": "Fluxo magnético",
+      "autor": "Professor Boaro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=PlD0OTDrc8c",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-magnetico",
+          "prioridade": "complementar",
+          "justificativa": "Extensão do estudo do campo à noção de fluxo através de uma superfície."
+        }
+      ]
+    },
+    {
+      "id": "fisica-boaro-inducao",
+      "nome": "Indução eletromagnética",
+      "autor": "Professor Boaro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=dv3Ili8mBvs",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-magnetico",
+          "prioridade": "complementar",
+          "justificativa": "Aplicação da variação de fluxo, útil ao discutir a questão 108 de 2023."
+        }
+      ]
+    },
+    {
+      "id": "fisica-boaro-kepler",
+      "nome": "Primeira e segunda leis de Kepler",
+      "autor": "Professor Boaro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=55Q2nDhxMtY",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-kepler",
+          "prioridade": "complementar",
+          "justificativa": "Revisão das duas primeiras leis. A terceira fica na aula geral."
+        }
+      ]
+    },
+    {
+      "id": "fisica-pinguim-newton",
+      "nome": "Leis de Newton",
+      "autor": "Professor Pinguim",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=tNWbDcFjyx4",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-newton",
+          "prioridade": "principal",
+          "justificativa": "Introdução conjunta às leis em português brasileiro antes dos estudos de cada lei."
+        }
+      ]
+    },
+    {
+      "id": "fisica-pinguim-reflexao",
+      "nome": "Reflexão total",
+      "autor": "Professor Pinguim",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ioXCcLkze_M",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-reflexao",
+          "prioridade": "complementar",
+          "justificativa": "Caso particular da passagem de luz entre meios."
+        }
+      ]
+    },
+    {
+      "id": "fisica-pinguim-lentes",
+      "nome": "Lentes esféricas",
+      "autor": "Professor Pinguim",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=BwQKhAMhPnY",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-lentes",
+          "prioridade": "principal",
+          "justificativa": "Estudo específico de lentes antes da comparação experimental com espelhos."
+        }
+      ]
+    },
+    {
+      "id": "fisica-pinguim-lentes-exercicios",
+      "nome": "Lentes esféricas, teoria e exercícios",
+      "autor": "Professor Pinguim",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=m6QFkUickzQ",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-lentes",
+          "prioridade": "complementar",
+          "justificativa": "Associa teoria e prática. A indicação não comprova resolução passo a passo."
+        }
+      ]
+    },
+    {
+      "id": "fisica-total-pontas",
+      "nome": "Poder das pontas",
+      "autor": "Física Total — Ivys Urquiza",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ogxmvtRYpug",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-pontas",
+          "prioridade": "principal",
+          "justificativa": "Trata a concentração de cargas em regiões pontiagudas em aula própria."
+        }
+      ]
+    },
+    {
+      "id": "fisica-total-blindagem",
+      "nome": "Blindagem eletrostática",
+      "autor": "Física Total — Ivys Urquiza",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=omRfD08Y0U8",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-pontas",
+          "prioridade": "complementar",
+          "justificativa": "Distingue a blindagem como segundo fenômeno do tópico."
+        }
+      ]
+    },
+    {
+      "id": "fisica-total-pascal",
+      "nome": "Princípio de Pascal, exercícios",
+      "autor": "Física Total — Ivys Urquiza",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=t8Bgopx29jY",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-pascal",
+          "prioridade": "complementar",
+          "justificativa": "Prática dirigida após a apresentação do princípio. Resolução integral não conferida."
+        }
+      ]
+    },
+    {
+      "id": "fisica-total-pressao",
+      "nome": "Pressão absoluta",
+      "autor": "Física Total — Ivys Urquiza",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=U7TvSjRdn5k",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-pressao",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta a referência absoluta para a pressão."
+        }
+      ]
+    },
+    {
+      "id": "fisica-total-estimativas",
+      "nome": "Grandezas físicas e notação científica",
+      "autor": "Física Total — Ivys Urquiza",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=HdbhFOjirKc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-estimativas",
+          "prioridade": "principal",
+          "justificativa": "Parte das grandezas físicas para contextualizar a escrita em potências de dez."
+        }
+      ]
+    },
+    {
+      "id": "fisica-davi-pascal",
+      "nome": "Princípio de Pascal",
+      "autor": "Física 2.0 — Davi Oliveira",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=-8zLdgZwM8U",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-pascal",
+          "prioridade": "alternativa",
+          "justificativa": "Segunda explicação em português brasileiro do mesmo princípio."
+        }
+      ]
+    },
+    {
+      "id": "fisica-davi-gases",
+      "nome": "Gases",
+      "autor": "Física 2.0 — Davi Oliveira",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Phn0KVLqcos",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-gases",
+          "prioridade": "alternativa",
+          "justificativa": "Revisão geral, sem atribuir à aula uma transformação ou equação específica."
+        }
+      ]
+    },
+    {
+      "id": "fisica-pura-frentes",
+      "nome": "Física - Ondas: frentes de onda e princípio de Huygens.",
+      "autor": "Pura Física — Rafael Irigoyen",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=1vDpyQkPo84",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-frentes",
+          "prioridade": "alternativa",
+          "justificativa": "O Portal Pion vincula o vídeo ao princípio de Huygens. Não há confirmação da parte de feixes."
+        }
+      ]
+    },
+    {
+      "id": "fisica-ufabc-mares",
+      "nome": "Sistema Terra-Lua-Sol",
+      "autor": "UFABC",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=TeSqPl9mqbE",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-mares",
+          "prioridade": "complementar",
+          "justificativa": "Contextualiza os três corpos envolvidos. A referência não garante tratamento das marés ou do clima."
+        }
+      ]
+    },
+    {
+      "id": "fisica-mossmann-mares",
+      "nome": "Física das Marés",
+      "autor": "Alex Mossmann",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=esOxlGRPLtw",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "referencia-externa"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-mares",
+          "prioridade": "principal",
+          "justificativa": "Estudo específico do fenômeno de marés. Não se presume discussão climática."
+        }
+      ]
+    },
+    {
+      "id": "fisica-universo-revisao",
+      "nome": "Revisão completa de Física",
+      "autor": "Universo Narrado",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=oqwFZCRApmA",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente",
+        "metodo": "capitulos"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-posicao",
+          "prioridade": "complementar",
+          "justificativa": "Revisão geral da descrição do movimento.",
+          "capitulos": [
+            {
+              "nome": "Cinemática",
+              "inicioSegundos": 289
+            }
+          ]
+        },
+        {
+          "topico": "fisica-newton",
+          "prioridade": "complementar",
+          "justificativa": "Retomada das leis em bloco.",
+          "capitulos": [
+            {
+              "nome": "Leis de Newton",
+              "inicioSegundos": 3374
+            }
+          ]
+        },
+        {
+          "topico": "fisica-circular",
+          "prioridade": "complementar",
+          "justificativa": "Contexto para a discussão da resultante centrípeta.",
+          "capitulos": [
+            {
+              "nome": "Movimento circular",
+              "inicioSegundos": 7086
+            }
+          ]
+        },
+        {
+          "topico": "fisica-trabalho",
+          "prioridade": "complementar",
+          "justificativa": "Retoma o vínculo entre trabalho e energia.",
+          "capitulos": [
+            {
+              "nome": "Trabalho e energia",
+              "inicioSegundos": 11438
+            }
+          ]
+        },
+        {
+          "topico": "fisica-pressao",
+          "prioridade": "complementar",
+          "justificativa": "Visão geral da área, sem presumir abordagem histórica.",
+          "capitulos": [
+            {
+              "nome": "Hidrostática",
+              "inicioSegundos": 14459
+            }
+          ]
+        },
+        {
+          "topico": "fisica-calorimetria",
+          "prioridade": "complementar",
+          "justificativa": "Retoma o estudo das trocas térmicas.",
+          "capitulos": [
+            {
+              "nome": "Calorimetria",
+              "inicioSegundos": 18549
+            }
+          ]
+        },
+        {
+          "topico": "fisica-gases",
+          "prioridade": "complementar",
+          "justificativa": "Contextualiza os gases nos processos térmicos.",
+          "capitulos": [
+            {
+              "nome": "Gases e termodinâmica",
+              "inicioSegundos": 21694
+            }
+          ]
+        },
+        {
+          "topico": "fisica-espelhos",
+          "prioridade": "complementar",
+          "justificativa": "Panorama da área como contexto para formação de imagens, sem confirmar tipos de espelho.",
+          "capitulos": [
+            {
+              "nome": "Óptica",
+              "inicioSegundos": 26370
+            }
+          ]
+        },
+        {
+          "topico": "fisica-ondas",
+          "prioridade": "complementar",
+          "justificativa": "Revisão introdutória da área. Revisão de fenômenos sem discriminar os casos particulares.",
+          "capitulos": [
+            {
+              "nome": "Ondulatória",
+              "inicioSegundos": 30386
+            },
+            {
+              "nome": "Fenômenos ondulatórios",
+              "inicioSegundos": 32713
+            }
+          ]
+        },
+        {
+          "topico": "fisica-pontas",
+          "prioridade": "complementar",
+          "justificativa": "Fundamento comum ao estudo de pontas e blindagem.",
+          "capitulos": [
+            {
+              "nome": "Condutores em equilíbrio eletrostático",
+              "inicioSegundos": 35277
+            }
+          ]
+        },
+        {
+          "topico": "fisica-circuitos",
+          "prioridade": "complementar",
+          "justificativa": "Revisão do estudo de circuitos.",
+          "capitulos": [
+            {
+              "nome": "Circuitos elétricos",
+              "inicioSegundos": 37729
+            }
+          ]
+        },
+        {
+          "topico": "fisica-joule",
+          "prioridade": "complementar",
+          "justificativa": "Conecta potência ao aquecimento resistivo.",
+          "capitulos": [
+            {
+              "nome": "Potência elétrica e efeito Joule",
+              "inicioSegundos": 40689
+            }
+          ]
+        },
+        {
+          "topico": "fisica-magnetico",
+          "prioridade": "complementar",
+          "justificativa": "Visão geral do magnetismo. Aplicação complementar do campo variável.",
+          "capitulos": [
+            {
+              "nome": "Magnetismo",
+              "inicioSegundos": 43272
+            },
+            {
+              "nome": "Indução eletromagnética",
+              "inicioSegundos": 45272
+            }
+          ]
+        },
+        {
+          "topico": "fisica-som",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona propagação sonora e frequência observada em movimento relativo.",
+          "capitulos": [
+            {
+              "nome": "Acústica e efeito Doppler",
+              "inicioSegundos": 47673
+            }
+          ]
         }
       ]
     }
@@ -25201,7 +26084,7 @@
     {
       "id": "fisica-ondas",
       "suficiencia": "parcial",
-      "justificativa": "Falta comparar explicitamente o pulso isolado ao trem periódico."
+      "justificativa": "Revisões gerais de ondas e seus fenômenos complementam a aula de pulsos. Falta confirmar a distinção entre pulso e trem periódico."
     },
     {
       "id": "fisica-oscilacoes",
@@ -25316,7 +26199,7 @@
     {
       "id": "fisica-magnetico",
       "suficiencia": "parcial",
-      "justificativa": "Ainda falta confirmar a representação por linhas de campo na seleção audiovisual."
+      "justificativa": "Campo, fluxo e indução contam com indicações. Falta confirmar a representação por linhas de campo."
     },
     {
       "id": "fisica-imas",
@@ -25351,7 +26234,7 @@
     {
       "id": "fisica-pressao",
       "suficiencia": "parcial",
-      "justificativa": "Falta integrar história da hidrostática e densidade à explicação experimental de pressão."
+      "justificativa": "Densidade, pressão absoluta e demonstração experimental cobrem as grandezas. Falta a história da hidrostática."
     },
     {
       "id": "fisica-stevin",
@@ -25371,7 +26254,32 @@
     {
       "id": "fisica-frentes",
       "suficiencia": "parcial",
-      "justificativa": "Falta confirmar a classificação dos feixes e a relação geométrica entre raios e frentes."
+      "justificativa": "O princípio de Huygens tem duas indicações. A relação geométrica entre feixes e frentes requer conferência."
+    },
+    {
+      "id": "fisica-equilibrio",
+      "suficiencia": "prevista",
+      "justificativa": "Indicação dedicada ao equilíbrio de partículas. Conferir exemplos de resultante nula na revisão audiovisual."
+    },
+    {
+      "id": "fisica-rigidos",
+      "suficiencia": "prevista",
+      "justificativa": "Sequência em duas partes sobre corpos rígidos. Conferir os balanços de força e momento na revisão."
+    },
+    {
+      "id": "fisica-pascal",
+      "suficiencia": "prevista",
+      "justificativa": "Duas exposições do princípio e uma aula de exercícios. Falta verificar as aplicações demonstradas."
+    },
+    {
+      "id": "fisica-mares",
+      "suficiencia": "parcial",
+      "justificativa": "Há aula de marés e contexto Terra-Lua-Sol. Falta confirmar a relação com variações climáticas."
+    },
+    {
+      "id": "fisica-pontas",
+      "suficiencia": "prevista",
+      "justificativa": "Os dois fenômenos têm aulas específicas e há revisão do equilíbrio em condutores. Conferir a distinção física entre eles."
     }
   ],
   "eixos": [

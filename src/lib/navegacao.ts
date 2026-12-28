@@ -50,3 +50,15 @@ export function materiaisDoTopico(base: Catalogo, topico: string) {
     return vinculo ? [{ material, ordem: ordem[vinculo.prioridade] }] : []
   }).sort((a, b) => a.ordem - b.ordem).map(item => item.material)
 }
+
+export function linksDaAula(material: Catalogo['materiais'][number], topico: string) {
+  const capitulos = material.associacoes.find(a => a.topico === topico)?.capitulos
+  if (!capitulos) return [{ nome: material.nome, endereco: material.endereco }]
+  return capitulos.map(({ nome, inicioSegundos: s }) => {
+    const endereco = new URL(material.endereco)
+    endereco.searchParams.set('t', s + 's')
+    const tempo = [Math.floor(s / 3600), Math.floor(s / 60) % 60, s % 60]
+      .map(n => String(n).padStart(2, '0')).join(':')
+    return { nome: nome + ' (' + tempo + ')', endereco: endereco.href }
+  })
+}

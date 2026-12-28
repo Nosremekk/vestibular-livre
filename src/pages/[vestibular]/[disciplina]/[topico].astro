@@ -6,7 +6,7 @@ import Conclusao from '../../../components/Conclusao.astro'
 import Fontes from '../../../components/Fontes.astro'
 import LinkExterno from '../../../components/LinkExterno.astro'
 import Seta from '../../../components/Seta.astro'
-import { catalogo, exames, materiaisDoTopico, rota, type Exame, type Disciplina, type Topico } from '../../../lib/navegacao'
+import { catalogo, exames, linksDaAula, materiaisDoTopico, rota, type Exame, type Disciplina, type Topico } from '../../../lib/navegacao'
 
 export function getStaticPaths() {
   return exames.flatMap(exame => exame.disciplinas.flatMap(disciplina =>
@@ -76,7 +76,9 @@ const pai = exame.topicos.find(t => t.id === topico.pai)
                 {i === 1 && (!j || prioridade(m) !== prioridade(grupo[j - 1])) &&
                   <h3>{rotulos[prioridade(m)]}</h3>}
                 {/^https?:/i.test(m.endereco)
-                  ? <LinkExterno href={m.endereco} nome={m.nome} />
+                  ? linksDaAula(m, topico.id).map(link => (
+                    <div><LinkExterno href={link.endereco} nome={link.nome} /></div>
+                  ))
                   : <a href={'/acervo/' + m.endereco}>{m.nome}</a>}
                 {!autorComum && <span class="autor secundario">{m.autor}</span>}
               </div>

@@ -79,12 +79,13 @@ const esquema = z.strictObject({
   materiais: tabela({
     ...nomeado, autor: texto, plataforma: texto.optional(),
     verificacao: z.strictObject({
-      data: z.iso.date(), publicacao: z.literal('confirmada'),
+      data: z.iso.date(), publicacao: z.enum(['confirmada', 'documentada-externamente']),
       reproducao: z.enum(['pendente', 'confirmada']).optional(),
-      metodo: z.enum(['descricao', 'capitulos', 'transcricao', 'trecho', 'integral']),
+      metodo: z.enum(['referencia-externa', 'descricao', 'capitulos', 'transcricao', 'trecho', 'integral']),
     }),
     associacoes: tabela({
       topico: id, prioridade: z.enum(['principal', 'alternativa', 'complementar', 'resolucao']), justificativa: texto,
+      capitulos: tabela({ nome: texto, inicioSegundos: z.int().nonnegative() }).min(1).optional(),
     }).min(1),
     tipo: z.enum(['videoaula', 'playlist', 'artigo', 'livro', 'apostila',
       'pdf', 'exercicio', 'prova', 'gabarito']),
@@ -227,7 +228,15 @@ export function validar(entrada: unknown): Catalogo {
     const link = /^https?:/i.test(m.endereco) ? new URL(m.endereco) : undefined
     if (link?.username || link?.password) throw Error('Credenciais no endereço de ' + m.id)
     const video = m.tipo === 'videoaula' || m.tipo === 'playlist'
-    const { reproducao, metodo } = m.verificacao
+    const { publicacao, reproducao, metodo } = m.verificacao
+    if (publicacao === 'documentada-externamente' &&
+        (!video || reproducao !== 'pendente' || !['referencia-externa', 'capitulos'].includes(metodo))) {
+      throw Error('Evidência externa incompatível com a verificação em ' + m.id)
+    }
+    const youtube = m.tipo === 'videoaula' && link?.hostname === 'www.youtube.com'
+    if (youtube && !/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/.test(m.endereco)) {
+      throw Error('Use o endereço canônico do vídeo do YouTube em ' + m.id)
+    }
     if (video) {
       if (!reproducao) throw Error('Falta estado de reprodução em ' + m.id)
       if ((metodo === 'trecho' || metodo === 'integral') && reproducao !== 'confirmada') {
@@ -246,6 +255,14 @@ export function validar(entrada: unknown): Catalogo {
     conferir('topicos', ...topicos)
     exigirUnicos(topicos, m.id)
     for (const a of m.associacoes) {
+      if (a.capitulos) {
+        if (!youtube || m.plataforma !== 'YouTube') throw Error('Capítulos exigem videoaula do YouTube em ' + m.id)
+        let anterior = -1
+        for (const capitulo of a.capitulos) {
+          if (capitulo.inicioSegundos <= anterior) throw Error('Capítulos fora de ordem ou repetidos em ' + m.id)
+          anterior = capitulo.inicioSegundos
+        }
+      }
       if (video) {
         topicosComVideo.add(a.topico)
         if (metodo !== 'integral') topicosComRevisaoIncompleta.add(a.topico)
