@@ -24,13 +24,13 @@ test('cruza eixo, disciplina e assunto no mesmo vínculo e não repete questões
   const id = 'enem-2026-regular-dia2-azul-136'
   assert.ok(!filtrar(banco, f).some(q => q.id === id))
   assert.ok(filtrar(banco, { ...f, secundarios: true }).some(q => q.id === id))
-  assert.equal(filtrar(banco, { ...f, secundarios: true, eixos: ['Probabilidade'] }).length, 0)
+  assert.equal(filtrar(banco, { ...f, secundarios: true, eixos: ['matematica-probabilidade'] }).length, 0)
   const itens = filtrar(banco, { secundarios: true, topicos: ['areas', 'probabilidade'] })
   assert.equal(itens.filter(q => q.id === id).length, 1)
 })
 
 test('ordena, sorteia antes do limite e preserva respostas, páginas e fontes', () => {
-  const itens = filtrar(banco, { anos: [2022, 2026], eixos: ['Probabilidade', 'Estatística'] })
+  const itens = filtrar(banco, { anos: [2022, 2026], eixos: ['matematica-probabilidade', 'matematica-estatistica'] })
   const cronologica = ordenar(itens, {})
   assert.equal(cronologica[0].ano, 2022)
   assert.equal(cronologica.at(-1)!.ano, 2026)

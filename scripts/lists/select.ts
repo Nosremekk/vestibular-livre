@@ -14,6 +14,14 @@ const opcoes = {
   eixos: banco.topicos.map(t => t.eixo),
   topicos: banco.topicos.map(t => t.id),
 }
+// Compatibilidade com nomes legados apenas quando a disciplina for inequívoca.
+if (f.eixos) f.eixos = f.eixos.map(valor => {
+  if (opcoes.eixos.includes(valor)) return valor
+  const candidatos = banco.eixos.filter(e => e.nome === valor &&
+    (!f.disciplinas || f.disciplinas.includes(e.disciplina)))
+  if (candidatos.length !== 1) throw Error('Eixo ausente ou ambíguo: ' + valor)
+  return candidatos[0].id
+})
 for (const chave of Object.keys(opcoes) as (keyof typeof opcoes)[]) {
   for (const valor of f[chave] ?? []) {
     if (!opcoes[chave].includes(valor)) throw Error('Filtro indisponível em ' + chave + ': ' + valor)

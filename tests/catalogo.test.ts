@@ -64,7 +64,7 @@ test('confere os códigos e a distribuição oficial das habilidades nas página
 })
 
 test('a cobertura conta objetos distintos e preserva os cinco grupos da página 16', () => {
-  const objetos = catalogo.objetos.filter(o => o.fonte.documento === matriz)
+  const objetos = catalogo.objetos.filter(o => o.fonte.documento === matriz && o.disciplina === 'matematica')
   const grupos = new Map<string, number>()
   for (const o of objetos) {
     assert.match(o.fonte.localizador, /p\. 16, Anexo, 2\./)
@@ -75,7 +75,7 @@ test('a cobertura conta objetos distintos e preserva os cinco grupos da página 
     'Conhecimentos de estatística e probabilidade': 4, 'Conhecimentos algébricos': 4,
     'Conhecimentos algébricos/geométricos': 5,
   })
-  assert.deepEqual(coberturaDocumental(catalogo, matriz), { total: 33, mapeados: 33, percentual: 100 })
+  assert.deepEqual(coberturaDocumental(catalogo, matriz, 'matematica'), { total: 33, mapeados: 33, percentual: 100 })
   const nomes = catalogo.topicos.map(t => t.disciplina + '/' + t.nome.normalize('NFC').toLowerCase())
   assert.equal(new Set(nomes).size, nomes.length)
 })
@@ -92,7 +92,7 @@ test('pendência justificada reduz a cobertura mesmo com recomendação compleme
     })
     outraEdicao(base)
   })
-  assert.deepEqual(coberturaDocumental(parcial, matriz), { total: 33, mapeados: 32, percentual: 3200 / 33 })
+  assert.deepEqual(coberturaDocumental(parcial, matriz, 'matematica'), { total: 33, mapeados: 32, percentual: 3200 / 33 })
   assert.equal(coberturaDocumental(parcial, 'outra-matriz').percentual, null)
 })
 

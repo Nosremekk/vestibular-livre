@@ -26,6 +26,7 @@ export function montarBanco(dados: Catalogo) {
   const topicos = dados.topicos.filter(t => temas.has(t.id)).map(({ id, nome, eixo, disciplina }) =>
     ({ id, nome, eixo, disciplina }))
   return {
+    eixos: dados.eixos.filter(e => topicos.some(t => t.eixo === e.id)),
     questoes, topicos, listas: dados.listas,
     vestibulares: dados.vestibulares.filter(v => exames.has(v.id)),
     disciplinas: dados.disciplinas.filter(d => topicos.some(t => t.disciplina === d.id)),

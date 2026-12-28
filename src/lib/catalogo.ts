@@ -56,13 +56,14 @@ const gabarito = z.discriminatedUnion('situacao', [
 
 const esquema = z.strictObject({
   vestibulares: tabela(nomeado),
-  edicoes: tabela({ ...nomeado, vestibular: id, ano: z.int().min(1000).max(9999).optional() }),
+  edicoes: tabela({ ...nomeado, vestibular: id, curricular: z.literal(true).optional(), ano: z.int().min(1000).max(9999).optional() }),
   disciplinas: tabela(nomeado),
+  eixos: tabela({ ...nomeado, disciplina: id }),
   topicos: tabela({
-    ...nomeado, disciplina: id, eixo: texto, pai: id.optional(),
+    ...nomeado, disciplina: id, eixo: id, pai: id.optional(),
     requisitos: tabela({ topico: id, motivo: texto }),
   }),
-  competencias: tabela(descritor),
+  competencias: tabela({ ...descritor, area: id }),
   habilidades: tabela({ ...descritor, competencia: id }),
   documentos: tabela({
     ...nomeado, orgao: texto, edicao: id, url, consulta: z.iso.date(),
@@ -71,7 +72,7 @@ const esquema = z.strictObject({
     caderno: caderno.optional(),
   }),
   objetos: tabela({
-    ...nomeado, grupo: texto, fonte: referencia,
+    ...nomeado, disciplina: id, grupo: texto, fonte: referencia,
     revisao: z.enum(['mapeado', 'pendente']), justificativa: texto.optional(),
   }),
   cobertura: cobertura.array(),
@@ -151,7 +152,14 @@ export function validar(entrada: unknown): Catalogo {
 
   for (const e of dados.edicoes) conferir('vestibulares', e.vestibular)
   for (const d of dados.documentos) conferir('edicoes', d.edicao)
+  exigirUnicos(dados.edicoes.filter(e => e.curricular).map(e => e.vestibular), 'edição curricular')
+  for (const eixo of dados.eixos) conferir('disciplinas', eixo.disciplina)
+  for (const objeto of dados.objetos) conferir('disciplinas', objeto.disciplina)
   for (const t of dados.topicos) {
+    conferir('eixos', t.eixo)
+    if (!dados.eixos.some(e => e.id === t.eixo && e.disciplina === t.disciplina)) {
+      throw Error('Eixo de outra disciplina em ' + t.id)
+    }
     conferir('disciplinas', t.disciplina)
     const requisitos = t.requisitos.map(r => r.topico)
     exigirUnicos(requisitos, t.id)
@@ -163,6 +171,8 @@ export function validar(entrada: unknown): Catalogo {
   verificarCiclos(dados.topicos, 'requisitos')
 
   const competencias = new Map(dados.competencias.map(c => [c.id, edicaoDa(c.fonte)]))
+  exigirUnicos(dados.competencias.map(c => [c.fonte.documento, c.area, c.codigo].join('/')), 'competências')
+  const areas = new Map(dados.competencias.map(c => [c.id, c.area]))
   const habilidades = new Map<string, string>()
   for (const h of dados.habilidades) {
     conferir('competencias', h.competencia)
@@ -170,6 +180,9 @@ export function validar(entrada: unknown): Catalogo {
     if (competencias.get(h.competencia) !== edicao) throw Error('Competência de outra edição em ' + h.id)
     habilidades.set(h.id, edicao)
   }
+  exigirUnicos(dados.habilidades.map(h => [h.fonte.documento, areas.get(h.competencia), h.codigo].join('/')), 'habilidades')
+  const disciplinaObjeto = new Map(dados.objetos.map(o => [o.id, o.disciplina]))
+  const disciplinaTopico = new Map(dados.topicos.map(t => [t.id, t.disciplina]))
   const objetos = new Map(dados.objetos.map(o => [o.id, edicaoDa(o.fonte)]))
   const mapeados = new Set<string>()
   const pares = new Set<string>()
@@ -188,6 +201,9 @@ export function validar(entrada: unknown): Catalogo {
       if (c.tratamento === 'desdobramento' && !c.justificativa) {
         throw Error('Desdobramento sem justificativa em ' + c.id)
       }
+      if (disciplinaObjeto.get(c.objeto) !== disciplinaTopico.get(c.topico)) {
+        throw Error('Objeto de outra disciplina em ' + c.id)
+      }
       const par = c.objeto + '/' + c.topico
       if (pares.has(par)) throw Error('Vínculo duplicado em ' + c.id)
       pares.add(par)
@@ -199,6 +215,9 @@ export function validar(entrada: unknown): Catalogo {
   for (const o of dados.objetos) {
     if (o.revisao === 'pendente' && !o.justificativa) throw Error('Pendência sem justificativa em ' + o.id)
     if (mapeados.has(o.id) !== (o.revisao === 'mapeado')) throw Error('Mapeamento incoerente em ' + o.id)
+  }
+  for (const edicao of dados.edicoes.filter(e => e.curricular)) {
+    if (!dados.cobertura.some(c => c.edicao === edicao.id)) throw Error('Edição curricular sem cobertura')
   }
   const enderecos = new Set<string>()
   const principais = new Set<string>()
@@ -313,8 +332,8 @@ export function validar(entrada: unknown): Catalogo {
 }
 
 // Recebe um catálogo validado. Apenas objetos do documento selecionado entram na base.
-export function coberturaDocumental(dados: Catalogo, documento: string) {
-  const objetos = dados.objetos.filter(o => o.fonte.documento === documento)
+export function coberturaDocumental(dados: Catalogo, documento: string, disciplina?: string) {
+  const objetos = dados.objetos.filter(o => o.fonte.documento === documento && (!disciplina || o.disciplina === disciplina))
   const total = objetos.length
   const mapeados = objetos.filter(o => o.revisao === 'mapeado').length
   return { total, mapeados, percentual: total ? 100 * mapeados / total : null }

@@ -13,6 +13,7 @@ O [catálogo](../data/catalogo.json) reúne entidades globais. O [esquema execut
 | habilidades | Código, síntese, competência e fonte |
 | objetos | Expressão oficial, grupo, fonte e estado da revisão |
 | disciplinas | Áreas de estudo reutilizáveis |
+| eixos | Agrupamentos pedagógicos com ID permanente, nome e disciplina |
 | topicos | Disciplina, eixo editorial, nome, pai opcional e requisitos pedagógicos |
 | cobertura | Evidência para um tópico de uma edição e possíveis associações a habilidades |
 | materiais | Publicação, autoria, verificação, direitos e associações aos tópicos |
@@ -20,6 +21,14 @@ O [catálogo](../data/catalogo.json) reúne entidades globais. O [esquema execut
 | questoes | Número, páginas da prova e classificação editorial |
 | gabaritos | Questão, situação, alternativa se válida e fonte do mesmo caderno |
 | listas | Nome e sequência ordenada de IDs de questões |
+
+## Edições e disciplinas
+
+O campo opcional `edicoes[].curricular` recebe true em no máximo uma edição por exame e exige cobertura. Omitir nas demais. Sem essa marca, o vestibular fica em preparação. A ordem do JSON não define a vigência.
+
+`topicos[].eixo` referencia `eixos[].id` da mesma disciplina. Os nomes continuam editáveis. Não recalcular IDs ao alterar títulos. O tópico conserva seu ID original nas rotas e no progresso. `objetos[].disciplina` delimita a auditoria do anexo e deve concordar com o tópico associado.
+
+`competencias[].area` identifica a área da matriz. Habilidades herdam a área pela competência. O código é único por documento e área dentro de cada coleção, permitindo H1 e C1 em distintas áreas. Uma próxima disciplina de Natureza deve reutilizar os mesmos descritores. A interpretação de vínculos continua em cobertura.
 
 ## Materiais
 

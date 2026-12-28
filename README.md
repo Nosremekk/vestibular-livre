@@ -4,9 +4,11 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 ## Beta v0.1.0-beta.1
 
-Somente Matemática do ENEM está disponível. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
+O ENEM tem currículos de Matemática e Física. Apenas Matemática possui videoaulas e questões. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
 
 ## Estado do projeto
+
+A [auditoria de Física de 2026](research/enem/fisica-2026.md) mapeou 87 unidades em 83 tópicos de 17 eixos. O catálogo compartilha as oito competências e 30 habilidades da área de Ciências da Natureza. Abra **ENEM → Física** para navegar e registrar progresso. Consulte os [testes e capturas da etapa 09A](docs/reports/09a-fisica.md).
 
 A [auditoria de Matemática do ENEM 2026](research/enem/2026.md) mapeou as 33 unidades identificadas no anexo da matriz para 61 tópicos e subtópicos. O catálogo registra as sete competências e as trinta habilidades da área. A cobertura mede a documentação curricular. A interface permite navegar pelo currículo e marcar tópicos concluídos no navegador.
 
@@ -29,7 +31,7 @@ npm run dev
 
 Abra o endereço indicado pelo Astro e siga **ENEM → Matemática**. Abra um eixo, marque a caixa de um tópico e recarregue para conferir o progresso. Abra **Mais aulas** em **Progressões** para ver a sequência de aulas de PA e PG. Cada link leva à publicação original.
 
-Em **Listas**, selecione temas ou tópicos e confira a contagem. Abra **Mais filtros** para ajustar anos, quantidade, ordem, tópicos secundários e gabarito. Em **Listas prontas**, escolha o título para consultar ou **Baixar PDF** para salvar a referência. Use **Imprimir ou salvar PDF** para exportar. Também é possível começar pela seção **Exercícios** de cada tópico. Acesse o [guia de geração de listas](docs/LIST_GENERATION.md) para instalar o gerador local e reproduzir os PDFs.
+Em **Listas**, selecione temas ou tópicos e confira a contagem. Abra **Mais filtros** para ajustar anos, quantidade, ordem, tópicos secundários e gabarito. Em **Listas prontas**, escolha o título para consultar ou **Baixar PDF** para salvar a referência. Use **Imprimir ou salvar PDF** para exportar. Também é possível começar pela seção **Exercícios** de um tópico com questões. Acesse o [guia de geração de listas](docs/LIST_GENERATION.md) para instalar o gerador local e reproduzir os PDFs.
 
 Para visualizar a versão estática, execute `npm run build` e depois `npm run preview`. Use o endereço impresso no terminal. Desenvolvimento e prévia normalmente usam portas diferentes e, nesse caso, mantêm históricos separados. Consulte as [rotas e instruções para incluir conteúdo](docs/ARCHITECTURE.md).
 

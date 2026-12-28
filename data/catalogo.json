@@ -22,7 +22,8 @@
       "id": "enem-2026",
       "nome": "ENEM 2026",
       "vestibular": "enem",
-      "ano": 2026
+      "ano": 2026,
+      "curricular": true
     },
     {
       "id": "enem-2025",
@@ -53,6 +54,10 @@
     {
       "id": "matematica",
       "nome": "Matemática"
+    },
+    {
+      "id": "fisica",
+      "nome": "Física"
     }
   ],
   "documentos": [
@@ -62,7 +67,7 @@
       "orgao": "Inep",
       "edicao": "enem-2026",
       "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf",
-      "consulta": "2026-12-24",
+      "consulta": "2026-12-28",
       "sha256": "6b56d523ccb85f74f7ed33e0cd679f3dd178ed6f13a5b0948bcfdfe8964ce6a1",
       "aplicabilidade": {
         "ato": "Edital Inep nº 64, de 21 de maio de 2026",
@@ -267,7 +272,8 @@
       "fonte": {
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 1"
-      }
+      },
+      "area": "matematica"
     },
     {
       "id": "enem-2026-mat-c2",
@@ -276,7 +282,8 @@
       "fonte": {
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 2"
-      }
+      },
+      "area": "matematica"
     },
     {
       "id": "enem-2026-mat-c3",
@@ -285,7 +292,8 @@
       "fonte": {
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 5, Matemática e suas Tecnologias, competência de área 3"
-      }
+      },
+      "area": "matematica"
     },
     {
       "id": "enem-2026-mat-c4",
@@ -294,7 +302,8 @@
       "fonte": {
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 4"
-      }
+      },
+      "area": "matematica"
     },
     {
       "id": "enem-2026-mat-c5",
@@ -303,7 +312,8 @@
       "fonte": {
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 5"
-      }
+      },
+      "area": "matematica"
     },
     {
       "id": "enem-2026-mat-c6",
@@ -312,7 +322,8 @@
       "fonte": {
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 6, Matemática e suas Tecnologias, competência de área 6"
-      }
+      },
+      "area": "matematica"
     },
     {
       "id": "enem-2026-mat-c7",
@@ -321,6 +332,87 @@
       "fonte": {
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 7, Matemática e suas Tecnologias, competência de área 7"
+      },
+      "area": "matematica"
+    },
+    {
+      "id": "enem-2026-cn-c1",
+      "nome": "Ciência e tecnologia como construções humanas e fatores de desenvolvimento",
+      "codigo": "C1",
+      "area": "ciencias-da-natureza",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 8, Ciências da Natureza e suas Tecnologias, competência de área 1"
+      }
+    },
+    {
+      "id": "enem-2026-cn-c2",
+      "nome": "Tecnologias das ciências naturais em situações concretas",
+      "codigo": "C2",
+      "area": "ciencias-da-natureza",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 8, Ciências da Natureza e suas Tecnologias, competência de área 2"
+      }
+    },
+    {
+      "id": "enem-2026-cn-c3",
+      "nome": "Processos produtivos, tecnologia e conservação ou degradação ambiental",
+      "codigo": "C3",
+      "area": "ciencias-da-natureza",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 8, Ciências da Natureza e suas Tecnologias, competência de área 3"
+      }
+    },
+    {
+      "id": "enem-2026-cn-c4",
+      "nome": "Interações dos organismos com o ambiente e a saúde humana",
+      "codigo": "C4",
+      "area": "ciencias-da-natureza",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 9, Ciências da Natureza e suas Tecnologias, competência de área 4"
+      }
+    },
+    {
+      "id": "enem-2026-cn-c5",
+      "nome": "Métodos e procedimentos das ciências naturais",
+      "codigo": "C5",
+      "area": "ciencias-da-natureza",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 9, Ciências da Natureza e suas Tecnologias, competência de área 5"
+      }
+    },
+    {
+      "id": "enem-2026-cn-c6",
+      "nome": "Conhecimentos de Física em intervenções científicas e tecnológicas",
+      "codigo": "C6",
+      "area": "ciencias-da-natureza",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 9, Ciências da Natureza e suas Tecnologias, competência de área 6"
+      }
+    },
+    {
+      "id": "enem-2026-cn-c7",
+      "nome": "Conhecimentos de Química em intervenções científicas e tecnológicas",
+      "codigo": "C7",
+      "area": "ciencias-da-natureza",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 10, Ciências da Natureza e suas Tecnologias, competência de área 7"
+      }
+    },
+    {
+      "id": "enem-2026-cn-c8",
+      "nome": "Conhecimentos de Biologia em intervenções científicas e tecnológicas",
+      "codigo": "C8",
+      "area": "ciencias-da-natureza",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 10, Ciências da Natureza e suas Tecnologias, competência de área 8"
       }
     }
   ],
@@ -624,6 +716,306 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 7, Matemática e suas Tecnologias, competência de área 7, H30"
       }
+    },
+    {
+      "id": "enem-2026-cn-h1",
+      "nome": "Reconhecer propriedades de ondas e oscilações em diferentes usos",
+      "codigo": "H1",
+      "competencia": "enem-2026-cn-c1",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 8, Ciências da Natureza e suas Tecnologias, competência de área 1, H1"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h2",
+      "nome": "Relacionar soluções de problemas ao desenvolvimento científico e tecnológico",
+      "codigo": "H2",
+      "competencia": "enem-2026-cn-c1",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 8, Ciências da Natureza e suas Tecnologias, competência de área 1, H2"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h3",
+      "nome": "Confrontar explicações científicas e do senso comum em diferentes épocas e culturas",
+      "codigo": "H3",
+      "competencia": "enem-2026-cn-c1",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 8, Ciências da Natureza e suas Tecnologias, competência de área 1, H3"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h4",
+      "nome": "Avaliar intervenções ambientais considerando qualidade de vida e biodiversidade",
+      "codigo": "H4",
+      "competencia": "enem-2026-cn-c1",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 8, Ciências da Natureza e suas Tecnologias, competência de área 1, H4"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h5",
+      "nome": "Dimensionar circuitos e dispositivos elétricos cotidianos",
+      "codigo": "H5",
+      "competencia": "enem-2026-cn-c2",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 8, Ciências da Natureza e suas Tecnologias, competência de área 2, H5"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h6",
+      "nome": "Interpretar informações de manuais de instalação e uso de tecnologias",
+      "codigo": "H6",
+      "competencia": "enem-2026-cn-c2",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 8, Ciências da Natureza e suas Tecnologias, competência de área 2, H6"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h7",
+      "nome": "Escolher testes e critérios para comparar materiais e produtos com foco em proteção e saúde",
+      "codigo": "H7",
+      "competencia": "enem-2026-cn-c2",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 8, Ciências da Natureza e suas Tecnologias, competência de área 2, H7"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h8",
+      "nome": "Identificar etapas e processos de obtenção, transformação, uso e reciclagem de recursos",
+      "codigo": "H8",
+      "competencia": "enem-2026-cn-c3",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 8, Ciências da Natureza e suas Tecnologias, competência de área 3, H8"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h9",
+      "nome": "Compreender ciclos biogeoquímicos, fluxo de energia e fatores de alteração",
+      "codigo": "H9",
+      "competencia": "enem-2026-cn-c3",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 8, Ciências da Natureza e suas Tecnologias, competência de área 3, H9"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h10",
+      "nome": "Analisar fontes, transporte, destino e efeitos de poluentes",
+      "codigo": "H10",
+      "competencia": "enem-2026-cn-c3",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 9, Ciências da Natureza e suas Tecnologias, competência de área 3, H10"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h11",
+      "nome": "Reconhecer benefícios, limites e questões éticas da biotecnologia",
+      "codigo": "H11",
+      "competencia": "enem-2026-cn-c3",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 9, Ciências da Natureza e suas Tecnologias, competência de área 3, H11"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h12",
+      "nome": "Avaliar impactos ambientais de atividades humanas diante de interesses conflitantes",
+      "codigo": "H12",
+      "competencia": "enem-2026-cn-c3",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 9, Ciências da Natureza e suas Tecnologias, competência de área 3, H12"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h13",
+      "nome": "Reconhecer transmissão da vida e manifestação de características",
+      "codigo": "H13",
+      "competencia": "enem-2026-cn-c4",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 9, Ciências da Natureza e suas Tecnologias, competência de área 4, H13"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h14",
+      "nome": "Identificar padrões em processos vitais dos organismos",
+      "codigo": "H14",
+      "competencia": "enem-2026-cn-c4",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 9, Ciências da Natureza e suas Tecnologias, competência de área 4, H14"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h15",
+      "nome": "Interpretar modelos e experimentos sobre processos biológicos",
+      "codigo": "H15",
+      "competencia": "enem-2026-cn-c4",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 9, Ciências da Natureza e suas Tecnologias, competência de área 4, H15"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h16",
+      "nome": "Compreender o papel da evolução na diversidade e na organização dos seres vivos",
+      "codigo": "H16",
+      "competencia": "enem-2026-cn-c4",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 9, Ciências da Natureza e suas Tecnologias, competência de área 4, H16"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h17",
+      "nome": "Relacionar representações verbais, gráficas, tabulares, matemáticas e simbólicas nas ciências",
+      "codigo": "H17",
+      "competencia": "enem-2026-cn-c5",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 9, Ciências da Natureza e suas Tecnologias, competência de área 5, H17"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h18",
+      "nome": "Associar propriedades de produtos, sistemas e procedimentos tecnológicos às suas finalidades",
+      "codigo": "H18",
+      "competencia": "enem-2026-cn-c5",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 9, Ciências da Natureza e suas Tecnologias, competência de área 5, H18"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h19",
+      "nome": "Avaliar procedimentos científicos para diagnosticar ou resolver problemas coletivos",
+      "codigo": "H19",
+      "competencia": "enem-2026-cn-c5",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 9, Ciências da Natureza e suas Tecnologias, competência de área 5, H19"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h20",
+      "nome": "Caracterizar causas ou efeitos de movimentos de partículas, substâncias, objetos e astros",
+      "codigo": "H20",
+      "competencia": "enem-2026-cn-c6",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 10, Ciências da Natureza e suas Tecnologias, competência de área 6, H20"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h21",
+      "nome": "Interpretar processos termodinâmicos ou eletromagnéticos com leis físicas ou químicas",
+      "codigo": "H21",
+      "competencia": "enem-2026-cn-c6",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 10, Ciências da Natureza e suas Tecnologias, competência de área 6, H21"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h22",
+      "nome": "Compreender interações entre radiação e matéria e suas implicações",
+      "codigo": "H22",
+      "competencia": "enem-2026-cn-c6",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 10, Ciências da Natureza e suas Tecnologias, competência de área 6, H22"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h23",
+      "nome": "Avaliar geração, uso ou transformação de energia e consequências em contextos específicos",
+      "codigo": "H23",
+      "competencia": "enem-2026-cn-c6",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 10, Ciências da Natureza e suas Tecnologias, competência de área 6, H23"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h24",
+      "nome": "Empregar códigos e nomenclatura química para caracterizar materiais e transformações",
+      "codigo": "H24",
+      "competencia": "enem-2026-cn-c7",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 10, Ciências da Natureza e suas Tecnologias, competência de área 7, H24"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h25",
+      "nome": "Caracterizar substâncias e materiais considerando produção, rendimentos e impactos",
+      "codigo": "H25",
+      "competencia": "enem-2026-cn-c7",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 10, Ciências da Natureza e suas Tecnologias, competência de área 7, H25"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h26",
+      "nome": "Avaliar efeitos da produção ou consumo de recursos energéticos e minerais e suas transformações",
+      "codigo": "H26",
+      "competencia": "enem-2026-cn-c7",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 10, Ciências da Natureza e suas Tecnologias, competência de área 7, H26"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h27",
+      "nome": "Avaliar riscos e benefícios de intervenções ambientais com conhecimentos químicos",
+      "codigo": "H27",
+      "competencia": "enem-2026-cn-c7",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 10, Ciências da Natureza e suas Tecnologias, competência de área 7, H27"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h28",
+      "nome": "Relacionar adaptações dos organismos ao modo de vida e aos limites de distribuição",
+      "codigo": "H28",
+      "competencia": "enem-2026-cn-c8",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 10, Ciências da Natureza e suas Tecnologias, competência de área 8, H28"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h29",
+      "nome": "Interpretar experimentos ou técnicas com seres vivos e suas implicações",
+      "codigo": "H29",
+      "competencia": "enem-2026-cn-c8",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 10, Ciências da Natureza e suas Tecnologias, competência de área 8, H29"
+      }
+    },
+    {
+      "id": "enem-2026-cn-h30",
+      "nome": "Avaliar propostas de preservação e promoção da saúde individual, coletiva ou ambiental",
+      "codigo": "H30",
+      "competencia": "enem-2026-cn-c8",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 10, Ciências da Natureza e suas Tecnologias, competência de área 8, H30"
+      }
     }
   ],
   "objetos": [
@@ -635,7 +1027,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-desigualdades",
@@ -645,7 +1038,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-divisibilidade",
@@ -655,7 +1049,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-fatoracao",
@@ -665,7 +1060,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-razoes-proporcoes",
@@ -675,7 +1071,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-porcentagem-juros",
@@ -685,7 +1082,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-dependencia",
@@ -695,7 +1093,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-sequencias-progressoes",
@@ -705,7 +1104,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-contagem",
@@ -715,7 +1115,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-figuras",
@@ -725,7 +1126,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-grandezas",
@@ -735,7 +1137,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-medidas",
@@ -745,7 +1148,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-angulos",
@@ -755,7 +1159,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-posicoes",
@@ -765,7 +1170,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-simetrias",
@@ -775,7 +1181,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-triangulos",
@@ -785,7 +1192,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-tales",
@@ -795,7 +1203,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-relacoes-metricas",
@@ -805,7 +1214,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-circunferencias-planas",
@@ -815,7 +1225,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-angulo-agudo",
@@ -825,7 +1236,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-dados",
@@ -835,7 +1247,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-tendencia-central",
@@ -845,7 +1258,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-dispersao",
@@ -855,7 +1269,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-probabilidade",
@@ -865,7 +1280,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-graficos-funcoes",
@@ -875,7 +1291,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-familias-funcoes",
@@ -885,7 +1302,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-equacoes-inequacoes",
@@ -895,7 +1313,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-trigonometria",
@@ -905,7 +1324,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-plano",
@@ -915,7 +1335,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-retas",
@@ -925,7 +1346,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-circunferencia-cartesiana",
@@ -935,7 +1357,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-direcoes",
@@ -945,7 +1368,8 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
-      "revisao": "mapeado"
+      "revisao": "mapeado",
+      "disciplina": "matematica"
     },
     {
       "id": "enem-2026-mat-sistemas",
@@ -955,6 +1379,964 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 16, Anexo, 2. Matemática e suas Tecnologias"
       },
+      "revisao": "mapeado",
+      "disciplina": "matematica"
+    },
+    {
+      "id": "enem-2026-fis-1-1",
+      "disciplina": "fisica",
+      "grupo": "Conhecimentos básicos e fundamentais",
+      "nome": "Noções de ordem de grandeza",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 1, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-1-2",
+      "disciplina": "fisica",
+      "grupo": "Conhecimentos básicos e fundamentais",
+      "nome": "Notação Científica",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 1, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-1-3",
+      "disciplina": "fisica",
+      "grupo": "Conhecimentos básicos e fundamentais",
+      "nome": "Sistema Internacional de Unidades",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 1, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-1-4",
+      "disciplina": "fisica",
+      "grupo": "Conhecimentos básicos e fundamentais",
+      "nome": "Metodologia de investigação: a procura de regularidades e de sinais na interpretação física do mundo",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 1, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-1-5",
+      "disciplina": "fisica",
+      "grupo": "Conhecimentos básicos e fundamentais",
+      "nome": "Observações e mensurações: representação de grandezas físicas como grandezas mensuráveis",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 1, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-1-6",
+      "disciplina": "fisica",
+      "grupo": "Conhecimentos básicos e fundamentais",
+      "nome": "Ferramentas básicas: gráficos e vetores",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 1, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-1-7",
+      "disciplina": "fisica",
+      "grupo": "Conhecimentos básicos e fundamentais",
+      "nome": "Conceituação de grandezas vetoriais e escalares",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 1, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-1-8",
+      "disciplina": "fisica",
+      "grupo": "Conhecimentos básicos e fundamentais",
+      "nome": "Operações básicas com vetores",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 1, frase 8"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-1",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Grandezas fundamentais da mecânica: tempo, espaço, velocidade e aceleração",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-2",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Relação histórica entre força e movimento",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-3",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Descrições do movimento e sua interpretação: quantificação do movimento e sua descrição matemática e gráfica",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-4",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Casos especiais de movimentos e suas regularidades observáveis",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-5",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Conceito de inércia",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-6",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Noção de sistemas de referência inerciais e não inerciais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-7",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Noção dinâmica de massa e quantidade de movimento (momento linear)",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-8",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Força e variação da quantidade de movimento",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 8"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-9",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Leis de Newton",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 9"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-10",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Centro de massa e a idéia de ponto material",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 10"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-11",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Conceito de forças externas e internas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 11"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-12",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Lei da conservação da quantidade de movimento (momento linear) e teorema do impulso",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 12"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-13",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Momento de uma força (torque)",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 13"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-14",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Condições de equilíbrio estático de ponto material e de corpos rígidos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 14"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-15",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Força de atrito, força peso, força normal de contato e tração",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 15"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-16",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Diagramas de forças",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 16"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-17",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Identificação das forças que atuam nos movimentos circulares",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 17"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-18",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Noção de força centrípeta e sua quantificação",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 18"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-19",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "A hidrostática: aspectos históricos e variáveis relevantes",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 19"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-20",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Empuxo",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 20"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-2-21",
+      "disciplina": "fisica",
+      "grupo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+      "nome": "Princípios de Pascal, Arquimedes e Stevin: condições de flutuação, relação entre diferença de nível e pressão hidrostática",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 2, frase 21"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-3-1",
+      "disciplina": "fisica",
+      "grupo": "Energia, trabalho e potência",
+      "nome": "Conceituação de trabalho, energia e potência",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 3, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-3-2",
+      "disciplina": "fisica",
+      "grupo": "Energia, trabalho e potência",
+      "nome": "Conceito de energia potencial e de energia cinética",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 3, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-3-3",
+      "disciplina": "fisica",
+      "grupo": "Energia, trabalho e potência",
+      "nome": "Conservação de energia mecânica e dissipação de energia",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 3, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-3-4",
+      "disciplina": "fisica",
+      "grupo": "Energia, trabalho e potência",
+      "nome": "Trabalho da força gravitacional e energia potencial gravitacional",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 3, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-3-5",
+      "disciplina": "fisica",
+      "grupo": "Energia, trabalho e potência",
+      "nome": "Forças conservativas e dissipativas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 3, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-4-1",
+      "disciplina": "fisica",
+      "grupo": "A Mecânica e o funcionamento do Universo",
+      "nome": "Força peso",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 4, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-4-2",
+      "disciplina": "fisica",
+      "grupo": "A Mecânica e o funcionamento do Universo",
+      "nome": "Aceleração gravitacional",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 4, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-4-3",
+      "disciplina": "fisica",
+      "grupo": "A Mecânica e o funcionamento do Universo",
+      "nome": "Lei da Gravitação Universal",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 4, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-4-4",
+      "disciplina": "fisica",
+      "grupo": "A Mecânica e o funcionamento do Universo",
+      "nome": "Leis de Kepler",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 4, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-4-5",
+      "disciplina": "fisica",
+      "grupo": "A Mecânica e o funcionamento do Universo",
+      "nome": "Movimentos de corpos celestes",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 4, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-4-6",
+      "disciplina": "fisica",
+      "grupo": "A Mecânica e o funcionamento do Universo",
+      "nome": "Influência na Terra: marés e variações climáticas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 4, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-4-7",
+      "disciplina": "fisica",
+      "grupo": "A Mecânica e o funcionamento do Universo",
+      "nome": "Concepções históricas sobre a origem do universo e sua evolução",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 4, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-1",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Carga elétrica e corrente elétrica",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 5, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-2",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Lei de Coulomb",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 5, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-3",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Campo elétrico e potencial elétrico",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 5, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-4",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Linhas de campo",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 5, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-5",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Superfícies equipotenciais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 5, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-6",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Poder das pontas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 5, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-7",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Blindagem",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 5, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-8",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Capacitores",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 5, frase 8"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-9",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Efeito Joule",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 5, frase 9"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-10",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Lei de Ohm",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 5, frase 10"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-11",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Resistência elétrica e resistividade",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 5, frase 11"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-12",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Relações entre grandezas elétricas: tensão, corrente, potência e energia",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 5, frase 12"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-13",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Circuitos elétricos simples",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 5, frase 13"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-14",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Correntes contínua e alternada",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 5, frase 14"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-15",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Medidores elétricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 17, Anexo, 3.1 Física, grupo 5, frase 15"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-16",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Representação gráfica de circuitos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 5, frase 16"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-17",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Símbolos convencionais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 5, frase 17"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-18",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Potência e consumo de energia em dispositivos elétricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 5, frase 18"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-19",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Campo magnético",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 5, frase 19"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-20",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Imãs permanentes",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 5, frase 20"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-21",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Linhas de campo magnético",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 5, frase 21"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-5-22",
+      "disciplina": "fisica",
+      "grupo": "Fenômenos Elétricos e Magnéticos",
+      "nome": "Campo magnético terrestre",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 5, frase 22"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-6-0",
+      "disciplina": "fisica",
+      "grupo": "Oscilações, ondas, óptica e radiação",
+      "nome": "radiação",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 6, título"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-6-1",
+      "disciplina": "fisica",
+      "grupo": "Oscilações, ondas, óptica e radiação",
+      "nome": "Feixes e frentes de ondas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 6, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-6-2",
+      "disciplina": "fisica",
+      "grupo": "Oscilações, ondas, óptica e radiação",
+      "nome": "Reflexão e refração",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 6, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-6-3",
+      "disciplina": "fisica",
+      "grupo": "Oscilações, ondas, óptica e radiação",
+      "nome": "Óptica geométrica: lentes e espelhos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 6, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-6-4",
+      "disciplina": "fisica",
+      "grupo": "Oscilações, ondas, óptica e radiação",
+      "nome": "Formação de imagens",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 6, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-6-5",
+      "disciplina": "fisica",
+      "grupo": "Oscilações, ondas, óptica e radiação",
+      "nome": "Instrumentos ópticos simples",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 6, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-6-6",
+      "disciplina": "fisica",
+      "grupo": "Oscilações, ondas, óptica e radiação",
+      "nome": "Fenômenos ondulatórios",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 6, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-6-7",
+      "disciplina": "fisica",
+      "grupo": "Oscilações, ondas, óptica e radiação",
+      "nome": "Pulsos e ondas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 6, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-6-8",
+      "disciplina": "fisica",
+      "grupo": "Oscilações, ondas, óptica e radiação",
+      "nome": "Período, frequência, ciclo",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 6, frase 8"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-6-9",
+      "disciplina": "fisica",
+      "grupo": "Oscilações, ondas, óptica e radiação",
+      "nome": "Propagação: relação entre velocidade, frequência e comprimento de onda",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 6, frase 9"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-6-10",
+      "disciplina": "fisica",
+      "grupo": "Oscilações, ondas, óptica e radiação",
+      "nome": "Ondas em diferentes meios de propagação",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 6, frase 10"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-7-1",
+      "disciplina": "fisica",
+      "grupo": "O calor e os fenômenos térmicos",
+      "nome": "Conceitos de calor e de temperatura",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 7, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-7-2",
+      "disciplina": "fisica",
+      "grupo": "O calor e os fenômenos térmicos",
+      "nome": "Escalas termométricas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 7, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-7-3",
+      "disciplina": "fisica",
+      "grupo": "O calor e os fenômenos térmicos",
+      "nome": "Transferência de calor e equilíbrio térmico",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 7, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-7-4",
+      "disciplina": "fisica",
+      "grupo": "O calor e os fenômenos térmicos",
+      "nome": "Capacidade calorífica e calor específico",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 7, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-7-5",
+      "disciplina": "fisica",
+      "grupo": "O calor e os fenômenos térmicos",
+      "nome": "Condução do calor",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 7, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-7-6",
+      "disciplina": "fisica",
+      "grupo": "O calor e os fenômenos térmicos",
+      "nome": "Dilatação térmica",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 7, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-7-7",
+      "disciplina": "fisica",
+      "grupo": "O calor e os fenômenos térmicos",
+      "nome": "Mudanças de estado físico e calor latente de transformação",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 7, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-7-8",
+      "disciplina": "fisica",
+      "grupo": "O calor e os fenômenos térmicos",
+      "nome": "Comportamento de Gases ideais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 7, frase 8"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-7-9",
+      "disciplina": "fisica",
+      "grupo": "O calor e os fenômenos térmicos",
+      "nome": "Máquinas térmicas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 7, frase 9"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-7-10",
+      "disciplina": "fisica",
+      "grupo": "O calor e os fenômenos térmicos",
+      "nome": "Ciclo de Carnot",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 7, frase 10"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-7-11",
+      "disciplina": "fisica",
+      "grupo": "O calor e os fenômenos térmicos",
+      "nome": "Leis da Termodinâmica",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 7, frase 11"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-7-12",
+      "disciplina": "fisica",
+      "grupo": "O calor e os fenômenos térmicos",
+      "nome": "Aplicações e fenômenos térmicos de uso cotidiano",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 7, frase 12"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-fis-7-13",
+      "disciplina": "fisica",
+      "grupo": "O calor e os fenômenos térmicos",
+      "nome": "Compreensão de fenômenos climáticos relacionados ao ciclo da água",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 18, Anexo, 3.1 Física, grupo 7, frase 13"
+      },
       "revisao": "mapeado"
     }
   ],
@@ -963,14 +2345,14 @@
       "id": "operacoes-em-conjuntos-numericos",
       "nome": "Operações em conjuntos numéricos",
       "disciplina": "matematica",
-      "eixo": "Aritmética",
+      "eixo": "matematica-aritmetica",
       "requisitos": []
     },
     {
       "id": "operacoes-com-naturais",
       "nome": "Operações com números naturais",
       "disciplina": "matematica",
-      "eixo": "Aritmética",
+      "eixo": "matematica-aritmetica",
       "requisitos": [],
       "pai": "operacoes-em-conjuntos-numericos"
     },
@@ -978,7 +2360,7 @@
       "id": "operacoes-com-inteiros",
       "nome": "Operações com números inteiros",
       "disciplina": "matematica",
-      "eixo": "Aritmética",
+      "eixo": "matematica-aritmetica",
       "requisitos": [],
       "pai": "operacoes-em-conjuntos-numericos"
     },
@@ -986,7 +2368,7 @@
       "id": "operacoes-com-racionais",
       "nome": "Operações com números racionais",
       "disciplina": "matematica",
-      "eixo": "Aritmética",
+      "eixo": "matematica-aritmetica",
       "requisitos": [],
       "pai": "operacoes-em-conjuntos-numericos"
     },
@@ -994,7 +2376,7 @@
       "id": "operacoes-com-reais",
       "nome": "Operações com números reais",
       "disciplina": "matematica",
-      "eixo": "Aritmética",
+      "eixo": "matematica-aritmetica",
       "requisitos": [],
       "pai": "operacoes-em-conjuntos-numericos"
     },
@@ -1002,21 +2384,21 @@
       "id": "desigualdades",
       "nome": "Ordem e desigualdades numéricas",
       "disciplina": "matematica",
-      "eixo": "Aritmética",
+      "eixo": "matematica-aritmetica",
       "requisitos": []
     },
     {
       "id": "divisibilidade",
       "nome": "Divisibilidade",
       "disciplina": "matematica",
-      "eixo": "Aritmética",
+      "eixo": "matematica-aritmetica",
       "requisitos": []
     },
     {
       "id": "fatoracao-numerica",
       "nome": "Fatoração numérica",
       "disciplina": "matematica",
-      "eixo": "Aritmética",
+      "eixo": "matematica-aritmetica",
       "requisitos": [
         {
           "topico": "divisibilidade",
@@ -1028,14 +2410,14 @@
       "id": "razoes",
       "nome": "Razões",
       "disciplina": "matematica",
-      "eixo": "Razão e proporcionalidade",
+      "eixo": "matematica-razao-e-proporcionalidade",
       "requisitos": []
     },
     {
       "id": "proporcoes",
       "nome": "Proporções",
       "disciplina": "matematica",
-      "eixo": "Razão e proporcionalidade",
+      "eixo": "matematica-razao-e-proporcionalidade",
       "requisitos": [
         {
           "topico": "razoes",
@@ -1047,7 +2429,7 @@
       "id": "porcentagem",
       "nome": "Porcentagem",
       "disciplina": "matematica",
-      "eixo": "Matemática financeira",
+      "eixo": "matematica-matematica-financeira",
       "requisitos": [
         {
           "topico": "razoes",
@@ -1059,7 +2441,7 @@
       "id": "juros",
       "nome": "Juros",
       "disciplina": "matematica",
-      "eixo": "Matemática financeira",
+      "eixo": "matematica-matematica-financeira",
       "requisitos": [
         {
           "topico": "porcentagem",
@@ -1071,14 +2453,14 @@
       "id": "dependencia-entre-grandezas",
       "nome": "Dependência entre grandezas",
       "disciplina": "matematica",
-      "eixo": "Razão e proporcionalidade",
+      "eixo": "matematica-razao-e-proporcionalidade",
       "requisitos": []
     },
     {
       "id": "proporcionalidade-direta",
       "nome": "Proporcionalidade direta",
       "disciplina": "matematica",
-      "eixo": "Razão e proporcionalidade",
+      "eixo": "matematica-razao-e-proporcionalidade",
       "requisitos": [
         {
           "topico": "proporcoes",
@@ -1091,7 +2473,7 @@
       "id": "proporcionalidade-inversa",
       "nome": "Proporcionalidade inversa",
       "disciplina": "matematica",
-      "eixo": "Razão e proporcionalidade",
+      "eixo": "matematica-razao-e-proporcionalidade",
       "requisitos": [
         {
           "topico": "proporcoes",
@@ -1104,14 +2486,14 @@
       "id": "sequencias",
       "nome": "Sequências numéricas",
       "disciplina": "matematica",
-      "eixo": "Sequências e progressões",
+      "eixo": "matematica-sequencias-e-progressoes",
       "requisitos": []
     },
     {
       "id": "progressoes",
       "nome": "Progressões",
       "disciplina": "matematica",
-      "eixo": "Sequências e progressões",
+      "eixo": "matematica-sequencias-e-progressoes",
       "requisitos": [],
       "pai": "sequencias"
     },
@@ -1119,35 +2501,35 @@
       "id": "principios-de-contagem",
       "nome": "Princípios de contagem",
       "disciplina": "matematica",
-      "eixo": "Análise combinatória",
+      "eixo": "matematica-analise-combinatoria",
       "requisitos": []
     },
     {
       "id": "figuras-planas",
       "nome": "Características de figuras planas",
       "disciplina": "matematica",
-      "eixo": "Geometria plana",
+      "eixo": "matematica-geometria-plana",
       "requisitos": []
     },
     {
       "id": "figuras-espaciais",
       "nome": "Características de figuras espaciais",
       "disciplina": "matematica",
-      "eixo": "Geometria espacial",
+      "eixo": "matematica-geometria-espacial",
       "requisitos": []
     },
     {
       "id": "grandezas-unidades",
       "nome": "Grandezas e unidades de medida",
       "disciplina": "matematica",
-      "eixo": "Grandezas e medidas",
+      "eixo": "matematica-grandezas-e-medidas",
       "requisitos": []
     },
     {
       "id": "escalas",
       "nome": "Escalas",
       "disciplina": "matematica",
-      "eixo": "Grandezas e medidas",
+      "eixo": "matematica-grandezas-e-medidas",
       "requisitos": [
         {
           "topico": "razoes",
@@ -1159,63 +2541,63 @@
       "id": "comprimentos",
       "nome": "Medidas de comprimento",
       "disciplina": "matematica",
-      "eixo": "Grandezas e medidas",
+      "eixo": "matematica-grandezas-e-medidas",
       "requisitos": []
     },
     {
       "id": "areas",
       "nome": "Áreas de figuras planas",
       "disciplina": "matematica",
-      "eixo": "Geometria plana",
+      "eixo": "matematica-geometria-plana",
       "requisitos": []
     },
     {
       "id": "volumes",
       "nome": "Volumes de sólidos",
       "disciplina": "matematica",
-      "eixo": "Geometria espacial",
+      "eixo": "matematica-geometria-espacial",
       "requisitos": []
     },
     {
       "id": "angulos",
       "nome": "Ângulos",
       "disciplina": "matematica",
-      "eixo": "Geometria plana",
+      "eixo": "matematica-geometria-plana",
       "requisitos": []
     },
     {
       "id": "posicoes-de-retas",
       "nome": "Posições relativas de retas",
       "disciplina": "matematica",
-      "eixo": "Geometria plana",
+      "eixo": "matematica-geometria-plana",
       "requisitos": []
     },
     {
       "id": "simetria-plana",
       "nome": "Simetria de figuras planas",
       "disciplina": "matematica",
-      "eixo": "Geometria plana",
+      "eixo": "matematica-geometria-plana",
       "requisitos": []
     },
     {
       "id": "simetria-espacial",
       "nome": "Simetria de figuras espaciais",
       "disciplina": "matematica",
-      "eixo": "Geometria espacial",
+      "eixo": "matematica-geometria-espacial",
       "requisitos": []
     },
     {
       "id": "congruencia-triangulos",
       "nome": "Congruência de triângulos",
       "disciplina": "matematica",
-      "eixo": "Geometria plana",
+      "eixo": "matematica-geometria-plana",
       "requisitos": []
     },
     {
       "id": "semelhanca-triangulos",
       "nome": "Semelhança de triângulos",
       "disciplina": "matematica",
-      "eixo": "Geometria plana",
+      "eixo": "matematica-geometria-plana",
       "requisitos": [
         {
           "topico": "proporcoes",
@@ -1227,7 +2609,7 @@
       "id": "teorema-de-tales",
       "nome": "Teorema de Tales",
       "disciplina": "matematica",
-      "eixo": "Geometria plana",
+      "eixo": "matematica-geometria-plana",
       "requisitos": [
         {
           "topico": "proporcoes",
@@ -1239,21 +2621,21 @@
       "id": "relacoes-metricas-triangulos",
       "nome": "Relações métricas nos triângulos",
       "disciplina": "matematica",
-      "eixo": "Geometria plana",
+      "eixo": "matematica-geometria-plana",
       "requisitos": []
     },
     {
       "id": "circunferencia",
       "nome": "Circunferência e seus elementos",
       "disciplina": "matematica",
-      "eixo": "Geometria plana",
+      "eixo": "matematica-geometria-plana",
       "requisitos": []
     },
     {
       "id": "trigonometria-angulo-agudo",
       "nome": "Trigonometria do ângulo agudo",
       "disciplina": "matematica",
-      "eixo": "Trigonometria",
+      "eixo": "matematica-trigonometria",
       "requisitos": [
         {
           "topico": "razoes",
@@ -1269,42 +2651,42 @@
       "id": "representacao-dados",
       "nome": "Representação de dados em tabelas e gráficos",
       "disciplina": "matematica",
-      "eixo": "Estatística",
+      "eixo": "matematica-estatistica",
       "requisitos": []
     },
     {
       "id": "analise-dados",
       "nome": "Análise de dados em tabelas e gráficos",
       "disciplina": "matematica",
-      "eixo": "Estatística",
+      "eixo": "matematica-estatistica",
       "requisitos": []
     },
     {
       "id": "medias",
       "nome": "Médias",
       "disciplina": "matematica",
-      "eixo": "Estatística",
+      "eixo": "matematica-estatistica",
       "requisitos": []
     },
     {
       "id": "moda",
       "nome": "Moda",
       "disciplina": "matematica",
-      "eixo": "Estatística",
+      "eixo": "matematica-estatistica",
       "requisitos": []
     },
     {
       "id": "mediana",
       "nome": "Mediana",
       "disciplina": "matematica",
-      "eixo": "Estatística",
+      "eixo": "matematica-estatistica",
       "requisitos": []
     },
     {
       "id": "desvios",
       "nome": "Desvios em relação à média",
       "disciplina": "matematica",
-      "eixo": "Estatística",
+      "eixo": "matematica-estatistica",
       "requisitos": [
         {
           "topico": "medias",
@@ -1316,7 +2698,7 @@
       "id": "variancia",
       "nome": "Variância",
       "disciplina": "matematica",
-      "eixo": "Estatística",
+      "eixo": "matematica-estatistica",
       "requisitos": [
         {
           "topico": "desvios",
@@ -1328,21 +2710,21 @@
       "id": "probabilidade",
       "nome": "Noções de probabilidade",
       "disciplina": "matematica",
-      "eixo": "Probabilidade",
+      "eixo": "matematica-probabilidade",
       "requisitos": []
     },
     {
       "id": "funcoes",
       "nome": "Conceito de função e relação entre variáveis",
       "disciplina": "matematica",
-      "eixo": "Funções",
+      "eixo": "matematica-funcoes",
       "requisitos": []
     },
     {
       "id": "graficos-de-funcoes",
       "nome": "Gráficos de funções",
       "disciplina": "matematica",
-      "eixo": "Funções",
+      "eixo": "matematica-funcoes",
       "requisitos": [
         {
           "topico": "plano-cartesiano",
@@ -1354,7 +2736,7 @@
       "id": "funcoes-primeiro-grau",
       "nome": "Funções do primeiro grau",
       "disciplina": "matematica",
-      "eixo": "Funções",
+      "eixo": "matematica-funcoes",
       "requisitos": [],
       "pai": "funcoes"
     },
@@ -1362,7 +2744,7 @@
       "id": "funcoes-segundo-grau",
       "nome": "Funções do segundo grau",
       "disciplina": "matematica",
-      "eixo": "Funções",
+      "eixo": "matematica-funcoes",
       "requisitos": [],
       "pai": "funcoes"
     },
@@ -1370,7 +2752,7 @@
       "id": "funcoes-polinomiais",
       "nome": "Funções polinomiais",
       "disciplina": "matematica",
-      "eixo": "Funções",
+      "eixo": "matematica-funcoes",
       "requisitos": [],
       "pai": "funcoes"
     },
@@ -1378,7 +2760,7 @@
       "id": "funcoes-racionais",
       "nome": "Funções racionais",
       "disciplina": "matematica",
-      "eixo": "Funções",
+      "eixo": "matematica-funcoes",
       "requisitos": [],
       "pai": "funcoes"
     },
@@ -1386,7 +2768,7 @@
       "id": "funcoes-exponenciais",
       "nome": "Funções exponenciais",
       "disciplina": "matematica",
-      "eixo": "Funções",
+      "eixo": "matematica-funcoes",
       "requisitos": [],
       "pai": "funcoes"
     },
@@ -1394,7 +2776,7 @@
       "id": "funcoes-logaritmicas",
       "nome": "Funções logarítmicas",
       "disciplina": "matematica",
-      "eixo": "Funções",
+      "eixo": "matematica-funcoes",
       "requisitos": [],
       "pai": "funcoes"
     },
@@ -1402,14 +2784,14 @@
       "id": "equacoes",
       "nome": "Equações e conjuntos de soluções",
       "disciplina": "matematica",
-      "eixo": "Álgebra",
+      "eixo": "matematica-algebra",
       "requisitos": []
     },
     {
       "id": "inequacoes",
       "nome": "Inequações",
       "disciplina": "matematica",
-      "eixo": "Álgebra",
+      "eixo": "matematica-algebra",
       "requisitos": [
         {
           "topico": "desigualdades",
@@ -1421,7 +2803,7 @@
       "id": "ciclo-trigonometrico",
       "nome": "Relações no ciclo trigonométrico",
       "disciplina": "matematica",
-      "eixo": "Trigonometria",
+      "eixo": "matematica-trigonometria",
       "requisitos": [
         {
           "topico": "angulos",
@@ -1433,7 +2815,7 @@
       "id": "funcoes-trigonometricas",
       "nome": "Funções trigonométricas",
       "disciplina": "matematica",
-      "eixo": "Trigonometria",
+      "eixo": "matematica-trigonometria",
       "requisitos": [
         {
           "topico": "ciclo-trigonometrico",
@@ -1445,14 +2827,14 @@
       "id": "plano-cartesiano",
       "nome": "Plano cartesiano",
       "disciplina": "matematica",
-      "eixo": "Geometria analítica",
+      "eixo": "matematica-geometria-analitica",
       "requisitos": []
     },
     {
       "id": "reta-cartesiana",
       "nome": "Representação cartesiana da reta",
       "disciplina": "matematica",
-      "eixo": "Geometria analítica",
+      "eixo": "matematica-geometria-analitica",
       "requisitos": [
         {
           "topico": "plano-cartesiano",
@@ -1464,7 +2846,7 @@
       "id": "circunferencia-cartesiana",
       "nome": "Equação da circunferência",
       "disciplina": "matematica",
-      "eixo": "Geometria analítica",
+      "eixo": "matematica-geometria-analitica",
       "requisitos": [
         {
           "topico": "plano-cartesiano",
@@ -1480,7 +2862,7 @@
       "id": "paralelismo",
       "nome": "Paralelismo de retas no plano cartesiano",
       "disciplina": "matematica",
-      "eixo": "Geometria analítica",
+      "eixo": "matematica-geometria-analitica",
       "requisitos": [],
       "pai": "reta-cartesiana"
     },
@@ -1488,7 +2870,7 @@
       "id": "perpendicularidade",
       "nome": "Perpendicularidade de retas no plano cartesiano",
       "disciplina": "matematica",
-      "eixo": "Geometria analítica",
+      "eixo": "matematica-geometria-analitica",
       "requisitos": [],
       "pai": "reta-cartesiana"
     },
@@ -1496,13 +2878,697 @@
       "id": "sistemas-de-equacoes",
       "nome": "Sistemas de equações",
       "disciplina": "matematica",
-      "eixo": "Álgebra",
+      "eixo": "matematica-algebra",
       "requisitos": [
         {
           "topico": "equacoes",
           "motivo": "Verificar se uma solução satisfaz simultaneamente as equações."
         }
       ]
+    },
+    {
+      "id": "fisica-estimativas",
+      "nome": "Ordem de grandeza e notação científica",
+      "disciplina": "fisica",
+      "eixo": "fisica-grandezas-e-medidas",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-unidades",
+      "nome": "Sistema Internacional de Unidades",
+      "disciplina": "fisica",
+      "eixo": "fisica-grandezas-e-medidas",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-investigacao",
+      "nome": "Investigação física e reconhecimento de regularidades",
+      "disciplina": "fisica",
+      "eixo": "fisica-grandezas-e-medidas",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-medidas",
+      "nome": "Observação e medição de grandezas físicas",
+      "disciplina": "fisica",
+      "eixo": "fisica-grandezas-e-medidas",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-graficos",
+      "nome": "Gráficos de grandezas físicas",
+      "disciplina": "fisica",
+      "eixo": "fisica-grandezas-e-medidas",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-vetores",
+      "nome": "Grandezas escalares e vetoriais",
+      "disciplina": "fisica",
+      "eixo": "fisica-grandezas-e-medidas",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-operacoes-vetores",
+      "nome": "Operações com vetores",
+      "disciplina": "fisica",
+      "eixo": "fisica-grandezas-e-medidas",
+      "requisitos": [
+        {
+          "topico": "fisica-vetores",
+          "motivo": "Distinguir módulo, direção e sentido para compor vetores."
+        }
+      ]
+    },
+    {
+      "id": "fisica-posicao",
+      "nome": "Posição, tempo e velocidade",
+      "disciplina": "fisica",
+      "eixo": "fisica-cinematica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-aceleracao",
+      "nome": "Aceleração e variação de velocidade",
+      "disciplina": "fisica",
+      "eixo": "fisica-cinematica",
+      "requisitos": [
+        {
+          "topico": "fisica-posicao",
+          "motivo": "Interpretar a mudança da velocidade em um intervalo."
+        }
+      ]
+    },
+    {
+      "id": "fisica-movimento",
+      "nome": "Descrição matemática e gráfica do movimento",
+      "disciplina": "fisica",
+      "eixo": "fisica-cinematica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-mu",
+      "nome": "Movimento uniforme",
+      "disciplina": "fisica",
+      "eixo": "fisica-cinematica",
+      "requisitos": [],
+      "pai": "fisica-movimento"
+    },
+    {
+      "id": "fisica-muv",
+      "nome": "Movimento uniformemente variado",
+      "disciplina": "fisica",
+      "eixo": "fisica-cinematica",
+      "requisitos": [
+        {
+          "topico": "fisica-aceleracao",
+          "motivo": "Interpretar a constância da aceleração."
+        }
+      ],
+      "pai": "fisica-movimento"
+    },
+    {
+      "id": "fisica-forca-movimento",
+      "nome": "Concepções históricas de força e movimento",
+      "disciplina": "fisica",
+      "eixo": "fisica-dinamica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-inercia",
+      "nome": "Inércia e referenciais inerciais e não inerciais",
+      "disciplina": "fisica",
+      "eixo": "fisica-dinamica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-newton",
+      "nome": "Leis de Newton",
+      "disciplina": "fisica",
+      "eixo": "fisica-dinamica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-peso",
+      "nome": "Massa, peso e aceleração gravitacional",
+      "disciplina": "fisica",
+      "eixo": "fisica-dinamica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-contato",
+      "nome": "Força normal, atrito e tração",
+      "disciplina": "fisica",
+      "eixo": "fisica-dinamica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-diagramas",
+      "nome": "Diagramas de forças",
+      "disciplina": "fisica",
+      "eixo": "fisica-dinamica",
+      "requisitos": [
+        {
+          "topico": "fisica-vetores",
+          "motivo": "Representar direção e sentido de cada força."
+        }
+      ]
+    },
+    {
+      "id": "fisica-circular",
+      "nome": "Resultante centrípeta no movimento circular",
+      "disciplina": "fisica",
+      "eixo": "fisica-dinamica",
+      "requisitos": [
+        {
+          "topico": "fisica-newton",
+          "motivo": "Aplicar a segunda lei na direção radial."
+        }
+      ]
+    },
+    {
+      "id": "fisica-momento",
+      "nome": "Massa inercial e quantidade de movimento",
+      "disciplina": "fisica",
+      "eixo": "fisica-impulso-e-quantidade-de-movimento",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-sistemas",
+      "nome": "Forças internas e externas a um sistema",
+      "disciplina": "fisica",
+      "eixo": "fisica-impulso-e-quantidade-de-movimento",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-impulso",
+      "nome": "Impulso e variação do momento linear",
+      "disciplina": "fisica",
+      "eixo": "fisica-impulso-e-quantidade-de-movimento",
+      "requisitos": [
+        {
+          "topico": "fisica-momento",
+          "motivo": "Calcular a diferença entre momentos final e inicial."
+        }
+      ]
+    },
+    {
+      "id": "fisica-conservacao-momento",
+      "nome": "Conservação da quantidade de movimento",
+      "disciplina": "fisica",
+      "eixo": "fisica-impulso-e-quantidade-de-movimento",
+      "requisitos": [
+        {
+          "topico": "fisica-momento",
+          "motivo": "Comparar o momento total antes e depois de uma interação."
+        }
+      ]
+    },
+    {
+      "id": "fisica-centro",
+      "nome": "Centro de massa e ponto material",
+      "disciplina": "fisica",
+      "eixo": "fisica-estatica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-torque",
+      "nome": "Momento de uma força",
+      "disciplina": "fisica",
+      "eixo": "fisica-estatica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-equilibrio",
+      "nome": "Equilíbrio estático de pontos materiais",
+      "disciplina": "fisica",
+      "eixo": "fisica-estatica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-rigidos",
+      "nome": "Equilíbrio de corpos rígidos",
+      "disciplina": "fisica",
+      "eixo": "fisica-estatica",
+      "requisitos": [
+        {
+          "topico": "fisica-torque",
+          "motivo": "Verificar a condição de equilíbrio de rotação."
+        }
+      ]
+    },
+    {
+      "id": "fisica-pressao",
+      "nome": "História da hidrostática, densidade e pressão",
+      "disciplina": "fisica",
+      "eixo": "fisica-hidrostatica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-stevin",
+      "nome": "Pressão e diferença de nível pela lei de Stevin",
+      "disciplina": "fisica",
+      "eixo": "fisica-hidrostatica",
+      "requisitos": [
+        {
+          "topico": "fisica-pressao",
+          "motivo": "Interpretar a variação da pressão com a profundidade."
+        }
+      ]
+    },
+    {
+      "id": "fisica-pascal",
+      "nome": "Princípio de Pascal",
+      "disciplina": "fisica",
+      "eixo": "fisica-hidrostatica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-empuxo",
+      "nome": "Empuxo, princípio de Arquimedes e flutuação",
+      "disciplina": "fisica",
+      "eixo": "fisica-hidrostatica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-trabalho",
+      "nome": "Trabalho de uma força e transferência de energia",
+      "disciplina": "fisica",
+      "eixo": "fisica-trabalho-energia-e-potencia",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-potencia",
+      "nome": "Potência mecânica",
+      "disciplina": "fisica",
+      "eixo": "fisica-trabalho-energia-e-potencia",
+      "requisitos": [
+        {
+          "topico": "fisica-trabalho",
+          "motivo": "Relacionar trabalho ao tempo de realização."
+        }
+      ]
+    },
+    {
+      "id": "fisica-energias",
+      "nome": "Energia cinética e energia potencial",
+      "disciplina": "fisica",
+      "eixo": "fisica-trabalho-energia-e-potencia",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-gravitacional",
+      "nome": "Trabalho do peso e energia potencial gravitacional",
+      "disciplina": "fisica",
+      "eixo": "fisica-trabalho-energia-e-potencia",
+      "requisitos": [
+        {
+          "topico": "fisica-peso",
+          "motivo": "Identificar a força que realiza o trabalho."
+        }
+      ]
+    },
+    {
+      "id": "fisica-conservacao",
+      "nome": "Conservação da energia mecânica e dissipação",
+      "disciplina": "fisica",
+      "eixo": "fisica-trabalho-energia-e-potencia",
+      "requisitos": [
+        {
+          "topico": "fisica-energias",
+          "motivo": "Somar as parcelas cinética e potencial."
+        }
+      ]
+    },
+    {
+      "id": "fisica-forcas-energia",
+      "nome": "Forças conservativas e dissipativas",
+      "disciplina": "fisica",
+      "eixo": "fisica-trabalho-energia-e-potencia",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-gravitacao",
+      "nome": "Lei da gravitação universal",
+      "disciplina": "fisica",
+      "eixo": "fisica-gravitacao",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-kepler",
+      "nome": "Leis de Kepler e órbitas dos astros",
+      "disciplina": "fisica",
+      "eixo": "fisica-gravitacao",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-mares",
+      "nome": "Influência dos astros nas marés e variações climáticas",
+      "disciplina": "fisica",
+      "eixo": "fisica-gravitacao",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-universo",
+      "nome": "Modelos históricos da origem e evolução do Universo",
+      "disciplina": "fisica",
+      "eixo": "fisica-gravitacao",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-temperatura",
+      "nome": "Calor e temperatura",
+      "disciplina": "fisica",
+      "eixo": "fisica-termologia",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-escalas",
+      "nome": "Escalas termométricas",
+      "disciplina": "fisica",
+      "eixo": "fisica-termologia",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-transferencia",
+      "nome": "Transferência de calor e equilíbrio térmico",
+      "disciplina": "fisica",
+      "eixo": "fisica-termologia",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-calorimetria",
+      "nome": "Capacidade térmica e calor específico",
+      "disciplina": "fisica",
+      "eixo": "fisica-termologia",
+      "requisitos": [
+        {
+          "topico": "fisica-temperatura",
+          "motivo": "Distinguir energia transferida de variação de temperatura."
+        }
+      ]
+    },
+    {
+      "id": "fisica-conducao",
+      "nome": "Condução térmica",
+      "disciplina": "fisica",
+      "eixo": "fisica-termologia",
+      "requisitos": [],
+      "pai": "fisica-transferencia"
+    },
+    {
+      "id": "fisica-dilatacao",
+      "nome": "Dilatação térmica",
+      "disciplina": "fisica",
+      "eixo": "fisica-termologia",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-fase",
+      "nome": "Mudanças de estado e calor latente",
+      "disciplina": "fisica",
+      "eixo": "fisica-termologia",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-cotidiano",
+      "nome": "Aplicações térmicas no cotidiano",
+      "disciplina": "fisica",
+      "eixo": "fisica-termologia",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-agua",
+      "nome": "Ciclo da água e fenômenos climáticos",
+      "disciplina": "fisica",
+      "eixo": "fisica-termologia",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-gases",
+      "nome": "Comportamento dos gases ideais",
+      "disciplina": "fisica",
+      "eixo": "fisica-termodinamica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-leis-termo",
+      "nome": "Leis da termodinâmica",
+      "disciplina": "fisica",
+      "eixo": "fisica-termodinamica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-maquinas",
+      "nome": "Máquinas térmicas",
+      "disciplina": "fisica",
+      "eixo": "fisica-termodinamica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-carnot",
+      "nome": "Ciclo de Carnot",
+      "disciplina": "fisica",
+      "eixo": "fisica-termodinamica",
+      "requisitos": [
+        {
+          "topico": "fisica-maquinas",
+          "motivo": "Comparar rendimentos de máquinas entre duas fontes."
+        }
+      ]
+    },
+    {
+      "id": "fisica-ondas",
+      "nome": "Pulsos e ondas",
+      "disciplina": "fisica",
+      "eixo": "fisica-ondulatoria",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-oscilacoes",
+      "nome": "Ciclo, período e frequência",
+      "disciplina": "fisica",
+      "eixo": "fisica-ondulatoria",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-frentes",
+      "nome": "Feixes e frentes de onda",
+      "disciplina": "fisica",
+      "eixo": "fisica-ondulatoria",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-propagacao",
+      "nome": "Velocidade, frequência e comprimento de onda",
+      "disciplina": "fisica",
+      "eixo": "fisica-ondulatoria",
+      "requisitos": [
+        {
+          "topico": "fisica-oscilacoes",
+          "motivo": "Interpretar a frequência na relação de propagação."
+        }
+      ]
+    },
+    {
+      "id": "fisica-meios",
+      "nome": "Propagação de ondas em diferentes meios",
+      "disciplina": "fisica",
+      "eixo": "fisica-ondulatoria",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-reflexao",
+      "nome": "Reflexão e refração de ondas",
+      "disciplina": "fisica",
+      "eixo": "fisica-ondulatoria",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-interferencia",
+      "nome": "Interferência e difração",
+      "disciplina": "fisica",
+      "eixo": "fisica-ondulatoria",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-som",
+      "nome": "Propagação do som",
+      "disciplina": "fisica",
+      "eixo": "fisica-acustica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-espelhos",
+      "nome": "Espelhos e formação de imagens",
+      "disciplina": "fisica",
+      "eixo": "fisica-optica",
+      "requisitos": [
+        {
+          "topico": "fisica-reflexao",
+          "motivo": "Determinar a trajetória dos raios refletidos."
+        }
+      ]
+    },
+    {
+      "id": "fisica-lentes",
+      "nome": "Lentes e formação de imagens",
+      "disciplina": "fisica",
+      "eixo": "fisica-optica",
+      "requisitos": [
+        {
+          "topico": "fisica-reflexao",
+          "motivo": "Acompanhar os raios refratados pelas superfícies."
+        }
+      ]
+    },
+    {
+      "id": "fisica-instrumentos",
+      "nome": "Instrumentos ópticos simples",
+      "disciplina": "fisica",
+      "eixo": "fisica-optica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-carga",
+      "nome": "Carga elétrica",
+      "disciplina": "fisica",
+      "eixo": "fisica-eletrostatica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-coulomb",
+      "nome": "Lei de Coulomb",
+      "disciplina": "fisica",
+      "eixo": "fisica-eletrostatica",
+      "requisitos": [
+        {
+          "topico": "fisica-carga",
+          "motivo": "Identificar sinais e módulos das cargas em interação."
+        }
+      ]
+    },
+    {
+      "id": "fisica-campo",
+      "nome": "Campo elétrico e linhas de campo",
+      "disciplina": "fisica",
+      "eixo": "fisica-eletrostatica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-potencial",
+      "nome": "Potencial elétrico e superfícies equipotenciais",
+      "disciplina": "fisica",
+      "eixo": "fisica-eletrostatica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-pontas",
+      "nome": "Poder das pontas e blindagem eletrostática",
+      "disciplina": "fisica",
+      "eixo": "fisica-eletrostatica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-capacitores",
+      "nome": "Capacitores",
+      "disciplina": "fisica",
+      "eixo": "fisica-eletrostatica",
+      "requisitos": [
+        {
+          "topico": "fisica-potencial",
+          "motivo": "Interpretar a tensão entre as placas."
+        }
+      ]
+    },
+    {
+      "id": "fisica-corrente",
+      "nome": "Corrente elétrica contínua e alternada",
+      "disciplina": "fisica",
+      "eixo": "fisica-eletrodinamica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-resistencia",
+      "nome": "Resistência elétrica e resistividade",
+      "disciplina": "fisica",
+      "eixo": "fisica-eletrodinamica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-ohm",
+      "nome": "Lei de Ohm",
+      "disciplina": "fisica",
+      "eixo": "fisica-eletrodinamica",
+      "requisitos": [
+        {
+          "topico": "fisica-corrente",
+          "motivo": "Interpretar a corrente no componente."
+        }
+      ]
+    },
+    {
+      "id": "fisica-joule",
+      "nome": "Efeito Joule",
+      "disciplina": "fisica",
+      "eixo": "fisica-eletrodinamica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-circuitos",
+      "nome": "Circuitos elétricos simples",
+      "disciplina": "fisica",
+      "eixo": "fisica-eletrodinamica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-simbolos",
+      "nome": "Símbolos e representação de circuitos",
+      "disciplina": "fisica",
+      "eixo": "fisica-eletrodinamica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-medidores",
+      "nome": "Medidores elétricos",
+      "disciplina": "fisica",
+      "eixo": "fisica-eletrodinamica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-consumo",
+      "nome": "Tensão, corrente, potência e consumo de energia",
+      "disciplina": "fisica",
+      "eixo": "fisica-eletrodinamica",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-magnetico",
+      "nome": "Campo magnético e linhas de campo",
+      "disciplina": "fisica",
+      "eixo": "fisica-magnetismo",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-imas",
+      "nome": "Ímãs permanentes",
+      "disciplina": "fisica",
+      "eixo": "fisica-magnetismo",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-terra",
+      "nome": "Campo magnético terrestre",
+      "disciplina": "fisica",
+      "eixo": "fisica-magnetismo",
+      "requisitos": []
+    },
+    {
+      "id": "fisica-radiacao",
+      "nome": "Interação da radiação com a matéria",
+      "disciplina": "fisica",
+      "eixo": "fisica-radiacao",
+      "requisitos": []
     }
   ],
   "cobertura": [
@@ -2207,6 +4273,1042 @@
       "objeto": "enem-2026-mat-sistemas",
       "tratamento": "explicito",
       "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-estimativas-1-1",
+      "edicao": "enem-2026",
+      "topico": "fisica-estimativas",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-1-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-estimativas-1-2",
+      "edicao": "enem-2026",
+      "topico": "fisica-estimativas",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-1-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-unidades-1-3",
+      "edicao": "enem-2026",
+      "topico": "fisica-unidades",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-1-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-investigacao-1-4",
+      "edicao": "enem-2026",
+      "topico": "fisica-investigacao",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-1-4",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-medidas-1-5",
+      "edicao": "enem-2026",
+      "topico": "fisica-medidas",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-1-5",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-graficos-1-6",
+      "edicao": "enem-2026",
+      "topico": "fisica-graficos",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-1-6",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h17",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar pares de medidas à representação gráfica."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-fisica-vetores-1-6",
+      "edicao": "enem-2026",
+      "topico": "fisica-vetores",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-1-6",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-vetores-1-7",
+      "edicao": "enem-2026",
+      "topico": "fisica-vetores",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-1-7",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-operacoes-vetores-1-8",
+      "edicao": "enem-2026",
+      "topico": "fisica-operacoes-vetores",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-1-8",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-posicao-2-1",
+      "edicao": "enem-2026",
+      "topico": "fisica-posicao",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-aceleracao-2-1",
+      "edicao": "enem-2026",
+      "topico": "fisica-aceleracao",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-movimento-2-3",
+      "edicao": "enem-2026",
+      "topico": "fisica-movimento",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-3",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h17",
+          "natureza": "interpretativa",
+          "motivo": "Traduzir leis de movimento em gráficos e interpretar suas inclinações."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-fisica-mu-2-4",
+      "edicao": "enem-2026",
+      "topico": "fisica-mu",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-4",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Usar a velocidade constante como caso particular de regularidade observável."
+    },
+    {
+      "id": "enem-2026-fisica-muv-2-4",
+      "edicao": "enem-2026",
+      "topico": "fisica-muv",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-4",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Estudar a aceleração constante como segundo caso de regularidade."
+    },
+    {
+      "id": "enem-2026-fisica-forca-movimento-2-2",
+      "edicao": "enem-2026",
+      "topico": "fisica-forca-movimento",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-2",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h3",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar a ideia intuitiva de força contínua com a inércia."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-fisica-inercia-2-5",
+      "edicao": "enem-2026",
+      "topico": "fisica-inercia",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-5",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-inercia-2-6",
+      "edicao": "enem-2026",
+      "topico": "fisica-inercia",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-6",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-newton-2-9",
+      "edicao": "enem-2026",
+      "topico": "fisica-newton",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-9",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h20",
+          "natureza": "interpretativa",
+          "motivo": "Explicar alterações no movimento por meio da força resultante."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-fisica-peso-2-15",
+      "edicao": "enem-2026",
+      "topico": "fisica-peso",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-15",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-peso-4-1",
+      "edicao": "enem-2026",
+      "topico": "fisica-peso",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-4-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-peso-4-2",
+      "edicao": "enem-2026",
+      "topico": "fisica-peso",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-4-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-contato-2-15",
+      "edicao": "enem-2026",
+      "topico": "fisica-contato",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-15",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-diagramas-2-16",
+      "edicao": "enem-2026",
+      "topico": "fisica-diagramas",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-16",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-circular-2-17",
+      "edicao": "enem-2026",
+      "topico": "fisica-circular",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-17",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h20",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar a mudança de direção da velocidade à resultante radial."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-fisica-circular-2-18",
+      "edicao": "enem-2026",
+      "topico": "fisica-circular",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-18",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-momento-2-7",
+      "edicao": "enem-2026",
+      "topico": "fisica-momento",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-7",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-sistemas-2-11",
+      "edicao": "enem-2026",
+      "topico": "fisica-sistemas",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-11",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-impulso-2-8",
+      "edicao": "enem-2026",
+      "topico": "fisica-impulso",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-8",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h20",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar a ação de uma força ao efeito sobre o movimento."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-fisica-impulso-2-12",
+      "edicao": "enem-2026",
+      "topico": "fisica-impulso",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-12",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-conservacao-momento-2-12",
+      "edicao": "enem-2026",
+      "topico": "fisica-conservacao-momento",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-12",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-centro-2-10",
+      "edicao": "enem-2026",
+      "topico": "fisica-centro",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-10",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-torque-2-13",
+      "edicao": "enem-2026",
+      "topico": "fisica-torque",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-13",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-equilibrio-2-14",
+      "edicao": "enem-2026",
+      "topico": "fisica-equilibrio",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-14",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-rigidos-2-14",
+      "edicao": "enem-2026",
+      "topico": "fisica-rigidos",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-14",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-pressao-2-19",
+      "edicao": "enem-2026",
+      "topico": "fisica-pressao",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-19",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Selecionar densidade e pressão como variáveis para comparar fluidos em repouso."
+    },
+    {
+      "id": "enem-2026-fisica-stevin-2-21",
+      "edicao": "enem-2026",
+      "topico": "fisica-stevin",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-21",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-pascal-2-21",
+      "edicao": "enem-2026",
+      "topico": "fisica-pascal",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-21",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-empuxo-2-20",
+      "edicao": "enem-2026",
+      "topico": "fisica-empuxo",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-20",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-empuxo-2-21",
+      "edicao": "enem-2026",
+      "topico": "fisica-empuxo",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-2-21",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-trabalho-3-1",
+      "edicao": "enem-2026",
+      "topico": "fisica-trabalho",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-3-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-potencia-3-1",
+      "edicao": "enem-2026",
+      "topico": "fisica-potencia",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-3-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-energias-3-2",
+      "edicao": "enem-2026",
+      "topico": "fisica-energias",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-3-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-gravitacional-3-4",
+      "edicao": "enem-2026",
+      "topico": "fisica-gravitacional",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-3-4",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-conservacao-3-3",
+      "edicao": "enem-2026",
+      "topico": "fisica-conservacao",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-3-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-forcas-energia-3-5",
+      "edicao": "enem-2026",
+      "topico": "fisica-forcas-energia",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-3-5",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-gravitacao-4-3",
+      "edicao": "enem-2026",
+      "topico": "fisica-gravitacao",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-4-3",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h20",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar a atração gravitacional à aceleração dos astros."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-fisica-kepler-4-4",
+      "edicao": "enem-2026",
+      "topico": "fisica-kepler",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-4-4",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h20",
+          "natureza": "interpretativa",
+          "motivo": "Descrever características do movimento orbital."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-fisica-kepler-4-5",
+      "edicao": "enem-2026",
+      "topico": "fisica-kepler",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-4-5",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-mares-4-6",
+      "edicao": "enem-2026",
+      "topico": "fisica-mares",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-4-6",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-universo-4-7",
+      "edicao": "enem-2026",
+      "topico": "fisica-universo",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-4-7",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-temperatura-7-1",
+      "edicao": "enem-2026",
+      "topico": "fisica-temperatura",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-7-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-escalas-7-2",
+      "edicao": "enem-2026",
+      "topico": "fisica-escalas",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-7-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-transferencia-7-3",
+      "edicao": "enem-2026",
+      "topico": "fisica-transferencia",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-7-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-calorimetria-7-4",
+      "edicao": "enem-2026",
+      "topico": "fisica-calorimetria",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-7-4",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-conducao-7-5",
+      "edicao": "enem-2026",
+      "topico": "fisica-conducao",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-7-5",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h18",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar a condutividade do material à finalidade de um isolante."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-fisica-dilatacao-7-6",
+      "edicao": "enem-2026",
+      "topico": "fisica-dilatacao",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-7-6",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-fase-7-7",
+      "edicao": "enem-2026",
+      "topico": "fisica-fase",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-7-7",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-cotidiano-7-12",
+      "edicao": "enem-2026",
+      "topico": "fisica-cotidiano",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-7-12",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar estratégias de isolamento e conservação de temperatura em recipientes."
+    },
+    {
+      "id": "enem-2026-fisica-agua-7-13",
+      "edicao": "enem-2026",
+      "topico": "fisica-agua",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-7-13",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-gases-7-8",
+      "edicao": "enem-2026",
+      "topico": "fisica-gases",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-7-8",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-leis-termo-7-11",
+      "edicao": "enem-2026",
+      "topico": "fisica-leis-termo",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-7-11",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h21",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar balanços de energia e limites de conversão de calor em trabalho."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-fisica-maquinas-7-9",
+      "edicao": "enem-2026",
+      "topico": "fisica-maquinas",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-7-9",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h23",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar conversão de energia e perdas na geração termelétrica."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-fisica-carnot-7-10",
+      "edicao": "enem-2026",
+      "topico": "fisica-carnot",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-7-10",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-ondas-6-7",
+      "edicao": "enem-2026",
+      "topico": "fisica-ondas",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-6-7",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-oscilacoes-6-8",
+      "edicao": "enem-2026",
+      "topico": "fisica-oscilacoes",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-6-8",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h1",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar a frequência de oscilações ao funcionamento de dispositivos periódicos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-fisica-frentes-6-1",
+      "edicao": "enem-2026",
+      "topico": "fisica-frentes",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-6-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-propagacao-6-9",
+      "edicao": "enem-2026",
+      "topico": "fisica-propagacao",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-6-9",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-meios-6-10",
+      "edicao": "enem-2026",
+      "topico": "fisica-meios",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-6-10",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-reflexao-6-2",
+      "edicao": "enem-2026",
+      "topico": "fisica-reflexao",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-6-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-interferencia-6-6",
+      "edicao": "enem-2026",
+      "topico": "fisica-interferencia",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-6-6",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar superposição de ondas e propagação através de aberturas como exemplos de fenômenos ondulatórios."
+    },
+    {
+      "id": "enem-2026-fisica-som-6-10",
+      "edicao": "enem-2026",
+      "topico": "fisica-som",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-6-10",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h1",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar o meio de propagação a aplicações de ondas sonoras."
+        }
+      ],
+      "justificativa": "Usar o som como exemplo de onda mecânica em meios materiais."
+    },
+    {
+      "id": "enem-2026-fisica-espelhos-6-3",
+      "edicao": "enem-2026",
+      "topico": "fisica-espelhos",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-6-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-espelhos-6-4",
+      "edicao": "enem-2026",
+      "topico": "fisica-espelhos",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-6-4",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-lentes-6-3",
+      "edicao": "enem-2026",
+      "topico": "fisica-lentes",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-6-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-lentes-6-4",
+      "edicao": "enem-2026",
+      "topico": "fisica-lentes",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-6-4",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-instrumentos-6-5",
+      "edicao": "enem-2026",
+      "topico": "fisica-instrumentos",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-6-5",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h18",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar as propriedades ópticas das lentes à finalidade de instrumentos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-fisica-carga-5-1",
+      "edicao": "enem-2026",
+      "topico": "fisica-carga",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-coulomb-5-2",
+      "edicao": "enem-2026",
+      "topico": "fisica-coulomb",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-campo-5-3",
+      "edicao": "enem-2026",
+      "topico": "fisica-campo",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-campo-5-4",
+      "edicao": "enem-2026",
+      "topico": "fisica-campo",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-4",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-potencial-5-3",
+      "edicao": "enem-2026",
+      "topico": "fisica-potencial",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-potencial-5-5",
+      "edicao": "enem-2026",
+      "topico": "fisica-potencial",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-5",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-pontas-5-6",
+      "edicao": "enem-2026",
+      "topico": "fisica-pontas",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-6",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-pontas-5-7",
+      "edicao": "enem-2026",
+      "topico": "fisica-pontas",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-7",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-capacitores-5-8",
+      "edicao": "enem-2026",
+      "topico": "fisica-capacitores",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-8",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-corrente-5-1",
+      "edicao": "enem-2026",
+      "topico": "fisica-corrente",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-corrente-5-14",
+      "edicao": "enem-2026",
+      "topico": "fisica-corrente",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-14",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-resistencia-5-11",
+      "edicao": "enem-2026",
+      "topico": "fisica-resistencia",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-11",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-ohm-5-10",
+      "edicao": "enem-2026",
+      "topico": "fisica-ohm",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-10",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h5",
+          "natureza": "interpretativa",
+          "motivo": "Determinar a resistência necessária para uma corrente de projeto."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-fisica-joule-5-9",
+      "edicao": "enem-2026",
+      "topico": "fisica-joule",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-9",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h21",
+          "natureza": "interpretativa",
+          "motivo": "Explicar o aquecimento produzido pela corrente em um resistor."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-fisica-circuitos-5-13",
+      "edicao": "enem-2026",
+      "topico": "fisica-circuitos",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-13",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h5",
+          "natureza": "interpretativa",
+          "motivo": "Dimensionar componentes de circuitos de uso doméstico."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-fisica-simbolos-5-16",
+      "edicao": "enem-2026",
+      "topico": "fisica-simbolos",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-16",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h17",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar esquemas elétricos e convertê-los em relações entre grandezas."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-fisica-simbolos-5-17",
+      "edicao": "enem-2026",
+      "topico": "fisica-simbolos",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-17",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-medidores-5-15",
+      "edicao": "enem-2026",
+      "topico": "fisica-medidores",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-15",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-consumo-5-12",
+      "edicao": "enem-2026",
+      "topico": "fisica-consumo",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-12",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h23",
+          "natureza": "interpretativa",
+          "motivo": "Comparar o uso de energia de aparelhos e seus custos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-fisica-consumo-5-18",
+      "edicao": "enem-2026",
+      "topico": "fisica-consumo",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-18",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-magnetico-5-19",
+      "edicao": "enem-2026",
+      "topico": "fisica-magnetico",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-19",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-magnetico-5-21",
+      "edicao": "enem-2026",
+      "topico": "fisica-magnetico",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-21",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-imas-5-20",
+      "edicao": "enem-2026",
+      "topico": "fisica-imas",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-20",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-terra-5-22",
+      "edicao": "enem-2026",
+      "topico": "fisica-terra",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-5-22",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-fisica-radiacao-6-0",
+      "edicao": "enem-2026",
+      "topico": "fisica-radiacao",
+      "origem": "programa",
+      "objeto": "enem-2026-fis-6-0",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h22",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar efeitos da interação da radiação com materiais e organismos."
+        }
+      ],
+      "justificativa": "Delimitar a radiação citada no título do grupo pela ação de H22, sem presumir um programa completo de física moderna."
     }
   ],
   "materiais": [
@@ -12687,6 +15789,163 @@
       "id": "perpendicularidade",
       "suficiencia": "parcial",
       "justificativa": "A dedução e os exercícios sustentam o critério para duas retas de inclinação definida. Falta confirmar o caso de uma reta vertical e outra horizontal."
+    }
+  ],
+  "eixos": [
+    {
+      "id": "matematica-aritmetica",
+      "disciplina": "matematica",
+      "nome": "Aritmética"
+    },
+    {
+      "id": "matematica-razao-e-proporcionalidade",
+      "disciplina": "matematica",
+      "nome": "Razão e proporcionalidade"
+    },
+    {
+      "id": "matematica-matematica-financeira",
+      "disciplina": "matematica",
+      "nome": "Matemática financeira"
+    },
+    {
+      "id": "matematica-sequencias-e-progressoes",
+      "disciplina": "matematica",
+      "nome": "Sequências e progressões"
+    },
+    {
+      "id": "matematica-analise-combinatoria",
+      "disciplina": "matematica",
+      "nome": "Análise combinatória"
+    },
+    {
+      "id": "matematica-geometria-plana",
+      "disciplina": "matematica",
+      "nome": "Geometria plana"
+    },
+    {
+      "id": "matematica-geometria-espacial",
+      "disciplina": "matematica",
+      "nome": "Geometria espacial"
+    },
+    {
+      "id": "matematica-grandezas-e-medidas",
+      "disciplina": "matematica",
+      "nome": "Grandezas e medidas"
+    },
+    {
+      "id": "matematica-trigonometria",
+      "disciplina": "matematica",
+      "nome": "Trigonometria"
+    },
+    {
+      "id": "matematica-estatistica",
+      "disciplina": "matematica",
+      "nome": "Estatística"
+    },
+    {
+      "id": "matematica-probabilidade",
+      "disciplina": "matematica",
+      "nome": "Probabilidade"
+    },
+    {
+      "id": "matematica-funcoes",
+      "disciplina": "matematica",
+      "nome": "Funções"
+    },
+    {
+      "id": "matematica-algebra",
+      "disciplina": "matematica",
+      "nome": "Álgebra"
+    },
+    {
+      "id": "matematica-geometria-analitica",
+      "disciplina": "matematica",
+      "nome": "Geometria analítica"
+    },
+    {
+      "id": "fisica-grandezas-e-medidas",
+      "nome": "Grandezas e medidas",
+      "disciplina": "fisica"
+    },
+    {
+      "id": "fisica-cinematica",
+      "nome": "Cinemática",
+      "disciplina": "fisica"
+    },
+    {
+      "id": "fisica-dinamica",
+      "nome": "Dinâmica",
+      "disciplina": "fisica"
+    },
+    {
+      "id": "fisica-impulso-e-quantidade-de-movimento",
+      "nome": "Impulso e quantidade de movimento",
+      "disciplina": "fisica"
+    },
+    {
+      "id": "fisica-estatica",
+      "nome": "Estática",
+      "disciplina": "fisica"
+    },
+    {
+      "id": "fisica-hidrostatica",
+      "nome": "Hidrostática",
+      "disciplina": "fisica"
+    },
+    {
+      "id": "fisica-trabalho-energia-e-potencia",
+      "nome": "Trabalho, energia e potência",
+      "disciplina": "fisica"
+    },
+    {
+      "id": "fisica-gravitacao",
+      "nome": "Gravitação",
+      "disciplina": "fisica"
+    },
+    {
+      "id": "fisica-termologia",
+      "nome": "Termologia",
+      "disciplina": "fisica"
+    },
+    {
+      "id": "fisica-termodinamica",
+      "nome": "Termodinâmica",
+      "disciplina": "fisica"
+    },
+    {
+      "id": "fisica-ondulatoria",
+      "nome": "Ondulatória",
+      "disciplina": "fisica"
+    },
+    {
+      "id": "fisica-acustica",
+      "nome": "Acústica",
+      "disciplina": "fisica"
+    },
+    {
+      "id": "fisica-optica",
+      "nome": "Óptica",
+      "disciplina": "fisica"
+    },
+    {
+      "id": "fisica-eletrostatica",
+      "nome": "Eletrostática",
+      "disciplina": "fisica"
+    },
+    {
+      "id": "fisica-eletrodinamica",
+      "nome": "Eletrodinâmica",
+      "disciplina": "fisica"
+    },
+    {
+      "id": "fisica-magnetismo",
+      "nome": "Magnetismo",
+      "disciplina": "fisica"
+    },
+    {
+      "id": "fisica-radiacao",
+      "nome": "Radiação",
+      "disciplina": "fisica"
     }
   ]
 }
