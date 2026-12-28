@@ -4,11 +4,11 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 ## Beta v0.1.0-beta.1
 
-O ENEM tem currículos de Matemática, Física e Química. As videoaulas e as listas de questões estão disponíveis para Matemática e Física. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
+O ENEM tem currículos e videoaulas de Matemática, Física e Química. As listas de questões abrangem Matemática e Física. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
 
 ## Estado do projeto
 
-A [auditoria de Química do ENEM 2026](research/enem/quimica-2026.md) mapeou 102 unidades documentais em 92 tópicos de 19 eixos. Em **ENEM → Química**, consulte fontes e registre progresso. O [roteiro para pesquisa de aulas](research/enem/10a-topicos.md) também está disponível em [JSON](research/enem/10a-topicos.json). Consulte o [relatório e as capturas](docs/reports/10a-quimica.md).
+A [auditoria de Química do ENEM 2026](research/enem/quimica-2026.md) mapeou 102 unidades documentais em 92 tópicos de 19 eixos. A [curadoria de Química](docs/reports/10bc-curadoria-quimica.md) reúne 113 vídeos em 82 tópicos e 20 leituras em 19 tópicos. Dez tópicos têm somente leitura. A reprodução dos vídeos segue pendente. Consulte as [decisões por tópico](research/enem/10b-topicos.md) e o [inventário de fontes](research/enem/10b-fontes-externas.json).
 
 A [auditoria de Física de 2026](research/enem/fisica-2026.md) mapeou 87 unidades em 83 tópicos de 17 eixos. O catálogo compartilha as oito competências e 30 habilidades da área de Ciências da Natureza. Abra **ENEM → Física** para navegar e registrar progresso. Consulte os [testes e capturas da etapa 09A](docs/reports/09a-fisica.md).
 

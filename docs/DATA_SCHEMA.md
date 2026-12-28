@@ -34,6 +34,8 @@ O campo opcional `edicoes[].curricular` recebe true em no máximo uma edição p
 
 O [roteiro de 10A](../research/enem/10a-topicos.json) é um arquivo de pesquisa portátil fora do build. Cada linha lógica contém `id`, `nome`, `eixo` (ID e nome), `pai` opcional, `requisitos` (IDs) e `objetos` (ID, grupo, nome e localizador na matriz de 2026). Esses dados devem coincidir com o catálogo. Os testes conferem a correspondência. Em `escopo`, `conceitos`, `ambiguidades` (texto ou nulo) e `buscas`, registre a orientação editorial para selecionar aulas. Os termos não são prescrições oficiais nem materiais aprovados. A [auditoria](../research/enem/quimica-2026.md#reprodução-da-auditoria) explica como gerar o Markdown.
 
+O [inventário 10B](../research/enem/10b-fontes-externas.json) mantém em `triagem` os recortes por tópico, inclusive candidatos não selecionados. Cada ID do YouTube aparece uma vez em `videos`, com a decisão editorial. O campo `pesquisaExterna` indica a presença na pesquisa recebida, `origem` registra a página de conferência quando disponível e `material` referencia o catálogo quando adotado. As associações publicadas e os capítulos ficam no catálogo. Consulte `leituras` para artigos adotados e `outrasReferencias` para fontes adicionais não usadas.
+
 ## Materiais
 
 Os artigos são leituras independentes. Registre a publicação original e o método de leitura, sem estado de reprodução. Somente vídeos e playlists entram no parecer de suficiência audiovisual.
