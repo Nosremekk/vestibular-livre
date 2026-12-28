@@ -69,8 +69,8 @@ def main():
                 arquivo = (args.saida or RAIZ / "public/listas") / (lista["id"] + ".pdf")
             else:
                 arquivo = args.saida or Path("output/lists/lista.pdf")
-                if arquivo.suffix.lower() != ".pdf" or (RAIZ / "public") in arquivo.resolve().parents:
-                    parser.error("Use um arquivo .pdf fora de public para listas locais")
+                if arquivo.suffix.lower() != ".pdf" or any((RAIZ / pasta) in arquivo.resolve().parents for pasta in ("public", "dist")):
+                    parser.error("Use um arquivo .pdf fora de public e dist para listas locais")
             arquivo.parent.mkdir(exist_ok=True, parents=True)
             acervo = args.acervo if args.modo == "integral" else None
             revisao = renderizar(lista, arquivo, args.gabarito, acervo, args.fontes)

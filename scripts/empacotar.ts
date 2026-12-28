@@ -5,6 +5,8 @@ import { lstatSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from '
 import { catalogo, exames } from '../src/lib/navegacao.ts'
 import { site, versao } from '../src/lib/projeto.ts'
 
+import integrais from '../data/integrais.json' with { type: 'json' }
+
 const rotas = ['/', '/listas/']
 for (const exame of exames) {
   rotas.push(exame.url)
@@ -17,6 +19,15 @@ const esperados = new Set([
   '404.html', 'favicon.svg', 'robots.txt', ...rotas.map(r => r.slice(1) + 'index.html'),
   ...catalogo.listas.map(l => 'listas/' + l.id + '.pdf'),
 ])
+for (const [id, ficha] of Object.entries(integrais as Record<string, { questoes: string[], sha256: string }>)) {
+  const lista = catalogo.listas.find(l => l.id === id)
+  const nome = 'listas/' + id + '-integral.pdf'
+  if (!lista || esperados.has(nome) || JSON.stringify(lista.questoes) !== JSON.stringify(ficha.questoes) ||
+      createHash('sha256').update(readFileSync('dist/' + nome)).digest('hex') !== ficha.sha256) {
+    throw Error('Lista integral sem aprovação correspondente: ' + id)
+  }
+  esperados.add(nome)
+}
 if (site) esperados.add('sitemap.xml')
 
 const acervo = new Set(catalogo.materiais

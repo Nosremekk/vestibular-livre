@@ -5,62 +5,25 @@ from pathlib import Path
 from xml.sax.saxutils import escape, quoteattr
 
 from PIL.Image import DecompressionBombError
-from reportlab.lib.colors import HexColor
-from reportlab.lib.pagesizes import A4
-from reportlab.lib.styles import ParagraphStyle
 from reportlab.platypus import (BaseDocTemplate, Frame, Image, KeepTogether, PageTemplate,
                                 Paragraph, Spacer, Table, TableStyle)
 
 from scripts.questions.extract import extrair
 
-VERDE = "#16583f"
-TINTA = "#202923"
-CINZA = "#57625b"
-LINHA = HexColor("#d6dcd5")
-MARGEM = 48
-LARGURA = A4[0] - 2 * MARGEM
-
-
-def estilo(fonte, corpo, cor=TINTA, **opcoes):
-    return ParagraphStyle(fonte, fontName=fonte, fontSize=corpo, leading=corpo * 1.3,
-                          textColor=HexColor(cor), **opcoes)
-
-
-TITULO = estilo("Times-Bold", 27)
-SECAO = estilo("Times-Bold", 18, VERDE, spaceBefore=14, spaceAfter=6, keepWithNext=True)
-ITEM = estilo("Helvetica-Bold", 12)
-TEXTO = estilo("Helvetica", 11)
-NOTA = estilo("Helvetica", 11, CINZA)
-LINK = estilo("Helvetica", 11, VERDE, alignment=2)
-
-
-def pagina(canvas, doc):
-    canvas.saveState()
-    direita = A4[0] - MARGEM
-    canvas.setFillColor(HexColor(VERDE))
-    canvas.setFont("Times-Bold", 17)
-    canvas.drawString(MARGEM, A4[1] - 48, "Vestibular Livre")
-    canvas.setFont("Helvetica", 10)
-    canvas.drawRightString(direita, A4[1] - 47, doc.site)
-    canvas.setStrokeColor(HexColor(VERDE))
-    canvas.line(MARGEM, A4[1] - 59, direita, A4[1] - 59)
-    canvas.setStrokeColor(LINHA)
-    canvas.line(MARGEM, 48, direita, 48)
-    canvas.setFillColor(HexColor(CINZA))
-    canvas.drawString(MARGEM, 30, "Vestibular Livre")
-    canvas.drawCentredString(A4[0] / 2, 30, doc.site)
-    canvas.drawRightString(direita, 30, str(doc.page))
-    canvas.restoreState()
+from .visual import (A4, CINZA, ITEM, LARGURA, LINHA, LINK, MARGEM, NOTA, SECAO,
+                     TEXTO, TITULO, VERDE, estilo, pagina)
 
 
 def link(url, texto):
+    if not url:
+        return escape(texto)
     return f'<link href={quoteattr(url)} color="{VERDE}"><u>{escape(texto)}</u></link>'
 
 
 def referencia(i, q):
     paginas = "p. " + "–".join(map(str, dict.fromkeys([q["paginas"][0], q["paginas"][-1]])))
     esquerda = [Paragraph(escape(q["nome"]), ITEM), Paragraph(escape(q["assunto"]), NOTA)]
-    direita = [Paragraph(link(q["url"], "Abrir prova · " + paginas), LINK),
+    direita = [Paragraph(link(q["url"], ("Abrir prova · " if q["url"] else "Origem · ") + paginas), LINK),
                Paragraph(escape(q["caderno"]), estilo("Helvetica", 10, CINZA, alignment=2))]
     linha = Table([[Paragraph(f"{i}.", estilo("Times-Bold", 15, VERDE)), esquerda, direita]],
                   colWidths=[38, LARGURA - 190, 152])
