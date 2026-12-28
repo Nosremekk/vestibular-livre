@@ -5344,6 +5344,918 @@
           "justificativa": "Deduz que o produto dos coeficientes angulares de duas retas perpendiculares não verticais é menos um."
         }
       ]
+    },
+    {
+      "id": "brasil-escola-conjuntos-numericos",
+      "nome": "Videoaula sobre Conjuntos Numéricos",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/conjuntos-numericos.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "operacoes-em-conjuntos-numericos",
+          "prioridade": "complementar",
+          "justificativa": "Distingue os conjuntos antes de estudar as operações em cada um."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-divisao",
+      "nome": "Videoaula sobre Divisão",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/divisao.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "operacoes-com-naturais",
+          "prioridade": "complementar",
+          "justificativa": "Introduz os termos e as propriedades da divisão de naturais."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-operacoes-com-numeros-decimais",
+      "nome": "Videoaula sobre Operações com Números Decimais",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/operacoes-com-numeros-decimais.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "operacoes-com-racionais",
+          "prioridade": "complementar",
+          "justificativa": "Transfere as quatro operações para a escrita decimal."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-decomposicao-fatores-primos",
+      "nome": "Videoaula sobre Decomposição em Fatores Primos",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/decomposicao-fatores-primos.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fatoracao-numerica",
+          "prioridade": "alternativa",
+          "justificativa": "Retoma o procedimento de decomposição em fatores primos."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-criterios-divisibilidade",
+      "nome": "Videoaula sobre critérios de divisibilidade",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/criterios-divisibilidade.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "divisibilidade",
+          "prioridade": "alternativa",
+          "justificativa": "Organiza critérios para reconhecer divisões exatas."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-razao-proporcao",
+      "nome": "Videoaula sobre razão e proporção",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/razao-proporcao.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "razoes",
+          "prioridade": "alternativa",
+          "justificativa": "Relaciona o cálculo de razões à igualdade entre razões."
+        },
+        {
+          "topico": "proporcoes",
+          "prioridade": "alternativa",
+          "justificativa": "Relaciona o cálculo de razões à igualdade entre razões."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-regra-tres-simples-para-enem",
+      "nome": "Videoaula sobre Regra de Três Simples para o Enem",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/regra-tres-simples-para-enem.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "proporcionalidade-direta",
+          "prioridade": "resolucao",
+          "justificativa": "Contrasta dois exercícios de regra de três para decidir se a relação é direta ou inversa."
+        },
+        {
+          "topico": "proporcionalidade-inversa",
+          "prioridade": "resolucao",
+          "justificativa": "Contrasta dois exercícios de regra de três para decidir se a relação é direta ou inversa."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-regra-de-tres-composta",
+      "nome": "Videoaula sobre regra de três composta",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/regra-de-tres-composta.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "dependencia-entre-grandezas",
+          "prioridade": "complementar",
+          "justificativa": "Combina relações diretas e inversas na regra de três composta."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-porcentagem-no-enem",
+      "nome": "Videoaula sobre Porcentagem no Enem",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/porcentagem-no-enem.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "porcentagem",
+          "prioridade": "resolucao",
+          "justificativa": "Compara duas estratégias em exercícios de porcentagem do Enem."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-taxa-real-nominal-juros",
+      "nome": "Videoaula sobre Taxa Real e Nominal de Juros",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/taxa-real-nominal-juros.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "juros",
+          "prioridade": "complementar",
+          "justificativa": "Distingue taxa real de nominal e aplica a diferença em uma questão."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-progressao-aritmetica",
+      "nome": "Videoaula sobre progressão aritmética",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/progressao-aritmetica.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "progressoes",
+          "prioridade": "alternativa",
+          "justificativa": "Revisa termo geral, propriedades e soma de uma PA."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-progressao-geometrica",
+      "nome": "Videoaula sobre Progressão Geométrica",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/progressao-geometrica.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "progressoes",
+          "prioridade": "alternativa",
+          "justificativa": "Revisa termo geral, propriedades e soma de uma PG."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-como-resolver-questoes-de-analise-combinatoria-no-enem",
+      "nome": "Videoaula: como resolver questões de análise combinatória no Enem?",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/como-resolver-questoes-de-analise-combinatoria-no-enem.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "principios-de-contagem",
+          "prioridade": "alternativa",
+          "justificativa": "Contrasta permutações, arranjos e combinações no contexto do Enem."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-poligonos",
+      "nome": "Videoaula sobre polígonos",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/poligonos.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "figuras-planas",
+          "prioridade": "complementar",
+          "justificativa": "Distingue polígonos regulares e irregulares pela definição."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-perimetro",
+      "nome": "Videoaula sobre perímetro",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/perimetro.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "comprimentos",
+          "prioridade": "alternativa",
+          "justificativa": "Relaciona perímetro e soma dos lados em exercícios."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-angulos-complementares-suplementares",
+      "nome": "Videoaula sobre Ângulos Complementares e Suplementares",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/angulos-complementares-suplementares.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "angulos",
+          "prioridade": "complementar",
+          "justificativa": "Diferencia pares que somam 90 e 180 graus."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-retas-paralelas-cortadas-por-uma-transversal",
+      "nome": "Videoaula sobre Retas Paralelas Cortadas Por Uma Transversal",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/retas-paralelas-cortadas-por-uma-transversal.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "posicoes-de-retas",
+          "prioridade": "complementar",
+          "justificativa": "Analisa ângulos de paralelas cortadas por uma transversal."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-teorema-tales",
+      "nome": "Videoaula sobre Teorema de Tales",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/teorema-tales.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "teorema-de-tales",
+          "prioridade": "alternativa",
+          "justificativa": "Identifica segmentos proporcionais em duas transversais."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-semelhanca-triangulos",
+      "nome": "Videoaula sobre Semelhança de Triângulos",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/semelhanca-triangulos.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "semelhanca-triangulos",
+          "prioridade": "alternativa",
+          "justificativa": "Compara os critérios AA, LAL e LLL."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-relacoes-metricas-no-triangulo-retangulo",
+      "nome": "Videoaula sobre Relações Métricas no Triângulo Retângulo",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/relacoes-metricas-no-triangulo-retangulo.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "relacoes-metricas-triangulos",
+          "prioridade": "alternativa",
+          "justificativa": "Deduz relações métricas por semelhança em vez de apenas aplicar fórmulas."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-geometria-no-enem-circulo-circunferencia",
+      "nome": "Videoaula sobre Geometria no Enem: Círculo e Circunferência",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/geometria-no-enem-circulo-circunferencia.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "circunferencia",
+          "prioridade": "resolucao",
+          "justificativa": "Articula comprimento da circunferência e área do círculo em questões do Enem."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-volume-cilindro",
+      "nome": "Videoaula sobre Volume do Cilindro",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/volume-cilindro.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "volumes",
+          "prioridade": "complementar",
+          "justificativa": "Compara prisma e cilindro pelo produto da área da base pela altura."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-transformacoes-unidades-medida-no-enem",
+      "nome": "Videoaula sobre Transformações de Unidades de Medida no Enem",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/transformacoes-unidades-medida-no-enem.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "grandezas-unidades",
+          "prioridade": "alternativa",
+          "justificativa": "Relaciona conversões de comprimento, massa, capacidade, área e volume."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-exercicio-escala-para-enem",
+      "nome": "Videoaula sobre Resolução de Exercícios de Escala Para o Enem",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/exercicio-escala-para-enem.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "escalas",
+          "prioridade": "resolucao",
+          "justificativa": "Aplica a escala em questões de preparação para o Enem."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-trigonometria-angulos-notaveis",
+      "nome": "Videoaula sobre Trigonometria: Ângulos notáveis",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/trigonometria-angulos-notaveis.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "trigonometria-angulo-agudo",
+          "prioridade": "complementar",
+          "justificativa": "Determina seno, cosseno e tangente de ângulos notáveis no triângulo retângulo."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-funcao-seno",
+      "nome": "Videoaula sobre função Seno",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/funcao-seno.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-trigonometricas",
+          "prioridade": "complementar",
+          "justificativa": "Interpreta período, amplitude e extremos no gráfico do seno."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-matematica-do-zero-grafico-de-linha-barra-coluna-e-setor-pizza",
+      "nome": "Videoaula sobre Matemática do Zero | Gráfico de linha, barra (coluna) e setor (pizza)",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/matematica-do-zero-grafico-de-linha-barra-coluna-e-setor-pizza.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "representacao-dados",
+          "prioridade": "alternativa",
+          "justificativa": "Usa a mesma pesquisa de idades para construir representações gráficas distintas."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-mediana-no-enem-2018",
+      "nome": "Videoaula sobre Mediana no Enem 2018",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/mediana-no-enem-2018.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "mediana",
+          "prioridade": "complementar",
+          "justificativa": "Explora a posição central em sequências de tamanhos par e ímpar."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-media-aritmetica-ponderada-no-enem",
+      "nome": "Videoaula sobre Média Aritmética e Ponderada no Enem",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/media-aritmetica-ponderada-no-enem.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "medias",
+          "prioridade": "alternativa",
+          "justificativa": "Diferencia média aritmética simples e ponderada em situações de prova."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-variancia-e-desvio-padrao",
+      "nome": "Videoaula sobre variância e desvio padrão",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/variancia-e-desvio-padrao.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "variancia",
+          "prioridade": "resolucao",
+          "justificativa": "Propõe questões sobre dispersão envolvendo variância e desvio padrão, sem detalhar o algoritmo na descrição."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-probabilidade",
+      "nome": "Videoaula sobre probabilidade",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/probabilidade.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "probabilidade",
+          "prioridade": "alternativa",
+          "justificativa": "Relaciona eventos aleatórios a exemplos cotidianos e exercícios resolvidos."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-probabilidade-condicional",
+      "nome": "Videoaula sobre probabilidade condicional",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/probabilidade-condicional.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "probabilidade",
+          "prioridade": "resolucao",
+          "justificativa": "Compara o cálculo da probabilidade condicional com e sem fórmula."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-construcao-grafico-funcao-primeiro-grau",
+      "nome": "Videoaula sobre Construção do Gráfico da Função do Primeiro Grau",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/construcao-grafico-funcao-primeiro-grau.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "graficos-de-funcoes",
+          "prioridade": "complementar",
+          "justificativa": "Constrói a reta de uma função afim a partir de dois pontos."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-como-resolver-questoes-de-funcao-polinomial-do-1-grau-no-enem",
+      "nome": "Videoaula: como resolver questões de função polinomial do 1º grau no Enem?",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/como-resolver-questoes-de-funcao-polinomial-do-1-grau-no-enem.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-primeiro-grau",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona uma revisão de função afim à forma de cobrança no Enem."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-como-resolver-questoes-de-funcao-polinomial-do-2-grau-no-enem",
+      "nome": "Videoaula sobre como resolver questões de função polinomial do 2º grau no Enem",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/como-resolver-questoes-de-funcao-polinomial-do-2-grau-no-enem.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-segundo-grau",
+          "prioridade": "resolucao",
+          "justificativa": "Retoma a função quadrática antes de resolver questões do Enem."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-como-resolver-questoes-de-funcao-exponencial-no-enem",
+      "nome": "Videoaula: como resolver questões de função exponencial no Enem?",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/como-resolver-questoes-de-funcao-exponencial-no-enem.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-exponenciais",
+          "prioridade": "resolucao",
+          "justificativa": "Aplica o modelo exponencial à resolução de questões do Enem."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-logaritmo",
+      "nome": "Videoaula sobre Logaritmo",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/logaritmo.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "funcoes-logaritmicas",
+          "prioridade": "complementar",
+          "justificativa": "Exercita o cálculo de logaritmos necessário para avaliar a função."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-sistemas-lineares-com-duas-incognitas",
+      "nome": "Videoaula sobre Sistemas Lineares com Duas Incógnitas",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/sistemas-lineares-com-duas-incognitas.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sistemas-de-equacoes",
+          "prioridade": "complementar",
+          "justificativa": "Introduz a classificação dos sistemas lineares com duas incógnitas."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-plano-cartesiano",
+      "nome": "Videoaula sobre Plano Cartesiano",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/plano-cartesiano.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "plano-cartesiano",
+          "prioridade": "alternativa",
+          "justificativa": "Explica a marcação de pontos no plano cartesiano."
+        }
+      ]
+    },
+    {
+      "id": "brasil-escola-equacao-geral-reduzida-e-segmentaria-da-reta",
+      "nome": "Videoaula sobre equação geral, reduzida e segmentária da reta",
+      "tipo": "videoaula",
+      "autor": "Brasil Escola",
+      "plataforma": "YouTube",
+      "endereco": "https://brasilescola.uol.com.br/videos/equacao-geral-reduzida-e-segmentaria-da-reta.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "reta-cartesiana",
+          "prioridade": "alternativa",
+          "justificativa": "Compara as formas geral, reduzida e segmentária da equação da reta."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v602",
+      "nome": "Exercícios de Medidas de Área 4",
+      "tipo": "videoaula",
+      "autor": "Bruno Vianna",
+      "plataforma": "Portal da OBMEP",
+      "endereco": "https://portaldaobmep.impa.br/index.php/modulo/ver?modulo=54#v602",
+      "verificacao": {
+        "data": "2026-12-27",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "areas",
+          "prioridade": "resolucao",
+          "justificativa": "Resolve um item do Enem comparando duas decomposições de uma figura em áreas conhecidas."
+        }
+      ]
     }
   ],
   "questoes": [

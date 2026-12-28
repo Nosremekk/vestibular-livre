@@ -87,7 +87,7 @@ test('as provas históricas não alteram a edição curricular nem as aulas', ()
   const enem = montarIndice({ ...catalogo, edicoes: [...catalogo.edicoes].reverse() }).find(e => e.id === 'enem')!
   assert.equal(enem.edicao?.id, 'enem-2026')
   assert.equal(enem.topicos.length, 61)
-  assert.equal(catalogo.materiais.length, 140)
+  assert.equal(catalogo.materiais.length, 181)
   assert.equal(catalogo.revisoesMateriais.length, 61)
   assert.ok(catalogo.cobertura.every(c => c.origem === 'programa' && c.edicao === 'enem-2026'))
 })
