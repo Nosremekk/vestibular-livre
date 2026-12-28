@@ -10048,7 +10048,8 @@
       "resposta": "C",
       "resolucao": {
         "estado": "gerada",
-        "texto": "Mediana. Há seis observações. Em ordem crescente, os termos centrais são 48 e 52. A média desses dois termos é (48 + 52) / 2 = 50, correspondente à alternativa C."
+        "texto": "Mediana. Ordenando as seis observações, obtemos 44, 44, 48, 52, 56 e 62. Os termos centrais são 48 e 52. A média desses dois termos é (48 + 52) / 2 = 50, correspondente à alternativa C.",
+        "resposta": "C"
       }
     },
     {
@@ -10092,7 +10093,8 @@
       "resposta": "B",
       "resolucao": {
         "estado": "gerada",
-        "texto": "Número misto. A parte fracionária equivale a 3 / 4 = 0,75. Somando a parte inteira, temos 22 + 0,75 = 22,75 polegadas, alternativa B."
+        "texto": "Número misto. A parte fracionária equivale a 3 / 4 = 0,75. Somando a parte inteira, temos 22 + 0,75 = 22,75 polegadas, alternativa B.",
+        "resposta": "B"
       }
     },
     {
@@ -10182,7 +10184,7 @@
       "resolucao": {
         "estado": "gerada",
         "resposta": "B",
-        "texto": "O lado de C a D tem vetor (−2, 4) e ponto médio (6, 5). Girando metade desse vetor em 90 graus para o interior, obtemos (−2, −1). O centro é (4, 4). O quadrado do raio até C é (7 − 4)² + (3 − 4)² = 10. A circunferência mínima passa pelos vértices e tem equação (x − 4)² + (y − 4)² = 10."
+        "texto": "O lado de C a D tem vetor (−2, 4) e ponto médio (6, 5). Girando metade desse vetor em 90 graus para o interior, obtemos (−2, −1). O centro é (4, 4). O quadrado do raio até C é (7 − 4)² + (3 − 4)² = 10. O círculo precisa conter os extremos de uma diagonal, logo seu raio é pelo menos metade dela. O centro encontrado atinge esse mínimo. Expandindo (x − 4)² + (y − 4)² = 10, obtemos x² + y² − 8x − 8y + 22 = 0."
       }
     },
     {
@@ -10197,7 +10199,7 @@
       "resolucao": {
         "estado": "gerada",
         "resposta": "D",
-        "texto": "Se c e f são os preços por sabor, temos 6c + 15f = 780 e 5c + 8f = 470. Dividindo a primeira por 3 e multiplicando por 5, obtemos 10c + 25f = 1.300. Subtraindo o dobro da segunda, 9f = 360. Logo f = 40 e c = 30. José vendeu (520 − 4 × 30)/40 = 10 de frango e quatro de calabresa, totalizando 14."
+        "texto": "Se c e f são os preços em reais das pizzas de calabresa e de frango, respectivamente, temos 6c + 15f = 780 e 5c + 8f = 470. Dividindo a primeira por 3 e multiplicando por 5, obtemos 10c + 25f = 1.300. Subtraindo o dobro da segunda, 9f = 360. Logo f = 40 e c = 30. José vendeu (520 − 4 × 30)/40 = 10 de frango e quatro de calabresa, totalizando 14."
       }
     },
     {
@@ -10371,7 +10373,7 @@
       "resolucao": {
         "estado": "gerada",
         "resposta": "B",
-        "texto": "As cinco distribuições são simétricas em torno de zero. Para cada nota entre −1 e 1, o quadrado do desvio até zero é no máximo 1. Só o usuário 2 concentra todas as notas nos extremos, metade em cada um. Sua variância é 1, a maior possível, e seu desvio padrão também é 1."
+        "texto": "Por simetria, cada distribuição tem média zero. A variância é a média dos quadrados das notas, ponderada pelas frequências relativas. Para cada nota entre −1 e 1, o quadrado do desvio até zero é no máximo 1. Só o usuário 2 concentra todas as notas nos extremos, metade em cada um. Sua variância é 1, a maior possível, e seu desvio padrão também é 1. Pelo critério proposto, ele é o mais popular."
       }
     },
     {
@@ -10586,7 +10588,7 @@
       "resolucao": {
         "estado": "gerada",
         "resposta": "D",
-        "texto": "Compare a altura da curva em instantes sucessivos. Até t1 a altura é constante. Entre t1 e t2 ela diminui e depois permanece constante em um nível menor. A queda nesse intervalo não exige que a taxa de variação seja constante."
+        "texto": "Compare a frequência respiratória indicada pela curva em instantes sucessivos. Até t1 a altura é constante. Entre t1 e t2 ela diminui e depois permanece constante em um nível menor. A queda nesse intervalo não exige que a taxa de variação seja constante."
       }
     },
     {
@@ -10751,7 +10753,7 @@
       "resolucao": {
         "estado": "gerada",
         "resposta": "E",
-        "texto": "As assíntotas consecutivas distam 2π. Para a tangente de argumento p(T + m), o período é π/|p|. O ramo crescente dá p = 1/2. O ponto médio entre as assíntotas é T = 5/2, com altura 30. Assim, D = 30 + tg((T − 5/2)/2)."
+        "texto": "As assíntotas estão em 5/2 − π e 5/2 + π. A distância entre elas é 2π. Para a tangente de argumento p(T + m), o período é π/|p|. O ramo crescente dá p = 1/2. O ponto médio entre as assíntotas é T = 5/2, com altura 30. Para que o argumento seja zero nesse ponto, podemos usar m = −5/2. Assim, D = 30 + tg((T − 5/2)/2)."
       }
     },
     {
@@ -11025,7 +11027,7 @@
       "resolucao": {
         "estado": "gerada",
         "resposta": "A",
-        "texto": "Cada colagem duplica a quantidade anterior. Como a primeira etapa já contém três figuras, até a vigésima ocorrem 19 duplicações. O termo pedido é 3 × 2^19."
+        "texto": "Cada colagem duplica a quantidade anterior. Como a primeira etapa já contém três figuras, até a vigésima ocorrem 19 duplicações. O termo pedido é 3 × 2^19 = 1.572.864."
       }
     },
     {
@@ -11040,7 +11042,7 @@
       "resolucao": {
         "estado": "gerada",
         "resposta": "D",
-        "texto": "A previsão de 500 × 0,60 = 300 meias passou a 300 × 1,50 = 450. Os ingressos renderam 450 × 65 + 50 × 130 = 35.750 reais. Descontando 34.350, sobram 1.400. Faltam 17.000 − 1.400 = 15.600 de lucro. Interpretando os 60% como margem sobre as vendas, cada pessoa deve gastar 15.600 / (0,60 × 500) = 52 reais. Aplicar a taxa ao custo daria outra margem."
+        "texto": "A previsão de 500 × 0,60 = 300 meias passou a 300 × 1,50 = 450. Os ingressos renderam 450 × 65 + 50 × 130 = 35.750 reais. Descontando 34.350, sobram 1.400. Faltam 17.000 − 1.400 = 15.600 de lucro. Interpretando os 60% como margem sobre as vendas, cada pessoa deve gastar 15.600 / (0,60 × 500) = 52 reais. Se a taxa incidisse sobre o custo, o gasto seria 15.600 × 1,60 / (0,60 × 500) = 83,20 reais por pessoa, valor ausente das alternativas."
       }
     },
     {
