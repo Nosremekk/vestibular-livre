@@ -1,0 +1,158 @@
+{
+  "consulta": "2026-12-28",
+  "padrao": "nao_analisada",
+  "amostra": {
+    "enem-2022-regular-dia2-azul-142": {
+      "estado": "pendente",
+      "pagina": 19,
+      "sha256": "ab4cdea89504ab1bfc9435addacea482417cd82e9f220abaa6a317a10bd0b0f9",
+      "elementos": [
+        {
+          "tipo": "enunciado",
+          "evidencia": "Configurações de carros, sem fonte externa visível",
+          "pendencia": "Apurar autoria da redação e opções, separando o método de contagem."
+        }
+      ]
+    },
+    "enem-2022-regular-dia2-azul-143": {
+      "estado": "pendente",
+      "pagina": 19,
+      "sha256": "ab4cdea89504ab1bfc9435addacea482417cd82e9f220abaa6a317a10bd0b0f9",
+      "elementos": [
+        {
+          "tipo": "figura",
+          "evidencia": "Cubo sombreado e planificação em uma coluna, alternativas desenhadas na outra",
+          "pendencia": "Confirmar direitos dos desenhos e preservar faces, hachuras e sequência das duas colunas."
+        }
+      ]
+    },
+    "enem-2023-regular-dia2-azul-144": {
+      "estado": "pendente",
+      "pagina": 19,
+      "sha256": "49e7ad9d0ab25710f6e5c4c3296fc40b63d86a3a87d5f25d83e8ecc81b98415b",
+      "elementos": [
+        {
+          "tipo": "tabela",
+          "evidencia": "Horários e níveis da água",
+          "pendencia": "Distinguir medidas e composição visual."
+        },
+        {
+          "tipo": "fotografia",
+          "evidencia": "Cisterna, crédito www.paraibamix.com sob a foto",
+          "pendencia": "Localizar fotógrafo, cadeia de permissões, crédito e direitos de imagem das pessoas."
+        }
+      ]
+    },
+    "enem-2023-regular-dia2-azul-146": {
+      "estado": "pendente",
+      "pagina": 19,
+      "sha256": "49e7ad9d0ab25710f6e5c4c3296fc40b63d86a3a87d5f25d83e8ecc81b98415b",
+      "elementos": [
+        {
+          "tipo": "figura",
+          "evidencia": "Triângulo de círculos sem assinatura aparente",
+          "pendencia": "Separar regra do jogo e ilustração."
+        }
+      ]
+    },
+    "enem-2024-regular-dia2-azul-144": {
+      "estado": "pendente",
+      "pagina": 18,
+      "sha256": "0993ae687a93dfbcda8e95ce8708883be9d5a55cabbe1f1a06b81a50c18c6cdc",
+      "elementos": [
+        {
+          "tipo": "figura",
+          "evidencia": "Trapézio e eixo de rotação",
+          "pendencia": "Obter alcance sobre desenho, legendas e seta."
+        }
+      ]
+    },
+    "enem-2024-regular-dia2-azul-145": {
+      "estado": "pendente",
+      "pagina": 18,
+      "sha256": "0993ae687a93dfbcda8e95ce8708883be9d5a55cabbe1f1a06b81a50c18c6cdc",
+      "elementos": [
+        {
+          "tipo": "texto",
+          "evidencia": "Dimensões do campo, virgula.uol.com.br (adaptado)",
+          "pendencia": "Comparar redação com a publicação original e verificar autorização da adaptação."
+        }
+      ]
+    },
+    "enem-2025-regular-dia2-azul-143": {
+      "estado": "pendente",
+      "pagina": 19,
+      "sha256": "39af0f0eaf3e30a3cd211bc19db9029204703965a2c76ff232fb3109181fa7c8",
+      "elementos": [
+        {
+          "tipo": "tabela",
+          "evidencia": "Cinco quadros coloridos de informação nutricional",
+          "pendencia": "Apurar origem da composição e eventual uso de rótulos de terceiros."
+        }
+      ]
+    },
+    "enem-2025-regular-dia2-azul-145": {
+      "estado": "pendente",
+      "pagina": 19,
+      "sha256": "39af0f0eaf3e30a3cd211bc19db9029204703965a2c76ff232fb3109181fa7c8",
+      "elementos": [
+        {
+          "tipo": "grafico",
+          "evidencia": "Curva respiratória com www.redepsi.com.br (adaptado) abaixo",
+          "pendencia": "Verificar se o crédito inclui a curva ou somente a informação."
+        },
+        {
+          "tipo": "texto",
+          "evidencia": "Contexto de meditação",
+          "pendencia": "Delimitar extensão da adaptação e titulares."
+        }
+      ]
+    },
+    "enem-2026-regular-dia2-azul-148": {
+      "estado": "pendente",
+      "pagina": 19,
+      "sha256": "21fd4ba0030f0a808af1a36ac955ad67119cfa0dd4e66487065d4398dfc6e270",
+      "elementos": [
+        {
+          "tipo": "texto",
+          "evidencia": "Grupos sanguíneos, saude.hsw.uol.com.br (adaptado)",
+          "pendencia": "Separar fatos biológicos da redação adaptada e obter permissões."
+        }
+      ]
+    },
+    "enem-2026-regular-dia2-azul-149": {
+      "estado": "pendente",
+      "pagina": 19,
+      "sha256": "21fd4ba0030f0a808af1a36ac955ad67119cfa0dd4e66487065d4398dfc6e270",
+      "elementos": [
+        {
+          "tipo": "formula",
+          "evidencia": "Razões nas alternativas de taxa de transferência",
+          "pendencia": "Separar relações matemáticas da formulação e diagramação."
+        }
+      ]
+    },
+    "enem-2026-regular-dia2-azul-169": {
+      "estado": "pendente",
+      "pagina": 25,
+      "sha256": "21fd4ba0030f0a808af1a36ac955ad67119cfa0dd4e66487065d4398dfc6e270",
+      "elementos": [
+        {
+          "tipo": "texto",
+          "evidencia": "Referência a Hannah Fry e www.ted.com (adaptado)",
+          "pendencia": "Identificar fonte primária e termos da adaptação."
+        },
+        {
+          "tipo": "ilustracao",
+          "evidencia": "Escala com cinco rostos acima do crédito",
+          "pendencia": "Verificar autoria dos ícones separadamente."
+        },
+        {
+          "tipo": "grafico",
+          "evidencia": "Cinco distribuições abaixo do crédito",
+          "pendencia": "Não atribuir automaticamente os gráficos ao TED. Verificar cada painel."
+        }
+      ]
+    }
+  }
+}
