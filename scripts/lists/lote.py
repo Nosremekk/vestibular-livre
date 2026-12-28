@@ -17,18 +17,20 @@ from scripts.questions.extract import exigir
 def validar_licencas(lista, acervo, canal):
     ids = [q["id"] for q in lista["questoes"]]
     exigir(ids and len(ids) == len(set(ids)), "Lote vazio ou duplicado")
+    limites = []
     for chave in ids:
         ficha = json.loads((acervo / chave / "manifesto.json").read_text(encoding="utf8"))
         for parte in [ficha, *ficha["elementos"]]:
-            exigir(canal in parte["canais"] and isinstance(parte["canais"], list)
-                   and date.fromisoformat(parte["ate"]) >= date.today(),
+            limites.append(date.fromisoformat(parte["ate"]))
+            exigir(isinstance(parte["canais"], list) and canal in parte["canais"]
+                   and limites[-1] >= date.today(),
                    "Vigência ou canal incompatível em " + chave)
-    return ids
+    return ids, min(limites).isoformat()
 
 
 def integral(lista, pasta, acervo, fontes, aprovacao=None):
     """Um artefato só sai da área temporária se todos os itens passarem."""
-    ids = validar_licencas(lista, acervo, "local")
+    ids, limite = validar_licencas(lista, acervo, "local")
     if aprovacao is not None:
         for canal in ("site", "releases"):
             validar_licencas(lista, acervo, canal)
@@ -39,7 +41,7 @@ def integral(lista, pasta, acervo, fontes, aprovacao=None):
         exigir([r["id"] for r in relatorio] == ids and all(
             r["modo"] == "integral" for r in relatorio), "Composição incompleta")
         if aprovacao is not None:
-            exigir(aprovacao == {"questoes": ids, "sha256": sha256(arquivo.read_bytes()).hexdigest()},
+            exigir(aprovacao == {"questoes": ids, "ate": limite, "sha256": sha256(arquivo.read_bytes()).hexdigest()},
                    "PDF diferente da revisão editorial")
         return arquivo.replace(pasta / arquivo.name)
 

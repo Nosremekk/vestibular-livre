@@ -19,10 +19,12 @@ const esperados = new Set([
   '404.html', 'favicon.svg', 'robots.txt', ...rotas.map(r => r.slice(1) + 'index.html'),
   ...catalogo.listas.map(l => 'listas/' + l.id + '.pdf'),
 ])
-for (const [id, ficha] of Object.entries(integrais as Record<string, { questoes: string[], sha256: string }>)) {
+for (const [id, ficha] of Object.entries(integrais as Record<string, { questoes: string[], ate: string, sha256: string }>)) {
   const lista = catalogo.listas.find(l => l.id === id)
   const nome = 'listas/' + id + '-integral.pdf'
-  if (!lista || esperados.has(nome) || JSON.stringify(lista.questoes) !== JSON.stringify(ficha.questoes) ||
+  const validade = new Date(ficha.ate + 'T23:59:59.999Z')
+  if (!(validade.getTime() >= Date.now()) || validade.toISOString().slice(0, 10) !== ficha.ate ||
+      !lista || esperados.has(nome) || JSON.stringify(lista.questoes) !== JSON.stringify(ficha.questoes) ||
       createHash('sha256').update(readFileSync('dist/' + nome)).digest('hex') !== ficha.sha256) {
     throw Error('Lista integral sem aprovação correspondente: ' + id)
   }

@@ -29,7 +29,7 @@ class TestLote(unittest.TestCase):
             arquivo.write_text(json.dumps(ficha))
             pdf = integral(lista, pasta, pasta, pasta)
             publicos = pasta / "public"
-            aprovacao = dict(questoes=[q["id"]], sha256=hashlib.sha256(pdf.read_bytes()).hexdigest())
+            aprovacao = dict(questoes=[q["id"]], ate="2099-01-01", sha256=hashlib.sha256(pdf.read_bytes()).hexdigest())
             destino = integral(lista, publicos, pasta, pasta, aprovacao)
             self.assertIn("Gabarito", PdfReader(destino).pages[-1].extract_text())
             destino.unlink()
