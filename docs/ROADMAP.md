@@ -47,4 +47,8 @@
 
 ## 10A — Currículo de Química
 
-[Auditoria e navegação de Química](reports/10a-quimica.md) com 92 tópicos e progresso independente. O [inventário de busca](../research/enem/10a-topicos.md) orientará a pesquisa externa de aulas em 10B. A incorporação dos resultados em 10C e a classificação temática dos itens de Natureza em 10D permanecem planejadas.
+[Auditoria e navegação de Química](reports/10a-quimica.md) com 92 tópicos e progresso independente. O [inventário de busca](../research/enem/10a-topicos.md) orientou a pesquisa externa de aulas.
+
+## 10B e 10C — Materiais de Química
+
+[Triagem e integração](reports/10bc-curadoria-quimica.md) de 113 vídeos e 20 leituras. A revisão audiovisual e a busca de aulas para os dez tópicos com apenas leituras continuam pendentes. A etapa 10D prevê classificar os 75 itens de Natureza relacionados a Química, preservando os registros compartilhados.
