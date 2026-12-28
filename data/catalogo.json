@@ -11764,6 +11764,1084 @@
           "justificativa": "Relaciona energia dos fótons e frequência em regiões do espectro."
         }
       ]
+    },
+    {
+      "id": "obmep-v2627",
+      "nome": "Introdução à dinâmica",
+      "tipo": "videoaula",
+      "autor": "Camilla Codeço",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=g-0zYgrJ0is",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-forca-movimento",
+          "prioridade": "principal",
+          "justificativa": "Compara as contribuições de Aristóteles, Galileu e Newton."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v3530",
+      "nome": "Pode a força resultante ser proporcional à velocidade?",
+      "tipo": "videoaula",
+      "autor": "Thales Azevedo",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=5kvfIVfiFdU",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-forca-movimento",
+          "prioridade": "complementar",
+          "justificativa": "Discute se a força acompanha a velocidade ou a aceleração."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v3531",
+      "nome": "Forças internas realizam trabalho?",
+      "tipo": "videoaula",
+      "autor": "Thales Azevedo",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=WzfouQ0BdWs",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-sistemas",
+          "prioridade": "principal",
+          "justificativa": "Separa o papel das forças externas na aceleração do centro de massa do trabalho das forças internas."
+        },
+        {
+          "topico": "fisica-centro",
+          "prioridade": "principal",
+          "justificativa": "Relaciona a aceleração do centro de massa à ação das forças externas."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2697",
+      "nome": "Aula 4 – Conservação de quantidade de movimento",
+      "tipo": "videoaula",
+      "autor": "Victor Novaes",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=AOQxWH7gSpI",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-sistemas",
+          "prioridade": "complementar",
+          "justificativa": "Aplica o isolamento de um sistema à conservação do momento."
+        },
+        {
+          "topico": "fisica-conservacao-momento",
+          "prioridade": "principal",
+          "justificativa": "Relaciona a conservação do momento ao isolamento em relação a forças externas."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2699",
+      "nome": "Aula 6 – Choques mecânicos",
+      "tipo": "videoaula",
+      "autor": "Victor Novaes",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=8Fen6CC4_-I",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-conservacao-momento",
+          "prioridade": "complementar",
+          "justificativa": "Distingue tipos de choque e introduz o coeficiente de restituição."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2701",
+      "nome": "Aula 8 - Exercícios sobre choques inelásticos",
+      "tipo": "videoaula",
+      "autor": "Victor Novaes",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=MHdajZmf8Ro",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-conservacao-momento",
+          "prioridade": "resolucao",
+          "justificativa": "Resolve três problemas de choques inelásticos."
+        }
+      ]
+    },
+    {
+      "id": "me-salva-colisoes",
+      "nome": "Colisões (teoria)",
+      "tipo": "videoaula",
+      "autor": "Me Salva!",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=LUXvU34HASI",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-conservacao-momento",
+          "prioridade": "alternativa",
+          "justificativa": "Explora a variação e a conservação do momento nas interações entre corpos."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v3009",
+      "nome": "Aula 8 - Pressão",
+      "tipo": "videoaula",
+      "autor": "Portal da OBMEP",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ypo1vIQQte4",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-pressao",
+          "prioridade": "principal",
+          "justificativa": "Ilustra pressão por meio de uma experiência com régua, folha e garrafa."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v3010",
+      "nome": "Aula 9 - Teorema de Stevin",
+      "tipo": "videoaula",
+      "autor": "Portal da OBMEP",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=J12lKzES4ug",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-stevin",
+          "prioridade": "principal",
+          "justificativa": "Testa em um tubo a relação entre profundidade e pressão."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v3349",
+      "nome": "Hidrostática: Tubo em U",
+      "tipo": "videoaula",
+      "autor": "Sandro Age",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=_Hsgpypeg2c",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-stevin",
+          "prioridade": "resolucao",
+          "justificativa": "Aplica hidrostática a um tubo em U."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2671",
+      "nome": "Potência",
+      "tipo": "videoaula",
+      "autor": "Victor Novaes",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=1U6V5c--LQ0",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-potencia",
+          "prioridade": "principal",
+          "justificativa": "Distingue potência média e instantânea, unidade e exemplo."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2672",
+      "nome": "Exercícios sobre potência",
+      "tipo": "videoaula",
+      "autor": "Victor Novaes",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Q7QXN_mf2IU",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-potencia",
+          "prioridade": "resolucao",
+          "justificativa": "Propõe exercícios de potência no módulo de trabalho e energia."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v3612",
+      "nome": "Introdução ao estudo dos gases",
+      "tipo": "videoaula",
+      "autor": "Rafael Juca",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=1KblAp38FEE",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-gases",
+          "prioridade": "principal",
+          "justificativa": "Explica o modelo de gás ideal."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v3613",
+      "nome": "Transformações gasosas",
+      "tipo": "videoaula",
+      "autor": "Rafael Juca",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=eQ6SQ0c8jRA",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-gases",
+          "prioridade": "complementar",
+          "justificativa": "Identifica variáveis de estado e transformações gasosas."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v3618",
+      "nome": "Equação de Clapeyron",
+      "tipo": "videoaula",
+      "autor": "Rafael Juca",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=yVScfki3XNg",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-gases",
+          "prioridade": "complementar",
+          "justificativa": "Introduz a equação de Clapeyron."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v3619",
+      "nome": "Equação de Clapeyron - Exercícios",
+      "tipo": "videoaula",
+      "autor": "Rafael Juca",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=okqAlAjSrrk",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-gases",
+          "prioridade": "resolucao",
+          "justificativa": "Trabalha dois exemplos da equação de estado com atenção às unidades."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2690",
+      "nome": "Frente de Ondas e Princípio de Huygens",
+      "tipo": "videoaula",
+      "autor": "Rafael Juca",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=6Y9FMML2kII",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-frentes",
+          "prioridade": "principal",
+          "justificativa": "Introduz frente de onda e princípio de Huygens."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1382",
+      "nome": "Introdução à Óptica Geométrica",
+      "tipo": "videoaula",
+      "autor": "Rafael Juca",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=YRvYXDKHQmA",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-frentes",
+          "prioridade": "complementar",
+          "justificativa": "Representa a propagação da luz por raios e caracteriza fontes luminosas."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1292",
+      "nome": "Ordem de Grandeza",
+      "tipo": "videoaula",
+      "autor": "Nelson Cavalcante",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=_XhXoJD3TNM",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-estimativas",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona ordem de grandeza à precisão das medidas e apresenta problemas."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v3002",
+      "nome": "Aula 1 - Determinação experimental de Pi",
+      "tipo": "videoaula",
+      "autor": "Portal da OBMEP",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=zX3JrEodoGY",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-investigacao",
+          "prioridade": "complementar",
+          "justificativa": "Estima pi a partir de medidas de diferentes objetos e analisa médias e algarismos significativos."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2216",
+      "nome": "Grandeza Escalar x Grandeza Vetorial",
+      "tipo": "videoaula",
+      "autor": "Sandro Age",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=BYb8jHpfPXM",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-vetores",
+          "prioridade": "complementar",
+          "justificativa": "Contrasta grandezas escalares e vetoriais."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2221",
+      "nome": "Operações com Vetores (1)",
+      "tipo": "videoaula",
+      "autor": "Sandro Age",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=zRE2PX70cT8",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-operacoes-vetores",
+          "prioridade": "principal",
+          "justificativa": "Constrói a soma de vetores pela regra do polígono."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2236",
+      "nome": "Multiplicação de um Vetor por um Escalar",
+      "tipo": "videoaula",
+      "autor": "Sandro Age",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=6MDct0Z3DFw",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-operacoes-vetores",
+          "prioridade": "complementar",
+          "justificativa": "Multiplica um vetor por escalar e combina operações."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2246",
+      "nome": "Decomposição Vetorial",
+      "tipo": "videoaula",
+      "autor": "Sandro Age",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ChNoR_504-c",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-operacoes-vetores",
+          "prioridade": "complementar",
+          "justificativa": "Revê a trigonometria necessária para decompor vetores."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2251",
+      "nome": "Exercícios sobre Decomposição Vetorial (1)",
+      "tipo": "videoaula",
+      "autor": "Sandro Age",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=CIgB-IFUWL4",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-operacoes-vetores",
+          "prioridade": "resolucao",
+          "justificativa": "Resolve duas questões básicas de decomposição vetorial."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v3523",
+      "nome": "Referenciais inerciais e não inerciais",
+      "tipo": "videoaula",
+      "autor": "Thales Azevedo",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=PfXwDOAdey0",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-inercia",
+          "prioridade": "complementar",
+          "justificativa": "Discute por que as leis físicas assumem forma mais simples nos referenciais inerciais."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v3503",
+      "nome": "Lei da Gravitação Universal",
+      "tipo": "videoaula",
+      "autor": "Nelson Cavalcante",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Ddme-2N2hkk",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-gravitacao",
+          "prioridade": "principal",
+          "justificativa": "Desenvolve a lei da gravitação universal com exemplos."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v3553",
+      "nome": "Trocas de Calor",
+      "tipo": "videoaula",
+      "autor": "Rafael Juca",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=1gyBUqQ9nyM",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-transferencia",
+          "prioridade": "complementar",
+          "justificativa": "Exemplifica trocas de calor."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v3556",
+      "nome": "Exercícios sobre equilíbrio térmico",
+      "tipo": "videoaula",
+      "autor": "Rafael Juca",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Jv00dskySao",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-transferencia",
+          "prioridade": "resolucao",
+          "justificativa": "Trabalha exercícios de equilíbrio térmico."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v3549",
+      "nome": "Equação fundamental da calorimetria",
+      "tipo": "videoaula",
+      "autor": "Rafael Juca",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=gpEQwEhx-Bc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-calorimetria",
+          "prioridade": "complementar",
+          "justificativa": "Aplica a equação fundamental da calorimetria."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v3550",
+      "nome": "Exercícios sobre calor específico e capacidade térmica",
+      "tipo": "videoaula",
+      "autor": "Rafael Juca",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=DXgNkURRpy4",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-calorimetria",
+          "prioridade": "resolucao",
+          "justificativa": "Trabalha calor específico e capacidade térmica em exercícios."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2686",
+      "nome": "Reflexão de Pulsos",
+      "tipo": "videoaula",
+      "autor": "Rafael Juca",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=5ZgKIEi4GAc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-ondas",
+          "prioridade": "complementar",
+          "justificativa": "Compara reflexões de pulsos em extremidades livres e fixas de uma corda."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2583",
+      "nome": "Movimentos Periódicos e Introdução ao MHS",
+      "tipo": "videoaula",
+      "autor": "Rafael Juca",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=P6VoDcDcz4o",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-oscilacoes",
+          "prioridade": "complementar",
+          "justificativa": "Introduz frequência e período em sistemas massa-mola e pêndulos."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2571",
+      "nome": "Instrumentos Ópticos I - Lupa e Microscópio",
+      "tipo": "videoaula",
+      "autor": "Rafael Juca",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=-ljzGs8hw4E",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-instrumentos",
+          "prioridade": "complementar",
+          "justificativa": "Compara instrumentos de projeção e observação e detalha lupa e microscópio."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v2573",
+      "nome": "Instrumentos Ópticos II - Luneta",
+      "tipo": "videoaula",
+      "autor": "Rafael Juca",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Ou5aX8Z_-KE",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-instrumentos",
+          "prioridade": "complementar",
+          "justificativa": "Examina luneta e telescópio de reflexão."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1327",
+      "nome": "Campo Elétrico: Linhas de força",
+      "tipo": "videoaula",
+      "autor": "Sandro Age Faria",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=hnvLsWzNwSI",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-campo",
+          "prioridade": "complementar",
+          "justificativa": "Usa linhas de força para representar direção e densidade do campo elétrico."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1345",
+      "nome": "Potência Elétrica e Lei de Kirchhoff",
+      "tipo": "videoaula",
+      "autor": "Sandro Age Faria",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=3VINjy_KWw8",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-consumo",
+          "prioridade": "complementar",
+          "justificativa": "Introduz potência elétrica no estudo da corrente e da lei dos nós."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1346",
+      "nome": "Exercícios sobre Potência Elétrica",
+      "tipo": "videoaula",
+      "autor": "Sandro Age Faria",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=vPFgF_c3iwo",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-consumo",
+          "prioridade": "resolucao",
+          "justificativa": "Exercita potência elétrica em aplicações que incluem calorimetria."
+        }
+      ]
+    },
+    {
+      "id": "obmep-v1724",
+      "nome": "Campo Magnético",
+      "tipo": "videoaula",
+      "autor": "Camilla Codeço",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Jft0HmlD_Z0",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "reproducao": "pendente",
+        "metodo": "descricao"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-magnetico",
+          "prioridade": "principal",
+          "justificativa": "Introduz vetor campo magnético e campo uniforme."
+        }
+      ]
+    },
+    {
+      "id": "leitura-fisica-equilibrio",
+      "nome": "Equilíbrio estático",
+      "autor": "Brasil Escola",
+      "tipo": "artigo",
+      "endereco": "https://brasilescola.uol.com.br/fisica/equilibrio-estatico.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-equilibrio",
+          "prioridade": "complementar",
+          "justificativa": "Separa a condição de força resultante nula para a partícula."
+        },
+        {
+          "topico": "fisica-rigidos",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta a condição de equilíbrio dos momentos para o corpo extenso."
+        }
+      ]
+    },
+    {
+      "id": "leitura-fisica-pascal",
+      "nome": "Princípio de Pascal: o que é, exemplo, exercícios",
+      "autor": "Toda Matéria",
+      "tipo": "artigo",
+      "endereco": "https://www.todamateria.com.br/principio-de-pascal/",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-pascal",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona a transmissão da pressão ao funcionamento de um sistema hidráulico e propõe exercícios."
+        }
+      ]
+    },
+    {
+      "id": "leitura-fisica-pressao",
+      "nome": "Hidrostática",
+      "autor": "Toda Matéria",
+      "tipo": "artigo",
+      "endereco": "https://www.todamateria.com.br/hidrostatica/",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-pressao",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona densidade, pressão e empuxo com fórmulas e aplicações."
+        }
+      ]
+    },
+    {
+      "id": "leitura-fisica-mares",
+      "nome": "Marés",
+      "autor": "Instituto de Física da UFRGS",
+      "tipo": "artigo",
+      "endereco": "https://astro.if.ufrgs.br/fordif/node3.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-mares",
+          "prioridade": "complementar",
+          "justificativa": "Explica a atração gravitacional diferencial na formação de marés terrestres."
+        }
+      ]
+    },
+    {
+      "id": "leitura-fisica-pontas",
+      "nome": "Blindagem eletrostática",
+      "autor": "Brasil Escola",
+      "tipo": "artigo",
+      "endereco": "https://brasilescola.uol.com.br/fisica/blindagem-eletrostatica.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-pontas",
+          "prioridade": "complementar",
+          "justificativa": "Explica a blindagem por redistribuição das cargas e apresenta uma experiência."
+        }
+      ]
+    },
+    {
+      "id": "leitura-fisica-capacitores",
+      "nome": "Capacitor: o que é, fórmula, função e exercícios",
+      "autor": "Toda Matéria",
+      "tipo": "artigo",
+      "endereco": "https://www.todamateria.com.br/capacitores/",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-capacitores",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona carga e tensão à capacitância e aplica a expressão a placas paralelas."
+        }
+      ]
+    },
+    {
+      "id": "leitura-fisica-corrente",
+      "nome": "Corrente Elétrica",
+      "autor": "Toda Matéria",
+      "tipo": "artigo",
+      "endereco": "https://www.todamateria.com.br/corrente-eletrica/",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-corrente",
+          "prioridade": "complementar",
+          "justificativa": "Contrasta os tipos de corrente e apresenta o cálculo da intensidade."
+        }
+      ]
+    },
+    {
+      "id": "leitura-fisica-carnot",
+      "nome": "Ciclo de Carnot",
+      "autor": "Toda Matéria",
+      "tipo": "artigo",
+      "endereco": "https://www.todamateria.com.br/ciclo-de-carnot/",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-carnot",
+          "prioridade": "complementar",
+          "justificativa": "Apresenta a expressão do rendimento e exercícios resolvidos."
+        }
+      ]
+    },
+    {
+      "id": "leitura-fisica-potencial",
+      "nome": "Potencial Elétrico",
+      "autor": "Toda Matéria",
+      "tipo": "artigo",
+      "endereco": "https://www.todamateria.com.br/potencial-eletrico/",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-potencial",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona superfícies equipotenciais à diferença de potencial."
+        }
+      ]
+    },
+    {
+      "id": "leitura-fisica-magnetico",
+      "nome": "Campo Magnético",
+      "autor": "Toda Matéria",
+      "tipo": "artigo",
+      "endereco": "https://www.todamateria.com.br/campo-magnetico/",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "fisica-magnetico",
+          "prioridade": "complementar",
+          "justificativa": "Representa o campo por linhas."
+        },
+        {
+          "topico": "fisica-terra",
+          "prioridade": "complementar",
+          "justificativa": "Discute o campo magnético da Terra."
+        }
+      ]
     }
   ],
   "questoes": [
@@ -18198,8 +19276,8 @@
     },
     {
       "id": "fisica-estimativas",
-      "suficiencia": "parcial",
-      "justificativa": "Falta estimar a ordem de grandeza de medidas físicas."
+      "suficiencia": "prevista",
+      "justificativa": "Acrescenta estimativa de medidas à notação científica."
     },
     {
       "id": "fisica-unidades",
@@ -18209,7 +19287,7 @@
     {
       "id": "fisica-investigacao",
       "suficiencia": "parcial",
-      "justificativa": "Falta explicitar hipótese, controle de variáveis e identificação de regularidades."
+      "justificativa": "Há experimentação e busca de regularidades. Falta verificar o controle de variáveis e o teste de hipóteses."
     },
     {
       "id": "fisica-medidas",
@@ -18223,13 +19301,13 @@
     },
     {
       "id": "fisica-vetores",
-      "suficiencia": "parcial",
-      "justificativa": "Falta confirmar a comparação explícita com grandezas escalares."
+      "suficiencia": "prevista",
+      "justificativa": "A distinção entre escalar e vetor complementa a representação de força e sua medida."
     },
     {
       "id": "fisica-operacoes-vetores",
-      "suficiencia": "parcial",
-      "justificativa": "Faltam exemplos documentados de soma, decomposição e produto por escalar."
+      "suficiencia": "prevista",
+      "justificativa": "Cobre adição, multiplicação por escalar e decomposição em problemas."
     },
     {
       "id": "fisica-posicao",
@@ -18258,8 +19336,8 @@
     },
     {
       "id": "fisica-inercia",
-      "suficiencia": "parcial",
-      "justificativa": "Falta comparar referenciais inerciais e acelerados."
+      "suficiencia": "prevista",
+      "justificativa": "A discussão de referenciais complementa a primeira lei."
     },
     {
       "id": "fisica-newton",
@@ -18299,7 +19377,7 @@
     {
       "id": "fisica-centro",
       "suficiencia": "parcial",
-      "justificativa": "Falta justificar a aproximação por ponto material e localizar o centro de massa."
+      "justificativa": "Falta o cálculo da posição e o critério para reduzir o corpo a uma partícula."
     },
     {
       "id": "fisica-torque",
@@ -18338,8 +19416,8 @@
     },
     {
       "id": "fisica-gravitacao",
-      "suficiencia": "parcial",
-      "justificativa": "Falta desenvolver a lei geral para duas massas e o inverso do quadrado da distância."
+      "suficiencia": "prevista",
+      "justificativa": "A lei geral complementa a variação do peso e as aplicações orbitais."
     },
     {
       "id": "fisica-kepler",
@@ -18363,13 +19441,13 @@
     },
     {
       "id": "fisica-transferencia",
-      "suficiencia": "parcial",
-      "justificativa": "Falta explicitar a condição de equilíbrio térmico."
+      "suficiencia": "prevista",
+      "justificativa": "As trocas e o equilíbrio completam os mecanismos de transferência."
     },
     {
       "id": "fisica-calorimetria",
-      "suficiencia": "parcial",
-      "justificativa": "Falta distinguir capacidade térmica do corpo e calor específico do material."
+      "suficiencia": "prevista",
+      "justificativa": "Combina as duas grandezas com a equação de calor sensível."
     },
     {
       "id": "fisica-conducao",
@@ -18414,12 +19492,12 @@
     {
       "id": "fisica-ondas",
       "suficiencia": "parcial",
-      "justificativa": "Falta distinguir um pulso isolado de uma sucessão periódica."
+      "justificativa": "Falta comparar explicitamente o pulso isolado ao trem periódico."
     },
     {
       "id": "fisica-oscilacoes",
-      "suficiencia": "parcial",
-      "justificativa": "Falta confirmar a relação recíproca entre período e frequência."
+      "suficiencia": "prevista",
+      "justificativa": "Acrescenta oscilações periódicas aos exemplos de propagação."
     },
     {
       "id": "fisica-propagacao",
@@ -18458,8 +19536,8 @@
     },
     {
       "id": "fisica-instrumentos",
-      "suficiencia": "parcial",
-      "justificativa": "Falta identificar quais instrumentos são construídos e analisados em detalhe."
+      "suficiencia": "prevista",
+      "justificativa": "Conecta a formação de imagens a instrumentos de observação específicos."
     },
     {
       "id": "fisica-carga",
@@ -18473,8 +19551,8 @@
     },
     {
       "id": "fisica-campo",
-      "suficiencia": "parcial",
-      "justificativa": "Falta confirmar a construção de linhas de campo."
+      "suficiencia": "prevista",
+      "justificativa": "Acrescenta interpretação qualitativa ao cálculo do campo."
     },
     {
       "id": "fisica-potencial",
@@ -18523,13 +19601,13 @@
     },
     {
       "id": "fisica-consumo",
-      "suficiencia": "parcial",
-      "justificativa": "Falta explicitar a potência em função de tensão e corrente e sua relação com o tempo de uso."
+      "suficiencia": "prevista",
+      "justificativa": "Integra potência no circuito, consumo em kWh e conversões de energia."
     },
     {
       "id": "fisica-magnetico",
       "suficiencia": "parcial",
-      "justificativa": "Falta representar o campo por linhas e determinar sua orientação."
+      "justificativa": "Ainda falta confirmar a representação por linhas de campo na seleção audiovisual."
     },
     {
       "id": "fisica-imas",
@@ -18545,6 +19623,46 @@
       "id": "fisica-radiacao",
       "suficiencia": "parcial",
       "justificativa": "Falta ampliar para absorção e efeitos da exposição a diferentes radiações."
+    },
+    {
+      "id": "fisica-forca-movimento",
+      "suficiencia": "prevista",
+      "justificativa": "Contrasta explicações históricas e o princípio de inércia."
+    },
+    {
+      "id": "fisica-sistemas",
+      "suficiencia": "prevista",
+      "justificativa": "Distingue forças segundo a fronteira do sistema e o efeito analisado."
+    },
+    {
+      "id": "fisica-conservacao-momento",
+      "suficiencia": "prevista",
+      "justificativa": "A condição de conservação é aplicada a colisões de diferentes tipos."
+    },
+    {
+      "id": "fisica-pressao",
+      "suficiencia": "parcial",
+      "justificativa": "Falta integrar história da hidrostática e densidade à explicação experimental de pressão."
+    },
+    {
+      "id": "fisica-stevin",
+      "suficiencia": "prevista",
+      "justificativa": "Relaciona a diferença de nível à pressão em uma experiência e em um problema."
+    },
+    {
+      "id": "fisica-potencia",
+      "suficiencia": "prevista",
+      "justificativa": "Cobre os conceitos, a unidade de medida e a aplicação."
+    },
+    {
+      "id": "fisica-gases",
+      "suficiencia": "prevista",
+      "justificativa": "Passa do modelo às variáveis e ao cálculo com unidades compatíveis."
+    },
+    {
+      "id": "fisica-frentes",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confirmar a classificação dos feixes e a relação geométrica entre raios e frentes."
     }
   ],
   "eixos": [
