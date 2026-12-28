@@ -130,6 +130,19 @@ class TestListas(unittest.TestCase):
         self.assertEqual(len({q["id"] for q in lista["questoes"]}), 361)
         self.assertGreater(self.conferir(lista, "comentado"), 2)
 
+    def test_lista_mista_sem_repetir_vinculos_interdisciplinares(self):
+        lista, = selecionar({
+            "disciplinas": ["matematica", "fisica", "quimica"],
+            "topicos": ["areas", "fisica-gases", "quimica-rendimento", "quimica-energia-nuclear"],
+            "secundarios": True,
+        })
+        ids = [item["id"] for item in lista["questoes"]]
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertEqual(ids.count("enem-2025-regular-dia2-azul-125"), 1)
+        self.assertIn("enem-2026-regular-dia2-azul-136", ids)
+        self.assertIn("enem-2023-regular-dia2-azul-93", ids)
+        self.conferir(lista)
+
     def test_filtros(self):
         self.assertEqual(anos(["2022", "2024-2026", "2024"]), [2022, 2024, 2025, 2026])
         with self.assertRaises(ValueError):
