@@ -1,0 +1,23 @@
+# Procedimento de expansão
+
+A interface, os IDs globais, o progresso e o seletor permitem reutilização. Antes de cadastrar outra disciplina, validar um recorte vertical em branch e manter os testes da disciplina anterior.
+
+1. **Currículo.** Aplicar a [auditoria](CURRICULUM_AUDIT.md) a documentos oficiais vigentes e retificações. Registrar versão, hash e localizadores. Separar objeto oficial de desdobramento editorial, tema complementar e incidência histórica. Reutilizar tópicos e ligar a edição por cobertura. Conferir ciclos, contagens e pendências por objeto.
+2. **Aulas.** Aplicar a [curadoria](RESOURCE_CURATION.md). Confirmar origem, autoria, gratuidade, capítulos e acessibilidade. Registrar reprodução e suficiência separadamente. Reutilizar o material por associação com prioridade local. Manter candidato incerto fora da interface.
+3. **Índice.** Seguir a [política de questões](QUESTION_CURATION.md). Identificar aplicação, edição, dia e caderno de referência. Conferir hashes, páginas, figuras, numeração, anulações e chave oficial. Indexar somente metadados e fontes. Não duplicar cores.
+4. **Classificação.** Justificar o conhecimento indispensável e os secundários. Submeter ambiguidades a outra leitura. Preservar pendentes e anuladas no histórico, fora da prática. Questões interdisciplinares continuam com um ID.
+5. **Resoluções.** Resolver a partir do original antes de comparar alternativas e pareceres. Registrar hipóteses, unidades, divergências e método de verificação. Aplicar o [contrato de revisão](DATA_SCHEMA.md). Exigir revisão humana e aprovação editorial separadas.
+6. **Listas.** Conferir filtros cruzados por disciplina, eixo, tópico, exame e ano, deduplicação, numeração e chave final. Começar por referências. Para integrais seguir [aprovação por componente](LIST_GENERATION.md) e testar retirada antes da primeira publicação.
+7. **Entrega.** Conferir IDs e regressões, gerar predefinidas, executar o [fluxo completo](DEPLOYMENT.md), testar teclado, telas estreitas, impressão, títulos, fontes e progresso em ambas as disciplinas. Após revisão e integração autorizada, conferir execução da main, manifesto assinado, hashes e saúde pública. Não inferir execução do timer apenas pelo HTML.
+
+## O que precisa de adaptação
+
+- A navegação escolhe a primeira edição com cobertura. Garantir a edição curricular correta antes de acrescentar históricas. Evitar colisões globais de IDs e testar nomes iguais de eixo em disciplinas distintas. O lote atual agrupa pelo texto do eixo e pode misturá-los. Para expansão, usar a combinação disciplina e eixo ou um identificador próprio.
+- O extrator atual espera nomes de arquivos do segundo dia, caderno 7 e estrutura de Matemática. Separar parâmetros de documento e leitores por formato. Não copiar o catálogo, as rotas ou a lógica de progresso. O validador aceita uma referência por edição, modalidade, dia e tipo, respostas A–E ou anulação. Provas discursivas, cadernos alternativos e opções de língua exigem contrato e testes próprios.
+- O compositor recorta regiões e a camada textual usa fontes PDF básicas. Validar símbolos, notação científica e quebras antes de liberar comentários. A seleção combinada foi testada com outra origem simulada. Ainda não há segundo vestibular real indexado.
+
+## Matemática de 2009 a 2021
+
+Planejar 13 inventários anuais no [acervo do Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/), sem supor 45 itens válidos por ano. Separar inicialmente 2009–2016 e 2017–2021 pela reorganização dos dias, depois subdividir conforme as capas, diagramação e gabaritos efetivos. Conferir a aplicação válida de 2009 e distinguir ano da edição e data de aplicação, sobretudo em 2020. Excluir PPL, reaplicações, digital e versões especiais.
+
+Testar uma prova e chave por padrão antes do lote. Registrar hashes e retificações, criar amostras de regressão de metadados e revisar páginas sem camada textual manualmente. Cruzar código oficial quando disponível, localizar republicações, verificar figuras e comparar totais com o caderno. Integrar por edição com relatório de divergências e prova de que a edição curricular ativa e os IDs publicados foram preservados. Nenhum documento histórico foi importado nesta etapa.

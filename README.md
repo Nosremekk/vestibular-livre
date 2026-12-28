@@ -66,3 +66,7 @@ A [licença MIT](LICENSE) cobre o código e a documentação própria. Os materi
 ## Listas e revisão matemática
 
 O [gerador por eixo ou tópico](docs/LIST_GENERATION.md) produz lotes locais e permite aprovar PDFs integrais individualmente. As [demonstrações técnicas e a revisão do banco](docs/reports/08fgh.md) usam arte própria nos exemplos. As listas públicas permanecem referenciais e os comentários aguardam revisão.
+
+[Consolidação de Matemática](docs/reports/08i-consolidacao.md) · [Procedimento de expansão](docs/EXPANSION.md)
+
+As 16 resoluções passaram por segunda avaliação automatizada. Continuam em rascunho até revisão humana e aprovação editorial.

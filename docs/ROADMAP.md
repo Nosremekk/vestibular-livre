@@ -22,3 +22,7 @@
 ## 08F–08H — Composição, comentários e revisão
 
 [Lotes de PDFs e auditoria das questões](reports/08fgh.md) implementados. Aguardam aprovação os direitos dos itens e os comentários dos 14 eixos. A 151 de 2025 continua sem tópico. Edições anteriores a 2022 permanecem fora do banco.
+
+## 08I — Consolidação de Matemática
+
+[Revisão automatizada das 16 resoluções, PDFs e produção](reports/08i-consolidacao.md) concluída. Permanecem pendentes revisão humana, aprovação editorial, direitos de reprodução e verificação audiovisual. O [plano de expansão](EXPANSION.md) inclui 2009–2021 sem importar provas.
