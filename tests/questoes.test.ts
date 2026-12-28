@@ -22,7 +22,7 @@ const colunas = [
 for (const [ano, anulada, hash] of colunas) {
   test('preserva as páginas, a numeração e o gabarito azul de ' + ano, () => {
     const prefixo = 'enem-' + ano + '-regular-dia2-azul-'
-    const questoes = catalogo.questoes.filter(q => q.id.startsWith(prefixo)).sort((a, b) => a.numero - b.numero)
+    const questoes = catalogo.questoes.filter(q => q.id.startsWith(prefixo) && q.numero >= 136).sort((a, b) => a.numero - b.numero)
     assert.equal(questoes.length, 45)
     const respostas = new Map(catalogo.gabaritos.map(g => [g.questao, g]))
     const coluna = questoes.map((q, i) => {

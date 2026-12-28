@@ -15502,6 +15502,3412 @@
         "secundarios": [],
         "justificativa": "Projeta arcos de meridianos e do equador sobre um plano paralelo."
       }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-91",
+      "numero": 91,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Oxirredução na degradação do contaminante."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-92",
+      "numero": 92,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Controle de vetores de parasitoses."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-93",
+      "numero": 93,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-consumo",
+        "secundarios": [
+          "fisica-radiacao"
+        ],
+        "justificativa": "Converter irradiância e eficiência em potência útil por área para dimensionar o parque."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-94",
+      "numero": 94,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Incompatibilidade entre reagentes no descarte."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-95",
+      "numero": 95,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-magnetico",
+        "secundarios": [],
+        "justificativa": "Orientar bússolas pela direção tangencial do campo de uma corrente retilínea."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-96",
+      "numero": 96,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-circuitos",
+        "secundarios": [
+          "fisica-ohm"
+        ],
+        "justificativa": "Comparar polaridades das baterias e calcular a corrente no corpo molhado."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-97",
+      "numero": 97,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Separação de isótopos por diferença de massa."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-98",
+      "numero": 98,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Expressão gênica na terapia."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-99",
+      "numero": 99,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Competição e invasão biológica."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-100",
+      "numero": 100,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-muv",
+        "secundarios": [
+          "fisica-mu"
+        ],
+        "justificativa": "Inferir a velocidade inicial pelo alcance horizontal e aplicá-la no lançamento vertical."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-101",
+      "numero": 101,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Concentração de sacarose após degradação proporcional."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-102",
+      "numero": 102,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Transcrição reversa do RNA viral."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-103",
+      "numero": 103,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-diagramas",
+        "secundarios": [
+          "fisica-contato"
+        ],
+        "justificativa": "Distinguir pontos de aplicação do peso e das forças de contato na iminência de deslizar."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-104",
+      "numero": 104,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Transporte de oxigênio pela hemoglobina."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-105",
+      "numero": 105,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-impulso",
+        "secundarios": [
+          "fisica-conservacao"
+        ],
+        "justificativa": "Comparar impulso e dissipação em colisões com tempos e velocidades finais diferentes."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-106",
+      "numero": 106,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Ionização conforme pH e constantes ácidas."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-107",
+      "numero": 107,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Catálise ácida na hidrólise."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-108",
+      "numero": 108,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Estequiometria de titulação."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-109",
+      "numero": 109,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Decaimento isotópico pela meia-vida."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-110",
+      "numero": 110,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Estratégias reprodutivas de anfíbios."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-111",
+      "numero": 111,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-mares",
+        "secundarios": [
+          "fisica-graficos"
+        ],
+        "justificativa": "Inferir o hemisfério pela variação sazonal da insolação registrada na produção elétrica.",
+        "ambiguidade": "Recorte climático do tópico, sem fenômeno de maré."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-112",
+      "numero": 112,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-circular",
+        "secundarios": [
+          "fisica-conservacao"
+        ],
+        "justificativa": "Calcular a velocidade no ponto inferior por energia e obter a tração pela resultante radial."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-113",
+      "numero": 113,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Barreira contra corrosão."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-114",
+      "numero": 114,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Osmose em célula vegetal."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-115",
+      "numero": 115,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-calorimetria",
+        "secundarios": [],
+        "justificativa": "Comparar aquecimento de volumes iguais pelas capacidades térmicas volumétricas."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-116",
+      "numero": 116,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-consumo",
+        "secundarios": [
+          "fisica-calorimetria"
+        ],
+        "justificativa": "Dimensionar o disjuntor pela potência térmica exigida pela vazão e elevação de temperatura."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-117",
+      "numero": 117,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Reação de carbonato com ácido."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-118",
+      "numero": 118,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Função dos hormônios sexuais."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-119",
+      "numero": 119,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-circuitos",
+        "secundarios": [
+          "fisica-resistencia"
+        ],
+        "justificativa": "Recalcular tensão resultante e resistência total com uma pilha invertida."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-120",
+      "numero": 120,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Temperatura e estrutura enzimática."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-121",
+      "numero": 121,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Diferenças entre processos celulares de fungos e bactérias."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-122",
+      "numero": 122,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Interferência na coagulação sanguínea."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-123",
+      "numero": 123,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-gravitacao",
+        "secundarios": [],
+        "justificativa": "Avaliar a permanência das órbitas sob atração de mesma massa central."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-124",
+      "numero": 124,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Ação oxidante do ozônio."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-125",
+      "numero": 125,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Inativação do cromossomo X."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-126",
+      "numero": 126,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Separação de sólidos em tratamento de água."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-127",
+      "numero": 127,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Gradiente de prótons na respiração."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-128",
+      "numero": 128,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-ohm",
+        "secundarios": [],
+        "justificativa": "Ordenar resistências análogas por razões entre tensão e corrente."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-129",
+      "numero": 129,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Relacionar o ciclo microbiano do nitrogênio à protonação em meio ácido."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-130",
+      "numero": 130,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Sensibilidade dos fotorreceptores."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-131",
+      "numero": 131,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Estrutura de compostos aromáticos."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-132",
+      "numero": 132,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Competição entre vírus e bactéria no vetor."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-133",
+      "numero": 133,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Reação imune contra tecidos próprios."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-134",
+      "numero": 134,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-som",
+        "secundarios": [
+          "fisica-meios"
+        ],
+        "justificativa": "Inferir a distância pela defasagem entre sinais que percorrem ar e água."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-135",
+      "numero": 135,
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-reflexao",
+        "secundarios": [],
+        "justificativa": "Identificar o desvio da luz na passagem entre meios da garrafa."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-91",
+      "numero": 91,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Disponibilidade de alimento para polinizadores."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-92",
+      "numero": 92,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Deficiência de ferro na formação de hemoglobina."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-93",
+      "numero": 93,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "O tópico de radiação não explicita geração por fissão."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-94",
+      "numero": 94,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Dureza da água por sais de cálcio."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-95",
+      "numero": 95,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Metabolismo aeróbico dos músculos vermelhos."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-96",
+      "numero": 96,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Fração de água no sal hidratado."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-97",
+      "numero": 97,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Etileno na maturação de frutos."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-98",
+      "numero": 98,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Produtos da fotossíntese nos cloroplastos."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-99",
+      "numero": 99,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Via de transmissão da leishmaniose."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-100",
+      "numero": 100,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-muv",
+        "secundarios": [
+          "fisica-aceleracao"
+        ],
+        "justificativa": "Distinguir velocidade nula de aceleração gravitacional no ápice do lançamento."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-101",
+      "numero": 101,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Regressão do corpo lúteo e regulação hormonal."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-102",
+      "numero": 102,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Oxidação de álcool secundário a cetona."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-103",
+      "numero": 103,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Independência da água na fecundação vegetal."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-104",
+      "numero": 104,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Deslocamento do equilíbrio por complexação."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-105",
+      "numero": 105,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Transporte de seiva pelo floema."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-106",
+      "numero": 106,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Tradução de RNA mensageiro vacinal."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-107",
+      "numero": 107,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Ação de enzimas acrossomais."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-108",
+      "numero": 108,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-magnetico",
+        "secundarios": [],
+        "justificativa": "Identificar a variação do campo como origem da corrente induzida.",
+        "ambiguidade": "Indução não possui tópico próprio. O item pede identificar o campo e não calcular fluxo."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-109",
+      "numero": 109,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-newton",
+        "secundarios": [
+          "fisica-contato"
+        ],
+        "justificativa": "Comparar trações que sustentam cargas sem aceleração nas polias.",
+        "ambiguidade": "Balanço de forças em movimento uniforme, sem exigir repouso."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-110",
+      "numero": 110,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Gráfico da massa precipitada até esgotar reagente."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-111",
+      "numero": 111,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-som",
+        "secundarios": [],
+        "justificativa": "Relacionar a atenuação do sinal no fio à redução da amplitude."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-112",
+      "numero": 112,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-interferencia",
+        "secundarios": [
+          "fisica-propagacao"
+        ],
+        "justificativa": "Escolher menor comprimento de onda visível para reduzir o limite de difração."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-113",
+      "numero": 113,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-frentes",
+        "secundarios": [],
+        "justificativa": "Distribuir potência sobre a área de uma frente esférica."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-114",
+      "numero": 114,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-newton",
+        "secundarios": [
+          "fisica-contato"
+        ],
+        "justificativa": "Obter trações durante aceleração e frenagem considerando o sentido do atrito."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-115",
+      "numero": 115,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Acúmulo vegetal de contaminantes."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-116",
+      "numero": 116,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Papel dos decompositores no ciclo do nitrogênio."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-117",
+      "numero": 117,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-radiacao",
+        "secundarios": [
+          "fisica-unidades"
+        ],
+        "justificativa": "Acumular dose ionizante no tempo e converter prefixos para comparar exposições."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-118",
+      "numero": 118,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Ramificação de hidrocarbonetos e octanagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-119",
+      "numero": 119,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-gases",
+        "secundarios": [],
+        "justificativa": "Obter pressão pela equação de estado após converter temperatura e volume."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-120",
+      "numero": 120,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-circuitos",
+        "secundarios": [
+          "fisica-resistencia"
+        ],
+        "justificativa": "Reavaliar a resistência equivalente e o brilho após abrir um ramo."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-121",
+      "numero": 121,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Eletronegatividade e caráter iônico."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-122",
+      "numero": 122,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-fase",
+        "secundarios": [
+          "fisica-transferencia"
+        ],
+        "justificativa": "Identificar o resfriamento do vapor e sua condensação como fontes de calor para evaporar água do leite."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-123",
+      "numero": 123,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Quiralidade por carbono assimétrico."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-124",
+      "numero": 124,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-mu",
+        "secundarios": [],
+        "justificativa": "Comparar tempos de trajeto uniforme incluindo as paradas."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-125",
+      "numero": 125,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Segregação cromossômica na trissomia."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-126",
+      "numero": 126,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Protonação e solubilidade de aminas."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-127",
+      "numero": 127,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Relacionar bloqueio das transferências de elétrons ao acúmulo de cofator reduzido na respiração."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-128",
+      "numero": 128,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-interferencia",
+        "secundarios": [
+          "fisica-oscilacoes"
+        ],
+        "justificativa": "Reconhecer coincidência de frequências na interferência de sinais de rádio.",
+        "ambiguidade": "A coincidência favorece a interferência no receptor sem esgotar o fenômeno físico."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-129",
+      "numero": 129,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Cruzar lipossolubilidade e composição dos fluidos biológicos."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-130",
+      "numero": 130,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-conducao",
+        "secundarios": [],
+        "justificativa": "Relacionar baixa condução à conservação térmica e durabilidade ao descarte de polímeros."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-131",
+      "numero": 131,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Efeito da concentração de açúcar na densidade da solução."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-132",
+      "numero": 132,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-gases",
+        "secundarios": [
+          "fisica-graficos"
+        ],
+        "justificativa": "Escolher o gráfico de pressão contra temperatura absoluta a volume constante."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-133",
+      "numero": 133,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Estrutura de cadeia e biodegradabilidade."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-134",
+      "numero": 134,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Origem cromossômica de micronúcleos."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-135",
+      "numero": 135,
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-meios",
+        "secundarios": [
+          "fisica-reflexao"
+        ],
+        "justificativa": "Isolar pelo atraso dos ecos o tempo de ida e volta no líquido."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-91",
+      "numero": 91,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-conservacao",
+        "secundarios": [],
+        "justificativa": "Identificar a conversão de energia cinética na deformação da estrutura."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-92",
+      "numero": 92,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Balanceamento global de semirreações."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-93",
+      "numero": 93,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Elemento característico de compostos orgânicos."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-94",
+      "numero": 94,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Reconhecimento de base de Brønsted."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-95",
+      "numero": 95,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Identificação de genes transcritos."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-96",
+      "numero": 96,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-centro",
+        "secundarios": [],
+        "justificativa": "Corrigir o deslocamento do centro de massa acrescentando massa no lado oposto."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-97",
+      "numero": 97,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Concentração em massa e composição do sal."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-98",
+      "numero": 98,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Evolução dos anexos embrionários."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-99",
+      "numero": 99,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-som",
+        "secundarios": [
+          "fisica-oscilacoes"
+        ],
+        "justificativa": "Comparar mudanças de frequência por movimento relativo do emissor e do refletor.",
+        "ambiguidade": "Doppler é uma aplicação de propagação sem subtópico próprio."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-100",
+      "numero": 100,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-espelhos",
+        "secundarios": [],
+        "justificativa": "Localizar a imagem real formada por duas reflexões entre focos conjugados."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-101",
+      "numero": 101,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-som",
+        "secundarios": [
+          "fisica-graficos"
+        ],
+        "justificativa": "Ler a distância limite para o nível sonoro mínimo acima do ruído."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-102",
+      "numero": 102,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Desnaturação térmica de enzimas do alimento."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-103",
+      "numero": 103,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Desenvolvimento do tubo polínico."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-104",
+      "numero": 104,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Alteração ambiental e vetores de doenças."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-105",
+      "numero": 105,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Relacionar afinidade de poluentes apolares ao acúmulo em tecido lipídico."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-106",
+      "numero": 106,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-radiacao",
+        "secundarios": [],
+        "justificativa": "Identificar o bloqueio da transmissão de raios X por componentes do equipamento."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-107",
+      "numero": 107,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Relacionar a acidez requerida pela síntese à fisiologia digestiva."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-108",
+      "numero": 108,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Sucessão de comunidades."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-109",
+      "numero": 109,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Metabolismo das fibras musculares."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-110",
+      "numero": 110,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Mimetismo e predação."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-111",
+      "numero": 111,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Muda do exoesqueleto."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-112",
+      "numero": 112,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Herança recessiva ligada ao X."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-113",
+      "numero": 113,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Reconhecer no ciclo biológico a transformação redox análoga à nitrificação."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-114",
+      "numero": 114,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Interpretação de emissões em função da mistura combustível."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-115",
+      "numero": 115,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Citoesqueleto e formação de pseudópodes."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-116",
+      "numero": 116,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Separação de precipitado."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-117",
+      "numero": 117,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Comunicação reprodutiva de anfíbios."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-118",
+      "numero": 118,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Equilíbrio de dissolução em função do pH."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-119",
+      "numero": 119,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-operacoes-vetores",
+        "secundarios": [
+          "fisica-mu"
+        ],
+        "justificativa": "Compor velocidades para compensar a correnteza e somar tempos por trecho."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-120",
+      "numero": 120,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Proliferação de linfócitos e neoplasia."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-121",
+      "numero": 121,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-contato",
+        "secundarios": [
+          "fisica-diagramas"
+        ],
+        "justificativa": "Compor normal e atrito no contato com o chão para determinar a direção da força exercida pela superfície."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-122",
+      "numero": 122,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-conducao",
+        "secundarios": [],
+        "justificativa": "Reconhecer o isolamento térmico que reduz a perda de calor do interior."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-123",
+      "numero": 123,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Função orgânica em compostos naturais."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-124",
+      "numero": 124,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Dependência de oxigênio em culturas."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-125",
+      "numero": 125,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-radiacao",
+        "secundarios": [],
+        "justificativa": "Associar a emissão luminosa persistente a transições eletrônicas no material."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-126",
+      "numero": 126,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Reconhecimento de antígenos na vacinação."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-127",
+      "numero": 127,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-pontas",
+        "secundarios": [
+          "fisica-campo"
+        ],
+        "justificativa": "Escolher o traçado que respeita a blindagem e o campo na superfície condutora."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-128",
+      "numero": 128,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-potencial",
+        "secundarios": [],
+        "justificativa": "Interpretar a separação de cargas entre íons e elétrons na geração de tensão."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-129",
+      "numero": 129,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-calorimetria",
+        "secundarios": [
+          "fisica-consumo"
+        ],
+        "justificativa": "Comparar o calor absorvido pela água à energia elétrica fornecida."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-130",
+      "numero": 130,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-maquinas",
+        "secundarios": [
+          "fisica-leis-termo"
+        ],
+        "justificativa": "Identificar em diagrama de pressão e volume a expansão que produz trabalho útil."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-131",
+      "numero": 131,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-circuitos",
+        "secundarios": [
+          "fisica-simbolos"
+        ],
+        "justificativa": "Verificar polarização dos diodos e limitação de corrente em cada ramo."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-132",
+      "numero": 132,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-medidores",
+        "secundarios": [
+          "fisica-circuitos"
+        ],
+        "justificativa": "Localizar o ponto de corrente nula igualando potenciais de dois divisores de tensão."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-133",
+      "numero": 133,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Conversão de volume molar em massa de combustível."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-134",
+      "numero": 134,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Remoção de metais por fitoextração."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-135",
+      "numero": 135,
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Fração de alumínio no minério."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-91",
+      "numero": 91,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Superfície disponível para adsorção."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-92",
+      "numero": 92,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Transferência gênica e metabolismo."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-93",
+      "numero": 93,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Impermeabilização de penas por secreção."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-94",
+      "numero": 94,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-consumo",
+        "secundarios": [
+          "fisica-circuitos"
+        ],
+        "justificativa": "Somar potências simultâneas e comparar a corrente total ao limite do fusível."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-95",
+      "numero": 95,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-transferencia",
+        "secundarios": [],
+        "justificativa": "Identificar a transferência de energia térmica que dispensa fluido."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-96",
+      "numero": 96,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Origem alimentar das toxinas."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-97",
+      "numero": 97,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Resposta imune induzida por antígeno."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-98",
+      "numero": 98,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Competição com espécie invasora."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-99",
+      "numero": 99,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Adaptações a biomas secos."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-100",
+      "numero": 100,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Purificação por mudança de estado."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-101",
+      "numero": 101,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Reflexo pupilar na baixa iluminação."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-102",
+      "numero": 102,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Prevenção da intoxicação por toxina visceral."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-103",
+      "numero": 103,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Função de organelas na digestão intracelular."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-104",
+      "numero": 104,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Fixação de carbono por vegetais."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-105",
+      "numero": 105,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Relacionar aquecimento à solubilidade de oxigênio e ao impacto na vida aquática."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-106",
+      "numero": 106,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Tradução da notação de fórmulas químicas."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-107",
+      "numero": 107,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Herança de padrões fenotípicos."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-108",
+      "numero": 108,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-contato",
+        "secundarios": [
+          "fisica-graficos"
+        ],
+        "justificativa": "Comparar o atrito cinético nos pisos e na rampa pela variação da força normal."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-109",
+      "numero": 109,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Identificação de descarboxilação."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-110",
+      "numero": 110,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Massa residual por meias-vidas."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-111",
+      "numero": 111,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Eutrofização por excesso de nutrientes."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-112",
+      "numero": 112,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Vitamina A e visão."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-113",
+      "numero": 113,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-campo",
+        "secundarios": [],
+        "justificativa": "Prever a deflexão de elétrons pela força oposta ao sentido do campo."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-114",
+      "numero": 114,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-oscilacoes",
+        "secundarios": [
+          "fisica-som"
+        ],
+        "justificativa": "Associar a quebra por ressonância à coincidência de frequências.",
+        "ambiguidade": "A questão exige frequência própria e não apenas intensidade sonora."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-115",
+      "numero": 115,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Alteração de fórmula pela oxidação de álcool."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-116",
+      "numero": 116,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Sucessão e espécies pioneiras."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-117",
+      "numero": 117,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Deslocamento de equilíbrio de cloração."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-118",
+      "numero": 118,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-pressao",
+        "secundarios": [
+          "fisica-peso"
+        ],
+        "justificativa": "Igualar o peso por área à pressão admissível usando a densidade da pilha.",
+        "ambiguidade": "A carga é sólida. Importa a definição de pressão e não a lei de Stevin."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-119",
+      "numero": 119,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-circuitos",
+        "secundarios": [
+          "fisica-consumo"
+        ],
+        "justificativa": "Combinar geradores com resistência interna para fornecer potência e tensão nominais."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-120",
+      "numero": 120,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-mu",
+        "secundarios": [],
+        "justificativa": "Calcular o menor intervalo de bloqueio pela largura e velocidade relativa ao feixe."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-121",
+      "numero": 121,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Neutralização de uma base volátil."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-122",
+      "numero": 122,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-joule",
+        "secundarios": [
+          "fisica-magnetico"
+        ],
+        "justificativa": "Identificar a corrente induzida pelo campo variável e o aquecimento resistivo."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-123",
+      "numero": 123,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Papel da água na fotossíntese oxigênica."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-124",
+      "numero": 124,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Potencial de pilha em reações de limpeza."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-125",
+      "numero": 125,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-gases",
+        "secundarios": [],
+        "justificativa": "Obter a quantidade de gás pelo estado termodinâmico antes do cálculo estequiométrico com rendimento."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-126",
+      "numero": 126,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-operacoes-vetores",
+        "secundarios": [],
+        "justificativa": "Compor as componentes da velocidade relativa do avião e do vento."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-127",
+      "numero": 127,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Relacionar catálise enzimática à barreira de ativação no perfil energético."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-128",
+      "numero": 128,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-graficos",
+        "secundarios": [
+          "fisica-medidas"
+        ],
+        "justificativa": "Ordenar sensibilidades pela inclinação da resistência em função da temperatura."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-129",
+      "numero": 129,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Associação entre agentes biológicos e doenças."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-130",
+      "numero": 130,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-circuitos",
+        "secundarios": [
+          "fisica-ohm"
+        ],
+        "justificativa": "Dimensionar resistor em série pela queda de tensão desejada mantendo a corrente nominal."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-131",
+      "numero": 131,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Estequiometria com excesso de reagente."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-132",
+      "numero": 132,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-som",
+        "secundarios": [],
+        "justificativa": "Somar intensidades antes de converter o resultado para nível logarítmico."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-133",
+      "numero": 133,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Afinidade entre óleo e superfícies."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-134",
+      "numero": 134,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Polaridade das estruturas e solubilidade."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-135",
+      "numero": 135,
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-propagacao",
+        "secundarios": [
+          "fisica-graficos"
+        ],
+        "justificativa": "Traduzir a mudança de frequência em deslocamento do pico de comprimento de onda."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-91",
+      "numero": 91,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Hidrólise e remoção de produto volátil."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-92",
+      "numero": 92,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Identificação da oxidação como transformação química."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-93",
+      "numero": 93,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Fixação bacteriana do nitrogênio."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-94",
+      "numero": 94,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Extração e separação de misturas."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-95",
+      "numero": 95,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-circuitos",
+        "secundarios": [
+          "fisica-medidores"
+        ],
+        "justificativa": "Verificar como a abertura de um ramo altera leituras em série e em paralelo."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-96",
+      "numero": 96,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Adaptação do tegumento ao meio terrestre."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-97",
+      "numero": 97,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-coulomb",
+        "secundarios": [
+          "fisica-graficos"
+        ],
+        "justificativa": "Relacionar redução do raio orbital ao aumento não linear da atração elétrica."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-98",
+      "numero": 98,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-unidades",
+        "secundarios": [
+          "fisica-transferencia"
+        ],
+        "justificativa": "Somar potências térmicas e converter para a unidade de capacidade de refrigeração."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-99",
+      "numero": 99,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-estimativas",
+        "secundarios": [
+          "fisica-unidades"
+        ],
+        "justificativa": "Estimar produção energética escalando a massa de resíduos e convertendo toneladas em quilogramas.",
+        "ambiguidade": "A conversão biológica é fornecida. A operação é estimativa de energia."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-100",
+      "numero": 100,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Concentração molar da água."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-101",
+      "numero": 101,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Interações entre grupos funcionais."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-102",
+      "numero": 102,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Relacionar emissões de combustão do etanol e incorporação do carbono por fotossíntese."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-103",
+      "numero": 103,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Vantagem agrícola da transgenia."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-104",
+      "numero": 104,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-oscilacoes",
+        "secundarios": [
+          "fisica-som"
+        ],
+        "justificativa": "Aplicar a relação inversa entre frequência e comprimento vibrante e identificar a nota."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-105",
+      "numero": 105,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Separação de éster por polaridade."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-106",
+      "numero": 106,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Matriz energética e fissão não têm tópico específico. Não basta mencionar usinas."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-107",
+      "numero": 107,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Seleção de organismo bioindicador."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-108",
+      "numero": 108,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-fase",
+        "secundarios": [
+          "fisica-graficos"
+        ],
+        "justificativa": "Identificar a fronteira de fases cruzada no aquecimento isobárico da água."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-109",
+      "numero": 109,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Variabilidade individual como substrato da seleção natural."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-110",
+      "numero": 110,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Determinação do número de oxidação."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-111",
+      "numero": 111,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-conservacao-momento",
+        "secundarios": [
+          "fisica-energias"
+        ],
+        "justificativa": "Usar momentos opostos para repartir a energia cinética entre os produtos da fusão."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-112",
+      "numero": 112,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-circuitos",
+        "secundarios": [
+          "fisica-resistencia"
+        ],
+        "justificativa": "Recalcular resistência do sensor e comparar potenciais de dois ramos."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-113",
+      "numero": 113,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-mu",
+        "secundarios": [
+          "fisica-reflexao"
+        ],
+        "justificativa": "Calcular tempo de ida e volta de um pulso eletromagnético até o avião."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-114",
+      "numero": 114,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Contaminação ambiental por descarte de metais."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-115",
+      "numero": 115,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Estequiometria de precipitação com rendimento."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-116",
+      "numero": 116,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-stevin",
+        "secundarios": [],
+        "justificativa": "Comparar alturas de colunas imiscíveis pelo balanço de pressões no tubo em U."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-117",
+      "numero": 117,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Metabolismo microbiano e fonte de carbono."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-118",
+      "numero": 118,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Origem embrionária de gêmeos."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-119",
+      "numero": 119,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-consumo",
+        "secundarios": [],
+        "justificativa": "Comparar energia em espera e em funcionamento pelas potências e tempos."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-120",
+      "numero": 120,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Produtos do metabolismo anaeróbio."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-121",
+      "numero": 121,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Energia de combustão por mol de carbono."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-122",
+      "numero": 122,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-unidades",
+        "secundarios": [
+          "fisica-graficos"
+        ],
+        "justificativa": "Converter consumo para energia por metro e passageiro antes de ordenar os meios de transporte."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-123",
+      "numero": 123,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Epistasia no controle da pigmentação."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-124",
+      "numero": 124,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Remoção de meristema apical."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-125",
+      "numero": 125,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "fisica-radiacao",
+        "secundarios": [
+          "fisica-frentes"
+        ],
+        "justificativa": "Calcular a energia interceptada na frente esférica e usar o espectro de absorção dos pigmentos da folha."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-126",
+      "numero": 126,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Origem nuclear do genótipo em clonagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-127",
+      "numero": 127,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Densidade de mistura adulterada."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-128",
+      "numero": 128,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Manejo sustentável do estoque pesqueiro."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-129",
+      "numero": 129,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Monitoramento de endemismo e biodiversidade."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-130",
+      "numero": 130,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Locais de desenvolvimento das larvas."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-131",
+      "numero": 131,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Produção de anticorpos na memória imune."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-132",
+      "numero": 132,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Espalhamento não equivale à dispersão cromática nem à reflexão especular."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-133",
+      "numero": 133,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Identificação de funções orgânicas."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-134",
+      "numero": 134,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Continuidade em hidrodinâmica não é pressão hidrostática nem mero lançamento."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-135",
+      "numero": 135,
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguarda currículo. Equação global de célula a combustível."
+      }
     }
   ],
   "gabaritos": [
@@ -17830,6 +21236,2253 @@
       },
       "situacao": "valida",
       "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-91-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-91",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-92-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-92",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-93-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-93",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-94-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-94",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-95-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-95",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-96-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-96",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-97-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-97",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-98-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-98",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-99-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-99",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-100-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-100",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-101-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-101",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-102-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-102",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-103-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-103",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-104-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-104",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-105-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-105",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-106-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-106",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-107-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-107",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-108-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-108",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-109-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-109",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-110-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-110",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-111-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-111",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-112-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-112",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-113-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-113",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-114-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-114",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-115-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-115",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-116-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-116",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-117-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-117",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-118-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-118",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-119-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-119",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-120-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-120",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-121-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-121",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-122-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-122",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-123-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-123",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-124-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-124",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-125-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-125",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-126-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-126",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-127-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-127",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-128-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-128",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-129-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-129",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-130-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-130",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-131-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-131",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-132-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-132",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-133-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-133",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-134-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-134",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia2-azul-135-gabarito",
+      "questao": "enem-2022-regular-dia2-azul-135",
+      "fonte": {
+        "documento": "enem-2022-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-91-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-91",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-92-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-92",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-93-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-93",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-94-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-94",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-95-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-95",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-96-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-96",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-97-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-97",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-98-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-98",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-99-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-99",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-100-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-100",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-101-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-101",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-102-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-102",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-103-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-103",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-104-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-104",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-105-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-105",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-106-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-106",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-107-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-107",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-108-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-108",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-109-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-109",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-110-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-110",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-111-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-111",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-112-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-112",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-113-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-113",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-114-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-114",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-115-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-115",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-116-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-116",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-117-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-117",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-118-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-118",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-119-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-119",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-120-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-120",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-121-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-121",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-122-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-122",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-123-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-123",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-124-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-124",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-125-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-125",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-126-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-126",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-127-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-127",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-128-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-128",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-129-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-129",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-130-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-130",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-131-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-131",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-132-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-132",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-133-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-133",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-134-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-134",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia2-azul-135-gabarito",
+      "questao": "enem-2023-regular-dia2-azul-135",
+      "fonte": {
+        "documento": "enem-2023-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-91-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-91",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-92-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-92",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-93-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-93",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-94-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-94",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-95-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-95",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-96-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-96",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-97-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-97",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-98-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-98",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-99-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-99",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-100-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-100",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-101-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-101",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-102-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-102",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-103-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-103",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-104-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-104",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-105-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-105",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-106-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-106",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-107-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-107",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-108-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-108",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-109-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-109",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-110-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-110",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-111-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-111",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-112-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-112",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-113-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-113",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-114-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-114",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-115-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-115",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-116-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-116",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-117-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-117",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-118-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-118",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-119-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-119",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-120-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-120",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-121-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-121",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-122-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-122",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-123-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-123",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-124-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-124",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-125-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-125",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-126-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-126",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-127-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-127",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-128-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-128",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-129-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-129",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "anulada"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-130-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-130",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-131-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-131",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-132-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-132",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-133-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-133",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-134-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-134",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia2-azul-135-gabarito",
+      "questao": "enem-2024-regular-dia2-azul-135",
+      "fonte": {
+        "documento": "enem-2024-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-91-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-91",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-92-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-92",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-93-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-93",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-94-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-94",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-95-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-95",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-96-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-96",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-97-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-97",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-98-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-98",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-99-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-99",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-100-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-100",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-101-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-101",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-102-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-102",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-103-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-103",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-104-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-104",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-105-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-105",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-106-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-106",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-107-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-107",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-108-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-108",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-109-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-109",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-110-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-110",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-111-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-111",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-112-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-112",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-113-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-113",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-114-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-114",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-115-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-115",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-116-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-116",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-117-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-117",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-118-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-118",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-119-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-119",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-120-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-120",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-121-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-121",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-122-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-122",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-123-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-123",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "anulada"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-124-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-124",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-125-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-125",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-126-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-126",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-127-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-127",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-128-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-128",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-129-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-129",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-130-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-130",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-131-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-131",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-132-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-132",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "anulada"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-133-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-133",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-134-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-134",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia2-azul-135-gabarito",
+      "questao": "enem-2025-regular-dia2-azul-135",
+      "fonte": {
+        "documento": "enem-2025-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-91-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-91",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-92-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-92",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-93-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-93",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-94-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-94",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-95-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-95",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-96-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-96",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-97-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-97",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-98-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-98",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-99-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-99",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-100-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-100",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-101-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-101",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-102-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-102",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-103-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-103",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-104-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-104",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-105-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-105",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-106-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-106",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-107-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-107",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-108-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-108",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-109-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-109",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-110-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-110",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-111-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-111",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-112-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-112",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-113-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-113",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-114-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-114",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-115-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-115",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-116-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-116",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-117-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-117",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-118-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-118",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-119-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-119",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-120-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-120",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-121-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-121",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-122-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-122",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-123-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-123",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-124-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-124",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-125-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-125",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-126-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-126",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-127-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-127",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-128-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-128",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-129-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-129",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-130-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-130",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-131-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-131",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-132-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-132",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-133-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-133",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-134-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-134",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia2-azul-135-gabarito",
+      "questao": "enem-2026-regular-dia2-azul-135",
+      "fonte": {
+        "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
     }
   ],
   "listas": [
@@ -17887,6 +23540,62 @@
         "enem-2025-regular-dia2-azul-150",
         "enem-2026-regular-dia2-azul-137",
         "enem-2026-regular-dia2-azul-139"
+      ]
+    },
+    {
+      "id": "fisica-mecanica",
+      "nome": "Mecânica",
+      "questoes": [
+        "enem-2022-regular-dia2-azul-100",
+        "enem-2022-regular-dia2-azul-103",
+        "enem-2022-regular-dia2-azul-105",
+        "enem-2022-regular-dia2-azul-112",
+        "enem-2023-regular-dia2-azul-114",
+        "enem-2024-regular-dia2-azul-96",
+        "enem-2025-regular-dia2-azul-108",
+        "enem-2026-regular-dia2-azul-111"
+      ]
+    },
+    {
+      "id": "fisica-termologia",
+      "nome": "Termologia e termodinâmica",
+      "questoes": [
+        "enem-2022-regular-dia2-azul-115",
+        "enem-2023-regular-dia2-azul-119",
+        "enem-2023-regular-dia2-azul-122",
+        "enem-2023-regular-dia2-azul-132",
+        "enem-2024-regular-dia2-azul-122",
+        "enem-2024-regular-dia2-azul-130",
+        "enem-2025-regular-dia2-azul-95",
+        "enem-2026-regular-dia2-azul-108"
+      ]
+    },
+    {
+      "id": "fisica-ondas",
+      "nome": "Ondulatória e óptica",
+      "questoes": [
+        "enem-2022-regular-dia2-azul-134",
+        "enem-2022-regular-dia2-azul-135",
+        "enem-2023-regular-dia2-azul-111",
+        "enem-2023-regular-dia2-azul-112",
+        "enem-2023-regular-dia2-azul-135",
+        "enem-2024-regular-dia2-azul-100",
+        "enem-2025-regular-dia2-azul-135",
+        "enem-2026-regular-dia2-azul-104"
+      ]
+    },
+    {
+      "id": "fisica-eletricidade",
+      "nome": "Eletricidade",
+      "questoes": [
+        "enem-2022-regular-dia2-azul-96",
+        "enem-2022-regular-dia2-azul-116",
+        "enem-2022-regular-dia2-azul-119",
+        "enem-2023-regular-dia2-azul-120",
+        "enem-2024-regular-dia2-azul-131",
+        "enem-2025-regular-dia2-azul-119",
+        "enem-2025-regular-dia2-azul-130",
+        "enem-2026-regular-dia2-azul-112"
       ]
     }
   ],
