@@ -1,0 +1,2238 @@
+{
+  "data": "2026-12-28",
+  "origem": "Pesquisa externa do mantenedor com ChatGPT no índice do YouTube. Os recortes por linha são sínteses de busca. Atribuições em listas de autores seguem a ordem informada.",
+  "criterio": "Origem individual quando conferida no portal. Os demais vídeos adotados dependem da pesquisa externa. Sem teste de reprodução.",
+  "triagem": [
+    {
+      "topico": "quimica-propriedades",
+      "recorte": "Propriedades gerais e específicas da matéria",
+      "videos": [
+        "w11T9mtT37s"
+      ]
+    },
+    {
+      "topico": "quimica-estados",
+      "recorte": "Michel — estados físicos",
+      "videos": [
+        "8eSyKnEjNl4"
+      ]
+    },
+    {
+      "topico": "quimica-substancias",
+      "recorte": "Valim — substâncias simples e compostas",
+      "videos": [
+        "nn2iqM3H4F4"
+      ]
+    },
+    {
+      "topico": "quimica-misturas",
+      "recorte": "Substâncias puras, misturas e classificação",
+      "videos": [
+        "VVIUBoydb5Q",
+        "N_K3kIx88Nc"
+      ]
+    },
+    {
+      "topico": "quimica-separacao",
+      "recorte": "Marcelão — métodos de separação",
+      "videos": [
+        "N_K3kIx88Nc",
+        "YUmxEORhOpU"
+      ]
+    },
+    {
+      "topico": "quimica-reacoes",
+      "recorte": "Transformações físicas e químicas; evidências experimentais",
+      "videos": [
+        "GnL4PJ2Zf20",
+        "MTDNFE2V-As"
+      ]
+    },
+    {
+      "topico": "quimica-modelos",
+      "recorte": "Dalton e evolução dos modelos atômicos",
+      "videos": [
+        "FRtMMJuUMGY",
+        "DDNWOVUhGwA"
+      ]
+    },
+    {
+      "topico": "quimica-modelos-eletricos",
+      "recorte": "Marcelão — Thomson, Rutherford e Bohr",
+      "videos": [
+        "FRtMMJuUMGY"
+      ]
+    },
+    {
+      "topico": "quimica-estrutura",
+      "recorte": "Cabral — estrutura atômica, átomo neutro e íons",
+      "videos": [
+        "eav23HYcowI",
+        "PYCojrueX-4"
+      ]
+    },
+    {
+      "topico": "quimica-isotopos",
+      "recorte": "Isótopos, número atômico e número de massa",
+      "videos": [
+        "C5gpvurYmLc",
+        "9r4JZCt3uuY"
+      ]
+    },
+    {
+      "topico": "quimica-massa-atomica",
+      "recorte": "Massa atômica e cálculos",
+      "videos": [
+        "B-lnXotoo8Q",
+        "07bvWNDNBvQ"
+      ]
+    },
+    {
+      "topico": "quimica-tabela",
+      "recorte": "Valim — tabela periódica",
+      "videos": [
+        "EAfXhd9OkLI"
+      ]
+    },
+    {
+      "topico": "quimica-periodicidade",
+      "recorte": "Michel — propriedades periódicas",
+      "videos": [
+        "eqFGa9hcdMc",
+        "qtXv7BZAIqg"
+      ]
+    },
+    {
+      "topico": "quimica-metalica",
+      "recorte": "Ligação metálica; propriedades dos metais e ligas",
+      "videos": [
+        "AZrwJk4bW1w",
+        "EV2GchiGwvc"
+      ]
+    },
+    {
+      "topico": "quimica-ionica",
+      "recorte": "Ligação iônica e propriedades",
+      "videos": [
+        "JJt2UEBSvlw",
+        "yBQpKprM8FA"
+      ]
+    },
+    {
+      "topico": "quimica-covalente",
+      "recorte": "Michel — ligação covalente",
+      "videos": [
+        "Kun8xsd4i1M"
+      ]
+    },
+    {
+      "topico": "quimica-polaridade",
+      "recorte": "Geometria molecular e polaridade",
+      "videos": [
+        "B4Cdo9v0tIg",
+        "MYRJUSPaOtQ"
+      ]
+    },
+    {
+      "topico": "quimica-interacoes",
+      "recorte": "Valim — forças intermoleculares",
+      "videos": [
+        "yJN6a_mPe6A",
+        "b2mFXl6ZKbw"
+      ]
+    },
+    {
+      "topico": "quimica-aplicacoes",
+      "recorte": "Propriedades de compostos moleculares e iônicos",
+      "videos": [
+        "pjzkrJXieF4",
+        "YwKXATrA6Z0"
+      ]
+    },
+    {
+      "topico": "quimica-formulas",
+      "recorte": "Marcelão — fórmulas e nomenclatura de íons",
+      "videos": [
+        "rApxBwP_ZnA"
+      ]
+    },
+    {
+      "topico": "quimica-balanceamento",
+      "recorte": "Balanceamento e equações químicas",
+      "videos": [
+        "CHFwnaBHt04",
+        "qjjpmI2MTfA"
+      ],
+      "vinculosNaoAdotados": {
+        "CHFwnaBHt04": "A referência de NOX não permite presumir uma aula geral de balanceamento."
+      }
+    },
+    {
+      "topico": "quimica-leis-ponderais",
+      "recorte": "Lavoisier, Proust e leis ponderais",
+      "videos": [
+        "FRtMMJuUMGY",
+        "5uafdMk-C2Q"
+      ],
+      "vinculosNaoAdotados": {
+        "FRtMMJuUMGY": "Os capítulos fornecidos são de modelos atômicos. Não localizam as duas leis de massa."
+      }
+    },
+    {
+      "topico": "quimica-mol",
+      "recorte": "Mol, massa molar e número de Avogadro",
+      "videos": [
+        "kY0lGDZ4TlI",
+        "IGnVkgjDNag"
+      ]
+    },
+    {
+      "topico": "quimica-determinacao",
+      "recorte": "Marcelão — fórmula percentual, mínima e molecular",
+      "videos": [
+        "3j1oeaBxmFk"
+      ]
+    },
+    {
+      "topico": "quimica-estequiometria",
+      "recorte": "Cabral e Me Salva! — cálculo estequiométrico",
+      "videos": [
+        "lHaNpSqdabs",
+        "cAnsgi6v4fk"
+      ]
+    },
+    {
+      "topico": "quimica-rendimento",
+      "recorte": "Reagente limitante, excesso e rendimento",
+      "videos": [
+        "UfQ60Kw6MxQ",
+        "gW_2FQrhIIk"
+      ]
+    },
+    {
+      "topico": "quimica-leis-gases",
+      "recorte": "Teoria dos gases e transformações",
+      "videos": [
+        "Q0ngvab3Mns",
+        "rMkn_MTt2kE"
+      ]
+    },
+    {
+      "topico": "quimica-avogadro",
+      "recorte": "Volume molar dos gases",
+      "videos": [
+        "O7pvkf8iw5Q",
+        "Cdo439LrAVo"
+      ]
+    },
+    {
+      "topico": "quimica-gases-ideais",
+      "recorte": "Equação dos gases e equação de Clapeyron",
+      "videos": [
+        "rMkn_MTt2kE",
+        "MBDr003b-Wo"
+      ]
+    },
+    {
+      "topico": "quimica-misturas-gasosas",
+      "recorte": "Valim — misturas gasosas",
+      "videos": [
+        "A1VMBLN281o"
+      ]
+    },
+    {
+      "topico": "quimica-agua",
+      "recorte": "Estrutura, composição e propriedades da água",
+      "videos": [
+        "HTJ6y0umtvk"
+      ]
+    },
+    {
+      "topico": "quimica-dispersoes",
+      "recorte": "Soluções, coloides e suspensões",
+      "videos": [
+        "fn6TtpW4lOk"
+      ]
+    },
+    {
+      "topico": "quimica-solubilidade",
+      "recorte": "Valim — introdução ao estudo das soluções",
+      "videos": [
+        "KtiEiMBpso8"
+      ]
+    },
+    {
+      "topico": "quimica-concentracao",
+      "recorte": "Cabral e Valim — concentração das soluções",
+      "videos": [
+        "4n_t_w2pBoo",
+        "yliBypW94j8"
+      ]
+    },
+    {
+      "topico": "quimica-diluicao",
+      "recorte": "Michel e Descomplica — diluição",
+      "videos": [
+        "ej1DiGo0N0o",
+        "kAT8meRN-Ow"
+      ]
+    },
+    {
+      "topico": "quimica-coligativas",
+      "recorte": "Propriedades coligativas; pressão de vapor",
+      "videos": [
+        "FNulB1nPXkQ",
+        "oWoZ2-kbrZM"
+      ]
+    },
+    {
+      "topico": "quimica-acidos",
+      "recorte": "Marcelão — ácidos e bases",
+      "videos": [
+        "Cw86a9wZ62I"
+      ]
+    },
+    {
+      "topico": "quimica-indicadores",
+      "recorte": "Indicadores, condutividade e evidências de reação",
+      "videos": [
+        "MTDNFE2V-As",
+        "QxcKIN8mQv0",
+        "Cw86a9wZ62I"
+      ],
+      "vinculosNaoAdotados": {
+        "Cw86a9wZ62I": "O escopo de ácidos e bases não identifica os testes tratados."
+      }
+    },
+    {
+      "topico": "quimica-neutralizacao",
+      "recorte": "Neutralização total e parcial",
+      "videos": [
+        "sfGt9BFnpnw",
+        "vqN8V7preyE"
+      ]
+    },
+    {
+      "topico": "quimica-sais",
+      "recorte": "Cabral e Marcelão — sais",
+      "videos": [
+        "QiGld33Hbjg",
+        "vqN8V7preyE"
+      ]
+    },
+    {
+      "topico": "quimica-oxidos",
+      "recorte": "Óxidos básicos, ácidos e outras classificações",
+      "videos": [
+        "s6AmW3_A6aY",
+        "BexGMiQwsMY",
+        "AUEVb0neQe4"
+      ]
+    },
+    {
+      "topico": "quimica-calor",
+      "recorte": "Valim — introdução à termoquímica",
+      "videos": [
+        "WKnT2xCb5E0"
+      ]
+    },
+    {
+      "topico": "quimica-equacoes-termicas",
+      "recorte": "Equações termoquímicas e gráficos",
+      "videos": [
+        "VdZ_wLGMqIU",
+        "tGBNGI7HOow"
+      ]
+    },
+    {
+      "topico": "quimica-hess",
+      "recorte": "Cabral — Lei de Hess e exercícios",
+      "videos": [
+        "XnZillIorzU",
+        "5OiPbKJPSYQ"
+      ]
+    },
+    {
+      "topico": "quimica-velocidade",
+      "recorte": "Valim — velocidade das reações",
+      "videos": [
+        "rRew5773YBQ"
+      ]
+    },
+    {
+      "topico": "quimica-ativacao",
+      "recorte": "Energia de ativação e diagramas",
+      "videos": [
+        "uVJ3bCszgNo",
+        "z6Arv-HtFFA"
+      ]
+    },
+    {
+      "topico": "quimica-fatores",
+      "recorte": "Fatores cinéticos, pressão, concentração e temperatura",
+      "videos": [
+        "qXEYZzMv3os",
+        "jP3L9HvnD7k"
+      ]
+    },
+    {
+      "topico": "quimica-catalise",
+      "recorte": "Michel — catalisadores",
+      "videos": [
+        "9ULLvdbvmIM"
+      ]
+    },
+    {
+      "topico": "quimica-equilibrio",
+      "recorte": "Conceito e características do equilíbrio",
+      "videos": [
+        "VYlMJFBrE1c",
+        "GxxunVpJUjs"
+      ]
+    },
+    {
+      "topico": "quimica-constante",
+      "recorte": "Constante de equilíbrio",
+      "videos": [
+        "Mkf6bPHHyz4",
+        "ljMrOYQZnuE"
+      ]
+    },
+    {
+      "topico": "quimica-deslocamento",
+      "recorte": "Princípio de Le Chatelier",
+      "videos": [
+        "pD5QTqdk3Ig",
+        "MHXlKduwHa0"
+      ]
+    },
+    {
+      "topico": "quimica-cotidiano",
+      "recorte": "Equilíbrio em refrigerantes e aplicações",
+      "videos": [
+        "WiQyD6oh-_w",
+        "AVQld7RLWjk"
+      ]
+    },
+    {
+      "topico": "quimica-ph",
+      "recorte": "pH, pOH e produto iônico da água",
+      "videos": [
+        "ydsWBNtbDSI",
+        "kx_bUgNLd_c"
+      ]
+    },
+    {
+      "topico": "quimica-equilibrio-acido",
+      "recorte": "Igor — Ka, Kb e equilíbrio iônico",
+      "videos": [
+        "Qw7GDxqcX6o"
+      ]
+    },
+    {
+      "topico": "quimica-hidrolise",
+      "recorte": "Michel — hidrólise de sais",
+      "videos": [
+        "_mTl90t17Tg",
+        "90hIf5vgV84"
+      ]
+    },
+    {
+      "topico": "quimica-precipitacao",
+      "recorte": "Igor — produto de solubilidade",
+      "videos": [
+        "Y-XSAbQAyFc",
+        "kSxqiP4QlFg"
+      ]
+    },
+    {
+      "topico": "quimica-redox",
+      "recorte": "Valim — NOX e oxirredução",
+      "videos": [
+        "CHFwnaBHt04"
+      ]
+    },
+    {
+      "topico": "quimica-potenciais",
+      "recorte": "Michel — potenciais de redução e oxidação",
+      "videos": [
+        "mpANREWS3xA",
+        "k4sFxhKoktA"
+      ]
+    },
+    {
+      "topico": "quimica-pilhas",
+      "recorte": "Valim e Me Salva! — pilhas",
+      "videos": [
+        "z5GziuQoUxk",
+        "zCgOHVRVF8I"
+      ]
+    },
+    {
+      "topico": "quimica-eletrolise",
+      "recorte": "Valim e Igor — eletrólise",
+      "videos": [
+        "vMKDG8yZ9HM",
+        "Ea24T6QQAqo"
+      ]
+    },
+    {
+      "topico": "quimica-faraday",
+      "recorte": "Igor — leis de Faraday; Marcelão — exercício",
+      "videos": [
+        "v8PhRF9cOeA",
+        "dA4K4NUiABw"
+      ]
+    },
+    {
+      "topico": "quimica-radioatividade",
+      "recorte": "Marcelão e Cabral — radioatividade",
+      "videos": [
+        "tfOR6rRlbwA",
+        "R1x8xEk6jrs"
+      ]
+    },
+    {
+      "topico": "quimica-decaimento",
+      "recorte": "Cabral — meia-vida",
+      "videos": [
+        "dwta881EnIU"
+      ]
+    },
+    {
+      "topico": "quimica-fissao",
+      "recorte": "Fissão e fusão nuclear",
+      "videos": [
+        "tfOR6rRlbwA",
+        "5T_bemKwFVg"
+      ]
+    },
+    {
+      "topico": "quimica-carbono",
+      "recorte": "Introdução à orgânica e classificação das cadeias",
+      "videos": [
+        "h5uSHi7BnFo",
+        "1F5ioc4-UNc"
+      ]
+    },
+    {
+      "topico": "quimica-funcoes",
+      "recorte": "Valim — funções orgânicas",
+      "videos": [
+        "97H9LuCX-pQ"
+      ]
+    },
+    {
+      "topico": "quimica-hidrocarbonetos",
+      "recorte": "Hidrocarbonetos e nomenclatura",
+      "videos": [
+        "z0ZAk4D76Qk",
+        "XDCV1tqBOgU"
+      ]
+    },
+    {
+      "topico": "quimica-oxigenados",
+      "recorte": "Funções orgânicas oxigenadas",
+      "videos": [
+        "HbbA9_a09_I"
+      ]
+    },
+    {
+      "topico": "quimica-nitrogenados",
+      "recorte": "Aminas e amidas",
+      "videos": [
+        "vILOOFNyYQs",
+        "eK1I3kjfIoI"
+      ]
+    },
+    {
+      "topico": "quimica-polimeros",
+      "recorte": "Marcelão e Michel — polímeros",
+      "videos": [
+        "MQxau1D7AVI",
+        "fWbvlXGDook"
+      ]
+    },
+    {
+      "topico": "quimica-plasticos",
+      "recorte": "Marcelão — plásticos, propriedades e reciclagem",
+      "videos": [
+        "e_rgqEWu_pw"
+      ]
+    },
+    {
+      "topico": "quimica-borracha",
+      "recorte": "Borracha e vulcanização",
+      "videos": [
+        "e_rgqEWu_pw",
+        "HewLl0LkJf4"
+      ],
+      "vinculosNaoAdotados": {
+        "e_rgqEWu_pw": "Plásticos e reciclagem não comprovam comparação de elastômeros."
+      }
+    },
+    {
+      "topico": "quimica-polissacarideos",
+      "recorte": "Guilherme Goulart — glicídios e polissacarídeos",
+      "videos": [
+        "3Haq6V34iyA"
+      ]
+    },
+    {
+      "topico": "quimica-proteinas",
+      "recorte": "Proteínas, desnaturação e enzimas",
+      "videos": [
+        "Is2ccahSD5c",
+        "uyCCIjIKnRc"
+      ]
+    },
+    {
+      "topico": "quimica-fermentacao",
+      "recorte": "Guilherme Goulart — fermentação",
+      "videos": [
+        "J5eYcDhIZG8"
+      ]
+    },
+    {
+      "topico": "quimica-lipidios",
+      "recorte": "Ácidos graxos, óleos e gorduras",
+      "videos": [
+        "8BnGUxt22BI",
+        "OOr_8CMPlBQ"
+      ]
+    },
+    {
+      "topico": "quimica-saboes",
+      "recorte": "Valim, Poliedro e Michel — sabões e detergentes",
+      "videos": [
+        "iVfiNr_YAf0",
+        "w9dydWCETO4",
+        "Ba5wM20816s"
+      ]
+    },
+    {
+      "topico": "quimica-producao",
+      "recorte": "EaD IFPI — processos industriais",
+      "videos": [
+        "g1b-in1Bz6w"
+      ]
+    },
+    {
+      "topico": "quimica-cloro",
+      "recorte": "Indústria de cloro-soda",
+      "videos": [
+        "f7YJo-kuO68"
+      ]
+    },
+    {
+      "topico": "quimica-amonia",
+      "recorte": "Produção de amônia e nitratos, Haber-Bosch e Ostwald",
+      "videos": [
+        "1NzLxC75aAo"
+      ]
+    },
+    {
+      "topico": "quimica-sulfurico",
+      "recorte": "Animação de planta industrial de ácido sulfúrico",
+      "videos": [
+        "7Wlba0adGLA"
+      ]
+    },
+    {
+      "topico": "quimica-metalurgia",
+      "recorte": "Produção de ferro-gusa",
+      "videos": [
+        "MNZsY7X0Nto"
+      ]
+    },
+    {
+      "topico": "quimica-cotidiano-quimico",
+      "recorte": "Segurança de produtos e química no cotidiano",
+      "videos": [
+        "BERJzrq2y7o",
+        "4UmknJcIrv0"
+      ]
+    },
+    {
+      "topico": "quimica-agricultura",
+      "recorte": "Brasil Escola e Conselho Regional de Química — agroquímicos",
+      "videos": [
+        "_MxmrlXXnfo",
+        "SqrP5AP7NDU"
+      ]
+    },
+    {
+      "topico": "quimica-alimentos",
+      "recorte": "PUC-Rio — conservação, aditivos e embalagens",
+      "videos": [
+        "kpd1ZEQGH3M"
+      ]
+    },
+    {
+      "topico": "quimica-ambiente",
+      "recorte": "Poluição ambiental, metais pesados e contaminantes",
+      "videos": [
+        "eZm4ZbsAOnM",
+        "-2BN3umchqc"
+      ]
+    },
+    {
+      "topico": "quimica-tratamento",
+      "recorte": "Valim — tratamento de água, esgoto e poluição",
+      "videos": [
+        "3JkA6sDBXo0",
+        "X-XSPkx_kKM"
+      ]
+    },
+    {
+      "topico": "quimica-atmosfera",
+      "recorte": "Valim — efeito estufa e chuva ácida",
+      "videos": [
+        "gtFvNc_duhI"
+      ]
+    },
+    {
+      "topico": "quimica-fosseis",
+      "recorte": "Michel e Canal Futura — combustíveis fósseis",
+      "videos": [
+        "UkxZzSBX2-w",
+        "pJaqsfic7Tw"
+      ]
+    },
+    {
+      "topico": "quimica-biomassa",
+      "recorte": "Biocombustíveis e combustíveis",
+      "videos": [
+        "dtSF04xmOjE",
+        "PQRRKc73gZ0"
+      ]
+    },
+    {
+      "topico": "quimica-combustao",
+      "recorte": "Combustão completa e incompleta; impactos ambientais",
+      "videos": [
+        "yO7eLzY5H90",
+        "gtFvNc_duhI"
+      ]
+    },
+    {
+      "topico": "quimica-energia-nuclear",
+      "recorte": "ANEEL, Brasil Escola e CDTN — geração nuclear e rejeitos",
+      "videos": [
+        "-zns-0m4Jn8",
+        "jp-DlAAIRbo",
+        "xFj57yREW54"
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "video": "w11T9mtT37s",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "8eSyKnEjNl4",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-386553794b6e456a4e6c34",
+      "autor": "Michel Arthaud — Café com Química"
+    },
+    {
+      "video": "nn2iqM3H4F4",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-6e6e3269714d3348344634",
+      "autor": "Paulo Valim — Química em Ação"
+    },
+    {
+      "video": "VVIUBoydb5Q",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "N_K3kIx88Nc",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-4e5f4b336b497838384e63",
+      "autor": "Marcelão da Química — Marcelo Bria"
+    },
+    {
+      "video": "YUmxEORhOpU",
+      "pesquisaExterna": true,
+      "decisao": "reserva",
+      "motivo": "Mesmo professor e recorte geral, sem diferença pedagógica documentada."
+    },
+    {
+      "video": "GnL4PJ2Zf20",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "MTDNFE2V-As",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "FRtMMJuUMGY",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-4652744d4d4a75554d4759",
+      "autor": "Marcelão da Química — Marcelo Bria"
+    },
+    {
+      "video": "DDNWOVUhGwA",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "eav23HYcowI",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-65617632334859636f7749",
+      "autor": "Gabriel Cabral"
+    },
+    {
+      "video": "PYCojrueX-4",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-5059436f6a727565582d34",
+      "autor": "Gabriel Cabral"
+    },
+    {
+      "video": "C5gpvurYmLc",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "9r4JZCt3uuY",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "B-lnXotoo8Q",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "07bvWNDNBvQ",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "EAfXhd9OkLI",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-454166586864394f6b4c49",
+      "autor": "Paulo Valim — Química em Ação"
+    },
+    {
+      "video": "eqFGa9hcdMc",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-6571464761396863644d63",
+      "autor": "Michel Arthaud — Café com Química"
+    },
+    {
+      "video": "qtXv7BZAIqg",
+      "pesquisaExterna": true,
+      "decisao": "reserva",
+      "motivo": "Mesmo professor e recorte geral, sem diferença pedagógica documentada."
+    },
+    {
+      "video": "AZrwJk4bW1w",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "EV2GchiGwvc",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "JJt2UEBSvlw",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "yBQpKprM8FA",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "Kun8xsd4i1M",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-4b756e387873643469314d",
+      "autor": "Michel Arthaud — Café com Química"
+    },
+    {
+      "video": "B4Cdo9v0tIg",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "MYRJUSPaOtQ",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "yJN6a_mPe6A",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-794a4e36615f6d50653641",
+      "autor": "Paulo Valim — Química em Ação"
+    },
+    {
+      "video": "b2mFXl6ZKbw",
+      "pesquisaExterna": true,
+      "decisao": "reserva",
+      "motivo": "Mesmo professor e recorte geral, sem diferença pedagógica documentada."
+    },
+    {
+      "video": "pjzkrJXieF4",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "YwKXATrA6Z0",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "rApxBwP_ZnA",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-724170784277505f5a6e41",
+      "autor": "Marcelão da Química — Marcelo Bria"
+    },
+    {
+      "video": "CHFwnaBHt04",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-434846776e614248743034",
+      "autor": "Paulo Valim — Química em Ação"
+    },
+    {
+      "video": "qjjpmI2MTfA",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "5uafdMk-C2Q",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "kY0lGDZ4TlI",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "IGnVkgjDNag",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "3j1oeaBxmFk",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-336a316f656142786d466b",
+      "autor": "Marcelão da Química — Marcelo Bria"
+    },
+    {
+      "video": "lHaNpSqdabs",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-6c48614e70537164616273",
+      "autor": "Gabriel Cabral"
+    },
+    {
+      "video": "cAnsgi6v4fk",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-63416e736769367634666b",
+      "autor": "Me Salva!"
+    },
+    {
+      "video": "UfQ60Kw6MxQ",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "gW_2FQrhIIk",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "Q0ngvab3Mns",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "rMkn_MTt2kE",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "O7pvkf8iw5Q",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "Cdo439LrAVo",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "MBDr003b-Wo",
+      "pesquisaExterna": true,
+      "decisao": "reutilizado",
+      "material": "fisica-boaro-clapeyron",
+      "autor": "Professor Boaro"
+    },
+    {
+      "video": "A1VMBLN281o",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-4131564d424c4e3238316f",
+      "autor": "Paulo Valim — Química em Ação"
+    },
+    {
+      "video": "HTJ6y0umtvk",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "fn6TtpW4lOk",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "KtiEiMBpso8",
+      "pesquisaExterna": true,
+      "decisao": "reserva",
+      "motivo": "Introdução a soluções sem confirmação de curvas ou limite de saturação. Preferida a publicação específica sobre coeficiente."
+    },
+    {
+      "video": "4n_t_w2pBoo",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-346e5f745f773270426f6f",
+      "autor": "Gabriel Cabral"
+    },
+    {
+      "video": "yliBypW94j8",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-796c694279705739346a38",
+      "autor": "Paulo Valim — Química em Ação"
+    },
+    {
+      "video": "ej1DiGo0N0o",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-656a314469476f304e306f",
+      "autor": "Michel Arthaud — Café com Química"
+    },
+    {
+      "video": "kAT8meRN-Ow",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-6b4154386d65524e2d4f77",
+      "autor": "Descomplica"
+    },
+    {
+      "video": "FNulB1nPXkQ",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "oWoZ2-kbrZM",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "Cw86a9wZ62I",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-437738366139775a363249",
+      "autor": "Marcelão da Química — Marcelo Bria"
+    },
+    {
+      "video": "QxcKIN8mQv0",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "sfGt9BFnpnw",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "vqN8V7preyE",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-76714e3856377072657945",
+      "autor": "Marcelão da Química — Marcelo Bria"
+    },
+    {
+      "video": "QiGld33Hbjg",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-5169476c64333348626a67",
+      "autor": "Gabriel Cabral"
+    },
+    {
+      "video": "s6AmW3_A6aY",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "BexGMiQwsMY",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "AUEVb0neQe4",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "WKnT2xCb5E0",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-574b6e5432784362354530",
+      "autor": "Paulo Valim — Química em Ação"
+    },
+    {
+      "video": "VdZ_wLGMqIU",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "tGBNGI7HOow",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "XnZillIorzU",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-586e5a696c6c496f727a55",
+      "autor": "Gabriel Cabral"
+    },
+    {
+      "video": "5OiPbKJPSYQ",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-354f6950624b4a50535951",
+      "autor": "Gabriel Cabral"
+    },
+    {
+      "video": "rRew5773YBQ",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-7252657735373733594251",
+      "autor": "Paulo Valim — Química em Ação"
+    },
+    {
+      "video": "uVJ3bCszgNo",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "z6Arv-HtFFA",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "qXEYZzMv3os",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "jP3L9HvnD7k",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "9ULLvdbvmIM",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-39554c4c766462766d494d",
+      "autor": "Michel Arthaud — Café com Química"
+    },
+    {
+      "video": "VYlMJFBrE1c",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "GxxunVpJUjs",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "Mkf6bPHHyz4",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "ljMrOYQZnuE",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "pD5QTqdk3Ig",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "MHXlKduwHa0",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "WiQyD6oh-_w",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "O exemplo do refrigerante é pertinente, mas faltam autoria verificável e tratamento da cinética."
+    },
+    {
+      "video": "AVQld7RLWjk",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "ydsWBNtbDSI",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-79647357424e7462445349",
+      "autor": "Marcelão da Química — Marcelo Bria"
+    },
+    {
+      "video": "kx_bUgNLd_c",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "Qw7GDxqcX6o",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-517737474478716358366f",
+      "autor": "Professor Igor Química"
+    },
+    {
+      "video": "_mTl90t17Tg",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-5f6d546c39307431375467",
+      "autor": "Michel Arthaud — Café com Química"
+    },
+    {
+      "video": "90hIf5vgV84",
+      "pesquisaExterna": true,
+      "decisao": "reserva",
+      "motivo": "Mesmo professor e recorte geral, sem diferença pedagógica documentada."
+    },
+    {
+      "video": "Y-XSAbQAyFc",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-592d585341625141794663",
+      "autor": "Professor Igor Química"
+    },
+    {
+      "video": "kSxqiP4QlFg",
+      "pesquisaExterna": true,
+      "decisao": "reserva",
+      "motivo": "Mesmo professor e recorte geral, sem diferença pedagógica documentada."
+    },
+    {
+      "video": "mpANREWS3xA",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-6d70414e52455753337841",
+      "autor": "Michel Arthaud — Café com Química"
+    },
+    {
+      "video": "k4sFxhKoktA",
+      "pesquisaExterna": true,
+      "decisao": "reserva",
+      "motivo": "Mesmo professor e recorte geral, sem diferença pedagógica documentada."
+    },
+    {
+      "video": "z5GziuQoUxk",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-7a35477a6975516f55786b",
+      "autor": "Paulo Valim — Química em Ação"
+    },
+    {
+      "video": "zCgOHVRVF8I",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-7a43674f48565256463849",
+      "autor": "Me Salva!"
+    },
+    {
+      "video": "vMKDG8yZ9HM",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-764d4b444738795a39484d",
+      "autor": "Paulo Valim — Química em Ação"
+    },
+    {
+      "video": "Ea24T6QQAqo",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-456132345436515141716f",
+      "autor": "Professor Igor Química"
+    },
+    {
+      "video": "v8PhRF9cOeA",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-76385068524639634f6541",
+      "autor": "Professor Igor Química"
+    },
+    {
+      "video": "dA4K4NUiABw",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-6441344b344e5569414277",
+      "autor": "Marcelão da Química — Marcelo Bria"
+    },
+    {
+      "video": "tfOR6rRlbwA",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-74664f523672526c627741",
+      "autor": "Marcelão da Química — Marcelo Bria"
+    },
+    {
+      "video": "R1x8xEk6jrs",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-5231783878456b366a7273",
+      "autor": "Gabriel Cabral"
+    },
+    {
+      "video": "dwta881EnIU",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-64777461383831456e4955",
+      "autor": "Gabriel Cabral"
+    },
+    {
+      "video": "5T_bemKwFVg",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "h5uSHi7BnFo",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "1F5ioc4-UNc",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "97H9LuCX-pQ",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-393748394c7543582d7051",
+      "autor": "Paulo Valim — Química em Ação"
+    },
+    {
+      "video": "z0ZAk4D76Qk",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "XDCV1tqBOgU",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "HbbA9_a09_I",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "vILOOFNyYQs",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-76494c4f4f464e79595173",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/funcoes-organicas-aminas.htm"
+    },
+    {
+      "video": "eK1I3kjfIoI",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "MQxau1D7AVI",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-4d51786175314437415649",
+      "autor": "Marcelão da Química — Marcelo Bria"
+    },
+    {
+      "video": "fWbvlXGDook",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-665762766c5847446f6f6b",
+      "autor": "Michel Arthaud — Café com Química"
+    },
+    {
+      "video": "e_rgqEWu_pw",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-655f7267714557755f7077",
+      "autor": "Marcelão da Química — Marcelo Bria"
+    },
+    {
+      "video": "HewLl0LkJf4",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "3Haq6V34iyA",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-3348617136563334697941",
+      "autor": "Guilherme Goulart"
+    },
+    {
+      "video": "Is2ccahSD5c",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "uyCCIjIKnRc",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "J5eYcDhIZG8",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-4a356559634468495a4738",
+      "autor": "Guilherme Goulart"
+    },
+    {
+      "video": "8BnGUxt22BI",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "OOr_8CMPlBQ",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "iVfiNr_YAf0",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-695666694e725f59416630",
+      "autor": "Paulo Valim — Química em Ação"
+    },
+    {
+      "video": "w9dydWCETO4",
+      "pesquisaExterna": true,
+      "decisao": "reserva",
+      "motivo": "Duas indicações já selecionadas. Falta demonstrar uma abordagem adicional."
+    },
+    {
+      "video": "Ba5wM20816s",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-426135774d323038313673",
+      "autor": "Michel Arthaud — Café com Química"
+    },
+    {
+      "video": "g1b-in1Bz6w",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-6731622d696e31427a3677",
+      "autor": "EaD IFPI"
+    },
+    {
+      "video": "f7YJo-kuO68",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "1NzLxC75aAo",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "7Wlba0adGLA",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Animação industrial sem autoria identificada ou adequação demonstrada ao ensino médio."
+    },
+    {
+      "video": "MNZsY7X0Nto",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "BERJzrq2y7o",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "4UmknJcIrv0",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "_MxmrlXXnfo",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-5f4d786d726c58586e666f",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/a-quimica-dos-agrotoxicos.htm"
+    },
+    {
+      "video": "SqrP5AP7NDU",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-53717250354150374e4455",
+      "autor": "Conselho Regional de Química"
+    },
+    {
+      "video": "kpd1ZEQGH3M",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-6b7064315a45514748334d",
+      "autor": "PUC-Rio"
+    },
+    {
+      "video": "eZm4ZbsAOnM",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "-2BN3umchqc",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "3JkA6sDBXo0",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-334a6b4136734442586f30",
+      "autor": "Paulo Valim — Química em Ação"
+    },
+    {
+      "video": "X-XSPkx_kKM",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-582d5853506b785f6b4b4d",
+      "autor": "Paulo Valim — Química em Ação"
+    },
+    {
+      "video": "gtFvNc_duhI",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-677446764e635f64756849",
+      "autor": "Paulo Valim — Química em Ação"
+    },
+    {
+      "video": "UkxZzSBX2-w",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-556b785a7a534258322d77",
+      "autor": "Michel Arthaud — Café com Química"
+    },
+    {
+      "video": "pJaqsfic7Tw",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-704a617173666963375477",
+      "autor": "Canal Futura"
+    },
+    {
+      "video": "dtSF04xmOjE",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Descrição com carvão vegetal, biogás, etanol e biodiesel, aplicações e impactos. Falta confirmar a autoria."
+    },
+    {
+      "video": "PQRRKc73gZ0",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "yO7eLzY5H90",
+      "pesquisaExterna": true,
+      "decisao": "pendente",
+      "motivo": "Autoria ou canal sem identificação na pesquisa fornecida. Conferir também o escopo individual."
+    },
+    {
+      "video": "-zns-0m4Jn8",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-2d7a6e732d306d344a6e38",
+      "autor": "ANEEL"
+    },
+    {
+      "video": "jp-DlAAIRbo",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-6a702d446c41414952626f",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/lixo-nuclear.htm"
+    },
+    {
+      "video": "xFj57yREW54",
+      "pesquisaExterna": true,
+      "decisao": "incluido",
+      "material": "quimica-video-78466a3537795245573534",
+      "autor": "CDTN"
+    },
+    {
+      "video": "TMQGLstE7BQ",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-544d51474c737445374251",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/propriedades-gerais-e-especificas-da-materia.htm"
+    },
+    {
+      "video": "hbwKwNhIFM4",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-6862774b774e6849464d34",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/substancias-misturas.htm"
+    },
+    {
+      "video": "wO65r7J-BbM",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-774f363572374a2d42624d",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/fenomenos-fisicos-quimicos.htm"
+    },
+    {
+      "video": "it1f914y8Wc",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-6974316639313479385763",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/modelo-atomico-de-thomson.htm"
+    },
+    {
+      "video": "xTVf7YXyhlo",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-7854566637595879686c6f",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/isotopos-isobaros-isotonos-isoeletronicos.htm"
+    },
+    {
+      "video": "3iEpX57NrL4",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-336945705835374e724c34",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/numero-atomico-z.htm"
+    },
+    {
+      "video": "USe44lDpLDI",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-55536534346c44704c4449",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/calculo-massa-atomica.htm"
+    },
+    {
+      "video": "5Qjt7yD-xyo",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-35516a743779442d78796f",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/ligacao-metalica.htm"
+    },
+    {
+      "video": "Ss_n7L9-1-c",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-53735f6e374c392d312d63",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/metais.htm"
+    },
+    {
+      "video": "G1PY70G77a0",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-4731505937304737376130",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/ligacao-ionica.htm"
+    },
+    {
+      "video": "oNc36u8JARI",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-6f4e63333675384a415249",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/polaridade-das-moleculas.htm"
+    },
+    {
+      "video": "mkEDLj5LOKc",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-6d6b45444c6a354c4f4b63",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/geometria-molecular.htm"
+    },
+    {
+      "video": "7Z9CrQ4dVuY",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-375a394372513464567559",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/ligacoes-quimicas-no-enem.htm"
+    },
+    {
+      "video": "yF8o5vTOGc4",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-7946386f3576544f476334",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/balanceamento-equacoes-quimicas.htm"
+    },
+    {
+      "video": "d-5oHTPpS9w",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-642d356f48545070533977",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/lei-lavoisier-leis-ponderais.htm"
+    },
+    {
+      "video": "8k1fYoyomBU",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-386b3166596f796f6d4255",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/lei-proust-leis-ponderais.htm"
+    },
+    {
+      "video": "FxoCJlwhGkA",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-46786f434a6c7768476b41",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/numero-mol-massa-molar.htm"
+    },
+    {
+      "video": "vDLTQ9t2Ar4",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-76444c5451397432417234",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/estequiometria-reagente-limitante-e-reagente-em-excesso.htm"
+    },
+    {
+      "video": "z6aDdlScMkI",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-7a366144646c53634d6b49",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/estequiometria-rendimento.htm"
+    },
+    {
+      "video": "E17LR6pwUJ4",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-4531374c52367077554a34",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/gases-conceitos-importantes-e-caracteristicas-gerais.htm"
+    },
+    {
+      "video": "_LrTKx66Vhs",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-5f4c72544b783636566873",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/equacao-geral-dos-gases.htm"
+    },
+    {
+      "video": "hmIkpgpaKdw",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-686d496b706770614b6477",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/agua.htm"
+    },
+    {
+      "video": "ncxsqi9IY3g",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-6e63787371693949593367",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/tipos-dispersoes.htm"
+    },
+    {
+      "video": "hsXf71QgGdg",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-6873586637315167476467",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/coeficiente-de-solubilidade.htm"
+    },
+    {
+      "video": "ICDKS5EryfQ",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-4943444b53354572796651",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/propriedades-coligativas.htm"
+    },
+    {
+      "video": "FVSJ-emec8w",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-4656534a2d656d65633877",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/lei-de-raoult.htm"
+    },
+    {
+      "video": "j6vVKTO7vaU",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-6a3676564b544f37766155",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/osmose.htm"
+    },
+    {
+      "video": "7jakSw--66k",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-376a616b53772d2d36366b",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/condutividade-eletrica.htm"
+    },
+    {
+      "video": "w7ll6mii0Yo",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-77376c6c366d696930596f",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/reacoes-neutralizacao.htm"
+    },
+    {
+      "video": "OY8pUz_Mh5Y",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-4f593870557a5f4d683559",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/oxidos.htm"
+    },
+    {
+      "video": "u1GTD33WKmg",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-75314754443333574b6d67",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/classificacao-dos-oxidos.htm"
+    },
+    {
+      "video": "RKpBdJnkRoc",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-524b7042644a6e6b526f63",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/entalpia.htm"
+    },
+    {
+      "video": "FZkujpM0ZEo",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-465a6b756a704d305a456f",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/analise-dos-graficos-na-cinetica-quimica.htm"
+    },
+    {
+      "video": "fwxlnnOxoEE",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-6677786c6e6e4f786f4545",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/fatores-que-alteram-velocidade-uma-reacao-quimica.htm"
+    },
+    {
+      "video": "Wz2QLkV9Q98",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-577a32514c6b5639513938",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/equilibrio-quimico.htm"
+    },
+    {
+      "video": "2t4bzyD5g5M",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-327434627a79443567354d",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/montagem-kc.htm"
+    },
+    {
+      "video": "ttiYn8Zwp0o",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-747469596e385a7770306f",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/deslocamento-de-equilibrio.htm"
+    },
+    {
+      "video": "S8cViRZaAJ8",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-5338635669525a61414a38",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/calculo-de-ph-e-poh.htm"
+    },
+    {
+      "video": "QV0ybWlHf8A",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-5156307962576c48663841",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/introducao-quimica-organica.htm"
+    },
+    {
+      "video": "x30F7KJEiCM",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-78333046374b4a4569434d",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/classificacao-das-cadeias-carbonicas.htm"
+    },
+    {
+      "video": "KKVTPThabdc",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-4b4b565450546861626463",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/hidrocarbonetos-funcoes-organicas.htm"
+    },
+    {
+      "video": "Rk5Y2_FvdHY",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-526b3559325f4676644859",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/funcoes-organicas-oxigenadas.htm"
+    },
+    {
+      "video": "25mm6o28TJI",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-32356d6d366f3238544a49",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/proteinas.htm"
+    },
+    {
+      "video": "A2DB3fxFJjk",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-41324442336678464a6a6b",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/enzimas.htm"
+    },
+    {
+      "video": "ENzEJ64Ici8",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-454e7a454a363449636938",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/lipidios.htm"
+    },
+    {
+      "video": "_9CxOYFamb8",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-5f3943784f5946616d6238",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/por-que-nao-misturar-produtos-de-limpeza.htm"
+    },
+    {
+      "video": "ew5UB_8tASA",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-65773555425f3874415341",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/quimica-ambiental.htm"
+    },
+    {
+      "video": "q8stWOJY1I0",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-71387374574f4a59314930",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/poluicao.htm"
+    },
+    {
+      "video": "2_gJKQoXyxo",
+      "pesquisaExterna": false,
+      "decisao": "incluido",
+      "material": "quimica-video-325f674a4b516f5879786f",
+      "autor": "Brasil Escola",
+      "origem": "https://brasilescola.uol.com.br/videos/combustao.htm"
+    },
+    {
+      "video": "xg9q8FQyMi4",
+      "pesquisaExterna": false,
+      "decisao": "reserva",
+      "origem": "https://brasilescola.uol.com.br/videos/entalpia-ou-calor-de-combustao.htm",
+      "motivo": "Calor de combustão é um caso particular. A referência sobre entalpia atende melhor à introdução."
+    },
+    {
+      "video": "mF3wLqNgPOI",
+      "pesquisaExterna": false,
+      "decisao": "reserva",
+      "origem": "https://brasilescola.uol.com.br/videos/calculo-do-kc-e-kp.htm",
+      "motivo": "A menção a rendimento na descrição não esclarece a dependência da composição de equilíbrio. Preferida a construção de Kc."
+    },
+    {
+      "video": "IxxwdxhVXCQ",
+      "pesquisaExterna": false,
+      "decisao": "reserva",
+      "origem": "https://brasilescola.uol.com.br/videos/funcoes-organicas-amidas.htm",
+      "motivo": "A descrição sobre substituição por carbonila é imprecisa. Preferida a leitura que localiza o nitrogênio ligado ao carbono carbonílico."
+    },
+    {
+      "video": "nwaCgHkSCOU",
+      "pesquisaExterna": false,
+      "decisao": "reserva",
+      "origem": "https://brasilescola.uol.com.br/videos/videoaula-sobre-o-que-sao-combustiveis.htm",
+      "motivo": "Panorama de combustíveis sem recorte específico de biomassa."
+    },
+    {
+      "video": "Yp5wkTTYrm4",
+      "pesquisaExterna": false,
+      "decisao": "reserva",
+      "origem": "https://brasilescola.uol.com.br/videos/solubilidade.htm",
+      "motivo": "Exemplo de dissolução semelhante ao já selecionado."
+    },
+    {
+      "video": "vRaARnt4l10",
+      "pesquisaExterna": false,
+      "decisao": "reserva",
+      "origem": "https://brasilescola.uol.com.br/videos/dispersoes.htm",
+      "motivo": "Preferida a comparação explícita dos três tipos de dispersão."
+    },
+    {
+      "video": "vE-BQu-DB28",
+      "pesquisaExterna": false,
+      "decisao": "reserva",
+      "origem": "https://brasilescola.uol.com.br/videos/eletrolise-aquosa.htm",
+      "motivo": "Recorte de eletrólise aquosa em adição às duas aulas gerais. Conferir antes a diferença entre os casos aquoso e ígneo."
+    }
+  ],
+  "leituras": [
+    {
+      "material": "leitura-quimica-composicao",
+      "origem": "https://www.todamateria.com.br/massa-atomica/",
+      "topico": "quimica-massa-atomica"
+    },
+    {
+      "material": "leitura-quimica-mol",
+      "origem": "https://brasilescola.uol.com.br/quimica/mol-numero-avogadro-qual-relacao.htm",
+      "topico": "quimica-mol"
+    },
+    {
+      "material": "leitura-quimica-volume",
+      "origem": "https://www.todamateria.com.br/volume-molar-o-que-e-valor-nas-cntp-e-como-calcular/",
+      "topico": "quimica-avogadro"
+    },
+    {
+      "material": "leitura-quimica-gases",
+      "origem": "https://brasilescola.uol.com.br/quimica/misturas-gasosas.htm",
+      "topico": "quimica-misturas-gasosas"
+    },
+    {
+      "material": "leitura-quimica-agua3",
+      "origem": "https://www.todamateria.com.br/propriedades-da-agua/",
+      "topico": "quimica-agua"
+    },
+    {
+      "material": "leitura-quimica-solu",
+      "origem": "https://www.todamateria.com.br/solubilidade/",
+      "topico": "quimica-solubilidade"
+    },
+    {
+      "material": "leitura-quimica-calculos",
+      "origem": "https://www.todamateria.com.br/propriedades-coligativas/",
+      "topico": "quimica-coligativas"
+    },
+    {
+      "material": "leitura-quimica-equacoes",
+      "origem": "https://brasilescola.uol.com.br/quimica/equacoes-termoquimicas.htm",
+      "topico": "quimica-equacoes-termicas"
+    },
+    {
+      "material": "leitura-quimica-ativacao",
+      "origem": "https://brasilescola.uol.com.br/quimica/energia-ativacao.htm",
+      "topico": "quimica-ativacao"
+    },
+    {
+      "material": "leitura-quimica-refrigerante",
+      "origem": "https://brasilescola.uol.com.br/quimica/equilibrio-quimico-refrigerante-no-estomago.htm",
+      "topico": "quimica-cotidiano"
+    },
+    {
+      "material": "leitura-quimica-oxigenadas",
+      "origem": "https://www.todamateria.com.br/funcoes-oxigenadas/",
+      "topico": "quimica-oxigenados"
+    },
+    {
+      "material": "leitura-quimica-amida",
+      "origem": "https://brasilescola.uol.com.br/quimica/amidas.htm",
+      "topico": "quimica-nitrogenados"
+    },
+    {
+      "material": "leitura-quimica-borracha2",
+      "origem": "https://brasilescola.uol.com.br/quimica/borracha-natural-sintetica.htm",
+      "topico": "quimica-borracha"
+    },
+    {
+      "material": "leitura-quimica-lipidios",
+      "origem": "https://brasilescola.uol.com.br/biologia/lipidios.htm",
+      "topico": "quimica-lipidios"
+    },
+    {
+      "material": "leitura-quimica-cloro4",
+      "origem": "https://brasilescola.uol.com.br/quimica/hidroxido-de-sodio.htm",
+      "topico": "quimica-cloro"
+    },
+    {
+      "material": "leitura-quimica-amoniabrasil",
+      "origem": "https://brasilescola.uol.com.br/quimica/amonia-nh3.htm",
+      "topico": "quimica-amonia"
+    },
+    {
+      "material": "leitura-quimica-nitrico3",
+      "origem": "https://www.infoescola.com/quimica/acido-nitrico/",
+      "topico": "quimica-amonia"
+    },
+    {
+      "material": "leitura-quimica-acido2",
+      "origem": "https://www.todamateria.com.br/acido-sulfurico/",
+      "topico": "quimica-sulfurico"
+    },
+    {
+      "material": "leitura-quimica-gusa",
+      "origem": "https://brasilescola.uol.com.br/quimica/producao-ferro-gusa.htm",
+      "topico": "quimica-metalurgia"
+    },
+    {
+      "material": "leitura-quimica-biomassa",
+      "origem": "https://brasilescola.uol.com.br/geografia/biomassa.htm",
+      "topico": "quimica-biomassa"
+    }
+  ],
+  "outrasReferencias": [
+    {
+      "topico": "quimica-sulfurico",
+      "url": "https://pantheon.ufrj.br/server/api/core/bitstreams/143e7a84-0a96-4d94-bebb-08fdc340a61a/content#page=18",
+      "parecer": "A p. 18 abre um capítulo técnico de análise industrial da UFRJ. Nível e detalhamento operacional inadequados como introdução."
+    },
+    {
+      "topico": "quimica-metalurgia",
+      "url": "https://www.educacao.sp.gov.br/a2sitebox/arquivos/documentos/780.pdf#page=135",
+      "parecer": "Redireciona ao portal da Educação de São Paulo, sem o PDF indicado."
+    },
+    {
+      "topico": "quimica-alimentos",
+      "url": "https://eaulas.usp.br/portal/home.action/video?idItem=34465",
+      "parecer": "HTTP 503. Acesso pendente."
+    },
+    {
+      "topico": "quimica-biomassa",
+      "url": "https://eaulas.usp.br/portal/vmsresources/contents/video?idItem=23914",
+      "parecer": "HTTP 503. Acesso pendente."
+    }
+  ]
+}
