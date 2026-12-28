@@ -10,7 +10,7 @@ O ENEM tem currículos de Matemática e Física. As duas disciplinas têm videoa
 
 A [auditoria de Física de 2026](research/enem/fisica-2026.md) mapeou 87 unidades em 83 tópicos de 17 eixos. O catálogo compartilha as oito competências e 30 habilidades da área de Ciências da Natureza. Abra **ENEM → Física** para navegar e registrar progresso. Consulte os [testes e capturas da etapa 09A](docs/reports/09a-fisica.md).
 
-A [curadoria de Física](docs/reports/09b-curadoria-fisica.md) identificou 103 videoaulas para 70 dos 83 tópicos. A seleção usa descrições institucionais. A reprodução e a revisão audiovisual continuam pendentes.
+A [curadoria de Física](docs/reports/09b1-lacunas-fisica.md) reúne 142 videoaulas para 78 tópicos e dez leituras para 12 tópicos. Cinco tópicos têm apenas leitura. A reprodução e a revisão audiovisual continuam pendentes.
 
 A [auditoria de Matemática do ENEM 2026](research/enem/2026.md) mapeou as 33 unidades identificadas no anexo da matriz para 61 tópicos e subtópicos. O catálogo registra as sete competências e as trinta habilidades da área. A cobertura mede a documentação curricular. A interface permite navegar pelo currículo e marcar tópicos concluídos no navegador.
 

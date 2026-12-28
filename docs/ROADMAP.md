@@ -34,3 +34,7 @@
 ## 09B — Curadoria de Física
 
 [Triagem dos 83 tópicos](reports/09b-curadoria-fisica.md) concluída. Há indicações para 70 tópicos, com suficiência prevista em 44 e parcial em 26. Restam 13 sem indicação, a revisão audiovisual e o banco de questões de Física.
+
+## 09B.1 — Complementação
+
+[Vídeos e leituras de Física](reports/09b1-lacunas-fisica.md). Cinco tópicos ainda sem vídeo.

@@ -23,7 +23,9 @@ const caminho = [{ nome: 'Vestibulares', url: '/' }, { nome: exame.edicao!.nome,
 const pratica = { vestibulares: [exame.id], topicos: [topico.id] }
 const total = filtrar(banco, { ...pratica, secundarios: true }).length
 const parametros = new URLSearchParams({ vestibular: exame.id, topico: topico.id })
-const materiais = materiaisDoTopico(catalogo, topico.id)
+const recursos = materiaisDoTopico(catalogo, topico.id)
+const leituras = recursos.filter(m => m.tipo === 'artigo')
+const materiais = recursos.filter(m => m.tipo !== 'artigo')
 const autorComum = materiais.length > 1 && materiais.every(m => m.autor === materiais[0].autor)
   ? materiais[0].autor : undefined
 const rotulos = {
@@ -83,7 +85,20 @@ const pai = exame.topicos.find(t => t.id === topico.pai)
         )
       })}
     </section>
-  ) : <p class="vazio secundario">Materiais ainda não cadastrados.</p>}
+  ) : !leituras.length && <p class="vazio secundario">Materiais ainda não cadastrados.</p>}
+  {leituras.length > 0 && (
+    <section>
+      <h2>Leitura</h2>
+      <div class="materiais">
+        {leituras.map(m => (
+          <div class="material">
+            <LinkExterno href={m.endereco} nome={m.nome} />
+            <span class="autor secundario">{m.autor}</span>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
   <section>
     <h2>Exercícios</h2>
     {total ? (

@@ -32,6 +32,8 @@ O campo opcional `edicoes[].curricular` recebe true em no máximo uma edição p
 
 ## Materiais
 
+Os artigos são leituras independentes. Registre a publicação original e o método de leitura, sem estado de reprodução. Somente vídeos e playlists entram no parecer de suficiência audiovisual.
+
 Cada registro tem `id`, `nome` da publicação, `tipo`, `autor` (pessoa, canal ou instituição), `endereco`, `direitos`, bloco de `verificacao` e `associacoes`. Informe `fonte` quando houver documento oficial. O endereço admite HTTP(S) ou caminho relativo de PDF sob o acervo. Para `videoaula` e `playlist`, exija `plataforma` e link HTTPS para a publicação. Endereços são únicos, sem credenciais. Fragmentos que identificam aulas diferentes no mesmo módulo são significativos. A apresentação em nova aba é definida pela interface. Mantenha a autoria de cada registro mesmo quando a página agrupar autores iguais.
 
 A coleção estava vazia antes da Etapa 04A. A antiga lista de IDs `materiais[].topicos` deu lugar a uma ou mais associações com `topico`, `prioridade` e `justificativa` pedagógica. Cada par material e tópico é único. Cada tópico admite no máximo um material `principal`, seguido de `alternativa`, `complementar` e `resolucao` (prática com questões resolvidas). Um mesmo material pode ter prioridades distintas por tópico. Os vínculos são independentes de `cobertura`.
