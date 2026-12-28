@@ -4,7 +4,7 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 ## Beta v0.1.0-beta.1
 
-O ENEM tem currículos de Matemática e Física. As duas disciplinas têm videoaulas. As questões disponíveis são de Matemática. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
+O ENEM tem currículos de Matemática e Física. As duas disciplinas têm videoaulas. As listas podem combinar as duas disciplinas. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
 
 ## Estado do projeto
 
@@ -14,7 +14,9 @@ A [curadoria de Física](docs/reports/09b-curadoria-fisica.md) identificou 103 v
 
 A [auditoria de Matemática do ENEM 2026](research/enem/2026.md) mapeou as 33 unidades identificadas no anexo da matriz para 61 tópicos e subtópicos. O catálogo registra as sete competências e as trinta habilidades da área. A cobertura mede a documentação curricular. A interface permite navegar pelo currículo e marcar tópicos concluídos no navegador.
 
-O [índice de questões de Matemática](research/enem/questoes.md) localiza 225 itens das provas regulares do ENEM de 2022 a 2026. Há 224 classificações editoriais e uma pendência. Os gabaritos registram quatro anulações. A página **Listas** permite selecionar 220 questões classificadas com gabarito válido. Há quatro listas prontas com oito questões cada. Os links abrem as provas originais em outra aba, na página indicada. Consulte a [metodologia de conferência](docs/QUESTION_CURATION.md).
+O [índice de questões de Matemática](research/enem/questoes.md) localiza 225 itens das provas regulares do ENEM de 2022 a 2026. Há 224 classificações editoriais e uma pendência. Os gabaritos registram quatro anulações. São 220 questões elegíveis de Matemática.
+
+A [triagem de Natureza](docs/reports/09c-questoes-fisica.md) identifica 225 itens das mesmas provas, dos quais 73 estão disponíveis em Física. **Listas** permite combinar as 293 questões elegíveis ou escolher entre oito PDFs referenciais, quatro por disciplina, com oito questões cada. Os links abrem as provas originais em outra aba, na página indicada. Consulte a [metodologia de conferência](docs/QUESTION_CURATION.md).
 
 A [curadoria de videoaulas de Matemática](docs/reports/08d-curadoria-matematica.md) reúne 181 publicações para os 61 tópicos. Há 59 tópicos com indicação principal e dois apenas com complemento. Pelas descrições institucionais, a suficiência é prevista em 54 tópicos e parcial em sete. A reprodução e a revisão integral das aulas ainda estão pendentes.
 
