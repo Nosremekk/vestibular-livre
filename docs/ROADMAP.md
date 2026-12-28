@@ -43,4 +43,8 @@
 
 ## 09D — Consolidação de Física
 
-[Pesquisa externa, capítulos e revisão de quatro questões](reports/09d-consolidacao-fisica.md). Os 83 tópicos têm indicação de vídeo. Restam 18 pareceres parciais, revisão audiovisual e três itens de Física sem classificação temática. Há 74 questões de Física disponíveis para prática. A próxima etapa prevista é a auditoria curricular de Química.
+[Pesquisa externa, capítulos e revisão de quatro questões](reports/09d-consolidacao-fisica.md). Os 83 tópicos têm indicação de vídeo. Restam 18 pareceres parciais, revisão audiovisual e três itens de Física sem classificação temática. Há 74 questões de Física disponíveis para prática.
+
+## 10A — Currículo de Química
+
+[Auditoria e navegação de Química](reports/10a-quimica.md) com 92 tópicos e progresso independente. O [inventário de busca](../research/enem/10a-topicos.md) orientará a pesquisa externa de aulas em 10B. A incorporação dos resultados em 10C e a classificação temática dos itens de Natureza em 10D permanecem planejadas.

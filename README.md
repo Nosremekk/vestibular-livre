@@ -4,9 +4,11 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 ## Beta v0.1.0-beta.1
 
-O ENEM tem currículos de Matemática e Física. As duas disciplinas têm videoaulas. As listas podem combinar as duas disciplinas. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
+O ENEM tem currículos de Matemática, Física e Química. As videoaulas e as listas de questões estão disponíveis para Matemática e Física. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
 
 ## Estado do projeto
+
+A [auditoria de Química do ENEM 2026](research/enem/quimica-2026.md) mapeou 102 unidades documentais em 92 tópicos de 19 eixos. Em **ENEM → Química**, consulte fontes e registre progresso. O [roteiro para pesquisa de aulas](research/enem/10a-topicos.md) também está disponível em [JSON](research/enem/10a-topicos.json). Consulte o [relatório e as capturas](docs/reports/10a-quimica.md).
 
 A [auditoria de Física de 2026](research/enem/fisica-2026.md) mapeou 87 unidades em 83 tópicos de 17 eixos. O catálogo compartilha as oito competências e 30 habilidades da área de Ciências da Natureza. Abra **ENEM → Física** para navegar e registrar progresso. Consulte os [testes e capturas da etapa 09A](docs/reports/09a-fisica.md).
 
@@ -16,7 +18,7 @@ A [auditoria de Matemática do ENEM 2026](research/enem/2026.md) mapeou as 33 un
 
 O [índice de questões de Matemática](research/enem/questoes.md) localiza 225 itens das provas regulares do ENEM de 2022 a 2026. Há 224 classificações editoriais e uma pendência. Os gabaritos registram quatro anulações. São 220 questões elegíveis de Matemática.
 
-A [triagem de Natureza](research/enem/09c-distribuicao.md) identifica 225 itens das mesmas provas, dos quais 74 estão disponíveis em Física. **Listas** permite combinar as 294 questões elegíveis ou escolher entre oito PDFs referenciais, quatro por disciplina, com oito questões cada. Os links abrem as provas originais em outra aba, na página indicada. Consulte a [metodologia de conferência](docs/QUESTION_CURATION.md).
+A [triagem de Natureza](research/enem/09c-distribuicao.md) identifica 225 itens das mesmas provas, dos quais 74 estão disponíveis em Física. **Listas** permite combinar as 294 questões elegíveis ou escolher entre oito PDFs referenciais, quatro de Matemática e quatro de Física, com oito questões cada. Os links abrem as provas originais em outra aba, na página indicada. Consulte a [metodologia de conferência](docs/QUESTION_CURATION.md).
 
 A [curadoria de videoaulas de Matemática](docs/reports/08d-curadoria-matematica.md) reúne 181 publicações para os 61 tópicos. Há 59 tópicos com indicação principal e dois apenas com complemento. Pelas descrições institucionais, a suficiência é prevista em 54 tópicos e parcial em sete. A reprodução e a revisão integral das aulas ainda estão pendentes.
 
