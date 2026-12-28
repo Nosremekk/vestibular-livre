@@ -65,9 +65,16 @@ class Natureza(unittest.TestCase):
                 self.assertTrue(2 <= item["fonte"]["paginas"][0] <= 16)
                 c = item["classificacao"]
                 if c["estado"] == "classificada":
-                    self.assertIn("fisica", parecer["disciplinas"])
                     self.assertEqual(ficha["revisao"], "classificada")
-                    self.assertTrue(c["principal"].startswith("fisica-"))
+                    for topico in [c["principal"], *c["secundarios"]]:
+                        self.assertIn(topico.split("-")[0], parecer["disciplinas"])
+                    if "quimica" in parecer["disciplinas"]:
+                        temas = [c["principal"], *c["secundarios"]]
+                        vinculo = any(t.startswith("quimica-") for t in temas)
+                        self.assertEqual(vinculo, not ficha.get("pendenciaQuimica"))
+                        self.assertEqual(vinculo, (ano, numero) != (2024, 128))
                 else:
-                    esperado = "ambigua" if "fisica" in parecer["disciplinas"] else "aguardando-curriculo"
+                    if "quimica" in parecer["disciplinas"]:
+                        self.assertIn((ano, numero), [(2023, 123), (2024, 107), (2025, 109)])
+                    esperado = "aguardando-curriculo" if "biologia" in parecer["disciplinas"] else "ambigua"
                     self.assertEqual(ficha["revisao"], esperado)

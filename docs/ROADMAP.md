@@ -51,4 +51,8 @@
 
 ## 10B e 10C — Materiais de Química
 
-[Triagem e integração](reports/10bc-curadoria-quimica.md) de 113 vídeos e 20 leituras. A revisão audiovisual e a busca de aulas para os dez tópicos com apenas leituras continuam pendentes. A etapa 10D prevê classificar os 75 itens de Natureza relacionados a Química, preservando os registros compartilhados.
+[Triagem e integração](reports/10bc-curadoria-quimica.md) de 113 vídeos e 20 leituras. Na entrega inicial, dez tópicos tinham somente leitura.
+
+## 10C.1 a 10E — Consolidação de Química
+
+[Complementação audiovisual, classificação e listas](reports/10c1-10e-quimica.md). Dos 75 itens avaliados, 71 entram na prática de Química, incluindo quatro compartilhados com Física. Quatro listas referenciais estão disponíveis. Permanecem duas lacunas de vídeo, quatro de classificação em Química, a revisão audiovisual e as pendências de direitos e revisão humana.

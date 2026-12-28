@@ -2,6 +2,8 @@
 
 [Inventário de candidatas](10b-fontes-externas.json) · [Escopo curricular](10a-topicos.md) · [Método e resultados](../../docs/reports/10bc-curadoria-quimica.md)
 
+Esta é a avaliação inicial. O [inventário complementar](10c1-fontes.json) registra as decisões posteriores e o [relatório de consolidação](../../docs/reports/10c1-10e-quimica.md) reúne os totais atualizados.
+
 O parecer avalia só o conjunto de vídeos. “Só leitura” identifica a ausência de vídeo selecionado. As indicações com origem remetem ao documento de conferência. As demais dependem da pesquisa externa. Os títulos são rótulos funcionais. Horários indicam capítulos da descrição, sem confirmação de reprodução.
 
 ## Matéria, propriedades e transformações

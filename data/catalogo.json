@@ -19212,7 +19212,7 @@
       "verificacao": {
         "data": "2026-12-28",
         "publicacao": "documentada-externamente",
-        "metodo": "referencia-externa",
+        "metodo": "capitulos",
         "reproducao": "pendente"
       },
       "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
@@ -19220,7 +19220,32 @@
         {
           "topico": "quimica-plasticos",
           "prioridade": "principal",
-          "justificativa": "As propriedades e a reciclagem são pertinentes. Falta verificar a relação entre estrutura e uso de polietileno, poliestireno, PVC, PTFE e náilon."
+          "justificativa": "As propriedades e a reciclagem são pertinentes. Falta verificar a relação entre estrutura e uso de polietileno, poliestireno, PVC, PTFE e náilon.",
+          "capitulos": [
+            {
+              "nome": "Plásticos e reciclagem",
+              "inicioSegundos": 2090
+            }
+          ]
+        },
+        {
+          "topico": "quimica-borracha",
+          "prioridade": "principal",
+          "justificativa": "Os capítulos diferenciam borracha natural, modificação das propriedades e alternativas sintéticas.",
+          "capitulos": [
+            {
+              "nome": "Elastômeros e borracha natural",
+              "inicioSegundos": 1250
+            },
+            {
+              "nome": "Vulcanização",
+              "inicioSegundos": 1353
+            },
+            {
+              "nome": "Borrachas sintéticas",
+              "inicioSegundos": 1668
+            }
+          ]
         }
       ],
       "plataforma": "YouTube"
@@ -19892,6 +19917,424 @@
           "topico": "quimica-energia-nuclear",
           "prioridade": "complementar",
           "justificativa": "Complementa a geração elétrica com a perspectiva institucional do setor nuclear."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-4f3770766b663869773551",
+      "nome": "Hipótese de Avogadro e volume molar",
+      "autor": "Curso Enem Gratuito — Felipe Sobis",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=O7pvkf8iw5Q",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-avogadro",
+          "prioridade": "principal",
+          "justificativa": "A descrição explicita a hipótese e relaciona volume a quantidade de gás."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-56645a5f774c474d714955",
+      "nome": "Equações termoquímicas",
+      "autor": "MundoEdu ENEM — Prof. Camacho",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=VdZ_wLGMqIU",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-equacoes-termicas",
+          "prioridade": "principal",
+          "justificativa": "Introduz a representação da reação com sua variação de entalpia."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-75564a336243737a674e6f",
+      "nome": "Energia de ativação e variação de entalpia",
+      "autor": "Gabriel Cabral",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=uVJ3bCszgNo",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-ativacao",
+          "prioridade": "principal",
+          "justificativa": "Permite distinguir a barreira energética da diferença de energia entre os estados."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-7a364172762d4874464641",
+      "nome": "Energia de ativação em gráficos",
+      "autor": "Kuadro Oficial",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=z6Arv-HtFFA",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-ativacao",
+          "prioridade": "resolucao",
+          "justificativa": "Exercícios de interpretação gráfica após a introdução conceitual."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-4156516c6437524c576a6b",
+      "nome": "Equilíbrio químico em refrigerantes",
+      "autor": "Fernanda Pessoa TV — Pedro Nunes",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=AVQld7RLWjk",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-cotidiano",
+          "prioridade": "complementar",
+          "justificativa": "O exemplo de gás dissolvido é específico de equilíbrio e não abrange toda a cinética."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-62414c3961515572336334",
+      "nome": "História, propriedades e aplicações do ácido sulfúrico",
+      "autor": "Propaga Química",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=bAL9aQUr3c4",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-sulfurico",
+          "prioridade": "complementar",
+          "justificativa": "Divulgação sobre propriedades e usos. A participação de bolsistas da USP Lorena com orientação docente não implica chancela institucional."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-64365075546a7632535149",
+      "nome": "Metalurgia do ferro e oxirredução",
+      "autor": "Johnathan Guimarães",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=d6PuTjv2SQI",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-metalurgia",
+          "prioridade": "principal",
+          "justificativa": "Relaciona a obtenção do ferro à transferência de elétrons."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-4d4e5a73593758304e746f",
+      "nome": "Produção de ferro-gusa",
+      "autor": "Química em Foco",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=MNZsY7X0Nto",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-metalurgia",
+          "prioridade": "complementar",
+          "justificativa": "Exemplo de produto siderúrgico para contextualizar a redução do minério."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-647453463034786d4f6a45",
+      "nome": "Carvão vegetal, biogás, etanol e biodiesel",
+      "autor": "Prof. JP",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=dtSF04xmOjE",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-biomassa",
+          "prioridade": "principal",
+          "justificativa": "A descrição compara aplicações, vantagens e desvantagens de fontes de biomassa."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-4556324763686947777663",
+      "nome": "Propriedades de metais e ligas",
+      "autor": "Química para Vestibulando — Michelle Leal",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=EV2GchiGwvc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-metalica",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta as ligas ao estudo de condução nos metais."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-794251704b70724d384641",
+      "nome": "Formação e propriedades da ligação iônica",
+      "autor": "Descomplica — Professor Alan",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=yBQpKprM8FA",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-ionica",
+          "prioridade": "complementar",
+          "justificativa": "O artigo do responsável vincula o vídeo à transferência de elétrons, complementando o exemplo de condução em solução."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-59774b5841547241365a30",
+      "nome": "Propriedades dos compostos iônicos",
+      "autor": "Química para Vestibulando — Michelle Leal",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=YwKXATrA6Z0",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-aplicacoes",
+          "prioridade": "complementar",
+          "justificativa": "Oferece uma classe de materiais para comparar com as propriedades dos metais."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-67575f324651726849496b",
+      "nome": "Reagente limitante, excesso e rendimento",
+      "autor": "Estuda Mais",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=gW_2FQrhIIk",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-rendimento",
+          "prioridade": "alternativa",
+          "justificativa": "Reúne em uma aula os dois recortes que as indicações anteriores separam."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-48544a367930756d74766b",
+      "nome": "Estrutura e propriedades da água",
+      "autor": "MundoEdu ENEM",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=HTJ6y0umtvk",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-agua",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta o recorte molecular à discussão da importância da água para a vida."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-477878756e56704a556a73",
+      "nome": "Equilíbrio químico em gráficos",
+      "autor": "Química do Sucesso — Carlos André",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=GxxunVpJUjs",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-equilibrio",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta uma representação gráfica à definição do equilíbrio dinâmico."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-6c6a4d724f59515a6e7545",
+      "nome": "Equilíbrio, Kc e Kp",
+      "autor": "TV Oficina — Prof. Pietro",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=ljMrOYQZnuE",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-constante",
+          "prioridade": "complementar",
+          "justificativa": "Inclui a representação por pressões parciais além das concentrações."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-38426e4755787432324249",
+      "nome": "Ácidos graxos e lipídios",
+      "autor": "Curso Enem Gratuito — Larissa Campos",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=8BnGUxt22BI",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-lipidios",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta os ácidos graxos ao enfoque da reserva energética."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-2d32424e33756d63687163",
+      "nome": "Poluição por substâncias não biodegradáveis",
+      "autor": "Me Salva! ENEM",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=-2BN3umchqc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-ambiente",
+          "prioridade": "complementar",
+          "justificativa": "Introduz a persistência dos contaminantes no ambiente."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-794f37654c7a5935483930",
+      "nome": "Combustão completa e incompleta",
+      "autor": "QUIMIKAIRES",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=yO7eLzY5H90",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-combustao",
+          "prioridade": "complementar",
+          "justificativa": "Distingue os produtos da combustão para interpretar a poluição do ar."
         }
       ],
       "plataforma": "YouTube"
@@ -23644,8 +24087,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Oxirredução na degradação do contaminante."
+        "estado": "classificada",
+        "principal": "quimica-redox",
+        "secundarios": [],
+        "justificativa": "Reconhecer a oxidação do contaminante pela transformação dos grupos no esquema de remediação."
       }
     },
     {
@@ -23690,8 +24135,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Incompatibilidade entre reagentes no descarte."
+        "estado": "classificada",
+        "principal": "quimica-cotidiano-quimico",
+        "secundarios": [],
+        "justificativa": "Cruzar classes de substâncias com os riscos de incompatibilidade indicados na tabela de descarte.",
+        "ambiguidade": "A tabela trata de resíduos laboratoriais. O vínculo é com a interpretação de risco químico, sem orientação experimental."
       }
     },
     {
@@ -23738,8 +24186,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Separação de isótopos por diferença de massa."
+        "estado": "classificada",
+        "principal": "quimica-separacao",
+        "secundarios": [
+          "quimica-isotopos"
+        ],
+        "justificativa": "Escolher um método físico de separação a partir da diferença de massa entre espécies isotópicas."
       }
     },
     {
@@ -23798,8 +24250,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Concentração de sacarose após degradação proporcional."
+        "estado": "classificada",
+        "principal": "quimica-concentracao",
+        "secundarios": [],
+        "justificativa": "Comparar o teor de sacarose remanescente aplicando a perda proporcional às concentrações iniciais.",
+        "ambiguidade": "O contexto de fermentação não exige identificar a via metabólica."
       }
     },
     {
@@ -23876,8 +24331,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Ionização conforme pH e constantes ácidas."
+        "estado": "classificada",
+        "principal": "quimica-equilibrio-acido",
+        "secundarios": [
+          "quimica-ph"
+        ],
+        "justificativa": "Comparar o pH do meio aos valores de pKa para prever a forma protonada ou desprotonada de cada grupo."
       }
     },
     {
@@ -23890,8 +24349,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Catálise ácida na hidrólise."
+        "estado": "classificada",
+        "principal": "quimica-catalise",
+        "secundarios": [],
+        "justificativa": "Identificar a regeneração da espécie que acelera a hidrólise no esquema."
       }
     },
     {
@@ -23904,8 +24365,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Estequiometria de titulação."
+        "estado": "classificada",
+        "principal": "quimica-estequiometria",
+        "secundarios": [
+          "quimica-concentracao"
+        ],
+        "justificativa": "Usar a proporção de neutralização do ácido diprótico para converter o consumo de base em concentração em massa."
       }
     },
     {
@@ -23918,8 +24383,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Decaimento isotópico pela meia-vida."
+        "estado": "classificada",
+        "principal": "quimica-decaimento",
+        "secundarios": [],
+        "justificativa": "Deduzir a meia-vida da tabela e aplicar sucessivas reduções à metade."
       }
     },
     {
@@ -23983,8 +24450,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Barreira contra corrosão."
+        "estado": "classificada",
+        "principal": "quimica-aplicacoes",
+        "secundarios": [
+          "quimica-redox"
+        ],
+        "justificativa": "Distinguir a barreira física que evita contato com o oxidante das formas eletroquímicas de proteção."
       }
     },
     {
@@ -24045,8 +24516,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Reação de carbonato com ácido."
+        "estado": "classificada",
+        "principal": "quimica-reacoes",
+        "secundarios": [
+          "quimica-acidos"
+        ],
+        "justificativa": "Relacionar a reação de um carbonato com ácido à identidade do gás liberado."
       }
     },
     {
@@ -24149,8 +24624,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Ação oxidante do ozônio."
+        "estado": "classificada",
+        "principal": "quimica-redox",
+        "secundarios": [],
+        "justificativa": "Reconhecer a ação oxidante responsável pelo risco químico do ozônio."
       }
     },
     {
@@ -24177,8 +24654,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Separação de sólidos em tratamento de água."
+        "estado": "classificada",
+        "principal": "quimica-tratamento",
+        "secundarios": [
+          "quimica-separacao"
+        ],
+        "justificativa": "Distinguir a agregação das partículas da remoção da maior fração de sólidos por sedimentação."
       }
     },
     {
@@ -24221,8 +24702,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Relacionar o ciclo microbiano do nitrogênio à protonação em meio ácido."
+        "estado": "classificada",
+        "principal": "quimica-equilibrio-acido",
+        "secundarios": [
+          "quimica-ph"
+        ],
+        "justificativa": "Relacionar a queda de pH à protonação da amônia entre as espécies do ciclo do nitrogênio."
       }
     },
     {
@@ -24249,8 +24734,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Estrutura de compostos aromáticos."
+        "estado": "classificada",
+        "principal": "quimica-carbono",
+        "secundarios": [],
+        "justificativa": "Localizar o anel benzênico comum às estruturas, independentemente dos substituintes.",
+        "ambiguidade": "O anel caracteriza o núcleo aromático. As moléculas completas não são todas hidrocarbonetos."
       }
     },
     {
@@ -24353,8 +24841,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Comparar a geração de calor por fissão com a queima de combustíveis fósseis exige um tópico de fontes energéticas, além da interação radiação-matéria."
+        "estado": "classificada",
+        "principal": "quimica-energia-nuclear",
+        "secundarios": [
+          "quimica-fissao"
+        ],
+        "justificativa": "Distinguir o calor de origem nuclear daquele produzido pela queima de combustíveis fósseis.",
+        "ambiguidade": "O vínculo cobre a comparação das fontes. A triagem com Física permanece sem um tópico específico dessa disciplina."
       }
     },
     {
@@ -24367,8 +24860,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Dureza da água por sais de cálcio."
+        "estado": "classificada",
+        "principal": "quimica-precipitacao",
+        "secundarios": [
+          "quimica-sais"
+        ],
+        "justificativa": "Associar o cátion da dureza da água à formação de carbonatos e sulfatos pouco solúveis."
       }
     },
     {
@@ -24395,8 +24892,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Fração de água no sal hidratado."
+        "estado": "classificada",
+        "principal": "quimica-estequiometria",
+        "secundarios": [
+          "quimica-mol"
+        ],
+        "justificativa": "Calcular a massa de água incorporada pela razão molar do hidrato e expressar o ganho em relação ao sal anidro.",
+        "ambiguidade": "O denominador é a massa inicial, não a massa do hidrato."
       }
     },
     {
@@ -24483,8 +24985,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Oxidação de álcool secundário a cetona."
+        "estado": "classificada",
+        "principal": "quimica-oxigenados",
+        "secundarios": [
+          "quimica-redox"
+        ],
+        "justificativa": "Identificar o álcool secundário cujo carbono funcional se torna o da carbonila na oxidação.",
+        "ambiguidade": "O recorte é a relação estrutural entre álcool e cetona, sem classificação geral de mecanismos."
       }
     },
     {
@@ -24511,8 +25018,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Deslocamento do equilíbrio por complexação."
+        "estado": "classificada",
+        "principal": "quimica-deslocamento",
+        "secundarios": [],
+        "justificativa": "Prever o aumento da dissolução pela retirada de íons livres por complexação."
       }
     },
     {
@@ -24603,8 +25112,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Gráfico da massa precipitada até esgotar reagente."
+        "estado": "classificada",
+        "principal": "quimica-rendimento",
+        "secundarios": [
+          "quimica-estequiometria"
+        ],
+        "justificativa": "Localizar no gráfico o patamar de massa de precipitado quando o reagente inicialmente em excesso passa a limitar a transformação."
       }
     },
     {
@@ -24731,8 +25244,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Ramificação de hidrocarbonetos e octanagem."
+        "estado": "classificada",
+        "principal": "quimica-hidrocarbonetos",
+        "secundarios": [],
+        "justificativa": "Selecionar pela nomenclatura uma cadeia saturada e ramificada que respeite a faixa de carbonos."
       }
     },
     {
@@ -24779,8 +25294,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Eletronegatividade e caráter iônico."
+        "estado": "classificada",
+        "principal": "quimica-periodicidade",
+        "secundarios": [
+          "quimica-ionica"
+        ],
+        "justificativa": "Comparar eletronegatividades para inferir qual par com o mesmo ânion tem maior caráter iônico."
       }
     },
     {
@@ -24812,7 +25331,7 @@
       },
       "classificacao": {
         "estado": "pendente",
-        "justificativa": "Aguarda currículo. Quiralidade por carbono assimétrico."
+        "justificativa": "A comparação exige reconhecer quiralidade e isomeria espacial. Conectividade das cadeias e identificação de funções não cobrem esse critério."
       }
     },
     {
@@ -24855,8 +25374,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Protonação e solubilidade de aminas."
+        "estado": "classificada",
+        "principal": "quimica-nitrogenados",
+        "secundarios": [
+          "quimica-acidos"
+        ],
+        "justificativa": "Identificar o aumento de caráter iônico de uma amina ao aceitar um próton e relacioná-lo à circulação em meio aquoso."
       }
     },
     {
@@ -24869,8 +25392,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Relacionar bloqueio das transferências de elétrons ao acúmulo de cofator reduzido na respiração."
+        "estado": "classificada",
+        "principal": "quimica-redox",
+        "secundarios": [],
+        "justificativa": "Seguir a transferência de elétrons interrompida no esquema respiratório e identificar a forma reduzida que se acumula."
       }
     },
     {
@@ -24902,8 +25427,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Cruzar lipossolubilidade e composição dos fluidos biológicos."
+        "estado": "classificada",
+        "principal": "quimica-interacoes",
+        "secundarios": [
+          "quimica-lipidios"
+        ],
+        "justificativa": "Inferir em qual fluido a afinidade do soluto pouco polar pela fração lipídica favorece o acúmulo."
       }
     },
     {
@@ -24918,8 +25447,12 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "fisica-conducao",
-        "secundarios": [],
-        "justificativa": "Relacionar baixa condução à conservação térmica e durabilidade ao descarte de polímeros."
+        "secundarios": [
+          "quimica-aplicacoes",
+          "quimica-plasticos"
+        ],
+        "justificativa": "Relacionar baixa condução à conservação térmica e durabilidade ao descarte de polímeros. Relacionar a composição e a reutilização do copo à redução de resíduos plásticos persistentes.",
+        "ambiguidade": "A baixa condução térmica continua como recorte principal de Física. A comparação de materiais justifica o vínculo ambiental."
       }
     },
     {
@@ -24932,8 +25465,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Efeito da concentração de açúcar na densidade da solução."
+        "estado": "classificada",
+        "principal": "quimica-propriedades",
+        "secundarios": [],
+        "justificativa": "Comparar densidades a partir da massa de soluto em volumes equivalentes de bebida."
       }
     },
     {
@@ -24964,8 +25499,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Estrutura de cadeia e biodegradabilidade."
+        "estado": "classificada",
+        "principal": "quimica-saboes",
+        "secundarios": [
+          "quimica-carbono"
+        ],
+        "justificativa": "Identificar a mudança na ramificação da parte hidrofóbica que favorece a biodegradação do detergente."
       }
     },
     {
@@ -25026,8 +25565,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Balanceamento global de semirreações."
+        "estado": "classificada",
+        "principal": "quimica-balanceamento",
+        "secundarios": [
+          "quimica-redox"
+        ],
+        "justificativa": "Compatibilizar as transferências de elétrons antes de somar as semirreações e cancelar espécies comuns."
       }
     },
     {
@@ -25040,8 +25583,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Elemento característico de compostos orgânicos."
+        "estado": "classificada",
+        "principal": "quimica-carbono",
+        "secundarios": [],
+        "justificativa": "Distinguir o papel estrutural do carbono no conceito químico de orgânico do uso agrícola do termo."
       }
     },
     {
@@ -25054,8 +25599,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Reconhecimento de base de Brønsted."
+        "estado": "classificada",
+        "principal": "quimica-acidos",
+        "secundarios": [],
+        "justificativa": "Identificar na fórmula estrutural o grupo que pode ceder um próton a uma base de Brønsted."
       }
     },
     {
@@ -25098,8 +25645,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Concentração em massa e composição do sal."
+        "estado": "classificada",
+        "principal": "quimica-concentracao",
+        "secundarios": [
+          "quimica-mol"
+        ],
+        "justificativa": "Converter o teor de sódio do volume indicado em massa do sal usando a proporção das massas molares."
       }
     },
     {
@@ -25221,8 +25772,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Relacionar afinidade de poluentes apolares ao acúmulo em tecido lipídico."
+        "estado": "classificada",
+        "principal": "quimica-interacoes",
+        "secundarios": [
+          "quimica-lipidios"
+        ],
+        "justificativa": "Relacionar a afinidade dos contaminantes pouco polares pelos lipídios à composição do tecido de acúmulo."
       }
     },
     {
@@ -25252,7 +25807,7 @@
       },
       "classificacao": {
         "estado": "pendente",
-        "justificativa": "Aguarda currículo. Relacionar a acidez requerida pela síntese à fisiologia digestiva."
+        "justificativa": "O enunciado já informa o reagente ácido. O passo decisivo é localizar a secreção gástrica no sistema digestório. Aguardar revisão interdisciplinar sem atribuir pH pelo contexto."
       }
     },
     {
@@ -25335,8 +25890,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Reconhecer no ciclo biológico a transformação redox análoga à nitrificação."
+        "estado": "classificada",
+        "principal": "quimica-redox",
+        "secundarios": [],
+        "justificativa": "Comparar o sentido da variação do estado de oxidação na nitrificação com o das etapas numeradas do ciclo do carbono."
       }
     },
     {
@@ -25349,8 +25906,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Interpretação de emissões em função da mistura combustível."
+        "estado": "classificada",
+        "principal": "quimica-combustao",
+        "secundarios": [],
+        "justificativa": "Ler no gráfico como o excesso de ar altera as emissões relativas de monóxido e dióxido de carbono."
       }
     },
     {
@@ -25377,8 +25936,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Separação de precipitado."
+        "estado": "classificada",
+        "principal": "quimica-separacao",
+        "secundarios": [],
+        "justificativa": "Selecionar a operação física que retém o precipitado e deixa passar a solução."
       }
     },
     {
@@ -25405,8 +25966,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Equilíbrio de dissolução em função do pH."
+        "estado": "classificada",
+        "principal": "quimica-deslocamento",
+        "secundarios": [
+          "quimica-ph"
+        ],
+        "justificativa": "Usar o pH da tabela para prever o sentido do equilíbrio de desmineralização do esmalte."
       }
     },
     {
@@ -25485,8 +26050,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Função orgânica em compostos naturais."
+        "estado": "classificada",
+        "principal": "quimica-oxigenados",
+        "secundarios": [],
+        "justificativa": "Reconhecer a carboxila nas duas representações estruturais, distinguindo-a das demais funções oxigenadas."
       }
     },
     {
@@ -25515,8 +26082,11 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "fisica-radiacao",
-        "secundarios": [],
-        "justificativa": "Associar a emissão luminosa persistente a transições eletrônicas no material."
+        "secundarios": [
+          "quimica-modelos-eletricos"
+        ],
+        "justificativa": "Associar a emissão luminosa persistente a transições eletrônicas no material. Relacionar a emissão após excitação a transições entre níveis eletrônicos.",
+        "ambiguidade": "O modelo de níveis fundamenta a leitura. Não se pretende explicar o sólido dopado pelo modelo do hidrogênio."
       }
     },
     {
@@ -25649,8 +26219,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Conversão de volume molar em massa de combustível."
+        "estado": "classificada",
+        "principal": "quimica-avogadro",
+        "secundarios": [
+          "quimica-misturas-gasosas"
+        ],
+        "justificativa": "Aplicar a fração volumétrica de metano e o volume molar à equivalência energética fornecida, convertendo o resultado em massa."
       }
     },
     {
@@ -25677,8 +26251,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Fração de alumínio no minério."
+        "estado": "classificada",
+        "principal": "quimica-metalurgia",
+        "secundarios": [],
+        "justificativa": "Aplicar a razão entre minério e metal à massa reciclada para avaliar a extração evitada.",
+        "ambiguidade": "O fator é industrial e fornecido diretamente, sem reação a balancear."
       }
     },
     {
@@ -25691,8 +26268,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Superfície disponível para adsorção."
+        "estado": "classificada",
+        "principal": "quimica-aplicacoes",
+        "secundarios": [],
+        "justificativa": "Relacionar a porosidade à superfície disponível para adsorção e à escolha do material filtrante."
       }
     },
     {
@@ -25823,8 +26402,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Purificação por mudança de estado."
+        "estado": "classificada",
+        "principal": "quimica-separacao",
+        "secundarios": [],
+        "justificativa": "Identificar a denominação da água associada à separação de sais dissolvidos.",
+        "ambiguidade": "A retirada dos sais isoladamente não identifica um processo único. A escolha depende das alternativas."
       }
     },
     {
@@ -25893,8 +26475,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Relacionar aquecimento à solubilidade de oxigênio e ao impacto na vida aquática."
+        "estado": "classificada",
+        "principal": "quimica-solubilidade",
+        "secundarios": [],
+        "justificativa": "Relacionar o aquecimento do meio aquático à redução da quantidade de oxigênio que pode permanecer dissolvida."
       }
     },
     {
@@ -25907,8 +26491,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Tradução da notação de fórmulas químicas."
+        "estado": "classificada",
+        "principal": "quimica-formulas",
+        "secundarios": [],
+        "justificativa": "Traduzir a convenção antiga dos símbolos preservando as proporções de átomos nas fórmulas do ácido e do sal."
       }
     },
     {
@@ -25954,7 +26540,7 @@
       },
       "classificacao": {
         "estado": "pendente",
-        "justificativa": "Aguarda currículo. Identificação de descarboxilação."
+        "justificativa": "A tarefa exige nomear a descarboxilação. Reconhecer uma carboxila ou identificar produtos não cobre a classificação dessa reação orgânica."
       }
     },
     {
@@ -25967,8 +26553,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Massa residual por meias-vidas."
+        "estado": "classificada",
+        "principal": "quimica-decaimento",
+        "secundarios": [],
+        "justificativa": "Converter o tempo de armazenamento em número de meias-vidas para estimar a massa residual."
       }
     },
     {
@@ -26044,8 +26632,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Alteração de fórmula pela oxidação de álcool."
+        "estado": "classificada",
+        "principal": "quimica-oxigenados",
+        "secundarios": [
+          "quimica-formulas"
+        ],
+        "justificativa": "Ler o esqueleto do álcool secundário e recalcular os hidrogênios ao representar a cetona.",
+        "ambiguidade": "A relação entre as funções é fornecida. A distinção entre fórmulas exige representar a carbonila."
       }
     },
     {
@@ -26072,8 +26665,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Deslocamento de equilíbrio de cloração."
+        "estado": "classificada",
+        "principal": "quimica-deslocamento",
+        "secundarios": [],
+        "justificativa": "Aplicar a resposta do equilíbrio à alteração da pressão parcial de um reagente gasoso."
       }
     },
     {
@@ -26139,8 +26734,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Neutralização de uma base volátil."
+        "estado": "classificada",
+        "principal": "quimica-neutralizacao",
+        "secundarios": [
+          "quimica-nitrogenados"
+        ],
+        "justificativa": "Relacionar a basicidade da amina à formação de uma espécie iônica menos volátil por protonação."
       }
     },
     {
@@ -26185,8 +26784,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Potencial de pilha em reações de limpeza."
+        "estado": "classificada",
+        "principal": "quimica-potenciais",
+        "secundarios": [],
+        "justificativa": "Combinar os potenciais de redução com o sentido de cada semirreação nas duas transformações da prata."
       }
     },
     {
@@ -26201,8 +26802,12 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "fisica-gases",
-        "secundarios": [],
-        "justificativa": "Obter a quantidade de gás pelo estado termodinâmico antes do cálculo estequiométrico com rendimento."
+        "secundarios": [
+          "quimica-rendimento",
+          "quimica-estequiometria"
+        ],
+        "justificativa": "Obter a quantidade de gás pelo estado termodinâmico antes do cálculo estequiométrico com rendimento. Converter a quantidade total de gases em massa de reagente pela proporção da reação e pelo rendimento informado.",
+        "ambiguidade": "O estado do gás determina a quantidade inicial em mol. Em Química, o rendimento distingue a massa necessária da teórica."
       }
     },
     {
@@ -26231,8 +26836,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Relacionar catálise enzimática à barreira de ativação no perfil energético."
+        "estado": "classificada",
+        "principal": "quimica-catalise",
+        "secundarios": [
+          "quimica-ativacao"
+        ],
+        "justificativa": "Selecionar o perfil energético em que a enzima reduz a barreira sem alterar as energias inicial e final."
       }
     },
     {
@@ -26295,8 +26904,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Estequiometria com excesso de reagente."
+        "estado": "classificada",
+        "principal": "quimica-estequiometria",
+        "secundarios": [
+          "quimica-rendimento"
+        ],
+        "justificativa": "Aplicar a proporção entre metal produzido e redutor e acrescentar o excesso especificado."
       }
     },
     {
@@ -26325,8 +26938,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Afinidade entre óleo e superfícies."
+        "estado": "classificada",
+        "principal": "quimica-saboes",
+        "secundarios": [
+          "quimica-interacoes"
+        ],
+        "justificativa": "Localizar no esquema a região do surfactante cuja afinidade pela fase oleosa permite a retenção."
       }
     },
     {
@@ -26339,8 +26956,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Polaridade das estruturas e solubilidade."
+        "estado": "classificada",
+        "principal": "quimica-interacoes",
+        "secundarios": [
+          "quimica-oxigenados"
+        ],
+        "justificativa": "Comparar as hidroxilas disponíveis para ligações de hidrogênio com a água em estruturas semelhantes."
       }
     },
     {
@@ -26371,8 +26992,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Hidrólise e remoção de produto volátil."
+        "estado": "classificada",
+        "principal": "quimica-propriedades",
+        "secundarios": [],
+        "justificativa": "Relacionar solubilidade e volatilidade à remoção de um produto da transformação durante o processamento do alimento.",
+        "ambiguidade": "A reação é fornecida. Hidrólise de sais não representa a transformação descrita."
       }
     },
     {
@@ -26385,8 +27009,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Identificação da oxidação como transformação química."
+        "estado": "classificada",
+        "principal": "quimica-reacoes",
+        "secundarios": [],
+        "justificativa": "Distinguir oxidação das mudanças físicas numeradas no esquema de dispersão do petróleo."
       }
     },
     {
@@ -26413,8 +27039,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Extração e separação de misturas."
+        "estado": "classificada",
+        "principal": "quimica-separacao",
+        "secundarios": [],
+        "justificativa": "Reconstruir a sequência de operações a partir do solvente, da retenção de partículas e da rotação."
       }
     },
     {
@@ -26514,8 +27142,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Concentração molar da água."
+        "estado": "classificada",
+        "principal": "quimica-concentracao",
+        "secundarios": [
+          "quimica-mol"
+        ],
+        "justificativa": "Obter a concentração molar da água pela massa em um litro e a massa molar, independentemente da amostra."
       }
     },
     {
@@ -26528,8 +27160,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Interações entre grupos funcionais."
+        "estado": "classificada",
+        "principal": "quimica-interacoes",
+        "secundarios": [],
+        "justificativa": "Identificar a região alquílica hidrofóbica para inferir a interação que favorece a agregação."
       }
     },
     {
@@ -26542,8 +27176,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Relacionar emissões de combustão do etanol e incorporação do carbono por fotossíntese."
+        "estado": "classificada",
+        "principal": "quimica-biomassa",
+        "secundarios": [],
+        "justificativa": "Relacionar o balanço de carbono do etanol à incorporação de carbono durante o crescimento vegetal.",
+        "ambiguidade": "A incorporação biológica não garante emissão líquida zero ao longo de toda a cadeia."
       }
     },
     {
@@ -26588,8 +27225,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Separação de éster por polaridade."
+        "estado": "classificada",
+        "principal": "quimica-interacoes",
+        "secundarios": [
+          "quimica-oxigenados"
+        ],
+        "justificativa": "Comparar a afinidade das estruturas pela água para identificar o éster de cadeia longa que permanece na fase orgânica."
       }
     },
     {
@@ -26602,8 +27243,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Distinguir renovabilidade da fonte e dependência climática da geração nuclear exige comparação de fontes ainda sem tópico próprio."
+        "estado": "classificada",
+        "principal": "quimica-energia-nuclear",
+        "secundarios": [],
+        "justificativa": "Distinguir a origem não renovável do combustível nuclear da dependência de vento, insolação ou regime hídrico para geração.",
+        "ambiguidade": "O critério é a fonte primária. A comparação não implica que a operação da usina seja imune ao clima."
       }
     },
     {
@@ -26633,9 +27277,10 @@
         "estado": "classificada",
         "principal": "fisica-fase",
         "secundarios": [
-          "fisica-graficos"
+          "fisica-graficos",
+          "quimica-estados"
         ],
-        "justificativa": "Identificar a fronteira de fases cruzada no aquecimento isobárico da água."
+        "justificativa": "Identificar a fronteira de fases cruzada no aquecimento isobárico da água. Ler o trajeto a pressão constante no diagrama da água e identificar a passagem direta de sólido para vapor."
       }
     },
     {
@@ -26662,8 +27307,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Determinação do número de oxidação."
+        "estado": "classificada",
+        "principal": "quimica-redox",
+        "secundarios": [],
+        "justificativa": "Calcular o número de oxidação do nitrogênio em moléculas e íons considerando a carga total."
       }
     },
     {
@@ -26730,8 +27377,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Contaminação ambiental por descarte de metais."
+        "estado": "classificada",
+        "principal": "quimica-ambiente",
+        "secundarios": [],
+        "justificativa": "Relacionar o descarte de resíduos com metais à migração de contaminantes pelo solo até a água subterrânea."
       }
     },
     {
@@ -26744,8 +27393,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Estequiometria de precipitação com rendimento."
+        "estado": "classificada",
+        "principal": "quimica-rendimento",
+        "secundarios": [
+          "quimica-estequiometria"
+        ],
+        "justificativa": "Conservar a quantidade de cromo nas etapas e aplicar a fração de rendimento à massa teórica do óxido."
       }
     },
     {
@@ -26832,8 +27485,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Energia de combustão por mol de carbono."
+        "estado": "classificada",
+        "principal": "quimica-calor",
+        "secundarios": [
+          "quimica-mol"
+        ],
+        "justificativa": "Normalizar a energia de combustão pelo número de mols de carbono de cada combustível."
       }
     },
     {
@@ -26924,8 +27581,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Densidade de mistura adulterada."
+        "estado": "classificada",
+        "principal": "quimica-propriedades",
+        "secundarios": [],
+        "justificativa": "Relacionar a alteração de massa por volume ao teste de densidade usado para avaliar a adulteração."
       }
     },
     {
@@ -27011,8 +27670,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Identificação de funções orgânicas."
+        "estado": "classificada",
+        "principal": "quimica-oxigenados",
+        "secundarios": [],
+        "justificativa": "Identificar os grupos oxigenados indicados no modelo molecular pela conectividade dos átomos."
       }
     },
     {
@@ -27039,8 +27700,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Equação global de célula a combustível."
+        "estado": "classificada",
+        "principal": "quimica-pilhas",
+        "secundarios": [
+          "quimica-balanceamento"
+        ],
+        "justificativa": "Interpretar o fluxo de elétrons na célula a combustível e combinar as transformações dos eletrodos em uma equação global."
       }
     }
   ],
@@ -31731,6 +32396,62 @@
         "enem-2025-regular-dia2-azul-130",
         "enem-2026-regular-dia2-azul-112"
       ]
+    },
+    {
+      "id": "quimica-geral",
+      "nome": "Química geral e estequiometria",
+      "questoes": [
+        "enem-2026-regular-dia2-azul-92",
+        "enem-2023-regular-dia2-azul-121",
+        "enem-2025-regular-dia2-azul-106",
+        "enem-2024-regular-dia2-azul-97",
+        "enem-2023-regular-dia2-azul-96",
+        "enem-2022-regular-dia2-azul-108",
+        "enem-2025-regular-dia2-azul-131",
+        "enem-2026-regular-dia2-azul-115"
+      ]
+    },
+    {
+      "id": "quimica-fisico-quimica",
+      "nome": "Físico-química",
+      "questoes": [
+        "enem-2026-regular-dia2-azul-121",
+        "enem-2022-regular-dia2-azul-107",
+        "enem-2025-regular-dia2-azul-127",
+        "enem-2023-regular-dia2-azul-104",
+        "enem-2024-regular-dia2-azul-118",
+        "enem-2022-regular-dia2-azul-106",
+        "enem-2025-regular-dia2-azul-124",
+        "enem-2026-regular-dia2-azul-135"
+      ]
+    },
+    {
+      "id": "quimica-organica",
+      "nome": "Química orgânica e biomoléculas",
+      "questoes": [
+        "enem-2022-regular-dia2-azul-131",
+        "enem-2023-regular-dia2-azul-118",
+        "enem-2026-regular-dia2-azul-133",
+        "enem-2023-regular-dia2-azul-102",
+        "enem-2025-regular-dia2-azul-115",
+        "enem-2023-regular-dia2-azul-126",
+        "enem-2025-regular-dia2-azul-134",
+        "enem-2024-regular-dia2-azul-105"
+      ]
+    },
+    {
+      "id": "quimica-ambiental",
+      "nome": "Química ambiental e aplicações",
+      "questoes": [
+        "enem-2022-regular-dia2-azul-126",
+        "enem-2022-regular-dia2-azul-91",
+        "enem-2026-regular-dia2-azul-114",
+        "enem-2024-regular-dia2-azul-135",
+        "enem-2024-regular-dia2-azul-114",
+        "enem-2026-regular-dia2-azul-102",
+        "enem-2023-regular-dia2-azul-93",
+        "enem-2026-regular-dia2-azul-106"
+      ]
     }
   ],
   "revisoesMateriais": [
@@ -32522,7 +33243,7 @@
     {
       "id": "quimica-metalica",
       "suficiencia": "parcial",
-      "justificativa": "A explicação eletrônica e a condução em metais estão indicadas. Faltam ligas e comparação entre ferro, cobre e alumínio."
+      "justificativa": "Metais e ligas estão contemplados. Falta confirmar a comparação de ferro, cobre e alumínio pelo modelo eletrônico."
     },
     {
       "id": "quimica-ionica",
@@ -32602,7 +33323,7 @@
     {
       "id": "quimica-agua",
       "suficiencia": "parcial",
-      "justificativa": "Há contexto sobre seres vivos. A ligação entre geometria, polaridade e propriedades ainda requer conferência audiovisual."
+      "justificativa": "O conjunto inclui estrutura, propriedades e importância biológica. Falta confirmar a explicação por geometria e polaridade."
     },
     {
       "id": "quimica-dispersoes",
@@ -32687,7 +33408,7 @@
     {
       "id": "quimica-constante",
       "suficiencia": "parcial",
-      "justificativa": "A montagem de Kc está identificada. Conferir interpretação da composição no equilíbrio e limites da expressão."
+      "justificativa": "Há expressões por concentração e pressão. Confirmar a interpretação da composição a partir da constante."
     },
     {
       "id": "quimica-deslocamento",
@@ -32807,7 +33528,7 @@
     {
       "id": "quimica-lipidios",
       "suficiencia": "parcial",
-      "justificativa": "A aula apresenta lipídios como reserva energética. Conferir a influência da insaturação nas propriedades físicas de óleos e gorduras."
+      "justificativa": "Ácidos graxos e reserva energética têm indicação. Falta relacionar insaturação às propriedades físicas de óleos e gorduras."
     },
     {
       "id": "quimica-saboes",
@@ -32837,7 +33558,7 @@
     {
       "id": "quimica-ambiente",
       "suficiencia": "parcial",
-      "justificativa": "O panorama ambiental e os tipos de poluição dão contexto. Falta rastrear contaminantes específicos da fonte à exposição e à prevenção."
+      "justificativa": "A persistência dos poluentes complementa o panorama. Confirmar transporte, exposição e prevenção para um mesmo contaminante."
     },
     {
       "id": "quimica-tratamento",
@@ -32856,13 +33577,53 @@
     },
     {
       "id": "quimica-combustao",
-      "suficiencia": "parcial",
-      "justificativa": "Aula sobre combustão e contexto dos impactos atmosféricos. Conferir a relação entre disponibilidade de oxigênio, CO e CO₂."
+      "suficiencia": "prevista",
+      "justificativa": "O conjunto reúne combustão completa e incompleta, poluentes atmosféricos e efeito estufa. Conferir na revisão a distinção entre CO e CO₂."
     },
     {
       "id": "quimica-energia-nuclear",
       "suficiencia": "parcial",
       "justificativa": "Geração e rejeitos contam com referências próprias. Confirmar comparação dos impactos ambientais, benefícios e proteção radiológica."
+    },
+    {
+      "id": "quimica-avogadro",
+      "suficiencia": "prevista",
+      "justificativa": "Hipótese e volume molar explícitos. Na revisão, conferir a comparação a pressão e temperatura iguais e a distinção entre massa e número de moléculas."
+    },
+    {
+      "id": "quimica-equacoes-termicas",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar o efeito dos coeficientes e dos estados físicos no valor e no sinal de ΔH."
+    },
+    {
+      "id": "quimica-ativacao",
+      "suficiencia": "prevista",
+      "justificativa": "A comparação entre barreira e variação de entalpia combina explicação e exercícios com gráficos."
+    },
+    {
+      "id": "quimica-cotidiano",
+      "suficiencia": "parcial",
+      "justificativa": "O refrigerante ilustra o equilíbrio. Falta comparar o tempo de ajuste com a composição final."
+    },
+    {
+      "id": "quimica-borracha",
+      "suficiencia": "prevista",
+      "justificativa": "Os capítulos separam materiais naturais e sintéticos e incluem vulcanização. Conferir a comparação de elasticidade na revisão."
+    },
+    {
+      "id": "quimica-sulfurico",
+      "suficiencia": "parcial",
+      "justificativa": "História, propriedades e aplicações contextualizam o tema. Falta o recorte conceitual das transformações dos óxidos de enxofre."
+    },
+    {
+      "id": "quimica-metalurgia",
+      "suficiencia": "parcial",
+      "justificativa": "Oxirredução e ferro-gusa contextualizam a metalurgia. Faltam beneficiamento, extração e impactos da mineração."
+    },
+    {
+      "id": "quimica-biomassa",
+      "suficiencia": "prevista",
+      "justificativa": "Há fontes de origem vegetal, combustíveis derivados, aplicações e contrastes de vantagens e desvantagens. Conferir a transformação da matéria-prima."
     }
   ],
   "eixos": [

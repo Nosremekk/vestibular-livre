@@ -3,6 +3,7 @@ import test from 'node:test'
 import inventario from '../research/enem/10a-topicos.json' with { type: 'json' }
 import { coberturaDocumental } from '../src/lib/catalogo.ts'
 import { catalogo, exames } from '../src/lib/navegacao.ts'
+import { filtrar } from '../src/lib/listas.ts'
 import { montarBanco } from '../src/lib/pratica.ts'
 
 const quimica = exames.find(e => e.id === 'enem')!.disciplinas.find(d => d.id === 'quimica')!
@@ -49,10 +50,22 @@ test('o roteiro externo corresponde aos tópicos, às fontes e aos requisitos do
   }
 })
 
-test('os filtros de prática ainda não disponibilizam Química', () => {
-  const ids = new Set(quimica.itens.map(t => t.id))
+test('seleciona os vínculos de Química sem duplicar os itens de Física', () => {
   const banco = montarBanco(catalogo)
-  assert.equal(banco.questoes.length, 294)
-  assert.ok(!banco.topicos.some(t => ids.has(t.id)))
-  assert.ok(!banco.disciplinas.some(d => d.id === 'quimica'))
+  const principais = filtrar(banco, { disciplinas: ['quimica'] })
+  const todos = filtrar(banco, { disciplinas: ['quimica'], secundarios: true })
+  assert.equal(principais.length, 67)
+  assert.equal(todos.length, 71)
+  assert.deepEqual(todos.filter(q => !principais.includes(q)).map(q => q.id).sort(), [
+    'enem-2023-regular-dia2-azul-130', 'enem-2024-regular-dia2-azul-125',
+    'enem-2025-regular-dia2-azul-125', 'enem-2026-regular-dia2-azul-108',
+  ])
+  const misto = filtrar(banco, { disciplinas: ['matematica', 'fisica', 'quimica'], secundarios: true })
+  assert.equal(misto.length, 361)
+  assert.equal(new Set(misto.map(q => q.id)).size, misto.length)
+  const f = { anos: [2025], topicos: ['quimica-rendimento'], secundarios: true }
+  assert.deepEqual(filtrar(banco, { ...f, disciplinas: ['fisica'] }), [])
+  const itens = filtrar(banco, { ...f, disciplinas: ['quimica'], eixos: ['quimica-quantidades'] })
+  assert.ok(itens.some(q => q.id === 'enem-2025-regular-dia2-azul-125'))
+  assert.ok(!todos.some(q => q.id === 'enem-2024-regular-dia2-azul-128'))
 })

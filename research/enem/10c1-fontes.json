@@ -1,0 +1,352 @@
+{
+  "recebimento": "2026-12-28",
+  "origem": "Complemento documental do mantenedor com recortes por vídeo e capítulos de Marcelão. Data da pesquisa complementar não informada. Sem reprodução. A decisão por ID substitui a triagem de 10B no recorte indicado.",
+  "videos": [
+    {
+      "video": "O7pvkf8iw5Q",
+      "topico": "quimica-avogadro",
+      "autor": "Curso Enem Gratuito — Felipe Sobis",
+      "recorte": "Hipótese de Avogadro e volume molar",
+      "anterior": "pendente",
+      "decisao": "principal",
+      "motivo": "A descrição explicita a hipótese e relaciona volume a quantidade de gás.",
+      "material": "quimica-video-4f3770766b663869773551"
+    },
+    {
+      "video": "Cdo439LrAVo",
+      "topico": "quimica-avogadro",
+      "autor": "Curso Enem Gratuito",
+      "recorte": "Volume molar dos gases",
+      "anterior": "pendente",
+      "decisao": "reserva",
+      "motivo": "O volume já aparece na introdução do mesmo canal, que também explicita o princípio."
+    },
+    {
+      "video": "VdZ_wLGMqIU",
+      "topico": "quimica-equacoes-termicas",
+      "autor": "MundoEdu ENEM — Prof. Camacho",
+      "recorte": "Equações termoquímicas",
+      "anterior": "pendente",
+      "decisao": "principal",
+      "motivo": "Introduz a representação da reação com sua variação de entalpia.",
+      "material": "quimica-video-56645a5f774c474d714955"
+    },
+    {
+      "video": "uVJ3bCszgNo",
+      "topico": "quimica-ativacao",
+      "autor": "Gabriel Cabral",
+      "recorte": "Energia de ativação e variação de entalpia",
+      "anterior": "pendente",
+      "decisao": "principal",
+      "motivo": "Permite distinguir a barreira energética da diferença de energia entre os estados.",
+      "material": "quimica-video-75564a336243737a674e6f"
+    },
+    {
+      "video": "z6Arv-HtFFA",
+      "topico": "quimica-ativacao",
+      "autor": "Kuadro Oficial",
+      "recorte": "Energia de ativação em gráficos",
+      "anterior": "pendente",
+      "decisao": "resolucao",
+      "motivo": "Exercícios de interpretação gráfica após a introdução conceitual.",
+      "material": "quimica-video-7a364172762d4874464641"
+    },
+    {
+      "video": "AVQld7RLWjk",
+      "topico": "quimica-cotidiano",
+      "autor": "Fernanda Pessoa TV — Pedro Nunes",
+      "recorte": "Equilíbrio químico em refrigerantes",
+      "anterior": "pendente",
+      "decisao": "complementar",
+      "motivo": "O exemplo de gás dissolvido é específico de equilíbrio e não abrange toda a cinética.",
+      "material": "quimica-video-4156516c6437524c576a6b"
+    },
+    {
+      "video": "e_rgqEWu_pw",
+      "topico": "quimica-borracha",
+      "autor": "Marcelão da Química — Marcelo Bria",
+      "recorte": "Elastômeros, vulcanização e plásticos",
+      "anterior": "incluido",
+      "decisao": "principal",
+      "motivo": "Os capítulos diferenciam borracha natural, modificação das propriedades e alternativas sintéticas.",
+      "material": "quimica-video-655f7267714557755f7077"
+    },
+    {
+      "video": "bAL9aQUr3c4",
+      "topico": "quimica-sulfurico",
+      "autor": "Propaga Química",
+      "recorte": "História, propriedades e aplicações do ácido sulfúrico",
+      "anterior": "nova",
+      "decisao": "complementar",
+      "motivo": "Divulgação sobre propriedades e usos. A participação de bolsistas da USP Lorena com orientação docente não implica chancela institucional.",
+      "material": "quimica-video-62414c3961515572336334"
+    },
+    {
+      "video": "d6PuTjv2SQI",
+      "topico": "quimica-metalurgia",
+      "autor": "Johnathan Guimarães",
+      "recorte": "Metalurgia do ferro e oxirredução",
+      "anterior": "nova",
+      "decisao": "principal",
+      "motivo": "Relaciona a obtenção do ferro à transferência de elétrons.",
+      "material": "quimica-video-64365075546a7632535149"
+    },
+    {
+      "video": "MNZsY7X0Nto",
+      "topico": "quimica-metalurgia",
+      "autor": "Química em Foco",
+      "recorte": "Produção de ferro-gusa",
+      "anterior": "pendente",
+      "decisao": "complementar",
+      "motivo": "Exemplo de produto siderúrgico para contextualizar a redução do minério.",
+      "material": "quimica-video-4d4e5a73593758304e746f"
+    },
+    {
+      "video": "dtSF04xmOjE",
+      "topico": "quimica-biomassa",
+      "autor": "Prof. JP",
+      "recorte": "Carvão vegetal, biogás, etanol e biodiesel",
+      "anterior": "pendente",
+      "decisao": "principal",
+      "motivo": "A descrição compara aplicações, vantagens e desvantagens de fontes de biomassa.",
+      "material": "quimica-video-647453463034786d4f6a45"
+    },
+    {
+      "video": "w11T9mtT37s",
+      "topico": "quimica-propriedades",
+      "autor": "Ciência Educa — José Laguna",
+      "recorte": "Propriedades da matéria",
+      "anterior": "pendente",
+      "decisao": "reserva",
+      "motivo": "O recorte geral não acrescenta comparação em condições controladas à aula disponível."
+    },
+    {
+      "video": "VVIUBoydb5Q",
+      "topico": "quimica-misturas",
+      "autor": "Paulo Valim",
+      "recorte": "Substâncias puras, misturas e alotropia",
+      "anterior": "pendente",
+      "decisao": "reserva",
+      "motivo": "O acréscimo sobre alotropia não esclarece a distinção pendente entre componente e fase."
+    },
+    {
+      "video": "GnL4PJ2Zf20",
+      "topico": "quimica-reacoes",
+      "autor": "Ciência Educa — José Laguna",
+      "recorte": "Transformações físicas e químicas",
+      "anterior": "pendente",
+      "decisao": "reserva",
+      "motivo": "Repete a distinção já indicada sem explicitar a avaliação crítica de indícios."
+    },
+    {
+      "video": "9r4JZCt3uuY",
+      "topico": "quimica-isotopos",
+      "autor": "R.C. Ambrosio",
+      "recorte": "Átomos e isótopos",
+      "anterior": "pendente",
+      "decisao": "reserva",
+      "motivo": "Já há duas aulas. O resumo não explicita o cálculo dos nêutrons."
+    },
+    {
+      "video": "B-lnXotoo8Q",
+      "topico": "quimica-massa-atomica",
+      "autor": "Descomplica",
+      "recorte": "Massa atômica, molecular e molar",
+      "anterior": "pendente",
+      "decisao": "reserva",
+      "motivo": "A comparação não explicita a ponderação pela abundância isotópica."
+    },
+    {
+      "video": "EV2GchiGwvc",
+      "topico": "quimica-metalica",
+      "autor": "Química para Vestibulando — Michelle Leal",
+      "recorte": "Propriedades de metais e ligas",
+      "anterior": "pendente",
+      "decisao": "complementar",
+      "motivo": "Acrescenta as ligas ao estudo de condução nos metais.",
+      "material": "quimica-video-4556324763686947777663"
+    },
+    {
+      "video": "JJt2UEBSvlw",
+      "topico": "quimica-ionica",
+      "autor": "Ciência em Ação — Paulo Valim",
+      "recorte": "Ligação iônica",
+      "anterior": "pendente",
+      "decisao": "reserva",
+      "motivo": "O panorama já está coberto e a página indicada retornou HTTP 404.",
+      "paginaConsultada": "https://cienciaemacao.com.br/aula-de-quimica-geral-a-ligacao-ionica/"
+    },
+    {
+      "video": "yBQpKprM8FA",
+      "topico": "quimica-ionica",
+      "autor": "Descomplica — Professor Alan",
+      "recorte": "Formação e propriedades da ligação iônica",
+      "anterior": "pendente",
+      "decisao": "complementar",
+      "motivo": "O artigo do responsável vincula o vídeo à transferência de elétrons, complementando o exemplo de condução em solução.",
+      "paginaConsultada": "https://descomplica.com.br/blog/como-ocorre-a-ligacao-ionica-quais-suas-propriedades/",
+      "material": "quimica-video-794251704b70724d384641"
+    },
+    {
+      "video": "pjzkrJXieF4",
+      "topico": "quimica-aplicacoes",
+      "autor": "Curso Enem Gratuito",
+      "recorte": "Compostos moleculares e covalentes",
+      "anterior": "pendente",
+      "decisao": "reserva",
+      "motivo": "O recorte não especifica comparação de propriedades para escolher materiais."
+    },
+    {
+      "video": "YwKXATrA6Z0",
+      "topico": "quimica-aplicacoes",
+      "autor": "Química para Vestibulando — Michelle Leal",
+      "recorte": "Propriedades dos compostos iônicos",
+      "anterior": "pendente",
+      "decisao": "complementar",
+      "motivo": "Oferece uma classe de materiais para comparar com as propriedades dos metais.",
+      "material": "quimica-video-59774b5841547241365a30"
+    },
+    {
+      "video": "gW_2FQrhIIk",
+      "topico": "quimica-rendimento",
+      "autor": "Estuda Mais",
+      "recorte": "Reagente limitante, excesso e rendimento",
+      "anterior": "pendente",
+      "decisao": "alternativa",
+      "motivo": "Reúne em uma aula os dois recortes que as indicações anteriores separam.",
+      "material": "quimica-video-67575f324651726849496b"
+    },
+    {
+      "video": "HTJ6y0umtvk",
+      "topico": "quimica-agua",
+      "autor": "MundoEdu ENEM",
+      "recorte": "Estrutura e propriedades da água",
+      "anterior": "pendente",
+      "decisao": "complementar",
+      "motivo": "Acrescenta o recorte molecular à discussão da importância da água para a vida.",
+      "material": "quimica-video-48544a367930756d74766b"
+    },
+    {
+      "video": "fn6TtpW4lOk",
+      "topico": "quimica-dispersoes",
+      "autor": "Curso Enem Gratuito",
+      "recorte": "Soluções, coloides e suspensões",
+      "anterior": "pendente",
+      "decisao": "reserva",
+      "motivo": "A aula atual já diferencia as três dispersões."
+    },
+    {
+      "video": "jP3L9HvnD7k",
+      "topico": "quimica-fatores",
+      "autor": "Quimicativou",
+      "recorte": "Fatores cinéticos",
+      "anterior": "pendente",
+      "decisao": "reserva",
+      "motivo": "O resumo não discrimina os efeitos de concentração, pressão e temperatura."
+    },
+    {
+      "video": "GxxunVpJUjs",
+      "topico": "quimica-equilibrio",
+      "autor": "Química do Sucesso — Carlos André",
+      "recorte": "Equilíbrio químico em gráficos",
+      "anterior": "pendente",
+      "decisao": "complementar",
+      "motivo": "Acrescenta uma representação gráfica à definição do equilíbrio dinâmico.",
+      "material": "quimica-video-477878756e56704a556a73"
+    },
+    {
+      "video": "Mkf6bPHHyz4",
+      "topico": "quimica-constante",
+      "autor": "Professor Igor Química",
+      "recorte": "Constante de equilíbrio Kc",
+      "anterior": "pendente",
+      "decisao": "reserva",
+      "motivo": "A montagem da expressão em concentrações já é o foco da indicação principal."
+    },
+    {
+      "video": "ljMrOYQZnuE",
+      "topico": "quimica-constante",
+      "autor": "TV Oficina — Prof. Pietro",
+      "recorte": "Equilíbrio, Kc e Kp",
+      "anterior": "pendente",
+      "decisao": "complementar",
+      "motivo": "Inclui a representação por pressões parciais além das concentrações.",
+      "material": "quimica-video-6c6a4d724f59515a6e7545"
+    },
+    {
+      "video": "HbbA9_a09_I",
+      "topico": "quimica-oxigenados",
+      "autor": "Prof. Guilherme Química",
+      "recorte": "Funções orgânicas oxigenadas",
+      "anterior": "pendente",
+      "decisao": "reserva",
+      "motivo": "O resumo tampouco enumera as funções que faltava conferir."
+    },
+    {
+      "video": "8BnGUxt22BI",
+      "topico": "quimica-lipidios",
+      "autor": "Curso Enem Gratuito — Larissa Campos",
+      "recorte": "Ácidos graxos e lipídios",
+      "anterior": "pendente",
+      "decisao": "complementar",
+      "motivo": "Acrescenta os ácidos graxos ao enfoque da reserva energética.",
+      "material": "quimica-video-38426e4755787432324249"
+    },
+    {
+      "video": "4UmknJcIrv0",
+      "topico": "quimica-cotidiano-quimico",
+      "autor": "TV Brasil",
+      "recorte": "Química no cotidiano",
+      "anterior": "pendente",
+      "decisao": "reserva",
+      "motivo": "Recorte genérico sem indicação de análise de rótulos ou composição."
+    },
+    {
+      "video": "-2BN3umchqc",
+      "topico": "quimica-ambiente",
+      "autor": "Me Salva! ENEM",
+      "recorte": "Poluição por substâncias não biodegradáveis",
+      "anterior": "pendente",
+      "decisao": "complementar",
+      "motivo": "Introduz a persistência dos contaminantes no ambiente.",
+      "material": "quimica-video-2d32424e33756d63687163"
+    },
+    {
+      "video": "yO7eLzY5H90",
+      "topico": "quimica-combustao",
+      "autor": "QUIMIKAIRES",
+      "recorte": "Combustão completa e incompleta",
+      "anterior": "pendente",
+      "decisao": "complementar",
+      "motivo": "Distingue os produtos da combustão para interpretar a poluição do ar.",
+      "material": "quimica-video-794f37654c7a5935483930"
+    },
+    {
+      "video": "f7YJo-kuO68",
+      "topico": "quimica-cloro",
+      "autor": "Prof. Murilo Macedo",
+      "recorte": "Indústria de cloro-soda",
+      "anterior": "pendente",
+      "decisao": "revisao",
+      "motivo": "Aguardar confirmação de nível escolar e abordagem conceitual dos impactos."
+    },
+    {
+      "video": "1NzLxC75aAo",
+      "topico": "quimica-amonia",
+      "autor": "Ciência Química",
+      "recorte": "Amônia e nitratos",
+      "anterior": "pendente",
+      "decisao": "revisao",
+      "motivo": "Falta comprovar nível introdutório e relação conceitual com o ácido nítrico."
+    },
+    {
+      "video": "7Wlba0adGLA",
+      "topico": "quimica-sulfurico",
+      "autor": "Universo do Ensino Tecnológico",
+      "recorte": "Planta industrial de ácido sulfúrico",
+      "anterior": "pendente",
+      "decisao": "revisao",
+      "motivo": "A animação técnica requer revisão de adequação e segurança antes da indicação."
+    }
+  ]
+}

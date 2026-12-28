@@ -65,3 +65,7 @@ Na conferência posterior, valide autoria, ID, nome, horário e condições de a
 Para pesquisas que agrupam vários IDs por assunto, preserve a linha original no inventário e decida por publicação. Um resumo coletivo não comprova quais exemplos aparecem em cada aula. Se faltar autoria, mantenha o ID em pesquisa até identificar o canal ou encontrar a página original. Em caso de sobreposição com outra disciplina, reutilize o registro e avalie o recorte em cada vínculo. Veja as [decisões de Química](../research/enem/10b-topicos.md).
 
 Registre como leitura o texto que preencher parte da lacuna, sem elevar o parecer audiovisual por esse motivo. Em Química, trate demonstrações experimentais como observação didática. Evite indicações para execução doméstica de procedimentos perigosos. Verifique o nível das referências industriais antes de recomendar uma introdução.
+
+### Complementos de pesquisa
+
+Quando o mantenedor recuperar metadados, preserve o inventário da rodada anterior e confronte cada ID com o catálogo antes de criar um registro. No [complemento 10C.1](../research/enem/10c1-fontes.json), a nova decisão vale para o tópico indicado. Para capítulos, registre o início em segundos na associação correspondente. Para uma candidata com autoria esclarecida, registre separadamente se o recorte acrescenta conteúdo, se é redundante ou se ainda requer avaliação de nível e segurança. A identificação do canal por si só não muda a suficiência.

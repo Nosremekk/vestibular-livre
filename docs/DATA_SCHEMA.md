@@ -36,6 +36,8 @@ O [roteiro de 10A](../research/enem/10a-topicos.json) é um arquivo de pesquisa 
 
 O [inventário 10B](../research/enem/10b-fontes-externas.json) mantém em `triagem` os recortes por tópico, inclusive candidatos não selecionados. Cada ID do YouTube aparece uma vez em `videos`, com a decisão editorial. O campo `pesquisaExterna` indica a presença na pesquisa recebida, `origem` registra a página de conferência quando disponível e `material` referencia o catálogo quando adotado. As associações publicadas e os capítulos ficam no catálogo. Consulte `leituras` para artigos adotados e `outrasReferencias` para fontes adicionais não usadas.
 
+O [complemento 10C.1](../research/enem/10c1-fontes.json) preserva a decisão anterior e registra a nova por vídeo e tópico. A prioridade em `decisao` e o ID em `material` indicam adoção. `reserva` indica que o recorte não acrescentou o necessário. `revisao` retém a candidata para análise de adequação. Para evidências externas sem data da busca, a data registra o recebimento e a análise documental.
+
 ## Materiais
 
 Os artigos são leituras independentes. Registre a publicação original e o método de leitura, sem estado de reprodução. Somente vídeos e playlists entram no parecer de suficiência audiovisual.
@@ -79,6 +81,8 @@ Consulte a [metodologia de curadoria](QUESTION_CURATION.md) para conferir os PDF
 Cada arquivo `research/enem/09c-ANO.json` indexa os pareceres pelo ID permanente. O campo `disciplinas` contém rótulos de triagem, sem criar entidades curriculares. Duas ou mais entradas indicam interdisciplinaridade. `motivo` identifica a operação exigida. A ausência de parecer indica triagem pendente no extrator.
 
 Em `revisao`, `aguardando-curriculo` registra a espera por outra disciplina e `ambigua` registra uma correspondência temática insuficiente. Ambas mantêm `classificacao.estado` pendente. Uma ficha `classificada` identifica tópico disponível, mesmo que uma segunda disciplina ainda aguarde currículo. Somente o catálogo validado e o gabarito oficial determinam a elegibilidade. Anulações conservam a triagem e não entram nas listas.
+
+Em 10D, `pendenciaQuimica` na ficha anual registra a lacuna específica quando o item já é elegível por Física, mas não há fundamento para vinculá-lo a Química. A [distribuição por edição, eixo e tópico](../research/enem/10d-questoes.md) identifica o primeiro vínculo químico e distingue sua posição no filtro global. O site continua usando apenas os tópicos do catálogo.
 
 ## Listas e comentários
 

@@ -67,3 +67,11 @@ done
 ```
 
 Compare a classificação com a operação necessária, confira a leitura gráfica e registre divergências. Para uma disciplina futura, revise o parecer e edite a classificação do mesmo ID. Se dois conhecimentos forem indispensáveis, selecione um principal e mantenha os demais como secundários. Não duplique gabaritos, questões ou documentos.
+
+## Revisão de uma disciplina em itens compartilhados
+
+Na [revisão de Química](../research/enem/10d-questoes.md), cruzamos a triagem por ID com as questões e gabaritos do catálogo. Preserve os rótulos de triagem mesmo se o conteúdo de uma disciplina ainda não justificar vínculo temático. Atualize o estado de revisão no inventário anual.
+
+1. Releia o enunciado no caderno conferido, as representações necessárias e o comando. Identifique a operação central e compare com o escopo curricular do tópico. Um contexto científico ou uma informação já fornecida não bastam para classificar.
+2. Respeite o principal já fundamentado. Acrescente o foco da outra disciplina como primeiro secundário dela e, depois, eventuais apoios indispensáveis. Preserve os vínculos anteriores. Se faltar um recorte adequado, registre a lacuna sem apagar a classificação válida.
+3. Conte separadamente itens com principal na disciplina, itens acessíveis apenas com secundários e itens ainda sem vínculo. Confira a união por ID, as anulações e a seleção com outras disciplinas. Os totais por eixo com secundários não são aditivos.

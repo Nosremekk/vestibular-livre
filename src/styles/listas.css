@@ -86,6 +86,9 @@
   #questoes div:last-child { grid-column: 2; text-align: left; margin-top: var(--sm); }
 }
 @media screen and (max-width: 24rem) {
+  #montagem .colunas { margin-top: var(--intervalo); }
+  #montagem .topo h2 { padding-block: var(--md); }
+  #montagem .gerar { padding-top: var(--md); }
   #montagem li { gap: var(--sm); }
   #montagem a[download] svg { display: none; }
 }

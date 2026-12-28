@@ -1,5 +1,7 @@
 # 10B e 10C — Curadoria de Química do ENEM
 
+Este relatório documenta a entrega inicial. Consulte a [reavaliação em 10C.1](10c1-10e-quimica.md) para o estado posterior.
+
 Os 92 tópicos têm material de estudo. Há indicação de vídeo em 82 e somente leitura em dez. A reprodução, o acesso atual sem conta e a revisão audiovisual integral continuam pendentes nos 113 vídeos.
 
 - [Triagem, autoria, origens e decisões por ID](../../research/enem/10b-fontes-externas.json)
