@@ -181,6 +181,8 @@ export function validar(entrada: unknown): Catalogo {
     habilidades.set(h.id, edicao)
   }
   exigirUnicos(dados.habilidades.map(h => [h.fonte.documento, areas.get(h.competencia), h.codigo].join('/')), 'habilidades')
+  const disciplinaObjeto = new Map(dados.objetos.map(o => [o.id, o.disciplina]))
+  const disciplinaTopico = new Map(dados.topicos.map(t => [t.id, t.disciplina]))
   const objetos = new Map(dados.objetos.map(o => [o.id, edicaoDa(o.fonte)]))
   const mapeados = new Set<string>()
   const pares = new Set<string>()
@@ -199,6 +201,9 @@ export function validar(entrada: unknown): Catalogo {
       if (c.tratamento === 'desdobramento' && !c.justificativa) {
         throw Error('Desdobramento sem justificativa em ' + c.id)
       }
+      if (disciplinaObjeto.get(c.objeto) !== disciplinaTopico.get(c.topico)) {
+        throw Error('Objeto de outra disciplina em ' + c.id)
+      }
       const par = c.objeto + '/' + c.topico
       if (pares.has(par)) throw Error('Vínculo duplicado em ' + c.id)
       pares.add(par)
@@ -210,6 +215,9 @@ export function validar(entrada: unknown): Catalogo {
   for (const o of dados.objetos) {
     if (o.revisao === 'pendente' && !o.justificativa) throw Error('Pendência sem justificativa em ' + o.id)
     if (mapeados.has(o.id) !== (o.revisao === 'mapeado')) throw Error('Mapeamento incoerente em ' + o.id)
+  }
+  for (const edicao of dados.edicoes.filter(e => e.curricular)) {
+    if (!dados.cobertura.some(c => c.edicao === edicao.id)) throw Error('Edição curricular sem cobertura')
   }
   const enderecos = new Set<string>()
   const principais = new Set<string>()

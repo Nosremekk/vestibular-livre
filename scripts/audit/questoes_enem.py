@@ -23,8 +23,10 @@ DISCIPLINAS = {"fisica", "quimica", "biologia"}
 def classificar(parecer):
     if parecer is None:
         return {"estado": "pendente"}
-    disciplinas = parecer["disciplinas"]
-    if (not isinstance(disciplinas, list) or not disciplinas or not set(disciplinas) <= DISCIPLINAS
+    if not isinstance(parecer, dict) or not isinstance(parecer.get("motivo"), str):
+        raise ValueError("Parecer sem motivo")
+    disciplinas = parecer.get("disciplinas")
+    if (not isinstance(disciplinas, list) or not disciplinas or any(not isinstance(d, str) or d not in DISCIPLINAS for d in disciplinas)
             or len(set(disciplinas)) != len(disciplinas) or not parecer["motivo"].strip()):
         raise ValueError("Parecer disciplinar inválido")
     return {"estado": "interdisciplinar" if len(disciplinas) > 1 else "disciplinar",
@@ -58,9 +60,13 @@ def extrair(ano, prova, gabarito, area="matematica", pareceres=None):
     faixas = re.findall(r"(\d+)A(\d+)RELATIVASAAREADE([A-Z]+?)ESUASTECNOLOGIAS", normalizar(paginas[0]))
     intervalos = {nome: range(int(i), int(f) + 1) for i, f, nome in faixas}
     numeros = intervalos.get(AREAS[area])
-    if not numeros or len(intervalos) != len(faixas):
+    if (not numeros or len(intervalos) != len(faixas)
+            or any(not faixa for faixa in intervalos.values())
+            or len(set().union(*intervalos.values())) != sum(map(len, intervalos.values()))):
         raise ValueError("Faixa ausente ou ambígua na capa")
     seguinte = any(f.start == numeros.stop for f in intervalos.values())
+    if pareceres is not None and not isinstance(pareceres, dict):
+        raise ValueError("Pareceres devem ser indexados por ID")
     pareceres = dict(pareceres or {})
     inicios = {}
     respostas = {}
