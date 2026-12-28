@@ -19212,7 +19212,7 @@
       "verificacao": {
         "data": "2026-12-28",
         "publicacao": "documentada-externamente",
-        "metodo": "referencia-externa",
+        "metodo": "capitulos",
         "reproducao": "pendente"
       },
       "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
@@ -19220,7 +19220,32 @@
         {
           "topico": "quimica-plasticos",
           "prioridade": "principal",
-          "justificativa": "As propriedades e a reciclagem são pertinentes. Falta verificar a relação entre estrutura e uso de polietileno, poliestireno, PVC, PTFE e náilon."
+          "justificativa": "As propriedades e a reciclagem são pertinentes. Falta verificar a relação entre estrutura e uso de polietileno, poliestireno, PVC, PTFE e náilon.",
+          "capitulos": [
+            {
+              "nome": "Plásticos e reciclagem",
+              "inicioSegundos": 2090
+            }
+          ]
+        },
+        {
+          "topico": "quimica-borracha",
+          "prioridade": "principal",
+          "justificativa": "Os capítulos diferenciam borracha natural, modificação das propriedades e alternativas sintéticas.",
+          "capitulos": [
+            {
+              "nome": "Elastômeros e borracha natural",
+              "inicioSegundos": 1250
+            },
+            {
+              "nome": "Vulcanização",
+              "inicioSegundos": 1353
+            },
+            {
+              "nome": "Borrachas sintéticas",
+              "inicioSegundos": 1668
+            }
+          ]
         }
       ],
       "plataforma": "YouTube"
@@ -19892,6 +19917,424 @@
           "topico": "quimica-energia-nuclear",
           "prioridade": "complementar",
           "justificativa": "Complementa a geração elétrica com a perspectiva institucional do setor nuclear."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-4f3770766b663869773551",
+      "nome": "Hipótese de Avogadro e volume molar",
+      "autor": "Curso Enem Gratuito — Felipe Sobis",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=O7pvkf8iw5Q",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-avogadro",
+          "prioridade": "principal",
+          "justificativa": "A descrição explicita a hipótese e relaciona volume a quantidade de gás."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-56645a5f774c474d714955",
+      "nome": "Equações termoquímicas",
+      "autor": "MundoEdu ENEM — Prof. Camacho",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=VdZ_wLGMqIU",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-equacoes-termicas",
+          "prioridade": "principal",
+          "justificativa": "Introduz a representação da reação com sua variação de entalpia."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-75564a336243737a674e6f",
+      "nome": "Energia de ativação e variação de entalpia",
+      "autor": "Gabriel Cabral",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=uVJ3bCszgNo",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-ativacao",
+          "prioridade": "principal",
+          "justificativa": "Permite distinguir a barreira energética da diferença de energia entre os estados."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-7a364172762d4874464641",
+      "nome": "Energia de ativação em gráficos",
+      "autor": "Kuadro Oficial",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=z6Arv-HtFFA",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-ativacao",
+          "prioridade": "resolucao",
+          "justificativa": "Exercícios de interpretação gráfica após a introdução conceitual."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-4156516c6437524c576a6b",
+      "nome": "Equilíbrio químico em refrigerantes",
+      "autor": "Fernanda Pessoa TV — Pedro Nunes",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=AVQld7RLWjk",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-cotidiano",
+          "prioridade": "complementar",
+          "justificativa": "O exemplo de gás dissolvido é específico de equilíbrio e não abrange toda a cinética."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-62414c3961515572336334",
+      "nome": "História, propriedades e aplicações do ácido sulfúrico",
+      "autor": "Propaga Química",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=bAL9aQUr3c4",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-sulfurico",
+          "prioridade": "complementar",
+          "justificativa": "Divulgação sobre propriedades e usos. A participação de bolsistas da USP Lorena com orientação docente não implica chancela institucional."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-64365075546a7632535149",
+      "nome": "Metalurgia do ferro e oxirredução",
+      "autor": "Johnathan Guimarães",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=d6PuTjv2SQI",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-metalurgia",
+          "prioridade": "principal",
+          "justificativa": "Relaciona a obtenção do ferro à transferência de elétrons."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-4d4e5a73593758304e746f",
+      "nome": "Produção de ferro-gusa",
+      "autor": "Química em Foco",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=MNZsY7X0Nto",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-metalurgia",
+          "prioridade": "complementar",
+          "justificativa": "Exemplo de produto siderúrgico para contextualizar a redução do minério."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-647453463034786d4f6a45",
+      "nome": "Carvão vegetal, biogás, etanol e biodiesel",
+      "autor": "Prof. JP",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=dtSF04xmOjE",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-biomassa",
+          "prioridade": "principal",
+          "justificativa": "A descrição compara aplicações, vantagens e desvantagens de fontes de biomassa."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-4556324763686947777663",
+      "nome": "Propriedades de metais e ligas",
+      "autor": "Química para Vestibulando — Michelle Leal",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=EV2GchiGwvc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-metalica",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta as ligas ao estudo de condução nos metais."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-794251704b70724d384641",
+      "nome": "Formação e propriedades da ligação iônica",
+      "autor": "Descomplica — Professor Alan",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=yBQpKprM8FA",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-ionica",
+          "prioridade": "complementar",
+          "justificativa": "O artigo do responsável vincula o vídeo à transferência de elétrons, complementando o exemplo de condução em solução."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-59774b5841547241365a30",
+      "nome": "Propriedades dos compostos iônicos",
+      "autor": "Química para Vestibulando — Michelle Leal",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=YwKXATrA6Z0",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-aplicacoes",
+          "prioridade": "complementar",
+          "justificativa": "Oferece uma classe de materiais para comparar com as propriedades dos metais."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-67575f324651726849496b",
+      "nome": "Reagente limitante, excesso e rendimento",
+      "autor": "Estuda Mais",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=gW_2FQrhIIk",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-rendimento",
+          "prioridade": "alternativa",
+          "justificativa": "Reúne em uma aula os dois recortes que as indicações anteriores separam."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-48544a367930756d74766b",
+      "nome": "Estrutura e propriedades da água",
+      "autor": "MundoEdu ENEM",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=HTJ6y0umtvk",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-agua",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta o recorte molecular à discussão da importância da água para a vida."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-477878756e56704a556a73",
+      "nome": "Equilíbrio químico em gráficos",
+      "autor": "Química do Sucesso — Carlos André",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=GxxunVpJUjs",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-equilibrio",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta uma representação gráfica à definição do equilíbrio dinâmico."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-6c6a4d724f59515a6e7545",
+      "nome": "Equilíbrio, Kc e Kp",
+      "autor": "TV Oficina — Prof. Pietro",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=ljMrOYQZnuE",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-constante",
+          "prioridade": "complementar",
+          "justificativa": "Inclui a representação por pressões parciais além das concentrações."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-38426e4755787432324249",
+      "nome": "Ácidos graxos e lipídios",
+      "autor": "Curso Enem Gratuito — Larissa Campos",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=8BnGUxt22BI",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-lipidios",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta os ácidos graxos ao enfoque da reserva energética."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-2d32424e33756d63687163",
+      "nome": "Poluição por substâncias não biodegradáveis",
+      "autor": "Me Salva! ENEM",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=-2BN3umchqc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-ambiente",
+          "prioridade": "complementar",
+          "justificativa": "Introduz a persistência dos contaminantes no ambiente."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-794f37654c7a5935483930",
+      "nome": "Combustão completa e incompleta",
+      "autor": "QUIMIKAIRES",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=yO7eLzY5H90",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-combustao",
+          "prioridade": "complementar",
+          "justificativa": "Distingue os produtos da combustão para interpretar a poluição do ar."
         }
       ],
       "plataforma": "YouTube"
@@ -32522,7 +32965,7 @@
     {
       "id": "quimica-metalica",
       "suficiencia": "parcial",
-      "justificativa": "A explicação eletrônica e a condução em metais estão indicadas. Faltam ligas e comparação entre ferro, cobre e alumínio."
+      "justificativa": "Metais e ligas estão contemplados. Falta confirmar a comparação de ferro, cobre e alumínio pelo modelo eletrônico."
     },
     {
       "id": "quimica-ionica",
@@ -32602,7 +33045,7 @@
     {
       "id": "quimica-agua",
       "suficiencia": "parcial",
-      "justificativa": "Há contexto sobre seres vivos. A ligação entre geometria, polaridade e propriedades ainda requer conferência audiovisual."
+      "justificativa": "O conjunto inclui estrutura, propriedades e importância biológica. Falta confirmar a explicação por geometria e polaridade."
     },
     {
       "id": "quimica-dispersoes",
@@ -32687,7 +33130,7 @@
     {
       "id": "quimica-constante",
       "suficiencia": "parcial",
-      "justificativa": "A montagem de Kc está identificada. Conferir interpretação da composição no equilíbrio e limites da expressão."
+      "justificativa": "Há expressões por concentração e pressão. Confirmar a interpretação da composição a partir da constante."
     },
     {
       "id": "quimica-deslocamento",
@@ -32807,7 +33250,7 @@
     {
       "id": "quimica-lipidios",
       "suficiencia": "parcial",
-      "justificativa": "A aula apresenta lipídios como reserva energética. Conferir a influência da insaturação nas propriedades físicas de óleos e gorduras."
+      "justificativa": "Ácidos graxos e reserva energética têm indicação. Falta relacionar insaturação às propriedades físicas de óleos e gorduras."
     },
     {
       "id": "quimica-saboes",
@@ -32837,7 +33280,7 @@
     {
       "id": "quimica-ambiente",
       "suficiencia": "parcial",
-      "justificativa": "O panorama ambiental e os tipos de poluição dão contexto. Falta rastrear contaminantes específicos da fonte à exposição e à prevenção."
+      "justificativa": "A persistência dos poluentes complementa o panorama. Confirmar transporte, exposição e prevenção para um mesmo contaminante."
     },
     {
       "id": "quimica-tratamento",
@@ -32856,13 +33299,53 @@
     },
     {
       "id": "quimica-combustao",
-      "suficiencia": "parcial",
-      "justificativa": "Aula sobre combustão e contexto dos impactos atmosféricos. Conferir a relação entre disponibilidade de oxigênio, CO e CO₂."
+      "suficiencia": "prevista",
+      "justificativa": "O conjunto reúne combustão completa e incompleta, poluentes atmosféricos e efeito estufa. Conferir na revisão a distinção entre CO e CO₂."
     },
     {
       "id": "quimica-energia-nuclear",
       "suficiencia": "parcial",
       "justificativa": "Geração e rejeitos contam com referências próprias. Confirmar comparação dos impactos ambientais, benefícios e proteção radiológica."
+    },
+    {
+      "id": "quimica-avogadro",
+      "suficiencia": "prevista",
+      "justificativa": "Hipótese e volume molar explícitos. Na revisão, conferir a comparação a pressão e temperatura iguais e a distinção entre massa e número de moléculas."
+    },
+    {
+      "id": "quimica-equacoes-termicas",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar o efeito dos coeficientes e dos estados físicos no valor e no sinal de ΔH."
+    },
+    {
+      "id": "quimica-ativacao",
+      "suficiencia": "prevista",
+      "justificativa": "A comparação entre barreira e variação de entalpia combina explicação e exercícios com gráficos."
+    },
+    {
+      "id": "quimica-cotidiano",
+      "suficiencia": "parcial",
+      "justificativa": "O refrigerante ilustra o equilíbrio. Falta comparar o tempo de ajuste com a composição final."
+    },
+    {
+      "id": "quimica-borracha",
+      "suficiencia": "prevista",
+      "justificativa": "Os capítulos separam materiais naturais e sintéticos e incluem vulcanização. Conferir a comparação de elasticidade na revisão."
+    },
+    {
+      "id": "quimica-sulfurico",
+      "suficiencia": "parcial",
+      "justificativa": "História, propriedades e aplicações contextualizam o tema. Falta o recorte conceitual das transformações dos óxidos de enxofre."
+    },
+    {
+      "id": "quimica-metalurgia",
+      "suficiencia": "parcial",
+      "justificativa": "Oxirredução e ferro-gusa contextualizam a metalurgia. Faltam beneficiamento, extração e impactos da mineração."
+    },
+    {
+      "id": "quimica-biomassa",
+      "suficiencia": "prevista",
+      "justificativa": "Há fontes de origem vegetal, combustíveis derivados, aplicações e contrastes de vantagens e desvantagens. Conferir a transformação da matéria-prima."
     }
   ],
   "eixos": [
