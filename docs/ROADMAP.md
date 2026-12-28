@@ -29,9 +29,11 @@
 
 ## 09A — Currículo de Física
 
-[Mapeamento de Física e adaptações para múltiplas disciplinas](reports/09a-fisica.md). Navegação e progresso disponíveis no build. As candidatas a videoaulas e a triagem de Natureza são preliminares. Aulas e banco de questões de Física ficam para revisão posterior.
+[Mapeamento de Física e adaptações para múltiplas disciplinas](reports/09a-fisica.md). Navegação e progresso disponíveis no build. A etapa identificou candidatas a videoaulas e preparou a extração de Natureza.
 
-## 09B — Curadoria de Física
+## 09B e 09C — Materiais e questões de Física
+
+[Triagem de Natureza](reports/09c-questoes-fisica.md) com 225 itens inventariados, 73 elegíveis para Física e quatro listas referenciais. As pendências de classificação dependem de revisão temática ou currículo futuro. O parágrafo a seguir registra a situação anterior, ao fim de 09B.
 
 [Triagem dos 83 tópicos](reports/09b-curadoria-fisica.md) concluída. Há indicações para 70 tópicos, com suficiência prevista em 44 e parcial em 26. Restam 13 sem indicação, a revisão audiovisual e o banco de questões de Física.
 

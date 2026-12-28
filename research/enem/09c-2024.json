@@ -1,0 +1,322 @@
+{
+  "enem-2024-regular-dia2-azul-91": {
+    "disciplinas": [
+      "fisica"
+    ],
+    "motivo": "Identificar a conversão de energia cinética na deformação da estrutura.",
+    "revisao": "classificada"
+  },
+  "enem-2024-regular-dia2-azul-92": {
+    "disciplinas": [
+      "quimica"
+    ],
+    "motivo": "Balanceamento global de semirreações.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-93": {
+    "disciplinas": [
+      "quimica"
+    ],
+    "motivo": "Elemento característico de compostos orgânicos.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-94": {
+    "disciplinas": [
+      "quimica"
+    ],
+    "motivo": "Reconhecimento de base de Brønsted.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-95": {
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivo": "Identificação de genes transcritos.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-96": {
+    "disciplinas": [
+      "fisica"
+    ],
+    "motivo": "Corrigir o deslocamento do centro de massa acrescentando massa no lado oposto.",
+    "revisao": "classificada"
+  },
+  "enem-2024-regular-dia2-azul-97": {
+    "disciplinas": [
+      "quimica"
+    ],
+    "motivo": "Concentração em massa e composição do sal.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-98": {
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivo": "Evolução dos anexos embrionários.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-99": {
+    "disciplinas": [
+      "fisica"
+    ],
+    "motivo": "Comparar mudanças de frequência por movimento relativo do emissor e do refletor.",
+    "revisao": "classificada"
+  },
+  "enem-2024-regular-dia2-azul-100": {
+    "disciplinas": [
+      "fisica"
+    ],
+    "motivo": "Localizar a imagem real formada por duas reflexões entre focos conjugados.",
+    "revisao": "classificada"
+  },
+  "enem-2024-regular-dia2-azul-101": {
+    "disciplinas": [
+      "fisica"
+    ],
+    "motivo": "Ler a distância limite para o nível sonoro mínimo acima do ruído.",
+    "revisao": "classificada"
+  },
+  "enem-2024-regular-dia2-azul-102": {
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivo": "Desnaturação térmica de enzimas do alimento.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-103": {
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivo": "Desenvolvimento do tubo polínico.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-104": {
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivo": "Alteração ambiental e vetores de doenças.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-105": {
+    "disciplinas": [
+      "biologia",
+      "quimica"
+    ],
+    "motivo": "Relacionar afinidade de poluentes apolares ao acúmulo em tecido lipídico.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-106": {
+    "disciplinas": [
+      "fisica"
+    ],
+    "motivo": "Identificar o bloqueio da transmissão de raios X por componentes do equipamento.",
+    "revisao": "classificada"
+  },
+  "enem-2024-regular-dia2-azul-107": {
+    "disciplinas": [
+      "biologia",
+      "quimica"
+    ],
+    "motivo": "Relacionar a acidez requerida pela síntese à fisiologia digestiva.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-108": {
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivo": "Sucessão de comunidades.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-109": {
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivo": "Metabolismo das fibras musculares.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-110": {
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivo": "Mimetismo e predação.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-111": {
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivo": "Muda do exoesqueleto.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-112": {
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivo": "Herança recessiva ligada ao X.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-113": {
+    "disciplinas": [
+      "biologia",
+      "quimica"
+    ],
+    "motivo": "Reconhecer no ciclo biológico a transformação redox análoga à nitrificação.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-114": {
+    "disciplinas": [
+      "quimica"
+    ],
+    "motivo": "Interpretação de emissões em função da mistura combustível.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-115": {
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivo": "Citoesqueleto e formação de pseudópodes.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-116": {
+    "disciplinas": [
+      "quimica"
+    ],
+    "motivo": "Separação de precipitado.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-117": {
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivo": "Comunicação reprodutiva de anfíbios.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-118": {
+    "disciplinas": [
+      "quimica"
+    ],
+    "motivo": "Equilíbrio de dissolução em função do pH.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-119": {
+    "disciplinas": [
+      "fisica"
+    ],
+    "motivo": "Compor velocidades para compensar a correnteza e somar tempos por trecho.",
+    "revisao": "classificada"
+  },
+  "enem-2024-regular-dia2-azul-120": {
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivo": "Proliferação de linfócitos e neoplasia.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-121": {
+    "disciplinas": [
+      "fisica"
+    ],
+    "motivo": "Compor normal e atrito no contato com o chão para determinar a direção da força exercida pela superfície.",
+    "revisao": "classificada"
+  },
+  "enem-2024-regular-dia2-azul-122": {
+    "disciplinas": [
+      "fisica"
+    ],
+    "motivo": "Reconhecer o isolamento térmico que reduz a perda de calor do interior.",
+    "revisao": "classificada"
+  },
+  "enem-2024-regular-dia2-azul-123": {
+    "disciplinas": [
+      "quimica"
+    ],
+    "motivo": "Função orgânica em compostos naturais.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-124": {
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivo": "Dependência de oxigênio em culturas.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-125": {
+    "disciplinas": [
+      "fisica",
+      "quimica"
+    ],
+    "motivo": "Associar a emissão luminosa persistente a transições eletrônicas no material.",
+    "revisao": "classificada"
+  },
+  "enem-2024-regular-dia2-azul-126": {
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivo": "Reconhecimento de antígenos na vacinação.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-127": {
+    "disciplinas": [
+      "fisica"
+    ],
+    "motivo": "Escolher o traçado que respeita a blindagem e o campo na superfície condutora.",
+    "revisao": "classificada"
+  },
+  "enem-2024-regular-dia2-azul-128": {
+    "disciplinas": [
+      "fisica",
+      "quimica"
+    ],
+    "motivo": "Interpretar a separação de cargas entre íons e elétrons na geração de tensão.",
+    "revisao": "classificada"
+  },
+  "enem-2024-regular-dia2-azul-129": {
+    "disciplinas": [
+      "fisica"
+    ],
+    "motivo": "Comparar o calor absorvido pela água à energia elétrica fornecida.",
+    "revisao": "classificada"
+  },
+  "enem-2024-regular-dia2-azul-130": {
+    "disciplinas": [
+      "fisica"
+    ],
+    "motivo": "Identificar em diagrama de pressão e volume a expansão que produz trabalho útil.",
+    "revisao": "classificada"
+  },
+  "enem-2024-regular-dia2-azul-131": {
+    "disciplinas": [
+      "fisica"
+    ],
+    "motivo": "Verificar polarização dos diodos e limitação de corrente em cada ramo.",
+    "revisao": "classificada"
+  },
+  "enem-2024-regular-dia2-azul-132": {
+    "disciplinas": [
+      "fisica"
+    ],
+    "motivo": "Localizar o ponto de corrente nula igualando potenciais de dois divisores de tensão.",
+    "revisao": "classificada"
+  },
+  "enem-2024-regular-dia2-azul-133": {
+    "disciplinas": [
+      "quimica"
+    ],
+    "motivo": "Conversão de volume molar em massa de combustível.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-134": {
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivo": "Remoção de metais por fitoextração.",
+    "revisao": "aguardando-curriculo"
+  },
+  "enem-2024-regular-dia2-azul-135": {
+    "disciplinas": [
+      "quimica"
+    ],
+    "motivo": "Fração de alumínio no minério.",
+    "revisao": "aguardando-curriculo"
+  }
+}

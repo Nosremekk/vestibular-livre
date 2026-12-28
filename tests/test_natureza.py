@@ -35,3 +35,39 @@ class Natureza(unittest.TestCase):
                 prova[2] = "Questão 97"
                 with self.assertRaisesRegex(ValueError, "área seguinte"):
                     extrair(2026, pdf, pdf, "natureza")
+
+    def test_inventarios_e_gabaritos(self):
+        import json
+        raiz = Path(__file__).resolve().parents[1]
+        catalogo = json.loads((raiz / "data/catalogo.json").read_text())
+        questoes = {q["id"]: q for q in catalogo["questoes"]}
+        respostas = {g["questao"]: g for g in catalogo["gabaritos"]}
+        self.assertEqual(len(questoes), 450)
+        self.assertEqual(set(questoes), set(respostas))
+        # Coluna de Natureza dos gabaritos oficiais. Hífen indica anulação.
+        colunas = {
+            2022: "ADBADABEABCEEEACCBDDADDCBBCCAEBAEBEBEACCCDDDE",
+            2023: "DBEABDABDCACDBECDDDBCAAABBACCCADEBECCCEDAEEED",
+            2024: "BCEAACDEDCAAEDDDEBBDDBECCAEDBBAAACCAEE-CBBCED",
+            2025: "DDCDCBDDCDAEAAEAECEEBDBBCCDCBBBD-BBDCEAEE-ABA",
+            2026: "CCCBCCDECECEBDEACCDAEDECBADDDCBBDCEBAABCEAAAE",
+        }
+        for ano, coluna in colunas.items():
+            registros = json.loads((raiz / f"research/enem/09c-{ano}.json").read_text())
+            self.assertEqual(len(registros), 45)
+            for numero, letra in enumerate(coluna, 91):
+                chave = f"enem-{ano}-regular-dia2-azul-{numero}"
+                ficha = registros[chave]
+                parecer = classificar(ficha)
+                self.assertEqual(respostas[chave].get("resposta", "-"), letra)
+                item = questoes[chave]
+                self.assertEqual(item["numero"], numero)
+                self.assertTrue(2 <= item["fonte"]["paginas"][0] <= 16)
+                c = item["classificacao"]
+                if c["estado"] == "classificada":
+                    self.assertIn("fisica", parecer["disciplinas"])
+                    self.assertEqual(ficha["revisao"], "classificada")
+                    self.assertTrue(c["principal"].startswith("fisica-"))
+                else:
+                    esperado = "ambigua" if "fisica" in parecer["disciplinas"] else "aguardando-curriculo"
+                    self.assertEqual(ficha["revisao"], esperado)

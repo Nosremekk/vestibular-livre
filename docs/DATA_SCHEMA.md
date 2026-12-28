@@ -66,6 +66,12 @@ Informe `edicoes[].ano` como inteiro de quatro dígitos nas edições com cadern
 
 Consulte a [metodologia de curadoria](QUESTION_CURATION.md) para conferir os PDFs. Uma ocorrência histórica no índice não gera automaticamente uma associação em `cobertura`.
 
+### Triagem de Natureza
+
+Cada arquivo `research/enem/09c-ANO.json` indexa os pareceres pelo ID permanente. O campo `disciplinas` contém rótulos de triagem, sem criar entidades curriculares. Duas ou mais entradas indicam interdisciplinaridade. `motivo` identifica a operação exigida. A ausência de parecer indica triagem pendente no extrator.
+
+Em `revisao`, `aguardando-curriculo` registra a espera por outra disciplina e `ambigua` registra uma correspondência temática insuficiente. Ambas mantêm `classificacao.estado` pendente. Uma ficha `classificada` identifica tópico disponível, mesmo que uma segunda disciplina ainda aguarde currículo. Somente o catálogo validado e o gabarito oficial determinam a elegibilidade. Anulações conservam a triagem e não entram nas listas.
+
 ## Listas e comentários
 
 `listas[]` exige `id`, `nome` e `questoes` com um ou mais IDs distintos na ordem de apresentação. Cada questão deve estar classificada e ter gabarito válido. Títulos de assuntos, documentos, números e respostas são resolvidos pelo ID durante a geração. Listas personalizadas não alteram o catálogo.

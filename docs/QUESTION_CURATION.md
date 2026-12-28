@@ -45,3 +45,25 @@ Para incorporar um lote, reutilize ou crie a edição, identifique o par de docu
 ## Direitos e localização
 
 Use a URL da prova com o fragmento `#page=N` e indique ano, caderno e número para leitores que ignoram o fragmento. O índice não incorpora os PDFs, textos, alternativas ou ilustrações. A publicação no acervo não resolve os direitos das obras citadas. Para eventual hospedagem na VPS, verifique a autorização ou outra base jurídica para o documento e os elementos de terceiros, preserve créditos e condições e arquive os comprovantes fora do Git. Use o [acervo separado](DEPLOYMENT_NGINX.md#acervo-autorizado) somente depois dessa análise. Em caso de dúvida, mantenha o link institucional conforme a [política de conteúdo](CONTENT_POLICY.md).
+
+## Reconferência de Natureza em 09C
+
+Os [pareceres anuais](reports/09c-questoes-fisica.md) preservam a triagem fora do catálogo. Para confrontar as duas áreas com os documentos oficiais já identificados, use uma pasta temporária com os dez PDFs do caderno 7. Na raiz do projeto, execute em Bash com a variável `pasta` definida.
+
+```sh
+set -e
+for ano in 2022 2023 2024 2025 2026; do
+  prova="$pasta/${ano}_PV_impresso_D2_CD7.pdf"
+  chave="$pasta/${ano}_GB_impresso_D2_CD7.pdf"
+  for area in matematica natureza; do
+    args=()
+    if [ "$area" = natureza ]; then
+      args=(--pareceres "research/enem/09c-$ano.json")
+    fi
+    python scripts/audit/questoes_enem.py "$ano" "$prova" "$chave" \
+      --area "$area" "${args[@]}" --conferir data/catalogo.json > "$pasta/$ano-$area.json"
+  done
+done
+```
+
+Compare a classificação com a operação necessária, confira a leitura gráfica e registre divergências. Para uma disciplina futura, revise o parecer e edite a classificação do mesmo ID. Se dois conhecimentos forem indispensáveis, selecione um principal e mantenha os demais como secundários. Não duplique gabaritos, questões ou documentos.
