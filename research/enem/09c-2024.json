@@ -11,21 +11,21 @@
       "quimica"
     ],
     "motivo": "Balanceamento global de semirreações.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-93": {
     "disciplinas": [
       "quimica"
     ],
     "motivo": "Elemento característico de compostos orgânicos.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-94": {
     "disciplinas": [
       "quimica"
     ],
     "motivo": "Reconhecimento de base de Brønsted.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-95": {
     "disciplinas": [
@@ -46,7 +46,7 @@
       "quimica"
     ],
     "motivo": "Concentração em massa e composição do sal.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-98": {
     "disciplinas": [
@@ -103,7 +103,7 @@
       "quimica"
     ],
     "motivo": "Relacionar afinidade de poluentes apolares ao acúmulo em tecido lipídico.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-106": {
     "disciplinas": [
@@ -161,14 +161,14 @@
       "quimica"
     ],
     "motivo": "Reconhecer no ciclo biológico a transformação redox análoga à nitrificação.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-114": {
     "disciplinas": [
       "quimica"
     ],
     "motivo": "Interpretação de emissões em função da mistura combustível.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-115": {
     "disciplinas": [
@@ -182,7 +182,7 @@
       "quimica"
     ],
     "motivo": "Separação de precipitado.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-117": {
     "disciplinas": [
@@ -196,7 +196,7 @@
       "quimica"
     ],
     "motivo": "Equilíbrio de dissolução em função do pH.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-119": {
     "disciplinas": [
@@ -231,7 +231,7 @@
       "quimica"
     ],
     "motivo": "Função orgânica em compostos naturais.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-124": {
     "disciplinas": [
@@ -268,7 +268,8 @@
       "quimica"
     ],
     "motivo": "Interpretar a separação de cargas entre íons e elétrons na geração de tensão.",
-    "revisao": "classificada"
+    "revisao": "classificada",
+    "pendenciaQuimica": "A interação eletrostática de elétrons com cátions produz tensão. Não há reação de pilha demonstrada nem determinação da carga de um íon. Manter só o vínculo de Física."
   },
   "enem-2024-regular-dia2-azul-129": {
     "disciplinas": [
@@ -303,7 +304,7 @@
       "quimica"
     ],
     "motivo": "Conversão de volume molar em massa de combustível.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-134": {
     "disciplinas": [
@@ -317,6 +318,6 @@
       "quimica"
     ],
     "motivo": "Fração de alumínio no minério.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   }
 }

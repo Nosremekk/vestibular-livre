@@ -7,11 +7,11 @@ import { apresentar, filtrar, ordenar, predefinida, resumo } from '../src/lib/li
 
 const banco = montarBanco(catalogo)
 
-test('restringe a prática às 294 questões válidas e classificadas', () => {
-  assert.equal(banco.questoes.length, 294)
-  assert.equal(new Set(banco.questoes.map(q => q.id)).size, 294)
+test('restringe a prática às 361 questões válidas e classificadas', () => {
+  assert.equal(banco.questoes.length, 361)
+  assert.equal(new Set(banco.questoes.map(q => q.id)).size, 361)
   assert.deepEqual(banco.vestibulares.map(v => v.id), ['enem'])
-  assert.deepEqual(banco.disciplinas.map(d => d.id), ['matematica', 'fisica'])
+  assert.deepEqual(banco.disciplinas.map(d => d.id), ['matematica', 'fisica', 'quimica'])
   assert.equal(filtrar(banco, { anos: [] }).length, 0)
   assert.equal(filtrar(banco, { vestibulares: ['unesp'] }).length, 0)
   const excluidas = catalogo.gabaritos.filter(g => g.situacao === 'anulada').map(g => g.questao)
@@ -128,12 +128,12 @@ test('seleção de Natureza combina áreas, eixos, anos e vínculos sem duplica�
   }
 })
 
-test('a revisão inclui o espalhamento uma vez e mantém as três lacunas fora da prática', () => {
+test('mantém espalhamento em Física e usa apenas Química para as duas fontes de energia', () => {
   const itens = filtrar(banco, { anos: [2026], topicos: ['fisica-radiacao'], secundarios: true })
   assert.equal(itens.filter(q => q.id === 'enem-2026-regular-dia2-azul-132').length, 1)
-  for (const [ano, n] of [[2023, 93], [2026, 106], [2026, 134]]) {
-    const id = 'enem-' + ano + '-regular-dia2-azul-' + n
-    assert.equal(catalogo.questoes.find(q => q.id === id)?.classificacao.estado, 'pendente')
-    assert.ok(!banco.questoes.some(q => q.id === id))
-  }
+  const energia = filtrar(banco, { topicos: ['quimica-energia-nuclear'] })
+  assert.deepEqual(energia.map(q => q.id).sort(), [
+    'enem-2023-regular-dia2-azul-93', 'enem-2026-regular-dia2-azul-106',
+  ])
+  assert.ok(!banco.questoes.some(q => q.id === 'enem-2026-regular-dia2-azul-134'))
 })

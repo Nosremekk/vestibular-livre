@@ -79,6 +79,7 @@ Consulte a [metodologia de curadoria](QUESTION_CURATION.md) para conferir os PDF
 Cada arquivo `research/enem/09c-ANO.json` indexa os pareceres pelo ID permanente. O campo `disciplinas` contém rótulos de triagem, sem criar entidades curriculares. Duas ou mais entradas indicam interdisciplinaridade. `motivo` identifica a operação exigida. A ausência de parecer indica triagem pendente no extrator.
 
 Em `revisao`, `aguardando-curriculo` registra a espera por outra disciplina e `ambigua` registra uma correspondência temática insuficiente. Ambas mantêm `classificacao.estado` pendente. Uma ficha `classificada` identifica tópico disponível, mesmo que uma segunda disciplina ainda aguarde currículo. Somente o catálogo validado e o gabarito oficial determinam a elegibilidade. Anulações conservam a triagem e não entram nas listas.
+Em 10D, `pendenciaQuimica` na ficha anual registra a lacuna específica quando o item já é elegível por Física, mas não há fundamento para vinculá-lo a Química. A [distribuição por edição, eixo e tópico](../research/enem/10d-questoes.md) identifica o primeiro vínculo químico e distingue sua posição no filtro global. O site continua usando apenas os tópicos do catálogo.
 
 ## Listas e comentários
 
