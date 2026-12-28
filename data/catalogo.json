@@ -16288,6 +16288,11 @@
           "topico": "fisica-gases",
           "prioridade": "complementar",
           "justificativa": "Continua a sequência com a equação de estado."
+        },
+        {
+          "topico": "quimica-gases-ideais",
+          "prioridade": "principal",
+          "justificativa": "A equação de Clapeyron é comum às disciplinas. Confirmar conversão de massa em mol e consistência das unidades em problemas químicos."
         }
       ]
     },
@@ -16953,6 +16958,2943 @@
           ]
         }
       ]
+    },
+    {
+      "id": "quimica-video-544d51474c737445374251",
+      "nome": "Videoaula sobre propriedades gerais e específicas da matéria",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=TMQGLstE7BQ",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-propriedades",
+          "prioridade": "principal",
+          "justificativa": "A descrição distingue propriedades gerais e específicas. Conferir exemplos de comparação nas mesmas condições."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-386553794b6e456a4e6c34",
+      "nome": "Estados físicos",
+      "autor": "Michel Arthaud — Café com Química",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=8eSyKnEjNl4",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-estados",
+          "prioridade": "principal",
+          "justificativa": "O recorte cita estados físicos. Faltam evidências de mudanças de fase e leitura de curvas térmicas."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-6e6e3269714d3348344634",
+      "nome": "Substâncias simples e compostas",
+      "autor": "Paulo Valim — Química em Ação",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=nn2iqM3H4F4",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-substancias",
+          "prioridade": "principal",
+          "justificativa": "A classificação indicada coincide com a distinção pelo número de elementos químicos."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-6862774b774e6849464d34",
+      "nome": "Videoaula sobre Substâncias e Misturas",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=hbwKwNhIFM4",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-misturas",
+          "prioridade": "principal",
+          "justificativa": "As referências distinguem substâncias e misturas. Confirmar a diferença entre componente e fase antes da separação."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-4e5f4b336b497838384e63",
+      "nome": "Misturas e métodos de separação",
+      "autor": "Marcelão da Química — Marcelo Bria",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=N_K3kIx88Nc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-misturas",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona os tipos de mistura à etapa de separação."
+        },
+        {
+          "topico": "quimica-separacao",
+          "prioridade": "principal",
+          "justificativa": "Há métodos de separação. Falta confirmar como escolher e ordenar técnicas conforme as propriedades da mistura."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-774f363572374a2d42624d",
+      "nome": "Videoaula sobre fenômenos físicos e químicos",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=wO65r7J-BbM",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-reacoes",
+          "prioridade": "principal",
+          "justificativa": "A distinção entre mudanças físicas e químicas não garante análise crítica de indícios como bolhas ou mudança de cor."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-4652744d4d4a75554d4759",
+      "nome": "Evolução dos modelos atômicos",
+      "autor": "Marcelão da Química — Marcelo Bria",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=FRtMMJuUMGY",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "capitulos",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-modelos",
+          "prioridade": "principal",
+          "justificativa": "O capítulo identifica a proposta de Dalton.",
+          "capitulos": [
+            {
+              "nome": "Modelo de Dalton",
+              "inicioSegundos": 874
+            }
+          ]
+        },
+        {
+          "topico": "quimica-modelos-eletricos",
+          "prioridade": "complementar",
+          "justificativa": "Os capítulos retomam Rutherford e Bohr depois da introdução a Thomson.",
+          "capitulos": [
+            {
+              "nome": "Modelo de Rutherford",
+              "inicioSegundos": 1926
+            },
+            {
+              "nome": "Modelo de Bohr",
+              "inicioSegundos": 2652
+            }
+          ]
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-6974316639313479385763",
+      "nome": "Videoaula sobre Modelo atômico de Thomson",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=it1f914y8Wc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-modelos-eletricos",
+          "prioridade": "principal",
+          "justificativa": "Começar pela natureza elétrica da matéria e pela contribuição de Thomson."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-65617632334859636f7749",
+      "nome": "Estrutura atômica",
+      "autor": "Gabriel Cabral",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=eav23HYcowI",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-estrutura",
+          "prioridade": "principal",
+          "justificativa": "O par indicado articula estrutura e comparação entre átomo neutro e íons."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-5059436f6a727565582d34",
+      "nome": "Átomo neutro e íons",
+      "autor": "Gabriel Cabral",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=PYCojrueX-4",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-estrutura",
+          "prioridade": "complementar",
+          "justificativa": "A comparação entre átomo neutro e íons ajuda a interpretar a carga."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-7854566637595879686c6f",
+      "nome": "Videoaula sobre isótopos, isóbaros, isótonos e isoeletrônicos",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=xTVf7YXyhlo",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-isotopos",
+          "prioridade": "principal",
+          "justificativa": "A comparação de espécies e o número atômico estão documentados. Conferir a notação de massa e o cálculo de nêutrons."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-336945705835374e724c34",
+      "nome": "Videoaula sobre Número atômico (Z)",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=3iEpX57NrL4",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-isotopos",
+          "prioridade": "complementar",
+          "justificativa": "Retoma o número atômico para distinguir elementos de isótopos."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-55536534346c44704c4449",
+      "nome": "Videoaula sobre Cálculo da Massa Atômica",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=USe44lDpLDI",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-massa-atomica",
+          "prioridade": "principal",
+          "justificativa": "A página indica cálculo de massa atômica. A ponderação por abundâncias está comprovada só na leitura."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "leitura-quimica-composicao",
+      "nome": "Massa atômica",
+      "autor": "Toda Matéria",
+      "tipo": "artigo",
+      "endereco": "https://www.todamateria.com.br/massa-atomica/",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-massa-atomica",
+          "prioridade": "complementar",
+          "justificativa": "A média ponderada usa a massa de cada isótopo e sua abundância relativa."
+        }
+      ]
+    },
+    {
+      "id": "quimica-video-454166586864394f6b4c49",
+      "nome": "Tabela periódica",
+      "autor": "Paulo Valim — Química em Ação",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=EAfXhd9OkLI",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-tabela",
+          "prioridade": "principal",
+          "justificativa": "A referência identifica a tabela. Confirmar localização por número atômico, grupos e períodos."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-6571464761396863644d63",
+      "nome": "Propriedades periódicas",
+      "autor": "Michel Arthaud — Café com Química",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=eqFGa9hcdMc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-periodicidade",
+          "prioridade": "principal",
+          "justificativa": "O panorama não especifica se compara raio atômico e eletronegatividade em grupos e períodos."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-35516a743779442d78796f",
+      "nome": "Videoaula sobre Ligação metálica",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=5Qjt7yD-xyo",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-metalica",
+          "prioridade": "principal",
+          "justificativa": "A explicação eletrônica e a condução em metais estão indicadas. Faltam ligas e comparação entre ferro, cobre e alumínio."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-53735f6e374c392d312d63",
+      "nome": "Videoaula sobre metais",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Ss_n7L9-1-c",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-metalica",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona condução elétrica e emprego dos metais no cotidiano."
+        },
+        {
+          "topico": "quimica-aplicacoes",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona condução elétrica e emprego dos metais no cotidiano."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-4731505937304737376130",
+      "nome": "Videoaula sobre Ligação Iônica",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=G1PY70G77a0",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-ionica",
+          "prioridade": "principal",
+          "justificativa": "O exemplo do sal em água associa íons e condução. Conferir retículo, sólido e estado fundido."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-4b756e387873643469314d",
+      "nome": "Ligação covalente",
+      "autor": "Michel Arthaud — Café com Química",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Kun8xsd4i1M",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-covalente",
+          "prioridade": "principal",
+          "justificativa": "O tema é pertinente. Verificar representações de Lewis e o conjunto de moléculas do anexo."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-6f4e63333675384a415249",
+      "nome": "Videoaula sobre Polaridade das moléculas",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=oNc36u8JARI",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-polaridade",
+          "prioridade": "principal",
+          "justificativa": "A soma dos dipolos e o arranjo dos ligantes e pares livres permitem trabalhar forma e polaridade."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-6d6b45444c6a354c4f4b63",
+      "nome": "Videoaula sobre geometria molecular",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=mkEDLj5LOKc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-polaridade",
+          "prioridade": "complementar",
+          "justificativa": "Apoia a análise do dipolo resultante com o arranjo dos ligantes."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-794a4e36615f6d50653641",
+      "nome": "Forças intermoleculares",
+      "autor": "Paulo Valim — Química em Ação",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=yJN6a_mPe6A",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-interacoes",
+          "prioridade": "principal",
+          "justificativa": "Falta confirmar a comparação entre London, dipolos e ligações de hidrogênio aplicada à ebulição e à solubilidade."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-375a394372513464567559",
+      "nome": "Videoaula sobre ligações químicas no Enem",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=7Z9CrQ4dVuY",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-aplicacoes",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona ligações e propriedades, como base para a escolha de materiais."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-724170784277505f5a6e41",
+      "nome": "Fórmulas e nomenclatura de íons",
+      "autor": "Marcelão da Química — Marcelo Bria",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=rApxBwP_ZnA",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-formulas",
+          "prioridade": "principal",
+          "justificativa": "Íons e fórmulas dão uma introdução. Confirmar contagem com índices e parênteses em compostos."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-7946386f3576544f476334",
+      "nome": "Videoaula sobre balanceamento de equações químicas",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=yF8o5vTOGc4",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-balanceamento",
+          "prioridade": "principal",
+          "justificativa": "A publicação trata diretamente do ajuste das equações. Conferir se distingue coeficiente de índice."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-642d356f48545070533977",
+      "nome": "Videoaula sobre Lei de Lavoisier | Leis Ponderais",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=d-5oHTPpS9w",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-leis-ponderais",
+          "prioridade": "principal",
+          "justificativa": "Introduz conservação da massa na transformação."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-386b3166596f796f6d4255",
+      "nome": "Videoaula sobre Lei de Proust | Leis Ponderais",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=8k1fYoyomBU",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-leis-ponderais",
+          "prioridade": "complementar",
+          "justificativa": "Distingue a constância da proporção em massa da conservação da massa total."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-46786f434a6c7768476b41",
+      "nome": "Videoaula sobre Número de mol e massa molar",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=FxoCJlwhGkA",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-mol",
+          "prioridade": "principal",
+          "justificativa": "Há cálculo com mol e massa molar. Verificar conversão em entidades, volume e densidade. A contagem de partículas não substitui a lei dos gases."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "leitura-quimica-mol",
+      "nome": "Mol e número de Avogadro",
+      "autor": "Brasil Escola",
+      "tipo": "artigo",
+      "endereco": "https://brasilescola.uol.com.br/quimica/mol-numero-avogadro-qual-relacao.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-mol",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona contagem de entidades e quantidade de matéria."
+        }
+      ]
+    },
+    {
+      "id": "quimica-video-336a316f656142786d466b",
+      "nome": "Fórmula percentual, mínima e molecular",
+      "autor": "Marcelão da Química — Marcelo Bria",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=3j1oeaBxmFk",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-determinacao",
+          "prioridade": "principal",
+          "justificativa": "A sequência cobre composição percentual e fórmulas mínima e molecular."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-6c48614e70537164616273",
+      "nome": "Cálculo estequiométrico",
+      "autor": "Gabriel Cabral",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=lHaNpSqdabs",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-estequiometria",
+          "prioridade": "principal",
+          "justificativa": "Duas explicações do cálculo estequiométrico permitem comparar abordagens das proporções da reação."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-63416e736769367634666b",
+      "nome": "Cálculo estequiométrico",
+      "autor": "Me Salva!",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=cAnsgi6v4fk",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-estequiometria",
+          "prioridade": "alternativa",
+          "justificativa": "Outra exposição de cálculos estequiométricos para comparar explicações do mesmo conceito."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-76444c5451397432417234",
+      "nome": "Videoaula sobre estequiometria: reagente limitante e reagente em excesso",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=vDLTQ9t2Ar4",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-rendimento",
+          "prioridade": "principal",
+          "justificativa": "Identifica o reagente que limita a produção teórica."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-7a366144646c53634d6b49",
+      "nome": "Videoaula sobre estequiometria: rendimento",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=z6aDdlScMkI",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-rendimento",
+          "prioridade": "complementar",
+          "justificativa": "Trata rendimento como parte própria do cálculo estequiométrico."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-4531374c52367077554a34",
+      "nome": "Videoaula sobre gases: conceitos importantes e características gerais",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=E17LR6pwUJ4",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-leis-gases",
+          "prioridade": "principal",
+          "justificativa": "A equação entre variáveis de estado complementa a introdução. Faltam evidências sobre colisões e interpretação microscópica."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-5f4c72544b783636566873",
+      "nome": "Videoaula de equação geral dos gases",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=_LrTKx66Vhs",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-leis-gases",
+          "prioridade": "complementar",
+          "justificativa": "Trabalha a relação matemática entre pressão, temperatura e volume."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "leitura-quimica-volume",
+      "nome": "Volume molar e lei de Avogadro",
+      "autor": "Toda Matéria",
+      "tipo": "artigo",
+      "endereco": "https://www.todamateria.com.br/volume-molar-o-que-e-valor-nas-cntp-e-como-calcular/",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-avogadro",
+          "prioridade": "complementar",
+          "justificativa": "Compara gases à mesma pressão e temperatura e explicita a dependência do volume molar em relação às condições."
+        }
+      ]
+    },
+    {
+      "id": "quimica-video-4131564d424c4e3238316f",
+      "nome": "Misturas gasosas",
+      "autor": "Paulo Valim — Química em Ação",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=A1VMBLN281o",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-misturas-gasosas",
+          "prioridade": "principal",
+          "justificativa": "A referência geral não comprova a relação entre fração molar e pressão parcial. A leitura trata das pressões parciais."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "leitura-quimica-gases",
+      "nome": "Misturas gasosas, pressão e volume parciais",
+      "autor": "Brasil Escola",
+      "tipo": "artigo",
+      "endereco": "https://brasilescola.uol.com.br/quimica/misturas-gasosas.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-misturas-gasosas",
+          "prioridade": "complementar",
+          "justificativa": "Aprofunda a contribuição de cada componente à pressão total da mistura."
+        }
+      ]
+    },
+    {
+      "id": "quimica-video-686d496b706770614b6477",
+      "nome": "Videoaula sobre Água",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=hmIkpgpaKdw",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-agua",
+          "prioridade": "principal",
+          "justificativa": "Há contexto sobre seres vivos. A ligação entre geometria, polaridade e propriedades ainda requer conferência audiovisual."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "leitura-quimica-agua3",
+      "nome": "Propriedades da água",
+      "autor": "Toda Matéria",
+      "tipo": "artigo",
+      "endereco": "https://www.todamateria.com.br/propriedades-da-agua/",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-agua",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona polaridade, ligações de hidrogênio e propriedades da água."
+        }
+      ]
+    },
+    {
+      "id": "quimica-video-6e63787371693949593367",
+      "nome": "Videoaula sobre Tipos de dispersões",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=ncxsqi9IY3g",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-dispersoes",
+          "prioridade": "principal",
+          "justificativa": "A descrição identifica três tipos de dispersão e critérios para diferenciá-los."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-6873586637315167476467",
+      "nome": "Videoaula sobre coeficiente de solubilidade",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=hsXf71QgGdg",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-solubilidade",
+          "prioridade": "principal",
+          "justificativa": "O exemplo de dissolução relaciona quantidade e temperatura. Falta confirmar leitura gráfica e previsão de precipitação."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "leitura-quimica-solu",
+      "nome": "Solubilidade, coeficiente e curva",
+      "autor": "Toda Matéria",
+      "tipo": "artigo",
+      "endereco": "https://www.todamateria.com.br/solubilidade/",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-solubilidade",
+          "prioridade": "complementar",
+          "justificativa": "Apoia a interpretação de curvas de solubilidade e da saturação."
+        }
+      ]
+    },
+    {
+      "id": "quimica-video-346e5f745f773270426f6f",
+      "nome": "Concentração das soluções",
+      "autor": "Gabriel Cabral",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=4n_t_w2pBoo",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-concentracao",
+          "prioridade": "principal",
+          "justificativa": "Há duas abordagens da concentração. Conferir conversões entre massa por volume, quantidade de matéria por volume e percentual."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-796c694279705739346a38",
+      "nome": "Concentração das soluções",
+      "autor": "Paulo Valim — Química em Ação",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=yliBypW94j8",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-concentracao",
+          "prioridade": "alternativa",
+          "justificativa": "Outra exposição de concentração das soluções para comparar explicações do mesmo conceito."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-656a314469476f304e306f",
+      "nome": "Diluição",
+      "autor": "Michel Arthaud — Café com Química",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=ej1DiGo0N0o",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-diluicao",
+          "prioridade": "principal",
+          "justificativa": "O recorte específico coincide com a mudança de concentração por adição de solvente. Rever a hipótese de conservação do soluto."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-6b4154386d65524e2d4f77",
+      "nome": "Diluição",
+      "autor": "Descomplica",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=kAT8meRN-Ow",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-diluicao",
+          "prioridade": "alternativa",
+          "justificativa": "Outra exposição de diluição de soluções para comparar explicações do mesmo conceito."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-4943444b53354572796651",
+      "nome": "Videoaula sobre propriedades coligativas",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=ICDKS5EryfQ",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-coligativas",
+          "prioridade": "principal",
+          "justificativa": "Introduz o papel do número de partículas dispersas nas propriedades coligativas."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-4656534a2d656d65633877",
+      "nome": "Videoaula sobre Lei de Raoult",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=FVSJ-emec8w",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-coligativas",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona a pressão de vapor ao efeito tonoscópico."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-6a3676564b544f37766155",
+      "nome": "Videoaula sobre osmose",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=j6vVKTO7vaU",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-coligativas",
+          "prioridade": "complementar",
+          "justificativa": "Distingue osmose das alterações dos pontos de mudança de fase."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "leitura-quimica-calculos",
+      "nome": "Propriedades coligativas",
+      "autor": "Toda Matéria",
+      "tipo": "artigo",
+      "endereco": "https://www.todamateria.com.br/propriedades-coligativas/",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-coligativas",
+          "prioridade": "complementar",
+          "justificativa": "Localiza os quatro efeitos para comparar qualitativamente vapor, ebulição, congelamento e osmose."
+        }
+      ]
+    },
+    {
+      "id": "quimica-video-437738366139775a363249",
+      "nome": "Ácidos e bases",
+      "autor": "Marcelão da Química — Marcelo Bria",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Cw86a9wZ62I",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-acidos",
+          "prioridade": "principal",
+          "justificativa": "Confirmar os critérios de classificação, escrita das fórmulas e diferenças entre as definições de ácido e base."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-376a616b53772d2d36366b",
+      "nome": "Videoaula sobre condutividade elétrica",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=7jakSw--66k",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-indicadores",
+          "prioridade": "complementar",
+          "justificativa": "Oferece apoio sobre condução elétrica sem recomendar a reprodução de experimentos."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-77376c6c366d696930596f",
+      "nome": "Videoaula sobre Reações de neutralização",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=w7ll6mii0Yo",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-neutralizacao",
+          "prioridade": "principal",
+          "justificativa": "As fontes ligam reagentes, produtos e sais. Conferir neutralização parcial e por que o pH não é necessariamente sete."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-76714e3856377072657945",
+      "nome": "Sais e neutralização",
+      "autor": "Marcelão da Química — Marcelo Bria",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=vqN8V7preyE",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-neutralizacao",
+          "prioridade": "complementar",
+          "justificativa": "Reforça a identificação dos sais como produtos da neutralização."
+        },
+        {
+          "topico": "quimica-sais",
+          "prioridade": "alternativa",
+          "justificativa": "Outra exposição de sais e nomenclatura de compostos iônicos para comparar explicações do mesmo conceito."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-5169476c64333348626a67",
+      "nome": "Sais",
+      "autor": "Gabriel Cabral",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=QiGld33Hbjg",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-sais",
+          "prioridade": "principal",
+          "justificativa": "Confirmar a escrita de fórmulas por neutralidade elétrica e a cobertura dos quatro grupos de ânions."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-4f593870557a5f4d683559",
+      "nome": "Videoaula sobre Óxidos",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=OY8pUz_Mh5Y",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-oxidos",
+          "prioridade": "principal",
+          "justificativa": "Definição e classificação têm fontes próprias. Falta confirmar nomenclatura e previsão de comportamento químico."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-75314754443333574b6d67",
+      "nome": "Videoaula sobre Classificação dos Óxidos",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=u1GTD33WKmg",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-oxidos",
+          "prioridade": "complementar",
+          "justificativa": "Expõe critérios para classificar óxidos."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-574b6e5432784362354530",
+      "nome": "Introdução à termoquímica",
+      "autor": "Paulo Valim — Química em Ação",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=WKnT2xCb5E0",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-calor",
+          "prioridade": "principal",
+          "justificativa": "A introdução e a entalpia situam trocas de energia. Conferir sinais e condições para relacionar ΔH ao calor a pressão constante."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-524b7042644a6e6b526f63",
+      "nome": "Videoaula sobre entalpia",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=RKpBdJnkRoc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-calor",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta a discussão sobre entalpia e trocas térmicas."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "leitura-quimica-equacoes",
+      "nome": "Equações termoquímicas",
+      "autor": "Brasil Escola",
+      "tipo": "artigo",
+      "endereco": "https://brasilescola.uol.com.br/quimica/equacoes-termoquimicas.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-equacoes-termicas",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona sinal de ΔH, quantidades representadas pelos coeficientes e estados físicos."
+        }
+      ]
+    },
+    {
+      "id": "quimica-video-586e5a696c6c496f727a55",
+      "nome": "Lei de Hess",
+      "autor": "Gabriel Cabral",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=XnZillIorzU",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-hess",
+          "prioridade": "principal",
+          "justificativa": "A pesquisa registra lei e exercícios. Conferir inversão do sinal e multiplicação de ΔH ao reescalonar a equação."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-354f6950624b4a50535951",
+      "nome": "Lei de Hess — exercícios",
+      "autor": "Gabriel Cabral",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=5OiPbKJPSYQ",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-hess",
+          "prioridade": "complementar",
+          "justificativa": "Prática associada à lei de Hess. A resolução completa não foi conferida."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-7252657735373733594251",
+      "nome": "Velocidade das reações",
+      "autor": "Paulo Valim — Química em Ação",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=rRew5773YBQ",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-velocidade",
+          "prioridade": "principal",
+          "justificativa": "O estudo da velocidade é complementado por análise gráfica. Conferir unidades de concentração por tempo."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-465a6b756a704d305a456f",
+      "nome": "Videoaula sobre Análise dos Gráficos na Cinética Química",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=FZkujpM0ZEo",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-velocidade",
+          "prioridade": "complementar",
+          "justificativa": "Apoia a leitura das variáveis em gráficos cinéticos."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "leitura-quimica-ativacao",
+      "nome": "Energia de ativação e complexo ativado",
+      "autor": "Brasil Escola",
+      "tipo": "artigo",
+      "endereco": "https://brasilescola.uol.com.br/quimica/energia-ativacao.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-ativacao",
+          "prioridade": "complementar",
+          "justificativa": "Permite localizar a barreira de ativação no diagrama de energia."
+        }
+      ]
+    },
+    {
+      "id": "quimica-video-6677786c6e6e4f786f4545",
+      "nome": "Videoaula sobre Fatores que Alteram a Velocidade de uma Reação Química",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=fwxlnnOxoEE",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-fatores",
+          "prioridade": "principal",
+          "justificativa": "A descrição geral não discrimina os efeitos de temperatura, concentração e pressão parcial em gases."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-39554c4c766462766d494d",
+      "nome": "Catalisadores",
+      "autor": "Michel Arthaud — Café com Química",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=9ULLvdbvmIM",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-catalise",
+          "prioridade": "principal",
+          "justificativa": "Falta conferir a distinção entre alteração do caminho cinético e posição do equilíbrio a temperatura fixa."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-577a32514c6b5639513938",
+      "nome": "Videoaula sobre equilíbrio químico",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Wz2QLkV9Q98",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-equilibrio",
+          "prioridade": "principal",
+          "justificativa": "A descrição vincula o equilíbrio à igualdade das velocidades direta e inversa. Conferir a constância das concentrações sem exigir valores iguais."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-327434627a79443567354d",
+      "nome": "Videoaula sobre Montagem do Kc",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=2t4bzyD5g5M",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-constante",
+          "prioridade": "principal",
+          "justificativa": "A montagem de Kc está identificada. Conferir interpretação da composição no equilíbrio e limites da expressão."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-747469596e385a7770306f",
+      "nome": "Videoaula sobre deslocamento de equilíbrio",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=ttiYn8Zwp0o",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-deslocamento",
+          "prioridade": "principal",
+          "justificativa": "A descrição contempla temperatura, concentração e variação de volume. Conferir as condições do efeito da pressão em gases."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "leitura-quimica-refrigerante",
+      "nome": "Equilíbrio químico do refrigerante",
+      "autor": "Brasil Escola",
+      "tipo": "artigo",
+      "endereco": "https://brasilescola.uol.com.br/quimica/equilibrio-quimico-refrigerante-no-estomago.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-cotidiano",
+          "prioridade": "complementar",
+          "justificativa": "Exemplifica o efeito da pressão e da temperatura na presença de gás dissolvido."
+        }
+      ]
+    },
+    {
+      "id": "quimica-video-79647357424e7462445349",
+      "nome": "pH, pOH e equilíbrio iônico",
+      "autor": "Marcelão da Química — Marcelo Bria",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=ydsWBNtbDSI",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "capitulos",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-ph",
+          "prioridade": "principal",
+          "justificativa": "A entrada pela introdução conduz à leitura da escala de pH.",
+          "capitulos": [
+            {
+              "nome": "Revisão de Ka, Kb e introdução a pH e pOH",
+              "inicioSegundos": 1150
+            },
+            {
+              "nome": "Interpretação da escala de pH",
+              "inicioSegundos": 2106
+            }
+          ]
+        },
+        {
+          "topico": "quimica-equilibrio-acido",
+          "prioridade": "complementar",
+          "justificativa": "Revisão das constantes de ionização antes da escala de acidez.",
+          "capitulos": [
+            {
+              "nome": "Revisão de Ka, Kb e introdução a pH e pOH",
+              "inicioSegundos": 1150
+            }
+          ]
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-5338635669525a61414a38",
+      "nome": "Videoaula sobre cálculo de pH e pOH",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=S8cViRZaAJ8",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-ph",
+          "prioridade": "complementar",
+          "justificativa": "Complementa a escala de acidez com cálculo de pH e pOH."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-517737474478716358366f",
+      "nome": "Ka, Kb e equilíbrio iônico",
+      "autor": "Professor Igor Química",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Qw7GDxqcX6o",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-equilibrio-acido",
+          "prioridade": "principal",
+          "justificativa": "A aula de constantes e o capítulo de revisão de Ka e Kb conectam o equilíbrio iônico ao pH."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-5f6d546c39307431375467",
+      "nome": "Hidrólise de sais",
+      "autor": "Michel Arthaud — Café com Química",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=_mTl90t17Tg",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-hidrolise",
+          "prioridade": "principal",
+          "justificativa": "O tema coincide. Confirmar como os íons conjugados determinam o caráter da solução."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-592d585341625141794663",
+      "nome": "Produto de solubilidade",
+      "autor": "Professor Igor Química",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Y-XSAbQAyFc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-precipitacao",
+          "prioridade": "principal",
+          "justificativa": "O produto de solubilidade dá suporte ao cálculo. Confirmar o critério de precipitação por comparação com o produto iônico."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-434846776e614248743034",
+      "nome": "NOX e oxirredução",
+      "autor": "Paulo Valim — Química em Ação",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=CHFwnaBHt04",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-redox",
+          "prioridade": "principal",
+          "justificativa": "A pesquisa relaciona NOX e oxirredução. Verificar agentes oxidante e redutor e a transferência de elétrons."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-6d70414e52455753337841",
+      "nome": "Potenciais de redução e oxidação",
+      "autor": "Michel Arthaud — Café com Química",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=mpANREWS3xA",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-potenciais",
+          "prioridade": "principal",
+          "justificativa": "Conferir a convenção de sinais, o uso da tabela padrão e o cálculo da tensão sem multiplicar potenciais por coeficientes."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-7a35477a6975516f55786b",
+      "nome": "Pilhas",
+      "autor": "Paulo Valim — Química em Ação",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=z5GziuQoUxk",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-pilhas",
+          "prioridade": "principal",
+          "justificativa": "Falta confirmar fluxo de elétrons, migração de íons e polaridade dos eletrodos na geração espontânea."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-7a43674f48565256463849",
+      "nome": "Pilhas",
+      "autor": "Me Salva!",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=zCgOHVRVF8I",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-pilhas",
+          "prioridade": "alternativa",
+          "justificativa": "Outra exposição de pilhas e conversão de energia química para comparar explicações do mesmo conceito."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-764d4b444738795a39484d",
+      "nome": "Eletrólise",
+      "autor": "Paulo Valim — Química em Ação",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=vMKDG8yZ9HM",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-eletrolise",
+          "prioridade": "principal",
+          "justificativa": "Confirmar os casos aquoso e ígneo. A oxidação continua no ânodo e a redução no cátodo, embora os sinais mudem em relação à pilha."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-456132345436515141716f",
+      "nome": "Eletrólise",
+      "autor": "Professor Igor Química",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Ea24T6QQAqo",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-eletrolise",
+          "prioridade": "alternativa",
+          "justificativa": "Outra exposição de eletrólise para comparar explicações do mesmo conceito."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-76385068524639634f6541",
+      "nome": "Leis de Faraday",
+      "autor": "Professor Igor Química",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=v8PhRF9cOeA",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-faraday",
+          "prioridade": "principal",
+          "justificativa": "A referência inclui leis e um exercício de aplicação. Verificar unidades de carga, corrente e tempo e conversão em massa."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-6441344b344e5569414277",
+      "nome": "Exercício sobre as leis de Faraday",
+      "autor": "Marcelão da Química — Marcelo Bria",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=dA4K4NUiABw",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-faraday",
+          "prioridade": "complementar",
+          "justificativa": "Exercício de aplicação das leis de Faraday. Falta conferir a resolução."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-74664f523672526c627741",
+      "nome": "Radioatividade",
+      "autor": "Marcelão da Química — Marcelo Bria",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=tfOR6rRlbwA",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-radioatividade",
+          "prioridade": "principal",
+          "justificativa": "Conferir conservação de carga e número de massa nas emissões e diferenciação entre transformações nucleares e químicas."
+        },
+        {
+          "topico": "quimica-fissao",
+          "prioridade": "complementar",
+          "justificativa": "O início da explicação de fissão está identificado na descrição.",
+          "capitulos": [
+            {
+              "nome": "Fissão nuclear",
+              "inicioSegundos": 4106
+            }
+          ]
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-5231783878456b366a7273",
+      "nome": "Radioatividade",
+      "autor": "Gabriel Cabral",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=R1x8xEk6jrs",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-radioatividade",
+          "prioridade": "alternativa",
+          "justificativa": "Outra exposição de radioatividade e transformações nucleares para comparar explicações do mesmo conceito."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-64777461383831456e4955",
+      "nome": "Meia-vida",
+      "autor": "Gabriel Cabral",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=dwta881EnIU",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-decaimento",
+          "prioridade": "principal",
+          "justificativa": "A meia-vida fundamenta a evolução temporal. Faltam evidências das aplicações de radioisótopos e proteção radiológica."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-5156307962576c48663841",
+      "nome": "Videoaula: introdução à Química Orgânica",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=QV0ybWlHf8A",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-carbono",
+          "prioridade": "principal",
+          "justificativa": "A introdução à orgânica e a classificação das cadeias cobrem o recorte estrutural. Conferir a leitura das fórmulas em bastão."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-78333046374b4a4569434d",
+      "nome": "Videoaula sobre Classificação das Cadeias Carbônicas",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=x30F7KJEiCM",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-carbono",
+          "prioridade": "complementar",
+          "justificativa": "Distingue os critérios de classificação das cadeias."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-393748394c7543582d7051",
+      "nome": "Funções orgânicas",
+      "autor": "Paulo Valim — Química em Ação",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=97H9LuCX-pQ",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-funcoes",
+          "prioridade": "principal",
+          "justificativa": "Confirmar reconhecimento simultâneo de diferentes grupos funcionais numa mesma molécula."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-4b4b565450546861626463",
+      "nome": "Videoaula sobre hidrocarbonetos | Funções Orgânicas",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=KKVTPThabdc",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-hidrocarbonetos",
+          "prioridade": "principal",
+          "justificativa": "A introdução à família precisa de conferência quanto à comparação de estruturas, insaturações e propriedades."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-526b3559325f4676644859",
+      "nome": "Videoaula sobre funções orgânicas oxigenadas",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Rk5Y2_FvdHY",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-oxigenados",
+          "prioridade": "principal",
+          "justificativa": "O vídeo não enumera os grupos. A leitura identifica álcoois, fenóis, éteres, aldeídos, cetonas, ácidos carboxílicos e ésteres."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "leitura-quimica-oxigenadas",
+      "nome": "Funções oxigenadas",
+      "autor": "Toda Matéria",
+      "tipo": "artigo",
+      "endereco": "https://www.todamateria.com.br/funcoes-oxigenadas/",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-oxigenados",
+          "prioridade": "complementar",
+          "justificativa": "Distingue álcoois, fenóis, éteres, aldeídos, cetonas, ácidos carboxílicos e ésteres."
+        }
+      ]
+    },
+    {
+      "id": "quimica-video-76494c4f4f464e79595173",
+      "nome": "Videoaula sobre funções orgânicas: aminas",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=vILOOFNyYQs",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-nitrogenados",
+          "prioridade": "complementar",
+          "justificativa": "A página institucional comprova aminas. A leitura cobre amidas, mas falta comparação audiovisual entre os grupos e suas propriedades."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "leitura-quimica-amida",
+      "nome": "Amidas",
+      "autor": "Brasil Escola",
+      "tipo": "artigo",
+      "endereco": "https://brasilescola.uol.com.br/quimica/amidas.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-nitrogenados",
+          "prioridade": "complementar",
+          "justificativa": "Identifica o nitrogênio ligado ao carbono da carbonila e permite comparar com aminas."
+        }
+      ]
+    },
+    {
+      "id": "quimica-video-4d51786175314437415649",
+      "nome": "Polímeros",
+      "autor": "Marcelão da Química — Marcelo Bria",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=MQxau1D7AVI",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-polimeros",
+          "prioridade": "principal",
+          "justificativa": "Conferir unidades de repetição e comparação entre polímeros naturais e sintéticos."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-665762766c5847446f6f6b",
+      "nome": "Polímeros",
+      "autor": "Michel Arthaud — Café com Química",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=fWbvlXGDook",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-polimeros",
+          "prioridade": "alternativa",
+          "justificativa": "Outra exposição de macromoléculas e polímeros para comparar explicações do mesmo conceito."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-655f7267714557755f7077",
+      "nome": "Plásticos, propriedades e reciclagem",
+      "autor": "Marcelão da Química — Marcelo Bria",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=e_rgqEWu_pw",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-plasticos",
+          "prioridade": "principal",
+          "justificativa": "As propriedades e a reciclagem são pertinentes. Falta verificar a relação entre estrutura e uso de polietileno, poliestireno, PVC, PTFE e náilon."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "leitura-quimica-borracha2",
+      "nome": "Borracha natural e sintética",
+      "autor": "Brasil Escola",
+      "tipo": "artigo",
+      "endereco": "https://brasilescola.uol.com.br/quimica/borracha-natural-sintetica.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-borracha",
+          "prioridade": "complementar",
+          "justificativa": "Compara origens, composição e comportamento elástico dos materiais."
+        }
+      ]
+    },
+    {
+      "id": "quimica-video-3348617136563334697941",
+      "nome": "Glicídios e polissacarídeos",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=3Haq6V34iyA",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-polissacarideos",
+          "prioridade": "principal",
+          "justificativa": "A descrição nomeia amido, glicogênio e celulose. Verificar ligações, ramificações e funções de reserva ou estrutura, além do metabolismo."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-32356d6d366f3238544a49",
+      "nome": "Videoaula sobre Proteínas",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=25mm6o28TJI",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-proteinas",
+          "prioridade": "principal",
+          "justificativa": "Proteínas e catálise enzimática estão identificadas. Falta relacionar ligação peptídica, organização espacial e desnaturação."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-41324442336678464a6a6b",
+      "nome": "Videoaula sobre Enzimas",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=A2DB3fxFJjk",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-proteinas",
+          "prioridade": "complementar",
+          "justificativa": "Explica catálise e especificidade das enzimas."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-4a356559634468495a4738",
+      "nome": "Fermentação",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=J5eYcDhIZG8",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-fermentacao",
+          "prioridade": "principal",
+          "justificativa": "O processo está identificado. Conferir comparação química entre produtos das fermentações alcoólica e lática."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-454e7a454a363449636938",
+      "nome": "Videoaula sobre Lipídios",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=ENzEJ64Ici8",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-lipidios",
+          "prioridade": "principal",
+          "justificativa": "A aula apresenta lipídios como reserva energética. Conferir a influência da insaturação nas propriedades físicas de óleos e gorduras."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "leitura-quimica-lipidios",
+      "nome": "Lipídios",
+      "autor": "Brasil Escola",
+      "tipo": "artigo",
+      "endereco": "https://brasilescola.uol.com.br/biologia/lipidios.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-lipidios",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona ácidos graxos, saturação e propriedades de óleos e gorduras."
+        }
+      ]
+    },
+    {
+      "id": "quimica-video-695666694e725f59416630",
+      "nome": "Sabões e detergentes",
+      "autor": "Paulo Valim — Química em Ação",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=iVfiNr_YAf0",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-saboes",
+          "prioridade": "principal",
+          "justificativa": "O recorte é adequado. Faltam evidências de micelas, polaridade e relação entre sabão e lipídios."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-426135774d323038313673",
+      "nome": "Sabões e detergentes",
+      "autor": "Michel Arthaud — Café com Química",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Ba5wM20816s",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-saboes",
+          "prioridade": "alternativa",
+          "justificativa": "Outra exposição de sabões e detergentes sintéticos para comparar explicações do mesmo conceito."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-6731622d696e31427a3677",
+      "nome": "Processos industriais",
+      "autor": "EaD IFPI",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=g1b-in1Bz6w",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-producao",
+          "prioridade": "complementar",
+          "justificativa": "O IFPI apresenta processos industriais. Confirmar o nível de ensino, rendimento, custos sociais e resíduos antes de usar como introdução."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "leitura-quimica-cloro4",
+      "nome": "Hidróxido de sódio e processo cloro-álcali",
+      "autor": "Brasil Escola",
+      "tipo": "artigo",
+      "endereco": "https://brasilescola.uol.com.br/quimica/hidroxido-de-sodio.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-cloro",
+          "prioridade": "complementar",
+          "justificativa": "Identifica os produtos industriais da eletrólise da salmoura e suas aplicações."
+        }
+      ]
+    },
+    {
+      "id": "leitura-quimica-amoniabrasil",
+      "nome": "Amônia e processo Haber-Bosch",
+      "autor": "Brasil Escola",
+      "tipo": "artigo",
+      "endereco": "https://brasilescola.uol.com.br/quimica/amonia-nh3.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-amonia",
+          "prioridade": "complementar",
+          "justificativa": "Situa a síntese de amônia no contexto dos fertilizantes."
+        }
+      ]
+    },
+    {
+      "id": "leitura-quimica-nitrico3",
+      "nome": "Ácido nítrico e processo de Ostwald",
+      "autor": "InfoEscola",
+      "tipo": "artigo",
+      "endereco": "https://www.infoescola.com/quimica/acido-nitrico/",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-amonia",
+          "prioridade": "complementar",
+          "justificativa": "Mostra a relação industrial entre amônia e ácido nítrico."
+        }
+      ]
+    },
+    {
+      "id": "leitura-quimica-acido2",
+      "nome": "Ácido sulfúrico",
+      "autor": "Toda Matéria",
+      "tipo": "artigo",
+      "endereco": "https://www.todamateria.com.br/acido-sulfurico/",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-sulfurico",
+          "prioridade": "complementar",
+          "justificativa": "Contextualiza o uso em fertilizantes e as transformações industriais dos compostos de enxofre."
+        }
+      ]
+    },
+    {
+      "id": "leitura-quimica-gusa",
+      "nome": "Produção de ferro-gusa",
+      "autor": "Brasil Escola",
+      "tipo": "artigo",
+      "endereco": "https://brasilescola.uol.com.br/quimica/producao-ferro-gusa.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-metalurgia",
+          "prioridade": "complementar",
+          "justificativa": "Distingue obtenção do minério e redução na produção de ferro."
+        }
+      ]
+    },
+    {
+      "id": "quimica-video-5f3943784f5946616d6238",
+      "nome": "Videoaula: por que NÃO misturar produtos de limpeza?",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=_9CxOYFamb8",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-cotidiano-quimico",
+          "prioridade": "principal",
+          "justificativa": "O vídeo documenta riscos de produtos de limpeza. Falta uma análise de composição e rótulos. Não reproduzir demonstrações."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-5f4d786d726c58586e666f",
+      "nome": "Videoaula sobre a química dos agrotóxicos",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=_MxmrlXXnfo",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-agricultura",
+          "prioridade": "principal",
+          "justificativa": "O foco é agroquímicos. Conferir exposição, riscos à saúde e comparação com fertilizantes, sem inferir a regional do conselho."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-53717250354150374e4455",
+      "nome": "Agroquímicos",
+      "autor": "Conselho Regional de Química",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=SqrP5AP7NDU",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-agricultura",
+          "prioridade": "complementar",
+          "justificativa": "Segunda perspectiva institucional sobre o uso agrícola de substâncias."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-6b7064315a45514748334d",
+      "nome": "Conservação, aditivos e embalagens",
+      "autor": "PUC-Rio",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=kpd1ZEQGH3M",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-alimentos",
+          "prioridade": "principal",
+          "justificativa": "Conservação, aditivos e embalagens têm indicação. Conferir a relação entre composição e processos químicos de alteração dos alimentos."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-65773555425f3874415341",
+      "nome": "Videoaula sobre Química Ambiental",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=ew5UB_8tASA",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-ambiente",
+          "prioridade": "principal",
+          "justificativa": "O panorama ambiental e os tipos de poluição dão contexto. Falta rastrear contaminantes específicos da fonte à exposição e à prevenção."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-71387374574f4a59314930",
+      "nome": "Videoaula sobre Poluição",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=q8stWOJY1I0",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-ambiente",
+          "prioridade": "complementar",
+          "justificativa": "Contextualiza tipos de poluição e consequências ambientais."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-334a6b4136734442586f30",
+      "nome": "Tratamento de água",
+      "autor": "Paulo Valim — Química em Ação",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=3JkA6sDBXo0",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-tratamento",
+          "prioridade": "principal",
+          "justificativa": "Distinguir água e esgoto. Confirmar a relação de cada etapa com o contaminante e a diferença entre clarificação e desinfecção."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-582d5853506b785f6b4b4d",
+      "nome": "Esgoto e poluição",
+      "autor": "Paulo Valim — Química em Ação",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=X-XSPkx_kKM",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-tratamento",
+          "prioridade": "complementar",
+          "justificativa": "Situa o esgoto na discussão da qualidade da água."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-677446764e635f64756849",
+      "nome": "Efeito estufa e chuva ácida",
+      "autor": "Paulo Valim — Química em Ação",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=gtFvNc_duhI",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-atmosfera",
+          "prioridade": "principal",
+          "justificativa": "O par efeito estufa e chuva ácida é pertinente. Falta confirmar fontes e transformações de poluentes e papel do material particulado."
+        },
+        {
+          "topico": "quimica-combustao",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona impactos atmosféricos ao estudo das emissões."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-556b785a7a534258322d77",
+      "nome": "Combustíveis fósseis",
+      "autor": "Michel Arthaud — Café com Química",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=UkxZzSBX2-w",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-fosseis",
+          "prioridade": "principal",
+          "justificativa": "Falta comprovar a comparação de petróleo, gás natural e carvão e a distinção entre madeira e hulha."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-704a617173666963375477",
+      "nome": "Combustíveis fósseis",
+      "autor": "Canal Futura",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=pJaqsfic7Tw",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-fosseis",
+          "prioridade": "alternativa",
+          "justificativa": "Outra exposição de petróleo, gás natural e carvão para comparar explicações do mesmo conceito."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "leitura-quimica-biomassa",
+      "nome": "Biomassa e biocombustíveis",
+      "autor": "Brasil Escola",
+      "tipo": "artigo",
+      "endereco": "https://brasilescola.uol.com.br/geografia/biomassa.htm",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-biomassa",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona fontes renováveis, transformação e aproveitamento energético de etanol e biodiesel."
+        }
+      ]
+    },
+    {
+      "id": "quimica-video-325f674a4b516f5879786f",
+      "nome": "Videoaula sobre combustão",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=2_gJKQoXyxo",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-combustao",
+          "prioridade": "principal",
+          "justificativa": "Aula sobre combustão e contexto dos impactos atmosféricos. Conferir a relação entre disponibilidade de oxigênio, CO e CO₂."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-2d7a6e732d306d344a6e38",
+      "nome": "Geração de energia nuclear",
+      "autor": "ANEEL",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=-zns-0m4Jn8",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-energia-nuclear",
+          "prioridade": "principal",
+          "justificativa": "Geração e rejeitos contam com referências próprias. Confirmar comparação dos impactos ambientais, benefícios e proteção radiológica."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-6a702d446c41414952626f",
+      "nome": "Videoaula sobre lixo nuclear",
+      "autor": "Brasil Escola",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=jp-DlAAIRbo",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "confirmada",
+        "metodo": "descricao",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-energia-nuclear",
+          "prioridade": "complementar",
+          "justificativa": "Distingue rejeitos radioativos de resíduos comuns."
+        }
+      ],
+      "plataforma": "YouTube"
+    },
+    {
+      "id": "quimica-video-78466a3537795245573534",
+      "nome": "Energia nuclear e rejeitos",
+      "autor": "CDTN",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=xFj57yREW54",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "quimica-energia-nuclear",
+          "prioridade": "complementar",
+          "justificativa": "Complementa a geração elétrica com a perspectiva institucional do setor nuclear."
+        }
+      ],
+      "plataforma": "YouTube"
     }
   ],
   "questoes": [
@@ -29511,6 +32453,416 @@
       "id": "fisica-pontas",
       "suficiencia": "prevista",
       "justificativa": "Os dois fenômenos têm aulas específicas e há revisão do equilíbrio em condutores. Conferir a distinção física entre eles."
+    },
+    {
+      "id": "quimica-propriedades",
+      "suficiencia": "prevista",
+      "justificativa": "A descrição distingue propriedades gerais e específicas. Conferir exemplos de comparação nas mesmas condições."
+    },
+    {
+      "id": "quimica-estados",
+      "suficiencia": "parcial",
+      "justificativa": "O recorte cita estados físicos. Faltam evidências de mudanças de fase e leitura de curvas térmicas."
+    },
+    {
+      "id": "quimica-substancias",
+      "suficiencia": "prevista",
+      "justificativa": "A classificação indicada coincide com a distinção pelo número de elementos químicos."
+    },
+    {
+      "id": "quimica-misturas",
+      "suficiencia": "parcial",
+      "justificativa": "As referências distinguem substâncias e misturas. Confirmar a diferença entre componente e fase antes da separação."
+    },
+    {
+      "id": "quimica-separacao",
+      "suficiencia": "parcial",
+      "justificativa": "Há métodos de separação. Falta confirmar como escolher e ordenar técnicas conforme as propriedades da mistura."
+    },
+    {
+      "id": "quimica-reacoes",
+      "suficiencia": "parcial",
+      "justificativa": "A distinção entre mudanças físicas e químicas não garante análise crítica de indícios como bolhas ou mudança de cor."
+    },
+    {
+      "id": "quimica-modelos",
+      "suficiencia": "parcial",
+      "justificativa": "O capítulo localiza Dalton. Falta confirmar a passagem da visão corpuscular ao rearranjo de partículas nas reações."
+    },
+    {
+      "id": "quimica-modelos-eletricos",
+      "suficiencia": "prevista",
+      "justificativa": "A introdução de Thomson aborda a natureza elétrica. Os dois capítulos seguintes identificam Rutherford e Bohr separadamente."
+    },
+    {
+      "id": "quimica-estrutura",
+      "suficiencia": "prevista",
+      "justificativa": "O par indicado articula estrutura e comparação entre átomo neutro e íons."
+    },
+    {
+      "id": "quimica-isotopos",
+      "suficiencia": "parcial",
+      "justificativa": "A comparação de espécies e o número atômico estão documentados. Conferir a notação de massa e o cálculo de nêutrons."
+    },
+    {
+      "id": "quimica-massa-atomica",
+      "suficiencia": "parcial",
+      "justificativa": "A página indica cálculo de massa atômica. A ponderação por abundâncias está comprovada só na leitura."
+    },
+    {
+      "id": "quimica-tabela",
+      "suficiencia": "parcial",
+      "justificativa": "A referência identifica a tabela. Confirmar localização por número atômico, grupos e períodos."
+    },
+    {
+      "id": "quimica-periodicidade",
+      "suficiencia": "parcial",
+      "justificativa": "O panorama não especifica se compara raio atômico e eletronegatividade em grupos e períodos."
+    },
+    {
+      "id": "quimica-metalica",
+      "suficiencia": "parcial",
+      "justificativa": "A explicação eletrônica e a condução em metais estão indicadas. Faltam ligas e comparação entre ferro, cobre e alumínio."
+    },
+    {
+      "id": "quimica-ionica",
+      "suficiencia": "parcial",
+      "justificativa": "O exemplo do sal em água associa íons e condução. Conferir retículo, sólido e estado fundido."
+    },
+    {
+      "id": "quimica-covalente",
+      "suficiencia": "parcial",
+      "justificativa": "O tema é pertinente. Verificar representações de Lewis e o conjunto de moléculas do anexo."
+    },
+    {
+      "id": "quimica-polaridade",
+      "suficiencia": "prevista",
+      "justificativa": "A soma dos dipolos e o arranjo dos ligantes e pares livres permitem trabalhar forma e polaridade."
+    },
+    {
+      "id": "quimica-interacoes",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confirmar a comparação entre London, dipolos e ligações de hidrogênio aplicada à ebulição e à solubilidade."
+    },
+    {
+      "id": "quimica-aplicacoes",
+      "suficiencia": "parcial",
+      "justificativa": "As propriedades de ligações e o emprego de metais dão contexto. Falta uma decisão de projeto que compare materiais para a mesma finalidade."
+    },
+    {
+      "id": "quimica-formulas",
+      "suficiencia": "parcial",
+      "justificativa": "Íons e fórmulas dão uma introdução. Confirmar contagem com índices e parênteses em compostos."
+    },
+    {
+      "id": "quimica-balanceamento",
+      "suficiencia": "prevista",
+      "justificativa": "A publicação trata diretamente do ajuste das equações. Conferir se distingue coeficiente de índice."
+    },
+    {
+      "id": "quimica-leis-ponderais",
+      "suficiencia": "prevista",
+      "justificativa": "Uma aula identifica conservação da massa e a outra proporções constantes. Conferir o tratamento de sistemas fechados."
+    },
+    {
+      "id": "quimica-mol",
+      "suficiencia": "parcial",
+      "justificativa": "Há cálculo com mol e massa molar. Verificar conversão em entidades, volume e densidade. A contagem de partículas não substitui a lei dos gases."
+    },
+    {
+      "id": "quimica-determinacao",
+      "suficiencia": "prevista",
+      "justificativa": "A sequência cobre composição percentual e fórmulas mínima e molecular."
+    },
+    {
+      "id": "quimica-estequiometria",
+      "suficiencia": "prevista",
+      "justificativa": "Duas explicações do cálculo estequiométrico permitem comparar abordagens das proporções da reação."
+    },
+    {
+      "id": "quimica-rendimento",
+      "suficiencia": "prevista",
+      "justificativa": "O conjunto separa reagente em excesso e limitante do rendimento da reação. Conferir o uso do máximo teórico como denominador."
+    },
+    {
+      "id": "quimica-leis-gases",
+      "suficiencia": "parcial",
+      "justificativa": "A equação entre variáveis de estado complementa a introdução. Faltam evidências sobre colisões e interpretação microscópica."
+    },
+    {
+      "id": "quimica-gases-ideais",
+      "suficiencia": "parcial",
+      "justificativa": "A equação de Clapeyron é comum às disciplinas. Confirmar conversão de massa em mol e consistência das unidades em problemas químicos."
+    },
+    {
+      "id": "quimica-misturas-gasosas",
+      "suficiencia": "parcial",
+      "justificativa": "A referência geral não comprova a relação entre fração molar e pressão parcial. A leitura trata das pressões parciais."
+    },
+    {
+      "id": "quimica-agua",
+      "suficiencia": "parcial",
+      "justificativa": "Há contexto sobre seres vivos. A ligação entre geometria, polaridade e propriedades ainda requer conferência audiovisual."
+    },
+    {
+      "id": "quimica-dispersoes",
+      "suficiencia": "prevista",
+      "justificativa": "A descrição identifica três tipos de dispersão e critérios para diferenciá-los."
+    },
+    {
+      "id": "quimica-solubilidade",
+      "suficiencia": "parcial",
+      "justificativa": "O exemplo de dissolução relaciona quantidade e temperatura. Falta confirmar leitura gráfica e previsão de precipitação."
+    },
+    {
+      "id": "quimica-concentracao",
+      "suficiencia": "parcial",
+      "justificativa": "Há duas abordagens da concentração. Conferir conversões entre massa por volume, quantidade de matéria por volume e percentual."
+    },
+    {
+      "id": "quimica-diluicao",
+      "suficiencia": "prevista",
+      "justificativa": "O recorte específico coincide com a mudança de concentração por adição de solvente. Rever a hipótese de conservação do soluto."
+    },
+    {
+      "id": "quimica-coligativas",
+      "suficiencia": "parcial",
+      "justificativa": "Tonoscopia e osmose têm indicações específicas. Ebulioscopia e crioscopia aparecem na leitura, sem comprovação individual no vídeo geral."
+    },
+    {
+      "id": "quimica-acidos",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar os critérios de classificação, escrita das fórmulas e diferenças entre as definições de ácido e base."
+    },
+    {
+      "id": "quimica-indicadores",
+      "suficiencia": "parcial",
+      "justificativa": "Condutividade é só uma das evidências. Faltam indicadores de acidez e reatividade com metais em condições definidas."
+    },
+    {
+      "id": "quimica-neutralizacao",
+      "suficiencia": "parcial",
+      "justificativa": "As fontes ligam reagentes, produtos e sais. Conferir neutralização parcial e por que o pH não é necessariamente sete."
+    },
+    {
+      "id": "quimica-sais",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar a escrita de fórmulas por neutralidade elétrica e a cobertura dos quatro grupos de ânions."
+    },
+    {
+      "id": "quimica-oxidos",
+      "suficiencia": "parcial",
+      "justificativa": "Definição e classificação têm fontes próprias. Falta confirmar nomenclatura e previsão de comportamento químico."
+    },
+    {
+      "id": "quimica-calor",
+      "suficiencia": "parcial",
+      "justificativa": "A introdução e a entalpia situam trocas de energia. Conferir sinais e condições para relacionar ΔH ao calor a pressão constante."
+    },
+    {
+      "id": "quimica-hess",
+      "suficiencia": "prevista",
+      "justificativa": "A pesquisa registra lei e exercícios. Conferir inversão do sinal e multiplicação de ΔH ao reescalonar a equação."
+    },
+    {
+      "id": "quimica-velocidade",
+      "suficiencia": "prevista",
+      "justificativa": "O estudo da velocidade é complementado por análise gráfica. Conferir unidades de concentração por tempo."
+    },
+    {
+      "id": "quimica-fatores",
+      "suficiencia": "parcial",
+      "justificativa": "A descrição geral não discrimina os efeitos de temperatura, concentração e pressão parcial em gases."
+    },
+    {
+      "id": "quimica-catalise",
+      "suficiencia": "parcial",
+      "justificativa": "Falta conferir a distinção entre alteração do caminho cinético e posição do equilíbrio a temperatura fixa."
+    },
+    {
+      "id": "quimica-equilibrio",
+      "suficiencia": "prevista",
+      "justificativa": "A descrição vincula o equilíbrio à igualdade das velocidades direta e inversa. Conferir a constância das concentrações sem exigir valores iguais."
+    },
+    {
+      "id": "quimica-constante",
+      "suficiencia": "parcial",
+      "justificativa": "A montagem de Kc está identificada. Conferir interpretação da composição no equilíbrio e limites da expressão."
+    },
+    {
+      "id": "quimica-deslocamento",
+      "suficiencia": "prevista",
+      "justificativa": "A descrição contempla temperatura, concentração e variação de volume. Conferir as condições do efeito da pressão em gases."
+    },
+    {
+      "id": "quimica-ph",
+      "suficiencia": "parcial",
+      "justificativa": "Introdução, escala e cálculos de pH e pOH estão identificados. Conferir Kw e neutralidade em diferentes temperaturas."
+    },
+    {
+      "id": "quimica-equilibrio-acido",
+      "suficiencia": "prevista",
+      "justificativa": "A aula de constantes e o capítulo de revisão de Ka e Kb conectam o equilíbrio iônico ao pH."
+    },
+    {
+      "id": "quimica-hidrolise",
+      "suficiencia": "parcial",
+      "justificativa": "O tema coincide. Confirmar como os íons conjugados determinam o caráter da solução."
+    },
+    {
+      "id": "quimica-precipitacao",
+      "suficiencia": "parcial",
+      "justificativa": "O produto de solubilidade dá suporte ao cálculo. Confirmar o critério de precipitação por comparação com o produto iônico."
+    },
+    {
+      "id": "quimica-redox",
+      "suficiencia": "parcial",
+      "justificativa": "A pesquisa relaciona NOX e oxirredução. Verificar agentes oxidante e redutor e a transferência de elétrons."
+    },
+    {
+      "id": "quimica-potenciais",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir a convenção de sinais, o uso da tabela padrão e o cálculo da tensão sem multiplicar potenciais por coeficientes."
+    },
+    {
+      "id": "quimica-pilhas",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confirmar fluxo de elétrons, migração de íons e polaridade dos eletrodos na geração espontânea."
+    },
+    {
+      "id": "quimica-eletrolise",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar os casos aquoso e ígneo. A oxidação continua no ânodo e a redução no cátodo, embora os sinais mudem em relação à pilha."
+    },
+    {
+      "id": "quimica-faraday",
+      "suficiencia": "prevista",
+      "justificativa": "A referência inclui leis e um exercício de aplicação. Verificar unidades de carga, corrente e tempo e conversão em massa."
+    },
+    {
+      "id": "quimica-radioatividade",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir conservação de carga e número de massa nas emissões e diferenciação entre transformações nucleares e químicas."
+    },
+    {
+      "id": "quimica-decaimento",
+      "suficiencia": "parcial",
+      "justificativa": "A meia-vida fundamenta a evolução temporal. Faltam evidências das aplicações de radioisótopos e proteção radiológica."
+    },
+    {
+      "id": "quimica-fissao",
+      "suficiencia": "parcial",
+      "justificativa": "O capítulo localiza fissão. A comparação com fusão e a energia liberada nos dois processos permanecem pendentes."
+    },
+    {
+      "id": "quimica-carbono",
+      "suficiencia": "prevista",
+      "justificativa": "A introdução à orgânica e a classificação das cadeias cobrem o recorte estrutural. Conferir a leitura das fórmulas em bastão."
+    },
+    {
+      "id": "quimica-funcoes",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar reconhecimento simultâneo de diferentes grupos funcionais numa mesma molécula."
+    },
+    {
+      "id": "quimica-hidrocarbonetos",
+      "suficiencia": "parcial",
+      "justificativa": "A introdução à família precisa de conferência quanto à comparação de estruturas, insaturações e propriedades."
+    },
+    {
+      "id": "quimica-oxigenados",
+      "suficiencia": "parcial",
+      "justificativa": "O vídeo não enumera os grupos. A leitura identifica álcoois, fenóis, éteres, aldeídos, cetonas, ácidos carboxílicos e ésteres."
+    },
+    {
+      "id": "quimica-nitrogenados",
+      "suficiencia": "parcial",
+      "justificativa": "A página institucional comprova aminas. A leitura cobre amidas, mas falta comparação audiovisual entre os grupos e suas propriedades."
+    },
+    {
+      "id": "quimica-polimeros",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir unidades de repetição e comparação entre polímeros naturais e sintéticos."
+    },
+    {
+      "id": "quimica-plasticos",
+      "suficiencia": "parcial",
+      "justificativa": "As propriedades e a reciclagem são pertinentes. Falta verificar a relação entre estrutura e uso de polietileno, poliestireno, PVC, PTFE e náilon."
+    },
+    {
+      "id": "quimica-polissacarideos",
+      "suficiencia": "parcial",
+      "justificativa": "A descrição nomeia amido, glicogênio e celulose. Verificar ligações, ramificações e funções de reserva ou estrutura, além do metabolismo."
+    },
+    {
+      "id": "quimica-proteinas",
+      "suficiencia": "parcial",
+      "justificativa": "Proteínas e catálise enzimática estão identificadas. Falta relacionar ligação peptídica, organização espacial e desnaturação."
+    },
+    {
+      "id": "quimica-fermentacao",
+      "suficiencia": "parcial",
+      "justificativa": "O processo está identificado. Conferir comparação química entre produtos das fermentações alcoólica e lática."
+    },
+    {
+      "id": "quimica-lipidios",
+      "suficiencia": "parcial",
+      "justificativa": "A aula apresenta lipídios como reserva energética. Conferir a influência da insaturação nas propriedades físicas de óleos e gorduras."
+    },
+    {
+      "id": "quimica-saboes",
+      "suficiencia": "parcial",
+      "justificativa": "O recorte é adequado. Faltam evidências de micelas, polaridade e relação entre sabão e lipídios."
+    },
+    {
+      "id": "quimica-producao",
+      "suficiencia": "parcial",
+      "justificativa": "O IFPI apresenta processos industriais. Confirmar o nível de ensino, rendimento, custos sociais e resíduos antes de usar como introdução."
+    },
+    {
+      "id": "quimica-cotidiano-quimico",
+      "suficiencia": "parcial",
+      "justificativa": "O vídeo documenta riscos de produtos de limpeza. Falta uma análise de composição e rótulos. Não reproduzir demonstrações."
+    },
+    {
+      "id": "quimica-agricultura",
+      "suficiencia": "parcial",
+      "justificativa": "O foco é agroquímicos. Conferir exposição, riscos à saúde e comparação com fertilizantes, sem inferir a regional do conselho."
+    },
+    {
+      "id": "quimica-alimentos",
+      "suficiencia": "parcial",
+      "justificativa": "Conservação, aditivos e embalagens têm indicação. Conferir a relação entre composição e processos químicos de alteração dos alimentos."
+    },
+    {
+      "id": "quimica-ambiente",
+      "suficiencia": "parcial",
+      "justificativa": "O panorama ambiental e os tipos de poluição dão contexto. Falta rastrear contaminantes específicos da fonte à exposição e à prevenção."
+    },
+    {
+      "id": "quimica-tratamento",
+      "suficiencia": "parcial",
+      "justificativa": "Distinguir água e esgoto. Confirmar a relação de cada etapa com o contaminante e a diferença entre clarificação e desinfecção."
+    },
+    {
+      "id": "quimica-atmosfera",
+      "suficiencia": "parcial",
+      "justificativa": "O par efeito estufa e chuva ácida é pertinente. Falta confirmar fontes e transformações de poluentes e papel do material particulado."
+    },
+    {
+      "id": "quimica-fosseis",
+      "suficiencia": "parcial",
+      "justificativa": "Falta comprovar a comparação de petróleo, gás natural e carvão e a distinção entre madeira e hulha."
+    },
+    {
+      "id": "quimica-combustao",
+      "suficiencia": "parcial",
+      "justificativa": "Aula sobre combustão e contexto dos impactos atmosféricos. Conferir a relação entre disponibilidade de oxigênio, CO e CO₂."
+    },
+    {
+      "id": "quimica-energia-nuclear",
+      "suficiencia": "parcial",
+      "justificativa": "Geração e rejeitos contam com referências próprias. Confirmar comparação dos impactos ambientais, benefícios e proteção radiológica."
     }
   ],
   "eixos": [
