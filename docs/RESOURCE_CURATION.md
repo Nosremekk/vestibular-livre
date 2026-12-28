@@ -47,3 +47,9 @@ Ao receber relato de falha, confira o link sem login e procure a mesma publicaç
 Calcule a cobertura de videoaulas dividindo o número de IDs distintos do recorte com ao menos uma publicação verificada pelo total de IDs do recorte. Conte aulas únicas e associações separadamente. A presença de um link não mede domínio, suficiência pedagógica, reprodução ou [cobertura documental](CURRICULUM_AUDIT.md).
 
 Para trocar uma página por um link de vídeo, confronte o identificador do player com o da publicação, preserve a origem e confira o destino separadamente. Veja a [conferência de 40 vínculos](reports/08d1-curadoria.md).
+
+### Destino direto documentado pela instituição
+
+Para novas indicações com acesso restrito ao YouTube, aceite como evidência de publicação a página do responsável com o vídeo individual ou o índice oficial do programa educacional com título, resumo substantivo e link individual. Registre a instituição como fonte editorial quando não houver crédito individual. Preserve no [inventário de Física](../research/enem/09b-fontes.json) o ID permanente, o endereço de origem e o ID exato do vídeo, inclusive maiúsculas e sinais. Use o destino direto sem parâmetros de playlist ou rastreamento. Verifique o ID no reprodutor ou no endereço fornecido pela instituição. Uma listagem apenas com títulos continua insuficiente.
+
+Nesse caso, a confirmação documental vale para a publicação institucional. O destino externo, o acesso sem conta e a reprodução exigem conferência separada. Registre a reprodução como pendente até o teste. Ao revisar, compare o título e o responsável com o inventário, teste áudio, imagens, fórmulas e exemplos, e documente o resultado antes de alterar a suficiência.
