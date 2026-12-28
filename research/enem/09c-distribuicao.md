@@ -1,5 +1,7 @@
 # Natureza — caderno 7 azul, segundo dia
 
+Atualização da [09D](../../docs/reports/09d-consolidacao-fisica.md) com a reclassificação do item 132 de 2026.
+
 F, Q e B contam disciplinas exclusivas. Inter conta o item uma vez. Com F inclui as interdisciplinares com Física. Anulações são independentes e abrangem toda a área. As últimas colunas contam apenas Física.
 
 | Ano | F | Q | B | Inter | Anuladas | Com F | Com tópico | Prática | Sem tópico de Física |
@@ -8,8 +10,8 @@ F, Q e B contam disciplinas exclusivas. Inter conta o item uma vez. Com F inclui
 | 2023 | 15 | 11 | 15 | 4 | 0 | 17 | 16 | 16 | 1 |
 | 2024 | 14 | 10 | 16 | 5 | 1 | 16 | 16 | 15 | 0 |
 | 2025 | 14 | 13 | 16 | 2 | 2 | 15 | 15 | 14 | 0 |
-| 2026 | 14 | 13 | 15 | 3 | 0 | 16 | 13 | 13 | 3 |
-| Total | 72 | 60 | 78 | 15 | 3 | 79 | 75 | 73 | 4 |
+| 2026 | 14 | 13 | 15 | 3 | 0 | 16 | 14 | 14 | 2 |
+| Total | 72 | 60 | 78 | 15 | 3 | 79 | 76 | 74 | 3 |
 
 ## Principais por eixo e tópico
 
@@ -115,5 +117,5 @@ As colunas anuais incluem anulações classificadas. Prática exclui anulações
 | Campo magnético e linhas de campo | 1 | 1 | 0 | 0 | 0 | 2 |
 | Ímãs permanentes | 0 | 0 | 0 | 0 | 0 | 0 |
 | Campo magnético terrestre | 0 | 0 | 0 | 0 | 0 | 0 |
-| **Radiação** | 0 | 1 | 2 | 0 | 1 | 4 |
-| Interação da radiação com a matéria | 0 | 1 | 2 | 0 | 1 | 4 |
+| **Radiação** | 0 | 1 | 2 | 0 | 2 | 5 |
+| Interação da radiação com a matéria | 0 | 1 | 2 | 0 | 2 | 5 |

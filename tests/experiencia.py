@@ -69,7 +69,7 @@ def exercitar(pagina, base):
     quantidade = localizar("[name=quantidade]")
     expect(gerar).to_be_in_viewport(ratio=1)
     expect(quantidade).to_be_hidden()
-    expect(localizar("output")).to_contain_text("293")
+    expect(localizar("output")).to_contain_text("294")
     mais.focus()
     pagina.keyboard.press("Enter")
     pagina.keyboard.press("Tab")
@@ -95,7 +95,7 @@ def exercitar(pagina, base):
     expect(gerar).to_be_focused()
     expect(quantidade).to_have_value("3")
     localizar("[type=reset]").click()
-    expect(localizar("output")).to_contain_text("293")
+    expect(localizar("output")).to_contain_text("294")
     localizar("#eixos summary").click()
     localizar('[value="matematica-estatistica"]').check()
     localizar('[value="matematica-probabilidade"]').check()
@@ -110,7 +110,7 @@ def exercitar(pagina, base):
     localizar("[type=reset]").click()
     expect(mais).to_contain_text("10")
     mais.click()
-    quantidade.fill("293")
+    quantidade.fill("294")
     gerar.click()
     conferir_banco(pagina)
     conferir_links(pagina)
@@ -133,7 +133,8 @@ def testar(base):
         navegador = p.chromium.launch(executable_path=which("chromium"))
         contexto = navegador.new_context(locale="pt-BR")
         # Testar a navegação real entre abas sem depender dos provedores.
-        contexto.route("https://**", lambda rota: rota.fulfill(content_type="text/html", body="<title>Destino</title>"))
+        contexto.route(re.compile(r"^https://"), lambda rota: rota.fulfill(
+            status=200, content_type="text/html", body="<title>Destino</title>"))
         pagina = contexto.new_page()
         erros = []
         pagina.on("pageerror", lambda erro: erros.append(str(erro)))
@@ -147,6 +148,16 @@ def testar(base):
             pagina.goto(base + "/" + rota)
             conferir_links(pagina)
             conferir_largura(pagina)
+
+        pagina.goto(base + "/enem/fisica/fisica-magnetico/")
+        pagina.locator("details.materiais summary").focus()
+        pagina.keyboard.press("Enter")
+        video = "https://www.youtube.com/watch?v=oqwFZCRApmA"
+        capitulos = pagina.locator(f'details.materiais a[href^="{video}"]')
+        expect(capitulos).to_have_count(2)
+        for link, inicio in zip(capitulos.all(), [43272, 45272]):
+            expect(link).to_have_attribute("href", f"{video}&t={inicio}s")
+            abrir_externo(pagina, link)
 
         pagina.goto(base + "/enem/matematica/areas/")
         controle = pagina.locator("[data-topico]")

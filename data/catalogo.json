@@ -18184,7 +18184,7 @@
       },
       "classificacao": {
         "estado": "pendente",
-        "justificativa": "O tópico de radiação não explicita geração por fissão."
+        "justificativa": "Comparar a geração de calor por fissão com a queima de combustíveis fósseis exige um tópico de fontes energéticas, além da interação radiação-matéria."
       }
     },
     {
@@ -20433,7 +20433,7 @@
       },
       "classificacao": {
         "estado": "pendente",
-        "justificativa": "Matriz energética e fissão não têm tópico específico. Não basta mencionar usinas."
+        "justificativa": "Distinguir renovabilidade da fonte e dependência climática da geração nuclear exige comparação de fontes ainda sem tópico próprio."
       }
     },
     {
@@ -20824,8 +20824,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Espalhamento não equivale à dispersão cromática nem à reflexão especular."
+        "estado": "classificada",
+        "principal": "fisica-radiacao",
+        "secundarios": [],
+        "justificativa": "Explicar a perda de visibilidade pelo espalhamento da luz visível em gotículas de água requer interpretar a interação da radiação com a matéria.",
+        "ambiguidade": "Dispersão indica aqui redistribuição da luz em várias direções, sem implicar separação cromática ou reflexão especular."
       }
     },
     {
@@ -20853,7 +20856,7 @@
       },
       "classificacao": {
         "estado": "pendente",
-        "justificativa": "Continuidade em hidrodinâmica não é pressão hidrostática nem mero lançamento."
+        "justificativa": "O alcance depende da velocidade de saída do jato. Falta tratar escoamento e continuidade, fora do equilíbrio hidrostático."
       }
     },
     {
