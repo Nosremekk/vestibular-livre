@@ -30,3 +30,7 @@
 ## 09A — Currículo de Física
 
 [Mapeamento de Física e adaptações para múltiplas disciplinas](reports/09a-fisica.md). Navegação e progresso disponíveis no build. As candidatas a videoaulas e a triagem de Natureza são preliminares. Aulas e banco de questões de Física ficam para revisão posterior.
+
+## 09B — Curadoria de Física
+
+[Triagem dos 83 tópicos](reports/09b-curadoria-fisica.md) concluída. Há indicações para 70 tópicos, com suficiência prevista em 44 e parcial em 26. Restam 13 sem indicação, a revisão audiovisual e o banco de questões de Física.
