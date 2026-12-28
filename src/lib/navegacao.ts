@@ -6,9 +6,7 @@ export type Topico = Catalogo['topicos'][number]
 export function montarIndice(base: Catalogo) {
   return base.vestibulares.map(vestibular => {
     const url = '/' + vestibular.id + '/'
-    // A curadoria ordena as edições por prioridade de publicação.
-    const edicao = base.edicoes.find(e => e.vestibular === vestibular.id &&
-      base.cobertura.some(c => c.edicao === e.id))
+    const edicao = base.edicoes.find(e => e.vestibular === vestibular.id && e.curricular)
     const vinculos = base.cobertura.filter(c => c.edicao === edicao?.id)
     const incluidos = new Set(vinculos.map(c => c.topico))
     const topicos = base.topicos.filter(t => incluidos.has(t.id))
@@ -22,7 +20,8 @@ export function montarIndice(base: Catalogo) {
         eixos.get(item.eixo)!.push(item)
       }
       // A mesma ordem de leitura orienta a lista e a navegação anterior/próximo.
-      const grupos = Array.from(eixos, ([nome, membros]) => {
+      const grupos = Array.from(eixos, ([id, membros]) => {
+        const nome = base.eixos.find(e => e.id === id)!.nome
         const raizes = membros.filter(t => !membros.some(m => m.id === t.pai))
         function percorrer(t: Topico): Topico[] {
           return [t, ...membros.filter(m => m.pai === t.id).flatMap(percorrer)]

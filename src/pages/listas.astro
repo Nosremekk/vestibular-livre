@@ -9,7 +9,7 @@ import { site } from '../lib/projeto'
 import '../styles/listas.css'
 
 const anos = [...new Set(banco.questoes.map(q => q.ano))].sort()
-const eixos = [...new Set(banco.topicos.map(t => t.eixo))]
+const eixos = banco.eixos
 const comentado = banco.questoes.some(q => q.comentario)
 ---
 <Pagina titulo="Listas de exercícios" descricao="Selecione questões por assunto, ano e vestibular. Imprima listas com referências às provas oficiais e gabarito opcional.">
@@ -35,7 +35,9 @@ const comentado = banco.questoes.some(q => q.comentario)
         <details id="eixos">
           <summary class="linha">Temas <span class="secundario">Todos</span><Seta direcao="baixo"/></summary>
           <div class="opcoes">
-            {eixos.map(e => <label class="linha"><input name="eixos" type="checkbox" value={e} />{e}</label>)}
+            {eixos.map(e => <label class="linha"><input name="eixos" type="checkbox" value={e.id} data-disciplina={e.disciplina} />
+              {e.nome}{eixos.some(outro => outro.id !== e.id && outro.nome === e.nome) &&
+                ' · ' + banco.disciplinas.find(d => d.id === e.disciplina)!.nome}</label>)}
           </div>
         </details>
         <details id="topicos">

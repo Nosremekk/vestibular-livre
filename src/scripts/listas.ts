@@ -35,6 +35,11 @@ function filtros(): Filtros {
 
 function atualizar() {
   const disciplinas = marcados('disciplinas')
+  for (const campo of campos('eixos')) {
+    const mostrar = disciplinas.includes(campo.dataset.disciplina!)
+    campo.parentElement!.hidden = !mostrar
+    if (!mostrar) campo.checked = false
+  }
   const eixos = marcados('eixos')
   for (const campo of campos('topicos')) {
     const t = temas.get(campo.value)!
@@ -44,7 +49,7 @@ function atualizar() {
   }
   for (const grupo of ['eixos', 'topicos']) {
     const ids = marcados(grupo)
-    const nome = grupo === 'eixos' ? ids[0] : temas.get(ids[0])?.nome
+    const nome = grupo === 'eixos' ? banco.eixos.find(e => e.id === ids[0])?.nome : temas.get(ids[0])?.nome
     form.querySelector('#' + grupo + ' summary span')!.textContent = ids.length > 1
       ? ids.length + ' selecionados' : nome ?? 'Todos'
   }

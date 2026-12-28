@@ -51,7 +51,7 @@ export function predefinida(banco: Banco, id: string) {
 
 export function titulo(banco: Banco, f: Filtros) {
   if (f.topicos?.length === 1) return banco.topicos.find(t => t.id === f.topicos![0])!.nome
-  if (f.eixos?.length === 1) return f.eixos[0]
+  if (f.eixos?.length === 1) return banco.eixos.find(e => e.id === f.eixos![0])!.nome
   const disciplinas = banco.disciplinas.filter(d => !f.disciplinas || f.disciplinas.includes(d.id))
   return disciplinas.length === 1 ? disciplinas[0].nome : 'Lista de exercícios'
 }
