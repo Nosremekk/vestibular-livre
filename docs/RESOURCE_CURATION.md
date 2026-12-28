@@ -19,7 +19,7 @@ Inclua no catálogo somente publicações confirmadas com evidência pedagógica
 
 ## Decisão por tópico
 
-Escolha uma aula `principal` como ponto de partida. Use `alternativa` para outra explicação do mesmo conteúdo e `complementar` para uma abordagem que acrescente uma operação, aplicação ou recorte distinto. Prefira até duas indicações. Se o objetivo exigir várias operações ou casos distintos, compare com uma aula abrangente ou playlist específica. Aceite mais aulas quando cada uma cobrir uma necessidade identificada. Justifique o conjunto e ordene os complementos no catálogo. Um tópico superior pode funcionar como índice quando os subtópicos já organizam a aprendizagem.
+Escolha uma aula `principal` como ponto de partida. Use `alternativa` para outra explicação do mesmo conteúdo e `complementar` para uma abordagem que acrescente uma operação, aplicação ou recorte distinto. Use `resolucao` para aulas com resolução de questões explicitamente documentada. A prioridade vale para cada vínculo. Não adote cotas. Se o objetivo exigir várias operações ou casos distintos, compare com uma aula abrangente ou playlist específica. Aceite mais aulas quando cada uma cobrir uma necessidade identificada. Justifique o conjunto e ordene os complementos no catálogo. Um tópico superior pode funcionar como índice quando os subtópicos já organizam a aprendizagem.
 
 ### Suficiência do conjunto
 
@@ -35,6 +35,8 @@ Defina o que o estudante deve conseguir fazer e compare com as evidências de to
 A reprodução confirmada significa que o vídeo começou a tocar sem conta ou assinatura. O método `integral` exige assistir ao conteúdo completo. O validador rejeita suficiência confirmada se algum vídeo vinculado ainda não teve revisão integral. A decisão pedagógica exige conferência humana. Reavalie o conjunto ao substituir ou retirar links.
 
 Compare URLs, IDs do vídeo na publicação, títulos e autoria para identificar versões da mesma aula. Reutilize o registro e acrescente o vínculo conforme o [contrato](DATA_SCHEMA.md). Siga a [política de direitos](CONTENT_POLICY.md). Use apenas links diretos, sem cópia da mídia, incorporação ou parâmetros de rastreamento. Não presuma que a licença do portal cobre vídeos de terceiros.
+
+Quando o responsável publica um vídeo do YouTube em página própria, confira o título, a descrição, o identificador do player e a autoria institucional. Prefira o endereço específico efetivamente consultado. Registre no inventário o ID do vídeo para comparar páginas diferentes e evitar duplicações. Diferencie o provedor do vídeo da página de acesso e explicite o critério da contagem. A identificação do player não confirma a reprodução.
 
 ## Revisão e manutenção
 
