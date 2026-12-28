@@ -58,7 +58,7 @@ Sem eixos ou tópicos marcados, todos participam. Desmarcar todos os vestibulare
 
 ## Composição e direitos
 
-O modelo usa A4, margem lateral de 48 pontos, cor de destaque do site, fontes padrão de PDF e rodapé numerado. As constantes visuais estão em `render_pdf.py` e as regras de impressão em `src/styles/listas.css`. Defina `site` em `data/projeto.json` somente com uma URL pública confirmada. Em uma instalação independente sem origem definida, use `null` para omitir o endereço. Regenere os PDFs e o site após alterar a configuração.
+O modelo usa A4, margem lateral de 48 pontos, cor de destaque do site, fontes padrão de PDF e rodapé numerado. As constantes visuais estão em `visual.py` e as regras de impressão em `src/styles/listas.css`. Defina `site` em `data/projeto.json` somente com uma URL pública confirmada. Em uma instalação independente sem origem definida, use `null` para omitir o endereço. Regenere os PDFs e o site após alterar a configuração.
 
 Por padrão, cada item é referencial. Para usar `--modo integral`, aplique antes a [política de conteúdo](CONTENT_POLICY.md). O gerador exige autorização individual, inventário completo e revisão humana. Não interpreta licenças nem infere se falta uma figura. A responsabilidade pela aprovação inclui comparar a página original com todos os recortes e confirmar legibilidade, créditos, ordem e direitos de terceiros.
 
@@ -72,7 +72,7 @@ Por padrão, cada item é referencial. Para usar `--modo integral`, aplique ante
 
 O parâmetro `--gabarito` aceita `sem`, `simples` (padrão) e `comentado`. O comentário requer consulta ao enunciado, raciocínio original, cálculos, conclusão e registro de ambiguidades pertinentes. A redação inicial recebe estado `gerada`. Uma pessoa deve resolver o item de forma independente, conferir a fonte, as hipóteses e a alternativa e registrar a revisão antes de mudar para `revisada`. A aprovação editorial exige revisão matemática favorável, clareza e direitos conferidos.
 
-Os textos das questões 140 e 144 do caderno 7 azul de 2026 são rascunhos gerados com assistência de IA. Nenhum comentário está aprovado. O site só oferece a opção comentada quando houver aprovação. Para cada item sem texto aprovado, a saída comentada usa apenas a alternativa oficial.
+Os dois comentários iniciais de 2026 e a [amostra dos 14 eixos](reports/08fgh.md) são rascunhos gerados com assistência de IA. Nenhum comentário está aprovado. O site só oferece a opção comentada quando houver aprovação. Para cada item sem texto aprovado, a saída comentada usa apenas a alternativa oficial.
 
 ## Conferência e ampliação
 
@@ -89,3 +89,25 @@ Para outro vestibular, siga a [curadoria](QUESTION_CURATION.md), confira as orig
 A hospedagem é estática. A página não executa Python nem armazena combinações personalizadas. Uma futura geração sob demanda poderia receber os mesmos filtros, revalidar o catálogo e invocar a composição em ambiente isolado, sem aceitar caminhos de arquivos do cliente.
 
 Consulte o [plano para PDFs integrais autorizados](reports/08f-plano.md) antes de propor mudanças na distribuição.
+
+## Lotes e distribuição de integrais
+
+Com o ambiente de testes configurado, execute na raiz.
+
+```sh
+python -m scripts.lists.lote --agrupar eixos
+python -m scripts.lists.lote --agrupar topicos --vestibulares enem --secundarios
+PYTHONPATH=. python tests/demonstrar.py
+```
+
+Os lotes locais saem em `output/lotes`. O agrupamento usa apenas questões elegíveis e omite grupos vazios. Aceita vários IDs em `--vestibulares`. Sem filtro, combina todas as origens elegíveis. Por padrão só conta o tema principal. Com secundários, um item pode aparecer em listas distintas, nunca duas vezes na mesma. Use pastas de trabalho limpas para não confundir saídas de execuções anteriores. A demonstração escreve somente em docs/reports.
+
+### Revisão e promoção
+
+1. Aplicar a [triagem de direitos](reports/08e-direitos.md). Além do manifesto local, em cada elemento e na questão informar `canais` (lista de permissões dentre `local`, `site`, `releases`) e `ate` (último dia válido em AAAA-MM-DD). Registrar um limite de revalidação mesmo para autorizações sem termo. Exigir alcance para GitHub público, espelhos e redistribuição antes de permitir Releases.
+2. Para produção em lote, adicionar `--integral` ao agrupamento. Para uma lista predefinida, executar `python -m scripts.lists.lote --lista ID`. Usar `--acervo` e `--fontes` para insumos privados alternativos. Cada PDF é temporário até passar a conferência de ordem, IDs e integridade. Um item referencial invalida o documento inteiro. A CLI antiga de diagnóstico aceita fallback local.
+3. Comparar visualmente as regiões em sequência, inclusive colunas, margens, alternativas e créditos. Para uma fotografia, usar o tipo imagem. Para blocos grandes, dividir apenas entre regiões completas sem cortar texto, fórmula ou imagem. Reprovar omissões, sobreposições ou perda de legibilidade mesmo que o manifesto passe. Verificar sequência do gabarito e registrar pareceres privados.
+4. Somente após aprovação explícita de uma predefinida, registrar em `data/integrais.json` uma chave igual ao ID da lista, com `questoes` na ordem exata, `sha256` do PDF inspecionado e `ate` igual ao menor limite dos componentes e itens. Executar `python -m scripts.lists.lote --publicar ID` no mesmo ambiente. A operação local recompõe e compara antes de mover para `public/listas/ID-integral.pdf`. Não envia arquivos à rede. Mudanças de versões das ferramentas podem mudar o hash e exigir nova inspeção.
+5. Revisar em PR o registro e somente o PDF autorizado. O build estático oferece o download adicional. O empacotamento exige IDs, validade UTC e hash. Dados privados ficam fora do repositório. A aprovação vazia mantém apenas referências. Em caso de retirada, remover registro e PDF, revisar versões antigas, caches e possíveis reversões. Um build bloqueado não remove cópias em circulação. Antecipar a retirada antes do vencimento.
+
+O pacote assinado atual suporta até 8 MiB comprimidos, 32 MiB expandidos, 4 MiB por arquivo e 1.024 entradas. Medir os lotes, publicar apenas listas selecionadas e dividir em volumes predefinidos com gabarito próprio. Se o conjunto superar o teto global, separar futuramente os volumes em pacotes estáticos por hash com manifesto assinado e atualização compatível no consumidor antes de mudar o produtor. Nenhum serviço novo na VPS.

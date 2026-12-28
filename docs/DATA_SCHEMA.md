@@ -74,3 +74,9 @@ Apenas gabaritos válidos admitem `resolucao`, um objeto opcional com `texto` or
 Os IDs foram preservados. As fontes de programa passaram dos vínculos aos objetos. As listas de IDs de habilidades e requisitos passaram a guardar relações justificadas. Para consultar os tópicos de um objeto, filtre `cobertura` por `origem === 'programa'` e pelo ID do objeto. O par objeto e tópico é único. O mesmo tópico pode aparecer em vários objetos sem uma lista recíproca.
 
 `npm run validate` confere o formato, os IDs, as referências, as edições, as evidências e os estados de revisão. Verifica ciclos de hierarquia e pré-requisitos em separado. A [metodologia](CURRICULUM_AUDIT.md) orienta a conferência de granularidade, sentido e completude.
+
+## Revisões de resoluções e listas integrais
+
+Em `gabaritos[].resolucao`, a alternativa calculada `resposta` deve coincidir com a oficial. Pode faltar apenas em rascunhos legados. Para `revisada`, exija também `revisaoMatematica`, referência ao parecer independente. Para `aprovada`, exija ainda `aprovacaoEditorial`, referência distinta. Usar identificadores públicos sem dados pessoais. A validação não comprova a identidade dos revisores. Ao editar o raciocínio ou alterar a fonte, retornar a gerada, retirar pareceres anteriores e repetir a revisão.
+
+O índice de distribuição `data/integrais.json` começa vazio, separado do catálogo. Cada ID de lista aponta para a sequência de questões, o hash do PDF e a data limite de uso conforme o [procedimento de promoção](LIST_GENERATION.md). As evidências jurídicas permanecem privadas.

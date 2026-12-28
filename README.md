@@ -62,3 +62,7 @@ Leia a [arquitetura](docs/ARCHITECTURE.md) e o [guia de contribuição](CONTRIBU
 A [licença MIT](LICENSE) cobre o código e a documentação própria. Os materiais educacionais têm direitos específicos, conforme a [política de conteúdo](docs/CONTENT_POLICY.md).
 
 [Revisão das indicações de Matemática e dos links diretos](docs/reports/08d1-curadoria.md)
+
+## Listas e revisão matemática
+
+O [gerador por eixo ou tópico](docs/LIST_GENERATION.md) produz lotes locais e permite aprovar PDFs integrais individualmente. As [demonstrações técnicas e a revisão do banco](docs/reports/08fgh.md) usam arte própria nos exemplos. As listas públicas permanecem referenciais e os comentários aguardam revisão.

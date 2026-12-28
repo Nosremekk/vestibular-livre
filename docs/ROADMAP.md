@@ -18,3 +18,7 @@
 ## 08E — Direitos de reprodução
 
 [Triagem de 11 questões das cinco edições](reports/08e-direitos.md) concluída. Escopo da licença e autorizações individuais pendentes. Listas públicas permanecem referenciais.
+
+## 08F–08H — Composição, comentários e revisão
+
+[Lotes de PDFs e auditoria das questões](reports/08fgh.md) implementados. Aguardam aprovação os direitos dos itens e os comentários dos 14 eixos. A 151 de 2025 continua sem tópico. Edições anteriores a 2022 permanecem fora do banco.
