@@ -60,3 +60,5 @@ O [guia de implantação](docs/DEPLOYMENT.md) descreve a instalação autorizada
 Leia a [arquitetura](docs/ARCHITECTURE.md) e o [guia de contribuição](CONTRIBUTING.md). Para falhas de segurança, siga [SECURITY.md](SECURITY.md).
 
 A [licença MIT](LICENSE) cobre o código e a documentação própria. Os materiais educacionais têm direitos específicos, conforme a [política de conteúdo](docs/CONTENT_POLICY.md).
+
+[Revisão das indicações de Matemática e dos links diretos](docs/reports/08d1-curadoria.md)

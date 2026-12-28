@@ -45,3 +45,5 @@ No pull request, indique o recorte, links, data, método, justificativas, recusa
 Ao receber relato de falha, confira o link sem login e procure a mesma publicação na fonte original. Para indisponibilidade transitória, registre data e motivo para nova consulta. Se o endereço mudou, atualize-o preservando o ID. Se a aula saiu do ar, retire a indicação, registre a decisão e submeta uma substituta ao mesmo processo, com novo ID se for outra aula. Revise todos os vínculos afetados.
 
 Calcule a cobertura de videoaulas dividindo o número de IDs distintos do recorte com ao menos uma publicação verificada pelo total de IDs do recorte. Conte aulas únicas e associações separadamente. A presença de um link não mede domínio, suficiência pedagógica, reprodução ou [cobertura documental](CURRICULUM_AUDIT.md).
+
+Para trocar uma página por um link de vídeo, confronte o identificador do player com o da publicação, preserve a origem e confira o destino separadamente. Veja a [conferência de 40 vínculos](reports/08d1-curadoria.md).
