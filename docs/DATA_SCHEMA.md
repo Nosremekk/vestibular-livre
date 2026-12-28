@@ -28,7 +28,11 @@ O campo opcional `edicoes[].curricular` recebe true em no máximo uma edição p
 
 `topicos[].eixo` referencia `eixos[].id` da mesma disciplina. Os nomes continuam editáveis. Não recalcular IDs ao alterar títulos. O tópico conserva seu ID original nas rotas e no progresso. `objetos[].disciplina` delimita a auditoria do anexo e deve concordar com o tópico associado.
 
-`competencias[].area` identifica a área da matriz. Habilidades herdam a área pela competência. O código é único por documento e área dentro de cada coleção, permitindo H1 e C1 em distintas áreas. Uma próxima disciplina de Natureza deve reutilizar os mesmos descritores. A interpretação de vínculos continua em cobertura.
+`competencias[].area` identifica a área da matriz. Habilidades herdam a área pela competência. O código é único por documento e área dentro de cada coleção, permitindo H1 e C1 em distintas áreas. Física e Química compartilham os mesmos descritores de Natureza. Preserve esse conjunto nas expansões. A interpretação de vínculos continua em cobertura.
+
+## Inventário de pesquisa de Química
+
+O [roteiro de 10A](../research/enem/10a-topicos.json) é um arquivo de pesquisa portátil fora do build. Cada linha lógica contém `id`, `nome`, `eixo` (ID e nome), `pai` opcional, `requisitos` (IDs) e `objetos` (ID, grupo, nome e localizador na matriz de 2026). Esses dados devem coincidir com o catálogo. Os testes conferem a correspondência. Em `escopo`, `conceitos`, `ambiguidades` (texto ou nulo) e `buscas`, registre a orientação editorial para selecionar aulas. Os termos não são prescrições oficiais nem materiais aprovados. A [auditoria](../research/enem/quimica-2026.md#reprodução-da-auditoria) explica como gerar o Markdown.
 
 ## Materiais
 
