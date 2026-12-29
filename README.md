@@ -4,9 +4,11 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 ## Beta v0.1.0-beta.1
 
-O ENEM tem currículos, videoaulas e listas de questões de Matemática, Física e Química. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
+O ENEM tem currículos de Matemática, Física, Química e Biologia. As três primeiras disciplinas também oferecem videoaulas e listas de questões. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
 
 ## Estado do projeto
+
+[Biologia do ENEM 2026](research/enem/biologia-2026.md) está disponível em `/enem/biologia/` com 24 eixos, 119 tópicos e progresso local. As 71 unidades documentais estão mapeadas. A pesquisa de aulas e a classificação de questões ainda estão pendentes. Consulte o [relatório 11A](docs/reports/11a-biologia.md) e o roteiro para pesquisa externa em [Markdown](research/enem/11a-topicos.md) ou [JSON](research/enem/11a-topicos.json).
 
 A [auditoria de Química do ENEM 2026](research/enem/quimica-2026.md) mapeou 102 unidades documentais em 92 tópicos de 19 eixos. A [consolidação de Química](docs/reports/10c1-10e-quimica.md) reúne 132 vídeos em 90 tópicos e 20 leituras em 19 tópicos. Dois tópicos têm somente leitura. A suficiência prevista em 24 tópicos e parcial em 66 ainda exige revisão audiovisual. Consulte as [decisões iniciais](research/enem/10b-topicos.md) e a [reavaliação das candidatas](research/enem/10c1-fontes.json).
 
@@ -18,7 +20,7 @@ A [auditoria de Matemática do ENEM 2026](research/enem/2026.md) mapeou as 33 un
 
 O [índice de questões de Matemática](research/enem/questoes.md) localiza 225 itens das provas regulares do ENEM de 2022 a 2026. Há 224 classificações editoriais e uma pendência. Os gabaritos registram quatro anulações. São 220 questões elegíveis de Matemática.
 
-A [triagem de Natureza](research/enem/09c-distribuicao.md) identifica 225 itens das mesmas provas. Há 74 questões de Física e [67 de Química como tema principal](research/enem/10d-questoes.md). Em **Mais filtros**, marque **Incluir tópicos secundários** para acessar também quatro itens compartilhados com Física. **Listas** oferece 361 questões únicas e doze PDFs referenciais, quatro por disciplina, com oito questões cada. Os links abrem as provas originais em outra aba, na página indicada. Consulte a [metodologia de conferência](docs/QUESTION_CURATION.md).
+A [triagem de Natureza](research/enem/09c-distribuicao.md) identifica 225 itens das mesmas provas. Há 74 questões de Física e [67 de Química como tema principal](research/enem/10d-questoes.md). Em **Mais filtros**, marque **Incluir tópicos secundários** para acessar também quatro itens compartilhados com Física. **Listas** oferece 361 questões únicas e doze PDFs referenciais, quatro por disciplina com questões, com oito questões cada. Os links abrem as provas originais em outra aba, na página indicada. Consulte a [metodologia de conferência](docs/QUESTION_CURATION.md).
 
 A [curadoria de videoaulas de Matemática](docs/reports/08d-curadoria-matematica.md) reúne 181 publicações para os 61 tópicos. Há 59 tópicos com indicação principal e dois apenas com complemento. Pelas descrições institucionais, a suficiência é prevista em 54 tópicos e parcial em sete. A reprodução e a revisão integral das aulas ainda estão pendentes.
 
