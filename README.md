@@ -4,11 +4,11 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 ## Beta v0.1.0-beta.1
 
-O ENEM tem currículos de Matemática, Física, Química e Biologia. As quatro disciplinas oferecem prática por tópico. A cobertura de materiais em Biologia ainda é inicial. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
+O ENEM tem currículos de Matemática, Física, Química e Biologia. As quatro disciplinas oferecem prática por tópico. A revisão audiovisual permanece pendente. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
 
 ## Estado do projeto
 
-[Biologia do ENEM 2026](research/enem/biologia-2026.md) está disponível em `/enem/biologia/` com as 71 unidades documentais mapeadas, 24 eixos e 119 tópicos. A [curadoria parcial](docs/reports/11c-curadoria-biologia.md) reúne seis aulas compartilhadas com Química e sete leituras. A avaliação do lote externo de videoaulas está pendente. Consulte as [questões por tema](research/enem/11d-distribuicao.md) e as [cinco listas referenciais](docs/reports/11e-listas-biologia.md).
+[Biologia do ENEM 2026](research/enem/biologia-2026.md) está disponível em `/enem/biologia/` com as 71 unidades documentais mapeadas, 24 eixos e 119 tópicos. A [curadoria de Biologia](docs/reports/11c1-curadoria-biologia.md) reúne 192 vídeos em 115 tópicos e 15 leituras em 14 tópicos. Quatro tópicos têm somente leitura. A [avaliação por tópico](research/enem/11c1-materiais.md) indica suficiência audiovisual prevista em 14 casos e parcial em 101. Consulte as [questões por tema](research/enem/11d-distribuicao.md) e as [cinco listas referenciais](docs/reports/11e-listas-biologia.md).
 
 A [auditoria de Química do ENEM 2026](research/enem/quimica-2026.md) mapeou 102 unidades documentais em 92 tópicos de 19 eixos. A [consolidação de Química](docs/reports/10c1-10e-quimica.md) reúne 132 vídeos em 90 tópicos e 20 leituras em 19 tópicos. Dois tópicos têm somente leitura. A suficiência prevista em 24 tópicos e parcial em 66 ainda exige revisão audiovisual. Consulte as [decisões iniciais](research/enem/10b-topicos.md) e a [reavaliação das candidatas](research/enem/10c1-fontes.json).
 

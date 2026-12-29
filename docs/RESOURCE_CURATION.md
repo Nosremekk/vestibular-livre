@@ -69,3 +69,9 @@ Registre como leitura o texto que preencher parte da lacuna, sem elevar o parece
 ### Complementos de pesquisa
 
 Quando o mantenedor recuperar metadados, preserve o inventário da rodada anterior e confronte cada ID com o catálogo antes de criar um registro. No [complemento 10C.1](../research/enem/10c1-fontes.json), a nova decisão vale para o tópico indicado. Para capítulos, registre o início em segundos na associação correspondente. Para uma candidata com autoria esclarecida, registre separadamente se o recorte acrescenta conteúdo, se é redundante ou se ainda requer avaliação de nível e segurança. A identificação do canal por si só não muda a suficiência.
+
+### Decisão por associação em pesquisas externas
+
+Na [revisão de Biologia](reports/11c1-curadoria-biologia.md), cada vínculo recebeu um parecer próprio. Confronte o escopo indexado com a operação exigida no roteiro curricular. Não atribua ao vídeo um assunto que só aparece nos termos usados na busca. Um resultado traduzido pode orientar um rótulo funcional em português. Preserve a forma indexada e a autoria declarada na pesquisa. Se houver apenas o nome do canal, use o canal como crédito sem inferir quem apresentou a aula.
+
+O mesmo vídeo pode ser adequado para um tópico e insuficientemente documentado para outro. Preserve as decisões recusadas e pendentes na pesquisa e publique apenas os vínculos aceitos. Uma leitura pode suprir parte da lacuna de estudo sem mudar a suficiência audiovisual. Em saúde, priorize a compreensão conceitual e as fontes públicas. Reserve conteúdos que envolvam intervenções de emergência para revisão especializada.
