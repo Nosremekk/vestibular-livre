@@ -75,3 +75,18 @@ test('a prática distingue o foco global, a triagem histórica e os vínculos se
   assert.ok(!todos.some(q => q.id === 'enem-2024-regular-dia2-azul-103'))
   assert.ok(filtrar(banco, { topicos: ['fisica-transferencia'] }).some(q => q.id === 'enem-2024-regular-dia2-azul-103'))
 })
+
+test('a revisão da 11A distingue vídeos compartilhados, leituras e lacunas de Biologia', () => {
+  const ids = new Set(bio.itens.map(t => t.id))
+  const materiais = catalogo.materiais.filter(m => m.associacoes.some(a => ids.has(a.topico)))
+  const videos = materiais.filter(m => m.tipo === 'videoaula')
+  assert.equal(videos.length, 6)
+  assert.equal(materiais.filter(m => m.tipo === 'artigo').length, 7)
+  for (const m of videos) {
+    assert.ok(m.associacoes.some(a => a.topico.startsWith('quimica-')))
+    assert.equal(m.verificacao.reproducao, 'pendente')
+    const [uso] = m.associacoes.filter(a => ids.has(a.topico))
+    assert.ok(roteiro.find(t => t.id === uso.topico)?.reutilizacao.some(r => r.material === m.id))
+    assert.equal(catalogo.revisoesMateriais.find(r => r.id === uso.topico)?.suficiencia, 'parcial')
+  }
+})

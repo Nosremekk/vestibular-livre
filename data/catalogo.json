@@ -22707,6 +22707,11 @@
           "topico": "quimica-polissacarideos",
           "prioridade": "principal",
           "justificativa": "A descrição nomeia amido, glicogênio e celulose. Verificar ligações, ramificações e funções de reserva ou estrutura, além do metabolismo."
+        },
+        {
+          "topico": "biologia-glicidios",
+          "prioridade": "principal",
+          "justificativa": "A descrição identifica amido, glicogênio e celulose, exemplos de polissacarídeos vegetais e animais."
         }
       ],
       "plataforma": "YouTube"
@@ -22729,6 +22734,11 @@
           "topico": "quimica-proteinas",
           "prioridade": "principal",
           "justificativa": "Proteínas e catálise enzimática estão identificadas. Falta relacionar ligação peptídica, organização espacial e desnaturação."
+        },
+        {
+          "topico": "biologia-proteinas",
+          "prioridade": "complementar",
+          "justificativa": "A catálise enzimática ilustra uma função celular das proteínas."
         }
       ],
       "plataforma": "YouTube"
@@ -22751,6 +22761,11 @@
           "topico": "quimica-proteinas",
           "prioridade": "complementar",
           "justificativa": "Explica catálise e especificidade das enzimas."
+        },
+        {
+          "topico": "biologia-enzimas",
+          "prioridade": "principal",
+          "justificativa": "A descrição relaciona especificidade e catálise enzimática."
         }
       ],
       "plataforma": "YouTube"
@@ -22773,6 +22788,11 @@
           "topico": "quimica-fermentacao",
           "prioridade": "principal",
           "justificativa": "O processo está identificado. Conferir comparação química entre produtos das fermentações alcoólica e lática."
+        },
+        {
+          "topico": "biologia-fermentacao",
+          "prioridade": "principal",
+          "justificativa": "A aula introduz a fermentação como via de obtenção de energia no estudo do metabolismo."
         }
       ],
       "plataforma": "YouTube"
@@ -22795,6 +22815,11 @@
           "topico": "quimica-lipidios",
           "prioridade": "principal",
           "justificativa": "A aula apresenta lipídios como reserva energética. Conferir a influência da insaturação nas propriedades físicas de óleos e gorduras."
+        },
+        {
+          "topico": "biologia-lipidios",
+          "prioridade": "complementar",
+          "justificativa": "A reserva energética é uma função dos lipídios que a descrição explicita."
         }
       ],
       "plataforma": "YouTube"
@@ -23113,6 +23138,11 @@
           "topico": "quimica-ambiente",
           "prioridade": "complementar",
           "justificativa": "Contextualiza tipos de poluição e consequências ambientais."
+        },
+        {
+          "topico": "biologia-poluicao",
+          "prioridade": "complementar",
+          "justificativa": "A descrição situa tipos de poluição e consequências ambientais."
         }
       ],
       "plataforma": "YouTube"
@@ -23757,6 +23787,146 @@
         }
       ],
       "plataforma": "YouTube"
+    },
+    {
+      "id": "leitura-biologia-saneamento",
+      "nome": "Saneamento básico em perguntas e respostas",
+      "autor": "Agência Nacional de Águas e Saneamento Básico",
+      "tipo": "artigo",
+      "endereco": "https://www.gov.br/ana/pt-br/assuntos/saneamento-basico/perguntas-e-respostas",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-saneamento",
+          "prioridade": "complementar",
+          "justificativa": "Distingue abastecimento, esgoto, resíduos e drenagem no contexto brasileiro. A relação com doenças exige complemento."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-desenvolvimento",
+      "nome": "O que é o IDH",
+      "autor": "PNUD Brasil",
+      "tipo": "artigo",
+      "endereco": "https://www.undp.org/pt/brazil/o-que-e-o-idh",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-desenvolvimento",
+          "prioridade": "complementar",
+          "justificativa": "Contrasta renda, saúde e educação com um indicador exclusivamente econômico. Não substitui a leitura de séries de indicadores sanitários."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-aconselhamento",
+      "nome": "Hereditariedade e risco de câncer",
+      "autor": "Instituto Nacional de Câncer",
+      "tipo": "artigo",
+      "endereco": "https://www.gov.br/inca/pt-br/assuntos/causas-e-prevencao-do-cancer/hereditariedade",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-aconselhamento",
+          "prioridade": "complementar",
+          "justificativa": "Exemplifica a diferença entre risco familiar e determinação genética. Falta o processo de decisão informada."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-socorros",
+      "nome": "SAMU 192 e atendimento de urgência",
+      "autor": "Ministério da Saúde",
+      "tipo": "artigo",
+      "endereco": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-socorros",
+          "prioridade": "complementar",
+          "justificativa": "Situa a função do atendimento especializado e quando acioná-lo. Não substitui formação prática."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-imunizacao",
+      "nome": "Vacinação e proteção coletiva",
+      "autor": "Ministério da Saúde",
+      "tipo": "artigo",
+      "endereco": "https://www.gov.br/saude/pt-br/vacinacao",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-imunizacao",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona vacinação à defesa individual e à circulação de agentes infecciosos. A imunização passiva exige complemento."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-infeccoes",
+      "nome": "Dengue",
+      "autor": "Ministério da Saúde",
+      "tipo": "artigo",
+      "endereco": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dengue",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-infeccoes",
+          "prioridade": "complementar",
+          "justificativa": "Distingue vírus e vetor e contextualiza prevenção coletiva no Brasil. Falta o contraste com infecções bacterianas."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-humana",
+      "nome": "Introdução à evolução humana (em inglês)",
+      "autor": "Smithsonian Institution",
+      "tipo": "artigo",
+      "endereco": "https://humanorigins.si.edu/education/introduction-human-evolution",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-humana",
+          "prioridade": "complementar",
+          "justificativa": "Discute ancestralidade comum e evidências de mudanças anatômicas, incluindo o bipedalismo. Leitura complementar em inglês."
+        }
+      ]
     }
   ],
   "questoes": [
@@ -37345,6 +37515,36 @@
       "id": "quimica-biomassa",
       "suficiencia": "prevista",
       "justificativa": "Há fontes de origem vegetal, combustíveis derivados, aplicações e contrastes de vantagens e desvantagens. Conferir a transformação da matéria-prima."
+    },
+    {
+      "id": "biologia-glicidios",
+      "suficiencia": "parcial",
+      "justificativa": "Comparar reserva energética e estrutura em células animais e vegetais. A enumeração dos exemplos não garante a comparação."
+    },
+    {
+      "id": "biologia-lipidios",
+      "suficiencia": "parcial",
+      "justificativa": "Falta demonstrar a organização de fosfolipídios em membranas."
+    },
+    {
+      "id": "biologia-proteinas",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar como sequência e dobramento condicionam a função, além da catálise."
+    },
+    {
+      "id": "biologia-enzimas",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam evidências de interpretação de gráficos de atividade em função de temperatura e pH."
+    },
+    {
+      "id": "biologia-fermentacao",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar a regeneração de cofatores e a comparação com a respiração celular."
+    },
+    {
+      "id": "biologia-poluicao",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir transporte de contaminantes e efeitos na cadeia alimentar."
     }
   ],
   "eixos": [
