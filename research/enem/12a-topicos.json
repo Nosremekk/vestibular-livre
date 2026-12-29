@@ -1,0 +1,3852 @@
+[
+  {
+    "id": "historia-fontes",
+    "nome": "Fontes históricas e historiografia",
+    "eixo": {
+      "id": "historia-eixo-fontes",
+      "nome": "Fontes, memória e patrimônio"
+    },
+    "requisitos": [],
+    "escopo": "Comparar narrativas, vestígios e imagens de uma prática cultural, identificando autoria, público e silêncios.",
+    "conceitos": [
+      "crítica documental",
+      "testemunho",
+      "interpretação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-1",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Cultura Material e imaterial; patrimônio e diversidade cultural no Brasil",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Fontes históricas e historiografia ENEM História",
+      "Fontes históricas e historiografia crítica documental testemunho"
+    ],
+    "ambiguidades": "Distinguir o vestígio da explicação construída a partir dele.",
+    "interdisciplinaridade": [
+      "Filosofia da evidência e da interpretação"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia da evidência e da interpretação — depoimentos contrastados a imagens da mesma época."
+  },
+  {
+    "id": "historia-tempo",
+    "nome": "Tempo histórico e periodização",
+    "eixo": {
+      "id": "historia-eixo-fontes",
+      "nome": "Fontes, memória e patrimônio"
+    },
+    "requisitos": [],
+    "escopo": "Comparar rupturas e permanências em movimentos culturais e justificar marcos temporais distintos.",
+    "conceitos": [
+      "cronologia",
+      "simultaneidade",
+      "duração"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-8",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Movimentos culturais no mundo ocidental e seus impactos na vida política e social",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 8",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Tempo histórico e periodização ENEM História",
+      "Tempo histórico e periodização cronologia simultaneidade"
+    ],
+    "ambiguidades": "As divisões europeias não definem uma cronologia universal.",
+    "interdisciplinaridade": [
+      "Filosofia do tempo"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia do tempo — linhas do tempo paralelas com justificativa dos marcos."
+  },
+  {
+    "id": "historia-memoria",
+    "nome": "Memória e identidades coletivas",
+    "eixo": {
+      "id": "historia-eixo-fontes",
+      "nome": "Fontes, memória e patrimônio"
+    },
+    "requisitos": [],
+    "escopo": "Examinar como comemorações, monumentos e disputas pelo passado constroem identidades.",
+    "conceitos": [
+      "lembrança",
+      "esquecimento",
+      "memória coletiva"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-1",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Cultura Material e imaterial; patrimônio e diversidade cultural no Brasil",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Memória e identidades coletivas ENEM História",
+      "Memória e identidades coletivas lembrança esquecimento"
+    ],
+    "ambiguidades": "Diferenciar memória social e reconstrução historiográfica.",
+    "interdisciplinaridade": [
+      "Sociologia das identidades"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia das identidades — debates sobre renomeação de espaços públicos."
+  },
+  {
+    "id": "historia-patrimonio",
+    "nome": "Patrimônio e diversidade cultural no Brasil",
+    "eixo": {
+      "id": "historia-eixo-fontes",
+      "nome": "Fontes, memória e patrimônio"
+    },
+    "requisitos": [],
+    "escopo": "Identificar em festas, edifícios e saberes os conflitos sobre o reconhecimento de bens materiais e imateriais.",
+    "conceitos": [
+      "tombamento",
+      "registro",
+      "cultura material",
+      "cultura imaterial"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-1",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Cultura Material e imaterial; patrimônio e diversidade cultural no Brasil",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Patrimônio e diversidade cultural no Brasil ENEM História",
+      "Patrimônio e diversidade cultural no Brasil tombamento registro"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Sociologia das políticas culturais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia das políticas culturais — processos de registro de celebrações e saberes."
+  },
+  {
+    "id": "historia-mapas",
+    "nome": "Mapas como fontes históricas",
+    "eixo": {
+      "id": "historia-eixo-fontes",
+      "nome": "Fontes, memória e patrimônio"
+    },
+    "requisitos": [
+      "historia-fontes"
+    ],
+    "escopo": "Comparar projeções, mapas físicos, políticos e temáticos e mudanças nas técnicas cartográficas para interpretar fronteiras e interesses.",
+    "conceitos": [
+      "projeção",
+      "escala",
+      "representação",
+      "cartografia digital"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-5-1",
+        "grupo": "Representação espacial",
+        "nome": "Projeções cartográficas; leitura de mapas temáticos, físicos e políticos; tecnologias modernas aplicadas à cartografia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 5, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Mapas como fontes históricas ENEM História",
+      "Mapas como fontes históricas projeção escala"
+    ],
+    "ambiguidades": "Uma fronteira desenhada pode expressar uma pretensão de domínio.",
+    "interdisciplinaridade": [
+      "Geografia das representações espaciais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia das representações espaciais — comparações de mapas do mesmo território em séculos distintos."
+  },
+  {
+    "id": "historia-cidadania-antiga",
+    "nome": "Cidadania e democracia na Antiguidade",
+    "eixo": {
+      "id": "historia-eixo-antiguidade",
+      "nome": "Cidadania e trabalho na Antiguidade"
+    },
+    "requisitos": [],
+    "escopo": "Comparar participação política e exclusões jurídicas em cidades antigas.",
+    "conceitos": [
+      "cidadania",
+      "democracia direta",
+      "exclusão"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-1",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Cidadania e democracia na Antiguidade ENEM História",
+      "Cidadania e democracia na Antiguidade cidadania democracia direta"
+    ],
+    "ambiguidades": "Evitar projetar o sufrágio universal sobre sociedades antigas.",
+    "interdisciplinaridade": [
+      "Filosofia política das formas de governo"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia política das formas de governo — comparações dos direitos de diferentes grupos da cidade antiga."
+  },
+  {
+    "id": "historia-atenas",
+    "nome": "Democracia e exclusões em Atenas",
+    "eixo": {
+      "id": "historia-eixo-antiguidade",
+      "nome": "Cidadania e trabalho na Antiguidade"
+    },
+    "requisitos": [],
+    "escopo": "Explicar as funções da assembleia e situar mulheres, estrangeiros e escravizados diante das decisões da pólis.",
+    "conceitos": [
+      "pólis",
+      "assembleia",
+      "metecos"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-1",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Democracia e exclusões em Atenas ENEM História",
+      "Democracia e exclusões em Atenas pólis assembleia"
+    ],
+    "ambiguidades": "Atenas não representa todas as cidades gregas.",
+    "interdisciplinaridade": [
+      "Filosofia do debate público"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia do debate público — fontes sobre critérios de participação na assembleia.",
+    "pai": "historia-cidadania-antiga"
+  },
+  {
+    "id": "historia-roma",
+    "nome": "Cidadania e conflitos sociais em Roma",
+    "eixo": {
+      "id": "historia-eixo-antiguidade",
+      "nome": "Cidadania e trabalho na Antiguidade"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar disputas por direitos à ampliação desigual da cidadania da República ao Império.",
+    "conceitos": [
+      "plebe",
+      "magistraturas",
+      "direito romano"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-1",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Cidadania e conflitos sociais em Roma ENEM História",
+      "Cidadania e conflitos sociais em Roma plebe magistraturas"
+    ],
+    "ambiguidades": "Separar estatuto jurídico e poder efetivo.",
+    "interdisciplinaridade": [
+      "Sociologia da estratificação"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia da estratificação — exemplos de ampliação da cidadania romana.",
+    "pai": "historia-cidadania-antiga"
+  },
+  {
+    "id": "historia-escravismo",
+    "nome": "Escravismo antigo",
+    "eixo": {
+      "id": "historia-eixo-antiguidade",
+      "nome": "Cidadania e trabalho na Antiguidade"
+    },
+    "requisitos": [],
+    "escopo": "Comparar a origem e as formas de exploração do trabalho escravizado em diferentes atividades na Grécia e em Roma.",
+    "conceitos": [
+      "guerra",
+      "escravização",
+      "alforria"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-1",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Diferentes formas de organização da produção: escravismo antigo, feudalismo, capitalismo, socialismo e suas diferentes experiências",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Escravismo antigo ENEM História",
+      "Escravismo antigo guerra escravização"
+    ],
+    "ambiguidades": "Distinguir as condições antigas da escravidão racializada atlântica.",
+    "interdisciplinaridade": [
+      "Sociologia do trabalho"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia do trabalho — comparações entre trabalho rural e urbano antigo."
+  },
+  {
+    "id": "historia-africa-antiga",
+    "nome": "Sociedades africanas do vale do Nilo",
+    "eixo": {
+      "id": "historia-eixo-africa",
+      "nome": "Sociedades africanas e redes de intercâmbio"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar vestígios de poder, religião e trocas entre Egito e Kush a partir das próprias sociedades africanas.",
+    "conceitos": [
+      "Núbia",
+      "realeza",
+      "escrita",
+      "cultura funerária"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-5",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "História cultural dos povos africanos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 5",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Sociedades africanas do vale do Nilo ENEM História",
+      "Sociedades africanas do vale do Nilo Núbia realeza"
+    ],
+    "ambiguidades": "Evitar reduzir a formação política ao ambiente natural.",
+    "interdisciplinaridade": [
+      "Geografia das ocupações fluviais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia das ocupações fluviais — interpretações de vestígios de Kush e do Egito."
+  },
+  {
+    "id": "historia-sahel",
+    "nome": "Reinos do Sahel e redes transaarianas",
+    "eixo": {
+      "id": "historia-eixo-africa",
+      "nome": "Sociedades africanas e redes de intercâmbio"
+    },
+    "requisitos": [],
+    "escopo": "Comparar as relações entre comércio, autoridade e produção de conhecimento em Gana, Mali e Songai.",
+    "conceitos": [
+      "caravanas",
+      "islamização",
+      "Tumbuctu"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-5",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "História cultural dos povos africanos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 5",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Reinos do Sahel e redes transaarianas ENEM História",
+      "Reinos do Sahel e redes transaarianas caravanas islamização"
+    ],
+    "ambiguidades": "Distinguir o antigo reino de Gana do Estado atual.",
+    "interdisciplinaridade": [
+      "Geografia das redes comerciais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia das redes comerciais — mapas de rotas comerciais e centros de saber."
+  },
+  {
+    "id": "historia-africa-indico",
+    "nome": "Cidades suaílis e sociedades do Índico",
+    "eixo": {
+      "id": "historia-eixo-africa",
+      "nome": "Sociedades africanas e redes de intercâmbio"
+    },
+    "requisitos": [],
+    "escopo": "Analisar a formação de comunidades urbanas africanas e suas relações culturais com a Arábia e o sul da Ásia.",
+    "conceitos": [
+      "língua suaíli",
+      "cidades portuárias",
+      "rotas marítimas"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-5",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "História cultural dos povos africanos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 5",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Cidades suaílis e sociedades do Índico ENEM História",
+      "Cidades suaílis e sociedades do Índico língua suaíli cidades portuárias"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Geografia da circulação marítima"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia da circulação marítima — evidências arqueológicas de contatos pelo Índico."
+  },
+  {
+    "id": "historia-africa-central",
+    "nome": "Sociedades da África Central e Ocidental",
+    "eixo": {
+      "id": "historia-eixo-africa",
+      "nome": "Sociedades africanas e redes de intercâmbio"
+    },
+    "requisitos": [],
+    "escopo": "Investigar instituições políticas, práticas religiosas e artes do Congo e do Benim antes e durante o contato atlântico.",
+    "conceitos": [
+      "linhagem",
+      "diplomacia",
+      "tradição oral",
+      "arte cortesã"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-5",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "História cultural dos povos africanos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 5",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Sociedades da África Central e Ocidental ENEM História",
+      "Sociedades da África Central e Ocidental linhagem diplomacia"
+    ],
+    "ambiguidades": "Não confundir o antigo reino do Benim com a república atual.",
+    "interdisciplinaridade": [
+      "Sociologia da autoridade"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia da autoridade — estudos de peças de arte e documentos diplomáticos africanos."
+  },
+  {
+    "id": "historia-feudalismo",
+    "nome": "Feudalismo e organização da produção",
+    "eixo": {
+      "id": "historia-eixo-medieval",
+      "nome": "Relações feudais e intercâmbios medievais"
+    },
+    "requisitos": [],
+    "escopo": "Explicar a distribuição de terras, obrigações e poder nas sociedades feudais da Europa ocidental.",
+    "conceitos": [
+      "senhorio",
+      "servidão",
+      "renda da terra"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-1",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Diferentes formas de organização da produção: escravismo antigo, feudalismo, capitalismo, socialismo e suas diferentes experiências",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Feudalismo e organização da produção ENEM História",
+      "Feudalismo e organização da produção senhorio servidão"
+    ],
+    "ambiguidades": "O modelo feudal tem limites regionais e temporais.",
+    "interdisciplinaridade": [
+      "Sociologia da dependência social"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia da dependência social — esquemas das obrigações camponesas e da renda da terra."
+  },
+  {
+    "id": "historia-poder-medieval",
+    "nome": "Poder senhorial e instituições religiosas",
+    "eixo": {
+      "id": "historia-eixo-medieval",
+      "nome": "Relações feudais e intercâmbios medievais"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir dependência camponesa, pactos nobiliárquicos e funções dos mosteiros na organização das terras.",
+    "conceitos": [
+      "vassalagem",
+      "clero",
+      "ordens sociais"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-1",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Diferentes formas de organização da produção: escravismo antigo, feudalismo, capitalismo, socialismo e suas diferentes experiências",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Poder senhorial e instituições religiosas ENEM História",
+      "Poder senhorial e instituições religiosas vassalagem clero"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Sociologia das instituições"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia das instituições — exemplos de redes de poder laico e eclesiástico.",
+    "pai": "historia-feudalismo"
+  },
+  {
+    "id": "historia-trocas-medievais",
+    "nome": "Cidades e intercâmbios no Mediterrâneo medieval",
+    "eixo": {
+      "id": "historia-eixo-medieval",
+      "nome": "Relações feudais e intercâmbios medievais"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar cidades, ofícios e redes comerciais às transformações do mundo feudal e à circulação de saberes entre centros islâmicos, bizantinos e latinos.",
+    "conceitos": [
+      "corporações",
+      "rotas mediterrâneas",
+      "traduções"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-1",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Diferentes formas de organização da produção: escravismo antigo, feudalismo, capitalismo, socialismo e suas diferentes experiências",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 1",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-1-8",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Movimentos culturais no mundo ocidental e seus impactos na vida política e social",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 8",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Cidades e intercâmbios no Mediterrâneo medieval ENEM História",
+      "Cidades e intercâmbios no Mediterrâneo medieval corporações rotas mediterrâneas"
+    ],
+    "ambiguidades": "Os intercâmbios são o recorte. A matriz não individualiza cada império.",
+    "interdisciplinaridade": [
+      "Geografia das redes urbanas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia das redes urbanas — mapas de circulação de mercadorias e manuscritos."
+  },
+  {
+    "id": "historia-renascimento",
+    "nome": "Renascimento e humanismo",
+    "eixo": {
+      "id": "historia-eixo-moderna",
+      "nome": "Cultura e poder na época moderna"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar mecenato, estudo dos clássicos e circulação de impressos a mudanças nas artes e na vida pública.",
+    "conceitos": [
+      "humanismo",
+      "imprensa",
+      "mecenato"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-8",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Movimentos culturais no mundo ocidental e seus impactos na vida política e social",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 8",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Renascimento e humanismo ENEM História",
+      "Renascimento e humanismo humanismo imprensa"
+    ],
+    "ambiguidades": "Evitar a ideia de ruptura completa com a cultura medieval.",
+    "interdisciplinaridade": [
+      "Filosofia do humanismo"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia do humanismo — análises de obras, circulação e patrocinadores."
+  },
+  {
+    "id": "historia-reformas",
+    "nome": "Reformas religiosas e conflitos de poder",
+    "eixo": {
+      "id": "historia-eixo-moderna",
+      "nome": "Cultura e poder na época moderna"
+    },
+    "requisitos": [],
+    "escopo": "Comparar críticas reformadas, respostas católicas e disputas pela autoridade religiosa e política.",
+    "conceitos": [
+      "Reforma protestante",
+      "Reforma católica",
+      "confessionalização"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-8",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Movimentos culturais no mundo ocidental e seus impactos na vida política e social",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 8",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Reformas religiosas e conflitos de poder ENEM História",
+      "Reformas religiosas e conflitos de poder Reforma protestante Reforma católica"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Sociologia da religião"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia da religião — comparações de textos religiosos situados no tempo."
+  },
+  {
+    "id": "historia-estados",
+    "nome": "Formação dos Estados modernos",
+    "eixo": {
+      "id": "historia-eixo-moderna",
+      "nome": "Cultura e poder na época moderna"
+    },
+    "requisitos": [],
+    "escopo": "Analisar centralização fiscal, disputas entre monarquias e poderes locais e limites do absolutismo.",
+    "conceitos": [
+      "soberania",
+      "fiscalidade",
+      "monarquia"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-1",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Formação dos Estados modernos ENEM História",
+      "Formação dos Estados modernos soberania fiscalidade"
+    ],
+    "ambiguidades": "Estado moderno e Estado nacional não são sinônimos.",
+    "interdisciplinaridade": [
+      "Filosofia da legitimidade política"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia da legitimidade política — disputas por impostos entre soberanos e poderes locais."
+  },
+  {
+    "id": "historia-mercantilismo",
+    "nome": "Mercantilismo e expansão marítima",
+    "eixo": {
+      "id": "historia-eixo-moderna",
+      "nome": "Cultura e poder na época moderna"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar políticas comerciais, navegação oceânica e competição entre Estados à formação dos impérios coloniais.",
+    "conceitos": [
+      "monopólio",
+      "mercantilismo",
+      "rotas atlânticas"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-2",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A Conquista da América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 2",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-3-1",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Diferentes formas de organização da produção: escravismo antigo, feudalismo, capitalismo, socialismo e suas diferentes experiências",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Mercantilismo e expansão marítima ENEM História",
+      "Mercantilismo e expansão marítima monopólio mercantilismo"
+    ],
+    "ambiguidades": "O termo reúne práticas diversas e não uma doutrina uniforme.",
+    "interdisciplinaridade": [
+      "Geografia da expansão comercial"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia da expansão comercial — mapas das rotas e documentos de concessão de monopólios."
+  },
+  {
+    "id": "historia-iluminismo",
+    "nome": "Iluminismo e esfera pública",
+    "eixo": {
+      "id": "historia-eixo-moderna",
+      "nome": "Cultura e poder na época moderna"
+    },
+    "requisitos": [],
+    "escopo": "Comparar críticas aos privilégios de nascimento e limites das propostas de liberdade e igualdade.",
+    "conceitos": [
+      "razão",
+      "tolerância",
+      "direitos naturais"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-8",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Movimentos culturais no mundo ocidental e seus impactos na vida política e social",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 8",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-2-1",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Iluminismo e esfera pública ENEM História",
+      "Iluminismo e esfera pública razão tolerância"
+    ],
+    "ambiguidades": "Distinguir autores e situar suas posições sobre cidadania e escravidão.",
+    "interdisciplinaridade": [
+      "Filosofia do contratualismo"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia do contratualismo — excertos contextualizados sobre tolerância e igualdade."
+  },
+  {
+    "id": "historia-americas",
+    "nome": "Sociedades da Mesoamérica e dos Andes",
+    "eixo": {
+      "id": "historia-eixo-americas",
+      "nome": "Povos indígenas e conquista das Américas"
+    },
+    "requisitos": [],
+    "escopo": "Comparar organização política, economia e saberes de maias, mexicas e incas antes das conquistas ibéricas.",
+    "conceitos": [
+      "cidades maias",
+      "tributo",
+      "reciprocidade andina"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-2",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A Conquista da América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 2",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Sociedades da Mesoamérica e dos Andes ENEM História",
+      "Sociedades da Mesoamérica e dos Andes cidades maias tributo"
+    ],
+    "ambiguidades": "Evitar tratar povos e períodos distintos como uma única civilização.",
+    "interdisciplinaridade": [
+      "Geografia da ocupação territorial"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia da ocupação territorial — comparações de sistemas de tributo e reciprocidade."
+  },
+  {
+    "id": "historia-indigenas",
+    "nome": "Povos indígenas no território brasileiro",
+    "eixo": {
+      "id": "historia-eixo-americas",
+      "nome": "Povos indígenas e conquista das Américas"
+    },
+    "requisitos": [],
+    "escopo": "Reconhecer em registros arqueológicos e tradições orais diferentes formas de organização, manejo e circulação anteriores à colonização.",
+    "conceitos": [
+      "diversidade linguística",
+      "aldeia",
+      "territórios",
+      "arqueologia"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-7",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "História dos povos indígenas e a formação sócio-cultural brasileira",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 7",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Povos indígenas no território brasileiro ENEM História",
+      "Povos indígenas no território brasileiro diversidade linguística aldeia"
+    ],
+    "ambiguidades": "Fronteiras atuais não delimitavam as sociedades anteriores à conquista.",
+    "interdisciplinaridade": [
+      "Geografia dos territórios indígenas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia dos territórios indígenas — mapas linguísticos associados a vestígios arqueológicos."
+  },
+  {
+    "id": "historia-conquista",
+    "nome": "Conquista da América",
+    "eixo": {
+      "id": "historia-eixo-americas",
+      "nome": "Povos indígenas e conquista das Américas"
+    },
+    "requisitos": [],
+    "escopo": "Analisar alianças, disputas locais, guerra e epidemias nas conquistas do México e dos Andes.",
+    "conceitos": [
+      "alianças indígenas",
+      "conquista espanhola",
+      "epidemias"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-2",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A Conquista da América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 2",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-ch-1-3",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Conflitos entre europeus e indígenas na América colonial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 3",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Conquista da América ENEM História",
+      "Conquista da América alianças indígenas conquista espanhola"
+    ],
+    "ambiguidades": "Recusar explicações exclusivamente tecnológicas ou biológicas.",
+    "interdisciplinaridade": [
+      "Sociologia do poder colonial"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia do poder colonial — relatos indígenas confrontados com crônicas europeias."
+  },
+  {
+    "id": "historia-colonizacao",
+    "nome": "Colonização ibérica e trabalho indígena",
+    "eixo": {
+      "id": "historia-eixo-americas",
+      "nome": "Povos indígenas e conquista das Américas"
+    },
+    "requisitos": [],
+    "escopo": "Comparar coerção, negociação e resistência indígena sob regimes coloniais espanhóis e portugueses.",
+    "conceitos": [
+      "encomienda",
+      "mita colonial",
+      "escravização",
+      "missões"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-3",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Conflitos entre europeus e indígenas na América colonial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 3",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-1-4",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A escravidão e formas de resistência indígena e africana na América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 4",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Colonização ibérica e trabalho indígena ENEM História",
+      "Colonização ibérica e trabalho indígena encomienda mita colonial"
+    ],
+    "ambiguidades": "Distinguir tributo, recrutamento compulsório e escravidão.",
+    "interdisciplinaridade": [
+      "Sociologia do trabalho compulsório"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia do trabalho compulsório — contrastes entre regimes coloniais de recrutamento."
+  },
+  {
+    "id": "historia-territorios-indigenas",
+    "nome": "Protagonismo indígena e sociedade brasileira",
+    "eixo": {
+      "id": "historia-eixo-americas",
+      "nome": "Povos indígenas e conquista das Américas"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar línguas, saberes e práticas indígenas à formação do Brasil e às mobilizações atuais por direitos territoriais.",
+    "conceitos": [
+      "identidades",
+      "territorialidade",
+      "movimento indígena"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-7",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "História dos povos indígenas e a formação sócio-cultural brasileira",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 7",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-ch-2-13",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 13",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Protagonismo indígena e sociedade brasileira ENEM História",
+      "Protagonismo indígena e sociedade brasileira identidades territorialidade"
+    ],
+    "ambiguidades": "Evitar situar povos vivos apenas no passado.",
+    "interdisciplinaridade": [
+      "Geografia das disputas por terra"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia das disputas por terra — relatos indígenas sobre terra e reconhecimento de direitos."
+  },
+  {
+    "id": "historia-america-portuguesa",
+    "nome": "Governo e território na América portuguesa",
+    "eixo": {
+      "id": "historia-eixo-colonia",
+      "nome": "Brasil colonial e escravidão atlântica"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar administração, ocupação do interior, missões e disputas de fronteira à formação territorial.",
+    "conceitos": [
+      "capitanias",
+      "câmaras",
+      "sertões",
+      "tratados"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-3",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Formação territorial brasileira; as regiões brasileiras; políticas de reordenamento territorial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 3",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-1-3",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Conflitos entre europeus e indígenas na América colonial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 3",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Governo e território na América portuguesa ENEM História",
+      "Governo e território na América portuguesa capitanias câmaras"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Geografia das fronteiras"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia das fronteiras — cartas de fronteira e trajetos de ocupação efetiva."
+  },
+  {
+    "id": "historia-acucar",
+    "nome": "Complexo açucareiro e sociedade colonial",
+    "eixo": {
+      "id": "historia-eixo-colonia",
+      "nome": "Brasil colonial e escravidão atlântica"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar organização dos engenhos, propriedade fundiária e circulação do açúcar ao trabalho compulsório.",
+    "conceitos": [
+      "engenho",
+      "plantation",
+      "comércio atlântico"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-2",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Economia agro-exportadora brasileira: complexo açucareiro; a mineração no período colonial; a economia cafeeira; a borracha na Amazônia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 2",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Complexo açucareiro e sociedade colonial ENEM História",
+      "Complexo açucareiro e sociedade colonial engenho plantation"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Geografia da ocupação litorânea"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia da ocupação litorânea — diagramas das relações de trabalho e comércio do açúcar."
+  },
+  {
+    "id": "historia-mineracao",
+    "nome": "Mineração e redes de abastecimento coloniais",
+    "eixo": {
+      "id": "historia-eixo-colonia",
+      "nome": "Brasil colonial e escravidão atlântica"
+    },
+    "requisitos": [],
+    "escopo": "Explicar mudanças no povoamento, na fiscalização e no comércio interno vinculadas à extração de ouro.",
+    "conceitos": [
+      "quinto",
+      "vilas",
+      "mercado interno"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-2",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Economia agro-exportadora brasileira: complexo açucareiro; a mineração no período colonial; a economia cafeeira; a borracha na Amazônia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 2",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Mineração e redes de abastecimento coloniais ENEM História",
+      "Mineração e redes de abastecimento coloniais quinto vilas"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Geografia das redes de transporte"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia das redes de transporte — mapas de vilas, caminhos e redes de abastecimento."
+  },
+  {
+    "id": "historia-trafico",
+    "nome": "Tráfico atlântico e escravidão africana",
+    "eixo": {
+      "id": "historia-eixo-colonia",
+      "nome": "Brasil colonial e escravidão atlântica"
+    },
+    "requisitos": [],
+    "escopo": "Explicar o sequestro e deslocamento forçado de pessoas e a construção de hierarquias raciais no trabalho americano.",
+    "conceitos": [
+      "diáspora",
+      "tráfico",
+      "escravidão urbana e rural"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-4",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A escravidão e formas de resistência indígena e africana na América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 4",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-1-6",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A luta dos negros no Brasil e o negro na formação da sociedade brasileira",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 6",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Tráfico atlântico e escravidão africana ENEM História",
+      "Tráfico atlântico e escravidão africana diáspora tráfico"
+    ],
+    "ambiguidades": "Distinguir sociedades de origem, rotas e destinos.",
+    "interdisciplinaridade": [
+      "Sociologia das relações raciais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia das relações raciais — cartas de rotas da diáspora e trajetórias de escravizados."
+  },
+  {
+    "id": "historia-resistencias",
+    "nome": "Resistências à escravidão nas Américas",
+    "eixo": {
+      "id": "historia-eixo-colonia",
+      "nome": "Brasil colonial e escravidão atlântica"
+    },
+    "requisitos": [],
+    "escopo": "Comparar fugas, negociações, revoltas e comunidades autônomas de indígenas e africanos escravizados.",
+    "conceitos": [
+      "quilombos",
+      "mocambos",
+      "palenques",
+      "negociação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-4",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A escravidão e formas de resistência indígena e africana na América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 4",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Resistências à escravidão nas Américas ENEM História",
+      "Resistências à escravidão nas Américas quilombos mocambos"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Sociologia da ação coletiva"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia da ação coletiva — estudos comparados de comunidades autônomas."
+  },
+  {
+    "id": "historia-afro-brasil",
+    "nome": "Cultura afro-brasileira e associativismo negro",
+    "eixo": {
+      "id": "historia-eixo-colonia",
+      "nome": "Brasil colonial e escravidão atlântica"
+    },
+    "requisitos": [],
+    "escopo": "Investigar a formação de redes de solidariedade e a recriação de práticas religiosas, musicais e políticas no Brasil.",
+    "conceitos": [
+      "irmandades",
+      "religiosidades",
+      "imprensa negra"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-6",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A luta dos negros no Brasil e o negro na formação da sociedade brasileira",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 6",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Cultura afro-brasileira e associativismo negro ENEM História",
+      "Cultura afro-brasileira e associativismo negro irmandades religiosidades"
+    ],
+    "ambiguidades": "Não reduzir a contribuição negra à experiência do cativeiro.",
+    "interdisciplinaridade": [
+      "Sociologia das identidades"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia das identidades — periódicos negros e registros de irmandades."
+  },
+  {
+    "id": "historia-inglesas",
+    "nome": "Revoluções inglesas",
+    "eixo": {
+      "id": "historia-eixo-revolucoes",
+      "nome": "Revoluções e independências atlânticas"
+    },
+    "requisitos": [],
+    "escopo": "Comparar interpretações sobre as disputas entre Coroa e Parlamento nas guerras civis e na Revolução Gloriosa.",
+    "conceitos": [
+      "parlamentarismo",
+      "república",
+      "limites ao poder régio"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-2",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Revoluções sociais e políticas na Europa Moderna",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 2",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Revoluções inglesas ENEM História",
+      "Revoluções inglesas parlamentarismo república"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Filosofia da soberania"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia da soberania — leituras contrastantes sobre os limites da Coroa."
+  },
+  {
+    "id": "historia-francesa",
+    "nome": "Revolução Francesa",
+    "eixo": {
+      "id": "historia-eixo-revolucoes",
+      "nome": "Revoluções e independências atlânticas"
+    },
+    "requisitos": [],
+    "escopo": "Comparar projetos de cidadania de grupos sociais distintos na crise do Antigo Regime e nas fases da revolução.",
+    "conceitos": [
+      "estamentos",
+      "jacobinos",
+      "sans-culottes",
+      "direitos"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-2",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Revoluções sociais e políticas na Europa Moderna",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 2",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Revolução Francesa ENEM História",
+      "Revolução Francesa estamentos jacobinos"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Sociologia dos movimentos coletivos"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia dos movimentos coletivos — declarações de direitos e críticas às suas exclusões."
+  },
+  {
+    "id": "historia-eua",
+    "nome": "Independência das Treze Colônias",
+    "eixo": {
+      "id": "historia-eixo-revolucoes",
+      "nome": "Revoluções e independências atlânticas"
+    },
+    "requisitos": [],
+    "escopo": "Contrastar a defesa da representação política e as exclusões na formação dos Estados Unidos.",
+    "conceitos": [
+      "tributação",
+      "federalismo",
+      "escravidão"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-4",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "As lutas pela conquista da independência política das colônias da América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 4",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Independência das Treze Colônias ENEM História",
+      "Independência das Treze Colônias tributação federalismo"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Filosofia dos direitos naturais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia dos direitos naturais — debates sobre tributação, representação e escravidão."
+  },
+  {
+    "id": "historia-haiti",
+    "nome": "Revolução Haitiana",
+    "eixo": {
+      "id": "historia-eixo-revolucoes",
+      "nome": "Revoluções e independências atlânticas"
+    },
+    "requisitos": [],
+    "escopo": "Explicar a ação de escravizados e libertos na destruição da ordem escravista e na independência do Haiti.",
+    "conceitos": [
+      "São Domingos",
+      "emancipação",
+      "soberania"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-4",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "As lutas pela conquista da independência política das colônias da América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 4",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-1-4",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A escravidão e formas de resistência indígena e africana na América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 4",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Revolução Haitiana ENEM História",
+      "Revolução Haitiana São Domingos emancipação"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Sociologia da revolução"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia da revolução — documentos sobre emancipação e soberania haitianas."
+  },
+  {
+    "id": "historia-hispanica",
+    "nome": "Independências da América espanhola",
+    "eixo": {
+      "id": "historia-eixo-revolucoes",
+      "nome": "Revoluções e independências atlânticas"
+    },
+    "requisitos": [],
+    "escopo": "Comparar projetos políticos e participação popular na ruptura com a metrópole e na formação de Estados.",
+    "conceitos": [
+      "juntas",
+      "criollos",
+      "autonomias regionais"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-4",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "As lutas pela conquista da independência política das colônias da América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 4",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Independências da América espanhola ENEM História",
+      "Independências da América espanhola juntas criollos"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Geografia da fragmentação política"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia da fragmentação política — mapas das juntas e projetos de federação."
+  },
+  {
+    "id": "historia-emancipacao",
+    "nome": "Movimentos emancipacionistas no Brasil colonial",
+    "eixo": {
+      "id": "historia-eixo-revolucoes",
+      "nome": "Revoluções e independências atlânticas"
+    },
+    "requisitos": [],
+    "escopo": "Comparar composição e projetos das conjurações Mineira e Baiana a partir de registros de época.",
+    "conceitos": [
+      "tributação",
+      "república",
+      "igualdade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-4",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "As lutas pela conquista da independência política das colônias da América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 4",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Movimentos emancipacionistas no Brasil colonial ENEM História",
+      "Movimentos emancipacionistas no Brasil colonial tributação república"
+    ],
+    "ambiguidades": "Distinguir os projetos locais de uma independência nacional já definida.",
+    "interdisciplinaridade": [
+      "Sociologia das hierarquias sociais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia das hierarquias sociais — fontes judiciais sobre os participantes das conjurações."
+  },
+  {
+    "id": "historia-independencia",
+    "nome": "Independência do Brasil",
+    "eixo": {
+      "id": "historia-eixo-revolucoes",
+      "nome": "Revoluções e independências atlânticas"
+    },
+    "requisitos": [],
+    "escopo": "Examinar a transferência da corte, as Cortes de Lisboa e as lutas provinciais na ruptura política.",
+    "conceitos": [
+      "abertura dos portos",
+      "constitucionalismo",
+      "guerras de independência"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-4",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "As lutas pela conquista da independência política das colônias da América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 4",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-2-5",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Grupos sociais em conflito no Brasil imperial e a construção da nação",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 5",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Independência do Brasil ENEM História",
+      "Independência do Brasil abertura dos portos constitucionalismo"
+    ],
+    "ambiguidades": "A ruptura não se encerrou num único ato em 1822.",
+    "interdisciplinaridade": [
+      "Geografia da integração territorial"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia da integração territorial — comparações de experiências provinciais de ruptura."
+  },
+  {
+    "id": "historia-imperio",
+    "nome": "Estado e cidadania no Brasil imperial",
+    "eixo": {
+      "id": "historia-eixo-imperio",
+      "nome": "Brasil imperial e construção da nação"
+    },
+    "requisitos": [],
+    "escopo": "Comparar interesses das elites, setores populares e pessoas escravizadas na construção da monarquia.",
+    "conceitos": [
+      "centralização",
+      "cidadania censitária",
+      "escravidão"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-5",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Grupos sociais em conflito no Brasil imperial e a construção da nação",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 5",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Estado e cidadania no Brasil imperial ENEM História",
+      "Estado e cidadania no Brasil imperial centralização cidadania censitária"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Filosofia da representação"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia da representação — confrontos entre normas de participação e práticas políticas."
+  },
+  {
+    "id": "historia-primeiro-reinado",
+    "nome": "Primeiro Reinado e Constituição de 1824",
+    "eixo": {
+      "id": "historia-eixo-imperio",
+      "nome": "Brasil imperial e construção da nação"
+    },
+    "requisitos": [],
+    "escopo": "Analisar a organização da Justiça e as disputas por representação e autonomia na Constituinte, na Carta outorgada e na Confederação do Equador.",
+    "conceitos": [
+      "Poder Moderador",
+      "outorga",
+      "províncias"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-5",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Grupos sociais em conflito no Brasil imperial e a construção da nação",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 5",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Primeiro Reinado e Constituição de 1824 ENEM História",
+      "Primeiro Reinado e Constituição de 1824 Poder Moderador outorga"
+    ],
+    "ambiguidades": "Comparar o papel do Judiciário e os limites impostos pelos outros poderes.",
+    "interdisciplinaridade": [
+      "Filosofia do constitucionalismo"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia do constitucionalismo — análises da divisão dos poderes na Carta de 1824.",
+    "pai": "historia-imperio"
+  },
+  {
+    "id": "historia-regencias",
+    "nome": "Regências e revoltas provinciais",
+    "eixo": {
+      "id": "historia-eixo-imperio",
+      "nome": "Brasil imperial e construção da nação"
+    },
+    "requisitos": [],
+    "escopo": "Comparar Cabanagem, Balaiada e Farroupilha quanto aos agentes, demandas e projetos de autonomia.",
+    "conceitos": [
+      "Ato Adicional",
+      "centralização",
+      "rebeliões"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-5",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Grupos sociais em conflito no Brasil imperial e a construção da nação",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 5",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Regências e revoltas provinciais ENEM História",
+      "Regências e revoltas provinciais Ato Adicional centralização"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Geografia das desigualdades regionais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia das desigualdades regionais — mapas e demandas sociais das revoltas provinciais.",
+    "pai": "historia-imperio"
+  },
+  {
+    "id": "historia-segundo-reinado",
+    "nome": "Segundo Reinado e crise da monarquia",
+    "eixo": {
+      "id": "historia-eixo-imperio",
+      "nome": "Brasil imperial e construção da nação"
+    },
+    "requisitos": [],
+    "escopo": "Analisar conciliação partidária, Guerra do Paraguai e disputas de poder até a queda do Império.",
+    "conceitos": [
+      "parlamentarismo",
+      "Exército",
+      "republicanismo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-5",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Grupos sociais em conflito no Brasil imperial e a construção da nação",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 5",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Segundo Reinado e crise da monarquia ENEM História",
+      "Segundo Reinado e crise da monarquia parlamentarismo Exército"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Sociologia das elites políticas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia das elites políticas — debates parlamentares e manifestos republicanos.",
+    "pai": "historia-imperio"
+  },
+  {
+    "id": "historia-cafe",
+    "nome": "Economia cafeeira e trabalho imigrante",
+    "eixo": {
+      "id": "historia-eixo-imperio",
+      "nome": "Brasil imperial e construção da nação"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir expansão do café, coexistência de regimes de trabalho e políticas de imigração.",
+    "conceitos": [
+      "ferrovias",
+      "parceria",
+      "colonato"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-2",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Economia agro-exportadora brasileira: complexo açucareiro; a mineração no período colonial; a economia cafeeira; a borracha na Amazônia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 2",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-ch-2-7",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Políticas de colonização, migração, imigração e emigração no Brasil nos séculos XIX e XX",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 7",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Economia cafeeira e trabalho imigrante ENEM História",
+      "Economia cafeeira e trabalho imigrante ferrovias parceria"
+    ],
+    "ambiguidades": "O trabalho livre coexistiu com o escravizado.",
+    "interdisciplinaridade": [
+      "Geografia dos fluxos populacionais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia dos fluxos populacionais — contratos de trabalho e rotas de imigração."
+  },
+  {
+    "id": "historia-abolicao",
+    "nome": "Abolicionismo e pós-abolição",
+    "eixo": {
+      "id": "historia-eixo-imperio",
+      "nome": "Brasil imperial e construção da nação"
+    },
+    "requisitos": [
+      "historia-trafico"
+    ],
+    "escopo": "Relacionar ações de liberdade, fugas e campanhas às leis abolicionistas e aos limites da inclusão social após 1888.",
+    "conceitos": [
+      "alforria",
+      "abolicionismo",
+      "racismo",
+      "cidadania"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-6",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A luta dos negros no Brasil e o negro na formação da sociedade brasileira",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 6",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-2-13",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 13",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Abolicionismo e pós-abolição ENEM História",
+      "Abolicionismo e pós-abolição alforria abolicionismo"
+    ],
+    "ambiguidades": "Distinguir emancipação jurídica e acesso efetivo a direitos.",
+    "interdisciplinaridade": [
+      "Sociologia das desigualdades"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia das desigualdades — ações de liberdade e campanhas populares."
+  },
+  {
+    "id": "historia-capitalismo",
+    "nome": "Formação e expansão do capitalismo",
+    "eixo": {
+      "id": "historia-eixo-industria",
+      "nome": "Industrialização e pensamento político"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir propriedade dos meios de produção, mercados e trabalho assalariado na passagem ao capitalismo industrial.",
+    "conceitos": [
+      "capital",
+      "lucro",
+      "salário"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-1",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Diferentes formas de organização da produção: escravismo antigo, feudalismo, capitalismo, socialismo e suas diferentes experiências",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Formação e expansão do capitalismo ENEM História",
+      "Formação e expansão do capitalismo capital lucro"
+    ],
+    "ambiguidades": "Evitar uma sucessão universal e obrigatória de modos de produção.",
+    "interdisciplinaridade": [
+      "Sociologia das classes sociais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia das classes sociais — comparações das formas de propriedade e remuneração."
+  },
+  {
+    "id": "historia-industrial",
+    "nome": "Revolução Industrial e sistema de fábrica",
+    "eixo": {
+      "id": "historia-eixo-industria",
+      "nome": "Industrialização e pensamento político"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar registros de mecanização, uso de energia e disciplina do tempo à reorganização da produção na Europa.",
+    "conceitos": [
+      "produção fabril",
+      "máquina a vapor",
+      "divisão do trabalho"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-3",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Revolução Industrial: criação do sistema de fábrica na Europa e transformações no processo de produção",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 3",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Revolução Industrial e sistema de fábrica ENEM História",
+      "Revolução Industrial e sistema de fábrica produção fabril máquina a vapor"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Geografia da localização industrial"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia da localização industrial — regulamentos de fábrica e relatos de trabalhadores."
+  },
+  {
+    "id": "historia-cidade-industrial",
+    "nome": "Formação das cidades industriais",
+    "eixo": {
+      "id": "historia-eixo-industria",
+      "nome": "Industrialização e pensamento político"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar mapas e relatos sobre migração, moradia e condições sanitárias em centros fabris.",
+    "conceitos": [
+      "êxodo rural",
+      "bairros operários",
+      "saneamento"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-4",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Formação do espaço urbano-industrial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 4",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Formação das cidades industriais ENEM História",
+      "Formação das cidades industriais êxodo rural bairros operários"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Geografia urbana"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia urbana — plantas urbanas e registros das condições de moradia.",
+    "pai": "historia-industrial"
+  },
+  {
+    "id": "historia-liberalismo",
+    "nome": "Liberalismo e seus críticos nos séculos XIX e XX",
+    "eixo": {
+      "id": "historia-eixo-industria",
+      "nome": "Industrialização e pensamento político"
+    },
+    "requisitos": [],
+    "escopo": "Contrastar argumentos sobre propriedade, liberdade, mercado e intervenção estatal na sociedade capitalista.",
+    "conceitos": [
+      "liberalismo político",
+      "liberalismo econômico",
+      "questão social"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-6",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "O desenvolvimento do pensamento liberal na sociedade capitalista e seus críticos nos séculos XIX e XX",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 6",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Liberalismo e seus críticos nos séculos XIX e XX ENEM História",
+      "Liberalismo e seus críticos nos séculos XIX e XX liberalismo político liberalismo econômico"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Filosofia da liberdade"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia da liberdade — debates sobre limites da intervenção do Estado."
+  },
+  {
+    "id": "historia-socialismo",
+    "nome": "Socialismos, anarquismo e movimento operário",
+    "eixo": {
+      "id": "historia-eixo-industria",
+      "nome": "Industrialização e pensamento político"
+    },
+    "requisitos": [
+      "historia-capitalismo"
+    ],
+    "escopo": "Comparar críticas ao capitalismo, estratégias sindicais e experiências de organização coletiva da produção.",
+    "conceitos": [
+      "mutualismo",
+      "marxismo",
+      "anarquismo",
+      "greve"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-6",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "O desenvolvimento do pensamento liberal na sociedade capitalista e seus críticos nos séculos XIX e XX",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 6",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-3-1",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Diferentes formas de organização da produção: escravismo antigo, feudalismo, capitalismo, socialismo e suas diferentes experiências",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Socialismos, anarquismo e movimento operário ENEM História",
+      "Socialismos, anarquismo e movimento operário mutualismo marxismo"
+    ],
+    "ambiguidades": "Distinguir doutrinas, práticas políticas e experiências econômicas.",
+    "interdisciplinaridade": [
+      "Sociologia do trabalho"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia do trabalho — programas sindicais com projetos diferentes de transformação."
+  },
+  {
+    "id": "historia-nacionalismos",
+    "nome": "Nacionalismos e formação de Estados no século XIX",
+    "eixo": {
+      "id": "historia-eixo-industria",
+      "nome": "Industrialização e pensamento político"
+    },
+    "requisitos": [],
+    "escopo": "Comparar projetos de unificação e usos políticos da identidade nacional na Europa.",
+    "conceitos": [
+      "nação",
+      "unificações italiana e alemã",
+      "nacionalismo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-9",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Geopolítica e conflitos entre os séculos XIX e XX: Imperialismo, a ocupação da Ásia e da África, as Guerras Mundiais e a Guerra Fria",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 9",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-2-1",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Nacionalismos e formação de Estados no século XIX ENEM História",
+      "Nacionalismos e formação de Estados no século XIX nação unificações italiana e alemã"
+    ],
+    "ambiguidades": "A nação como construção histórica não pressupõe homogeneidade cultural.",
+    "interdisciplinaridade": [
+      "Geografia das fronteiras"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia das fronteiras — mapas de unificações e discursos sobre pertencimento."
+  },
+  {
+    "id": "historia-imperialismo",
+    "nome": "Imperialismo nos séculos XIX e XX",
+    "eixo": {
+      "id": "historia-eixo-imperialismo",
+      "nome": "Imperialismo e descolonização"
+    },
+    "requisitos": [],
+    "escopo": "Avaliar as relações entre expansão econômica, poder militar e justificativas raciais da dominação colonial.",
+    "conceitos": [
+      "imperialismo",
+      "racismo científico",
+      "colonialismo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-9",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Geopolítica e conflitos entre os séculos XIX e XX: Imperialismo, a ocupação da Ásia e da África, as Guerras Mundiais e a Guerra Fria",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 9",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Imperialismo nos séculos XIX e XX ENEM História",
+      "Imperialismo nos séculos XIX e XX imperialismo racismo científico"
+    ],
+    "ambiguidades": "Analisar criticamente as categorias raciais da época.",
+    "interdisciplinaridade": [
+      "Geografia da divisão internacional do trabalho"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia da divisão internacional do trabalho — análises críticas da propaganda colonial."
+  },
+  {
+    "id": "historia-partilha",
+    "nome": "Partilha da África e resistências africanas",
+    "eixo": {
+      "id": "historia-eixo-imperialismo",
+      "nome": "Imperialismo e descolonização"
+    },
+    "requisitos": [],
+    "escopo": "Analisar estratégias de negociação e resistência africanas diante da conquista territorial europeia.",
+    "conceitos": [
+      "Conferência de Berlim",
+      "Etiópia",
+      "resistência armada"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-9",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Geopolítica e conflitos entre os séculos XIX e XX: Imperialismo, a ocupação da Ásia e da África, as Guerras Mundiais e a Guerra Fria",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 9",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-1-5",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "História cultural dos povos africanos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 5",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Partilha da África e resistências africanas ENEM História",
+      "Partilha da África e resistências africanas Conferência de Berlim Etiópia"
+    ],
+    "ambiguidades": "A conferência não desenhou sozinha todas as fronteiras.",
+    "interdisciplinaridade": [
+      "Geografia política das fronteiras"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia política das fronteiras — relatos africanos e mapas de ocupação efetiva.",
+    "pai": "historia-imperialismo"
+  },
+  {
+    "id": "historia-asia",
+    "nome": "Soberania e transformações na Ásia",
+    "eixo": {
+      "id": "historia-eixo-imperialismo",
+      "nome": "Imperialismo e descolonização"
+    },
+    "requisitos": [],
+    "escopo": "Comparar a dominação britânica na Índia, os tratados desiguais na China e a expansão japonesa.",
+    "conceitos": [
+      "Raj britânico",
+      "Guerras do Ópio",
+      "Era Meiji"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-9",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Geopolítica e conflitos entre os séculos XIX e XX: Imperialismo, a ocupação da Ásia e da África, as Guerras Mundiais e a Guerra Fria",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Soberania e transformações na Ásia ENEM História",
+      "Soberania e transformações na Ásia Raj britânico Guerras do Ópio"
+    ],
+    "ambiguidades": "Situar reformas locais e distinguir experiências coloniais.",
+    "interdisciplinaridade": [
+      "Geografia do poder regional"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia do poder regional — tratados de comércio e relatos das reformas asiáticas.",
+    "pai": "historia-imperialismo"
+  },
+  {
+    "id": "historia-descolonizacao",
+    "nome": "Descolonizações na África e na Ásia",
+    "eixo": {
+      "id": "historia-eixo-imperialismo",
+      "nome": "Imperialismo e descolonização"
+    },
+    "requisitos": [
+      "historia-imperialismo"
+    ],
+    "escopo": "Comparar independências negociadas e guerras de libertação, incluindo Índia, Argélia e Angola.",
+    "conceitos": [
+      "pan-africanismo",
+      "não alinhamento",
+      "autodeterminação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-9",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Geopolítica e conflitos entre os séculos XIX e XX: Imperialismo, a ocupação da Ásia e da África, as Guerras Mundiais e a Guerra Fria",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Descolonizações na África e na Ásia ENEM História",
+      "Descolonizações na África e na Ásia pan-africanismo não alinhamento"
+    ],
+    "ambiguidades": "Distinguir soberania formal e dependências econômicas.",
+    "interdisciplinaridade": [
+      "Filosofia política anticolonial"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia política anticolonial — discursos anticoloniais comparados em duas regiões."
+  },
+  {
+    "id": "historia-republica",
+    "nome": "Primeira República e poder oligárquico",
+    "eixo": {
+      "id": "historia-eixo-republica",
+      "nome": "Primeira República e Era Vargas"
+    },
+    "requisitos": [],
+    "escopo": "Confrontar federalismo, eleições, exclusões e práticas locais de controle do voto após 1889.",
+    "conceitos": [
+      "coronelismo",
+      "oligarquias",
+      "voto aberto"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-13",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 13",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-2-1",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Primeira República e poder oligárquico ENEM História",
+      "Primeira República e poder oligárquico coronelismo oligarquias"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Sociologia das relações de poder"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia das relações de poder — registros eleitorais e práticas locais de coerção."
+  },
+  {
+    "id": "historia-revoltas",
+    "nome": "Conflitos rurais e urbanos da Primeira República",
+    "eixo": {
+      "id": "historia-eixo-republica",
+      "nome": "Primeira República e Era Vargas"
+    },
+    "requisitos": [],
+    "escopo": "Comparar as demandas e a repressão em Canudos, Contestado e nas revoltas da Vacina e da Chibata.",
+    "conceitos": [
+      "terra",
+      "reforma urbana",
+      "coerção",
+      "racismo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-13",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 13",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-3-10",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "O agronegócio, a agricultura familiar, os assalariados do campo e as lutas sociais no campo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 10",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Conflitos rurais e urbanos da Primeira República ENEM História",
+      "Conflitos rurais e urbanos da Primeira República terra reforma urbana"
+    ],
+    "ambiguidades": "Separar as causas e os agentes de cada conflito.",
+    "interdisciplinaridade": [
+      "Sociologia da mobilização popular"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia da mobilização popular — relatos dos participantes e versões da imprensa.",
+    "pai": "historia-republica"
+  },
+  {
+    "id": "historia-borracha",
+    "nome": "Economia da borracha na Amazônia",
+    "eixo": {
+      "id": "historia-eixo-republica",
+      "nome": "Primeira República e Era Vargas"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar demanda mundial, migrações e aviamento às transformações das cidades e à violência nos seringais.",
+    "conceitos": [
+      "extrativismo",
+      "aviamento",
+      "migração nordestina"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-2",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Economia agro-exportadora brasileira: complexo açucareiro; a mineração no período colonial; a economia cafeeira; a borracha na Amazônia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 2",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-ch-2-7",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Políticas de colonização, migração, imigração e emigração no Brasil nos séculos XIX e XX",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 7",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Economia da borracha na Amazônia ENEM História",
+      "Economia da borracha na Amazônia extrativismo aviamento"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Geografia das redes amazônicas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia das redes amazônicas — mapas de migração e registros de dívidas nos seringais."
+  },
+  {
+    "id": "historia-modernismo",
+    "nome": "Modernismo e cultura brasileira",
+    "eixo": {
+      "id": "historia-eixo-republica",
+      "nome": "Primeira República e Era Vargas"
+    },
+    "requisitos": [],
+    "escopo": "Comparar projetos regionais de identidade nacional em obras modernistas e manifestações populares.",
+    "conceitos": [
+      "arte moderna",
+      "antropofagia",
+      "nacionalidade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-8",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Movimentos culturais no mundo ocidental e seus impactos na vida política e social",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 8",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-1-1",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Cultura Material e imaterial; patrimônio e diversidade cultural no Brasil",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Modernismo e cultura brasileira ENEM História",
+      "Modernismo e cultura brasileira arte moderna antropofagia"
+    ],
+    "ambiguidades": "A Semana de 1922 não esgota o modernismo brasileiro.",
+    "interdisciplinaridade": [
+      "Sociologia da produção cultural"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia da produção cultural — obras regionais e manifestos de diferentes grupos."
+  },
+  {
+    "id": "historia-vargas",
+    "nome": "Era Vargas e direitos trabalhistas",
+    "eixo": {
+      "id": "historia-eixo-republica",
+      "nome": "Primeira República e Era Vargas"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar disputas de 1930 e 1932, organização sindical e legislação trabalhista à industrialização.",
+    "conceitos": [
+      "corporativismo",
+      "Constituição de 1934",
+      "CLT"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-6",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A industrialização brasileira, a urbanização e as transformações sociais e trabalhistas",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 6",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-2-14",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Direitos sociais nas constituições brasileiras",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 14",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Era Vargas e direitos trabalhistas ENEM História",
+      "Era Vargas e direitos trabalhistas corporativismo Constituição de 1934"
+    ],
+    "ambiguidades": "Considerar lutas anteriores e exclusões do trabalho rural e doméstico.",
+    "interdisciplinaridade": [
+      "Sociologia das relações de trabalho"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia das relações de trabalho — reivindicações sindicais cotejadas com a legislação."
+  },
+  {
+    "id": "historia-estado-novo",
+    "nome": "Estado Novo no Brasil",
+    "eixo": {
+      "id": "historia-eixo-republica",
+      "nome": "Primeira República e Era Vargas"
+    },
+    "requisitos": [],
+    "escopo": "Analisar propaganda, censura e centralização política da ditadura de 1937 a 1945.",
+    "conceitos": [
+      "DIP",
+      "rádio",
+      "repressão"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-11",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Ditaduras políticas na América Latina: Estado Novo no Brasil e ditaduras na América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 11",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Estado Novo no Brasil ENEM História",
+      "Estado Novo no Brasil DIP rádio"
+    ],
+    "ambiguidades": "Distinguir o regime brasileiro do português.",
+    "interdisciplinaridade": [
+      "Sociologia dos meios de comunicação"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia dos meios de comunicação — emissões de rádio analisadas em seu contexto.",
+    "pai": "historia-vargas"
+  },
+  {
+    "id": "historia-primeira-guerra",
+    "nome": "Primeira Guerra Mundial",
+    "eixo": {
+      "id": "historia-eixo-guerras",
+      "nome": "Guerras mundiais e regimes autoritários"
+    },
+    "requisitos": [],
+    "escopo": "Explicar a articulação entre rivalidades imperiais, alianças, guerra de massas e tratados de paz.",
+    "conceitos": [
+      "trincheiras",
+      "mobilização",
+      "Versalhes"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-9",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Geopolítica e conflitos entre os séculos XIX e XX: Imperialismo, a ocupação da Ásia e da África, as Guerras Mundiais e a Guerra Fria",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Primeira Guerra Mundial ENEM História",
+      "Primeira Guerra Mundial trincheiras mobilização"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Geografia das mudanças territoriais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia das mudanças territoriais — comparações territoriais antes e depois dos tratados."
+  },
+  {
+    "id": "historia-russia",
+    "nome": "Revolução Russa e formação da União Soviética",
+    "eixo": {
+      "id": "historia-eixo-guerras",
+      "nome": "Guerras mundiais e regimes autoritários"
+    },
+    "requisitos": [],
+    "escopo": "Analisar a atuação de camponeses, operários e soldados nas revoluções de 1917 e nos projetos de reorganização econômica.",
+    "conceitos": [
+      "sovietes",
+      "bolcheviques",
+      "NEP"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-8",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A atuação dos grupos sociais e os grandes processos revolucionários do século XX: Revolução Bolchevique, Revolução Chinesa, Revolução Cubana",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 8",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-ch-3-1",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Diferentes formas de organização da produção: escravismo antigo, feudalismo, capitalismo, socialismo e suas diferentes experiências",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Revolução Russa e formação da União Soviética ENEM História",
+      "Revolução Russa e formação da União Soviética sovietes bolcheviques"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Sociologia das revoluções"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia das revoluções — documentos de sovietes e reivindicações camponesas."
+  },
+  {
+    "id": "historia-stalinismo",
+    "nome": "Stalinismo",
+    "eixo": {
+      "id": "historia-eixo-guerras",
+      "nome": "Guerras mundiais e regimes autoritários"
+    },
+    "requisitos": [
+      "historia-russia"
+    ],
+    "escopo": "Examinar coletivização, planejamento e repressão política na União Soviética.",
+    "conceitos": [
+      "planos quinquenais",
+      "expurgos",
+      "culto à personalidade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-10",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Os sistemas totalitários na Europa do século XX: nazi-fascista, franquismo, salazarismo e stalinismo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 10",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Stalinismo ENEM História",
+      "Stalinismo planos quinquenais expurgos"
+    ],
+    "ambiguidades": "Distinguir as fases da experiência soviética.",
+    "interdisciplinaridade": [
+      "Sociologia da burocracia"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia da burocracia — testemunhos e fontes sobre coerção na coletivização."
+  },
+  {
+    "id": "historia-crise",
+    "nome": "Crise de 1929 e respostas estatais",
+    "eixo": {
+      "id": "historia-eixo-guerras",
+      "nome": "Guerras mundiais e regimes autoritários"
+    },
+    "requisitos": [],
+    "escopo": "Comparar explicações da crise e respostas ao desemprego e à contração do comércio.",
+    "conceitos": [
+      "Grande Depressão",
+      "New Deal",
+      "regulação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-6",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "O desenvolvimento do pensamento liberal na sociedade capitalista e seus críticos nos séculos XIX e XX",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 6",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-3-1",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Diferentes formas de organização da produção: escravismo antigo, feudalismo, capitalismo, socialismo e suas diferentes experiências",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Crise de 1929 e respostas estatais ENEM História",
+      "Crise de 1929 e respostas estatais Grande Depressão New Deal"
+    ],
+    "ambiguidades": "A crise é um estudo de caso das disputas sobre intervenção estatal.",
+    "interdisciplinaridade": [
+      "Sociologia do desemprego"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia do desemprego — séries de emprego e programas de intervenção pública."
+  },
+  {
+    "id": "historia-fascismos",
+    "nome": "Fascismo italiano e nazismo",
+    "eixo": {
+      "id": "historia-eixo-guerras",
+      "nome": "Guerras mundiais e regimes autoritários"
+    },
+    "requisitos": [],
+    "escopo": "Comparar mobilização política, violência, propaganda, antissemitismo e destruição das instituições democráticas.",
+    "conceitos": [
+      "partido único",
+      "racismo",
+      "ultranacionalismo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-10",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Os sistemas totalitários na Europa do século XX: nazi-fascista, franquismo, salazarismo e stalinismo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 10",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Fascismo italiano e nazismo ENEM História",
+      "Fascismo italiano e nazismo partido único racismo"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Filosofia da crítica ao autoritarismo"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia da crítica ao autoritarismo — leituras críticas de propaganda e legislação discriminatória."
+  },
+  {
+    "id": "historia-ibericos",
+    "nome": "Franquismo e salazarismo",
+    "eixo": {
+      "id": "historia-eixo-guerras",
+      "nome": "Guerras mundiais e regimes autoritários"
+    },
+    "requisitos": [],
+    "escopo": "Comparar interpretações dos regimes ibéricos, suas bases sociais, a Guerra Civil Espanhola e as formas de repressão.",
+    "conceitos": [
+      "ditadura",
+      "nacionalismo",
+      "corporativismo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-10",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Os sistemas totalitários na Europa do século XX: nazi-fascista, franquismo, salazarismo e stalinismo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 10",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Franquismo e salazarismo ENEM História",
+      "Franquismo e salazarismo ditadura nacionalismo"
+    ],
+    "ambiguidades": "Problematizar a categoria totalitarismo usada no anexo e distinguir os dois regimes.",
+    "interdisciplinaridade": [
+      "Sociologia dos regimes políticos"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia dos regimes políticos — comparações conceituais de autoritarismo e totalitarismo."
+  },
+  {
+    "id": "historia-segunda-guerra",
+    "nome": "Segunda Guerra Mundial",
+    "eixo": {
+      "id": "historia-eixo-guerras",
+      "nome": "Guerras mundiais e regimes autoritários"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar o expansionismo na Ásia e na Europa às frentes de guerra e à reorganização do poder mundial.",
+    "conceitos": [
+      "Eixo",
+      "Aliados",
+      "guerra no Pacífico",
+      "guerra total"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-9",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Geopolítica e conflitos entre os séculos XIX e XX: Imperialismo, a ocupação da Ásia e da África, as Guerras Mundiais e a Guerra Fria",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Segunda Guerra Mundial ENEM História",
+      "Segunda Guerra Mundial Eixo Aliados"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Geografia dos conflitos globais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia dos conflitos globais — mapas das frentes asiáticas e europeias."
+  },
+  {
+    "id": "historia-holocausto",
+    "nome": "Holocausto e perseguições nazistas",
+    "eixo": {
+      "id": "historia-eixo-guerras",
+      "nome": "Guerras mundiais e regimes autoritários"
+    },
+    "requisitos": [
+      "historia-fascismos"
+    ],
+    "escopo": "Examinar registros das perseguições, da resistência e do genocídio dos judeus europeus e distinguir outros grupos vitimados.",
+    "conceitos": [
+      "antissemitismo",
+      "deportação",
+      "genocídio",
+      "testemunho"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-10",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Os sistemas totalitários na Europa do século XX: nazi-fascista, franquismo, salazarismo e stalinismo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 10",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-2-13",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 13",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Holocausto e perseguições nazistas ENEM História",
+      "Holocausto e perseguições nazistas antissemitismo deportação"
+    ],
+    "ambiguidades": "Não equiparar negacionismo a interpretação historiográfica fundamentada.",
+    "interdisciplinaridade": [
+      "Filosofia da responsabilidade ética"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia da responsabilidade ética — testemunhos contextualizados em acervos de memória."
+  },
+  {
+    "id": "historia-guerra-fria",
+    "nome": "Guerra Fria e disputas globais",
+    "eixo": {
+      "id": "historia-eixo-pos-guerra",
+      "nome": "Guerra Fria e ordem internacional"
+    },
+    "requisitos": [],
+    "escopo": "Explicar alianças, corrida armamentista e conflitos regionais considerando a autonomia de atores locais.",
+    "conceitos": [
+      "bipolaridade",
+      "dissuasão",
+      "Coreia",
+      "Vietnã"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-9",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Geopolítica e conflitos entre os séculos XIX e XX: Imperialismo, a ocupação da Ásia e da África, as Guerras Mundiais e a Guerra Fria",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 9",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Guerra Fria e disputas globais ENEM História",
+      "Guerra Fria e disputas globais bipolaridade dissuasão"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Geografia das áreas de influência"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia das áreas de influência — análises locais das guerras da Coreia e do Vietnã."
+  },
+  {
+    "id": "historia-china",
+    "nome": "Revolução Chinesa",
+    "eixo": {
+      "id": "historia-eixo-pos-guerra",
+      "nome": "Guerra Fria e ordem internacional"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar a guerra civil e a participação camponesa aos projetos de transformação social de 1949.",
+    "conceitos": [
+      "nacionalistas",
+      "comunistas",
+      "reforma agrária"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-8",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A atuação dos grupos sociais e os grandes processos revolucionários do século XX: Revolução Bolchevique, Revolução Chinesa, Revolução Cubana",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 8",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Revolução Chinesa ENEM História",
+      "Revolução Chinesa nacionalistas comunistas"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Sociologia dos movimentos camponeses"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia dos movimentos camponeses — trajetórias de mobilização rural antes de 1949."
+  },
+  {
+    "id": "historia-cuba",
+    "nome": "Revolução Cubana",
+    "eixo": {
+      "id": "historia-eixo-pos-guerra",
+      "nome": "Guerra Fria e ordem internacional"
+    },
+    "requisitos": [],
+    "escopo": "Explicar a oposição a Batista, as reformas após 1959 e as relações com Estados Unidos e União Soviética.",
+    "conceitos": [
+      "guerrilha",
+      "nacionalizações",
+      "soberania"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-8",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A atuação dos grupos sociais e os grandes processos revolucionários do século XX: Revolução Bolchevique, Revolução Chinesa, Revolução Cubana",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 8",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Revolução Cubana ENEM História",
+      "Revolução Cubana guerrilha nacionalizações"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Geografia do Caribe"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia do Caribe — documentos sobre reforma agrária e soberania nacional."
+  },
+  {
+    "id": "historia-ditaduras",
+    "nome": "Ditaduras e resistências na América Latina",
+    "eixo": {
+      "id": "historia-eixo-pos-guerra",
+      "nome": "Guerra Fria e ordem internacional"
+    },
+    "requisitos": [],
+    "escopo": "Comparar golpes, redes de repressão e atuação de organizações de direitos humanos no Cone Sul.",
+    "conceitos": [
+      "Chile",
+      "Argentina",
+      "Operação Condor",
+      "memória"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-11",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Ditaduras políticas na América Latina: Estado Novo no Brasil e ditaduras na América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 11",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Ditaduras e resistências na América Latina ENEM História",
+      "Ditaduras e resistências na América Latina Chile Argentina"
+    ],
+    "ambiguidades": "Evitar explicar todos os golpes exclusivamente por interferência externa.",
+    "interdisciplinaridade": [
+      "Sociologia dos movimentos sociais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia dos movimentos sociais — relatórios de comissões da verdade do Cone Sul."
+  },
+  {
+    "id": "historia-multilateralismo",
+    "nome": "Organismos multilaterais e direitos humanos",
+    "eixo": {
+      "id": "historia-eixo-pos-guerra",
+      "nome": "Guerra Fria e ordem internacional"
+    },
+    "requisitos": [],
+    "escopo": "Comparar a Liga das Nações, a ONU e os limites da cooperação internacional em crises políticas.",
+    "conceitos": [
+      "multilateralismo",
+      "soberania",
+      "Declaração Universal"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-12",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Conflitos político-culturais pós-Guerra Fria, reorganização política internacional e os organismos multilaterais nos séculos XX e XXI",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 12",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-ch-2-13",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 13",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Organismos multilaterais e direitos humanos ENEM História",
+      "Organismos multilaterais e direitos humanos multilateralismo soberania"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Filosofia dos direitos humanos"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia dos direitos humanos — debates sobre soberania e alcance das decisões da ONU."
+  },
+  {
+    "id": "historia-ordem-global",
+    "nome": "Conflitos e reorganização após a Guerra Fria",
+    "eixo": {
+      "id": "historia-eixo-pos-guerra",
+      "nome": "Guerra Fria e ordem internacional"
+    },
+    "requisitos": [
+      "historia-guerra-fria"
+    ],
+    "escopo": "Examinar a dissolução da União Soviética, conflitos político-culturais e mudanças nas relações de poder nos séculos XX e XXI.",
+    "conceitos": [
+      "nacionalismos",
+      "Bálcãs",
+      "multipolaridade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-12",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Conflitos político-culturais pós-Guerra Fria, reorganização política internacional e os organismos multilaterais nos séculos XX e XXI",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 12",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Conflitos e reorganização após a Guerra Fria ENEM História",
+      "Conflitos e reorganização após a Guerra Fria nacionalismos Bálcãs"
+    ],
+    "ambiguidades": "Evitar explicar conflitos por identidades religiosas ou étnicas imutáveis.",
+    "interdisciplinaridade": [
+      "Geografia da ordem mundial"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia da ordem mundial — mapas e testemunhos das reorganizações territoriais."
+  },
+  {
+    "id": "historia-democracia-1946",
+    "nome": "República de 1946 e disputas políticas",
+    "eixo": {
+      "id": "historia-eixo-democracia",
+      "nome": "Democracia e ditadura no Brasil"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar eleições, projetos de desenvolvimento, organização popular e conflitos pelas reformas de base até 1964.",
+    "conceitos": [
+      "trabalhismo",
+      "desenvolvimentismo",
+      "reformas de base"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-14",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Direitos sociais nas constituições brasileiras",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 14",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-3-6",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A industrialização brasileira, a urbanização e as transformações sociais e trabalhistas",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 6",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "República de 1946 e disputas políticas ENEM História",
+      "República de 1946 e disputas políticas trabalhismo desenvolvimentismo"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Sociologia da participação política"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia da participação política — registros das mobilizações pelas reformas de base."
+  },
+  {
+    "id": "historia-ditadura-brasil",
+    "nome": "Golpe de 1964 e ditadura militar",
+    "eixo": {
+      "id": "historia-eixo-democracia",
+      "nome": "Democracia e ditadura no Brasil"
+    },
+    "requisitos": [],
+    "escopo": "Analisar a ruptura institucional, o apoio de setores civis, os atos institucionais e o modelo econômico do regime.",
+    "conceitos": [
+      "autoritarismo",
+      "AI-5",
+      "censura",
+      "milagre econômico"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-11",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Ditaduras políticas na América Latina: Estado Novo no Brasil e ditaduras na América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 11",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Golpe de 1964 e ditadura militar ENEM História",
+      "Golpe de 1964 e ditadura militar autoritarismo AI-5"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Filosofia da legitimidade do poder"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia da legitimidade do poder — atos institucionais comparados a garantias constitucionais."
+  },
+  {
+    "id": "historia-oposicao",
+    "nome": "Repressão, cultura e resistência à ditadura",
+    "eixo": {
+      "id": "historia-eixo-democracia",
+      "nome": "Democracia e ditadura no Brasil"
+    },
+    "requisitos": [],
+    "escopo": "Comparar testemunhos e manifestações de resistência de estudantes, artistas, trabalhadores e organizações políticas.",
+    "conceitos": [
+      "repressão estatal",
+      "exílio",
+      "oposição",
+      "contracultura"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-11",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Ditaduras políticas na América Latina: Estado Novo no Brasil e ditaduras na América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 11",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-1-8",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Movimentos culturais no mundo ocidental e seus impactos na vida política e social",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 8",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Repressão, cultura e resistência à ditadura ENEM História",
+      "Repressão, cultura e resistência à ditadura repressão estatal exílio"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Sociologia dos movimentos sociais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia dos movimentos sociais — canções e imprensa de oposição em contexto de censura.",
+    "pai": "historia-ditadura-brasil"
+  },
+  {
+    "id": "historia-abertura",
+    "nome": "Abertura política e redemocratização",
+    "eixo": {
+      "id": "historia-eixo-democracia",
+      "nome": "Democracia e ditadura no Brasil"
+    },
+    "requisitos": [
+      "historia-ditadura-brasil"
+    ],
+    "escopo": "Relacionar mobilização sindical, anistia e Diretas Já às disputas de transição para um governo civil.",
+    "conceitos": [
+      "abertura",
+      "greves do ABC",
+      "eleições indiretas"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-13",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 13",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Abertura política e redemocratização ENEM História",
+      "Abertura política e redemocratização abertura greves do ABC"
+    ],
+    "ambiguidades": "Evitar descrever a abertura como processo linear concedido pelo governo.",
+    "interdisciplinaridade": [
+      "Sociologia da ação coletiva"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia da ação coletiva — depoimentos e documentos das campanhas pela redemocratização."
+  },
+  {
+    "id": "historia-constituicoes",
+    "nome": "Direitos sociais nas constituições brasileiras",
+    "eixo": {
+      "id": "historia-eixo-democracia",
+      "nome": "Democracia e ditadura no Brasil"
+    },
+    "requisitos": [],
+    "escopo": "Comparar proteção social, educação e trabalho nas cartas de 1934, 1946, 1967 e 1988.",
+    "conceitos": [
+      "constitucionalismo",
+      "garantias sociais",
+      "legislação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-14",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Direitos sociais nas constituições brasileiras",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 14",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Direitos sociais nas constituições brasileiras ENEM História",
+      "Direitos sociais nas constituições brasileiras constitucionalismo garantias sociais"
+    ],
+    "ambiguidades": "Distinguir previsão constitucional de efetivação.",
+    "interdisciplinaridade": [
+      "Filosofia da justiça"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia da justiça — comparações entre dispositivos de proteção ao trabalho."
+  },
+  {
+    "id": "historia-constituicao",
+    "nome": "Constituição de 1988 e Brasil contemporâneo",
+    "eixo": {
+      "id": "historia-eixo-democracia",
+      "nome": "Democracia e ditadura no Brasil"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar demandas na Constituinte à ampliação de direitos, à participação direta e às instituições representativas.",
+    "conceitos": [
+      "cidadania",
+      "plebiscito",
+      "referendo",
+      "iniciativa popular"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-14",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Direitos sociais nas constituições brasileiras",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 14",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-2-1",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Constituição de 1988 e Brasil contemporâneo ENEM História",
+      "Constituição de 1988 e Brasil contemporâneo cidadania plebiscito"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Filosofia da democracia"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia da democracia — propostas de participação popular na Constituinte.",
+    "pai": "historia-constituicoes"
+  },
+  {
+    "id": "historia-democracia",
+    "nome": "Estado, cidadania e formas de democracia",
+    "eixo": {
+      "id": "historia-eixo-direitos",
+      "nome": "Cidadania e movimentos sociais"
+    },
+    "requisitos": [],
+    "escopo": "Comparar democracia direta, indireta e representativa e as mudanças dos direitos do cidadão desde a Idade Moderna.",
+    "conceitos": [
+      "representação",
+      "sufrágio",
+      "participação direta"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-1",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Estado, cidadania e formas de democracia ENEM História",
+      "Estado, cidadania e formas de democracia representação sufrágio"
+    ],
+    "ambiguidades": "Democracia indireta e representativa são expressões sobrepostas.",
+    "interdisciplinaridade": [
+      "Filosofia política da representação"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Filosofia política da representação — comparações de mecanismos de representação e consulta."
+  },
+  {
+    "id": "historia-direitos",
+    "nome": "Lutas por direitos e participação política",
+    "eixo": {
+      "id": "historia-eixo-direitos",
+      "nome": "Cidadania e movimentos sociais"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir reivindicações civis, políticas, sociais e de direitos humanos em campanhas coletivas e decisões judiciais.",
+    "conceitos": [
+      "associações",
+      "direitos civis",
+      "justiça",
+      "políticas públicas"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-13",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 13",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Lutas por direitos e participação política ENEM História",
+      "Lutas por direitos e participação política associações direitos civis"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Sociologia dos movimentos sociais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia dos movimentos sociais — decisões judiciais relacionadas a reivindicações coletivas."
+  },
+  {
+    "id": "historia-genero",
+    "nome": "Mulheres, trabalho e direitos políticos",
+    "eixo": {
+      "id": "historia-eixo-direitos",
+      "nome": "Cidadania e movimentos sociais"
+    },
+    "requisitos": [],
+    "escopo": "Investigar campanhas pelo sufrágio e por igualdade no trabalho em contextos históricos distintos.",
+    "conceitos": [
+      "sufragismo",
+      "gênero",
+      "divisão sexual do trabalho"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-13",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 13",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Mulheres, trabalho e direitos políticos ENEM História",
+      "Mulheres, trabalho e direitos políticos sufragismo gênero"
+    ],
+    "ambiguidades": "O recorte de gênero é editorial. Não presumir experiências idênticas entre mulheres.",
+    "interdisciplinaridade": [
+      "Sociologia das desigualdades"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia das desigualdades — fontes de campanhas pelo voto e pelos direitos trabalhistas.",
+    "pai": "historia-direitos"
+  },
+  {
+    "id": "historia-movimento-negro",
+    "nome": "Movimento negro e políticas afirmativas",
+    "eixo": {
+      "id": "historia-eixo-direitos",
+      "nome": "Cidadania e movimentos sociais"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar a mobilização antirracista no Brasil a políticas de inclusão, reparação e acesso à educação.",
+    "conceitos": [
+      "racismo estrutural",
+      "igualdade",
+      "ações afirmativas"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-6",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A luta dos negros no Brasil e o negro na formação da sociedade brasileira",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 6",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-ch-2-15",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Políticas afirmativas",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 15",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Movimento negro e políticas afirmativas ENEM História",
+      "Movimento negro e políticas afirmativas racismo estrutural igualdade"
+    ],
+    "ambiguidades": "Distinguir objetivos, instrumentos e resultados de cada política.",
+    "interdisciplinaridade": [
+      "Sociologia das relações raciais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia das relações raciais — programas do movimento negro e políticas de inclusão.",
+    "pai": "historia-direitos"
+  },
+  {
+    "id": "historia-migracoes",
+    "nome": "Políticas de colonização e migrações no Brasil",
+    "eixo": {
+      "id": "historia-eixo-territorio",
+      "nome": "Território, migração e urbanização no Brasil"
+    },
+    "requisitos": [],
+    "escopo": "Comparar incentivos estatais à imigração, deslocamentos internos e emigração brasileira nos séculos XIX e XX.",
+    "conceitos": [
+      "colonização dirigida",
+      "imigração",
+      "emigração",
+      "migração interna"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-7",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Políticas de colonização, migração, imigração e emigração no Brasil nos séculos XIX e XX",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 7",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Políticas de colonização e migrações no Brasil ENEM História",
+      "Políticas de colonização e migrações no Brasil colonização dirigida imigração"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Geografia da população"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia da população — séries demográficas com contexto das políticas migratórias."
+  },
+  {
+    "id": "historia-integracao",
+    "nome": "Regiões e reordenamento territorial brasileiro",
+    "eixo": {
+      "id": "historia-eixo-territorio",
+      "nome": "Território, migração e urbanização no Brasil"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar mapas da criação de estados, da mudança da capital e das políticas de integração regional.",
+    "conceitos": [
+      "regionalização",
+      "Brasília",
+      "fronteira agrícola"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-3",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Formação territorial brasileira; as regiões brasileiras; políticas de reordenamento territorial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 3",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Regiões e reordenamento territorial brasileiro ENEM História",
+      "Regiões e reordenamento territorial brasileiro regionalização Brasília"
+    ],
+    "ambiguidades": "As regiões oficiais mudam ao longo do tempo.",
+    "interdisciplinaridade": [
+      "Geografia da regionalização"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia da regionalização — mapas de regionalização de épocas diferentes."
+  },
+  {
+    "id": "historia-industrializacao",
+    "nome": "Industrialização e urbanização brasileiras",
+    "eixo": {
+      "id": "historia-eixo-territorio",
+      "nome": "Território, migração e urbanização no Brasil"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar substituição de importações, inovações técnicas, concentração industrial e expansão metropolitana às mudanças no trabalho.",
+    "conceitos": [
+      "indústria de base",
+      "migração",
+      "metropolização"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-6",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A industrialização brasileira, a urbanização e as transformações sociais e trabalhistas",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 6",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Industrialização e urbanização brasileiras ENEM História",
+      "Industrialização e urbanização brasileiras indústria de base migração"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Geografia industrial"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia industrial — mapas de desconcentração industrial e mudanças técnicas."
+  },
+  {
+    "id": "historia-segregacao",
+    "nome": "Redes urbanas, pobreza e segregação espacial",
+    "eixo": {
+      "id": "historia-eixo-territorio",
+      "nome": "Território, migração e urbanização no Brasil"
+    },
+    "requisitos": [],
+    "escopo": "Explicar a formação de hierarquias entre cidades e os efeitos de reformas urbanas e políticas de moradia sobre a periferização.",
+    "conceitos": [
+      "rede urbana",
+      "periferia",
+      "habitação",
+      "segregação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-16",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Vida urbana: redes e hierarquia nas cidades, pobreza e segregação espacial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 16",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Redes urbanas, pobreza e segregação espacial ENEM História",
+      "Redes urbanas, pobreza e segregação espacial rede urbana periferia"
+    ],
+    "ambiguidades": "Separar desigualdade dentro da cidade e hierarquia entre cidades.",
+    "interdisciplinaridade": [
+      "Geografia urbana"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia urbana — comparações entre plantas de reformas e moradias populares."
+  },
+  {
+    "id": "historia-terra",
+    "nome": "Estrutura fundiária e lutas no campo",
+    "eixo": {
+      "id": "historia-eixo-territorio",
+      "nome": "Território, migração e urbanização no Brasil"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar formas de acesso à terra e conflitos entre proprietários, assalariados e agricultores familiares a projetos de reforma agrária.",
+    "conceitos": [
+      "Lei de Terras",
+      "concentração fundiária",
+      "movimentos rurais"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-8",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Produção e transformação dos espaços agrários",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 8",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-ch-3-10",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "O agronegócio, a agricultura familiar, os assalariados do campo e as lutas sociais no campo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 10",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Estrutura fundiária e lutas no campo ENEM História",
+      "Estrutura fundiária e lutas no campo Lei de Terras concentração fundiária"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Sociologia rural"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia rural — documentos de posse e estatísticas fundiárias."
+  },
+  {
+    "id": "historia-campo",
+    "nome": "Modernização agrícola e relações campo-cidade",
+    "eixo": {
+      "id": "historia-eixo-territorio",
+      "nome": "Território, migração e urbanização no Brasil"
+    },
+    "requisitos": [],
+    "escopo": "Comparar sistemas tradicionais, agricultura familiar e agronegócio sob a mecanização e a integração de mercados.",
+    "conceitos": [
+      "Revolução Verde",
+      "êxodo rural",
+      "cadeias produtivas"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-9",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Modernização da agricultura e estruturas agrárias tradicionais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 9",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-ch-3-11",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A relação campo-cidade",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 11",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-ch-3-10",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "O agronegócio, a agricultura familiar, os assalariados do campo e as lutas sociais no campo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 10",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Modernização agrícola e relações campo-cidade ENEM História",
+      "Modernização agrícola e relações campo-cidade Revolução Verde êxodo rural"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Geografia agrária"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia agrária — séries sobre mecanização e emprego rural."
+  },
+  {
+    "id": "historia-fabrica",
+    "nome": "Fordismo, toyotismo e mudanças no trabalho",
+    "eixo": {
+      "id": "historia-eixo-tecnologia",
+      "nome": "Tecnologia, trabalho e globalização"
+    },
+    "requisitos": [
+      "historia-industrial"
+    ],
+    "escopo": "Comparar a linha de montagem, a produção flexível e a automação quanto a controle do tempo e condições de trabalho.",
+    "conceitos": [
+      "produção em massa",
+      "estoque",
+      "automação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-5",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Transformações na estrutura produtiva no século XX: o fordismo, o toyotismo, as novas técnicas de produção e seus impactos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 5",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Fordismo, toyotismo e mudanças no trabalho ENEM História",
+      "Fordismo, toyotismo e mudanças no trabalho produção em massa estoque"
+    ],
+    "ambiguidades": "Modelos produtivos podem coexistir.",
+    "interdisciplinaridade": [
+      "Sociologia do trabalho"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia do trabalho — comparações entre processos de produção e relatos operários."
+  },
+  {
+    "id": "historia-globalizacao",
+    "nome": "Globalização e reorganização produtiva",
+    "eixo": {
+      "id": "historia-eixo-tecnologia",
+      "nome": "Tecnologia, trabalho e globalização"
+    },
+    "requisitos": [],
+    "escopo": "Investigar o papel das telecomunicações na redistribuição de fábricas e serviços e nas relações entre empresas e Estados.",
+    "conceitos": [
+      "cadeias globais",
+      "redes digitais",
+      "terceirização"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-7",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 7",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Globalização e reorganização produtiva ENEM História",
+      "Globalização e reorganização produtiva cadeias globais redes digitais"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Geografia dos fluxos"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia dos fluxos — mapas de cadeias produtivas e telecomunicações."
+  },
+  {
+    "id": "historia-midia",
+    "nome": "Comunicação de massa e cultura digital",
+    "eixo": {
+      "id": "historia-eixo-tecnologia",
+      "nome": "Tecnologia, trabalho e globalização"
+    },
+    "requisitos": [],
+    "escopo": "Contrastar argumentos sobre como rádio, televisão e internet mudaram o trabalho, o acesso à informação e a participação política.",
+    "conceitos": [
+      "indústria cultural",
+      "circulação da informação",
+      "plataformas"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-7",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 7",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-1-8",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Movimentos culturais no mundo ocidental e seus impactos na vida política e social",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 8",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Comunicação de massa e cultura digital ENEM História",
+      "Comunicação de massa e cultura digital indústria cultural circulação da informação"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Sociologia da comunicação"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Sociologia da comunicação — debates sobre tecnologia e mudanças nas relações de trabalho."
+  },
+  {
+    "id": "historia-natureza",
+    "nome": "Sociedades e apropriação da natureza",
+    "eixo": {
+      "id": "historia-eixo-ambiente",
+      "nome": "História ambiental"
+    },
+    "requisitos": [],
+    "escopo": "Comparar registros de mudanças da paisagem no Brasil ligadas ao uso da terra em diferentes economias.",
+    "conceitos": [
+      "fronteira econômica",
+      "desmatamento",
+      "uso da terra"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-1",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Relação homem-natureza, a apropriação dos recursos naturais pelas sociedades ao longo do tempo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 1",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-ch-4-2",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Impacto ambiental das atividades econômicas no Brasil",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 2",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Sociedades e apropriação da natureza ENEM História",
+      "Sociedades e apropriação da natureza fronteira econômica desmatamento"
+    ],
+    "ambiguidades": "Evitar determinismo ambiental.",
+    "interdisciplinaridade": [
+      "Geografia da paisagem"
+    ],
+    "reutilizacao": [
+      {
+        "material": "biologia-video-535f7568486a73306f7a49",
+        "motivo": "Verificar como apoio conceitual e exigir contextualização histórica própria."
+      }
+    ],
+    "possibilidade": "Avaliar em conjunto com Geografia da paisagem — séries históricas de cobertura vegetal e uso da terra."
+  },
+  {
+    "id": "historia-energia",
+    "nome": "Mineração e fontes de energia no Brasil",
+    "eixo": {
+      "id": "historia-eixo-ambiente",
+      "nome": "História ambiental"
+    },
+    "requisitos": [],
+    "escopo": "Investigar como a exploração de minérios e combustíveis transformou territórios, trabalho e conflitos ambientais.",
+    "conceitos": [
+      "mineração",
+      "petróleo",
+      "infraestrutura",
+      "impacto ambiental"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-3",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Recursos minerais e energéticos: exploração e impactos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 3",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Mineração e fontes de energia no Brasil ENEM História",
+      "Mineração e fontes de energia no Brasil mineração petróleo"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Geografia dos recursos naturais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia dos recursos naturais — estudos de paisagens antes e depois da exploração mineral."
+  },
+  {
+    "id": "historia-aguas",
+    "nome": "Usos da água e transformação das bacias",
+    "eixo": {
+      "id": "historia-eixo-ambiente",
+      "nome": "História ambiental"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar navegação, irrigação e construção de barragens a mudanças nas paisagens e deslocamentos de comunidades.",
+    "conceitos": [
+      "bacias hidrográficas",
+      "hidrelétricas",
+      "reassentamento"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-4",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Recursos hídricos; bacias hidrográficas e seus aproveitamentos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 4",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Usos da água e transformação das bacias ENEM História",
+      "Usos da água e transformação das bacias bacias hidrográficas hidrelétricas"
+    ],
+    "ambiguidades": "O foco é a história dos usos, sem substituir a análise hidrológica.",
+    "interdisciplinaridade": [
+      "Geografia dos recursos hídricos"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Avaliar em conjunto com Geografia dos recursos hídricos — mapas de áreas alagadas e relatos de comunidades atingidas."
+  },
+  {
+    "id": "historia-poluicao",
+    "nome": "Industrialização e problemas atmosféricos",
+    "eixo": {
+      "id": "historia-eixo-ambiente",
+      "nome": "História ambiental"
+    },
+    "requisitos": [],
+    "escopo": "Situar os debates sobre mudança climática, efeito estufa, ilhas de calor, chuva ácida e destruição do ozônio na história da urbanização e da indústria.",
+    "conceitos": [
+      "poluição atmosférica",
+      "emissões",
+      "urbanização",
+      "regulação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-5",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "As questões ambientais contemporâneas: mudança climática, ilhas de calor, efeito estufa, chuva ácida, a destruição da camada de ozônio",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 5",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Industrialização e problemas atmosféricos ENEM História",
+      "Industrialização e problemas atmosféricos poluição atmosférica emissões"
+    ],
+    "ambiguidades": "Distinguir causas e escalas dos fenômenos. A explicação físico-química exige outras disciplinas.",
+    "interdisciplinaridade": [
+      "Geografia do clima urbano"
+    ],
+    "reutilizacao": [
+      {
+        "material": "quimica-video-677446764e635f64756849",
+        "motivo": "Verificar como apoio conceitual e exigir contextualização histórica própria."
+      }
+    ],
+    "possibilidade": "Avaliar em conjunto com Geografia do clima urbano — explicações das emissões vinculadas à industrialização."
+  },
+  {
+    "id": "historia-sustentabilidade",
+    "nome": "Sustentabilidade e políticas ambientais",
+    "eixo": {
+      "id": "historia-eixo-ambiente",
+      "nome": "História ambiental"
+    },
+    "requisitos": [],
+    "escopo": "Avaliar propostas de conservação em diferentes escalas à luz da evolução do conceito de sustentabilidade e de acordos internacionais.",
+    "conceitos": [
+      "ambientalismo",
+      "conferências ambientais",
+      "desenvolvimento sustentável"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-7",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Origem e evolução do conceito de sustentabilidade",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 7",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-ch-4-6",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "A nova ordem ambiental internacional; políticas territoriais ambientais; uso e conservação dos recursos naturais, unidades de conservação, corredores ecológicos, zoneamento ecológico e econômico",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF pp. 23–24, Anexo, 4 Ciências Humanas, grupo 4, frase 6",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Sustentabilidade e políticas ambientais ENEM História",
+      "Sustentabilidade e políticas ambientais ambientalismo conferências ambientais"
+    ],
+    "ambiguidades": "Comparar propostas e resultados em diferentes escalas.",
+    "interdisciplinaridade": [
+      "Filosofia da ética ambiental"
+    ],
+    "reutilizacao": [
+      {
+        "material": "biologia-video-415f354b5a383768484a49",
+        "motivo": "Verificar como apoio conceitual e exigir contextualização histórica própria."
+      }
+    ],
+    "possibilidade": "Avaliar em conjunto com Filosofia da ética ambiental — comparações entre propostas de acordos ambientais."
+  },
+  {
+    "id": "historia-conservacao",
+    "nome": "Território e políticas de conservação no Brasil",
+    "eixo": {
+      "id": "historia-eixo-ambiente",
+      "nome": "História ambiental"
+    },
+    "requisitos": [],
+    "escopo": "Analisar conflitos históricos sobre criação de unidades de conservação, corredores ecológicos e zoneamento ecológico-econômico.",
+    "conceitos": [
+      "legislação ambiental",
+      "conservação",
+      "populações tradicionais"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-6",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "A nova ordem ambiental internacional; políticas territoriais ambientais; uso e conservação dos recursos naturais, unidades de conservação, corredores ecológicos, zoneamento ecológico e econômico",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF pp. 23–24, Anexo, 4 Ciências Humanas, grupo 4, frase 6",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Território e políticas de conservação no Brasil ENEM História",
+      "Território e políticas de conservação no Brasil legislação ambiental conservação"
+    ],
+    "ambiguidades": null,
+    "interdisciplinaridade": [
+      "Geografia do ordenamento territorial"
+    ],
+    "reutilizacao": [
+      {
+        "material": "biologia-video-2d675f5f41764979696f30",
+        "motivo": "Verificar como apoio conceitual e exigir contextualização histórica própria."
+      }
+    ],
+    "possibilidade": "Avaliar em conjunto com Geografia do ordenamento territorial — mapas de unidades de conservação e conflitos de ocupação.",
+    "pai": "historia-sustentabilidade"
+  }
+]

@@ -66,6 +66,11 @@
     {
       "id": "biologia",
       "nome": "Biologia"
+    },
+    {
+      "id": "historia",
+      "nome": "História",
+      "area": "ciencias-humanas"
     }
   ],
   "documentos": [
@@ -422,6 +427,66 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 10, Ciências da Natureza e suas Tecnologias, competência de área 8"
       }
+    },
+    {
+      "id": "enem-2026-ch-c1",
+      "codigo": "C1",
+      "nome": "Compreender os elementos culturais que constituem as identidades",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 11, Ciências Humanas e suas Tecnologias, C1"
+      },
+      "area": "ciencias-humanas"
+    },
+    {
+      "id": "enem-2026-ch-c2",
+      "codigo": "C2",
+      "nome": "Compreender as transformações dos espaços geográficos como produto das relações socioeconômicas e culturais de poder",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 11, Ciências Humanas e suas Tecnologias, C2"
+      },
+      "area": "ciencias-humanas"
+    },
+    {
+      "id": "enem-2026-ch-c3",
+      "codigo": "C3",
+      "nome": "Compreender a produção e o papel histórico das instituições sociais, políticas e econômicas, associando-as aos diferentes grupos, conflitos e movimentos sociais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 11, Ciências Humanas e suas Tecnologias, C3"
+      },
+      "area": "ciencias-humanas"
+    },
+    {
+      "id": "enem-2026-ch-c4",
+      "codigo": "C4",
+      "nome": "Entender as transformações técnicas e tecnológicas e seu impacto nos processos de produção, no desenvolvimento do conhecimento e na vida social",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 12, Ciências Humanas e suas Tecnologias, C4"
+      },
+      "area": "ciencias-humanas"
+    },
+    {
+      "id": "enem-2026-ch-c5",
+      "codigo": "C5",
+      "nome": "Utilizar os conhecimentos históricos para compreender e valorizar os fundamentos da cidadania e da democracia, favorecendo uma atuação consciente do indivíduo na sociedade",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 12, Ciências Humanas e suas Tecnologias, C5"
+      },
+      "area": "ciencias-humanas"
+    },
+    {
+      "id": "enem-2026-ch-c6",
+      "codigo": "C6",
+      "nome": "Compreender a sociedade e a natureza, reconhecendo suas interações no espaço em diferentes contextos históricos e geográficos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 13, Ciências Humanas e suas Tecnologias, C6"
+      },
+      "area": "ciencias-humanas"
     }
   ],
   "habilidades": [
@@ -1024,6 +1089,306 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 10, Ciências da Natureza e suas Tecnologias, competência de área 8, H30"
       }
+    },
+    {
+      "id": "enem-2026-ch-h1",
+      "codigo": "H1",
+      "nome": "Interpretar historicamente e/ou geograficamente fontes documentais acerca de aspectos da cultura",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 11, Ciências Humanas e suas Tecnologias, H1"
+      },
+      "competencia": "enem-2026-ch-c1"
+    },
+    {
+      "id": "enem-2026-ch-h2",
+      "codigo": "H2",
+      "nome": "Analisar a produção da memória pelas sociedades humanas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 11, Ciências Humanas e suas Tecnologias, H2"
+      },
+      "competencia": "enem-2026-ch-c1"
+    },
+    {
+      "id": "enem-2026-ch-h3",
+      "codigo": "H3",
+      "nome": "Associar as manifestações culturais do presente aos seus processos históricos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 11, Ciências Humanas e suas Tecnologias, H3"
+      },
+      "competencia": "enem-2026-ch-c1"
+    },
+    {
+      "id": "enem-2026-ch-h4",
+      "codigo": "H4",
+      "nome": "Comparar pontos de vista expressos em diferentes fontes sobre determinado aspecto da cultura",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 11, Ciências Humanas e suas Tecnologias, H4"
+      },
+      "competencia": "enem-2026-ch-c1"
+    },
+    {
+      "id": "enem-2026-ch-h5",
+      "codigo": "H5",
+      "nome": "Identificar as manifestações ou representações da diversidade do patrimônio cultural e artístico em diferentes sociedades",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 11, Ciências Humanas e suas Tecnologias, H5"
+      },
+      "competencia": "enem-2026-ch-c1"
+    },
+    {
+      "id": "enem-2026-ch-h6",
+      "codigo": "H6",
+      "nome": "Interpretar diferentes representações gráficas e cartográficas dos espaços geográficos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 11, Ciências Humanas e suas Tecnologias, H6"
+      },
+      "competencia": "enem-2026-ch-c2"
+    },
+    {
+      "id": "enem-2026-ch-h7",
+      "codigo": "H7",
+      "nome": "Identificar os significados histórico-geográficos das relações de poder entre as nações",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 11, Ciências Humanas e suas Tecnologias, H7"
+      },
+      "competencia": "enem-2026-ch-c2"
+    },
+    {
+      "id": "enem-2026-ch-h8",
+      "codigo": "H8",
+      "nome": "Analisar a ação dos estados nacionais no que se refere à dinâmica dos fluxos populacionais e no enfrentamento de problemas de ordem econômico-social",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 11, Ciências Humanas e suas Tecnologias, H8"
+      },
+      "competencia": "enem-2026-ch-c2"
+    },
+    {
+      "id": "enem-2026-ch-h9",
+      "codigo": "H9",
+      "nome": "Comparar o significado histórico-geográfico das organizações políticas e socioeconômicas em escala local, regional ou mundial",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 11, Ciências Humanas e suas Tecnologias, H9"
+      },
+      "competencia": "enem-2026-ch-c2"
+    },
+    {
+      "id": "enem-2026-ch-h10",
+      "codigo": "H10",
+      "nome": "Reconhecer a dinâmica da organização dos movimentos sociais e a importância da participação da coletividade na transformação da realidade histórico-geográfica",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 11, Ciências Humanas e suas Tecnologias, H10"
+      },
+      "competencia": "enem-2026-ch-c2"
+    },
+    {
+      "id": "enem-2026-ch-h11",
+      "codigo": "H11",
+      "nome": "Identificar registros de práticas de grupos sociais no tempo e no espaço",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 11, Ciências Humanas e suas Tecnologias, H11"
+      },
+      "competencia": "enem-2026-ch-c3"
+    },
+    {
+      "id": "enem-2026-ch-h12",
+      "codigo": "H12",
+      "nome": "Analisar o papel da justiça como instituição na organização das sociedades",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 11, Ciências Humanas e suas Tecnologias, H12"
+      },
+      "competencia": "enem-2026-ch-c3"
+    },
+    {
+      "id": "enem-2026-ch-h13",
+      "codigo": "H13",
+      "nome": "Analisar a atuação dos movimentos sociais que contribuíram para mudanças ou rupturas em processos de disputa pelo poder",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 12, Ciências Humanas e suas Tecnologias, H13"
+      },
+      "competencia": "enem-2026-ch-c3"
+    },
+    {
+      "id": "enem-2026-ch-h14",
+      "codigo": "H14",
+      "nome": "Comparar diferentes pontos de vista, presentes em textos analíticos e interpretativos, sobre situação ou fatos de natureza histórico-geográfica acerca das instituições sociais, políticas e econômicas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 12, Ciências Humanas e suas Tecnologias, H14"
+      },
+      "competencia": "enem-2026-ch-c3"
+    },
+    {
+      "id": "enem-2026-ch-h15",
+      "codigo": "H15",
+      "nome": "Avaliar criticamente conflitos culturais, sociais, políticos, econômicos ou ambientais ao longo da história",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 12, Ciências Humanas e suas Tecnologias, H15"
+      },
+      "competencia": "enem-2026-ch-c3"
+    },
+    {
+      "id": "enem-2026-ch-h16",
+      "codigo": "H16",
+      "nome": "Identificar registros sobre o papel das técnicas e tecnologias na organização do trabalho e/ou da vida social",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 12, Ciências Humanas e suas Tecnologias, H16"
+      },
+      "competencia": "enem-2026-ch-c4"
+    },
+    {
+      "id": "enem-2026-ch-h17",
+      "codigo": "H17",
+      "nome": "Analisar fatores que explicam o impacto das novas tecnologias no processo de territorialização da produção",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 12, Ciências Humanas e suas Tecnologias, H17"
+      },
+      "competencia": "enem-2026-ch-c4"
+    },
+    {
+      "id": "enem-2026-ch-h18",
+      "codigo": "H18",
+      "nome": "Analisar diferentes processos de produção ou circulação de riquezas e suas implicações sócio-espaciais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 12, Ciências Humanas e suas Tecnologias, H18"
+      },
+      "competencia": "enem-2026-ch-c4"
+    },
+    {
+      "id": "enem-2026-ch-h19",
+      "codigo": "H19",
+      "nome": "Reconhecer as transformações técnicas e tecnológicas que determinam as várias formas de uso e apropriação dos espaços rural e urbano",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 12, Ciências Humanas e suas Tecnologias, H19"
+      },
+      "competencia": "enem-2026-ch-c4"
+    },
+    {
+      "id": "enem-2026-ch-h20",
+      "codigo": "H20",
+      "nome": "Selecionar argumentos favoráveis ou contrários às modificações impostas pelas novas tecnologias à vida social e ao mundo do trabalho",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 12, Ciências Humanas e suas Tecnologias, H20"
+      },
+      "competencia": "enem-2026-ch-c4"
+    },
+    {
+      "id": "enem-2026-ch-h21",
+      "codigo": "H21",
+      "nome": "Identificar o papel dos meios de comunicação na construção da vida social",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 12, Ciências Humanas e suas Tecnologias, H21"
+      },
+      "competencia": "enem-2026-ch-c5"
+    },
+    {
+      "id": "enem-2026-ch-h22",
+      "codigo": "H22",
+      "nome": "Analisar as lutas sociais e conquistas obtidas no que se refere às mudanças nas legislações ou nas políticas públicas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 12, Ciências Humanas e suas Tecnologias, H22"
+      },
+      "competencia": "enem-2026-ch-c5"
+    },
+    {
+      "id": "enem-2026-ch-h23",
+      "codigo": "H23",
+      "nome": "Analisar a importância dos valores éticos na estruturação política das sociedades",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 12, Ciências Humanas e suas Tecnologias, H23"
+      },
+      "competencia": "enem-2026-ch-c5"
+    },
+    {
+      "id": "enem-2026-ch-h24",
+      "codigo": "H24",
+      "nome": "Relacionar cidadania e democracia na organização das sociedades",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 12, Ciências Humanas e suas Tecnologias, H24"
+      },
+      "competencia": "enem-2026-ch-c5"
+    },
+    {
+      "id": "enem-2026-ch-h25",
+      "codigo": "H25",
+      "nome": "Identificar estratégias que promovam formas de inclusão social",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 12, Ciências Humanas e suas Tecnologias, H25"
+      },
+      "competencia": "enem-2026-ch-c5"
+    },
+    {
+      "id": "enem-2026-ch-h26",
+      "codigo": "H26",
+      "nome": "Identificar em fontes diversas o processo de ocupação dos meios físicos e as relações da vida humana com a paisagem",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 13, Ciências Humanas e suas Tecnologias, H26"
+      },
+      "competencia": "enem-2026-ch-c6"
+    },
+    {
+      "id": "enem-2026-ch-h27",
+      "codigo": "H27",
+      "nome": "Analisar de maneira crítica as interações da sociedade com o meio físico, levando em consideração aspectos históricos e(ou) geográficos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 13, Ciências Humanas e suas Tecnologias, H27"
+      },
+      "competencia": "enem-2026-ch-c6"
+    },
+    {
+      "id": "enem-2026-ch-h28",
+      "codigo": "H28",
+      "nome": "Relacionar o uso das tecnologias com os impactos sócio-ambientais em diferentes contextos histórico-geográficos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 13, Ciências Humanas e suas Tecnologias, H28"
+      },
+      "competencia": "enem-2026-ch-c6"
+    },
+    {
+      "id": "enem-2026-ch-h29",
+      "codigo": "H29",
+      "nome": "Reconhecer a função dos recursos naturais na produção do espaço geográfico, relacionando-os com as mudanças provocadas pelas ações humanas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 13, Ciências Humanas e suas Tecnologias, H29"
+      },
+      "competencia": "enem-2026-ch-c6"
+    },
+    {
+      "id": "enem-2026-ch-h30",
+      "codigo": "H30",
+      "nome": "Avaliar as relações entre preservação e degradação da vida no planeta nas diferentes escalas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 13, Ciências Humanas e suas Tecnologias, H30"
+      },
+      "competencia": "enem-2026-ch-c6"
     }
   ],
   "objetos": [
@@ -4249,6 +4614,539 @@
         "localizador": "PDF p. 21, Anexo, 3.3 Biologia, grupo 6, frase 11"
       },
       "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-1-1",
+      "area": "ciencias-humanas",
+      "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+      "nome": "Cultura Material e imaterial; patrimônio e diversidade cultural no Brasil",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-1-2",
+      "area": "ciencias-humanas",
+      "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+      "nome": "A Conquista da América",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-1-3",
+      "area": "ciencias-humanas",
+      "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+      "nome": "Conflitos entre europeus e indígenas na América colonial",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-1-4",
+      "area": "ciencias-humanas",
+      "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+      "nome": "A escravidão e formas de resistência indígena e africana na América",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-1-5",
+      "area": "ciencias-humanas",
+      "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+      "nome": "História cultural dos povos africanos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-1-6",
+      "area": "ciencias-humanas",
+      "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+      "nome": "A luta dos negros no Brasil e o negro na formação da sociedade brasileira",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-1-7",
+      "area": "ciencias-humanas",
+      "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+      "nome": "História dos povos indígenas e a formação sócio-cultural brasileira",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-1-8",
+      "area": "ciencias-humanas",
+      "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+      "nome": "Movimentos culturais no mundo ocidental e seus impactos na vida política e social",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 8"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-2-1",
+      "area": "ciencias-humanas",
+      "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-2-2",
+      "area": "ciencias-humanas",
+      "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "nome": "Revoluções sociais e políticas na Europa Moderna",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-2-3",
+      "area": "ciencias-humanas",
+      "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "nome": "Formação territorial brasileira; as regiões brasileiras; políticas de reordenamento territorial",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-2-4",
+      "area": "ciencias-humanas",
+      "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "nome": "As lutas pela conquista da independência política das colônias da América",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-2-5",
+      "area": "ciencias-humanas",
+      "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "nome": "Grupos sociais em conflito no Brasil imperial e a construção da nação",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-2-6",
+      "area": "ciencias-humanas",
+      "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "nome": "O desenvolvimento do pensamento liberal na sociedade capitalista e seus críticos nos séculos XIX e XX",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-2-7",
+      "area": "ciencias-humanas",
+      "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "nome": "Políticas de colonização, migração, imigração e emigração no Brasil nos séculos XIX e XX",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-2-8",
+      "area": "ciencias-humanas",
+      "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "nome": "A atuação dos grupos sociais e os grandes processos revolucionários do século XX: Revolução Bolchevique, Revolução Chinesa, Revolução Cubana",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 8"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-2-9",
+      "area": "ciencias-humanas",
+      "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "nome": "Geopolítica e conflitos entre os séculos XIX e XX: Imperialismo, a ocupação da Ásia e da África, as Guerras Mundiais e a Guerra Fria",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 9"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-2-10",
+      "area": "ciencias-humanas",
+      "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "nome": "Os sistemas totalitários na Europa do século XX: nazi-fascista, franquismo, salazarismo e stalinismo",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 10"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-2-11",
+      "area": "ciencias-humanas",
+      "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "nome": "Ditaduras políticas na América Latina: Estado Novo no Brasil e ditaduras na América",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 11"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-2-12",
+      "area": "ciencias-humanas",
+      "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "nome": "Conflitos político-culturais pós-Guerra Fria, reorganização política internacional e os organismos multilaterais nos séculos XX e XXI",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 12"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-2-13",
+      "area": "ciencias-humanas",
+      "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "nome": "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 13"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-2-14",
+      "area": "ciencias-humanas",
+      "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "nome": "Direitos sociais nas constituições brasileiras",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 14"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-2-15",
+      "area": "ciencias-humanas",
+      "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "nome": "Políticas afirmativas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 15"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-2-16",
+      "area": "ciencias-humanas",
+      "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+      "nome": "Vida urbana: redes e hierarquia nas cidades, pobreza e segregação espacial",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 16"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-3-1",
+      "area": "ciencias-humanas",
+      "grupo": "Características e transformações das estruturas produtivas",
+      "nome": "Diferentes formas de organização da produção: escravismo antigo, feudalismo, capitalismo, socialismo e suas diferentes experiências",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-3-2",
+      "area": "ciencias-humanas",
+      "grupo": "Características e transformações das estruturas produtivas",
+      "nome": "Economia agro-exportadora brasileira: complexo açucareiro; a mineração no período colonial; a economia cafeeira; a borracha na Amazônia",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-3-3",
+      "area": "ciencias-humanas",
+      "grupo": "Características e transformações das estruturas produtivas",
+      "nome": "Revolução Industrial: criação do sistema de fábrica na Europa e transformações no processo de produção",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-3-4",
+      "area": "ciencias-humanas",
+      "grupo": "Características e transformações das estruturas produtivas",
+      "nome": "Formação do espaço urbano-industrial",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-3-5",
+      "area": "ciencias-humanas",
+      "grupo": "Características e transformações das estruturas produtivas",
+      "nome": "Transformações na estrutura produtiva no século XX: o fordismo, o toyotismo, as novas técnicas de produção e seus impactos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-3-6",
+      "area": "ciencias-humanas",
+      "grupo": "Características e transformações das estruturas produtivas",
+      "nome": "A industrialização brasileira, a urbanização e as transformações sociais e trabalhistas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-3-7",
+      "area": "ciencias-humanas",
+      "grupo": "Características e transformações das estruturas produtivas",
+      "nome": "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-3-8",
+      "area": "ciencias-humanas",
+      "grupo": "Características e transformações das estruturas produtivas",
+      "nome": "Produção e transformação dos espaços agrários",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 8"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-3-9",
+      "area": "ciencias-humanas",
+      "grupo": "Características e transformações das estruturas produtivas",
+      "nome": "Modernização da agricultura e estruturas agrárias tradicionais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 9"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-3-10",
+      "area": "ciencias-humanas",
+      "grupo": "Características e transformações das estruturas produtivas",
+      "nome": "O agronegócio, a agricultura familiar, os assalariados do campo e as lutas sociais no campo",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 10"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-3-11",
+      "area": "ciencias-humanas",
+      "grupo": "Características e transformações das estruturas produtivas",
+      "nome": "A relação campo-cidade",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 11"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-4-1",
+      "area": "ciencias-humanas",
+      "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+      "nome": "Relação homem-natureza, a apropriação dos recursos naturais pelas sociedades ao longo do tempo",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-4-2",
+      "area": "ciencias-humanas",
+      "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+      "nome": "Impacto ambiental das atividades econômicas no Brasil",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-4-3",
+      "area": "ciencias-humanas",
+      "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+      "nome": "Recursos minerais e energéticos: exploração e impactos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-4-4",
+      "area": "ciencias-humanas",
+      "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+      "nome": "Recursos hídricos; bacias hidrográficas e seus aproveitamentos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-4-5",
+      "area": "ciencias-humanas",
+      "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+      "nome": "As questões ambientais contemporâneas: mudança climática, ilhas de calor, efeito estufa, chuva ácida, a destruição da camada de ozônio",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-4-6",
+      "area": "ciencias-humanas",
+      "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+      "nome": "A nova ordem ambiental internacional; políticas territoriais ambientais; uso e conservação dos recursos naturais, unidades de conservação, corredores ecológicos, zoneamento ecológico e econômico",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF pp. 23–24, Anexo, 4 Ciências Humanas, grupo 4, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-4-7",
+      "area": "ciencias-humanas",
+      "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+      "nome": "Origem e evolução do conceito de sustentabilidade",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-ch-4-8",
+      "area": "ciencias-humanas",
+      "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+      "nome": "Estrutura interna da terra",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 8"
+      },
+      "revisao": "pendente",
+      "justificativa": "Reservado para a auditoria de Geografia física. A descrição dos processos naturais desta unidade não exige um recorte histórico."
+    },
+    {
+      "id": "enem-2026-ch-4-9",
+      "area": "ciencias-humanas",
+      "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+      "nome": "Estruturas do solo e do relevo; agentes internos e externos modeladores do relevo",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 9"
+      },
+      "revisao": "pendente",
+      "justificativa": "Reservado para a auditoria de Geografia física. A descrição dos processos naturais desta unidade não exige um recorte histórico."
+    },
+    {
+      "id": "enem-2026-ch-4-10",
+      "area": "ciencias-humanas",
+      "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+      "nome": "Situação geral da atmosfera e classificação climática",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 10"
+      },
+      "revisao": "pendente",
+      "justificativa": "Reservado para a auditoria de Geografia física. A descrição dos processos naturais desta unidade não exige um recorte histórico."
+    },
+    {
+      "id": "enem-2026-ch-4-11",
+      "area": "ciencias-humanas",
+      "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+      "nome": "As características climáticas do território brasileiro",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 11"
+      },
+      "revisao": "pendente",
+      "justificativa": "Reservado para a auditoria de Geografia física. A descrição dos processos naturais desta unidade não exige um recorte histórico."
+    },
+    {
+      "id": "enem-2026-ch-4-12",
+      "area": "ciencias-humanas",
+      "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+      "nome": "Os grandes domínios da vegetação no Brasil e no mundo",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 12"
+      },
+      "revisao": "pendente",
+      "justificativa": "Reservado para a auditoria de Geografia física. A descrição dos processos naturais desta unidade não exige um recorte histórico."
+    },
+    {
+      "id": "enem-2026-ch-5-1",
+      "area": "ciencias-humanas",
+      "grupo": "Representação espacial",
+      "nome": "Projeções cartográficas; leitura de mapas temáticos, físicos e políticos; tecnologias modernas aplicadas à cartografia",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 5, frase 1"
+      },
+      "revisao": "mapeado"
     }
   ],
   "topicos": [
@@ -7299,6 +8197,767 @@
         }
       ],
       "pai": "biologia-parasitos"
+    },
+    {
+      "id": "historia-fontes",
+      "nome": "Fontes históricas e historiografia",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-fontes",
+      "requisitos": []
+    },
+    {
+      "id": "historia-tempo",
+      "nome": "Tempo histórico e periodização",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-fontes",
+      "requisitos": []
+    },
+    {
+      "id": "historia-memoria",
+      "nome": "Memória e identidades coletivas",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-fontes",
+      "requisitos": []
+    },
+    {
+      "id": "historia-patrimonio",
+      "nome": "Patrimônio e diversidade cultural no Brasil",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-fontes",
+      "requisitos": []
+    },
+    {
+      "id": "historia-mapas",
+      "nome": "Mapas como fontes históricas",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-fontes",
+      "requisitos": [
+        {
+          "topico": "historia-fontes",
+          "motivo": "Verificar autoria e finalidade do mapa antes de interpretar seus limites."
+        }
+      ]
+    },
+    {
+      "id": "historia-cidadania-antiga",
+      "nome": "Cidadania e democracia na Antiguidade",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-antiguidade",
+      "requisitos": []
+    },
+    {
+      "id": "historia-atenas",
+      "nome": "Democracia e exclusões em Atenas",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-antiguidade",
+      "requisitos": [],
+      "pai": "historia-cidadania-antiga"
+    },
+    {
+      "id": "historia-roma",
+      "nome": "Cidadania e conflitos sociais em Roma",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-antiguidade",
+      "requisitos": [],
+      "pai": "historia-cidadania-antiga"
+    },
+    {
+      "id": "historia-escravismo",
+      "nome": "Escravismo antigo",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-antiguidade",
+      "requisitos": []
+    },
+    {
+      "id": "historia-africa-antiga",
+      "nome": "Sociedades africanas do vale do Nilo",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-africa",
+      "requisitos": []
+    },
+    {
+      "id": "historia-sahel",
+      "nome": "Reinos do Sahel e redes transaarianas",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-africa",
+      "requisitos": []
+    },
+    {
+      "id": "historia-africa-indico",
+      "nome": "Cidades suaílis e sociedades do Índico",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-africa",
+      "requisitos": []
+    },
+    {
+      "id": "historia-africa-central",
+      "nome": "Sociedades da África Central e Ocidental",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-africa",
+      "requisitos": []
+    },
+    {
+      "id": "historia-feudalismo",
+      "nome": "Feudalismo e organização da produção",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-medieval",
+      "requisitos": []
+    },
+    {
+      "id": "historia-poder-medieval",
+      "nome": "Poder senhorial e instituições religiosas",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-medieval",
+      "requisitos": [],
+      "pai": "historia-feudalismo"
+    },
+    {
+      "id": "historia-trocas-medievais",
+      "nome": "Cidades e intercâmbios no Mediterrâneo medieval",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-medieval",
+      "requisitos": []
+    },
+    {
+      "id": "historia-renascimento",
+      "nome": "Renascimento e humanismo",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-moderna",
+      "requisitos": []
+    },
+    {
+      "id": "historia-reformas",
+      "nome": "Reformas religiosas e conflitos de poder",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-moderna",
+      "requisitos": []
+    },
+    {
+      "id": "historia-estados",
+      "nome": "Formação dos Estados modernos",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-moderna",
+      "requisitos": []
+    },
+    {
+      "id": "historia-mercantilismo",
+      "nome": "Mercantilismo e expansão marítima",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-moderna",
+      "requisitos": []
+    },
+    {
+      "id": "historia-iluminismo",
+      "nome": "Iluminismo e esfera pública",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-moderna",
+      "requisitos": []
+    },
+    {
+      "id": "historia-americas",
+      "nome": "Sociedades da Mesoamérica e dos Andes",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-americas",
+      "requisitos": []
+    },
+    {
+      "id": "historia-indigenas",
+      "nome": "Povos indígenas no território brasileiro",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-americas",
+      "requisitos": []
+    },
+    {
+      "id": "historia-conquista",
+      "nome": "Conquista da América",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-americas",
+      "requisitos": []
+    },
+    {
+      "id": "historia-colonizacao",
+      "nome": "Colonização ibérica e trabalho indígena",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-americas",
+      "requisitos": []
+    },
+    {
+      "id": "historia-territorios-indigenas",
+      "nome": "Protagonismo indígena e sociedade brasileira",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-americas",
+      "requisitos": []
+    },
+    {
+      "id": "historia-america-portuguesa",
+      "nome": "Governo e território na América portuguesa",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-colonia",
+      "requisitos": []
+    },
+    {
+      "id": "historia-acucar",
+      "nome": "Complexo açucareiro e sociedade colonial",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-colonia",
+      "requisitos": []
+    },
+    {
+      "id": "historia-mineracao",
+      "nome": "Mineração e redes de abastecimento coloniais",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-colonia",
+      "requisitos": []
+    },
+    {
+      "id": "historia-trafico",
+      "nome": "Tráfico atlântico e escravidão africana",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-colonia",
+      "requisitos": []
+    },
+    {
+      "id": "historia-resistencias",
+      "nome": "Resistências à escravidão nas Américas",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-colonia",
+      "requisitos": []
+    },
+    {
+      "id": "historia-afro-brasil",
+      "nome": "Cultura afro-brasileira e associativismo negro",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-colonia",
+      "requisitos": []
+    },
+    {
+      "id": "historia-inglesas",
+      "nome": "Revoluções inglesas",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-revolucoes",
+      "requisitos": []
+    },
+    {
+      "id": "historia-francesa",
+      "nome": "Revolução Francesa",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-revolucoes",
+      "requisitos": []
+    },
+    {
+      "id": "historia-eua",
+      "nome": "Independência das Treze Colônias",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-revolucoes",
+      "requisitos": []
+    },
+    {
+      "id": "historia-haiti",
+      "nome": "Revolução Haitiana",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-revolucoes",
+      "requisitos": []
+    },
+    {
+      "id": "historia-hispanica",
+      "nome": "Independências da América espanhola",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-revolucoes",
+      "requisitos": []
+    },
+    {
+      "id": "historia-emancipacao",
+      "nome": "Movimentos emancipacionistas no Brasil colonial",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-revolucoes",
+      "requisitos": []
+    },
+    {
+      "id": "historia-independencia",
+      "nome": "Independência do Brasil",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-revolucoes",
+      "requisitos": []
+    },
+    {
+      "id": "historia-imperio",
+      "nome": "Estado e cidadania no Brasil imperial",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-imperio",
+      "requisitos": []
+    },
+    {
+      "id": "historia-primeiro-reinado",
+      "nome": "Primeiro Reinado e Constituição de 1824",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-imperio",
+      "requisitos": [],
+      "pai": "historia-imperio"
+    },
+    {
+      "id": "historia-regencias",
+      "nome": "Regências e revoltas provinciais",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-imperio",
+      "requisitos": [],
+      "pai": "historia-imperio"
+    },
+    {
+      "id": "historia-segundo-reinado",
+      "nome": "Segundo Reinado e crise da monarquia",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-imperio",
+      "requisitos": [],
+      "pai": "historia-imperio"
+    },
+    {
+      "id": "historia-cafe",
+      "nome": "Economia cafeeira e trabalho imigrante",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-imperio",
+      "requisitos": []
+    },
+    {
+      "id": "historia-abolicao",
+      "nome": "Abolicionismo e pós-abolição",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-imperio",
+      "requisitos": [
+        {
+          "topico": "historia-trafico",
+          "motivo": "Situar o regime de trabalho e a escravização que os movimentos buscaram abolir."
+        }
+      ]
+    },
+    {
+      "id": "historia-capitalismo",
+      "nome": "Formação e expansão do capitalismo",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-industria",
+      "requisitos": []
+    },
+    {
+      "id": "historia-industrial",
+      "nome": "Revolução Industrial e sistema de fábrica",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-industria",
+      "requisitos": []
+    },
+    {
+      "id": "historia-cidade-industrial",
+      "nome": "Formação das cidades industriais",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-industria",
+      "requisitos": [],
+      "pai": "historia-industrial"
+    },
+    {
+      "id": "historia-liberalismo",
+      "nome": "Liberalismo e seus críticos nos séculos XIX e XX",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-industria",
+      "requisitos": []
+    },
+    {
+      "id": "historia-socialismo",
+      "nome": "Socialismos, anarquismo e movimento operário",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-industria",
+      "requisitos": [
+        {
+          "topico": "historia-capitalismo",
+          "motivo": "Identificar as relações de propriedade e trabalho contestadas pelos movimentos."
+        }
+      ]
+    },
+    {
+      "id": "historia-nacionalismos",
+      "nome": "Nacionalismos e formação de Estados no século XIX",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-industria",
+      "requisitos": []
+    },
+    {
+      "id": "historia-imperialismo",
+      "nome": "Imperialismo nos séculos XIX e XX",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-imperialismo",
+      "requisitos": []
+    },
+    {
+      "id": "historia-partilha",
+      "nome": "Partilha da África e resistências africanas",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-imperialismo",
+      "requisitos": [],
+      "pai": "historia-imperialismo"
+    },
+    {
+      "id": "historia-asia",
+      "nome": "Soberania e transformações na Ásia",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-imperialismo",
+      "requisitos": [],
+      "pai": "historia-imperialismo"
+    },
+    {
+      "id": "historia-descolonizacao",
+      "nome": "Descolonizações na África e na Ásia",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-imperialismo",
+      "requisitos": [
+        {
+          "topico": "historia-imperialismo",
+          "motivo": "Reconhecer as formas de domínio contra as quais se organizaram as lutas."
+        }
+      ]
+    },
+    {
+      "id": "historia-republica",
+      "nome": "Primeira República e poder oligárquico",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-republica",
+      "requisitos": []
+    },
+    {
+      "id": "historia-revoltas",
+      "nome": "Conflitos rurais e urbanos da Primeira República",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-republica",
+      "requisitos": [],
+      "pai": "historia-republica"
+    },
+    {
+      "id": "historia-borracha",
+      "nome": "Economia da borracha na Amazônia",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-republica",
+      "requisitos": []
+    },
+    {
+      "id": "historia-modernismo",
+      "nome": "Modernismo e cultura brasileira",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-republica",
+      "requisitos": []
+    },
+    {
+      "id": "historia-vargas",
+      "nome": "Era Vargas e direitos trabalhistas",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-republica",
+      "requisitos": []
+    },
+    {
+      "id": "historia-estado-novo",
+      "nome": "Estado Novo no Brasil",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-republica",
+      "requisitos": [],
+      "pai": "historia-vargas"
+    },
+    {
+      "id": "historia-primeira-guerra",
+      "nome": "Primeira Guerra Mundial",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-guerras",
+      "requisitos": []
+    },
+    {
+      "id": "historia-russia",
+      "nome": "Revolução Russa e formação da União Soviética",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-guerras",
+      "requisitos": []
+    },
+    {
+      "id": "historia-stalinismo",
+      "nome": "Stalinismo",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-guerras",
+      "requisitos": [
+        {
+          "topico": "historia-russia",
+          "motivo": "Situar a formação do Estado soviético antes de examinar sua transformação."
+        }
+      ]
+    },
+    {
+      "id": "historia-crise",
+      "nome": "Crise de 1929 e respostas estatais",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-guerras",
+      "requisitos": []
+    },
+    {
+      "id": "historia-fascismos",
+      "nome": "Fascismo italiano e nazismo",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-guerras",
+      "requisitos": []
+    },
+    {
+      "id": "historia-ibericos",
+      "nome": "Franquismo e salazarismo",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-guerras",
+      "requisitos": []
+    },
+    {
+      "id": "historia-segunda-guerra",
+      "nome": "Segunda Guerra Mundial",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-guerras",
+      "requisitos": []
+    },
+    {
+      "id": "historia-holocausto",
+      "nome": "Holocausto e perseguições nazistas",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-guerras",
+      "requisitos": [
+        {
+          "topico": "historia-fascismos",
+          "motivo": "Reconhecer a política racial nazista e suas instituições."
+        }
+      ]
+    },
+    {
+      "id": "historia-guerra-fria",
+      "nome": "Guerra Fria e disputas globais",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-pos-guerra",
+      "requisitos": []
+    },
+    {
+      "id": "historia-china",
+      "nome": "Revolução Chinesa",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-pos-guerra",
+      "requisitos": []
+    },
+    {
+      "id": "historia-cuba",
+      "nome": "Revolução Cubana",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-pos-guerra",
+      "requisitos": []
+    },
+    {
+      "id": "historia-ditaduras",
+      "nome": "Ditaduras e resistências na América Latina",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-pos-guerra",
+      "requisitos": []
+    },
+    {
+      "id": "historia-multilateralismo",
+      "nome": "Organismos multilaterais e direitos humanos",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-pos-guerra",
+      "requisitos": []
+    },
+    {
+      "id": "historia-ordem-global",
+      "nome": "Conflitos e reorganização após a Guerra Fria",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-pos-guerra",
+      "requisitos": [
+        {
+          "topico": "historia-guerra-fria",
+          "motivo": "Identificar a ordem bipolar cujas transformações se pretende explicar."
+        }
+      ]
+    },
+    {
+      "id": "historia-democracia-1946",
+      "nome": "República de 1946 e disputas políticas",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-democracia",
+      "requisitos": []
+    },
+    {
+      "id": "historia-ditadura-brasil",
+      "nome": "Golpe de 1964 e ditadura militar",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-democracia",
+      "requisitos": []
+    },
+    {
+      "id": "historia-oposicao",
+      "nome": "Repressão, cultura e resistência à ditadura",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-democracia",
+      "requisitos": [],
+      "pai": "historia-ditadura-brasil"
+    },
+    {
+      "id": "historia-abertura",
+      "nome": "Abertura política e redemocratização",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-democracia",
+      "requisitos": [
+        {
+          "topico": "historia-ditadura-brasil",
+          "motivo": "Reconhecer as restrições políticas contestadas durante a abertura."
+        }
+      ]
+    },
+    {
+      "id": "historia-constituicoes",
+      "nome": "Direitos sociais nas constituições brasileiras",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-democracia",
+      "requisitos": []
+    },
+    {
+      "id": "historia-constituicao",
+      "nome": "Constituição de 1988 e Brasil contemporâneo",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-democracia",
+      "requisitos": [],
+      "pai": "historia-constituicoes"
+    },
+    {
+      "id": "historia-democracia",
+      "nome": "Estado, cidadania e formas de democracia",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-direitos",
+      "requisitos": []
+    },
+    {
+      "id": "historia-direitos",
+      "nome": "Lutas por direitos e participação política",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-direitos",
+      "requisitos": []
+    },
+    {
+      "id": "historia-genero",
+      "nome": "Mulheres, trabalho e direitos políticos",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-direitos",
+      "requisitos": [],
+      "pai": "historia-direitos"
+    },
+    {
+      "id": "historia-movimento-negro",
+      "nome": "Movimento negro e políticas afirmativas",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-direitos",
+      "requisitos": [],
+      "pai": "historia-direitos"
+    },
+    {
+      "id": "historia-migracoes",
+      "nome": "Políticas de colonização e migrações no Brasil",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-territorio",
+      "requisitos": []
+    },
+    {
+      "id": "historia-integracao",
+      "nome": "Regiões e reordenamento territorial brasileiro",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-territorio",
+      "requisitos": []
+    },
+    {
+      "id": "historia-industrializacao",
+      "nome": "Industrialização e urbanização brasileiras",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-territorio",
+      "requisitos": []
+    },
+    {
+      "id": "historia-segregacao",
+      "nome": "Redes urbanas, pobreza e segregação espacial",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-territorio",
+      "requisitos": []
+    },
+    {
+      "id": "historia-terra",
+      "nome": "Estrutura fundiária e lutas no campo",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-territorio",
+      "requisitos": []
+    },
+    {
+      "id": "historia-campo",
+      "nome": "Modernização agrícola e relações campo-cidade",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-territorio",
+      "requisitos": []
+    },
+    {
+      "id": "historia-fabrica",
+      "nome": "Fordismo, toyotismo e mudanças no trabalho",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-tecnologia",
+      "requisitos": [
+        {
+          "topico": "historia-industrial",
+          "motivo": "Identificar o sistema fabril e a divisão de tarefas para comparar sua reorganização."
+        }
+      ]
+    },
+    {
+      "id": "historia-globalizacao",
+      "nome": "Globalização e reorganização produtiva",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-tecnologia",
+      "requisitos": []
+    },
+    {
+      "id": "historia-midia",
+      "nome": "Comunicação de massa e cultura digital",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-tecnologia",
+      "requisitos": []
+    },
+    {
+      "id": "historia-natureza",
+      "nome": "Sociedades e apropriação da natureza",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-ambiente",
+      "requisitos": []
+    },
+    {
+      "id": "historia-energia",
+      "nome": "Mineração e fontes de energia no Brasil",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-ambiente",
+      "requisitos": []
+    },
+    {
+      "id": "historia-aguas",
+      "nome": "Usos da água e transformação das bacias",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-ambiente",
+      "requisitos": []
+    },
+    {
+      "id": "historia-poluicao",
+      "nome": "Industrialização e problemas atmosféricos",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-ambiente",
+      "requisitos": []
+    },
+    {
+      "id": "historia-sustentabilidade",
+      "nome": "Sustentabilidade e políticas ambientais",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-ambiente",
+      "requisitos": []
+    },
+    {
+      "id": "historia-conservacao",
+      "nome": "Território e políticas de conservação no Brasil",
+      "disciplina": "historia",
+      "eixo": "historia-eixo-ambiente",
+      "requisitos": [],
+      "pai": "historia-sustentabilidade"
     }
   ],
   "cobertura": [
@@ -11956,6 +13615,1865 @@
       "tratamento": "desdobramento",
       "habilidades": [],
       "justificativa": "Relacionar saneamento e prevenção a exemplos de helmintíases como esquistossomose, teníase e ascaridíase."
+    },
+    {
+      "id": "enem-2026-historia-fontes-1-1",
+      "edicao": "enem-2026",
+      "topico": "historia-fontes",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-1",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h4",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar leituras de uma mesma prática em testemunhos com pontos de vista distintos."
+        }
+      ],
+      "justificativa": "Comparar narrativas, vestígios e imagens de uma prática cultural, identificando autoria, público e silêncios."
+    },
+    {
+      "id": "enem-2026-historia-tempo-1-8",
+      "edicao": "enem-2026",
+      "topico": "historia-tempo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-8",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar rupturas e permanências em movimentos culturais e justificar marcos temporais distintos."
+    },
+    {
+      "id": "enem-2026-historia-memoria-1-1",
+      "edicao": "enem-2026",
+      "topico": "historia-memoria",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-1",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h2",
+          "natureza": "interpretativa",
+          "motivo": "Analisar quem seleciona símbolos públicos e quais experiências ficam de fora da memória coletiva."
+        }
+      ],
+      "justificativa": "Examinar como comemorações, monumentos e disputas pelo passado constroem identidades."
+    },
+    {
+      "id": "enem-2026-historia-patrimonio-1-1",
+      "edicao": "enem-2026",
+      "topico": "historia-patrimonio",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-1",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h5",
+          "natureza": "interpretativa",
+          "motivo": "Identificar em festas, edifícios e saberes os conflitos sobre o reconhecimento de bens materiais e imateriais."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-mapas-5-1",
+      "edicao": "enem-2026",
+      "topico": "historia-mapas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-5-1",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar as escolhas gráficas de mapas produzidos em épocas distintas."
+        }
+      ],
+      "justificativa": "Comparar projeções, mapas físicos, políticos e temáticos e mudanças nas técnicas cartográficas para interpretar fronteiras e interesses."
+    },
+    {
+      "id": "enem-2026-historia-cidadania-antiga-2-1",
+      "edicao": "enem-2026",
+      "topico": "historia-cidadania-antiga",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-1",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h24",
+          "natureza": "interpretativa",
+          "motivo": "Comparar participação política e exclusões jurídicas em cidades antigas."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-atenas-2-1",
+      "edicao": "enem-2026",
+      "topico": "historia-atenas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-1",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Explicar as funções da assembleia e situar mulheres, estrangeiros e escravizados diante das decisões da pólis."
+    },
+    {
+      "id": "enem-2026-historia-roma-2-1",
+      "edicao": "enem-2026",
+      "topico": "historia-roma",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-1",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar disputas por direitos à ampliação desigual da cidadania da República ao Império."
+    },
+    {
+      "id": "enem-2026-historia-escravismo-3-1",
+      "edicao": "enem-2026",
+      "topico": "historia-escravismo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-1",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Comparar a origem e as formas de exploração do trabalho escravizado em diferentes atividades na Grécia e em Roma."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-africa-antiga-1-5",
+      "edicao": "enem-2026",
+      "topico": "historia-africa-antiga",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-5",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h1",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar inscrições e imagens funerárias como fontes sobre a religião e a autoridade no vale do Nilo."
+        }
+      ],
+      "justificativa": "Interpretar vestígios de poder, religião e trocas entre Egito e Kush a partir das próprias sociedades africanas."
+    },
+    {
+      "id": "enem-2026-historia-sahel-1-5",
+      "edicao": "enem-2026",
+      "topico": "historia-sahel",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-5",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h9",
+          "natureza": "interpretativa",
+          "motivo": "Comparar formas de autoridade e organização das trocas nos reinos sahelianos."
+        }
+      ],
+      "justificativa": "Comparar as relações entre comércio, autoridade e produção de conhecimento em Gana, Mali e Songai."
+    },
+    {
+      "id": "enem-2026-historia-africa-indico-1-5",
+      "edicao": "enem-2026",
+      "topico": "historia-africa-indico",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-5",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h11",
+          "natureza": "interpretativa",
+          "motivo": "Identificar em vestígios urbanos as práticas mercantis de comunidades suaílis."
+        }
+      ],
+      "justificativa": "Analisar a formação de comunidades urbanas africanas e suas relações culturais com a Arábia e o sul da Ásia."
+    },
+    {
+      "id": "enem-2026-historia-africa-central-1-5",
+      "edicao": "enem-2026",
+      "topico": "historia-africa-central",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-5",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Investigar instituições políticas, práticas religiosas e artes do Congo e do Benim antes e durante o contato atlântico."
+    },
+    {
+      "id": "enem-2026-historia-feudalismo-3-1",
+      "edicao": "enem-2026",
+      "topico": "historia-feudalismo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-1",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Explicar a distribuição de terras, obrigações e poder nas sociedades feudais da Europa ocidental."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-poder-medieval-3-1",
+      "edicao": "enem-2026",
+      "topico": "historia-poder-medieval",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-1",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Distinguir dependência camponesa, pactos nobiliárquicos e funções dos mosteiros na organização das terras."
+    },
+    {
+      "id": "enem-2026-historia-trocas-medievais-3-1",
+      "edicao": "enem-2026",
+      "topico": "historia-trocas-medievais",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-1",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar a circulação de mercadorias às mudanças nos centros urbanos medievais."
+        }
+      ],
+      "justificativa": "Relacionar cidades, ofícios e redes comerciais às transformações do mundo feudal e à circulação de saberes entre centros islâmicos, bizantinos e latinos."
+    },
+    {
+      "id": "enem-2026-historia-trocas-medievais-1-8",
+      "edicao": "enem-2026",
+      "topico": "historia-trocas-medievais",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-8",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar cidades, ofícios e redes comerciais às transformações do mundo feudal e à circulação de saberes entre centros islâmicos, bizantinos e latinos."
+    },
+    {
+      "id": "enem-2026-historia-renascimento-1-8",
+      "edicao": "enem-2026",
+      "topico": "historia-renascimento",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-8",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h21",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer a contribuição da imprensa para a circulação de ideias humanistas."
+        }
+      ],
+      "justificativa": "Relacionar mecenato, estudo dos clássicos e circulação de impressos a mudanças nas artes e na vida pública."
+    },
+    {
+      "id": "enem-2026-historia-reformas-1-8",
+      "edicao": "enem-2026",
+      "topico": "historia-reformas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-8",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h15",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar disputas entre autoridades políticas e religiosas sobre crenças e práticas."
+        }
+      ],
+      "justificativa": "Comparar críticas reformadas, respostas católicas e disputas pela autoridade religiosa e política."
+    },
+    {
+      "id": "enem-2026-historia-estados-2-1",
+      "edicao": "enem-2026",
+      "topico": "historia-estados",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-1",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h9",
+          "natureza": "interpretativa",
+          "motivo": "Comparar formas de concentração e distribuição do poder nas monarquias."
+        }
+      ],
+      "justificativa": "Analisar centralização fiscal, disputas entre monarquias e poderes locais e limites do absolutismo."
+    },
+    {
+      "id": "enem-2026-historia-mercantilismo-1-2",
+      "edicao": "enem-2026",
+      "topico": "historia-mercantilismo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-2",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h7",
+          "natureza": "interpretativa",
+          "motivo": "Explicar como o controle das rotas alterou a relação de forças entre as monarquias."
+        }
+      ],
+      "justificativa": "Relacionar políticas comerciais, navegação oceânica e competição entre Estados à formação dos impérios coloniais."
+    },
+    {
+      "id": "enem-2026-historia-mercantilismo-3-1",
+      "edicao": "enem-2026",
+      "topico": "historia-mercantilismo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-1",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar políticas comerciais, navegação oceânica e competição entre Estados à formação dos impérios coloniais."
+    },
+    {
+      "id": "enem-2026-historia-iluminismo-1-8",
+      "edicao": "enem-2026",
+      "topico": "historia-iluminismo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-8",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h23",
+          "natureza": "interpretativa",
+          "motivo": "Examinar como a defesa da liberdade e da igualdade fundamentou propostas políticas."
+        }
+      ],
+      "justificativa": "Comparar críticas aos privilégios de nascimento e limites das propostas de liberdade e igualdade."
+    },
+    {
+      "id": "enem-2026-historia-iluminismo-2-1",
+      "edicao": "enem-2026",
+      "topico": "historia-iluminismo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-1",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar críticas aos privilégios de nascimento e limites das propostas de liberdade e igualdade."
+    },
+    {
+      "id": "enem-2026-historia-americas-1-2",
+      "edicao": "enem-2026",
+      "topico": "historia-americas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-2",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h9",
+          "natureza": "interpretativa",
+          "motivo": "Comparar a organização do poder e da tributação em diferentes espaços americanos."
+        }
+      ],
+      "justificativa": "Comparar organização política, economia e saberes de maias, mexicas e incas antes das conquistas ibéricas."
+    },
+    {
+      "id": "enem-2026-historia-indigenas-1-7",
+      "edicao": "enem-2026",
+      "topico": "historia-indigenas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-7",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h11",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer em registros arqueológicos e tradições orais diferentes formas de organização, manejo e circulação anteriores à colonização."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-conquista-1-2",
+      "edicao": "enem-2026",
+      "topico": "historia-conquista",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-2",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h15",
+          "natureza": "interpretativa",
+          "motivo": "Analisar alianças, disputas locais, guerra e epidemias nas conquistas do México e dos Andes."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-conquista-1-3",
+      "edicao": "enem-2026",
+      "topico": "historia-conquista",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-historia-colonizacao-1-3",
+      "edicao": "enem-2026",
+      "topico": "historia-colonizacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-3",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h15",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar conflitos em torno do recrutamento e do controle colonial da mão de obra indígena."
+        }
+      ],
+      "justificativa": "Comparar coerção, negociação e resistência indígena sob regimes coloniais espanhóis e portugueses."
+    },
+    {
+      "id": "enem-2026-historia-colonizacao-1-4",
+      "edicao": "enem-2026",
+      "topico": "historia-colonizacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-4",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar coerção, negociação e resistência indígena sob regimes coloniais espanhóis e portugueses."
+    },
+    {
+      "id": "enem-2026-historia-territorios-indigenas-1-7",
+      "edicao": "enem-2026",
+      "topico": "historia-territorios-indigenas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-7",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h3",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar línguas, saberes e práticas indígenas à formação do Brasil e às mobilizações atuais por direitos territoriais."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-territorios-indigenas-2-13",
+      "edicao": "enem-2026",
+      "topico": "historia-territorios-indigenas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-13",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar línguas, saberes e práticas indígenas à formação do Brasil e às mobilizações atuais por direitos territoriais."
+    },
+    {
+      "id": "enem-2026-historia-america-portuguesa-2-3",
+      "edicao": "enem-2026",
+      "topico": "historia-america-portuguesa",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-3",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h7",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer relações de poder entre as coroas ibéricas nas disputas de limites."
+        }
+      ],
+      "justificativa": "Relacionar administração, ocupação do interior, missões e disputas de fronteira à formação territorial."
+    },
+    {
+      "id": "enem-2026-historia-america-portuguesa-1-3",
+      "edicao": "enem-2026",
+      "topico": "historia-america-portuguesa",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-3",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar administração, ocupação do interior, missões e disputas de fronteira à formação territorial."
+    },
+    {
+      "id": "enem-2026-historia-acucar-3-2",
+      "edicao": "enem-2026",
+      "topico": "historia-acucar",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-2",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar organização dos engenhos, propriedade fundiária e circulação do açúcar ao trabalho compulsório."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-mineracao-3-2",
+      "edicao": "enem-2026",
+      "topico": "historia-mineracao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-2",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Explicar mudanças no povoamento, na fiscalização e no comércio interno vinculadas à extração de ouro."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-trafico-1-4",
+      "edicao": "enem-2026",
+      "topico": "historia-trafico",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-4",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Analisar o circuito de acumulação e os deslocamentos forçados que sustentaram a produção escravista."
+        }
+      ],
+      "justificativa": "Explicar o sequestro e deslocamento forçado de pessoas e a construção de hierarquias raciais no trabalho americano."
+    },
+    {
+      "id": "enem-2026-historia-trafico-1-6",
+      "edicao": "enem-2026",
+      "topico": "historia-trafico",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-6",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Explicar o sequestro e deslocamento forçado de pessoas e a construção de hierarquias raciais no trabalho americano."
+    },
+    {
+      "id": "enem-2026-historia-resistencias-1-4",
+      "edicao": "enem-2026",
+      "topico": "historia-resistencias",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-4",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h13",
+          "natureza": "interpretativa",
+          "motivo": "Comparar fugas, negociações, revoltas e comunidades autônomas de indígenas e africanos escravizados."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-afro-brasil-1-6",
+      "edicao": "enem-2026",
+      "topico": "historia-afro-brasil",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-6",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h3",
+          "natureza": "interpretativa",
+          "motivo": "Investigar a formação de redes de solidariedade e a recriação de práticas religiosas, musicais e políticas no Brasil."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-inglesas-2-2",
+      "edicao": "enem-2026",
+      "topico": "historia-inglesas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-2",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h14",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar interpretações sobre as mudanças no papel do Parlamento."
+        }
+      ],
+      "justificativa": "Comparar interpretações sobre as disputas entre Coroa e Parlamento nas guerras civis e na Revolução Gloriosa."
+    },
+    {
+      "id": "enem-2026-historia-francesa-2-2",
+      "edicao": "enem-2026",
+      "topico": "historia-francesa",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-2",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h13",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como a mobilização popular alterou os rumos da revolução."
+        }
+      ],
+      "justificativa": "Comparar projetos de cidadania de grupos sociais distintos na crise do Antigo Regime e nas fases da revolução."
+    },
+    {
+      "id": "enem-2026-historia-eua-2-4",
+      "edicao": "enem-2026",
+      "topico": "historia-eua",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-4",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h24",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar a reivindicação de representação às restrições de cidadania na nova federação."
+        }
+      ],
+      "justificativa": "Contrastar a defesa da representação política e as exclusões na formação dos Estados Unidos."
+    },
+    {
+      "id": "enem-2026-historia-haiti-2-4",
+      "edicao": "enem-2026",
+      "topico": "historia-haiti",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-4",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h13",
+          "natureza": "interpretativa",
+          "motivo": "Explicar como a mobilização de escravizados mudou o poder político da colônia."
+        }
+      ],
+      "justificativa": "Explicar a ação de escravizados e libertos na destruição da ordem escravista e na independência do Haiti."
+    },
+    {
+      "id": "enem-2026-historia-haiti-1-4",
+      "edicao": "enem-2026",
+      "topico": "historia-haiti",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-4",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Explicar a ação de escravizados e libertos na destruição da ordem escravista e na independência do Haiti."
+    },
+    {
+      "id": "enem-2026-historia-hispanica-2-4",
+      "edicao": "enem-2026",
+      "topico": "historia-hispanica",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-4",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h9",
+          "natureza": "interpretativa",
+          "motivo": "Comparar propostas de organização política para as antigas colônias."
+        }
+      ],
+      "justificativa": "Comparar projetos políticos e participação popular na ruptura com a metrópole e na formação de Estados."
+    },
+    {
+      "id": "enem-2026-historia-emancipacao-2-4",
+      "edicao": "enem-2026",
+      "topico": "historia-emancipacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-4",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h4",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar as concepções de igualdade e liberdade expressas nos registros das conjurações."
+        }
+      ],
+      "justificativa": "Comparar composição e projetos das conjurações Mineira e Baiana a partir de registros de época."
+    },
+    {
+      "id": "enem-2026-historia-independencia-2-4",
+      "edicao": "enem-2026",
+      "topico": "historia-independencia",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-4",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h15",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar interesses em disputa nos conflitos provinciais pela independência."
+        }
+      ],
+      "justificativa": "Examinar a transferência da corte, as Cortes de Lisboa e as lutas provinciais na ruptura política."
+    },
+    {
+      "id": "enem-2026-historia-independencia-2-5",
+      "edicao": "enem-2026",
+      "topico": "historia-independencia",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-5",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Examinar a transferência da corte, as Cortes de Lisboa e as lutas provinciais na ruptura política."
+    },
+    {
+      "id": "enem-2026-historia-imperio-2-5",
+      "edicao": "enem-2026",
+      "topico": "historia-imperio",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-5",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h24",
+          "natureza": "interpretativa",
+          "motivo": "Comparar interesses das elites, setores populares e pessoas escravizadas na construção da monarquia."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-primeiro-reinado-2-5",
+      "edicao": "enem-2026",
+      "topico": "historia-primeiro-reinado",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-5",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h12",
+          "natureza": "interpretativa",
+          "motivo": "Examinar como a Constituição delimitou as atribuições da Justiça na monarquia."
+        }
+      ],
+      "justificativa": "Analisar a organização da Justiça e as disputas por representação e autonomia na Constituinte, na Carta outorgada e na Confederação do Equador."
+    },
+    {
+      "id": "enem-2026-historia-regencias-2-5",
+      "edicao": "enem-2026",
+      "topico": "historia-regencias",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-5",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h13",
+          "natureza": "interpretativa",
+          "motivo": "Identificar os projetos de poder defendidos pelos grupos revoltosos."
+        }
+      ],
+      "justificativa": "Comparar Cabanagem, Balaiada e Farroupilha quanto aos agentes, demandas e projetos de autonomia."
+    },
+    {
+      "id": "enem-2026-historia-segundo-reinado-2-5",
+      "edicao": "enem-2026",
+      "topico": "historia-segundo-reinado",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-5",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h15",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar conflitos entre o governo imperial e os grupos que contestavam a monarquia."
+        }
+      ],
+      "justificativa": "Analisar conciliação partidária, Guerra do Paraguai e disputas de poder até a queda do Império."
+    },
+    {
+      "id": "enem-2026-historia-cafe-3-2",
+      "edicao": "enem-2026",
+      "topico": "historia-cafe",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-2",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h8",
+          "natureza": "interpretativa",
+          "motivo": "Distinguir expansão do café, coexistência de regimes de trabalho e políticas de imigração."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-cafe-2-7",
+      "edicao": "enem-2026",
+      "topico": "historia-cafe",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-7",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Distinguir expansão do café, coexistência de regimes de trabalho e políticas de imigração."
+    },
+    {
+      "id": "enem-2026-historia-abolicao-1-6",
+      "edicao": "enem-2026",
+      "topico": "historia-abolicao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-6",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h22",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar mobilizações de escravizados e abolicionistas às mudanças na legislação."
+        }
+      ],
+      "justificativa": "Relacionar ações de liberdade, fugas e campanhas às leis abolicionistas e aos limites da inclusão social após 1888."
+    },
+    {
+      "id": "enem-2026-historia-abolicao-2-13",
+      "edicao": "enem-2026",
+      "topico": "historia-abolicao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-13",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar ações de liberdade, fugas e campanhas às leis abolicionistas e aos limites da inclusão social após 1888."
+    },
+    {
+      "id": "enem-2026-historia-capitalismo-3-1",
+      "edicao": "enem-2026",
+      "topico": "historia-capitalismo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-1",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Distinguir propriedade dos meios de produção, mercados e trabalho assalariado na passagem ao capitalismo industrial."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-industrial-3-3",
+      "edicao": "enem-2026",
+      "topico": "historia-industrial",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-3",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h16",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar registros de mecanização, uso de energia e disciplina do tempo à reorganização da produção na Europa."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-cidade-industrial-3-4",
+      "edicao": "enem-2026",
+      "topico": "historia-cidade-industrial",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-4",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h26",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar mapas e relatos sobre migração, moradia e condições sanitárias em centros fabris."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-liberalismo-2-6",
+      "edicao": "enem-2026",
+      "topico": "historia-liberalismo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-6",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h14",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar argumentos sobre propriedade, liberdade, mercado e intervenção estatal na sociedade capitalista."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-socialismo-2-6",
+      "edicao": "enem-2026",
+      "topico": "historia-socialismo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-6",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h13",
+          "natureza": "interpretativa",
+          "motivo": "Analisar a articulação de trabalhadores para transformar as relações de poder nas fábricas."
+        }
+      ],
+      "justificativa": "Comparar críticas ao capitalismo, estratégias sindicais e experiências de organização coletiva da produção."
+    },
+    {
+      "id": "enem-2026-historia-socialismo-3-1",
+      "edicao": "enem-2026",
+      "topico": "historia-socialismo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-historia-nacionalismos-2-9",
+      "edicao": "enem-2026",
+      "topico": "historia-nacionalismos",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-9",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h7",
+          "natureza": "interpretativa",
+          "motivo": "Explicar mudanças no equilíbrio de poder europeu após as unificações."
+        }
+      ],
+      "justificativa": "Comparar projetos de unificação e usos políticos da identidade nacional na Europa."
+    },
+    {
+      "id": "enem-2026-historia-nacionalismos-2-1",
+      "edicao": "enem-2026",
+      "topico": "historia-nacionalismos",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-1",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar projetos de unificação e usos políticos da identidade nacional na Europa."
+    },
+    {
+      "id": "enem-2026-historia-imperialismo-2-9",
+      "edicao": "enem-2026",
+      "topico": "historia-imperialismo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-9",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h7",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar as relações entre expansão econômica, poder militar e justificativas raciais da dominação colonial."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-partilha-2-9",
+      "edicao": "enem-2026",
+      "topico": "historia-partilha",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-9",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h15",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar interesses e estratégias nos conflitos por território e soberania."
+        }
+      ],
+      "justificativa": "Analisar estratégias de negociação e resistência africanas diante da conquista territorial europeia."
+    },
+    {
+      "id": "enem-2026-historia-partilha-1-5",
+      "edicao": "enem-2026",
+      "topico": "historia-partilha",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-5",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Analisar estratégias de negociação e resistência africanas diante da conquista territorial europeia."
+    },
+    {
+      "id": "enem-2026-historia-asia-2-9",
+      "edicao": "enem-2026",
+      "topico": "historia-asia",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-9",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h7",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como os tratados e a intervenção militar alteraram a soberania dos Estados."
+        }
+      ],
+      "justificativa": "Comparar a dominação britânica na Índia, os tratados desiguais na China e a expansão japonesa."
+    },
+    {
+      "id": "enem-2026-historia-descolonizacao-2-9",
+      "edicao": "enem-2026",
+      "topico": "historia-descolonizacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-9",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h13",
+          "natureza": "interpretativa",
+          "motivo": "Examinar o papel de movimentos de libertação na transferência de poder."
+        }
+      ],
+      "justificativa": "Comparar independências negociadas e guerras de libertação, incluindo Índia, Argélia e Angola."
+    },
+    {
+      "id": "enem-2026-historia-republica-2-13",
+      "edicao": "enem-2026",
+      "topico": "historia-republica",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-13",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h24",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar as instituições representativas e o acesso desigual à participação eleitoral."
+        }
+      ],
+      "justificativa": "Confrontar federalismo, eleições, exclusões e práticas locais de controle do voto após 1889."
+    },
+    {
+      "id": "enem-2026-historia-republica-2-1",
+      "edicao": "enem-2026",
+      "topico": "historia-republica",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-1",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Confrontar federalismo, eleições, exclusões e práticas locais de controle do voto após 1889."
+    },
+    {
+      "id": "enem-2026-historia-revoltas-2-13",
+      "edicao": "enem-2026",
+      "topico": "historia-revoltas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-13",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h15",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar interesses e formas de violência na repressão aos movimentos populares."
+        }
+      ],
+      "justificativa": "Comparar as demandas e a repressão em Canudos, Contestado e nas revoltas da Vacina e da Chibata."
+    },
+    {
+      "id": "enem-2026-historia-revoltas-3-10",
+      "edicao": "enem-2026",
+      "topico": "historia-revoltas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-10",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar as demandas e a repressão em Canudos, Contestado e nas revoltas da Vacina e da Chibata."
+    },
+    {
+      "id": "enem-2026-historia-borracha-3-2",
+      "edicao": "enem-2026",
+      "topico": "historia-borracha",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-2",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar demanda mundial, migrações e aviamento às transformações das cidades e à violência nos seringais."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-borracha-2-7",
+      "edicao": "enem-2026",
+      "topico": "historia-borracha",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-7",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar demanda mundial, migrações e aviamento às transformações das cidades e à violência nos seringais."
+    },
+    {
+      "id": "enem-2026-historia-modernismo-1-8",
+      "edicao": "enem-2026",
+      "topico": "historia-modernismo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-8",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h4",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar imagens da identidade brasileira em obras de autores e regiões distintos."
+        }
+      ],
+      "justificativa": "Comparar projetos regionais de identidade nacional em obras modernistas e manifestações populares."
+    },
+    {
+      "id": "enem-2026-historia-modernismo-1-1",
+      "edicao": "enem-2026",
+      "topico": "historia-modernismo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-1",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar projetos regionais de identidade nacional em obras modernistas e manifestações populares."
+    },
+    {
+      "id": "enem-2026-historia-vargas-3-6",
+      "edicao": "enem-2026",
+      "topico": "historia-vargas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-6",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h22",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar demandas de trabalhadores ao alcance das mudanças legais."
+        }
+      ],
+      "justificativa": "Relacionar disputas de 1930 e 1932, organização sindical e legislação trabalhista à industrialização."
+    },
+    {
+      "id": "enem-2026-historia-vargas-2-14",
+      "edicao": "enem-2026",
+      "topico": "historia-vargas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-14",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar disputas de 1930 e 1932, organização sindical e legislação trabalhista à industrialização."
+    },
+    {
+      "id": "enem-2026-historia-estado-novo-2-11",
+      "edicao": "enem-2026",
+      "topico": "historia-estado-novo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-11",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h21",
+          "natureza": "interpretativa",
+          "motivo": "Analisar propaganda, censura e centralização política da ditadura de 1937 a 1945."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-primeira-guerra-2-9",
+      "edicao": "enem-2026",
+      "topico": "historia-primeira-guerra",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-9",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h7",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer as mudanças na posição internacional dos impérios após a guerra."
+        }
+      ],
+      "justificativa": "Explicar a articulação entre rivalidades imperiais, alianças, guerra de massas e tratados de paz."
+    },
+    {
+      "id": "enem-2026-historia-russia-2-8",
+      "edicao": "enem-2026",
+      "topico": "historia-russia",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-8",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h13",
+          "natureza": "interpretativa",
+          "motivo": "Analisar a atuação de camponeses, operários e soldados nas revoluções de 1917 e nos projetos de reorganização econômica."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-russia-3-1",
+      "edicao": "enem-2026",
+      "topico": "historia-russia",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-1",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Analisar a atuação de camponeses, operários e soldados nas revoluções de 1917 e nos projetos de reorganização econômica."
+    },
+    {
+      "id": "enem-2026-historia-stalinismo-2-10",
+      "edicao": "enem-2026",
+      "topico": "historia-stalinismo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-10",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h15",
+          "natureza": "interpretativa",
+          "motivo": "Examinar coletivização, planejamento e repressão política na União Soviética."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-crise-2-6",
+      "edicao": "enem-2026",
+      "topico": "historia-crise",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-6",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h8",
+          "natureza": "interpretativa",
+          "motivo": "Comparar políticas de Estado contra o desemprego e a retração da economia."
+        }
+      ],
+      "justificativa": "Comparar explicações da crise e respostas ao desemprego e à contração do comércio."
+    },
+    {
+      "id": "enem-2026-historia-crise-3-1",
+      "edicao": "enem-2026",
+      "topico": "historia-crise",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-1",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar explicações da crise e respostas ao desemprego e à contração do comércio."
+    },
+    {
+      "id": "enem-2026-historia-fascismos-2-10",
+      "edicao": "enem-2026",
+      "topico": "historia-fascismos",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-10",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h21",
+          "natureza": "interpretativa",
+          "motivo": "Comparar mobilização política, violência, propaganda, antissemitismo e destruição das instituições democráticas."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-ibericos-2-10",
+      "edicao": "enem-2026",
+      "topico": "historia-ibericos",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-10",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h14",
+          "natureza": "interpretativa",
+          "motivo": "Comparar interpretações dos regimes ibéricos, suas bases sociais, a Guerra Civil Espanhola e as formas de repressão."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-segunda-guerra-2-9",
+      "edicao": "enem-2026",
+      "topico": "historia-segunda-guerra",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-9",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h7",
+          "natureza": "interpretativa",
+          "motivo": "Examinar a redistribuição de poder entre Estados após a derrota do Eixo."
+        }
+      ],
+      "justificativa": "Relacionar o expansionismo na Ásia e na Europa às frentes de guerra e à reorganização do poder mundial."
+    },
+    {
+      "id": "enem-2026-historia-holocausto-2-10",
+      "edicao": "enem-2026",
+      "topico": "historia-holocausto",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-10",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h11",
+          "natureza": "interpretativa",
+          "motivo": "Identificar em testemunhos as práticas de perseguição e as estratégias de sobrevivência."
+        }
+      ],
+      "justificativa": "Examinar registros das perseguições, da resistência e do genocídio dos judeus europeus e distinguir outros grupos vitimados."
+    },
+    {
+      "id": "enem-2026-historia-holocausto-2-13",
+      "edicao": "enem-2026",
+      "topico": "historia-holocausto",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-13",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Examinar registros das perseguições, da resistência e do genocídio dos judeus europeus e distinguir outros grupos vitimados."
+    },
+    {
+      "id": "enem-2026-historia-guerra-fria-2-9",
+      "edicao": "enem-2026",
+      "topico": "historia-guerra-fria",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-9",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h7",
+          "natureza": "interpretativa",
+          "motivo": "Explicar alianças, corrida armamentista e conflitos regionais considerando a autonomia de atores locais."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-china-2-8",
+      "edicao": "enem-2026",
+      "topico": "historia-china",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-8",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h13",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar a guerra civil e a participação camponesa aos projetos de transformação social de 1949."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-cuba-2-8",
+      "edicao": "enem-2026",
+      "topico": "historia-cuba",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-8",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h13",
+          "natureza": "interpretativa",
+          "motivo": "Explicar a oposição a Batista, as reformas após 1959 e as relações com Estados Unidos e União Soviética."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-ditaduras-2-11",
+      "edicao": "enem-2026",
+      "topico": "historia-ditaduras",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-11",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h10",
+          "natureza": "interpretativa",
+          "motivo": "Comparar golpes, redes de repressão e atuação de organizações de direitos humanos no Cone Sul."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-multilateralismo-2-12",
+      "edicao": "enem-2026",
+      "topico": "historia-multilateralismo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-12",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h9",
+          "natureza": "interpretativa",
+          "motivo": "Comparar a Liga das Nações, a ONU e os limites da cooperação internacional em crises políticas."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-multilateralismo-2-13",
+      "edicao": "enem-2026",
+      "topico": "historia-multilateralismo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-13",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar a Liga das Nações, a ONU e os limites da cooperação internacional em crises políticas."
+    },
+    {
+      "id": "enem-2026-historia-ordem-global-2-12",
+      "edicao": "enem-2026",
+      "topico": "historia-ordem-global",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-12",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h15",
+          "natureza": "interpretativa",
+          "motivo": "Examinar a dissolução da União Soviética, conflitos político-culturais e mudanças nas relações de poder nos séculos XX e XXI."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-democracia-1946-2-14",
+      "edicao": "enem-2026",
+      "topico": "historia-democracia-1946",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-14",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h10",
+          "natureza": "interpretativa",
+          "motivo": "Analisar a organização de trabalhadores e estudantes em torno das reformas de base."
+        }
+      ],
+      "justificativa": "Relacionar eleições, projetos de desenvolvimento, organização popular e conflitos pelas reformas de base até 1964."
+    },
+    {
+      "id": "enem-2026-historia-democracia-1946-3-6",
+      "edicao": "enem-2026",
+      "topico": "historia-democracia-1946",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-6",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar eleições, projetos de desenvolvimento, organização popular e conflitos pelas reformas de base até 1964."
+    },
+    {
+      "id": "enem-2026-historia-ditadura-brasil-2-11",
+      "edicao": "enem-2026",
+      "topico": "historia-ditadura-brasil",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-11",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h15",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar as disputas políticas e o uso de medidas de exceção para restringir direitos."
+        }
+      ],
+      "justificativa": "Analisar a ruptura institucional, o apoio de setores civis, os atos institucionais e o modelo econômico do regime."
+    },
+    {
+      "id": "enem-2026-historia-oposicao-2-11",
+      "edicao": "enem-2026",
+      "topico": "historia-oposicao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-11",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h4",
+          "natureza": "interpretativa",
+          "motivo": "Comparar a crítica à ditadura em canções, jornais alternativos e depoimentos."
+        }
+      ],
+      "justificativa": "Comparar testemunhos e manifestações de resistência de estudantes, artistas, trabalhadores e organizações políticas."
+    },
+    {
+      "id": "enem-2026-historia-oposicao-1-8",
+      "edicao": "enem-2026",
+      "topico": "historia-oposicao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-8",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar testemunhos e manifestações de resistência de estudantes, artistas, trabalhadores e organizações políticas."
+    },
+    {
+      "id": "enem-2026-historia-abertura-2-13",
+      "edicao": "enem-2026",
+      "topico": "historia-abertura",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-13",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h13",
+          "natureza": "interpretativa",
+          "motivo": "Investigar como as pressões coletivas alteraram a disputa pela sucessão presidencial."
+        }
+      ],
+      "justificativa": "Relacionar mobilização sindical, anistia e Diretas Já às disputas de transição para um governo civil."
+    },
+    {
+      "id": "enem-2026-historia-constituicoes-2-14",
+      "edicao": "enem-2026",
+      "topico": "historia-constituicoes",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-14",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h22",
+          "natureza": "interpretativa",
+          "motivo": "Comparar proteção social, educação e trabalho nas cartas de 1934, 1946, 1967 e 1988."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-constituicao-2-14",
+      "edicao": "enem-2026",
+      "topico": "historia-constituicao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-14",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h24",
+          "natureza": "interpretativa",
+          "motivo": "Comparar instrumentos de participação popular e representação instituídos em 1988."
+        }
+      ],
+      "justificativa": "Relacionar demandas na Constituinte à ampliação de direitos, à participação direta e às instituições representativas."
+    },
+    {
+      "id": "enem-2026-historia-constituicao-2-1",
+      "edicao": "enem-2026",
+      "topico": "historia-constituicao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-1",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar demandas na Constituinte à ampliação de direitos, à participação direta e às instituições representativas."
+    },
+    {
+      "id": "enem-2026-historia-democracia-2-1",
+      "edicao": "enem-2026",
+      "topico": "historia-democracia",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-1",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h24",
+          "natureza": "interpretativa",
+          "motivo": "Comparar democracia direta, indireta e representativa e as mudanças dos direitos do cidadão desde a Idade Moderna."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-direitos-2-13",
+      "edicao": "enem-2026",
+      "topico": "historia-direitos",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-13",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h12",
+          "natureza": "interpretativa",
+          "motivo": "Distinguir reivindicações civis, políticas, sociais e de direitos humanos em campanhas coletivas e decisões judiciais."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-genero-2-13",
+      "edicao": "enem-2026",
+      "topico": "historia-genero",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-13",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h22",
+          "natureza": "interpretativa",
+          "motivo": "Analisar o vínculo entre mobilizações femininas e mudanças na legislação eleitoral e trabalhista."
+        }
+      ],
+      "justificativa": "Investigar campanhas pelo sufrágio e por igualdade no trabalho em contextos históricos distintos."
+    },
+    {
+      "id": "enem-2026-historia-movimento-negro-1-6",
+      "edicao": "enem-2026",
+      "topico": "historia-movimento-negro",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-6",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h25",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar a mobilização antirracista no Brasil a políticas de inclusão, reparação e acesso à educação."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-movimento-negro-2-15",
+      "edicao": "enem-2026",
+      "topico": "historia-movimento-negro",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-15",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-historia-migracoes-2-7",
+      "edicao": "enem-2026",
+      "topico": "historia-migracoes",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-7",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h8",
+          "natureza": "interpretativa",
+          "motivo": "Comparar incentivos estatais à imigração, deslocamentos internos e emigração brasileira nos séculos XIX e XX."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-integracao-2-3",
+      "edicao": "enem-2026",
+      "topico": "historia-integracao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-3",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar mapas da criação de estados, da mudança da capital e das políticas de integração regional."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-industrializacao-3-6",
+      "edicao": "enem-2026",
+      "topico": "historia-industrializacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-6",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h17",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar substituição de importações, inovações técnicas, concentração industrial e expansão metropolitana às mudanças no trabalho."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-segregacao-2-16",
+      "edicao": "enem-2026",
+      "topico": "historia-segregacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-16",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h15",
+          "natureza": "interpretativa",
+          "motivo": "Explicar a formação de hierarquias entre cidades e os efeitos de reformas urbanas e políticas de moradia sobre a periferização."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-terra-3-8",
+      "edicao": "enem-2026",
+      "topico": "historia-terra",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-8",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h10",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar formas de acesso à terra e conflitos entre proprietários, assalariados e agricultores familiares a projetos de reforma agrária."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-terra-3-10",
+      "edicao": "enem-2026",
+      "topico": "historia-terra",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-10",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-historia-campo-3-9",
+      "edicao": "enem-2026",
+      "topico": "historia-campo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-9",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h19",
+          "natureza": "interpretativa",
+          "motivo": "Comparar sistemas tradicionais, agricultura familiar e agronegócio sob a mecanização e a integração de mercados."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-campo-3-11",
+      "edicao": "enem-2026",
+      "topico": "historia-campo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-11",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-historia-campo-3-10",
+      "edicao": "enem-2026",
+      "topico": "historia-campo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-10",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar sistemas tradicionais, agricultura familiar e agronegócio sob a mecanização e a integração de mercados."
+    },
+    {
+      "id": "enem-2026-historia-fabrica-3-5",
+      "edicao": "enem-2026",
+      "topico": "historia-fabrica",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-5",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar a linha de montagem, a produção flexível e a automação quanto a controle do tempo e condições de trabalho."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-globalizacao-3-7",
+      "edicao": "enem-2026",
+      "topico": "historia-globalizacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-7",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h17",
+          "natureza": "interpretativa",
+          "motivo": "Investigar o papel das telecomunicações na redistribuição de fábricas e serviços e nas relações entre empresas e Estados."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-midia-3-7",
+      "edicao": "enem-2026",
+      "topico": "historia-midia",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-7",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h20",
+          "natureza": "interpretativa",
+          "motivo": "Selecionar argumentos sobre as consequências sociais e laborais da comunicação digital."
+        }
+      ],
+      "justificativa": "Contrastar argumentos sobre como rádio, televisão e internet mudaram o trabalho, o acesso à informação e a participação política."
+    },
+    {
+      "id": "enem-2026-historia-midia-1-8",
+      "edicao": "enem-2026",
+      "topico": "historia-midia",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-8",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Contrastar argumentos sobre como rádio, televisão e internet mudaram o trabalho, o acesso à informação e a participação política."
+    },
+    {
+      "id": "enem-2026-historia-natureza-4-1",
+      "edicao": "enem-2026",
+      "topico": "historia-natureza",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-1",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h27",
+          "natureza": "interpretativa",
+          "motivo": "Comparar registros de mudanças da paisagem no Brasil ligadas ao uso da terra em diferentes economias."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-natureza-4-2",
+      "edicao": "enem-2026",
+      "topico": "historia-natureza",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-historia-energia-4-3",
+      "edicao": "enem-2026",
+      "topico": "historia-energia",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-3",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h29",
+          "natureza": "interpretativa",
+          "motivo": "Investigar como a exploração de minérios e combustíveis transformou territórios, trabalho e conflitos ambientais."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-aguas-4-4",
+      "edicao": "enem-2026",
+      "topico": "historia-aguas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-4",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h28",
+          "natureza": "interpretativa",
+          "motivo": "Associar técnicas de represamento às mudanças nos ecossistemas e na vida das comunidades."
+        }
+      ],
+      "justificativa": "Relacionar navegação, irrigação e construção de barragens a mudanças nas paisagens e deslocamentos de comunidades."
+    },
+    {
+      "id": "enem-2026-historia-poluicao-4-5",
+      "edicao": "enem-2026",
+      "topico": "historia-poluicao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-5",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h28",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar tecnologias industriais e de transporte às consequências ambientais das emissões."
+        }
+      ],
+      "justificativa": "Situar os debates sobre mudança climática, efeito estufa, ilhas de calor, chuva ácida e destruição do ozônio na história da urbanização e da indústria."
+    },
+    {
+      "id": "enem-2026-historia-sustentabilidade-4-7",
+      "edicao": "enem-2026",
+      "topico": "historia-sustentabilidade",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-7",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h30",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar propostas de conservação em diferentes escalas à luz da evolução do conceito de sustentabilidade e de acordos internacionais."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-historia-sustentabilidade-4-6",
+      "edicao": "enem-2026",
+      "topico": "historia-sustentabilidade",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-6",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Avaliar propostas de conservação em diferentes escalas à luz da evolução do conceito de sustentabilidade e de acordos internacionais."
+    },
+    {
+      "id": "enem-2026-historia-conservacao-4-6",
+      "edicao": "enem-2026",
+      "topico": "historia-conservacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-6",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h15",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar conflitos de uso do território envolvendo comunidades locais e políticas de preservação."
+        }
+      ],
+      "justificativa": "Analisar conflitos históricos sobre criação de unidades de conservação, corredores ecológicos e zoneamento ecológico-econômico."
     }
   ],
   "materiais": [
@@ -42734,6 +46252,101 @@
       "id": "biologia-parasitologia",
       "nome": "Parasitologia",
       "disciplina": "biologia"
+    },
+    {
+      "id": "historia-eixo-fontes",
+      "nome": "Fontes, memória e patrimônio",
+      "disciplina": "historia"
+    },
+    {
+      "id": "historia-eixo-antiguidade",
+      "nome": "Cidadania e trabalho na Antiguidade",
+      "disciplina": "historia"
+    },
+    {
+      "id": "historia-eixo-africa",
+      "nome": "Sociedades africanas e redes de intercâmbio",
+      "disciplina": "historia"
+    },
+    {
+      "id": "historia-eixo-medieval",
+      "nome": "Relações feudais e intercâmbios medievais",
+      "disciplina": "historia"
+    },
+    {
+      "id": "historia-eixo-moderna",
+      "nome": "Cultura e poder na época moderna",
+      "disciplina": "historia"
+    },
+    {
+      "id": "historia-eixo-americas",
+      "nome": "Povos indígenas e conquista das Américas",
+      "disciplina": "historia"
+    },
+    {
+      "id": "historia-eixo-colonia",
+      "nome": "Brasil colonial e escravidão atlântica",
+      "disciplina": "historia"
+    },
+    {
+      "id": "historia-eixo-revolucoes",
+      "nome": "Revoluções e independências atlânticas",
+      "disciplina": "historia"
+    },
+    {
+      "id": "historia-eixo-imperio",
+      "nome": "Brasil imperial e construção da nação",
+      "disciplina": "historia"
+    },
+    {
+      "id": "historia-eixo-industria",
+      "nome": "Industrialização e pensamento político",
+      "disciplina": "historia"
+    },
+    {
+      "id": "historia-eixo-imperialismo",
+      "nome": "Imperialismo e descolonização",
+      "disciplina": "historia"
+    },
+    {
+      "id": "historia-eixo-republica",
+      "nome": "Primeira República e Era Vargas",
+      "disciplina": "historia"
+    },
+    {
+      "id": "historia-eixo-guerras",
+      "nome": "Guerras mundiais e regimes autoritários",
+      "disciplina": "historia"
+    },
+    {
+      "id": "historia-eixo-pos-guerra",
+      "nome": "Guerra Fria e ordem internacional",
+      "disciplina": "historia"
+    },
+    {
+      "id": "historia-eixo-democracia",
+      "nome": "Democracia e ditadura no Brasil",
+      "disciplina": "historia"
+    },
+    {
+      "id": "historia-eixo-direitos",
+      "nome": "Cidadania e movimentos sociais",
+      "disciplina": "historia"
+    },
+    {
+      "id": "historia-eixo-territorio",
+      "nome": "Território, migração e urbanização no Brasil",
+      "disciplina": "historia"
+    },
+    {
+      "id": "historia-eixo-tecnologia",
+      "nome": "Tecnologia, trabalho e globalização",
+      "disciplina": "historia"
+    },
+    {
+      "id": "historia-eixo-ambiente",
+      "nome": "História ambiental",
+      "disciplina": "historia"
     }
   ]
 }

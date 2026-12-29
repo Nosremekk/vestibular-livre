@@ -14,7 +14,7 @@ def conferir(pdf):
     dados, matriz, paginas = ler_matriz(pdf)
     anexo = " ".join(paginas[16:18]).split("3.2 Química")[0]
     grupos = anexo.split("3.1 Física")[1].split("•")[1:]
-    objetos = [o for o in dados["objetos"] if o["disciplina"] == "fisica"
+    objetos = [o for o in dados["objetos"] if o.get("disciplina") == "fisica"
                and o["fonte"]["documento"] == matriz]
     esperados = []
     for grupo in grupos:
