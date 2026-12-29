@@ -16,17 +16,24 @@ def normalizar(texto):
     return re.sub("[^A-Z0-9]", "", unicodedata.normalize("NFD", texto.upper()))
 
 
-AREAS = {"matematica": "MATEMATICA", "natureza": "CIENCIASDANATUREZA"}
-DISCIPLINAS = {"fisica", "quimica", "biologia"}
+AREAS = {"matematica": "MATEMATICA", "natureza": "CIENCIASDANATUREZA", "humanas": "CIENCIASHUMANAS"}
+DISCIPLINAS = {
+    "natureza": {"fisica", "quimica", "biologia"},
+    "humanas": {"historia", "geografia", "filosofia", "sociologia"},
+}
 
 
-def classificar(parecer):
+def referencia(area):
+    return (1, 1) if area == "humanas" else (2, 7)
+
+
+def classificar(parecer, area="natureza"):
     if parecer is None:
         return {"estado": "pendente"}
     if not isinstance(parecer, dict) or not isinstance(parecer.get("motivo"), str):
         raise ValueError("Parecer sem motivo")
     disciplinas = parecer.get("disciplinas")
-    if (not isinstance(disciplinas, list) or not disciplinas or any(not isinstance(d, str) or d not in DISCIPLINAS for d in disciplinas)
+    if (not isinstance(disciplinas, list) or not disciplinas or any(not isinstance(d, str) or d not in DISCIPLINAS[area] for d in disciplinas)
             or len(set(disciplinas)) != len(disciplinas) or not parecer["motivo"].strip()):
         raise ValueError("Parecer disciplinar inválido")
     return {"estado": "interdisciplinar" if len(disciplinas) > 1 else "disciplinar",
@@ -34,7 +41,8 @@ def classificar(parecer):
 
 
 def ler(pdf, tipo, ano, area):
-    if pdf.name != f"{ano}_{tipo}_impresso_D2_CD7.pdf":
+    dia, caderno = referencia(area)
+    if pdf.name != f"{ano}_{tipo}_impresso_D{dia}_CD{caderno}.pdf":
         raise ValueError(f"Confira o nome original do PDF {tipo} de {ano}")
     paginas = subprocess.check_output(
         ["pdftotext", "-layout", "-enc", "UTF-8", str(pdf.resolve()), "-"],
@@ -43,8 +51,8 @@ def ler(pdf, tipo, ano, area):
     capa = normalizar(paginas[0])
     # Em algumas edições a identificação só está em texto nos rodapés.
     texto = normalizar("".join(paginas))
-    identificacao = "CADERNO7AZUL" in texto or (tipo == "GB" and "AZUL2DIACADERNO7" in capa)
-    if "2DIA" not in capa or not identificacao or AREAS[area] not in capa:
+    identificacao = f"CADERNO{caderno}AZUL" in texto or (tipo == "GB" and f"AZUL{dia}DIACADERNO{caderno}" in capa)
+    if f"{dia}DIA" not in capa or not identificacao or AREAS[area] not in capa:
         raise ValueError(f"Dia, caderno ou cor ilegíveis em {pdf}")
     if tipo == "GB" and f"GABARITO{ano}" not in capa:
         raise ValueError("Ano do gabarito divergente")
@@ -55,6 +63,7 @@ def ler(pdf, tipo, ano, area):
 
 
 def extrair(ano, prova, gabarito, area="matematica", pareceres=None):
+    dia, _ = referencia(area)
     paginas = ler(prova, "PV", ano, area)
     chave = ler(gabarito, "GB", ano, area)
     faixas = re.findall(r"(\d+)A(\d+)RELATIVASAAREADE([A-Z]+?)ESUASTECNOLOGIAS", normalizar(paginas[0]))
@@ -111,10 +120,10 @@ def extrair(ano, prova, gabarito, area="matematica", pareceres=None):
         fim = inicios.get(n + 1, contracapa)
         if fim["pagina"] - inicio["pagina"] not in (0, 1):
             raise ValueError(f"Rever transição de páginas após {n}")
-        chave_item = f"enem-{ano}-regular-dia2-azul-{n}"
+        chave_item = f"enem-{ano}-regular-dia{dia}-azul-{n}"
         item = dict(id=chave_item, numero=n, inicio=inicio, fimExclusivo=fim, gabarito=respostas[n])
-        if area == "natureza":
-            item["triagem"] = classificar(pareceres.pop(chave_item, None))
+        if area in DISCIPLINAS:
+            item["triagem"] = classificar(pareceres.pop(chave_item, None), area)
         itens.append(item)
     if pareceres:
         raise ValueError("Parecer fora do recorte")
@@ -130,7 +139,8 @@ def conferir(resultado, catalogo):
     ids = {}
     for tipo in ("prova", "gabarito"):
         documentos = [d for d in catalogo["documentos"] if d["edicao"] == resultado["edicao"]
-                      and d.get("caderno", {}).get("tipo") == tipo]
+                      and d.get("caderno", {}).get("tipo") == tipo
+                      and d["caderno"]["dia"] == referencia(resultado["area"])[0]]
         if len(documentos) != 1 or documentos[0]["sha256"] != resultado[tipo]:
             raise ValueError(f"Documento ausente, ambíguo ou alterado: {tipo}")
         ids[tipo] = documentos[0]["id"]
@@ -156,7 +166,7 @@ if __name__ == "__main__":
     parser.add_argument("prova", type=Path)
     parser.add_argument("gabarito", type=Path)
     parser.add_argument("--area", choices=AREAS, default="matematica")
-    parser.add_argument("--pareceres", type=Path, help="Triagem manual de Natureza por ID")
+    parser.add_argument("--pareceres", type=Path, help="Triagem manual de Natureza ou Humanas por ID")
     parser.add_argument("--conferir", type=Path, metavar="CATALOGO")
     args = parser.parse_args()
     try:
