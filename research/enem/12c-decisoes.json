@@ -1,0 +1,2866 @@
+[
+  {
+    "youtubeId": "HWxu-4RVabg",
+    "material": "historia-video-485778752d345256616267",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-fontes",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Fontes históricas e historiografia”. O título indexado delimita “Historiografia e patrimônio cultural”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "wQdbi3vKDcs",
+    "material": "historia-video-775164626933764b446373",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-fontes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Fontes históricas e historiografia”. O título indexado delimita “Fontes escritas e orais”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "aZrOcw7Ttq8",
+    "material": "historia-video-615a724f63773754747138",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-fontes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Fontes históricas e historiografia”. O título indexado delimita “Heródoto e Tucídides”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "UXI-Y8FfNp0",
+    "material": "historia-video-5558492d593846664e7030",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-tempo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Tempo histórico e periodização”. O título indexado delimita “Tempo histórico e tempo cronológico”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "AFw4icRfSUc",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-tempo",
+        "decisao": "rejeitada",
+        "motivo": "A síntese não identifica outro problema temporal."
+      }
+    ]
+  },
+  {
+    "youtubeId": "RWEWcLG5bSo",
+    "material": "historia-video-52574557634c473562536f",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-memoria",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Memória e identidades coletivas”. O título indexado delimita “Memória, cultura e identidade”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "oVkAuJgtUcw",
+    "material": null,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "historia-memoria",
+        "decisao": "pendente",
+        "motivo": "Conferir o nível e o formato da oficina."
+      }
+    ]
+  },
+  {
+    "youtubeId": "GcwVREEWkn8",
+    "material": "historia-video-47637756524545576b6e38",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-patrimonio",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Patrimônio e diversidade cultural no Brasil”. O título indexado delimita “Patrimônio e diversidade no ENEM”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "wVw94RoCmg8",
+    "material": "historia-video-7756773934526f436d6738",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-patrimonio",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Patrimônio e diversidade cultural no Brasil”. O título indexado delimita “Diversidade cultural no Brasil”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "-Hnu9H7SniM",
+    "material": "historia-video-2d486e75394837536e694d",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-patrimonio",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Patrimônio e diversidade cultural no Brasil”. O título indexado delimita “Bens materiais e imateriais”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "xjMShvrb3Sw",
+    "material": "historia-video-786a4d5368767262335377",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-mapas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Mapas como fontes históricas”. O título indexado delimita “História da cartografia”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "E4cCLd_cv7o",
+    "material": "historia-video-453463434c645f6376376f",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-mapas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Mapas como fontes históricas”. O título indexado delimita “Mapas históricos”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ZYTmCNxgC5A",
+    "material": "historia-video-5a59546d434e7867433541",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-cidadania-antiga",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Cidadania e democracia na Antiguidade”. O título indexado delimita “Cidadania e democracia na Antiguidade”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "JdhF9h2lwNQ",
+    "material": "historia-video-4a6468463968326c774e51",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-cidadania-antiga",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Outra abordagem em “Cidadania e democracia na Antiguidade”. O título indexado delimita “Cidadania no mundo antigo”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "GiptK0MhFFI",
+    "material": "historia-video-476970744b304d68464649",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-atenas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Democracia e exclusões em Atenas”. O título indexado delimita “Atenas e Esparta”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "_EvVvxmGBHg",
+    "material": "historia-video-5f45765676786d47424867",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-atenas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Democracia e exclusões em Atenas”. O título indexado delimita “A pólis grega”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "PBD06WZxIuY",
+    "material": "historia-video-5042443036575a78497559",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-atenas",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Democracia e exclusões em Atenas”. O título indexado delimita “Democracia e cidadania em Atenas”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "SfoAgpJwF5g",
+    "material": "historia-video-53666f4167704a77463567",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-roma",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Cidadania e conflitos sociais em Roma”. O título indexado delimita “Roma da Monarquia ao Império”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "UOBK358YGNI",
+    "material": "historia-video-554f424b33353859474e49",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-roma",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Cidadania e conflitos sociais em Roma”. O título indexado delimita “República romana em desenho”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "o9-AWMmiObo",
+    "material": "historia-video-6f392d41574d6d694f626f",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-escravismo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Escravismo antigo”. O título indexado delimita “Escravidão na Grécia e em Roma”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "9_tfJRffcog",
+    "material": "historia-video-395f74664a526666636f67",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-escravismo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Escravismo antigo”. O título indexado delimita “Escravidão romana”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "7TevSt_F1qI",
+    "material": "historia-video-3754657653745f46317149",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-africa-antiga",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Sociedades africanas do vale do Nilo”. O título indexado delimita “Reino de Kush”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "9aXN8rBhcBw",
+    "material": "historia-video-3961584e38724268634277",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-africa-antiga",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Sociedades africanas do vale do Nilo”. O título indexado delimita “Egito e Kush”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "AbgTwlSmfbw",
+    "material": null,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "historia-sahel",
+        "decisao": "pendente",
+        "motivo": "A primeira parte não discrimina reinos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "E5I9NvSOM_Q",
+    "material": "historia-video-453549394e76534f4d5f51",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-sahel",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Reinos do Sahel e redes transaarianas”. O título indexado delimita “Gana, Mali e Songai”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "eNPK4e3VY04",
+    "material": "historia-video-654e504b34653356593034",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-sahel",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Reinos do Sahel e redes transaarianas”. O título indexado delimita “Império Songai”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "SZ4v9d3o9Xo",
+    "material": "historia-video-535a34763964336f39586f",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-africa-indico",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Cidades suaílis e sociedades do Índico”. O título indexado delimita “A costa suaíli”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ViVlEwPQL1Q",
+    "material": "historia-video-5669566c457750514c3151",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-africa-central",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Sociedades da África Central e Ocidental”. O título indexado delimita “Reino do Congo”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "2SgGPMqG9H8",
+    "material": "historia-video-32536747504d7147394838",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-africa-central",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Sociedades da África Central e Ocidental”. O título indexado delimita “Reino do Benim”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "EDZVqcvffgQ",
+    "material": "historia-video-45445a5671637666666751",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-feudalismo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Feudalismo e organização da produção”. O título indexado delimita “Feudalismo”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "5kUxVyQvWXA",
+    "material": "historia-video-356b557856795176575841",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-feudalismo",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Outra abordagem em “Feudalismo e organização da produção”. O título indexado delimita “Feudalismo em resumo para o ENEM”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "YbR1bxtGnMo",
+    "material": "historia-video-59625231627874476e4d6f",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-poder-medieval",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Poder senhorial e instituições religiosas”. O título indexado delimita “Clero e feudalismo na Idade Média”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "gt7vj3fl4wg",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-poder-medieval",
+        "decisao": "rejeitada",
+        "motivo": "A visão geral de feudalismo não individualiza o poder religioso."
+      }
+    ]
+  },
+  {
+    "youtubeId": "gtQPdnSjVbo",
+    "material": "historia-video-67745150646e536a56626f",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-trocas-medievais",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Cidades e intercâmbios no Mediterrâneo medieval”. O título indexado delimita “Renascimento urbano e comercial na Baixa Idade Média”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Fmi6h7upsXI",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-trocas-medievais",
+        "decisao": "rejeitada",
+        "motivo": "Repete a retomada comercial sem situar outras redes."
+      }
+    ]
+  },
+  {
+    "youtubeId": "eEsSM8Kbeng",
+    "material": null,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "historia-renascimento",
+        "decisao": "pendente",
+        "motivo": "Conferir público e fontes do panorama cultural."
+      }
+    ]
+  },
+  {
+    "youtubeId": "rhlG6PvpuTw",
+    "material": "historia-video-72686c4736507670755477",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-renascimento",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Renascimento e humanismo”. O título indexado delimita “Renascimento em cinco minutos”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "6NbSXIdObDk",
+    "material": "historia-video-364e62535849644f62446b",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-renascimento",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Renascimento e humanismo”. O título indexado delimita “Renascimento”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "n-gxIqg5xwI",
+    "material": "historia-video-6e2d677849716735787749",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-reformas",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Reformas religiosas e conflitos de poder”. O título indexado delimita “Reformas religiosas”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "S1Qavhhspgg",
+    "material": "historia-video-5331516176686873706767",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-reformas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Reformas religiosas e conflitos de poder”. O título indexado delimita “Reforma protestante em desenho”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "wfw3My7QKlk",
+    "material": "historia-video-776677334d7937514b6c6b",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-estados",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Formação dos Estados modernos”. O título indexado delimita “Absolutismo monárquico e formação estatal”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "EPbfxkoHQ9w",
+    "material": "historia-video-45506266786b6f48513977",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-estados",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Formação dos Estados modernos”. O título indexado delimita “Formação do Estado moderno”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "PVsdBOBwOeA",
+    "material": "historia-video-50567364424f42774f6541",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-mercantilismo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Mercantilismo e expansão marítima”. O título indexado delimita “Mercantilismo e expansão marítima”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "U71YnU6ONNs",
+    "material": "historia-video-553731596e55364f4e4e73",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-mercantilismo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Mercantilismo e expansão marítima”. O título indexado delimita “Expansão marítima e comercial”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "1IChUwbKsOg",
+    "material": "historia-video-314943685577624b734f67",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-iluminismo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Iluminismo e esfera pública”. O título indexado delimita “Iluminismo em resumo”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "tiOFoyJove0",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-iluminismo",
+        "decisao": "rejeitada",
+        "motivo": "Segundo resumo sem recorte adicional identificado."
+      }
+    ]
+  },
+  {
+    "youtubeId": "mwY9xJLeALU",
+    "material": "historia-video-6d775939784a4c65414c55",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-americas",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Sociedades da Mesoamérica e dos Andes”. O título indexado delimita “Sociedades mesoamericanas e andinas”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "3pzv8F6O77k",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-americas",
+        "decisao": "rejeitada",
+        "motivo": "Introdução genérica já contemplada pelo recorte regional."
+      }
+    ]
+  },
+  {
+    "youtubeId": "4IKJM17ExiI",
+    "material": "historia-video-34494b4a4d313745786949",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-americas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Sociedades da Mesoamérica e dos Andes”. O título indexado delimita “Incas, maias e astecas”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "zoWIzkfW2DY",
+    "material": "historia-video-7a6f57497a6b6657324459",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-indigenas",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Povos indígenas no território brasileiro”. O título indexado delimita “Povos indígenas no ensino médio”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "usw-s5ihq-I",
+    "material": "historia-video-7573772d73356968712d49",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-indigenas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Povos indígenas no território brasileiro”. O título indexado delimita “Amazônia indígena antes da colonização”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "i4ifMc-FUSU",
+    "material": "historia-video-693469664d632d46555355",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-conquista",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Conquista da América”. O título indexado delimita “Conquista da América”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "1bJCTbekH30",
+    "material": "historia-video-31624a435462656b483330",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-conquista",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Conquista da América”. O título indexado delimita “Conquista espanhola”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Wk0_iydV5qo",
+    "material": "historia-video-576b305f6979645635716f",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-colonizacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Colonização ibérica e trabalho indígena”. O título indexado delimita “América espanhola”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "OTcqC9qScgA",
+    "material": null,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "historia-colonizacao",
+        "decisao": "pendente",
+        "motivo": "Procedência original do vídeo sobre mita e encomienda requer confirmação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "SG8CH_NQk5Q",
+    "material": "historia-video-53473843485f4e516b3551",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-territorios-indigenas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Protagonismo indígena e sociedade brasileira”. O título indexado delimita “Povos indígenas no Brasil”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "00HcebxTk78",
+    "material": "historia-video-30304863656278546b3738",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-territorios-indigenas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Protagonismo indígena e sociedade brasileira”. O título indexado delimita “Violências e resistências indígenas”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "xZoQM6fpW80",
+    "material": "historia-video-785a6f514d366670573830",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-america-portuguesa",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Governo e território na América portuguesa”. O título indexado delimita “Capitanias hereditárias e governo-geral”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "tXjF4xkgcrE",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-america-portuguesa",
+        "decisao": "rejeitada",
+        "motivo": "Repete a administração inicial sem distinguir disputas territoriais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "H8hc5ffLZJQ",
+    "material": "historia-video-483868633566664c5a4a51",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-acucar",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Complexo açucareiro e sociedade colonial”. O título indexado delimita “Economia açucareira”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ae865Asr5XE",
+    "material": "historia-video-6165383635417372355845",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-acucar",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Complexo açucareiro e sociedade colonial”. O título indexado delimita “Açúcar e sistema colonial”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "R6ybYafYMIA",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-acucar",
+        "decisao": "rejeitada",
+        "motivo": "Terceira visão geral sem outro recorte documentado."
+      }
+    ]
+  },
+  {
+    "youtubeId": "L-2yAJxO7W4",
+    "material": "historia-video-4c2d3279414a784f375734",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-mineracao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Mineração e redes de abastecimento coloniais”. O título indexado delimita “Mineração no Brasil colonial”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "U-o-6HwCX8U",
+    "material": "historia-video-552d6f2d36487743583855",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-mineracao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Mineração e redes de abastecimento coloniais”. O título indexado delimita “Controle metropolitano da mineração”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "sjc3rOj_Z9A",
+    "material": "historia-video-736a6333724f6a5f5a3941",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-trafico",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Tráfico atlântico e escravidão africana”. O título indexado delimita “Escravidão na África e tráfico atlântico”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "qqSRyVsbjXE",
+    "material": null,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "historia-trafico",
+        "decisao": "pendente",
+        "motivo": "Conferir a ligação entre o tráfico e o amplo recorte até a República."
+      }
+    ]
+  },
+  {
+    "youtubeId": "r5kF0HUkuug",
+    "material": "historia-video-72356b463048556b757567",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-resistencias",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Resistências à escravidão nas Américas”. O título indexado delimita “Escravidão no Brasil”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "VTk5jOOOoMI",
+    "material": "historia-video-56546b356a4f4f4f6f4d49",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-resistencias",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Resistências à escravidão nas Américas”. O título indexado delimita “Resistência à escravidão no Brasil”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "AKEL5MKNSBQ",
+    "material": null,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "historia-resistencias",
+        "decisao": "pendente",
+        "motivo": "Conferir as fontes do recorte regional sobre quilombos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "gI0vQRKWE5E",
+    "material": "historia-video-6749307651524b57453545",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-afro-brasil",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Cultura afro-brasileira e associativismo negro”. O título indexado delimita “Associativismo negro no Brasil”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "GGPT66Klm-Q",
+    "material": null,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "historia-afro-brasil",
+        "decisao": "pendente",
+        "motivo": "Conferir acessibilidade do debate acadêmico sobre irmandades."
+      }
+    ]
+  },
+  {
+    "youtubeId": "tjXbiOhVoks",
+    "material": "historia-video-746a5862694f68566f6b73",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-afro-brasil",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Cultura afro-brasileira e associativismo negro”. O título indexado delimita “Cultura afro-brasileira em Salvador”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Ndak1dMOQHY",
+    "material": "historia-video-4e64616b31644d4f514859",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-inglesas",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Revoluções inglesas”. O título indexado delimita “Revoluções inglesas”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "roGZSpEe91c",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-inglesas",
+        "decisao": "rejeitada",
+        "motivo": "A segunda síntese não indica contraste de perspectivas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ppInSLfkRWo",
+    "material": "historia-video-7070496e534c666b52576f",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-francesa",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Revolução Francesa”. O título indexado delimita “Revolução Francesa”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "bmr1Txq1fj4",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-francesa",
+        "decisao": "rejeitada",
+        "motivo": "Panorama redundante sem outra fase indicada."
+      }
+    ]
+  },
+  {
+    "youtubeId": "jTuT8iiSF3g",
+    "material": "historia-video-6a54755438696953463367",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-eua",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Independência das Treze Colônias”. O título indexado delimita “Independência dos Estados Unidos”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "WHd-jAtrM0k",
+    "material": "historia-video-5748642d6a4174724d306b",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-eua",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Outra abordagem em “Independência das Treze Colônias”. O título indexado delimita “Independência das Treze Colônias no ensino médio”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "6ouWgAcsUnk",
+    "material": "historia-video-366f755767416373556e6b",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-haiti",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Revolução Haitiana”. O título indexado delimita “Revolução Haitiana”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "DL1_pOJusn4",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-haiti",
+        "decisao": "rejeitada",
+        "motivo": "Sem recorte específico adicional à síntese."
+      }
+    ]
+  },
+  {
+    "youtubeId": "I-4ufwgjT0s",
+    "material": "historia-video-492d34756677676a543073",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-haiti",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Outra abordagem em “Revolução Haitiana”. O título indexado delimita “Revolução Haitiana em divulgação histórica”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "bU_RdmtPYUM",
+    "material": "historia-video-62555f52646d745059554d",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-hispanica",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Independências da América espanhola”. O título indexado delimita “Independências da América espanhola”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "HQ1jNqW6RJw",
+    "material": "historia-video-4851316a4e715736524a77",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-hispanica",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Independências da América espanhola”. O título indexado delimita “Independência hispano-americana no ensino fundamental”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "SHl__q3qGIU",
+    "material": "historia-video-53486c5f5f713371474955",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-emancipacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Movimentos emancipacionistas no Brasil colonial”. O título indexado delimita “Conjurações e Revolução Pernambucana”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ZzAGInjaQBs",
+    "material": "historia-video-5a7a4147496e6a61514273",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-emancipacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Movimentos emancipacionistas no Brasil colonial”. O título indexado delimita “Inconfidência Mineira e Conjuração Baiana”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "pvxzaEBLHI4",
+    "material": "historia-video-7076787a6145424c484934",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-independencia",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Independência do Brasil”. O título indexado delimita “Agentes da Independência do Brasil”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Fr9lurVLNyo",
+    "material": "historia-video-4672396c7572564c4e796f",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-independencia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Independência do Brasil”. O título indexado delimita “Independência em 1822”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "VOyBQkG4kJU",
+    "material": "historia-video-564f7942516b47346b4a55",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-imperio",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Estado e cidadania no Brasil imperial”. O título indexado delimita “Cidadania do Império à Era Vargas”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "zdNuzFRIL0A",
+    "material": "historia-video-7a644e757a4652494c3041",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-imperio",
+        "decisao": "rejeitada",
+        "motivo": "A síntese de direitos não delimita o Império."
+      },
+      {
+        "topico": "historia-constituicoes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Direitos sociais nas constituições brasileiras”. O título indexado delimita “Conquista dos direitos civis, sociais e políticos”."
+      },
+      {
+        "topico": "historia-direitos",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Lutas por direitos e participação política”. O título indexado delimita “Conquista dos direitos civis, sociais e políticos”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "NJkgpqfz4cg",
+    "material": "historia-video-4e4a6b677071667a346367",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-primeiro-reinado",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Primeiro Reinado e Constituição de 1824”. O título indexado delimita “Primeiro Reinado”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "zCcJ0biFFeE",
+    "material": "historia-video-7a43634a30626946466545",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-primeiro-reinado",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Primeiro Reinado e Constituição de 1824”. O título indexado delimita “Outorga da primeira Constituição brasileira”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "TzwFrYCd-6M",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-primeiro-reinado",
+        "decisao": "rejeitada",
+        "motivo": "O contexto em Petrópolis não acrescenta uma operação comprovada."
+      }
+    ]
+  },
+  {
+    "youtubeId": "osT4DLhHynI",
+    "material": "historia-video-6f735434444c6848796e49",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-regencias",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Regências e revoltas provinciais”. O título indexado delimita “Período Regencial para o ENEM”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "H_IGKPncRls",
+    "material": "historia-video-485f49474b506e63526c73",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-regencias",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Regências e revoltas provinciais”. O título indexado delimita “Crises, revoltas e Regresso”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "vy2LFtpdZZ4",
+    "material": "historia-video-7679324c467470645a5a34",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-segundo-reinado",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Segundo Reinado e crise da monarquia”. O título indexado delimita “Segundo Reinado”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "qM8Q5IByILk",
+    "material": "historia-video-714d385135494279494c6b",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-segundo-reinado",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Outra abordagem em “Segundo Reinado e crise da monarquia”. O título indexado delimita “Segundo Reinado em mapa mental”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "catx_sJGxwU",
+    "material": "historia-video-636174785f734a47787755",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-cafe",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Economia cafeeira e trabalho imigrante”. O título indexado delimita “Imigrantes e ciclo do café”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "bd5wJD6zBZ4",
+    "material": "historia-video-626435774a44367a425a34",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-cafe",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Economia cafeeira e trabalho imigrante”. O título indexado delimita “Economia cafeeira no Segundo Reinado”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "6iVIw3pqP3M",
+    "material": "historia-video-366956497733707150334d",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-abolicao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Abolicionismo e pós-abolição”. O título indexado delimita “Movimento abolicionista”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "YLBrae6UnYs",
+    "material": "historia-video-594c4272616536556e5973",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-abolicao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Abolicionismo e pós-abolição”. O título indexado delimita “Pós-abolição no Brasil”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "FfrdOQ5D_LY",
+    "material": "historia-video-466672644f5135445f4c59",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-abolicao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Abolicionismo e pós-abolição”. O título indexado delimita “Teorias raciais e branquitude no pós-abolição”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "KjTXvK9k74A",
+    "material": "historia-video-4b6a5458764b396b373441",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-capitalismo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Formação e expansão do capitalismo”. O título indexado delimita “Formação e conceitos do capitalismo”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "q10PqRRMtY0",
+    "material": "historia-video-713130507152524d745930",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-capitalismo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Formação e expansão do capitalismo”. O título indexado delimita “Fases do capitalismo”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "VUgAzKDhbbE",
+    "material": "historia-video-565567417a4b4468626245",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-industrial",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Revolução Industrial e sistema de fábrica”. O título indexado delimita “Revolução Industrial”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Y1S7_OD9Viw",
+    "material": "historia-video-593153375f4f4439566977",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-industrial",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Outra abordagem em “Revolução Industrial e sistema de fábrica”. O título indexado delimita “Revolução Industrial para o vestibular”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "S2yCroTvbVE",
+    "material": null,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "historia-cidade-industrial",
+        "decisao": "pendente",
+        "motivo": "Confirmar a origem do recorte sobre êxodo rural."
+      }
+    ]
+  },
+  {
+    "youtubeId": "jyf44-qo4p4",
+    "material": null,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "historia-cidade-industrial",
+        "decisao": "pendente",
+        "motivo": "A segunda aula não especifica moradia, urbanização ou saneamento."
+      }
+    ]
+  },
+  {
+    "youtubeId": "-JCtLUjcNmU",
+    "material": "historia-video-2d4a43744c556a634e6d55",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-liberalismo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Liberalismo e seus críticos nos séculos XIX e XX”. O título indexado delimita “Liberalismo no século XIX”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "xYQqWEKZHn0",
+    "material": "historia-video-7859517157454b5a486e30",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-liberalismo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Liberalismo e seus críticos nos séculos XIX e XX”. O título indexado delimita “Liberalismo até a crise de 1929”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "LMFX-N9XY6Q",
+    "material": "historia-video-4c4d46582d4e3958593651",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-socialismo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Socialismos, anarquismo e movimento operário”. O título indexado delimita “Socialismo, anarquismo e Comuna de Paris”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "jFqk_-Xcigo",
+    "material": "historia-video-6a46716b5f2d586369676f",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-socialismo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Socialismos, anarquismo e movimento operário”. O título indexado delimita “Movimentos operários do século XIX”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Jb7Vc5yOXZE",
+    "material": "historia-video-4a6237566335794f585a45",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-socialismo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Socialismos, anarquismo e movimento operário”. O título indexado delimita “Capitalismo, socialismo e comunismo”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "R-qSg-nxvbY",
+    "material": "historia-video-522d7153672d6e78766259",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-nacionalismos",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Nacionalismos e formação de Estados no século XIX”. O título indexado delimita “Unificações italiana e alemã”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "SeCcBmIphrQ",
+    "material": "historia-video-53654363426d4970687251",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-nacionalismos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Nacionalismos e formação de Estados no século XIX”. O título indexado delimita “Risorgimento italiano”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Jzeus1A3kD0",
+    "material": "historia-video-4a7a6575733141336b4430",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-nacionalismos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Nacionalismos e formação de Estados no século XIX”. O título indexado delimita “Unificação alemã”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "608WuWDe_dY",
+    "material": "historia-video-36303857755744655f6459",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-imperialismo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Imperialismo nos séculos XIX e XX”. O título indexado delimita “Imperialismo”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "XvipdxwOGDw",
+    "material": "historia-video-587669706478774f474477",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-imperialismo",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Outra abordagem em “Imperialismo nos séculos XIX e XX”. O título indexado delimita “Imperialismo no século XIX para o ENEM”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ETg7HjWc4PM",
+    "material": "historia-video-45546737486a576334504d",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-partilha",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Partilha da África e resistências africanas”. O título indexado delimita “Conferência de Berlim e partilha da África”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "wJ4bg4z3hBE",
+    "material": "historia-video-774a346267347a33684245",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-partilha",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Partilha da África e resistências africanas”. O título indexado delimita “Imperialismo e resistência africana”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Kuy21U4FoMM",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-partilha",
+        "decisao": "rejeitada",
+        "motivo": "Panorama geral sem novo foco em resistência."
+      }
+    ]
+  },
+  {
+    "youtubeId": "sv1vjJWRUH0",
+    "material": "historia-video-737631766a4a5752554830",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-asia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Soberania e transformações na Ásia”. O título indexado delimita “Imperialismo na Ásia nos séculos XIX e XX”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "g4oWTqQz43w",
+    "material": null,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "historia-asia",
+        "decisao": "pendente",
+        "motivo": "Conferir público e países efetivamente examinados."
+      }
+    ]
+  },
+  {
+    "youtubeId": "47DL0DVy28M",
+    "material": "historia-video-3437444c3044567932384d",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-descolonizacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Descolonizações na África e na Ásia”. O título indexado delimita “Descolonização da África e da Ásia”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "3sZXeQq68mA",
+    "material": "historia-video-33735a5865517136386d41",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-descolonizacao",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Outra abordagem em “Descolonizações na África e na Ásia”. O título indexado delimita “Descolonização afro-asiática para o ENEM”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "8PAMZzDvN1A",
+    "material": "historia-video-3850414d5a7a44764e3141",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-republica",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Primeira República e poder oligárquico”. O título indexado delimita “Primeira República para o ENEM”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "jt8mpOKOyII",
+    "material": "historia-video-6a74386d704f4b4f794949",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-republica",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Primeira República e poder oligárquico”. O título indexado delimita “República oligárquica”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "jnkTdQFOZDk",
+    "material": "historia-video-6a6e6b546451464f5a446b",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-revoltas",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Conflitos rurais e urbanos da Primeira República”. O título indexado delimita “Revoltas populares na Primeira República”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "v1YnYdXsI0Q",
+    "material": null,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "historia-revoltas",
+        "decisao": "pendente",
+        "motivo": "A identificação como republicanas não fixa o período."
+      }
+    ]
+  },
+  {
+    "youtubeId": "TqSEGSxvivc",
+    "material": "historia-video-5471534547537876697663",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-revoltas",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Outra abordagem em “Conflitos rurais e urbanos da Primeira República”. O título indexado delimita “Revoltas da Primeira República”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "o9pWujSmuH8",
+    "material": "historia-video-6f397057756a536d754838",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-borracha",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Economia da borracha na Amazônia”. O título indexado delimita “Economia da borracha no Brasil”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "vH8Hu3Uk8hc",
+    "material": null,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "historia-borracha",
+        "decisao": "pendente",
+        "motivo": "Confirmar o período do documentário e sua relação com o aviamento."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Zg3kd6tlB20",
+    "material": "historia-video-5a67336b6436746c423230",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-modernismo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Modernismo e cultura brasileira”. O título indexado delimita “Semana de Arte Moderna”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ufAZGR6d2XM",
+    "material": "historia-video-7566415a4752366432584d",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-modernismo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Modernismo e cultura brasileira”. O título indexado delimita “Contexto histórico do modernismo”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "jQU6Ojetq8M",
+    "material": "historia-video-6a5155364f6a657471384d",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-vargas",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Era Vargas e direitos trabalhistas”. O título indexado delimita “Era Vargas”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "4gNaqOtJ9bk",
+    "material": "historia-video-34674e61714f744a39626b",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-vargas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Era Vargas e direitos trabalhistas”. O título indexado delimita “Legislação trabalhista e CLT”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Biv7yyLtKwg",
+    "material": "historia-video-4269763779794c744b7767",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-estado-novo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Estado Novo no Brasil”. O título indexado delimita “Estado Novo na Era Vargas”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "gFrDf8r0vy8",
+    "material": null,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "historia-estado-novo",
+        "decisao": "pendente",
+        "motivo": "Parte inicial sem delimitação de propaganda ou censura."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Xi8Vj7aDcvg",
+    "material": "historia-video-586938566a376144637667",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-primeira-guerra",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Primeira Guerra Mundial”. O título indexado delimita “Primeira Guerra Mundial”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "eLUWaUIQ4DU",
+    "material": "historia-video-654c555761554951344455",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-primeira-guerra",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Outra abordagem em “Primeira Guerra Mundial”. O título indexado delimita “Primeira Guerra Mundial para o ENEM”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "OJTeR5vjq4Q",
+    "material": "historia-video-4f4a54655235766a713451",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-russia",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Revolução Russa e formação da União Soviética”. O título indexado delimita “Revolução Russa”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "EYPPSnwN3ag",
+    "material": "historia-video-45595050536e774e336167",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-russia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Revolução Russa e formação da União Soviética”. O título indexado delimita “Revolução Russa em resumo ilustrado”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "iwmZOzjYpqk",
+    "material": "historia-video-69776d5a4f7a6a5970716b",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-stalinismo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Stalinismo”. O título indexado delimita “Governo de Stalin na União Soviética”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "awFm9gpF_Lo",
+    "material": "historia-video-6177466d396770465f4c6f",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-stalinismo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Stalinismo”. O título indexado delimita “Ditadura stalinista”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "pvGnHp9mFrU",
+    "material": "historia-video-7076476e4870396d467255",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-crise",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Crise de 1929 e respostas estatais”. O título indexado delimita “Crise de 1929”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "2TavnfSVRKg",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-crise",
+        "decisao": "rejeitada",
+        "motivo": "O segundo panorama não identifica respostas estatais distintas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Y8NQYHO816Q",
+    "material": "historia-video-59384e5159484f38313651",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-fascismos",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Fascismo italiano e nazismo”. O título indexado delimita “Nazismo e fascismo no ensino médio”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Az_IZnaT8oc",
+    "material": null,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "historia-fascismos",
+        "decisao": "pendente",
+        "motivo": "Avaliar o nível da aula de aprofundamento e o tratamento das diferenças."
+      }
+    ]
+  },
+  {
+    "youtubeId": "7vtO3gjsC4Y",
+    "material": "historia-video-3776744f33676a73433459",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-fascismos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Fascismo italiano e nazismo”. O título indexado delimita “Fascismo”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "hVxKzXQ3hcM",
+    "material": "historia-video-6856784b7a58513368634d",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-ibericos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Franquismo e salazarismo”. O título indexado delimita “Franquismo e salazarismo”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "rg4Msb-v5d4",
+    "material": "historia-video-7267344d73622d76356434",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-ibericos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Franquismo e salazarismo”. O título indexado delimita “Franquismo”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "FV1W_8hN3-s",
+    "material": "historia-video-465631575f38684e332d73",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-ibericos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Franquismo e salazarismo”. O título indexado delimita “Salazarismo”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "4hEDjSdszSU",
+    "material": "historia-video-346845446a5364737a5355",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-segunda-guerra",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Segunda Guerra Mundial”. O título indexado delimita “Segunda Guerra Mundial”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "YNClo9sa6kc",
+    "material": "historia-video-594e436c6f397361366b63",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-segunda-guerra",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Outra abordagem em “Segunda Guerra Mundial”. O título indexado delimita “Segunda Guerra Mundial para o ENEM”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ylcJ4j5Sx-I",
+    "material": "historia-video-796c634a346a3553782d49",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-holocausto",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Holocausto e perseguições nazistas”. O título indexado delimita “Holocausto”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "c2A0qaqNz4A",
+    "material": "historia-video-633241307161714e7a3441",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-holocausto",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Holocausto e perseguições nazistas”. O título indexado delimita “Dimensão humana do Holocausto”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "qs6E_SSSJ-0",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-holocausto",
+        "decisao": "rejeitada",
+        "motivo": "A homenagem trabalha memória, sem desenvolver a perseguição nazista."
+      }
+    ]
+  },
+  {
+    "youtubeId": "x6T_AsE8Rts",
+    "material": "historia-video-7836545f41734538527473",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-guerra-fria",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Guerra Fria e disputas globais”. O título indexado delimita “Guerra Fria no panorama mundial”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "mlk3LQcbhgY",
+    "material": "historia-video-6d6c6b334c516362686759",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-guerra-fria",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Outra abordagem em “Guerra Fria e disputas globais”. O título indexado delimita “Guerra Fria no ensino médio”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "mjqfi1mOKLI",
+    "material": "historia-video-6d6a716669316d4f4b4c49",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-guerra-fria",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Guerra Fria e disputas globais”. O título indexado delimita “Rivalidade entre Estados Unidos e União Soviética”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "oF8cC9ONt_M",
+    "material": "historia-video-6f46386343394f4e745f4d",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-china",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Revolução Chinesa”. O título indexado delimita “Revolução Chinesa de 1949”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "7kKHhpksuKI",
+    "material": "historia-video-376b4b4868706b73754b49",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-china",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Outra abordagem em “Revolução Chinesa”. O título indexado delimita “Revolução Chinesa no ensino médio”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "4eNU1Atqi5c",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-china",
+        "decisao": "rejeitada",
+        "motivo": "A Revolução Cultural é posterior ao recorte da tomada do poder."
+      }
+    ]
+  },
+  {
+    "youtubeId": "o7xyqtz6mNc",
+    "material": "historia-video-6f37787971747a366d4e63",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-cuba",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Revolução Cubana”. O título indexado delimita “Revolução Cubana”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "kFsnUy_hQFY",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-cuba",
+        "decisao": "rejeitada",
+        "motivo": "Repete a introdução sem delimitar as mudanças econômicas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "HFICBx4EO6E",
+    "material": "historia-video-48464943427834454f3645",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-ditaduras",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Ditaduras e resistências na América Latina”. O título indexado delimita “Ditaduras na América Latina para o ENEM”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "0j_tHIxf8g4",
+    "material": "historia-video-306a5f7448497866386734",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-ditaduras",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Ditaduras e resistências na América Latina”. O título indexado delimita “Experiências ditatoriais latino-americanas”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "XJK2EtH_sL4",
+    "material": "historia-video-584a4b324574485f734c34",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-multilateralismo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Organismos multilaterais e direitos humanos”. O título indexado delimita “Origens das organizações multilaterais”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "SJy1M4iYiMo",
+    "material": "historia-video-534a79314d346959694d6f",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-multilateralismo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Organismos multilaterais e direitos humanos”. O título indexado delimita “Adoção da Declaração Universal”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "KHWFbI_bC2E",
+    "material": "historia-video-4b48574662495f62433245",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-ordem-global",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Conflitos e reorganização após a Guerra Fria”. O título indexado delimita “Da Guerra Fria à nova ordem mundial”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "_wuwTj_CwoU",
+    "material": null,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "historia-ordem-global",
+        "decisao": "pendente",
+        "motivo": "A periodização da geopolítica internacional está indefinida."
+      }
+    ]
+  },
+  {
+    "youtubeId": "G9ub4tL2HOM",
+    "material": "historia-video-4739756234744c32484f4d",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-democracia-1946",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “República de 1946 e disputas políticas”. O título indexado delimita “República de 1946 e o conceito de populismo”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "wdBpBdWUkVo",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-democracia-1946",
+        "decisao": "rejeitada",
+        "motivo": "Repete a introdução com a mesma categoria historiográfica."
+      }
+    ]
+  },
+  {
+    "youtubeId": "0A8fvJKzhcc",
+    "material": "historia-video-30413866764a4b7a686363",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-ditadura-brasil",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Golpe de 1964 e ditadura militar”. O título indexado delimita “Ditadura militar no Brasil de 1964 a 1985”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "HGrq8Eit31E",
+    "material": "historia-video-4847727138456974333145",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-ditadura-brasil",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Outra abordagem em “Golpe de 1964 e ditadura militar”. O título indexado delimita “Ditadura militar brasileira”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ia6JpTG-BKU",
+    "material": "historia-video-6961364a7054472d424b55",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-oposicao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Repressão, cultura e resistência à ditadura”. O título indexado delimita “Resistência ao regime militar”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "aSCxKqD8zrM",
+    "material": "historia-video-615343784b7144387a724d",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-oposicao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Repressão, cultura e resistência à ditadura”. O título indexado delimita “Resistências à ditadura civil-militar”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "2U610Yr2zWE",
+    "material": null,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "historia-oposicao",
+        "decisao": "pendente",
+        "motivo": "Confirmar o nível e as fontes da discussão acadêmica de memória."
+      }
+    ]
+  },
+  {
+    "youtubeId": "36uCJCsQrKs",
+    "material": "historia-video-333675434a437351724b73",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-abertura",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Abertura política e redemocratização”. O título indexado delimita “Fim do regime militar e redemocratização”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "-AzAm6o1Ovk",
+    "material": "historia-video-2d417a416d366f314f766b",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-abertura",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Abertura política e redemocratização”. O título indexado delimita “Lei da Anistia”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "suIc3AYR-zo",
+    "material": "historia-video-73754963334159522d7a6f",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-constituicoes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Direitos sociais nas constituições brasileiras”. O título indexado delimita “História das constituições brasileiras”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "-BFLiUBwNFA",
+    "material": "historia-video-2d42464c695542774e4641",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-constituicao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Constituição de 1988 e Brasil contemporâneo”. O título indexado delimita “Constituição de 1988”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "6AzI6op_7vE",
+    "material": "historia-video-36417a49366f705f377645",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-constituicao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Constituição de 1988 e Brasil contemporâneo”. O título indexado delimita “Elaboração da Constituição Cidadã”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "7IAaNNTINew",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-constituicao",
+        "decisao": "rejeitada",
+        "motivo": "A abordagem comemorativa não explicita instrumentos participativos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ps0_KGmIwmk",
+    "material": "historia-video-7073305f4b476d49776d6b",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-democracia",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Estado, cidadania e formas de democracia”. O título indexado delimita “Tipos de democracia”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "JGmEikzTeiQ",
+    "material": "historia-video-4a476d45696b7a54656951",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-democracia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Estado, cidadania e formas de democracia”. O título indexado delimita “Estado, poder e cidadania”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "nu505BvywsU",
+    "material": "historia-video-6e75353035427679777355",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-direitos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Lutas por direitos e participação política”. O título indexado delimita “Movimentos sociais”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "86i2sRMwq9Y",
+    "material": "historia-video-3836693273524d77713959",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-genero",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Mulheres, trabalho e direitos políticos”. O título indexado delimita “Conquista do voto feminino”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "uUKUSRxh08Y",
+    "material": "historia-video-75554b5553527868303859",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-genero",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Mulheres, trabalho e direitos políticos”. O título indexado delimita “Direitos das mulheres”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "t7Nw5L8A8DU",
+    "material": null,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "historia-genero",
+        "decisao": "pendente",
+        "motivo": "O título do documentário não esclarece a dimensão trabalhista."
+      }
+    ]
+  },
+  {
+    "youtubeId": "kkalG47cTKc",
+    "material": "historia-video-6b6b616c47343763544b63",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-movimento-negro",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Movimento negro e políticas afirmativas”. O título indexado delimita “Trajetória do movimento negro brasileiro”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "UdcKVhu_ilk",
+    "material": "historia-video-5564634b5668755f696c6b",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-movimento-negro",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Movimento negro e políticas afirmativas”. O título indexado delimita “Racismo estrutural e ações afirmativas”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "8eX1EkICOf8",
+    "material": "historia-video-38655831456b49434f6638",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-migracoes",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Políticas de colonização e migrações no Brasil”. O título indexado delimita “Migrações no Brasil”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "LS7E0Zl-CVg",
+    "material": "historia-video-4c533745305a6c2d435667",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-migracoes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Políticas de colonização e migrações no Brasil”. O título indexado delimita “Imigração no século XIX”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "03SotQXWZ3s",
+    "material": "historia-video-3033536f745158575a3373",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-integracao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Regiões e reordenamento territorial brasileiro”. O título indexado delimita “Regionalização brasileira”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "6adcvvV3I9A",
+    "material": "historia-video-3661646376765633493941",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-integracao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Regiões e reordenamento territorial brasileiro”. O título indexado delimita “Brasília e o projeto de capital”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "YsvIm5oLplU",
+    "material": "historia-video-597376496d356f4c706c55",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-industrializacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Industrialização e urbanização brasileiras”. O título indexado delimita “Industrialização do Brasil”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "jPZyKuMrAj4",
+    "material": "historia-video-6a505a794b754d72416a34",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-industrializacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Industrialização e urbanização brasileiras”. O título indexado delimita “Urbanização”."
+      },
+      {
+        "topico": "historia-segregacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Redes urbanas, pobreza e segregação espacial”. O título indexado delimita “Urbanização”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Eh5wskUcEpg",
+    "material": "historia-video-45683577736b5563457067",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-segregacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Redes urbanas, pobreza e segregação espacial”. O título indexado delimita “Segregação socioespacial e urbanização”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "gsxN0CNxIOk",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-segregacao",
+        "decisao": "rejeitada",
+        "motivo": "A definição adicional repete o recorte sem cobrir redes urbanas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "5eFW9H7Ib7E",
+    "material": "historia-video-3565465739483749623745",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-terra",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Estrutura fundiária e lutas no campo”. O título indexado delimita “Lei de Terras e grilagem”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "L7J8Ke8_gjs",
+    "material": "historia-video-4c374a384b65385f676a73",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-terra",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Estrutura fundiária e lutas no campo”. O título indexado delimita “Estrutura fundiária brasileira”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "bsybqtxDjyk",
+    "material": "historia-video-62737962717478446a796b",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-campo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Modernização agrícola e relações campo-cidade”. O título indexado delimita “Sistemas agrícolas e modos de produção”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "zbzCfI_QRvc",
+    "material": "historia-video-7a627a4366495f51527663",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-campo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Modernização agrícola e relações campo-cidade”. O título indexado delimita “Revolução Verde no Brasil”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "tl7R7awLMWA",
+    "material": "historia-video-746c37523761774c4d5741",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-campo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Modernização agrícola e relações campo-cidade”. O título indexado delimita “Relação campo-cidade”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ErerfC2F9Lg",
+    "material": "historia-video-4572657266433246394c67",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-fabrica",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Fordismo, toyotismo e mudanças no trabalho”. O título indexado delimita “Taylorismo, fordismo e toyotismo”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "PsGjen53p1g",
+    "material": "historia-video-5073476a656e3533703167",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-fabrica",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Outra abordagem em “Fordismo, toyotismo e mudanças no trabalho”. O título indexado delimita “Modelos de produção industrial para o ENEM”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "QGvwWyP1S4o",
+    "material": "historia-video-514776775779503153346f",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-globalizacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Globalização e reorganização produtiva”. O título indexado delimita “Globalização”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "2L0icB50qYM",
+    "material": "historia-video-324c30696342353071594d",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-globalizacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Globalização e reorganização produtiva”. O título indexado delimita “Capitalismo e divisão internacional do trabalho”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "XuBktCcpi84",
+    "material": "historia-video-5875426b74436370693834",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-midia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Comunicação de massa e cultura digital”. O título indexado delimita “Cultura popular e cultura de massa”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "eCTDJMRg928",
+    "material": "historia-video-654354444a4d5267393238",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-midia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Comunicação de massa e cultura digital”. O título indexado delimita “Indústria cultural e Escola de Frankfurt”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "fherepyg2-g",
+    "material": "historia-video-6668657265707967322d67",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-natureza",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Sociedades e apropriação da natureza”. O título indexado delimita “História ambiental do Brasil desde a Independência”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "HX13IX_4290",
+    "material": "historia-video-4858313349585f34323930",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-natureza",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Sociedades e apropriação da natureza”. O título indexado delimita “Apropriação da natureza pelas sociedades”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ljf0p7Exlok",
+    "material": "historia-video-6c6a6630703745786c6f6b",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-energia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Mineração e fontes de energia no Brasil”. O título indexado delimita “História do petróleo no Brasil”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "BKk-4bj4awc",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-energia",
+        "decisao": "rejeitada",
+        "motivo": "Panorama energético sem mudança histórica identificável."
+      }
+    ]
+  },
+  {
+    "youtubeId": "sD2QXPFjPbk",
+    "material": null,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "historia-energia",
+        "decisao": "pendente",
+        "motivo": "O recorte reúne recursos e comunicação sem precisar efeitos locais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "j2btPAQEfA4",
+    "material": null,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "historia-aguas",
+        "decisao": "rejeitada",
+        "motivo": "Descrição hidrográfica sem indicação de usos históricos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "iWdIVhaWDWc",
+    "material": "historia-video-6957644956686157445763",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-aguas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Usos da água e transformação das bacias”. O título indexado delimita “Hidrelétricas na Amazônia”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "28B5SPFf9Yg",
+    "material": "historia-video-3238423553504666395967",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-poluicao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Industrialização e problemas atmosféricos”. O título indexado delimita “Poluição atmosférica”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "sHyFNzy5Uyg",
+    "material": "historia-video-734879464e7a7935557967",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-sustentabilidade",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao tema em “Sustentabilidade e políticas ambientais”. O título indexado delimita “Conferências ambientais e COPs”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ylguAe_qWJA",
+    "material": "historia-video-796c677541655f71574a41",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-sustentabilidade",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Sustentabilidade e políticas ambientais”. O título indexado delimita “Desenvolvimento sustentável”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "WRhtWXWnYSQ",
+    "material": "historia-video-575268745758576e595351",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-conservacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Território e políticas de conservação no Brasil”. O título indexado delimita “Políticas ambientais no Brasil”."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Rob5EIP0xJA",
+    "material": "historia-video-526f623545495030784a41",
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "historia-conservacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte específico em “Território e políticas de conservação no Brasil”. O título indexado delimita “Unidades de conservação e povos tradicionais na Amazônia”."
+      }
+    ]
+  }
+]
