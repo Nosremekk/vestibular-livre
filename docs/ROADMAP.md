@@ -68,3 +68,7 @@ A [curadoria parcial](reports/11c-curadoria-biologia.md) avaliou 12 possibilidad
 ## 11C.1 — Avaliação do lote externo de Biologia
 
 [Curadoria documental concluída](reports/11c1-curadoria-biologia.md) para as 230 candidatas. Dos 119 tópicos, 115 têm vídeo e quatro têm somente leitura. Permanecem 17 candidatas em revisão, 101 pareceres de suficiência parcial e a conferência audiovisual. Os filtros, questões e PDFs das etapas 11D e 11E permanecem inalterados.
+
+## 12A — História e fontes de Ciências Humanas
+
+[Auditoria curricular](reports/12a-historia.md) com 100 tópicos de História, 43 das 48 unidades de Humanas vinculadas e cinco reservadas a Geografia física. Os dez documentos do primeiro dia foram conferidos sem importar questões. A etapa 12B poderá usar o [roteiro de pesquisa externa](../research/enem/12a-topicos.md).

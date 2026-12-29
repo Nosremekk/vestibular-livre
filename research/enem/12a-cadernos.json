@@ -1,0 +1,127 @@
+[
+  {
+    "ano": 2022,
+    "modalidade": "regular nacional impressa",
+    "dia": 1,
+    "caderno": 1,
+    "cor": "azul",
+    "consulta": "2026-12-29",
+    "faixa": [
+      46,
+      90
+    ],
+    "paginasIniciais": [
+      21,
+      31
+    ],
+    "anuladas": [],
+    "prova": {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2022_PV_impresso_D1_CD1.pdf",
+      "sha256": "4aafd3567873578507f2bd47970c71d701c3db776654188b7d597e7284303adc"
+    },
+    "gabarito": {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2022_GB_impresso_D1_CD1.pdf",
+      "sha256": "023dda43b3b4e7b275d7155d9d856451dc14d607f891601c65f9a0fcc3c8ed7e"
+    }
+  },
+  {
+    "ano": 2023,
+    "modalidade": "regular nacional impressa",
+    "dia": 1,
+    "caderno": 1,
+    "cor": "azul",
+    "consulta": "2026-12-29",
+    "faixa": [
+      46,
+      90
+    ],
+    "paginasIniciais": [
+      20,
+      31
+    ],
+    "anuladas": [],
+    "prova": {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2023_PV_impresso_D1_CD1.pdf",
+      "sha256": "8f0f7ff3ae3bdf64754fdc48d7c79bad696b053f80d3083373580dc48b484fc8"
+    },
+    "gabarito": {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2023_GB_impresso_D1_CD1.pdf",
+      "sha256": "d01f0ca9e0855b69428cf0942585259d046a2d63706568fa73a1efefb760d5c1"
+    }
+  },
+  {
+    "ano": 2024,
+    "modalidade": "regular nacional impressa",
+    "dia": 1,
+    "caderno": 1,
+    "cor": "azul",
+    "consulta": "2026-12-29",
+    "faixa": [
+      46,
+      90
+    ],
+    "paginasIniciais": [
+      20,
+      31
+    ],
+    "anuladas": [],
+    "prova": {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D1_CD1.pdf",
+      "sha256": "b0adc1dc79a002aba36f725f1ef792cf53e47ff75ee012638ef34a4e6fbb18f5"
+    },
+    "gabarito": {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D1_CD1.pdf",
+      "sha256": "673d3d060156d6ad610ecf96c3dd0b8c61f361e16c57860c4ca5b5fecc8be050"
+    }
+  },
+  {
+    "ano": 2025,
+    "modalidade": "regular nacional impressa",
+    "dia": 1,
+    "caderno": 1,
+    "cor": "azul",
+    "consulta": "2026-12-29",
+    "faixa": [
+      46,
+      90
+    ],
+    "paginasIniciais": [
+      22,
+      31
+    ],
+    "anuladas": [],
+    "prova": {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_PV_impresso_D1_CD1.pdf",
+      "sha256": "a0f19f878d4ef3ba94c3e0f5ef9e57c13fb046d4bb362f72651898b473ddb7c8"
+    },
+    "gabarito": {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_GB_impresso_D1_CD1.pdf",
+      "sha256": "583ac1950cd1927c42c971c270f96c0e33816844084fd5866a13bf94d8e08a81"
+    }
+  },
+  {
+    "ano": 2026,
+    "modalidade": "regular nacional impressa",
+    "dia": 1,
+    "caderno": 1,
+    "cor": "azul",
+    "consulta": "2026-12-29",
+    "faixa": [
+      46,
+      90
+    ],
+    "paginasIniciais": [
+      21,
+      31
+    ],
+    "anuladas": [],
+    "prova": {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2026_PV_impresso_D1_CD1.pdf",
+      "sha256": "a3619d4d70cf62e47c07a5b53d3319de8b34d5766a90e0e690db5a2c2647d9ea"
+    },
+    "gabarito": {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2026_GB_impresso_D1_CD1.pdf",
+      "sha256": "fa646f7a4ba5a43e1202f720572092b70d225eca420bed891153e93c3f6c887e"
+    }
+  }
+]

@@ -57,7 +57,7 @@ const gabarito = z.discriminatedUnion('situacao', [
 const esquema = z.strictObject({
   vestibulares: tabela(nomeado),
   edicoes: tabela({ ...nomeado, vestibular: id, curricular: z.literal(true).optional(), ano: z.int().min(1000).max(9999).optional() }),
-  disciplinas: tabela(nomeado),
+  disciplinas: tabela({ ...nomeado, area: id.optional() }),
   eixos: tabela({ ...nomeado, disciplina: id }),
   topicos: tabela({
     ...nomeado, disciplina: id, eixo: id, pai: id.optional(),
@@ -72,7 +72,7 @@ const esquema = z.strictObject({
     caderno: caderno.optional(),
   }),
   objetos: tabela({
-    ...nomeado, disciplina: id, grupo: texto, fonte: referencia,
+    ...nomeado, disciplina: id.optional(), area: id.optional(), grupo: texto, fonte: referencia,
     revisao: z.enum(['mapeado', 'pendente']), justificativa: texto.optional(),
   }),
   cobertura: cobertura.array(),
@@ -155,7 +155,14 @@ export function validar(entrada: unknown): Catalogo {
   for (const d of dados.documentos) conferir('edicoes', d.edicao)
   exigirUnicos(dados.edicoes.filter(e => e.curricular).map(e => e.vestibular), 'edição curricular')
   for (const eixo of dados.eixos) conferir('disciplinas', eixo.disciplina)
-  for (const objeto of dados.objetos) conferir('disciplinas', objeto.disciplina)
+  const areaDisciplina = new Map(dados.disciplinas.map(d => [d.id, d.area]))
+  for (const objeto of dados.objetos) {
+    if (!!objeto.disciplina === !!objeto.area) throw Error('Informe disciplina ou área em ' + objeto.id)
+    if (objeto.disciplina) conferir('disciplinas', objeto.disciplina)
+    if (objeto.area && !dados.competencias.some(c =>
+      c.area === objeto.area && c.fonte.documento === objeto.fonte.documento
+    )) throw Error('Área sem competência na fonte de ' + objeto.id)
+  }
   for (const t of dados.topicos) {
     conferir('eixos', t.eixo)
     if (!dados.eixos.some(e => e.id === t.eixo && e.disciplina === t.disciplina)) {
@@ -182,7 +189,8 @@ export function validar(entrada: unknown): Catalogo {
     habilidades.set(h.id, edicao)
   }
   exigirUnicos(dados.habilidades.map(h => [h.fonte.documento, areas.get(h.competencia), h.codigo].join('/')), 'habilidades')
-  const disciplinaObjeto = new Map(dados.objetos.map(o => [o.id, o.disciplina]))
+  const areaHabilidade = new Map(dados.habilidades.map(h => [h.id, areas.get(h.competencia)]))
+  const porObjeto = new Map(dados.objetos.map(o => [o.id, o]))
   const disciplinaTopico = new Map(dados.topicos.map(t => [t.id, t.disciplina]))
   const objetos = new Map(dados.objetos.map(o => [o.id, edicaoDa(o.fonte)]))
   const mapeados = new Set<string>()
@@ -196,13 +204,19 @@ export function validar(entrada: unknown): Catalogo {
     if (ids.some(id => habilidades.get(id) !== c.edicao)) {
       throw Error('Habilidade de outra edição em ' + c.id)
     }
+    const disciplina = disciplinaTopico.get(c.topico)!
+    const area = areaDisciplina.get(disciplina)
+    if (area && ids.some(id => areaHabilidade.get(id) !== area)) {
+      throw Error('Habilidade de outra área em ' + c.id)
+    }
     if (c.origem === 'programa') {
       conferir('objetos', c.objeto)
       if (objetos.get(c.objeto) !== c.edicao) throw Error('Objeto de outra edição em ' + c.id)
       if (c.tratamento === 'desdobramento' && !c.justificativa) {
         throw Error('Desdobramento sem justificativa em ' + c.id)
       }
-      if (disciplinaObjeto.get(c.objeto) !== disciplinaTopico.get(c.topico)) {
+      const objeto = porObjeto.get(c.objeto)!
+      if (objeto.area ? objeto.area !== area : objeto.disciplina !== disciplina) {
         throw Error('Objeto de outra disciplina em ' + c.id)
       }
       const par = c.objeto + '/' + c.topico
@@ -350,9 +364,15 @@ export function validar(entrada: unknown): Catalogo {
 
 // Recebe um catálogo validado. Apenas objetos do documento selecionado entram na base.
 export function coberturaDocumental(dados: Catalogo, documento: string, disciplina?: string) {
-  const objetos = dados.objetos.filter(o => o.fonte.documento === documento && (!disciplina || o.disciplina === disciplina))
+  const area = dados.disciplinas.find(d => d.id === disciplina)?.area
+  const objetos = dados.objetos.filter(o => o.fonte.documento === documento &&
+    (!disciplina || o.disciplina === disciplina || (area && o.area === area)))
+  // Em anexo comum, conte apenas os vínculos da disciplina solicitada.
+  const topicos = new Set(dados.topicos.filter(t => t.disciplina === disciplina).map(t => t.id))
+  const vinculados = new Set(dados.cobertura.flatMap(c =>
+    c.origem === 'programa' && topicos.has(c.topico) ? [c.objeto] : []))
   const total = objetos.length
-  const mapeados = objetos.filter(o => o.revisao === 'mapeado').length
+  const mapeados = objetos.filter(o => disciplina ? vinculados.has(o.id) : o.revisao === 'mapeado').length
   return { total, mapeados, percentual: total ? 100 * mapeados / total : null }
 }
 

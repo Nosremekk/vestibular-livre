@@ -4,9 +4,11 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 ## Beta v0.1.0-beta.1
 
-O ENEM tem currículos de Matemática, Física, Química e Biologia. As quatro disciplinas oferecem prática por tópico. A revisão audiovisual permanece pendente. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
+O ENEM tem currículos de Matemática, Física, Química, Biologia e História. As quatro primeiras disciplinas oferecem prática por tópico. A revisão audiovisual permanece pendente. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
 
 ## Estado do projeto
+
+[História do ENEM 2026](research/enem/historia-2026.md) está disponível em `/enem/historia/` com 19 eixos, 100 tópicos e progresso local. A [auditoria de Humanas](docs/reports/12a-historia.md) identificou 48 unidades compartilháveis, 43 com recorte histórico. Aulas e questões de História ainda não estão cadastradas. A pesquisa externa pode usar o [roteiro por tópico](research/enem/12a-topicos.md).
 
 [Biologia do ENEM 2026](research/enem/biologia-2026.md) está disponível em `/enem/biologia/` com as 71 unidades documentais mapeadas, 24 eixos e 119 tópicos. A [curadoria de Biologia](docs/reports/11c1-curadoria-biologia.md) reúne 192 vídeos em 115 tópicos e 15 leituras em 14 tópicos. Quatro tópicos têm somente leitura. A [avaliação por tópico](research/enem/11c1-materiais.md) indica suficiência audiovisual prevista em 14 casos e parcial em 101. Consulte as [questões por tema](research/enem/11d-distribuicao.md) e as [cinco listas referenciais](docs/reports/11e-listas-biologia.md).
 

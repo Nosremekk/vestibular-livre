@@ -26,7 +26,9 @@ O [catálogo](../data/catalogo.json) reúne entidades globais. O [esquema execut
 
 O campo opcional `edicoes[].curricular` recebe true em no máximo uma edição por exame e exige cobertura. Omitir nas demais. Sem essa marca, o vestibular fica em preparação. A ordem do JSON não define a vigência.
 
-`topicos[].eixo` referencia `eixos[].id` da mesma disciplina. Os nomes continuam editáveis. Não recalcular IDs ao alterar títulos. O tópico conserva seu ID original nas rotas e no progresso. `objetos[].disciplina` delimita a auditoria do anexo e deve concordar com o tópico associado.
+`topicos[].eixo` referencia `eixos[].id` da mesma disciplina. Os nomes continuam editáveis. Não recalcular IDs ao alterar títulos. O tópico conserva seu ID original nas rotas e no progresso. Cada objeto exige exatamente um escopo. Use `disciplina` nos anexos disciplinares anteriores, com correspondência exata ao tópico. Para anexo compartilhado, use `area` no objeto e na disciplina. O objeto exige competência da mesma área no documento. Os vínculos da disciplina com área só aceitam habilidades dessa área.
+
+A revisão global do objeto considera todas as disciplinas. Com filtro disciplinar, `coberturaDocumental` inclui no denominador os objetos próprios e os comuns à área. Somente vínculos de programa com tópicos da disciplina contam no numerador. Sem filtro, cada objeto conta uma vez mesmo que haja vários recortes.
 
 `competencias[].area` identifica a área da matriz. Habilidades herdam a área pela competência. O código é único por documento e área dentro de cada coleção, permitindo H1 e C1 em distintas áreas. Física, Química e Biologia compartilham os mesmos descritores de Natureza. Preserve esse conjunto nas expansões. A interpretação de vínculos continua em cobertura.
 
@@ -121,3 +123,9 @@ Os IDs foram preservados. As fontes de programa passaram dos vínculos aos objet
 Em `gabaritos[].resolucao`, a alternativa calculada `resposta` deve coincidir com a oficial. Pode faltar apenas em rascunhos legados. Para `revisada`, exija também `revisaoMatematica`, referência ao parecer independente. Para `aprovada`, exija ainda `aprovacaoEditorial`, referência distinta. Usar identificadores públicos sem dados pessoais. A validação não comprova a identidade dos revisores. Ao editar o raciocínio ou alterar a fonte, retornar a gerada, retirar pareceres anteriores e repetir a revisão.
 
 O índice de distribuição `data/integrais.json` começa vazio, separado do catálogo. Cada ID de lista aponta para a sequência de questões, o hash do PDF e a data limite de uso conforme o [procedimento de promoção](LIST_GENERATION.md). As evidências jurídicas permanecem privadas.
+
+## Pesquisa de História
+
+O [inventário 12A](../research/enem/12a-topicos.json) mantém os campos de 11A. Em cada tópico, `interdisciplinaridade` identifica diálogos possíveis, `possibilidade` indica o tipo de recurso que poderia ser compartilhado e `reutilizacao` aponta hipóteses concretas por ID. Esses campos não ativam outras disciplinas nem publicam materiais.
+
+O [esquema 12A](../research/enem/12a-candidatas.schema.json) exige título e canal documentados. Sem esses dados, aguarde identificação antes do envio. Use `null` para professor ou instituição desconhecidos, `[]` para capítulos ausentes. Título indexado ou traduzido exige ressalva na evidência. Uma entrada por vídeo, com escopo, prioridade e capítulos por associação. Na recepção, além do esquema, cruzar cada tópico com o inventário, o ID com a URL, verificar duplicidades e registrar o que foi efetivamente consultado.

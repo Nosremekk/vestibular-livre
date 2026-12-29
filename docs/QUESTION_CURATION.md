@@ -4,8 +4,8 @@ O [índice histórico](../research/enem/questoes.md) registra onde localizar cad
 
 ## Seleção dos documentos
 
-1. Abra a edição no [acervo de provas e gabaritos do Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/). Procure o segundo dia da aplicação regular impressa nacional. Exclua aplicações regionais, digitais, reaplicações, PPL e versões adaptadas.
-2. Use um único caderno de referência por edição, modalidade e dia. De 2022 a 2026 foi o 7 azul. Confira o cabeçalho da seção, a capa, os rodapés, a área, a faixa numérica e o cabeçalho do gabarito. Uma cor diferente pode reordenar itens. Não faça uma segunda importação por cor nem associe números de cadernos diferentes sem uma correspondência oficial.
+1. Abra a edição no [acervo de provas e gabaritos do Inep](https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/). Procure o dia correspondente à área na aplicação regular impressa nacional. Exclua aplicações regionais, digitais, reaplicações, PPL e versões adaptadas.
+2. Use um único caderno de referência por edição, modalidade e dia. De 2022 a 2026, usamos o 7 azul no segundo dia e conferimos o 1 azul no primeiro. Confira o cabeçalho da seção, a capa, os rodapés, a área, a faixa numérica e o cabeçalho do gabarito. Uma cor diferente pode reordenar itens. Não faça uma segunda importação por cor nem associe números de cadernos diferentes sem uma correspondência oficial.
 3. Salve o par em diretório temporário fora do repositório com os nomes originais. Registre os endereços dos links efetivamente publicados, data e SHA-256. Confira retificações no acervo. Se o conteúdo mudar, interrompa a atualização, compare as versões e documente a alteração antes de substituir o hash.
 4. Só inclua código de item após confirmar a correspondência oficial. O número impresso e o ID interno não são códigos do Inep. Não houve necessidade de consultar microdados para construir este índice. Não importe registros de participantes.
 
@@ -77,3 +77,21 @@ Na [revisão de Química](../research/enem/10d-questoes.md), cruzamos a triagem 
 3. Conte separadamente itens com principal na disciplina, itens acessíveis apenas com secundários e itens ainda sem vínculo. Confira a união por ID, as anulações e a seleção com outras disciplinas. Os totais por eixo com secundários não são aditivos.
 
 Na [revisão de Biologia](reports/11d-questoes-biologia.md), a coincidência de número em edições diferentes revelou um erro de triagem. Se o original contradisser o tema anotado, registrar edição, página, operação exigida e correção. Manter a fotografia anterior da pesquisa e atualizar a ficha anual, o vínculo do mesmo ID e as distribuições afetadas. Para regenerar o recorte vigente, execute `python scripts/audit/enem_biologia.py /caminho/matriz_referencia.pdf --gerar` e revise o diff. Compare o [inventário](../research/enem/11d-questoes.json) com a [distribuição](../research/enem/11d-distribuicao.md), contando cada ID uma vez por filtro.
+
+## Ciências Humanas no primeiro dia
+
+O [inventário dos cadernos](../research/enem/12a-cadernos.json) preserva URL, data, SHA-256 e faixa do azul 1 regular nacional por ano. Confira esses hashes antes de reaproveitar os arquivos. No primeiro dia há opções de língua estrangeira com numeração repetida, redação e Linguagens. Restrinja a leitura ao intervalo de Humanas identificado pela capa. No segundo dia, Natureza antecede Matemática. Não filtrar futuros documentos pelo ano e tipo sem o dia.
+
+```sh
+ano=2026
+pasta=/caminho/dos/originais
+python scripts/audit/questoes_enem.py "$ano" \
+  "$pasta/${ano}_PV_impresso_D1_CD1.pdf" \
+  "$pasta/${ano}_GB_impresso_D1_CD1.pdf" --area humanas
+```
+
+A saída temporária inclui somente metadados e chave por item. Não usar `--conferir` com o catálogo até a importação autorizada. O indicador `paginasIniciais` do inventário registra as páginas onde começam a primeira e a última questão da faixa. Antes de importar, revisar visualmente limites, colunas, imagens e fontes. A identificação do ano em texto de capa é incompleta em 2023.
+
+Na futura triagem, registrar por ID o comando, o conhecimento indispensável e a operação requerida. Uma fonte antiga pode exigir interpretação espacial ou argumentativa sem depender de contexto histórico adicional. Distinguir mudança no tempo e crítica documental, produção do espaço, análise de argumentos e conceitos, relações sociais e instituições. Justificar a escolha com a operação usada para descartar distratores. Não deduzir uma habilidade oficial do assunto.
+
+O parâmetro opcional `--pareceres` aceita por ID `disciplinas` e `motivo`. Usar os rótulos de triagem `historia`, `geografia`, `filosofia` e `sociologia`, sem criar currículos. Exigir justificativa para cada disciplina indispensável. Sem evidência, deixar o item pendente. Conservar um único ID, documento e gabarito por item, com pareceres locais de espera curricular ou ambiguidade. Na classificação futura, preservar os vínculos anteriores, deduplicar por ID e manter pendências e anulações fora da prática correspondente.

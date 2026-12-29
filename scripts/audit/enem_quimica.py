@@ -29,7 +29,7 @@ def segmentar(paginas):
 
 
 def conferir(dados, matriz, paginas):
-    objetos = [o for o in dados["objetos"] if o["disciplina"] == "quimica"
+    objetos = [o for o in dados["objetos"] if o.get("disciplina") == "quimica"
                and o["fonte"]["documento"] == matriz]
     esperados = list(segmentar(paginas))
     if not esperados or [(o["grupo"], o["nome"], o["fonte"]["localizador"]) for o in objetos] != esperados:

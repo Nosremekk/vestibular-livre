@@ -75,3 +75,11 @@ Quando o mantenedor recuperar metadados, preserve o inventário da rodada anteri
 Na [revisão de Biologia](reports/11c1-curadoria-biologia.md), cada vínculo recebeu um parecer próprio. Confronte o escopo indexado com a operação exigida no roteiro curricular. Não atribua ao vídeo um assunto que só aparece nos termos usados na busca. Um resultado traduzido pode orientar um rótulo funcional em português. Preserve a forma indexada e a autoria declarada na pesquisa. Se houver apenas o nome do canal, use o canal como crédito sem inferir quem apresentou a aula.
 
 O mesmo vídeo pode ser adequado para um tópico e insuficientemente documentado para outro. Preserve as decisões recusadas e pendentes na pesquisa e publique apenas os vínculos aceitos. Uma leitura pode suprir parte da lacuna de estudo sem mudar a suficiência audiovisual. Em saúde, priorize a compreensão conceitual e as fontes públicas. Reserve conteúdos que envolvam intervenções de emergência para revisão especializada.
+
+## Critérios historiográficos para Humanas
+
+- Documentar formação e experiência docente quando disponíveis. Conferir a adequação da linguagem e o trabalho com fontes no ensino médio. Reputação, audiência ou alinhamento político presumido não decidem inclusão ou recusa.
+- Identificar autor, época, público, lugar de produção e finalidade de fontes escritas, visuais, materiais e orais. Distinguir o que o vestígio permite observar, a inferência do historiador e a interpretação proposta em aula.
+- Verificar cronologia, diversidade regional, sujeitos históricos e mudanças no sentido das categorias. Evitar projetar Estados, fronteiras, identidades ou direitos atuais sobre outros contextos. Recusar explicações deterministas ou que apaguem a atuação dos grupos estudados.
+- Em controvérsias, registrar tese, evidências, bibliografia historiográfica, objeções e limites do consenso. Buscar perspectivas pertinentes, inclusive dos grupos afetados. Alegações sem base documental e negação de fatos demonstrados não recebem peso equivalente por mera simetria.
+- Registrar no parecer os trechos ou capítulos sustentados pelas fontes, possíveis anacronismos, lacunas e divergências. Se os metadados não permitirem julgar o tratamento de uma controvérsia, reservar para revisão antes de indicar.

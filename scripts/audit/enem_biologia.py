@@ -39,7 +39,7 @@ def segmentar(paginas):
 
 
 def conferir(dados, matriz, paginas):
-    objetos = [o for o in dados["objetos"] if o["disciplina"] == "biologia"
+    objetos = [o for o in dados["objetos"] if o.get("disciplina") == "biologia"
                and o["fonte"]["documento"] == matriz]
     if not objetos or objetos != list(segmentar(paginas)):
         raise ValueError("Rever unidades, ordem, localizadores e revisão nas páginas 20–21")
