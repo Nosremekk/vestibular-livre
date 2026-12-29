@@ -61,7 +61,7 @@ test('seleciona os vínculos de Química sem duplicar os itens de Física', () =
     'enem-2025-regular-dia2-azul-125', 'enem-2026-regular-dia2-azul-108',
   ])
   const misto = filtrar(banco, { disciplinas: ['matematica', 'fisica', 'quimica'], secundarios: true })
-  assert.equal(misto.length, 361)
+  assert.equal(misto.length, 362)
   assert.equal(new Set(misto.map(q => q.id)).size, misto.length)
   const f = { anos: [2025], topicos: ['quimica-rendimento'], secundarios: true }
   assert.deepEqual(filtrar(banco, { ...f, disciplinas: ['fisica'] }), [])

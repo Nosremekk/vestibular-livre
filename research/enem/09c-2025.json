@@ -11,14 +11,14 @@
       "biologia"
     ],
     "motivo": "Transferência gênica e metabolismo.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2025-regular-dia2-azul-93": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Impermeabilização de penas por secreção.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2025-regular-dia2-azul-94": {
     "disciplinas": [
@@ -39,28 +39,28 @@
       "biologia"
     ],
     "motivo": "Origem alimentar das toxinas.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2025-regular-dia2-azul-97": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Resposta imune induzida por antígeno.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2025-regular-dia2-azul-98": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Competição com espécie invasora.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2025-regular-dia2-azul-99": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Adaptações a biomas secos.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2025-regular-dia2-azul-100": {
     "disciplinas": [
@@ -74,28 +74,28 @@
       "biologia"
     ],
     "motivo": "Reflexo pupilar na baixa iluminação.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2025-regular-dia2-azul-102": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Prevenção da intoxicação por toxina visceral.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "ambigua"
   },
   "enem-2025-regular-dia2-azul-103": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Função de organelas na digestão intracelular.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2025-regular-dia2-azul-104": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Fixação de carbono por vegetais.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2025-regular-dia2-azul-105": {
     "disciplinas": [
@@ -103,7 +103,8 @@
       "quimica"
     ],
     "motivo": "Relacionar aquecimento à solubilidade de oxigênio e ao impacto na vida aquática.",
-    "revisao": "classificada"
+    "revisao": "classificada",
+    "pendenciaBiologia": "O efeito pedido é a mudança de solubilidade de um gás com a temperatura. Não se exige inferir resposta de organismos nem há aporte de nutrientes que justifique eutrofização."
   },
   "enem-2025-regular-dia2-azul-106": {
     "disciplinas": [
@@ -117,7 +118,7 @@
       "biologia"
     ],
     "motivo": "Herança de padrões fenotípicos.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2025-regular-dia2-azul-108": {
     "disciplinas": [
@@ -145,14 +146,14 @@
       "biologia"
     ],
     "motivo": "Eutrofização por excesso de nutrientes.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2025-regular-dia2-azul-112": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Vitamina A e visão.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "ambigua"
   },
   "enem-2025-regular-dia2-azul-113": {
     "disciplinas": [
@@ -179,8 +180,8 @@
     "disciplinas": [
       "biologia"
     ],
-    "motivo": "Sucessão e espécies pioneiras.",
-    "revisao": "aguardando-curriculo"
+    "motivo": "Distribuição geográfica restrita e endemismo.",
+    "revisao": "classificada"
   },
   "enem-2025-regular-dia2-azul-117": {
     "disciplinas": [
@@ -229,7 +230,7 @@
       "biologia"
     ],
     "motivo": "Papel da água na fotossíntese oxigênica.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2025-regular-dia2-azul-124": {
     "disciplinas": [
@@ -271,8 +272,8 @@
     "disciplinas": [
       "biologia"
     ],
-    "motivo": "Associação entre agentes biológicos e doenças.",
-    "revisao": "aguardando-curriculo"
+    "motivo": "Identificação do hospedeiro intermediário de uma verminose.",
+    "revisao": "classificada"
   },
   "enem-2025-regular-dia2-azul-130": {
     "disciplinas": [

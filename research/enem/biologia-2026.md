@@ -63,11 +63,11 @@ As páginas 8–10 permitem conferir a distribuição oficial das 30 habilidades
 | Ciclos e poluição | Relacionar organismos, reservatórios, teias e efeitos da contaminação. | O ciclo físico da água e as transformações de contaminantes são bases possíveis. Verificar o papel dos seres vivos. |
 | Radiações | Avaliar risco ambiental no contexto das neoplasias. | A interação física com a matéria precisa de contexto sobre danos celulares. |
 
-O [JSON para pesquisa](11a-topicos.json) indica 12 materiais já existentes a examinar. Cada hipótese tem um ID e uma pergunta de escopo. Não houve alteração em materiais, prioridade ou revisão.
+O [JSON para pesquisa](11a-topicos.json) indica 12 materiais já existentes a examinar. Cada hipótese tem um ID e uma pergunta de escopo. Na 11A não houve alteração em materiais, prioridade ou revisão. Veja a [avaliação posterior](11c-materiais.md).
 
 ## Recorte de questões para revisão futura
 
-O [inventário](11a-questoes.json) cruza as fichas anuais da triagem 09C com os 225 itens únicos de Natureza no catálogo. Os motivos vêm das fichas anteriores. As chaves apontam para o gabarito já cadastrado.
+O [inventário histórico da 11A](11a-questoes.json) cruza as fichas anuais da triagem 09C com os 225 itens únicos de Natureza no catálogo. Os motivos vêm das fichas anteriores. As chaves apontam para o gabarito já cadastrado.
 
 | Ano | Somente Biologia | Também Química | Total | Anuladas |
 | --- | ---: | ---: | ---: | ---: |
@@ -78,9 +78,9 @@ O [inventário](11a-questoes.json) cruza as fichas anuais da triagem 09C com os 
 | 2026 | 15 | 1 | 16 | 0 |
 | **Total** | **78** | **8** | **86** | **1** |
 
-A questão 123 de 2025 permanece anulada. Dos oito itens compartilhados, sete já têm classificação em Química. A questão 107 de 2024 permanece pendente e exige distinguir condicionantes de acidez da fisiologia digestiva. O estado no catálogo diz respeito à questão global. Nenhum dos 86 itens recebeu classificação de Biologia.
+A [revisão de 11D](11d-distribuicao.md) corrigiu 2024/103 para Física e classificou 2024/107 em digestão. O [recorte vigente](11d-questoes.json) conserva 85 itens na triagem de Biologia. A questão 123 de 2025 permanece anulada.
 
-Na futura leitura dos originais, verificar se há suporte suficiente para casos de transcrição reversa, micronúcleos, micronutrientes ligados à visão e comportamento reprodutivo. Esses recortes aparecem na triagem e não têm tópico autônomo. Conferir o raciocínio central antes de usar um tópico amplo ou propor novo desdobramento. Manter um único ID nas intersecções, inclusive em questões que combinem solubilidade com vida aquática ou combustão com fotossíntese.
+As [decisões por item](../../docs/reports/11d-questoes-biologia.md) separam lacunas curriculares de contextos resolvidos por outra disciplina.
 
 ## Reprodução da conferência
 
@@ -92,4 +92,4 @@ npm run verify
 python -m unittest discover -s tests -p 'test_*.py' -v
 ```
 
-O script rejeita um hash divergente, verifica a numeração e os pares de competência e habilidade e compara grupo, frase, ordem, localização, ID e mapeamento. Confere também o Markdown e o recorte de questões. Após revisar o JSON e as fontes, use `--gerar` para atualizar esses dois derivados. Os testes cotejam o roteiro com a navegação. A revisão pedagógica independente permanece necessária.
+O script rejeita um hash divergente, verifica a numeração e os pares de competência e habilidade e compara grupo, frase, ordem, localização, ID e mapeamento. Confere também o Markdown do roteiro de tópicos e o recorte vigente de questões da 11D. O JSON histórico da 11A não é regenerado. Após revisar o JSON e as fontes, use `--gerar` para atualizar esses dois derivados. Os testes cotejam o roteiro com a navegação. A revisão pedagógica independente permanece necessária.

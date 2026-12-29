@@ -7,11 +7,11 @@ import { apresentar, filtrar, ordenar, predefinida, resumo } from '../src/lib/li
 
 const banco = montarBanco(catalogo)
 
-test('restringe a prática às 361 questões válidas e classificadas', () => {
-  assert.equal(banco.questoes.length, 361)
-  assert.equal(new Set(banco.questoes.map(q => q.id)).size, 361)
+test('restringe a prática às 433 questões válidas e classificadas', () => {
+  assert.equal(banco.questoes.length, 433)
+  assert.equal(new Set(banco.questoes.map(q => q.id)).size, 433)
   assert.deepEqual(banco.vestibulares.map(v => v.id), ['enem'])
-  assert.deepEqual(banco.disciplinas.map(d => d.id), ['matematica', 'fisica', 'quimica'])
+  assert.deepEqual(banco.disciplinas.map(d => d.id), ['matematica', 'fisica', 'quimica', 'biologia'])
   assert.equal(filtrar(banco, { anos: [] }).length, 0)
   assert.equal(filtrar(banco, { vestibulares: ['unesp'] }).length, 0)
   const excluidas = catalogo.gabaritos.filter(g => g.situacao === 'anulada').map(g => g.questao)
@@ -111,24 +111,29 @@ test('confere resposta e exige registros separados de revisão e aprovação', (
 test('seleção de Natureza combina áreas, eixos, anos e vínculos sem duplicação', () => {
   const fisica = filtrar(banco, { disciplinas: ['fisica'] })
   const matematica = filtrar(banco, { disciplinas: ['matematica'] })
-  assert.equal(fisica.length, 74)
+  assert.equal(fisica.length, 75)
   assert.equal(matematica.length, 220)
   const misto = filtrar(banco, { disciplinas: ['matematica', 'fisica'], secundarios: true })
   assert.deepEqual(new Set(misto), new Set([...matematica, ...fisica]))
-  assert.equal(misto.length, 294)
+  assert.equal(misto.length, 295)
   const restrito = filtrar(banco, {
     vestibulares: ['enem'], anos: [2025], disciplinas: ['fisica'],
     eixos: ['fisica-eletrodinamica'], topicos: ['fisica-joule', 'fisica-magnetico'], secundarios: true,
   })
   assert.deepEqual(restrito.map(i => i.id), ['enem-2025-regular-dia2-azul-122'])
   const quimica = filtrar(banco, { disciplinas: ['quimica'] })
-  assert.equal(banco.listas.length, 12)
+  assert.equal(banco.listas.length, 17)
+  const biologia = filtrar(banco, { disciplinas: ['biologia'] })
+  const bio = banco.listas.filter(l => l.id.startsWith('biologia-'))
+  assert.equal(bio.length, 5)
+  assert.equal(new Set(bio.flatMap(l => l.questoes)).size, 40)
   const novas = banco.listas.filter(l => l.id.startsWith('quimica-'))
   assert.equal(novas.length, 4)
   assert.equal(new Set(novas.flatMap(l => l.questoes)).size, 32)
   for (const l of banco.listas) {
     assert.equal(l.questoes.length, 8)
-    const base = l.id.startsWith('quimica-') ? quimica : l.id.startsWith('fisica-') ? fisica : matematica
+    const base = l.id.startsWith('biologia-') ? biologia
+      : l.id.startsWith('quimica-') ? quimica : l.id.startsWith('fisica-') ? fisica : matematica
     assert.ok(l.questoes.every(id => base.some(q => q.id === id)))
   }
 })

@@ -22707,6 +22707,11 @@
           "topico": "quimica-polissacarideos",
           "prioridade": "principal",
           "justificativa": "A descrição nomeia amido, glicogênio e celulose. Verificar ligações, ramificações e funções de reserva ou estrutura, além do metabolismo."
+        },
+        {
+          "topico": "biologia-glicidios",
+          "prioridade": "principal",
+          "justificativa": "A descrição identifica amido, glicogênio e celulose, exemplos de polissacarídeos vegetais e animais."
         }
       ],
       "plataforma": "YouTube"
@@ -22729,6 +22734,11 @@
           "topico": "quimica-proteinas",
           "prioridade": "principal",
           "justificativa": "Proteínas e catálise enzimática estão identificadas. Falta relacionar ligação peptídica, organização espacial e desnaturação."
+        },
+        {
+          "topico": "biologia-proteinas",
+          "prioridade": "complementar",
+          "justificativa": "A catálise enzimática ilustra uma função celular das proteínas."
         }
       ],
       "plataforma": "YouTube"
@@ -22751,6 +22761,11 @@
           "topico": "quimica-proteinas",
           "prioridade": "complementar",
           "justificativa": "Explica catálise e especificidade das enzimas."
+        },
+        {
+          "topico": "biologia-enzimas",
+          "prioridade": "principal",
+          "justificativa": "A descrição relaciona especificidade e catálise enzimática."
         }
       ],
       "plataforma": "YouTube"
@@ -22773,6 +22788,11 @@
           "topico": "quimica-fermentacao",
           "prioridade": "principal",
           "justificativa": "O processo está identificado. Conferir comparação química entre produtos das fermentações alcoólica e lática."
+        },
+        {
+          "topico": "biologia-fermentacao",
+          "prioridade": "principal",
+          "justificativa": "A aula introduz a fermentação como via de obtenção de energia no estudo do metabolismo."
         }
       ],
       "plataforma": "YouTube"
@@ -22795,6 +22815,11 @@
           "topico": "quimica-lipidios",
           "prioridade": "principal",
           "justificativa": "A aula apresenta lipídios como reserva energética. Conferir a influência da insaturação nas propriedades físicas de óleos e gorduras."
+        },
+        {
+          "topico": "biologia-lipidios",
+          "prioridade": "complementar",
+          "justificativa": "A reserva energética é uma função dos lipídios que a descrição explicita."
         }
       ],
       "plataforma": "YouTube"
@@ -23113,6 +23138,11 @@
           "topico": "quimica-ambiente",
           "prioridade": "complementar",
           "justificativa": "Contextualiza tipos de poluição e consequências ambientais."
+        },
+        {
+          "topico": "biologia-poluicao",
+          "prioridade": "complementar",
+          "justificativa": "A descrição situa tipos de poluição e consequências ambientais."
         }
       ],
       "plataforma": "YouTube"
@@ -23757,6 +23787,146 @@
         }
       ],
       "plataforma": "YouTube"
+    },
+    {
+      "id": "leitura-biologia-saneamento",
+      "nome": "Saneamento básico em perguntas e respostas",
+      "autor": "Agência Nacional de Águas e Saneamento Básico",
+      "tipo": "artigo",
+      "endereco": "https://www.gov.br/ana/pt-br/assuntos/saneamento-basico/perguntas-e-respostas",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-saneamento",
+          "prioridade": "complementar",
+          "justificativa": "Distingue abastecimento, esgoto, resíduos e drenagem no contexto brasileiro. A relação com doenças exige complemento."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-desenvolvimento",
+      "nome": "O que é o IDH",
+      "autor": "PNUD Brasil",
+      "tipo": "artigo",
+      "endereco": "https://www.undp.org/pt/brazil/o-que-e-o-idh",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-desenvolvimento",
+          "prioridade": "complementar",
+          "justificativa": "Contrasta renda, saúde e educação com um indicador exclusivamente econômico. Não substitui a leitura de séries de indicadores sanitários."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-aconselhamento",
+      "nome": "Hereditariedade e risco de câncer",
+      "autor": "Instituto Nacional de Câncer",
+      "tipo": "artigo",
+      "endereco": "https://www.gov.br/inca/pt-br/assuntos/causas-e-prevencao-do-cancer/hereditariedade",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-aconselhamento",
+          "prioridade": "complementar",
+          "justificativa": "Exemplifica a diferença entre risco familiar e determinação genética. Falta o processo de decisão informada."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-socorros",
+      "nome": "SAMU 192 e atendimento de urgência",
+      "autor": "Ministério da Saúde",
+      "tipo": "artigo",
+      "endereco": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-socorros",
+          "prioridade": "complementar",
+          "justificativa": "Situa a função do atendimento especializado e quando acioná-lo. Não substitui formação prática."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-imunizacao",
+      "nome": "Vacinação e proteção coletiva",
+      "autor": "Ministério da Saúde",
+      "tipo": "artigo",
+      "endereco": "https://www.gov.br/saude/pt-br/vacinacao",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-imunizacao",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona vacinação à defesa individual e à circulação de agentes infecciosos. A imunização passiva exige complemento."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-infeccoes",
+      "nome": "Dengue",
+      "autor": "Ministério da Saúde",
+      "tipo": "artigo",
+      "endereco": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dengue",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-infeccoes",
+          "prioridade": "complementar",
+          "justificativa": "Distingue vírus e vetor e contextualiza prevenção coletiva no Brasil. Falta o contraste com infecções bacterianas."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-humana",
+      "nome": "Introdução à evolução humana (em inglês)",
+      "autor": "Smithsonian Institution",
+      "tipo": "artigo",
+      "endereco": "https://humanorigins.si.edu/education/introduction-human-evolution",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-humana",
+          "prioridade": "complementar",
+          "justificativa": "Discute ancestralidade comum e evidências de mudanças anatômicas, incluindo o bipedalismo. Leitura complementar em inglês."
+        }
+      ]
     }
   ],
   "questoes": [
@@ -27522,8 +27692,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Controle de vetores de parasitoses."
+        "estado": "classificada",
+        "principal": "biologia-parasitos",
+        "secundarios": [],
+        "justificativa": "Identificar a intervenção comum a duas parasitoses a partir do papel de seus vetores.",
+        "ambiguidade": "A comparação inclui protozoário e verme, por isso o foco é o vetor."
       }
     },
     {
@@ -27623,8 +27796,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Expressão gênica na terapia."
+        "estado": "classificada",
+        "principal": "biologia-expressao",
+        "secundarios": [
+          "biologia-sintese"
+        ],
+        "justificativa": "Relacionar a presença de uma cópia funcional do gene à produção da enzima nas células do tecido afetado.",
+        "ambiguidade": "Distinguir expressão do gene e alteração do código genético."
       }
     },
     {
@@ -27637,8 +27815,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Competição e invasão biológica."
+        "estado": "classificada",
+        "principal": "biologia-biodiversidade",
+        "secundarios": [
+          "biologia-relacoes"
+        ],
+        "justificativa": "Prever a perda de diversidade quando uma espécie introduzida ocupa espaço antes disponível à flora nativa."
       }
     },
     {
@@ -27687,7 +27869,7 @@
       },
       "classificacao": {
         "estado": "pendente",
-        "justificativa": "Aguarda currículo. Transcrição reversa do RNA viral."
+        "justificativa": "A transcrição reversa é a distinção decisiva. O recorte de síntese proteica cobre o fluxo usual da informação e não explicita esse sentido inverso."
       }
     },
     {
@@ -27718,8 +27900,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Transporte de oxigênio pela hemoglobina."
+        "estado": "classificada",
+        "principal": "biologia-ventilacao",
+        "secundarios": [],
+        "justificativa": "Associar o aumento de hemácias à capacidade do sangue de transportar oxigênio.",
+        "ambiguidade": "O tópico inclui transporte pela hemoglobina, além da ventilação pulmonar."
       }
     },
     {
@@ -27818,8 +28003,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Estratégias reprodutivas de anfíbios."
+        "estado": "classificada",
+        "principal": "biologia-darwin",
+        "secundarios": [],
+        "justificativa": "Comparar estratégias de reprodução de anfíbios pelo sucesso reprodutivo alcançado sob condições distintas."
       }
     },
     {
@@ -27887,8 +28074,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Osmose em célula vegetal."
+        "estado": "classificada",
+        "principal": "biologia-membrana",
+        "secundarios": [],
+        "justificativa": "Inferir o sentido do fluxo osmótico e o efeito da entrada de água sobre o volume vacuolar e a concentração do pigmento."
       }
     },
     {
@@ -27953,8 +28142,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Função dos hormônios sexuais."
+        "estado": "classificada",
+        "principal": "biologia-hormonios",
+        "secundarios": [],
+        "justificativa": "Interpretar o gráfico de concentração hormonal à luz da alteração de caracteres sexuais masculinos.",
+        "ambiguidade": "Aplica comunicação endócrina a anfíbios. A identificação do hormônio é o foco, não a toxicologia."
       }
     },
     {
@@ -27985,8 +28177,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Temperatura e estrutura enzimática."
+        "estado": "classificada",
+        "principal": "biologia-enzimas",
+        "secundarios": [
+          "biologia-proteinas"
+        ],
+        "justificativa": "Ler a variação de atividade com a temperatura e relacionar a queda de atividade à conformação da proteína."
       }
     },
     {
@@ -27999,8 +28195,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Diferenças entre processos celulares de fungos e bactérias."
+        "estado": "classificada",
+        "principal": "biologia-celula",
+        "secundarios": [
+          "biologia-mitose"
+        ],
+        "justificativa": "Distinguir organização procariótica e eucariótica pela presença de fuso mitótico na divisão de uma delas.",
+        "ambiguidade": "Leitura comparativa da tabela, sem indicação terapêutica."
       }
     },
     {
@@ -28014,7 +28215,7 @@
       },
       "classificacao": {
         "estado": "pendente",
-        "justificativa": "Aguarda currículo. Interferência na coagulação sanguínea."
+        "justificativa": "A relação entre coagulação e trombose é decisiva. O tópico de circulação delimita trajetos, transporte e equilíbrio de líquidos e não trata da hemostasia."
       }
     },
     {
@@ -28059,8 +28260,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Inativação do cromossomo X."
+        "estado": "classificada",
+        "principal": "biologia-expressao",
+        "secundarios": [],
+        "justificativa": "Relacionar a inativação diferencial do X a mosaicos celulares e à intensidade variável da manifestação de uma característica.",
+        "ambiguidade": "A questão trata de expressão variável, sem exigir cálculo de transmissão."
       }
     },
     {
@@ -28091,8 +28295,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Gradiente de prótons na respiração."
+        "estado": "classificada",
+        "principal": "biologia-respiracao",
+        "secundarios": [],
+        "justificativa": "Localizar a etapa de produção de ATP dependente do gradiente de prótons na mitocôndria."
       }
     },
     {
@@ -28139,8 +28345,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Sensibilidade dos fotorreceptores."
+        "estado": "classificada",
+        "principal": "biologia-nervoso",
+        "secundarios": [],
+        "justificativa": "Relacionar a sensibilidade dos bastonetes à percepção de estímulos luminosos de baixa intensidade."
       }
     },
     {
@@ -28170,8 +28378,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Competição entre vírus e bactéria no vetor."
+        "estado": "classificada",
+        "principal": "biologia-relacoes",
+        "secundarios": [],
+        "justificativa": "Reconhecer a interação de competição descrita no interior de um mesmo hospedeiro.",
+        "ambiguidade": "O contexto de prevenção não exige conhecer o ciclo do mosquito."
       }
     },
     {
@@ -28184,8 +28395,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Reação imune contra tecidos próprios."
+        "estado": "classificada",
+        "principal": "biologia-defesas",
+        "secundarios": [],
+        "justificativa": "Identificar o papel do reconhecimento de antígeno específico na resposta imune descrita.",
+        "ambiguidade": "O alvo tumoral, por si só, não caracteriza autoimunidade."
       }
     },
     {
@@ -28232,8 +28446,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Disponibilidade de alimento para polinizadores."
+        "estado": "classificada",
+        "principal": "biologia-nicho",
+        "secundarios": [],
+        "justificativa": "Reconhecer flores de espécies nativas como recurso alimentar para polinizadores e prever o efeito de aumentar sua oferta."
       }
     },
     {
@@ -28247,7 +28463,7 @@
       },
       "classificacao": {
         "estado": "pendente",
-        "justificativa": "Aguarda currículo. Deficiência de ferro na formação de hemoglobina."
+        "justificativa": "A associação entre deficiência de ferro e anemia requer conhecimentos de carências nutricionais que vão além do transporte de sais na célula."
       }
     },
     {
@@ -28297,8 +28513,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Metabolismo aeróbico dos músculos vermelhos."
+        "estado": "classificada",
+        "principal": "biologia-respiracao",
+        "secundarios": [
+          "biologia-excitaveis"
+        ],
+        "justificativa": "Relacionar a vascularização de fibras musculares ao suprimento de oxigênio para manter o metabolismo aeróbio no voo prolongado."
       }
     },
     {
@@ -28330,8 +28550,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Etileno na maturação de frutos."
+        "estado": "classificada",
+        "principal": "biologia-tropismos",
+        "secundarios": [],
+        "justificativa": "Inferir como a retenção de um sinal hormonal gasoso acelera o amadurecimento dos frutos.",
+        "ambiguidade": "O vínculo é com a resposta hormonal dos vegetais, não com o crescimento orientado em si."
       }
     },
     {
@@ -28344,8 +28567,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Produtos da fotossíntese nos cloroplastos."
+        "estado": "classificada",
+        "principal": "biologia-fotossintese",
+        "secundarios": [],
+        "justificativa": "Identificar a classe de compostos orgânicos obtida pela atividade dos cloroplastos retidos no animal."
       }
     },
     {
@@ -28358,8 +28583,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Via de transmissão da leishmaniose."
+        "estado": "classificada",
+        "principal": "biologia-protozooses",
+        "secundarios": [
+          "biologia-parasitos"
+        ],
+        "justificativa": "Relacionar a alimentação do vetor ao elo entre o reservatório animal e a transmissão da leishmaniose."
       }
     },
     {
@@ -28390,8 +28619,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Regressão do corpo lúteo e regulação hormonal."
+        "estado": "classificada",
+        "principal": "biologia-reproducao-humana",
+        "secundarios": [],
+        "justificativa": "Interpretar a mudança hormonal no fim do ciclo menstrual em função da atividade do corpo lúteo."
       }
     },
     {
@@ -28423,8 +28654,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Independência da água na fecundação vegetal."
+        "estado": "classificada",
+        "principal": "biologia-reproducao-vegetal",
+        "secundarios": [],
+        "justificativa": "Reconhecer a estrutura que permite o encontro dos gametas nas plantas com pólen sem depender de água externa."
       }
     },
     {
@@ -28453,8 +28686,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Transporte de seiva pelo floema."
+        "estado": "classificada",
+        "principal": "biologia-seiva",
+        "secundarios": [
+          "biologia-vegetais"
+        ],
+        "justificativa": "Prever o efeito da interrupção do floema sobre o transporte de compostos orgânicos às raízes."
       }
     },
     {
@@ -28467,8 +28704,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Tradução de RNA mensageiro vacinal."
+        "estado": "classificada",
+        "principal": "biologia-sintese",
+        "secundarios": [
+          "biologia-imunizacao"
+        ],
+        "justificativa": "Relacionar a leitura do RNA mensageiro à produção do antígeno que desencadeia a resposta imunitária."
       }
     },
     {
@@ -28481,8 +28722,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Ação de enzimas acrossomais."
+        "estado": "classificada",
+        "principal": "biologia-reproducao-humana",
+        "secundarios": [],
+        "justificativa": "Identificar em que etapa da fecundação ocorre a travessia dos envoltórios do ovócito e qual o papel das enzimas nesse processo."
       }
     },
     {
@@ -28617,8 +28860,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Acúmulo vegetal de contaminantes."
+        "estado": "classificada",
+        "principal": "biologia-poluicao",
+        "secundarios": [
+          "biologia-tecnologias"
+        ],
+        "justificativa": "Distinguir retenção de metais nos tecidos vegetais de degradação do contaminante em um exemplo de remediação."
       }
     },
     {
@@ -28631,8 +28878,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Papel dos decompositores no ciclo do nitrogênio."
+        "estado": "classificada",
+        "principal": "biologia-nitrogenio",
+        "secundarios": [],
+        "justificativa": "Localizar no diagrama a devolução do nitrogênio dos detritos ao meio pelos decompositores."
       }
     },
     {
@@ -28779,8 +29028,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Segregação cromossômica na trissomia."
+        "estado": "classificada",
+        "principal": "biologia-meiose",
+        "secundarios": [
+          "biologia-mutacoes"
+        ],
+        "justificativa": "Examinar a segregação de cópias extras de um cromossomo e combinar as possibilidades dos gametas na formação dos zigotos.",
+        "ambiguidade": "Considerar as possibilidades cromossômicas do modelo, sem inferir viabilidade clínica."
       }
     },
     {
@@ -28813,8 +29067,10 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "quimica-redox",
-        "secundarios": [],
-        "justificativa": "Seguir a transferência de elétrons interrompida no esquema respiratório e identificar a forma reduzida que se acumula."
+        "secundarios": [
+          "biologia-respiracao"
+        ],
+        "justificativa": "Seguir a transferência de elétrons interrompida no esquema respiratório e identificar a forma reduzida que se acumula. Na cadeia respiratória, reconhecer a função dos transportadores no fluxo de elétrons e a relação com a regeneração de cofatores."
       }
     },
     {
@@ -28936,8 +29192,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Origem cromossômica de micronúcleos."
+        "estado": "classificada",
+        "principal": "biologia-nucleo",
+        "secundarios": [
+          "biologia-mitose"
+        ],
+        "justificativa": "Reconhecer os cromossomos como origem do material nuclear que não se incorporou ao núcleo principal durante a divisão.",
+        "ambiguidade": "A referência ao fuso situa a segregação e não identifica o fuso como fonte do DNA."
       }
     },
     {
@@ -29034,8 +29295,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Identificação de genes transcritos."
+        "estado": "classificada",
+        "principal": "biologia-expressao",
+        "secundarios": [],
+        "justificativa": "Distinguir a presença de um gene no genoma da evidência de sua expressão representada por transcritos."
       }
     },
     {
@@ -29082,8 +29345,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Evolução dos anexos embrionários."
+        "estado": "classificada",
+        "principal": "biologia-vertebrados",
+        "secundarios": [],
+        "justificativa": "Comparar estratégias de nutrição dos descendentes entre linhagens de mamíferos à luz das mudanças nos anexos embrionários.",
+        "ambiguidade": "O cladograma organiza a comparação. A questão não exige reconstruir parentesco molecular."
       }
     },
     {
@@ -29149,8 +29415,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Desnaturação térmica de enzimas do alimento."
+        "estado": "classificada",
+        "principal": "biologia-enzimas",
+        "secundarios": [],
+        "justificativa": "Explicar a conservação do sabor pela perda de atividade de enzimas após aquecimento."
       }
     },
     {
@@ -29163,8 +29431,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Desenvolvimento do tubo polínico."
+        "estado": "classificada",
+        "principal": "fisica-transferencia",
+        "secundarios": [],
+        "justificativa": "Distinguir a convecção pelo movimento da água entre coletor e reservatório.",
+        "ambiguidade": "A radiação incidente no coletor corresponde a outra etapa. O item não trata de reprodução vegetal."
       }
     },
     {
@@ -29177,8 +29448,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Alteração ambiental e vetores de doenças."
+        "estado": "classificada",
+        "principal": "biologia-relacoes",
+        "secundarios": [
+          "biologia-infeccoes"
+        ],
+        "justificativa": "Seguir o fluxograma de perda de biodiversidade até a redução do controle de vetores por predadores e o aumento do risco de arboviroses."
       }
     },
     {
@@ -29194,9 +29469,10 @@
         "estado": "classificada",
         "principal": "quimica-interacoes",
         "secundarios": [
-          "quimica-lipidios"
+          "quimica-lipidios",
+          "biologia-lipidios"
         ],
-        "justificativa": "Relacionar a afinidade dos contaminantes pouco polares pelos lipídios à composição do tecido de acúmulo."
+        "justificativa": "Relacionar a afinidade dos contaminantes pouco polares pelos lipídios à composição do tecido de acúmulo. Reconhecer o tecido especializado na reserva de lipídios para localizar o acúmulo no organismo."
       }
     },
     {
@@ -29225,8 +29501,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "O enunciado já informa o reagente ácido. O passo decisivo é localizar a secreção gástrica no sistema digestório. Aguardar revisão interdisciplinar sem atribuir pH pelo contexto."
+        "estado": "classificada",
+        "principal": "biologia-digestao",
+        "secundarios": [],
+        "justificativa": "Localizar a secreção de ácido clorídrico no sistema digestório e assim identificar o órgão de início da transformação.",
+        "ambiguidade": "O reagente já é dado. O item não exige deduzir o pH nem identificar um equilíbrio químico."
       }
     },
     {
@@ -29239,8 +29518,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Sucessão de comunidades."
+        "estado": "classificada",
+        "principal": "biologia-sucessao",
+        "secundarios": [],
+        "justificativa": "Reconhecer na substituição gradual das comunidades vegetais a analogia com a sucessão ecológica."
       }
     },
     {
@@ -29253,8 +29534,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Metabolismo das fibras musculares."
+        "estado": "classificada",
+        "principal": "biologia-excitaveis",
+        "secundarios": [
+          "biologia-respiracao"
+        ],
+        "justificativa": "Comparar fibras rápidas e lentas pela capacidade oxidativa para distinguir atividades de potência das de resistência."
       }
     },
     {
@@ -29267,8 +29552,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Mimetismo e predação."
+        "estado": "classificada",
+        "principal": "biologia-relacoes",
+        "secundarios": [],
+        "justificativa": "Interpretar a semelhança visual entre duas espécies de serpentes em termos da vantagem diante de predadores."
       }
     },
     {
@@ -29281,8 +29568,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Muda do exoesqueleto."
+        "estado": "classificada",
+        "principal": "biologia-invertebrados",
+        "secundarios": [],
+        "justificativa": "Associar a rigidez do revestimento externo dos crustáceos à necessidade de mudas durante o crescimento."
       }
     },
     {
@@ -29295,8 +29584,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Herança recessiva ligada ao X."
+        "estado": "classificada",
+        "principal": "biologia-heredogramas",
+        "secundarios": [],
+        "justificativa": "Combinar os genótipos parentais e conferir quais símbolos do heredograma representam os descendentes possíveis na herança recessiva ligada ao X."
       }
     },
     {
@@ -29311,8 +29602,11 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "quimica-redox",
-        "secundarios": [],
-        "justificativa": "Comparar o sentido da variação do estado de oxidação na nitrificação com o das etapas numeradas do ciclo do carbono."
+        "secundarios": [
+          "biologia-nitrogenio",
+          "biologia-carbono"
+        ],
+        "justificativa": "Comparar o sentido da variação do estado de oxidação na nitrificação com o das etapas numeradas do ciclo do carbono. Localizar a nitrificação e a transformação de matéria orgânica pelos decompositores nos diagramas dos dois ciclos."
       }
     },
     {
@@ -29341,8 +29635,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Citoesqueleto e formação de pseudópodes."
+        "estado": "classificada",
+        "principal": "biologia-citoesqueleto",
+        "secundarios": [],
+        "justificativa": "Comparar a forma e a mobilidade das células e inferir a função dos microfilamentos nas projeções celulares."
       }
     },
     {
@@ -29372,7 +29668,7 @@
       },
       "classificacao": {
         "estado": "pendente",
-        "justificativa": "Aguarda currículo. Comunicação reprodutiva de anfíbios."
+        "justificativa": "A atração de parceiros por vocalização é comunicação reprodutiva. Os tópicos de ciclos de vida e de fisiologia de vertebrados não delimitam comportamento de corte."
       }
     },
     {
@@ -29421,8 +29717,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Proliferação de linfócitos e neoplasia."
+        "estado": "classificada",
+        "principal": "biologia-neoplasias",
+        "secundarios": [],
+        "justificativa": "Relacionar a proliferação anormal de células a uma possível consequência neoplásica, distinguindo aumento de destruição celular."
       }
     },
     {
@@ -29485,8 +29783,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Dependência de oxigênio em culturas."
+        "estado": "classificada",
+        "principal": "biologia-respiracao",
+        "secundarios": [
+          "biologia-procariontes"
+        ],
+        "justificativa": "Interpretar os padrões representados quanto à dependência ou independência do oxigênio no metabolismo energético.",
+        "ambiguidade": "Metabolismo anaeróbio não implica necessariamente fermentação."
       }
     },
     {
@@ -29518,8 +29821,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Reconhecimento de antígenos na vacinação."
+        "estado": "classificada",
+        "principal": "biologia-imunizacao",
+        "secundarios": [
+          "biologia-defesas"
+        ],
+        "justificativa": "Distinguir produção de anticorpos específicos induzida pelo antígeno de transferência passiva de proteção."
       }
     },
     {
@@ -29656,8 +29963,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Remoção de metais por fitoextração."
+        "estado": "classificada",
+        "principal": "biologia-tecnologias",
+        "secundarios": [
+          "biologia-poluicao"
+        ],
+        "justificativa": "Distinguir retirada de um contaminante por acúmulo na biomassa de simples imobilização no ambiente."
       }
     },
     {
@@ -29703,8 +30014,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Transferência gênica e metabolismo."
+        "estado": "classificada",
+        "principal": "biologia-recombinante",
+        "secundarios": [],
+        "justificativa": "Distinguir a origem de uma característica adquirida da permanência das características genéticas do organismo receptor."
       }
     },
     {
@@ -29717,8 +30030,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Impermeabilização de penas por secreção."
+        "estado": "classificada",
+        "principal": "biologia-vertebrados",
+        "secundarios": [],
+        "justificativa": "Relacionar a proteção oleosa do revestimento das aves aquáticas à manutenção de penas impermeáveis."
       }
     },
     {
@@ -29765,8 +30080,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Origem alimentar das toxinas."
+        "estado": "classificada",
+        "principal": "biologia-teias",
+        "secundarios": [],
+        "justificativa": "Rastrear a passagem de uma substância pelos elos alimentares e interpretar o efeito da mudança de dieta."
       }
     },
     {
@@ -29779,8 +30096,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Resposta imune induzida por antígeno."
+        "estado": "classificada",
+        "principal": "biologia-imunizacao",
+        "secundarios": [
+          "biologia-defesas"
+        ],
+        "justificativa": "Distinguir o antígeno apresentado pela vacina das moléculas de defesa produzidas em resposta a ele."
       }
     },
     {
@@ -29793,8 +30114,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Competição com espécie invasora."
+        "estado": "classificada",
+        "principal": "biologia-relacoes",
+        "secundarios": [
+          "biologia-biodiversidade"
+        ],
+        "justificativa": "Inferir a redução de espécies nativas a partir da competição com uma planta invasora no Cerrado."
       }
     },
     {
@@ -29807,8 +30132,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Adaptações a biomas secos."
+        "estado": "classificada",
+        "principal": "biologia-biomas",
+        "secundarios": [
+          "biologia-distribuicao"
+        ],
+        "justificativa": "Comparar a escassez de água do ambiente de origem com as condições dos biomas brasileiros que favorecem adaptações semelhantes."
       }
     },
     {
@@ -29838,8 +30167,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Reflexo pupilar na baixa iluminação."
+        "estado": "classificada",
+        "principal": "biologia-nervoso",
+        "secundarios": [],
+        "justificativa": "Relacionar a resposta reflexa da pupila à iluminação ambiente com a entrada de luz na retina."
       }
     },
     {
@@ -29853,7 +30184,7 @@
       },
       "classificacao": {
         "estado": "pendente",
-        "justificativa": "Aguarda currículo. Prevenção da intoxicação por toxina visceral."
+        "justificativa": "O raciocínio depende da prevenção de intoxicação alimentar por uma toxina termoestável. O tópico de primeiros socorros trata de resposta a emergências, não de segurança no preparo de alimentos."
       }
     },
     {
@@ -29866,8 +30197,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Função de organelas na digestão intracelular."
+        "estado": "classificada",
+        "principal": "biologia-organelas",
+        "secundarios": [],
+        "justificativa": "Identificar a estrutura celular encarregada da digestão intracelular a partir do efeito da deficiência enzimática."
       }
     },
     {
@@ -29880,8 +30213,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Fixação de carbono por vegetais."
+        "estado": "classificada",
+        "principal": "biologia-carbono",
+        "secundarios": [
+          "biologia-fotossintese"
+        ],
+        "justificativa": "Distinguir a retirada de gás carbônico atmosférico pela produção de biomassa da redução de novas emissões."
       }
     },
     {
@@ -29926,8 +30263,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Herança de padrões fenotípicos."
+        "estado": "classificada",
+        "principal": "biologia-interacoes",
+        "secundarios": [
+          "biologia-segregacao"
+        ],
+        "justificativa": "Interpretar a expressão simultânea dos dois padrões no heterozigoto e prever a proporção de fenótipos no cruzamento seguinte."
       }
     },
     {
@@ -29988,8 +30329,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Eutrofização por excesso de nutrientes."
+        "estado": "classificada",
+        "principal": "biologia-eutrofizacao",
+        "secundarios": [],
+        "justificativa": "Relacionar a destinação de resíduos ricos em nutrientes à prevenção do enriquecimento excessivo de ambientes aquáticos."
       }
     },
     {
@@ -30003,7 +30346,7 @@
       },
       "classificacao": {
         "estado": "pendente",
-        "justificativa": "Aguarda currículo. Vitamina A e visão."
+        "justificativa": "O efeito da deficiência de vitamina A exige o elo específico entre nutrição e pigmentos visuais. O estudo geral de receptores sensoriais é insuficiente."
       }
     },
     {
@@ -30070,8 +30413,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Sucessão e espécies pioneiras."
+        "estado": "classificada",
+        "principal": "biologia-distribuicao",
+        "secundarios": [],
+        "justificativa": "Relacionar a ocorrência de espécies restritas a ambientes particulares ao conceito de endemismo.",
+        "ambiguidade": "A questão não apresenta uma sequência de colonização que permita inferir pioneirismo."
       }
     },
     {
@@ -30189,8 +30535,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Papel da água na fotossíntese oxigênica."
+        "estado": "classificada",
+        "principal": "biologia-fotossintese",
+        "secundarios": [],
+        "justificativa": "Comparar a função dos compostos nos dois modelos de fotossíntese descritos.",
+        "ambiguidade": "Item anulado. O vínculo apenas identifica o objeto de estudo."
       }
     },
     {
@@ -30291,8 +30640,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Associação entre agentes biológicos e doenças."
+        "estado": "classificada",
+        "principal": "biologia-verminoses",
+        "secundarios": [
+          "biologia-parasitos"
+        ],
+        "justificativa": "Interpretar os dados do quadro à luz do papel de um hospedeiro intermediário no ciclo de uma verminose."
       }
     },
     {
@@ -30444,8 +30797,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Fixação bacteriana do nitrogênio."
+        "estado": "classificada",
+        "principal": "biologia-nitrogenio",
+        "secundarios": [],
+        "justificativa": "Distinguir a fixação biológica do nitrogênio atmosférico de outras transformações do elemento no solo."
       }
     },
     {
@@ -30492,8 +30847,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Adaptação do tegumento ao meio terrestre."
+        "estado": "classificada",
+        "principal": "biologia-vertebrados",
+        "secundarios": [],
+        "justificativa": "Relacionar as características do tegumento de répteis à redução da perda de água no ambiente terrestre."
       }
     },
     {
@@ -30597,8 +30954,11 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "quimica-biomassa",
-        "secundarios": [],
-        "justificativa": "Relacionar o balanço de carbono do etanol à incorporação de carbono durante o crescimento vegetal.",
+        "secundarios": [
+          "biologia-carbono",
+          "biologia-fotossintese"
+        ],
+        "justificativa": "Relacionar o balanço de carbono do etanol à incorporação de carbono durante o crescimento vegetal. Reconhecer a incorporação fotossintética do carbono atmosférico à biomassa vegetal dentro do ciclo do carbono.",
         "ambiguidade": "A incorporação biológica não garante emissão líquida zero ao longo de toda a cadeia."
       }
     },
@@ -30612,8 +30972,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Vantagem agrícola da transgenia."
+        "estado": "classificada",
+        "principal": "biologia-recombinante",
+        "secundarios": [],
+        "justificativa": "Interpretar no esquema como uma característica da planta transgênica repercute nas perdas agrícolas e na produtividade."
       }
     },
     {
@@ -30679,8 +31041,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Seleção de organismo bioindicador."
+        "estado": "classificada",
+        "principal": "biologia-restauracao",
+        "secundarios": [
+          "biologia-poluicao"
+        ],
+        "justificativa": "Escolher um indicador da qualidade ambiental relacionando seu modo de alimentação à exposição a partículas contaminadas.",
+        "ambiguidade": "Trata de monitoramento por bioindicadores, sem avaliar uma técnica de recuperação."
       }
     },
     {
@@ -30712,8 +31079,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Variabilidade individual como substrato da seleção natural."
+        "estado": "classificada",
+        "principal": "biologia-darwin",
+        "secundarios": [],
+        "justificativa": "Distinguir a variação preexistente entre indivíduos do processo de seleção natural que atua sobre ela."
       }
     },
     {
@@ -30846,8 +31215,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Metabolismo microbiano e fonte de carbono."
+        "estado": "classificada",
+        "principal": "biologia-nutricao",
+        "secundarios": [],
+        "justificativa": "Reconhecer a fonte de carbono orgânico empregada no metabolismo e distingui-la da fixação autotrófica."
       }
     },
     {
@@ -30860,8 +31231,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Origem embrionária de gêmeos."
+        "estado": "classificada",
+        "principal": "biologia-gestacao",
+        "secundarios": [],
+        "justificativa": "Relacionar a origem independente dos embriões à classificação da gestação gemelar e às possibilidades de sexo dos descendentes.",
+        "ambiguidade": "O modelo da questão considera o desenvolvimento dos dois embriões descritos."
       }
     },
     {
@@ -30890,8 +31264,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Produtos do metabolismo anaeróbio."
+        "estado": "classificada",
+        "principal": "biologia-fermentacao",
+        "secundarios": [
+          "biologia-respiracao"
+        ],
+        "justificativa": "Comparar as vias de obtenção de ATP e relacionar a mudança de metabolismo muscular à variação do lactato."
       }
     },
     {
@@ -30940,8 +31318,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Epistasia no controle da pigmentação."
+        "estado": "classificada",
+        "principal": "biologia-interacoes",
+        "secundarios": [],
+        "justificativa": "Inferir a cor possível a partir da interação de dois genes e do mascaramento de uma característica por outro locus."
       }
     },
     {
@@ -30954,8 +31334,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Remoção de meristema apical."
+        "estado": "classificada",
+        "principal": "biologia-tropismos",
+        "secundarios": [
+          "biologia-vegetais"
+        ],
+        "justificativa": "Relacionar perda da gema apical à mudança do controle hormonal do crescimento das gemas laterais."
       }
     },
     {
@@ -30986,8 +31370,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Origem nuclear do genótipo em clonagem."
+        "estado": "classificada",
+        "principal": "biologia-clonagem",
+        "secundarios": [],
+        "justificativa": "Distinguir a origem dos alelos nucleares das contribuições citoplasmática e gestacional no modelo de clonagem animal."
       }
     },
     {
@@ -31016,8 +31402,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Manejo sustentável do estoque pesqueiro."
+        "estado": "classificada",
+        "principal": "biologia-recursos",
+        "secundarios": [
+          "biologia-sustentabilidade"
+        ],
+        "justificativa": "Identificar o uso sustentável de uma população natural pela compatibilidade entre retirada de indivíduos e recuperação do estoque."
       }
     },
     {
@@ -31030,8 +31420,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Monitoramento de endemismo e biodiversidade."
+        "estado": "classificada",
+        "principal": "biologia-biodiversidade",
+        "secundarios": [
+          "biologia-distribuicao"
+        ],
+        "justificativa": "Avaliar a necessidade de conhecer as espécies locais antes da intervenção, considerando o risco de perda de espécies endêmicas."
       }
     },
     {
@@ -31044,8 +31438,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Locais de desenvolvimento das larvas."
+        "estado": "classificada",
+        "principal": "biologia-infeccoes",
+        "secundarios": [
+          "biologia-parasitos"
+        ],
+        "justificativa": "Associar a presença de água acumulada ao ciclo do vetor para interpretar uma campanha de prevenção de dengue."
       }
     },
     {
@@ -31058,8 +31456,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aguarda currículo. Produção de anticorpos na memória imune."
+        "estado": "classificada",
+        "principal": "biologia-defesas",
+        "secundarios": [
+          "biologia-imunizacao"
+        ],
+        "justificativa": "Identificar, na resposta secundária representada, a célula efetora responsável pela produção de anticorpos."
       }
     },
     {
@@ -35871,6 +36273,76 @@
         "enem-2023-regular-dia2-azul-93",
         "enem-2026-regular-dia2-azul-106"
       ]
+    },
+    {
+      "id": "biologia-celulas",
+      "nome": "Citologia, bioquímica e metabolismo",
+      "questoes": [
+        "enem-2022-regular-dia2-azul-114",
+        "enem-2024-regular-dia2-azul-115",
+        "enem-2025-regular-dia2-azul-103",
+        "enem-2022-regular-dia2-azul-120",
+        "enem-2023-regular-dia2-azul-98",
+        "enem-2022-regular-dia2-azul-127",
+        "enem-2026-regular-dia2-azul-117",
+        "enem-2026-regular-dia2-azul-120"
+      ]
+    },
+    {
+      "id": "biologia-genetica",
+      "nome": "Genética, biotecnologia e evolução",
+      "questoes": [
+        "enem-2022-regular-dia2-azul-98",
+        "enem-2023-regular-dia2-azul-125",
+        "enem-2024-regular-dia2-azul-112",
+        "enem-2025-regular-dia2-azul-107",
+        "enem-2026-regular-dia2-azul-123",
+        "enem-2026-regular-dia2-azul-126",
+        "enem-2026-regular-dia2-azul-109",
+        "enem-2022-regular-dia2-azul-110"
+      ]
+    },
+    {
+      "id": "biologia-ecologia",
+      "nome": "Ecologia e meio ambiente",
+      "questoes": [
+        "enem-2023-regular-dia2-azul-91",
+        "enem-2024-regular-dia2-azul-110",
+        "enem-2024-regular-dia2-azul-108",
+        "enem-2023-regular-dia2-azul-116",
+        "enem-2025-regular-dia2-azul-104",
+        "enem-2025-regular-dia2-azul-111",
+        "enem-2026-regular-dia2-azul-107",
+        "enem-2026-regular-dia2-azul-128"
+      ]
+    },
+    {
+      "id": "biologia-saude",
+      "nome": "Fisiologia, imunologia e saúde",
+      "questoes": [
+        "enem-2022-regular-dia2-azul-104",
+        "enem-2024-regular-dia2-azul-107",
+        "enem-2023-regular-dia2-azul-101",
+        "enem-2025-regular-dia2-azul-101",
+        "enem-2022-regular-dia2-azul-133",
+        "enem-2026-regular-dia2-azul-131",
+        "enem-2025-regular-dia2-azul-97",
+        "enem-2026-regular-dia2-azul-130"
+      ]
+    },
+    {
+      "id": "biologia-diversidade",
+      "nome": "Diversidade, botânica e zoologia",
+      "questoes": [
+        "enem-2023-regular-dia2-azul-103",
+        "enem-2023-regular-dia2-azul-105",
+        "enem-2023-regular-dia2-azul-97",
+        "enem-2026-regular-dia2-azul-124",
+        "enem-2024-regular-dia2-azul-111",
+        "enem-2024-regular-dia2-azul-98",
+        "enem-2025-regular-dia2-azul-93",
+        "enem-2026-regular-dia2-azul-96"
+      ]
     }
   ],
   "revisoesMateriais": [
@@ -37043,6 +37515,36 @@
       "id": "quimica-biomassa",
       "suficiencia": "prevista",
       "justificativa": "Há fontes de origem vegetal, combustíveis derivados, aplicações e contrastes de vantagens e desvantagens. Conferir a transformação da matéria-prima."
+    },
+    {
+      "id": "biologia-glicidios",
+      "suficiencia": "parcial",
+      "justificativa": "Comparar reserva energética e estrutura em células animais e vegetais. A enumeração dos exemplos não garante a comparação."
+    },
+    {
+      "id": "biologia-lipidios",
+      "suficiencia": "parcial",
+      "justificativa": "Falta demonstrar a organização de fosfolipídios em membranas."
+    },
+    {
+      "id": "biologia-proteinas",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar como sequência e dobramento condicionam a função, além da catálise."
+    },
+    {
+      "id": "biologia-enzimas",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam evidências de interpretação de gráficos de atividade em função de temperatura e pH."
+    },
+    {
+      "id": "biologia-fermentacao",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar a regeneração de cofatores e a comparação com a respiração celular."
+    },
+    {
+      "id": "biologia-poluicao",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir transporte de contaminantes e efeitos na cadeia alimentar."
     }
   ],
   "eixos": [

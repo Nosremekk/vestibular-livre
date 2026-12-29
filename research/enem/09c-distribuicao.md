@@ -1,6 +1,6 @@
 # Natureza — caderno 7 azul, segundo dia
 
-Atualização da [09D](../../docs/reports/09d-consolidacao-fisica.md) com a reclassificação do item 132 de 2026.
+Atualizado na [11D](../../docs/reports/11d-questoes-biologia.md) após conferir 2024/103. O item passou de Biologia para Física. Os [resultados de Biologia](11d-distribuicao.md) contam os vínculos da disciplina separadamente.
 
 F, Q e B contam disciplinas exclusivas. Inter conta o item uma vez. Com F inclui as interdisciplinares com Física. Anulações são independentes e abrangem toda a área. As últimas colunas contam apenas Física.
 
@@ -8,10 +8,10 @@ F, Q e B contam disciplinas exclusivas. Inter conta o item uma vez. Com F inclui
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2022 | 15 | 13 | 16 | 1 | 0 | 15 | 15 | 15 | 0 |
 | 2023 | 15 | 11 | 15 | 4 | 0 | 17 | 16 | 16 | 1 |
-| 2024 | 14 | 10 | 16 | 5 | 1 | 16 | 16 | 15 | 0 |
+| 2024 | 15 | 10 | 15 | 5 | 1 | 17 | 17 | 16 | 0 |
 | 2025 | 14 | 13 | 16 | 2 | 2 | 15 | 15 | 14 | 0 |
 | 2026 | 14 | 13 | 15 | 3 | 0 | 16 | 14 | 14 | 2 |
-| Total | 72 | 60 | 78 | 15 | 3 | 79 | 76 | 74 | 3 |
+| Total | 73 | 60 | 77 | 15 | 3 | 80 | 77 | 75 | 3 |
 
 ## Principais por eixo e tópico
 
@@ -68,10 +68,10 @@ As colunas anuais incluem anulações classificadas. Prática exclui anulações
 | Leis de Kepler e órbitas dos astros | 0 | 0 | 0 | 0 | 0 | 0 |
 | Influência dos astros nas marés e variações climáticas | 1 | 0 | 0 | 0 | 0 | 1 |
 | Modelos históricos da origem e evolução do Universo | 0 | 0 | 0 | 0 | 0 | 0 |
-| **Termologia** | 1 | 2 | 2 | 1 | 1 | 6 |
+| **Termologia** | 1 | 2 | 3 | 1 | 1 | 7 |
 | Calor e temperatura | 0 | 0 | 0 | 0 | 0 | 0 |
 | Escalas termométricas | 0 | 0 | 0 | 0 | 0 | 0 |
-| Transferência de calor e equilíbrio térmico | 0 | 0 | 0 | 1 | 0 | 1 |
+| Transferência de calor e equilíbrio térmico | 0 | 0 | 1 | 1 | 0 | 2 |
 | Capacidade térmica e calor específico | 1 | 0 | 1 | 0 | 0 | 1 |
 | Condução térmica | 0 | 1 | 1 | 0 | 0 | 2 |
 | Dilatação térmica | 0 | 0 | 0 | 0 | 0 | 0 |

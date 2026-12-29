@@ -103,6 +103,7 @@ const repo = 'https://github.com/Nosremekk/vestibular-livre'
   #sobre p { margin-block: var(--intervalo); }
   #aviso { position: sticky; bottom: 0; background: var(--suave); padding: var(--sm); }
   @media (max-width: 28rem) {
+    main:has(#montagem:not([hidden])) { padding-top: var(--intervalo); }
     button span { display: none; }
     .principal { gap: var(--md); }
     .marca { font-size: var(--medio); }

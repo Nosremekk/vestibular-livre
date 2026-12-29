@@ -3,6 +3,8 @@ import test from 'node:test'
 import roteiro from '../research/enem/11a-topicos.json' with { type: 'json' }
 import { coberturaDocumental } from '../src/lib/catalogo.ts'
 import { catalogo, exames } from '../src/lib/navegacao.ts'
+import { montarBanco } from '../src/lib/pratica.ts'
+import { filtrar } from '../src/lib/listas.ts'
 
 const bio = exames.find(e => e.id === 'enem')!.disciplinas.find(d => d.id === 'biologia')!
 const objetos = catalogo.objetos.filter(o => o.disciplina === 'biologia')
@@ -50,5 +52,41 @@ test('o inventário de Biologia corresponde à navegação, às fontes e aos mat
     for (const uso of i.reutilizacao) {
       assert.ok(uso.motivo.trim() && catalogo.materiais.some(m => m.id === uso.material))
     }
+  }
+})
+
+test('a prática distingue o foco global, a triagem histórica e os vínculos secundários', () => {
+  const banco = montarBanco(catalogo)
+  const f = { disciplinas: ['biologia'], secundarios: true }
+  const todos = filtrar(banco, f)
+  const principais = filtrar(banco, { disciplinas: ['biologia'] })
+  assert.equal(principais.length, 71)
+  assert.equal(todos.length, 75)
+  assert.deepEqual(todos.filter(q => !principais.includes(q)).map(q => q.id).sort(), [
+    'enem-2023-regular-dia2-azul-127', 'enem-2024-regular-dia2-azul-105',
+    'enem-2024-regular-dia2-azul-113', 'enem-2026-regular-dia2-azul-102',
+  ])
+  const misto = filtrar(banco, { ...f, disciplinas: ['matematica', 'fisica', 'quimica', 'biologia'] })
+  assert.equal(misto.length, 433)
+  assert.equal(new Set(misto.map(q => q.id)).size, 433)
+  const filtro = { anos: [2024], eixos: ['biologia-fisiologia'], topicos: ['biologia-digestao'] }
+  assert.deepEqual(filtrar(banco, { ...f, ...filtro }).map(q => q.id), ['enem-2024-regular-dia2-azul-107'])
+  assert.deepEqual(filtrar(banco, { ...filtro, disciplinas: ['quimica'], secundarios: true }), [])
+  assert.ok(!todos.some(q => q.id === 'enem-2024-regular-dia2-azul-103'))
+  assert.ok(filtrar(banco, { topicos: ['fisica-transferencia'] }).some(q => q.id === 'enem-2024-regular-dia2-azul-103'))
+})
+
+test('a revisão da 11A distingue vídeos compartilhados, leituras e lacunas de Biologia', () => {
+  const ids = new Set(bio.itens.map(t => t.id))
+  const materiais = catalogo.materiais.filter(m => m.associacoes.some(a => ids.has(a.topico)))
+  const videos = materiais.filter(m => m.tipo === 'videoaula')
+  assert.equal(videos.length, 6)
+  assert.equal(materiais.filter(m => m.tipo === 'artigo').length, 7)
+  for (const m of videos) {
+    assert.ok(m.associacoes.some(a => a.topico.startsWith('quimica-')))
+    assert.equal(m.verificacao.reproducao, 'pendente')
+    const [uso] = m.associacoes.filter(a => ids.has(a.topico))
+    assert.ok(roteiro.find(t => t.id === uso.topico)?.reutilizacao.some(r => r.material === m.id))
+    assert.equal(catalogo.revisoesMateriais.find(r => r.id === uso.topico)?.suficiencia, 'parcial')
   }
 })

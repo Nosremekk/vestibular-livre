@@ -38,7 +38,7 @@ A entrega externa pode seguir o [esquema de candidatas](../research/enem/11a-can
 
 Na triagem posterior, confira manualmente os IDs de tópico contra o roteiro, a correspondência do ID de vídeo com a URL e a unicidade em todo o catálogo. O esquema de pesquisa não efetua esse cruzamento nem autoriza publicação.
 
-O [recorte de questões](../research/enem/11a-questoes.json) deriva da triagem de 09C e do índice existente. `estadoNoCatalogo` preserva classificações de outras disciplinas. O motivo de triagem não atribui tópico. Consulte a [auditoria de Biologia](../research/enem/biologia-2026.md) para reprodução.
+O [recorte da 11A](../research/enem/11a-questoes.json) preserva a triagem inicial. O [inventário da 11D](../research/enem/11d-questoes.json) deriva das fichas anuais vigentes e do catálogo. `principalGlobal` mantém o tópico central da questão. `focoBiologia` é o primeiro tópico de Biologia na ordem principal e secundários, ou `null` sem vínculo. Os demais formam `apoiosBiologia`. `elegivelBiologia` requer vínculo e gabarito válido. Quando a classificação global não justifica um vínculo local, o parecer pode vir de `pendenciaBiologia` na ficha anual. `estadoNoCatalogo` preserva classificações de outras disciplinas. O motivo de triagem não atribui tópico. Consulte a [auditoria de Biologia](../research/enem/biologia-2026.md) para reprodução.
 
 ## Inventário de pesquisa de Química
 

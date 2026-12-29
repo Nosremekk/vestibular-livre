@@ -41,6 +41,7 @@ class Natureza(unittest.TestCase):
         raiz = Path(__file__).resolve().parents[1]
         catalogo = json.loads((raiz / "data/catalogo.json").read_text())
         questoes = {q["id"]: q for q in catalogo["questoes"]}
+        disciplinas = {t["id"]: t["disciplina"] for t in catalogo["topicos"]}
         respostas = {g["questao"]: g for g in catalogo["gabaritos"]}
         self.assertEqual(len(questoes), 450)
         self.assertEqual(set(questoes), set(respostas))
@@ -67,14 +68,17 @@ class Natureza(unittest.TestCase):
                 if c["estado"] == "classificada":
                     self.assertEqual(ficha["revisao"], "classificada")
                     for topico in [c["principal"], *c["secundarios"]]:
-                        self.assertIn(topico.split("-")[0], parecer["disciplinas"])
+                        self.assertIn(disciplinas[topico], parecer["disciplinas"])
                     if "quimica" in parecer["disciplinas"]:
                         temas = [c["principal"], *c["secundarios"]]
                         vinculo = any(t.startswith("quimica-") for t in temas)
                         self.assertEqual(vinculo, not ficha.get("pendenciaQuimica"))
-                        self.assertEqual(vinculo, (ano, numero) != (2024, 128))
+                        self.assertEqual(vinculo, (ano, numero) not in {(2024, 107), (2024, 128)})
+                    if "biologia" in parecer["disciplinas"]:
+                        temas = [c["principal"], *c["secundarios"]]
+                        self.assertEqual(any(disciplinas[t] == "biologia" for t in temas),
+                                         not ficha.get("pendenciaBiologia"))
                 else:
                     if "quimica" in parecer["disciplinas"]:
-                        self.assertIn((ano, numero), [(2023, 123), (2024, 107), (2025, 109)])
-                    esperado = "aguardando-curriculo" if "biologia" in parecer["disciplinas"] else "ambigua"
-                    self.assertEqual(ficha["revisao"], esperado)
+                        self.assertIn((ano, numero), [(2023, 123), (2025, 109)])
+                    self.assertEqual(ficha["revisao"], "ambigua")

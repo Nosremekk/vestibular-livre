@@ -32,7 +32,7 @@
       "biologia"
     ],
     "motivo": "Identificação de genes transcritos.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-96": {
     "disciplinas": [
@@ -53,7 +53,7 @@
       "biologia"
     ],
     "motivo": "Evolução dos anexos embrionários.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-99": {
     "disciplinas": [
@@ -81,21 +81,21 @@
       "biologia"
     ],
     "motivo": "Desnaturação térmica de enzimas do alimento.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-103": {
     "disciplinas": [
-      "biologia"
+      "fisica"
     ],
-    "motivo": "Desenvolvimento do tubo polínico.",
-    "revisao": "aguardando-curriculo"
+    "motivo": "Convecção no transporte de calor entre coletor e reservatório de água.",
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-104": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Alteração ambiental e vetores de doenças.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-105": {
     "disciplinas": [
@@ -118,42 +118,43 @@
       "quimica"
     ],
     "motivo": "Relacionar a acidez requerida pela síntese à fisiologia digestiva.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada",
+    "pendenciaQuimica": "O ácido é informado e a resposta depende do local de secreção. Não se exige inferência química."
   },
   "enem-2024-regular-dia2-azul-108": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Sucessão de comunidades.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-109": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Metabolismo das fibras musculares.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-110": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Mimetismo e predação.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-111": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Muda do exoesqueleto.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-112": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Herança recessiva ligada ao X.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-113": {
     "disciplinas": [
@@ -175,7 +176,7 @@
       "biologia"
     ],
     "motivo": "Citoesqueleto e formação de pseudópodes.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-116": {
     "disciplinas": [
@@ -189,7 +190,7 @@
       "biologia"
     ],
     "motivo": "Comunicação reprodutiva de anfíbios.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "ambigua"
   },
   "enem-2024-regular-dia2-azul-118": {
     "disciplinas": [
@@ -210,7 +211,7 @@
       "biologia"
     ],
     "motivo": "Proliferação de linfócitos e neoplasia.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-121": {
     "disciplinas": [
@@ -238,7 +239,7 @@
       "biologia"
     ],
     "motivo": "Dependência de oxigênio em culturas.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-125": {
     "disciplinas": [
@@ -253,7 +254,7 @@
       "biologia"
     ],
     "motivo": "Reconhecimento de antígenos na vacinação.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-127": {
     "disciplinas": [
@@ -311,7 +312,7 @@
       "biologia"
     ],
     "motivo": "Remoção de metais por fitoextração.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2024-regular-dia2-azul-135": {
     "disciplinas": [
