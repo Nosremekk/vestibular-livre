@@ -28,7 +28,17 @@ O campo opcional `edicoes[].curricular` recebe true em no máximo uma edição p
 
 `topicos[].eixo` referencia `eixos[].id` da mesma disciplina. Os nomes continuam editáveis. Não recalcular IDs ao alterar títulos. O tópico conserva seu ID original nas rotas e no progresso. `objetos[].disciplina` delimita a auditoria do anexo e deve concordar com o tópico associado.
 
-`competencias[].area` identifica a área da matriz. Habilidades herdam a área pela competência. O código é único por documento e área dentro de cada coleção, permitindo H1 e C1 em distintas áreas. Física e Química compartilham os mesmos descritores de Natureza. Preserve esse conjunto nas expansões. A interpretação de vínculos continua em cobertura.
+`competencias[].area` identifica a área da matriz. Habilidades herdam a área pela competência. O código é único por documento e área dentro de cada coleção, permitindo H1 e C1 em distintas áreas. Física, Química e Biologia compartilham os mesmos descritores de Natureza. Preserve esse conjunto nas expansões. A interpretação de vínculos continua em cobertura.
+
+## Inventários de Biologia
+
+O [roteiro 11A](../research/enem/11a-topicos.json) estende o formato de 10A. Cada referência inclui `documento` e `tratamento`. O vetor `reutilizacao` identifica possíveis materiais já cadastrados por ID e motivo. Vazio indica ausência de hipótese nesta revisão. Esses dados são insumos de pesquisa e ficam fora do site.
+
+A entrega externa pode seguir o [esquema de candidatas](../research/enem/11a-candidatas.schema.json). Agrupe as associações de cada vídeo pelo ID do YouTube. Use `null` para metadados desconhecidos, data ISO para a consulta e segundos inteiros para posições documentadas. Sem capítulos identificados, envie um vetor vazio. Separe identificação da publicação, reprodução e revisão integral. Registre a evidência, o escopo e a prioridade proposta antes da avaliação de suficiência.
+
+Na triagem posterior, confira manualmente os IDs de tópico contra o roteiro, a correspondência do ID de vídeo com a URL e a unicidade em todo o catálogo. O esquema de pesquisa não efetua esse cruzamento nem autoriza publicação.
+
+O [recorte de questões](../research/enem/11a-questoes.json) deriva da triagem de 09C e do índice existente. `estadoNoCatalogo` preserva classificações de outras disciplinas. O motivo de triagem não atribui tópico. Consulte a [auditoria de Biologia](../research/enem/biologia-2026.md) para reprodução.
 
 ## Inventário de pesquisa de Química
 

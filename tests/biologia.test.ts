@@ -1,0 +1,54 @@
+import assert from 'node:assert/strict'
+import test from 'node:test'
+import roteiro from '../research/enem/11a-topicos.json' with { type: 'json' }
+import { coberturaDocumental } from '../src/lib/catalogo.ts'
+import { catalogo, exames } from '../src/lib/navegacao.ts'
+
+const bio = exames.find(e => e.id === 'enem')!.disciplinas.find(d => d.id === 'biologia')!
+const objetos = catalogo.objetos.filter(o => o.disciplina === 'biologia')
+const programa = catalogo.cobertura.filter(v => v.origem === 'programa' && v.edicao === 'enem-2026'
+  && bio.itens.some(t => t.id === v.topico))
+
+test('Biologia preserva a segmentação do anexo 3.3 e os descritores compartilhados', () => {
+  assert.deepEqual(coberturaDocumental(catalogo, 'enem-2026-matriz', 'biologia'),
+    { total: 71, mapeados: 71, percentual: 100 })
+  const grupos = new Set(objetos.map(o => o.grupo))
+  assert.deepEqual([...grupos].map(g => objetos.filter(o => o.grupo === g).length), [15, 10, 11, 17, 7, 11])
+  const cn = catalogo.competencias.filter(c => c.area === 'ciencias-da-natureza')
+  const ids = new Set(catalogo.habilidades.filter(h => cn.some(c => c.id === h.competencia)).map(h => h.id))
+  assert.equal(cn.length, 8)
+  assert.equal(ids.size, 30)
+  const links = programa.flatMap(v => v.habilidades)
+  assert.equal(links.length, 30)
+  assert.equal(new Set(links.map(v => v.id)).size, 19)
+  assert.ok(links.every(h => ids.has(h.id) && h.natureza === 'interpretativa'))
+})
+
+test('o inventário de Biologia corresponde à navegação, às fontes e aos materiais a avaliar', () => {
+  assert.equal(bio.url, '/enem/biologia/')
+  assert.equal(bio.grupos.length, 24)
+  assert.equal(bio.itens.length, 119)
+  assert.equal(bio.itens.filter(t => t.pai).length, 21)
+  assert.equal(bio.itens.flatMap(t => t.requisitos).length, 21)
+  assert.deepEqual(roteiro.map(i => i.id), bio.itens.map(t => t.id))
+  assert.equal(new Set(roteiro.map(i => i.nome)).size, roteiro.length)
+  for (const i of roteiro) {
+    const t = bio.itens.find(t => t.id === i.id)!
+    assert.equal(i.nome, t.nome)
+    assert.equal(i.pai, t.pai)
+    assert.deepEqual(i.requisitos, t.requisitos.map(r => r.topico))
+    const eixo = catalogo.eixos.find(e => e.id === t.eixo)!
+    assert.deepEqual(i.eixo, { id: eixo.id, nome: eixo.nome })
+    assert.ok(i.escopo.trim() && i.conceitos.length && i.buscas.length)
+    assert.ok([...i.conceitos, ...i.buscas].every(s => s.trim()))
+    assert.ok(i.objetos.length)
+    assert.deepEqual(i.objetos, programa.filter(v => v.topico === i.id).map(v => {
+      assert.ok(v.origem === 'programa')
+      const { id, grupo, nome, fonte } = objetos.find(o => o.id === v.objeto)!
+      return { id, grupo, nome, ...fonte, tratamento: v.tratamento }
+    }))
+    for (const uso of i.reutilizacao) {
+      assert.ok(uso.motivo.trim() && catalogo.materiais.some(m => m.id === uso.material))
+    }
+  }
+})

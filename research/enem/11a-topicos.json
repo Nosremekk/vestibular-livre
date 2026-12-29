@@ -1,0 +1,4182 @@
+[
+  {
+    "id": "biologia-ciencia",
+    "nome": "História e métodos da Biologia",
+    "eixo": {
+      "id": "biologia-fundamentos",
+      "nome": "Investigação biológica e origem da vida"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar como perguntas, comparações e evidências mudam explicações sobre a vida.",
+    "conceitos": [
+      "hipótese",
+      "controle",
+      "variável",
+      "resultado"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-5-1",
+        "grupo": "Origem e evolução da vida",
+        "nome": "A biologia como ciência: história, métodos, técnicas e experimentação",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 5, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "história da biologia interpretação de experimentos e evidências",
+      "História e métodos da Biologia ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-origem",
+    "nome": "Origem do Universo, da Terra e da vida",
+    "eixo": {
+      "id": "biologia-fundamentos",
+      "nome": "Investigação biológica e origem da vida"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir as escalas de tempo e as evidências das hipóteses cosmológicas, geológicas e biológicas.",
+    "conceitos": [
+      "tempo geológico",
+      "Terra primitiva",
+      "evolução química"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-5-2",
+        "grupo": "Origem e evolução da vida",
+        "nome": "Hipóteses sobre a origem do Universo, da Terra e dos seres vivos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 5, frase 2",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "origem da vida hipóteses científicas e evolução da Terra",
+      "Origem do Universo, da Terra e da vida ENEM Biologia"
+    ],
+    "ambiguidades": "A matriz reúne três origens. Não exige um curso de cosmologia.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-biogenese",
+    "nome": "Biogênese e geração espontânea",
+    "eixo": {
+      "id": "biologia-fundamentos",
+      "nome": "Investigação biológica e origem da vida"
+    },
+    "requisitos": [],
+    "escopo": "Comparar explicações históricas e interpretar o papel dos controles nas evidências sobre a origem dos organismos.",
+    "conceitos": [
+      "abiogênese",
+      "biogênese",
+      "evidência histórica"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-5-2",
+        "grupo": "Origem e evolução da vida",
+        "nome": "Hipóteses sobre a origem do Universo, da Terra e dos seres vivos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 5, frase 2",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-5-1",
+        "grupo": "Origem e evolução da vida",
+        "nome": "A biologia como ciência: história, métodos, técnicas e experimentação",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 5, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Redi e Pasteur análise histórica biogênese",
+      "Biogênese e geração espontânea ENEM Biologia"
+    ],
+    "ambiguidades": "Distinguir a controvérsia histórica das hipóteses sobre a primeira forma de vida.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-organizacao",
+    "nome": "Níveis de organização dos seres vivos",
+    "eixo": {
+      "id": "biologia-fundamentos",
+      "nome": "Investigação biológica e origem da vida"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar célula, tecido, órgão, sistema e organismo e comparar modos de organização unicelular e pluricelular.",
+    "conceitos": [
+      "hierarquia biológica",
+      "unicelularidade",
+      "pluricelularidade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-1",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Níveis de organização dos seres vivos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 1",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-bio-3-4",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Seres unicelulares e pluricelulares",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 4",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "níveis de organização biológica de células a organismos",
+      "Níveis de organização dos seres vivos ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-agua",
+    "nome": "Água e sais minerais nas células",
+    "eixo": {
+      "id": "biologia-bioquimica",
+      "nome": "Bioquímica celular"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar a água e os íons ao transporte de substâncias e ao equilíbrio do meio celular.",
+    "conceitos": [
+      "solvente",
+      "íons",
+      "equilíbrio hídrico"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-3",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Aspectos bioquímicos das estruturas celulares",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 3",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "água e sais minerais funções celulares",
+      "Água e sais minerais nas células ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": [
+      {
+        "material": "quimica-video-686d496b706770614b6477",
+        "motivo": "Conferir se as propriedades do solvente são aplicadas ao meio celular."
+      }
+    ]
+  },
+  {
+    "id": "biologia-glicidios",
+    "nome": "Carboidratos e reservas celulares",
+    "eixo": {
+      "id": "biologia-bioquimica",
+      "nome": "Bioquímica celular"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir o papel energético e estrutural dos carboidratos em células animais e vegetais.",
+    "conceitos": [
+      "glicose",
+      "glicogênio",
+      "amido",
+      "celulose"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-3",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Aspectos bioquímicos das estruturas celulares",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 3",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "carboidratos funções de reserva e estrutura celular",
+      "Carboidratos e reservas celulares ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": [
+      {
+        "material": "quimica-video-3348617136563334697941",
+        "motivo": "Verificar a relação entre estrutura e função de amido, glicogênio e celulose."
+      }
+    ]
+  },
+  {
+    "id": "biologia-lipidios",
+    "nome": "Lipídios nas células",
+    "eixo": {
+      "id": "biologia-bioquimica",
+      "nome": "Bioquímica celular"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar a organização dos lipídios à formação de membranas e ao armazenamento de energia.",
+    "conceitos": [
+      "fosfolipídios",
+      "triglicerídeos",
+      "esteróis"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-3",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Aspectos bioquímicos das estruturas celulares",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 3",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "lipídios membranas e reserva energética",
+      "Lipídios nas células ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": [
+      {
+        "material": "quimica-video-454e7a454a363449636938",
+        "motivo": "Distinguir reserva energética de organização das membranas."
+      }
+    ]
+  },
+  {
+    "id": "biologia-proteinas",
+    "nome": "Estrutura e função das proteínas",
+    "eixo": {
+      "id": "biologia-bioquimica",
+      "nome": "Bioquímica celular"
+    },
+    "requisitos": [],
+    "escopo": "Associar sequência, dobramento e forma à diversidade de funções celulares das proteínas.",
+    "conceitos": [
+      "aminoácido",
+      "conformação",
+      "desnaturação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-3",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Aspectos bioquímicos das estruturas celulares",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 3",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "proteínas estrutura função e desnaturação biologia",
+      "Estrutura e função das proteínas ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": [
+      {
+        "material": "quimica-video-32356d6d366f3238544a49",
+        "motivo": "Verificar dobramento e função celular além da composição química."
+      }
+    ]
+  },
+  {
+    "id": "biologia-enzimas",
+    "nome": "Enzimas e atividade metabólica",
+    "eixo": {
+      "id": "biologia-bioquimica",
+      "nome": "Bioquímica celular"
+    },
+    "requisitos": [
+      "biologia-proteinas"
+    ],
+    "escopo": "Interpretar gráficos de atividade enzimática e explicar a influência do meio sobre a catálise celular.",
+    "conceitos": [
+      "substrato",
+      "especificidade",
+      "pH",
+      "temperatura"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-4",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Aspectos gerais do metabolismo celular",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 4",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-1-3",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Aspectos bioquímicos das estruturas celulares",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 3",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "enzimas gráficos de atividade e metabolismo",
+      "Enzimas e atividade metabólica ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": [
+      {
+        "material": "quimica-video-41324442336678464a6a6b",
+        "motivo": "Procurar interpretação de gráficos e contexto celular."
+      }
+    ]
+  },
+  {
+    "id": "biologia-acidos-nucleicos",
+    "nome": "DNA e RNA",
+    "eixo": {
+      "id": "biologia-bioquimica",
+      "nome": "Bioquímica celular"
+    },
+    "requisitos": [],
+    "escopo": "Comparar organização, componentes e funções dos ácidos nucleicos na célula.",
+    "conceitos": [
+      "nucleotídeo",
+      "bases nitrogenadas",
+      "complementaridade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-3",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Aspectos bioquímicos das estruturas celulares",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 3",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-1-6",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Codificação da informação genética",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 6",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "diferenças entre DNA e RNA estrutura e função",
+      "DNA e RNA ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-celula",
+    "nome": "Organização celular",
+    "eixo": {
+      "id": "biologia-citologia",
+      "nome": "Citologia"
+    },
+    "requisitos": [],
+    "escopo": "Comparar células procarióticas e eucarióticas nos esquemas de organização interna.",
+    "conceitos": [
+      "membrana",
+      "citoplasma",
+      "núcleo",
+      "compartimentalização"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-1",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Estrutura e fisiologia celular: membrana, citoplasma e núcleo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 1",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-bio-3-2",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Vírus, procariontes e eucariontes",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 2",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "procariontes e eucariontes célula animal e vegetal",
+      "Organização celular ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-membrana",
+    "nome": "Membrana plasmática e transportes",
+    "eixo": {
+      "id": "biologia-citologia",
+      "nome": "Citologia"
+    },
+    "pai": "biologia-celula",
+    "requisitos": [],
+    "escopo": "Prever fluxos entre célula e meio considerando permeabilidade, gradientes e gasto energético.",
+    "conceitos": [
+      "difusão",
+      "osmose",
+      "transporte ativo",
+      "bicamada"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-1",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Estrutura e fisiologia celular: membrana, citoplasma e núcleo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "membrana plasmática osmose e transporte celular",
+      "Membrana plasmática e transportes ENEM Biologia"
+    ],
+    "ambiguidades": "Os mecanismos detalham editorialmente a fisiologia de membrana.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-organelas",
+    "nome": "Citoplasma e organelas",
+    "eixo": {
+      "id": "biologia-citologia",
+      "nome": "Citologia"
+    },
+    "pai": "biologia-celula",
+    "requisitos": [],
+    "escopo": "Interpretar o percurso de substâncias nas estruturas de síntese, secreção e digestão celular.",
+    "conceitos": [
+      "ribossomo",
+      "retículo",
+      "complexo golgiense",
+      "lisossomo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-1",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Estrutura e fisiologia celular: membrana, citoplasma e núcleo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "organelas citoplasmáticas síntese secreção e digestão",
+      "Citoplasma e organelas ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-citoesqueleto",
+    "nome": "Citoesqueleto e movimento celular",
+    "eixo": {
+      "id": "biologia-citologia",
+      "nome": "Citologia"
+    },
+    "pai": "biologia-celula",
+    "requisitos": [],
+    "escopo": "Explicar como a organização do citoplasma permite mudanças de forma e deslocamento.",
+    "conceitos": [
+      "filamentos",
+      "microtúbulos",
+      "cílios",
+      "flagelos"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-1",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Estrutura e fisiologia celular: membrana, citoplasma e núcleo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "citoesqueleto movimentos celulares e transporte",
+      "Citoesqueleto e movimento celular ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-nucleo",
+    "nome": "Núcleo e cromossomos",
+    "eixo": {
+      "id": "biologia-citologia",
+      "nome": "Citologia"
+    },
+    "pai": "biologia-celula",
+    "requisitos": [],
+    "escopo": "Relacionar a organização do DNA no núcleo à representação de cromossomos em diferentes momentos da vida celular.",
+    "conceitos": [
+      "cromatina",
+      "cromossomo",
+      "cromátide",
+      "nucléolo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-1",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Estrutura e fisiologia celular: membrana, citoplasma e núcleo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "núcleo interfásico cromatina e cromossomos",
+      "Núcleo e cromossomos ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-evolucao-celular",
+    "nome": "Origem e evolução das células",
+    "eixo": {
+      "id": "biologia-citologia",
+      "nome": "Citologia"
+    },
+    "requisitos": [
+      "biologia-celula"
+    ],
+    "escopo": "Comparar hipóteses sobre as primeiras células e interpretar evidências da origem de mitocôndrias e cloroplastos.",
+    "conceitos": [
+      "ancestralidade",
+      "endossimbiose",
+      "organelas"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-10",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Origem e evolução das células",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 10",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "evolução celular evidências da teoria endossimbiótica",
+      "Origem e evolução das células ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-metabolismo",
+    "nome": "Metabolismo e transferência de energia",
+    "eixo": {
+      "id": "biologia-metabolismo-energetico",
+      "nome": "Metabolismo energético"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir processos de síntese e degradação e interpretar o papel do ATP no acoplamento energético.",
+    "conceitos": [
+      "anabolismo",
+      "catabolismo",
+      "ATP"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-4",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Aspectos gerais do metabolismo celular",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 4",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "metabolismo celular ATP anabolismo e catabolismo",
+      "Metabolismo e transferência de energia ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-nutricao",
+    "nome": "Autotrofia e heterotrofia",
+    "eixo": {
+      "id": "biologia-metabolismo-energetico",
+      "nome": "Metabolismo energético"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir a fonte de carbono da fonte de energia nos diferentes modos de nutrição.",
+    "conceitos": [
+      "autótrofo",
+      "heterótrofo",
+      "energia luminosa",
+      "energia química"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-3",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Autótrofos e heterótrofos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 3",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "autotrofia heterotrofia e quimiossíntese",
+      "Autotrofia e heterotrofia ENEM Biologia"
+    ],
+    "ambiguidades": "Quimiossíntese é exemplo de autotrofia.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-fotossintese",
+    "nome": "Fotossíntese",
+    "eixo": {
+      "id": "biologia-metabolismo-energetico",
+      "nome": "Metabolismo energético"
+    },
+    "requisitos": [
+      "biologia-metabolismo"
+    ],
+    "escopo": "Relacionar luz, água e gás carbônico à produção de matéria orgânica e à origem do oxigênio liberado.",
+    "conceitos": [
+      "cloroplasto",
+      "fase luminosa",
+      "fixação de carbono"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-5",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Metabolismo energético: fotossíntese e respiração",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 5",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "fotossíntese fase luminosa e ciclo de Calvin",
+      "Fotossíntese ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-respiracao",
+    "nome": "Respiração celular",
+    "eixo": {
+      "id": "biologia-metabolismo-energetico",
+      "nome": "Metabolismo energético"
+    },
+    "requisitos": [
+      "biologia-metabolismo"
+    ],
+    "escopo": "Interpretar as transformações de matéria e energia na oxidação de nutrientes e o papel do oxigênio.",
+    "conceitos": [
+      "glicólise",
+      "ciclo de Krebs",
+      "cadeia respiratória",
+      "gradiente de prótons"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-5",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Metabolismo energético: fotossíntese e respiração",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 5",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "respiração celular etapas e produção de ATP",
+      "Respiração celular ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-fermentacao",
+    "nome": "Fermentação e energia celular",
+    "eixo": {
+      "id": "biologia-metabolismo-energetico",
+      "nome": "Metabolismo energético"
+    },
+    "requisitos": [
+      "biologia-metabolismo"
+    ],
+    "escopo": "Comparar o destino dos produtos da glicólise na fermentação e na respiração e explicar a regeneração de cofatores.",
+    "conceitos": [
+      "fermentação lática",
+      "fermentação alcoólica",
+      "NAD⁺"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-4",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Aspectos gerais do metabolismo celular",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 4",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "fermentação e respiração comparação energética",
+      "Fermentação e energia celular ENEM Biologia"
+    ],
+    "ambiguidades": "O foco é o balanço celular. A aplicação industrial é um contexto distinto.",
+    "reutilizacao": [
+      {
+        "material": "quimica-video-4a356559634468495a4738",
+        "motivo": "Verificar balanço energético além de aplicações industriais."
+      }
+    ]
+  },
+  {
+    "id": "biologia-ciclo",
+    "nome": "Ciclo celular e duplicação do DNA",
+    "eixo": {
+      "id": "biologia-divisao",
+      "nome": "Divisão e diferenciação celular"
+    },
+    "requisitos": [
+      "biologia-nucleo"
+    ],
+    "escopo": "Interpretar variações na quantidade de DNA e distinguir duplicação do material genético de divisão da célula.",
+    "conceitos": [
+      "interfase",
+      "replicação",
+      "cromátides"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-2",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Divisão celular",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 2",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "ciclo celular gráficos quantidade de DNA",
+      "Ciclo celular e duplicação do DNA ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-mitose",
+    "nome": "Mitose",
+    "eixo": {
+      "id": "biologia-divisao",
+      "nome": "Divisão e diferenciação celular"
+    },
+    "requisitos": [
+      "biologia-ciclo"
+    ],
+    "escopo": "Relacionar a distribuição de cromátides à conservação do conjunto cromossômico no crescimento e na renovação.",
+    "conceitos": [
+      "fuso",
+      "segregação",
+      "citocinese"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-2",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Divisão celular",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 2",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "mitose número de cromossomos e crescimento",
+      "Mitose ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-meiose",
+    "nome": "Meiose e variabilidade",
+    "eixo": {
+      "id": "biologia-divisao",
+      "nome": "Divisão e diferenciação celular"
+    },
+    "requisitos": [
+      "biologia-ciclo"
+    ],
+    "escopo": "Distinguir separação de homólogos e de cromátides e explicar redução cromossômica e recombinação.",
+    "conceitos": [
+      "ploidia",
+      "permutação",
+      "segregação independente"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-2",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Divisão celular",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 2",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "meiose I e II recombinação genética",
+      "Meiose e variabilidade ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-diferenciacao",
+    "nome": "Diferenciação celular e células-tronco",
+    "eixo": {
+      "id": "biologia-divisao",
+      "nome": "Divisão e diferenciação celular"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar especialização, potencial de diferenciação e expressão de genes nas células de um organismo.",
+    "conceitos": [
+      "célula-tronco",
+      "especialização",
+      "expressão gênica"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-8",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Diferenciação celular",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 8",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-bio-1-11",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Noções sobre células-tronco, clonagem e tecnologia do DNA recombinante",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 11",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "diferenciação celular e potencial das células-tronco",
+      "Diferenciação celular e células-tronco ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-codigo",
+    "nome": "Informação genética e código genético",
+    "eixo": {
+      "id": "biologia-molecular",
+      "nome": "Biologia molecular"
+    },
+    "requisitos": [
+      "biologia-acidos-nucleicos"
+    ],
+    "escopo": "Distinguir a sequência de bases do sistema de correspondência entre códons e aminoácidos.",
+    "conceitos": [
+      "gene",
+      "códon",
+      "código genético"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-6",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Codificação da informação genética",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 6",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "código genético interpretação de tabela de códons",
+      "Informação genética e código genético ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-sintese",
+    "nome": "Transcrição e tradução",
+    "eixo": {
+      "id": "biologia-molecular",
+      "nome": "Biologia molecular"
+    },
+    "requisitos": [
+      "biologia-codigo"
+    ],
+    "escopo": "Interpretar modelos que relacionam DNA, tipos de RNA e produção de uma cadeia polipeptídica.",
+    "conceitos": [
+      "RNA mensageiro",
+      "RNA transportador",
+      "ribossomo",
+      "tradução"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-7",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Síntese protéica",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 7",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-bio-1-6",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Codificação da informação genética",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 6",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "síntese proteica transcrição e tradução",
+      "Transcrição e tradução ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-expressao",
+    "nome": "Expressão gênica nos tecidos humanos",
+    "eixo": {
+      "id": "biologia-molecular",
+      "nome": "Biologia molecular"
+    },
+    "requisitos": [],
+    "escopo": "Explicar como a regulação da expressão permite funções diferentes em células que compartilham o genoma.",
+    "conceitos": [
+      "regulação gênica",
+      "fenótipo celular",
+      "inativação do X"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-2-3",
+        "grupo": "Hereditariedade e diversidade da vida",
+        "nome": "Aspectos genéticos do funcionamento do corpo humano",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 3",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-1-8",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Diferenciação celular",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 8",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "expressão diferencial dos genes e especialização de tecidos",
+      "Expressão gênica nos tecidos humanos ENEM Biologia"
+    ],
+    "ambiguidades": "Inativação do X é um exemplo interpretativo.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-mutacoes",
+    "nome": "Mutações gênicas e cromossômicas",
+    "eixo": {
+      "id": "biologia-molecular",
+      "nome": "Biologia molecular"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir mudanças na sequência, estrutura e número de cromossomos e interpretar efeitos possíveis sobre o fenótipo.",
+    "conceitos": [
+      "substituição",
+      "deleção",
+      "aneuploidia",
+      "cariótipo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-2-7",
+        "grupo": "Hereditariedade e diversidade da vida",
+        "nome": "Mutações gênicas e cromossômicas",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 7",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "mutações gênicas e cromossômicas análise de cariótipo",
+      "Mutações gênicas e cromossômicas ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-neoplasias",
+    "nome": "Neoplasias e fatores ambientais",
+    "eixo": {
+      "id": "biologia-molecular",
+      "nome": "Biologia molecular"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar alterações do controle da divisão ao desenvolvimento de tumores e avaliar fatores de risco ambientais.",
+    "conceitos": [
+      "ciclo celular",
+      "mutação",
+      "radiação UV",
+      "risco"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-2-6",
+        "grupo": "Hereditariedade e diversidade da vida",
+        "nome": "Neoplasias e a influência de fatores ambientais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 6",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-bio-1-2",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Divisão celular",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 2",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "câncer ciclo celular fatores ambientais e radiação",
+      "Neoplasias e fatores ambientais ENEM Biologia"
+    ],
+    "ambiguidades": "Risco aumentado não determina o desfecho individual.",
+    "reutilizacao": [
+      {
+        "material": "fisica-video-6d536d487054315f49346f",
+        "motivo": "Só como contexto físico se houver relação entre radiação e dano biológico."
+      }
+    ]
+  },
+  {
+    "id": "biologia-heranca",
+    "nome": "Hereditariedade e concepções pré-mendelianas",
+    "eixo": {
+      "id": "biologia-genetica",
+      "nome": "Genética e hereditariedade"
+    },
+    "requisitos": [],
+    "escopo": "Confrontar explicações históricas por mistura com a transmissão de unidades hereditárias.",
+    "conceitos": [
+      "caráter hereditário",
+      "alelo",
+      "genótipo",
+      "fenótipo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-2-1",
+        "grupo": "Hereditariedade e diversidade da vida",
+        "nome": "Princípios básicos que regem a transmissão de características hereditárias",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 1",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-bio-2-2",
+        "grupo": "Hereditariedade e diversidade da vida",
+        "nome": "Concepções pré-mendelianas sobre a hereditariedade",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 2",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "concepções pré-mendelianas e princípios da herança",
+      "Hereditariedade e concepções pré-mendelianas ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-segregacao",
+    "nome": "Segregação de alelos",
+    "eixo": {
+      "id": "biologia-genetica",
+      "nome": "Genética e hereditariedade"
+    },
+    "pai": "biologia-heranca",
+    "requisitos": [
+      "biologia-heranca"
+    ],
+    "escopo": "Prever proporções de descendentes para um caráter e distinguir dominância de frequência.",
+    "conceitos": [
+      "primeira lei de Mendel",
+      "homozigose",
+      "heterozigose",
+      "probabilidade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-2-1",
+        "grupo": "Hereditariedade e diversidade da vida",
+        "nome": "Princípios básicos que regem a transmissão de características hereditárias",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "primeira lei de Mendel cruzamentos e probabilidades",
+      "Segregação de alelos ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-independencia",
+    "nome": "Segregação independente e ligação gênica",
+    "eixo": {
+      "id": "biologia-genetica",
+      "nome": "Genética e hereditariedade"
+    },
+    "pai": "biologia-heranca",
+    "requisitos": [
+      "biologia-segregacao"
+    ],
+    "escopo": "Comparar a transmissão conjunta e independente de pares de alelos a partir das proporções observadas.",
+    "conceitos": [
+      "segunda lei de Mendel",
+      "ligação gênica",
+      "recombinação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-2-1",
+        "grupo": "Hereditariedade e diversidade da vida",
+        "nome": "Princípios básicos que regem a transmissão de características hereditárias",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "segunda lei de Mendel e limites da segregação independente",
+      "Segregação independente e ligação gênica ENEM Biologia"
+    ],
+    "ambiguidades": "Ligação é contraponto didático ao modelo de independência.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-interacoes",
+    "nome": "Interações entre alelos e genes",
+    "eixo": {
+      "id": "biologia-genetica",
+      "nome": "Genética e hereditariedade"
+    },
+    "pai": "biologia-heranca",
+    "requisitos": [],
+    "escopo": "Interpretar padrões que envolvem codominância, dominância incompleta ou interação entre genes.",
+    "conceitos": [
+      "codominância",
+      "dominância incompleta",
+      "epistasia"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-2-1",
+        "grupo": "Hereditariedade e diversidade da vida",
+        "nome": "Princípios básicos que regem a transmissão de características hereditárias",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "interação gênica epistasia e padrões de dominância",
+      "Interações entre alelos e genes ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-heredogramas",
+    "nome": "Heredogramas e herança humana",
+    "eixo": {
+      "id": "biologia-genetica",
+      "nome": "Genética e hereditariedade"
+    },
+    "requisitos": [
+      "biologia-segregacao"
+    ],
+    "escopo": "Inferir padrões autossômicos ou ligados ao sexo em representações de famílias.",
+    "conceitos": [
+      "heredograma",
+      "portador",
+      "herança ligada ao X"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-2-1",
+        "grupo": "Hereditariedade e diversidade da vida",
+        "nome": "Princípios básicos que regem a transmissão de características hereditárias",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 1",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-2-3",
+        "grupo": "Hereditariedade e diversidade da vida",
+        "nome": "Aspectos genéticos do funcionamento do corpo humano",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 3",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "heredogramas herança autossômica e ligada ao sexo",
+      "Heredogramas e herança humana ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-sangue",
+    "nome": "Grupos sanguíneos e herança",
+    "eixo": {
+      "id": "biologia-genetica",
+      "nome": "Genética e hereditariedade"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar os alelos dos sistemas ABO e Rh à presença de antígenos e à compatibilidade de hemácias.",
+    "conceitos": [
+      "ABO",
+      "Rh",
+      "alelos múltiplos",
+      "antígeno"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-2-5",
+        "grupo": "Hereditariedade e diversidade da vida",
+        "nome": "Grupos sanguíneos, transplantes e doenças auto-imunes",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 5",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-bio-2-1",
+        "grupo": "Hereditariedade e diversidade da vida",
+        "nome": "Princípios básicos que regem a transmissão de características hereditárias",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "grupos sanguíneos ABO e Rh genética e compatibilidade",
+      "Grupos sanguíneos e herança ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-aconselhamento",
+    "nome": "Aconselhamento genético",
+    "eixo": {
+      "id": "biologia-genetica",
+      "nome": "Genética e hereditariedade"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir probabilidade, diagnóstico e decisão informada ao interpretar informações familiares.",
+    "conceitos": [
+      "risco hereditário",
+      "privacidade",
+      "autonomia"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-2-8",
+        "grupo": "Hereditariedade e diversidade da vida",
+        "nome": "Aconselhamento genético",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 8",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "aconselhamento genético probabilidade e ética",
+      "Aconselhamento genético ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-clonagem",
+    "nome": "Clonagem e identidade genética",
+    "eixo": {
+      "id": "biologia-biotecnologia",
+      "nome": "Biotecnologia e sociedade"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir identidade do genoma nuclear de semelhança de fenótipo e de herança mitocondrial.",
+    "conceitos": [
+      "clone",
+      "genoma nuclear",
+      "ambiente"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-11",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Noções sobre células-tronco, clonagem e tecnologia do DNA recombinante",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 11",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "clonagem identidade genética e fenótipo",
+      "Clonagem e identidade genética ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-recombinante",
+    "nome": "DNA recombinante e transgenia",
+    "eixo": {
+      "id": "biologia-biotecnologia",
+      "nome": "Biotecnologia e sociedade"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir os conceitos de DNA recombinante e organismo transgênico e avaliar implicações éticas de seus usos sociais.",
+    "conceitos": [
+      "gene",
+      "transgene",
+      "expressão de características"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-11",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Noções sobre células-tronco, clonagem e tecnologia do DNA recombinante",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 11",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-bio-1-14",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Aspectos éticos relacionados ao desenvolvimento biotecnológico",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 14",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "DNA recombinante e transgênicos conceitos ENEM",
+      "DNA recombinante e transgenia ENEM Biologia"
+    ],
+    "ambiguidades": "Noções conceituais e implicações, sem procedimentos laboratoriais.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-produtos",
+    "nome": "Biotecnologia em alimentos e saúde",
+    "eixo": {
+      "id": "biologia-biotecnologia",
+      "nome": "Biotecnologia e sociedade"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar a função de processos biológicos à produção de alimentos, medicamentos e componentes biológicos.",
+    "conceitos": [
+      "alimento fermentado",
+      "fármaco",
+      "produto biológico"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-12",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Aplicações de biotecnologia na produção de alimentos, fármacos e componentes biológicos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 12",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "aplicações da biotecnologia em alimentos e fármacos",
+      "Biotecnologia em alimentos e saúde ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-identificacao",
+    "nome": "DNA em pesquisas, parentesco e perícia",
+    "eixo": {
+      "id": "biologia-biotecnologia",
+      "nome": "Biotecnologia e sociedade"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar comparações de perfis de DNA em investigação científica, determinação de paternidade e identificação criminal ou individual.",
+    "conceitos": [
+      "marcador",
+      "perfil genético",
+      "parentesco",
+      "evidência"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-13",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Aplicações de tecnologias relacionadas ao DNA a investigações científicas, determinação da paternidade, investigação criminal e identificação de indivíduos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 13",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "perfis de DNA testes de paternidade e identificação",
+      "DNA em pesquisas, parentesco e perícia ENEM Biologia"
+    ],
+    "ambiguidades": "Coincidência de perfis exige interpretação probabilística e contextual.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-bioetica",
+    "nome": "Bioética e sustentabilidade na biotecnologia",
+    "eixo": {
+      "id": "biologia-biotecnologia",
+      "nome": "Biotecnologia e sociedade"
+    },
+    "requisitos": [],
+    "escopo": "Avaliar benefícios, limites, impactos ambientais e dilemas éticos de produtos biotecnológicos.",
+    "conceitos": [
+      "consentimento",
+      "biodiversidade",
+      "sustentabilidade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-14",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Aspectos éticos relacionados ao desenvolvimento biotecnológico",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 14",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-bio-1-15",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Biotecnologia e sustentabilidade",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 15",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "bioética biotecnologia e sustentabilidade exemplos",
+      "Bioética e sustentabilidade na biotecnologia ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-evidencias",
+    "nome": "Evidências da evolução",
+    "eixo": {
+      "id": "biologia-evolucao",
+      "nome": "Evolução"
+    },
+    "requisitos": [],
+    "escopo": "Confrontar teorias evolutivas com fósseis e padrões anatômicos e fisiológicos.",
+    "conceitos": [
+      "ancestral comum",
+      "homologia",
+      "analogia",
+      "convergência"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-5-3",
+        "grupo": "Origem e evolução da vida",
+        "nome": "Teorias de evolução",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 5, frase 3",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-bio-3-7",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Evolução e padrões anatômicos e fisiológicos observados nos seres vivos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 7",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "evidências da evolução homologia analogia fósseis",
+      "Evidências da evolução ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-lamarck",
+    "nome": "Ideias pré-darwinistas e Lamarck",
+    "eixo": {
+      "id": "biologia-evolucao",
+      "nome": "Evolução"
+    },
+    "requisitos": [],
+    "escopo": "Situar uso e desuso e herança de caracteres adquiridos entre as explicações históricas da transformação das espécies.",
+    "conceitos": [
+      "transformismo",
+      "uso e desuso",
+      "caracteres adquiridos"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-5-4",
+        "grupo": "Origem e evolução da vida",
+        "nome": "Explicações pré-darwinistas para a modificação das espécies",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 5, frase 4",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "teorias pré-darwinistas Lamarck transformismo",
+      "Ideias pré-darwinistas e Lamarck ENEM Biologia"
+    ],
+    "ambiguidades": "Lamarck é exemplo editorial, não o único autor anterior a Darwin.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-darwin",
+    "nome": "Darwin e seleção natural",
+    "eixo": {
+      "id": "biologia-evolucao",
+      "nome": "Evolução"
+    },
+    "requisitos": [],
+    "escopo": "Explicar a mudança populacional por variação herdável e sucesso reprodutivo diferencial em dado ambiente.",
+    "conceitos": [
+      "variação",
+      "seleção natural",
+      "adaptação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-5-5",
+        "grupo": "Origem e evolução da vida",
+        "nome": "A teoria evolutiva de Charles Darwin",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 5, frase 5",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Darwin seleção natural sucesso reprodutivo",
+      "Darwin e seleção natural ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-sintetica",
+    "nome": "Teoria sintética da evolução",
+    "eixo": {
+      "id": "biologia-evolucao",
+      "nome": "Evolução"
+    },
+    "requisitos": [
+      "biologia-darwin"
+    ],
+    "escopo": "Articular seleção, mutação e recombinação na mudança das frequências de alelos.",
+    "conceitos": [
+      "neodarwinismo",
+      "mutação",
+      "recombinação",
+      "frequência alélica"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-5-6",
+        "grupo": "Origem e evolução da vida",
+        "nome": "Teoria sintética da evolução",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 5, frase 6",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-bio-2-9",
+        "grupo": "Hereditariedade e diversidade da vida",
+        "nome": "Fundamentos genéticos da evolução",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 9",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "síntese evolutiva genética de populações",
+      "Teoria sintética da evolução ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-diversidade",
+    "nome": "Diversidade genética das populações",
+    "eixo": {
+      "id": "biologia-evolucao",
+      "nome": "Evolução"
+    },
+    "requisitos": [],
+    "escopo": "Comparar efeitos de deriva genética, fluxo gênico e seleção sobre a diversidade dentro de populações e entre elas.",
+    "conceitos": [
+      "variabilidade",
+      "deriva genética",
+      "fluxo gênico"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-2-10",
+        "grupo": "Hereditariedade e diversidade da vida",
+        "nome": "Aspectos genéticos da formação e manutenção da diversidade biológica",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 10",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "diversidade genética efeito fundador fluxo gênico",
+      "Diversidade genética das populações ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-especiacao",
+    "nome": "Especiação e isolamento reprodutivo",
+    "eixo": {
+      "id": "biologia-evolucao",
+      "nome": "Evolução"
+    },
+    "pai": "biologia-diversidade",
+    "requisitos": [],
+    "escopo": "Relacionar redução do fluxo gênico e divergência de populações à formação de espécies.",
+    "conceitos": [
+      "isolamento geográfico",
+      "isolamento reprodutivo",
+      "divergência"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-2-10",
+        "grupo": "Hereditariedade e diversidade da vida",
+        "nome": "Aspectos genéticos da formação e manutenção da diversidade biológica",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 10",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-3-5",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Sistemática e as grandes linhas da evolução dos seres vivos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 5",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "especiação isolamento e formação de espécies",
+      "Especiação e isolamento reprodutivo ENEM Biologia"
+    ],
+    "ambiguidades": "O critério reprodutivo tem limites para organismos assexuados.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-artificial",
+    "nome": "Seleção artificial e seus impactos",
+    "eixo": {
+      "id": "biologia-evolucao",
+      "nome": "Evolução"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar domesticação e seleção dirigida à diversidade de cultivos, aos ambientes naturais e às populações humanas.",
+    "conceitos": [
+      "domesticação",
+      "seleção artificial",
+      "diversidade agrícola"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-5-7",
+        "grupo": "Origem e evolução da vida",
+        "nome": "Seleção artificial e seu impacto sobre ambientes naturais e sobre populações humanas",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 5, frase 7",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "seleção artificial impactos biodiversidade agricultura",
+      "Seleção artificial e seus impactos ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-humana",
+    "nome": "Evolução humana",
+    "eixo": {
+      "id": "biologia-evolucao",
+      "nome": "Evolução"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar a história ramificada dos hominínios por evidências fósseis, genéticas e anatômicas.",
+    "conceitos": [
+      "primatas",
+      "hominínios",
+      "bipedalismo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-10",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Evolução humana",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 10",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "evolução humana ancestralidade comum hominínios",
+      "Evolução humana ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-classificacao",
+    "nome": "Classificação biológica e grandes linhagens",
+    "eixo": {
+      "id": "biologia-sistematica",
+      "nome": "Sistemática e classificação biológica"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir categorias taxonômicas e identificar grandes linhagens por características compartilhadas.",
+    "conceitos": [
+      "espécie",
+      "táxon",
+      "domínio",
+      "ancestralidade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-5",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Sistemática e as grandes linhas da evolução dos seres vivos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 5",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "sistemática classificação domínios dos seres vivos",
+      "Classificação biológica e grandes linhagens ENEM Biologia"
+    ],
+    "ambiguidades": "A matriz não fixa número de reinos nem sistema único.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-filogenia",
+    "nome": "Filogenias e evidências moleculares",
+    "eixo": {
+      "id": "biologia-sistematica",
+      "nome": "Sistemática e classificação biológica"
+    },
+    "requisitos": [],
+    "escopo": "Ler ramificações em cladogramas e avaliar como comparações de DNA mudam hipóteses de parentesco.",
+    "conceitos": [
+      "clado",
+      "nó",
+      "caráter derivado",
+      "evidência molecular"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-5",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Sistemática e as grandes linhas da evolução dos seres vivos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 5",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-3-11",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Biotecnologia e sistemática",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 11",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "interpretação de cladogramas sistemática molecular",
+      "Filogenias e evidências moleculares ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-virus",
+    "nome": "Vírus e organização acelular",
+    "eixo": {
+      "id": "biologia-microbiologia",
+      "nome": "Microbiologia"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir vírus de organismos celulares pela estrutura, pelo material genético e pela dependência da célula hospedeira.",
+    "conceitos": [
+      "capsídeo",
+      "genoma",
+      "parasita intracelular"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-2",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Vírus, procariontes e eucariontes",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 2",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "vírus organização acelular diferenças entre vírus e células",
+      "Vírus e organização acelular ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-procariontes",
+    "nome": "Bactérias e arqueias",
+    "eixo": {
+      "id": "biologia-microbiologia",
+      "nome": "Microbiologia"
+    },
+    "requisitos": [],
+    "escopo": "Comparar a organização procariótica e a diversidade nutricional e ecológica desses dois domínios.",
+    "conceitos": [
+      "procarionte",
+      "bactéria",
+      "arqueia"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-2",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Vírus, procariontes e eucariontes",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 2",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-3-5",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Sistemática e as grandes linhas da evolução dos seres vivos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 5",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "bactérias arqueias características e papéis ecológicos",
+      "Bactérias e arqueias ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-protistas",
+    "nome": "Algas e protozoários",
+    "eixo": {
+      "id": "biologia-microbiologia",
+      "nome": "Microbiologia"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar organização celular, nutrição e diversidade dos eucariontes usualmente reunidos nesses grupos.",
+    "conceitos": [
+      "alga",
+      "protozoário",
+      "autotrofia",
+      "heterotrofia"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-2",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Vírus, procariontes e eucariontes",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 2",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-3-3",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Autótrofos e heterótrofos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 3",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-3-4",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Seres unicelulares e pluricelulares",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 4",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "algas protozoários modos de nutrição diversidade",
+      "Algas e protozoários ENEM Biologia"
+    ],
+    "ambiguidades": "Agrupamento didático, sem pressupor uma única linhagem.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-fungos",
+    "nome": "Fungos",
+    "eixo": {
+      "id": "biologia-microbiologia",
+      "nome": "Microbiologia"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar heterotrofia por absorção e organização uni ou pluricelular à decomposição e às associações ecológicas.",
+    "conceitos": [
+      "hifa",
+      "micélio",
+      "levedura",
+      "decomposição"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-2",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Vírus, procariontes e eucariontes",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 2",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-3-3",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Autótrofos e heterótrofos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 3",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-3-4",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Seres unicelulares e pluricelulares",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 4",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "fungos estrutura nutrição e importância ecológica",
+      "Fungos ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-tecidos",
+    "nome": "Organização dos tecidos animais",
+    "eixo": {
+      "id": "biologia-histologia",
+      "nome": "Histologia animal"
+    },
+    "requisitos": [
+      "biologia-diferenciacao"
+    ],
+    "escopo": "Reconhecer os tipos básicos de tecido pela disposição das células e pela matriz extracelular.",
+    "conceitos": [
+      "célula",
+      "matriz extracelular",
+      "tecido",
+      "órgão"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-9",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Principais tecidos animais e vegetais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 9",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "histologia tipos de tecidos animais identificação",
+      "Organização dos tecidos animais ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-revestimento",
+    "nome": "Tecidos epiteliais e conjuntivos",
+    "eixo": {
+      "id": "biologia-histologia",
+      "nome": "Histologia animal"
+    },
+    "pai": "biologia-tecidos",
+    "requisitos": [],
+    "escopo": "Relacionar arquitetura dos epitélios e tipos de conjuntivo a proteção, secreção, sustentação e transporte.",
+    "conceitos": [
+      "epitélio",
+      "glândula",
+      "conjuntivo",
+      "sangue"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-9",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Principais tecidos animais e vegetais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "tecidos epitelial e conjuntivo estrutura e função",
+      "Tecidos epiteliais e conjuntivos ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-excitaveis",
+    "nome": "Tecidos muscular e nervoso",
+    "eixo": {
+      "id": "biologia-histologia",
+      "nome": "Histologia animal"
+    },
+    "pai": "biologia-tecidos",
+    "requisitos": [],
+    "escopo": "Comparar especializações para contração e comunicação nas fibras musculares e nas células nervosas.",
+    "conceitos": [
+      "músculo liso",
+      "músculo estriado",
+      "neurônio",
+      "glia"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-9",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Principais tecidos animais e vegetais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "tecido muscular e tecido nervoso histologia",
+      "Tecidos muscular e nervoso ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-plantas",
+    "nome": "Diversidade e evolução das plantas",
+    "eixo": {
+      "id": "biologia-botanica",
+      "nome": "Botânica"
+    },
+    "requisitos": [],
+    "escopo": "Comparar briófitas, pteridófitas, gimnospermas e angiospermas pela aquisição de estruturas associadas à vida terrestre.",
+    "conceitos": [
+      "vasos",
+      "semente",
+      "pólen",
+      "fruto"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-5",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Sistemática e as grandes linhas da evolução dos seres vivos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 5",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-3-8",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 8",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "grupos vegetais evolução conquista do ambiente terrestre",
+      "Diversidade e evolução das plantas ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-vegetais",
+    "nome": "Tecidos e órgãos vegetais",
+    "eixo": {
+      "id": "biologia-botanica",
+      "nome": "Botânica"
+    },
+    "requisitos": [],
+    "escopo": "Associar tecidos de crescimento, proteção, preenchimento e condução às funções de raiz, caule e folha.",
+    "conceitos": [
+      "meristema",
+      "epiderme",
+      "parênquima",
+      "vasos"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-1-9",
+        "grupo": "Moléculas, células e tecidos",
+        "nome": "Principais tecidos animais e vegetais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 9",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-bio-3-7",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Evolução e padrões anatômicos e fisiológicos observados nos seres vivos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 7",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "histologia vegetal tecidos raiz caule folha",
+      "Tecidos e órgãos vegetais ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-seiva",
+    "nome": "Transporte nas plantas e transpiração",
+    "eixo": {
+      "id": "biologia-botanica",
+      "nome": "Botânica"
+    },
+    "requisitos": [
+      "biologia-vegetais"
+    ],
+    "escopo": "Explicar o transporte de água, sais e substâncias orgânicas e a regulação das perdas de água.",
+    "conceitos": [
+      "xilema",
+      "floema",
+      "estômato",
+      "transpiração"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-8",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 8",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "fisiologia vegetal condução de seiva estômatos",
+      "Transporte nas plantas e transpiração ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-tropismos",
+    "nome": "Crescimento e respostas vegetais",
+    "eixo": {
+      "id": "biologia-botanica",
+      "nome": "Botânica"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar respostas de crescimento, floração e dormência a estímulos ambientais e sinais internos.",
+    "conceitos": [
+      "hormônio vegetal",
+      "tropismo",
+      "fotoperíodo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-8",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 8",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "tropismos hormônios vegetais fotoperiodismo",
+      "Crescimento e respostas vegetais ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-reproducao-vegetal",
+    "nome": "Ciclos reprodutivos das plantas",
+    "eixo": {
+      "id": "biologia-botanica",
+      "nome": "Botânica"
+    },
+    "requisitos": [],
+    "escopo": "Comparar alternância de gerações, dependência da água na fecundação, polinização e dispersão.",
+    "conceitos": [
+      "gametófito",
+      "esporófito",
+      "polinização",
+      "dispersão"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-6",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Tipos de ciclo de vida",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 6",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-3-8",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 8",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "ciclos das plantas polinização sementes e frutos",
+      "Ciclos reprodutivos das plantas ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-animais",
+    "nome": "Diversidade e planos corporais animais",
+    "eixo": {
+      "id": "biologia-zoologia",
+      "nome": "Zoologia comparada"
+    },
+    "requisitos": [],
+    "escopo": "Comparar padrões de simetria, organização do corpo e desenvolvimento entre grandes linhagens.",
+    "conceitos": [
+      "simetria",
+      "segmentação",
+      "cavidade corporal"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-5",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Sistemática e as grandes linhas da evolução dos seres vivos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 5",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-3-7",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Evolução e padrões anatômicos e fisiológicos observados nos seres vivos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 7",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "zoologia comparada planos corporais animais",
+      "Diversidade e planos corporais animais ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-invertebrados",
+    "nome": "Diversidade dos invertebrados",
+    "eixo": {
+      "id": "biologia-zoologia",
+      "nome": "Zoologia comparada"
+    },
+    "pai": "biologia-animais",
+    "requisitos": [],
+    "escopo": "Comparar sustentação, obtenção de alimento e trocas gasosas em exemplos de diferentes grupos de invertebrados.",
+    "conceitos": [
+      "exoesqueleto",
+      "filtração",
+      "traqueia",
+      "brânquia"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-7",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Evolução e padrões anatômicos e fisiológicos observados nos seres vivos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 7",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-3-8",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 8",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "invertebrados fisiologia comparada artrópodes moluscos anelídeos",
+      "Diversidade dos invertebrados ENEM Biologia"
+    ],
+    "ambiguidades": "O recorte comparativo não estabelece lista obrigatória de filos.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-vertebrados",
+    "nome": "Adaptações dos vertebrados",
+    "eixo": {
+      "id": "biologia-zoologia",
+      "nome": "Zoologia comparada"
+    },
+    "pai": "biologia-animais",
+    "requisitos": [],
+    "escopo": "Comparar revestimento, reprodução, circulação e controle térmico em ambientes aquáticos e terrestres.",
+    "conceitos": [
+      "tegumento",
+      "circulação",
+      "ectotermia",
+      "endotermia"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-7",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Evolução e padrões anatômicos e fisiológicos observados nos seres vivos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 7",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-3-8",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 8",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "vertebrados adaptações fisiologia comparada termorregulação",
+      "Adaptações dos vertebrados ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-ciclos",
+    "nome": "Reprodução e ciclos de vida",
+    "eixo": {
+      "id": "biologia-reproducao",
+      "nome": "Reprodução e embriologia"
+    },
+    "requisitos": [],
+    "escopo": "Comparar reprodução sexuada e assexuada e localizar meiose e fecundação em diferentes ciclos.",
+    "conceitos": [
+      "haploidia",
+      "diploidia",
+      "gameta",
+      "zigoto"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-6",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Tipos de ciclo de vida",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 6",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "ciclos haplonte diplonte haplodiplonte",
+      "Reprodução e ciclos de vida ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-reproducao-humana",
+    "nome": "Reprodução humana",
+    "eixo": {
+      "id": "biologia-reproducao",
+      "nome": "Reprodução e embriologia"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar anatomia reprodutiva, gametogênese, regulação hormonal e fecundação.",
+    "conceitos": [
+      "gônadas",
+      "ovulação",
+      "ciclo menstrual",
+      "fecundação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-9",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Embriologia, anatomia e fisiologia humana",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "sistema reprodutor humano ciclo menstrual gametogênese",
+      "Reprodução humana ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-embriologia",
+    "nome": "Desenvolvimento embrionário humano",
+    "eixo": {
+      "id": "biologia-reproducao",
+      "nome": "Reprodução e embriologia"
+    },
+    "requisitos": [],
+    "escopo": "Ordenar eventos de segmentação, implantação, formação dos folhetos e diferenciação dos órgãos.",
+    "conceitos": [
+      "mórula",
+      "blastocisto",
+      "gastrulação",
+      "organogênese"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-9",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Embriologia, anatomia e fisiologia humana",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 9",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "embriologia humana etapas folhetos germinativos",
+      "Desenvolvimento embrionário humano ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-gestacao",
+    "nome": "Anexos embrionários e gestação",
+    "eixo": {
+      "id": "biologia-reproducao",
+      "nome": "Reprodução e embriologia"
+    },
+    "pai": "biologia-embriologia",
+    "requisitos": [],
+    "escopo": "Explicar proteção e trocas materno-fetais e diferenciar origens de gestações gemelares.",
+    "conceitos": [
+      "placenta",
+      "âmnio",
+      "cordão umbilical",
+      "gemelaridade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-9",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Embriologia, anatomia e fisiologia humana",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "anexos embrionários placenta gêmeos",
+      "Anexos embrionários e gestação ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-homeostase",
+    "nome": "Integração de sistemas e homeostase",
+    "eixo": {
+      "id": "biologia-fisiologia",
+      "nome": "Anatomia e fisiologia humana"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar mecanismos de regulação interna, inclusive respostas térmicas a variações do ambiente.",
+    "conceitos": [
+      "homeostase",
+      "retroalimentação",
+      "termorregulação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-9",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Embriologia, anatomia e fisiologia humana",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 9",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-3-8",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 8",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "fisiologia humana homeostase regulação temperatura",
+      "Integração de sistemas e homeostase ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-digestao",
+    "nome": "Digestão e absorção",
+    "eixo": {
+      "id": "biologia-fisiologia",
+      "nome": "Anatomia e fisiologia humana"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar órgãos, secreções e ação enzimática à transformação dos alimentos e à absorção de nutrientes.",
+    "conceitos": [
+      "estômago",
+      "bile",
+      "pâncreas",
+      "vilosidades"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-9",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Embriologia, anatomia e fisiologia humana",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "sistema digestório digestão enzimática absorção intestinal",
+      "Digestão e absorção ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-ventilacao",
+    "nome": "Ventilação e trocas gasosas",
+    "eixo": {
+      "id": "biologia-fisiologia",
+      "nome": "Anatomia e fisiologia humana"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir mecânica da ventilação, difusão nos alvéolos e transporte de gases no sangue.",
+    "conceitos": [
+      "diafragma",
+      "hematose",
+      "hemoglobina"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-9",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Embriologia, anatomia e fisiologia humana",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "sistema respiratório hematose ventilação pulmonar",
+      "Ventilação e trocas gasosas ENEM Biologia"
+    ],
+    "ambiguidades": "A respiração celular é estudada no eixo de metabolismo.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-circulacao",
+    "nome": "Circulação sanguínea e linfática",
+    "eixo": {
+      "id": "biologia-fisiologia",
+      "nome": "Anatomia e fisiologia humana"
+    },
+    "requisitos": [],
+    "escopo": "Seguir o trajeto do sangue e relacionar coração, vasos e drenagem linfática ao transporte e ao equilíbrio de líquidos.",
+    "conceitos": [
+      "coração",
+      "artéria",
+      "veia",
+      "capilar",
+      "linfa"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-9",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Embriologia, anatomia e fisiologia humana",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "circulação pulmonar sistêmica sistema linfático",
+      "Circulação sanguínea e linfática ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-excrecao",
+    "nome": "Excreção e equilíbrio hídrico",
+    "eixo": {
+      "id": "biologia-fisiologia",
+      "nome": "Anatomia e fisiologia humana"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar filtração, reabsorção e secreção no néfron à regulação de água e sais.",
+    "conceitos": [
+      "rim",
+      "néfron",
+      "urina",
+      "ADH"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-9",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Embriologia, anatomia e fisiologia humana",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "sistema urinário fisiologia renal osmorregulação",
+      "Excreção e equilíbrio hídrico ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-hormonios",
+    "nome": "Sistema endócrino",
+    "eixo": {
+      "id": "biologia-fisiologia",
+      "nome": "Anatomia e fisiologia humana"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar comunicação hormonal e controle por retroalimentação em exemplos como a regulação da glicemia.",
+    "conceitos": [
+      "glândula",
+      "hormônio",
+      "insulina",
+      "glucagon"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-9",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Embriologia, anatomia e fisiologia humana",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "sistema endócrino feedback controle glicemia",
+      "Sistema endócrino ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-nervoso",
+    "nome": "Sistema nervoso e sentidos",
+    "eixo": {
+      "id": "biologia-fisiologia",
+      "nome": "Anatomia e fisiologia humana"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar receptores, impulsos, sinapses e integração nervosa à percepção e às respostas do organismo.",
+    "conceitos": [
+      "receptor",
+      "neurônio",
+      "sinapse",
+      "reflexo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-9",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Embriologia, anatomia e fisiologia humana",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "sistema nervoso percepção sensorial arco reflexo",
+      "Sistema nervoso e sentidos ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-locomocao",
+    "nome": "Sustentação e movimento",
+    "eixo": {
+      "id": "biologia-fisiologia",
+      "nome": "Anatomia e fisiologia humana"
+    },
+    "requisitos": [],
+    "escopo": "Articular função de ossos, articulações, músculos e comando nervoso na produção do movimento.",
+    "conceitos": [
+      "esqueleto",
+      "articulação",
+      "tendão",
+      "contração"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-3-9",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Embriologia, anatomia e fisiologia humana",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "sistema locomotor ossos articulações músculos",
+      "Sustentação e movimento ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-defesas",
+    "nome": "Antígenos, anticorpos e resposta imune",
+    "eixo": {
+      "id": "biologia-imunologia",
+      "nome": "Imunologia"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir barreiras e respostas inatas da resposta adaptativa e explicar o reconhecimento de antígenos.",
+    "conceitos": [
+      "antígeno",
+      "anticorpo",
+      "linfócito",
+      "especificidade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-2-4",
+        "grupo": "Hereditariedade e diversidade da vida",
+        "nome": "Antígenos e anticorpos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 4",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "imunidade inata adaptativa antígenos anticorpos",
+      "Antígenos, anticorpos e resposta imune ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-imunizacao",
+    "nome": "Vacinas, soros e memória imune",
+    "eixo": {
+      "id": "biologia-imunologia",
+      "nome": "Imunologia"
+    },
+    "requisitos": [
+      "biologia-defesas"
+    ],
+    "escopo": "Comparar imunização ativa e passiva quanto à proteção imediata e à formação de memória.",
+    "conceitos": [
+      "vacina",
+      "soro",
+      "imunização",
+      "memória imunológica"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-2-4",
+        "grupo": "Hereditariedade e diversidade da vida",
+        "nome": "Antígenos e anticorpos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 4",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-6-4",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF pp. 20–21, Anexo, 3.3 Biologia, grupo 6, frase 4",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "vacina e soro imunização ativa e passiva",
+      "Vacinas, soros e memória imune ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-compatibilidade",
+    "nome": "Transplantes e autoimunidade",
+    "eixo": {
+      "id": "biologia-imunologia",
+      "nome": "Imunologia"
+    },
+    "requisitos": [
+      "biologia-defesas"
+    ],
+    "escopo": "Diferenciar rejeição de tecidos transplantados e respostas contra componentes do próprio organismo.",
+    "conceitos": [
+      "histocompatibilidade",
+      "rejeição",
+      "tolerância",
+      "autoimunidade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-2-5",
+        "grupo": "Hereditariedade e diversidade da vida",
+        "nome": "Grupos sanguíneos, transplantes e doenças auto-imunes",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 5",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "transplantes rejeição doenças autoimunes",
+      "Transplantes e autoimunidade ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-ecossistema",
+    "nome": "Ecossistemas e fatores ambientais",
+    "eixo": {
+      "id": "biologia-ecologia",
+      "nome": "Ecologia de populações e comunidades"
+    },
+    "requisitos": [],
+    "escopo": "Identificar componentes bióticos e abióticos e suas interações em um ecossistema.",
+    "conceitos": [
+      "meio físico",
+      "comunidade",
+      "fator limitante"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-1",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Ecossistemas",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 1",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-bio-4-2",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Fatores bióticos e abióticos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 2",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "ecossistema fatores bióticos abióticos exemplos",
+      "Ecossistemas e fatores ambientais ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-nicho",
+    "nome": "Habitat e nicho ecológico",
+    "eixo": {
+      "id": "biologia-ecologia",
+      "nome": "Ecologia de populações e comunidades"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir o lugar ocupado das condições, recursos e interações que permitem a persistência de uma espécie.",
+    "conceitos": [
+      "habitat",
+      "nicho",
+      "recurso"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-3",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Habitat e nicho ecológico",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 3",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "diferença habitat nicho ecológico",
+      "Habitat e nicho ecológico ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-populacoes",
+    "nome": "Dinâmica de populações",
+    "eixo": {
+      "id": "biologia-ecologia",
+      "nome": "Ecologia de populações e comunidades"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar curvas de crescimento e variações de densidade por natalidade, mortalidade e migração.",
+    "conceitos": [
+      "população",
+      "densidade",
+      "capacidade de suporte"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-5",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Dinâmica de populações",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 5",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "gráficos crescimento populacional capacidade de suporte",
+      "Dinâmica de populações ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-relacoes",
+    "nome": "Relações ecológicas",
+    "eixo": {
+      "id": "biologia-ecologia",
+      "nome": "Ecologia de populações e comunidades"
+    },
+    "requisitos": [],
+    "escopo": "Comparar custos e benefícios de interações dentro de uma espécie e entre espécies.",
+    "conceitos": [
+      "competição",
+      "predação",
+      "mutualismo",
+      "parasitismo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-6",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Interações entre os seres vivos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 6",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "relações ecológicas intra e interespecíficas",
+      "Relações ecológicas ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-teias",
+    "nome": "Comunidades e teias alimentares",
+    "eixo": {
+      "id": "biologia-ecologia",
+      "nome": "Ecologia de populações e comunidades"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar setas e prever efeitos de mudanças na abundância de produtores, consumidores e decompositores.",
+    "conceitos": [
+      "comunidade",
+      "cadeia alimentar",
+      "nível trófico"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-4",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "A comunidade biológica: teia alimentar, sucessão e comunidade clímax",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 4",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "teias alimentares interpretação produtores consumidores",
+      "Comunidades e teias alimentares ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-sucessao",
+    "nome": "Sucessão ecológica e comunidade clímax",
+    "eixo": {
+      "id": "biologia-ecologia",
+      "nome": "Ecologia de populações e comunidades"
+    },
+    "requisitos": [],
+    "escopo": "Comparar trajetórias de colonização e reorganização depois de perturbações.",
+    "conceitos": [
+      "pioneira",
+      "sucessão primária",
+      "sucessão secundária",
+      "clímax"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-4",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "A comunidade biológica: teia alimentar, sucessão e comunidade clímax",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 4",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "sucessão ecológica primária secundária clímax",
+      "Sucessão ecológica e comunidade clímax ENEM Biologia"
+    ],
+    "ambiguidades": "Clímax é um modelo de referência, sem pressupor um estado final imutável.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-energia",
+    "nome": "Fluxo de energia nos ecossistemas",
+    "eixo": {
+      "id": "biologia-ciclos-biogeoquimicos",
+      "nome": "Energia e ciclos biogeoquímicos"
+    },
+    "requisitos": [
+      "biologia-teias"
+    ],
+    "escopo": "Interpretar produtividade e perdas entre níveis tróficos por meio de pirâmides de energia.",
+    "conceitos": [
+      "produção primária",
+      "respiração",
+      "transferência trófica"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-8",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Fluxo de energia no ecossistema",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 8",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "fluxo de energia pirâmides ecológicas produtividade",
+      "Fluxo de energia nos ecossistemas ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-materia",
+    "nome": "Ciclagem de matéria",
+    "eixo": {
+      "id": "biologia-ciclos-biogeoquimicos",
+      "nome": "Energia e ciclos biogeoquímicos"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir circulação de elementos entre reservatórios e fluxo de energia nas cadeias alimentares.",
+    "conceitos": [
+      "reservatório",
+      "decomposição",
+      "nutriente"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-7",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Ciclos biogeoquímicos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 7",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "ciclos biogeoquímicos matéria e energia",
+      "Ciclagem de matéria ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-ciclo-agua",
+    "nome": "Ciclo da água",
+    "eixo": {
+      "id": "biologia-ciclos-biogeoquimicos",
+      "nome": "Energia e ciclos biogeoquímicos"
+    },
+    "pai": "biologia-materia",
+    "requisitos": [],
+    "escopo": "Relacionar evapotranspiração, infiltração, precipitação e escoamento à cobertura vegetal.",
+    "conceitos": [
+      "transpiração",
+      "solo",
+      "precipitação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-7",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Ciclos biogeoquímicos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 7",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "ciclo da água vegetação evapotranspiração",
+      "Ciclo da água ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": [
+      {
+        "material": "fisica-video-5a55684c563459374f6b51",
+        "motivo": "Verificar contribuição da vegetação ao ciclo físico."
+      }
+    ]
+  },
+  {
+    "id": "biologia-carbono",
+    "nome": "Ciclos do carbono e do oxigênio",
+    "eixo": {
+      "id": "biologia-ciclos-biogeoquimicos",
+      "nome": "Energia e ciclos biogeoquímicos"
+    },
+    "pai": "biologia-materia",
+    "requisitos": [],
+    "escopo": "Relacionar fluxos de carbono e oxigênio à fotossíntese, respiração, decomposição e combustão.",
+    "conceitos": [
+      "biomassa",
+      "atmosfera",
+      "sequestro de carbono"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-7",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Ciclos biogeoquímicos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 7",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "ciclos carbono oxigênio fotossíntese respiração",
+      "Ciclos do carbono e do oxigênio ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-nitrogenio",
+    "nome": "Ciclo do nitrogênio",
+    "eixo": {
+      "id": "biologia-ciclos-biogeoquimicos",
+      "nome": "Energia e ciclos biogeoquímicos"
+    },
+    "pai": "biologia-materia",
+    "requisitos": [],
+    "escopo": "Distinguir o papel de microrganismos na disponibilidade de nitrogênio para as plantas e em seu retorno à atmosfera.",
+    "conceitos": [
+      "fixação",
+      "nitrificação",
+      "assimilação",
+      "desnitrificação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-7",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Ciclos biogeoquímicos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 7",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "ciclo do nitrogênio plantas bactérias",
+      "Ciclo do nitrogênio ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-distribuicao",
+    "nome": "Distribuição geográfica dos seres vivos",
+    "eixo": {
+      "id": "biologia-biogeografia",
+      "nome": "Biogeografia e biomas"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar barreiras, tolerância ambiental e dispersão à distribuição e ao endemismo.",
+    "conceitos": [
+      "barreira geográfica",
+      "dispersão",
+      "endemismo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-9",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Biogeografia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 9",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-bio-3-8",
+        "grupo": "Identidade dos seres vivos",
+        "nome": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 8",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "biogeografia distribuição adaptações endemismo",
+      "Distribuição geográfica dos seres vivos ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-biomas",
+    "nome": "Biomas brasileiros",
+    "eixo": {
+      "id": "biologia-biogeografia",
+      "nome": "Biogeografia e biomas"
+    },
+    "requisitos": [],
+    "escopo": "Comparar Amazônia, Cerrado, Caatinga, Mata Atlântica, Pantanal e Pampa por clima, vegetação, água e adaptações.",
+    "conceitos": [
+      "sazonalidade",
+      "solo",
+      "fisionomia vegetal",
+      "regime hídrico"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-10",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Biomas brasileiros",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 10",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "biomas brasileiros clima adaptações características",
+      "Biomas brasileiros ENEM Biologia"
+    ],
+    "ambiguidades": "O anexo nomeia o conjunto sem enumerar biomas.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-recursos",
+    "nome": "Exploração e uso dos recursos naturais",
+    "eixo": {
+      "id": "biologia-ambiente",
+      "nome": "Impactos ambientais"
+    },
+    "requisitos": [],
+    "escopo": "Avaliar efeitos de extração, produção, consumo e reaproveitamento sobre ecossistemas e populações.",
+    "conceitos": [
+      "renovabilidade",
+      "uso da terra",
+      "reciclagem"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-11",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Exploração e uso de recursos naturais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 11",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "uso de recursos naturais impactos ecológicos",
+      "Exploração e uso dos recursos naturais ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-clima",
+    "nome": "Efeito estufa e mudanças climáticas",
+    "eixo": {
+      "id": "biologia-ambiente",
+      "nome": "Impactos ambientais"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir o efeito natural da sua intensificação e relacionar mudanças climáticas à biodiversidade.",
+    "conceitos": [
+      "gases de efeito estufa",
+      "aquecimento",
+      "distribuição de espécies"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-12",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 12",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "mudanças climáticas efeito estufa biodiversidade",
+      "Efeito estufa e mudanças climáticas ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": [
+      {
+        "material": "quimica-video-677446764e635f64756849",
+        "motivo": "Conferir se os mecanismos atmosféricos são ligados aos efeitos sobre as espécies."
+      }
+    ]
+  },
+  {
+    "id": "biologia-desmatamento",
+    "nome": "Desmatamento e erosão",
+    "eixo": {
+      "id": "biologia-ambiente",
+      "nome": "Impactos ambientais"
+    },
+    "requisitos": [],
+    "escopo": "Explicar como a perda de cobertura altera o solo, o escoamento e a conectividade dos habitats.",
+    "conceitos": [
+      "fragmentação",
+      "erosão",
+      "assoreamento"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-12",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 12",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "desmatamento erosão assoreamento fragmentação",
+      "Desmatamento e erosão ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-poluicao",
+    "nome": "Poluição da água, do solo e do ar",
+    "eixo": {
+      "id": "biologia-ambiente",
+      "nome": "Impactos ambientais"
+    },
+    "requisitos": [],
+    "escopo": "Rastrear fontes, transporte e efeitos de contaminantes sobre organismos e cadeias alimentares.",
+    "conceitos": [
+      "contaminante",
+      "bioacumulação",
+      "biomagnificação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-12",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 12",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "poluição solo água ar biomagnificação teia alimentar",
+      "Poluição da água, do solo e do ar ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": [
+      {
+        "material": "quimica-video-71387374574f4a59314930",
+        "motivo": "Procurar efeitos ecológicos além da identificação química dos poluentes."
+      }
+    ]
+  },
+  {
+    "id": "biologia-eutrofizacao",
+    "nome": "Eutrofização",
+    "eixo": {
+      "id": "biologia-ambiente",
+      "nome": "Impactos ambientais"
+    },
+    "pai": "biologia-poluicao",
+    "requisitos": [],
+    "escopo": "Relacionar aporte de nutrientes, proliferação de algas, decomposição e queda do oxigênio dissolvido.",
+    "conceitos": [
+      "nutriente",
+      "algas",
+      "decomposição",
+      "hipóxia"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-12",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 12",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "eutrofização oxigênio dissolvido gráfico",
+      "Eutrofização ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": [
+      {
+        "material": "quimica-video-582d5853506b785f6b4b4d",
+        "motivo": "Conferir efeitos do aporte de nutrientes sobre o oxigênio dissolvido."
+      }
+    ]
+  },
+  {
+    "id": "biologia-restauracao",
+    "nome": "Conservação e recuperação de ecossistemas",
+    "eixo": {
+      "id": "biologia-conservacao",
+      "nome": "Conservação e sustentabilidade"
+    },
+    "requisitos": [],
+    "escopo": "Comparar proteção, restauração e acompanhamento de áreas degradadas com indicadores biológicos.",
+    "conceitos": [
+      "restauração",
+      "espécie nativa",
+      "bioindicador"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-13",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Conservação e recuperação de ecossistemas",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 13",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "recuperação de ecossistemas bioindicadores",
+      "Conservação e recuperação de ecossistemas ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-biodiversidade",
+    "nome": "Conservação da biodiversidade",
+    "eixo": {
+      "id": "biologia-conservacao",
+      "nome": "Conservação e sustentabilidade"
+    },
+    "requisitos": [],
+    "escopo": "Avaliar estratégias para proteger genes, espécies e habitats, inclusive corredores ecológicos.",
+    "conceitos": [
+      "conservação in situ",
+      "conservação ex situ",
+      "corredor ecológico"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-14",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Conservação da biodiversidade",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 14",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "conservação da biodiversidade corredores ecológicos",
+      "Conservação da biodiversidade ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-tecnologias",
+    "nome": "Tecnologias ambientais",
+    "eixo": {
+      "id": "biologia-conservacao",
+      "nome": "Conservação e sustentabilidade"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar tecnologias de controle de resíduos e recuperação ambiental às fontes de impacto e aos limites de uso.",
+    "conceitos": [
+      "tratamento",
+      "reciclagem",
+      "biorremediação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-15",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Tecnologias ambientais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 15",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "tecnologias ambientais resíduos biorremediação conceitos",
+      "Tecnologias ambientais ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-legislacao",
+    "nome": "Legislação ambiental e cidadania",
+    "eixo": {
+      "id": "biologia-conservacao",
+      "nome": "Conservação e sustentabilidade"
+    },
+    "requisitos": [],
+    "escopo": "Reconhecer finalidades das normas sobre águas, florestas, unidades de conservação e biodiversidade e formas de participação social.",
+    "conceitos": [
+      "proteção ambiental",
+      "unidade de conservação",
+      "participação social"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-17",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Noções de legislação ambiental: água, florestas, unidades de conservação; biodiversidade",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 17",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-bio-6-11",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Legislação e cidadania",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 21, Anexo, 3.3 Biologia, grupo 6, frase 11",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "legislação ambiental água florestas biodiversidade cidadania",
+      "Legislação ambiental e cidadania ENEM Biologia"
+    ],
+    "ambiguidades": "Priorizar finalidades e situações de aplicação, sem exigir memorização de artigos.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-sustentabilidade",
+    "nome": "Desenvolvimento sustentável",
+    "eixo": {
+      "id": "biologia-conservacao",
+      "nome": "Conservação e sustentabilidade"
+    },
+    "requisitos": [],
+    "escopo": "Comparar propostas de produção e consumo pelos efeitos sobre serviços ecossistêmicos e qualidade de vida de gerações futuras.",
+    "conceitos": [
+      "sustentabilidade",
+      "serviço ecossistêmico",
+      "qualidade de vida"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-6-10",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Aspectos biológicos do desenvolvimento sustentável",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 21, Anexo, 3.3 Biologia, grupo 6, frase 10",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "desenvolvimento sustentável serviços ecossistêmicos",
+      "Desenvolvimento sustentável ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-desenvolvimento",
+    "nome": "Desigualdade, desenvolvimento e indicadores de saúde",
+    "eixo": {
+      "id": "biologia-saude",
+      "nome": "Saúde pública e qualidade de vida"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar IDH e indicadores sociais, ambientais e econômicos à luz das relações entre pobreza, nutrição e saúde.",
+    "conceitos": [
+      "renda",
+      "escolaridade",
+      "longevidade",
+      "mortalidade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-6-1",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Aspectos biológicos da pobreza e do desenvolvimento humano",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 6, frase 1",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-bio-6-2",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Indicadores sociais, ambientais e econômicos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 6, frase 2",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-bio-6-3",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Índice de desenvolvimento humano",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 6, frase 3",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "IDH indicadores sociais ambientais pobreza saúde",
+      "Desigualdade, desenvolvimento e indicadores de saúde ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-saneamento",
+    "nome": "Saneamento básico",
+    "eixo": {
+      "id": "biologia-saude",
+      "nome": "Saúde pública e qualidade de vida"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar abastecimento de água, esgotamento sanitário, resíduos e drenagem à prevenção de doenças.",
+    "conceitos": [
+      "água potável",
+      "esgoto",
+      "resíduos",
+      "drenagem"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-4-16",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Noções de saneamento básico",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 16",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "saneamento básico saúde coletiva prevenção",
+      "Saneamento básico ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": [
+      {
+        "material": "quimica-video-334a6b4136734442586f30",
+        "motivo": "Verificar conexão entre tratamento da água e prevenção de doenças."
+      }
+    ]
+  },
+  {
+    "id": "biologia-doencas",
+    "nome": "Doenças no Brasil e prevenção",
+    "eixo": {
+      "id": "biologia-saude",
+      "nome": "Saúde pública e qualidade de vida"
+    },
+    "requisitos": [],
+    "escopo": "Comparar agravos transmissíveis e crônicos, interpretar incidência e prevalência e avaliar medidas de prevenção.",
+    "conceitos": [
+      "risco",
+      "incidência",
+      "prevalência",
+      "profilaxia"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-6-4",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF pp. 20–21, Anexo, 3.3 Biologia, grupo 6, frase 4",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "principais doenças Brasil epidemiologia prevenção",
+      "Doenças no Brasil e prevenção ENEM Biologia"
+    ],
+    "ambiguidades": "O anexo não traz lista fechada de doenças.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-infeccoes",
+    "nome": "Viroses e doenças bacterianas",
+    "eixo": {
+      "id": "biologia-saude",
+      "nome": "Saúde pública e qualidade de vida"
+    },
+    "pai": "biologia-doencas",
+    "requisitos": [],
+    "escopo": "Distinguir agentes e formas de transmissão de exemplos brasileiros e relacioná-los a medidas coletivas de proteção.",
+    "conceitos": [
+      "virose",
+      "bacteriose",
+      "transmissão",
+      "vacinação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-6-4",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF pp. 20–21, Anexo, 3.3 Biologia, grupo 6, frase 4",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "viroses bacterioses Brasil prevenção dengue tuberculose",
+      "Viroses e doenças bacterianas ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-cronicas",
+    "nome": "Doenças crônicas não transmissíveis",
+    "eixo": {
+      "id": "biologia-saude",
+      "nome": "Saúde pública e qualidade de vida"
+    },
+    "pai": "biologia-doencas",
+    "requisitos": [],
+    "escopo": "Relacionar fatores sociais, ambientais e hereditários ao risco de diabetes e doenças cardiovasculares.",
+    "conceitos": [
+      "hipertensão",
+      "diabetes",
+      "fator de risco"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-6-4",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF pp. 20–21, Anexo, 3.3 Biologia, grupo 6, frase 4",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "doenças crônicas Brasil prevenção saúde pública",
+      "Doenças crônicas não transmissíveis ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-ist",
+    "nome": "Infecções sexualmente transmissíveis",
+    "eixo": {
+      "id": "biologia-saude",
+      "nome": "Saúde pública e qualidade de vida"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir infecção de manifestação de sintomas e avaliar medidas de prevenção combinada.",
+    "conceitos": [
+      "IST",
+      "prevenção combinada",
+      "testagem"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-6-6",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Doenças sexualmente transmissíveis",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 21, Anexo, 3.3 Biologia, grupo 6, frase 6",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "IST prevenção transmissão saúde sexual",
+      "Infecções sexualmente transmissíveis ENEM Biologia"
+    ],
+    "ambiguidades": "O PDF usa doenças sexualmente transmissíveis. A atualização terminológica inclui infecções assintomáticas.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-socorros",
+    "nome": "Noções de primeiros socorros",
+    "eixo": {
+      "id": "biologia-saude",
+      "nome": "Saúde pública e qualidade de vida"
+    },
+    "requisitos": [],
+    "escopo": "Reconhecer riscos, limites da intervenção leiga e importância de acionar atendimento especializado em emergências.",
+    "conceitos": [
+      "segurança",
+      "sinal de alerta",
+      "socorro especializado"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-6-5",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Noções de primeiros socorros",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 21, Anexo, 3.3 Biologia, grupo 6, frase 5",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "primeiros socorros noções gerais escola prevenção acidentes",
+      "Noções de primeiros socorros ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-substancias",
+    "nome": "Uso indevido de drogas e saúde coletiva",
+    "eixo": {
+      "id": "biologia-saude",
+      "nome": "Saúde pública e qualidade de vida"
+    },
+    "requisitos": [],
+    "escopo": "Analisar impactos biológicos e sociais do uso problemático de substâncias e ações de prevenção.",
+    "conceitos": [
+      "dependência",
+      "vulnerabilidade",
+      "prevenção"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-6-7",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Aspectos sociais da biologia: uso indevido de drogas; gravidez na adolescência; obesidade",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 21, Anexo, 3.3 Biologia, grupo 6, frase 7",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "drogas saúde pública impactos sociais prevenção",
+      "Uso indevido de drogas e saúde coletiva ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-adolescencia",
+    "nome": "Gravidez na adolescência",
+    "eixo": {
+      "id": "biologia-saude",
+      "nome": "Saúde pública e qualidade de vida"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar saúde reprodutiva, acesso à informação, contracepção e apoio social.",
+    "conceitos": [
+      "contracepção",
+      "planejamento reprodutivo",
+      "rede de apoio"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-6-7",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Aspectos sociais da biologia: uso indevido de drogas; gravidez na adolescência; obesidade",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 21, Anexo, 3.3 Biologia, grupo 6, frase 7",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "gravidez adolescência prevenção educação sexual",
+      "Gravidez na adolescência ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-habitos",
+    "nome": "Obesidade, atividade física e vida saudável",
+    "eixo": {
+      "id": "biologia-saude",
+      "nome": "Saúde pública e qualidade de vida"
+    },
+    "requisitos": [],
+    "escopo": "Analisar fatores associados à obesidade e efeitos do exercício, considerando condições sociais e acesso a alimentação adequada.",
+    "conceitos": [
+      "balanço energético",
+      "atividade física",
+      "alimentação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-6-7",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Aspectos sociais da biologia: uso indevido de drogas; gravidez na adolescência; obesidade",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 21, Anexo, 3.3 Biologia, grupo 6, frase 7",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-bio-6-9",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Exercícios físicos e vida saudável",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 21, Anexo, 3.3 Biologia, grupo 6, frase 9",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "obesidade exercício físico determinantes sociais saúde",
+      "Obesidade, atividade física e vida saudável ENEM Biologia"
+    ],
+    "ambiguidades": "Evitar explicações que atribuam o quadro a uma única causa.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-violencia",
+    "nome": "Violência, segurança pública e cidadania",
+    "eixo": {
+      "id": "biologia-saude",
+      "nome": "Saúde pública e qualidade de vida"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar indicadores de violência como problema coletivo e avaliar proteção de direitos e prevenção de lesões.",
+    "conceitos": [
+      "morbidade",
+      "mortalidade",
+      "proteção social"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-6-8",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Violência e segurança pública",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 21, Anexo, 3.3 Biologia, grupo 6, frase 8",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-bio-6-11",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Legislação e cidadania",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 21, Anexo, 3.3 Biologia, grupo 6, frase 11",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "violência saúde coletiva segurança pública cidadania",
+      "Violência, segurança pública e cidadania ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-parasitos",
+    "nome": "Parasitos, hospedeiros e vetores",
+    "eixo": {
+      "id": "biologia-parasitologia",
+      "nome": "Parasitologia"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar ciclos representados em diagramas e distinguir hospedeiro, vetor e reservatório em medidas de prevenção.",
+    "conceitos": [
+      "parasito",
+      "hospedeiro",
+      "vetor",
+      "reservatório"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-6-4",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF pp. 20–21, Anexo, 3.3 Biologia, grupo 6, frase 4",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-bio-4-6",
+        "grupo": "Ecologia e ciências ambientais",
+        "nome": "Interações entre os seres vivos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 6",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "parasitologia vetores hospedeiros profilaxia",
+      "Parasitos, hospedeiros e vetores ENEM Biologia"
+    ],
+    "ambiguidades": "O eixo é uma leitura conjunta de interações ecológicas e prevenção de doenças.",
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-protozooses",
+    "nome": "Protozooses",
+    "eixo": {
+      "id": "biologia-parasitologia",
+      "nome": "Parasitologia"
+    },
+    "pai": "biologia-parasitos",
+    "requisitos": [
+      "biologia-parasitos"
+    ],
+    "escopo": "Comparar transmissão e prevenção de protozooses como malária, doença de Chagas e amebíase.",
+    "conceitos": [
+      "protozoário",
+      "transmissão vetorial",
+      "água contaminada"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-6-4",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF pp. 20–21, Anexo, 3.3 Biologia, grupo 6, frase 4",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "protozooses Brasil Chagas malária amebíase prevenção",
+      "Protozooses ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  },
+  {
+    "id": "biologia-verminoses",
+    "nome": "Verminoses",
+    "eixo": {
+      "id": "biologia-parasitologia",
+      "nome": "Parasitologia"
+    },
+    "pai": "biologia-parasitos",
+    "requisitos": [
+      "biologia-parasitos"
+    ],
+    "escopo": "Relacionar saneamento e prevenção a exemplos de helmintíases como esquistossomose, teníase e ascaridíase.",
+    "conceitos": [
+      "helminto",
+      "hospedeiro intermediário",
+      "saneamento"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-bio-6-4",
+        "grupo": "Qualidade de vida das populações humanas",
+        "nome": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF pp. 20–21, Anexo, 3.3 Biologia, grupo 6, frase 4",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "verminoses helmintíases prevenção saneamento",
+      "Verminoses ENEM Biologia"
+    ],
+    "ambiguidades": null,
+    "reutilizacao": []
+  }
+]

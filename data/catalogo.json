@@ -62,6 +62,10 @@
     {
       "id": "quimica",
       "nome": "Química"
+    },
+    {
+      "id": "biologia",
+      "nome": "Biologia"
     }
   ],
   "documentos": [
@@ -3464,6 +3468,787 @@
         "localizador": "PDF p. 19, Anexo, 3.2 Química, grupo 10, frase 8"
       },
       "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-1-1",
+      "disciplina": "biologia",
+      "grupo": "Moléculas, células e tecidos",
+      "nome": "Estrutura e fisiologia celular: membrana, citoplasma e núcleo",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-1-2",
+      "disciplina": "biologia",
+      "grupo": "Moléculas, células e tecidos",
+      "nome": "Divisão celular",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-1-3",
+      "disciplina": "biologia",
+      "grupo": "Moléculas, células e tecidos",
+      "nome": "Aspectos bioquímicos das estruturas celulares",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-1-4",
+      "disciplina": "biologia",
+      "grupo": "Moléculas, células e tecidos",
+      "nome": "Aspectos gerais do metabolismo celular",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-1-5",
+      "disciplina": "biologia",
+      "grupo": "Moléculas, células e tecidos",
+      "nome": "Metabolismo energético: fotossíntese e respiração",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-1-6",
+      "disciplina": "biologia",
+      "grupo": "Moléculas, células e tecidos",
+      "nome": "Codificação da informação genética",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-1-7",
+      "disciplina": "biologia",
+      "grupo": "Moléculas, células e tecidos",
+      "nome": "Síntese protéica",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-1-8",
+      "disciplina": "biologia",
+      "grupo": "Moléculas, células e tecidos",
+      "nome": "Diferenciação celular",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 8"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-1-9",
+      "disciplina": "biologia",
+      "grupo": "Moléculas, células e tecidos",
+      "nome": "Principais tecidos animais e vegetais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 9"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-1-10",
+      "disciplina": "biologia",
+      "grupo": "Moléculas, células e tecidos",
+      "nome": "Origem e evolução das células",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 10"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-1-11",
+      "disciplina": "biologia",
+      "grupo": "Moléculas, células e tecidos",
+      "nome": "Noções sobre células-tronco, clonagem e tecnologia do DNA recombinante",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 11"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-1-12",
+      "disciplina": "biologia",
+      "grupo": "Moléculas, células e tecidos",
+      "nome": "Aplicações de biotecnologia na produção de alimentos, fármacos e componentes biológicos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 12"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-1-13",
+      "disciplina": "biologia",
+      "grupo": "Moléculas, células e tecidos",
+      "nome": "Aplicações de tecnologias relacionadas ao DNA a investigações científicas, determinação da paternidade, investigação criminal e identificação de indivíduos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 13"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-1-14",
+      "disciplina": "biologia",
+      "grupo": "Moléculas, células e tecidos",
+      "nome": "Aspectos éticos relacionados ao desenvolvimento biotecnológico",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 14"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-1-15",
+      "disciplina": "biologia",
+      "grupo": "Moléculas, células e tecidos",
+      "nome": "Biotecnologia e sustentabilidade",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 1, frase 15"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-2-1",
+      "disciplina": "biologia",
+      "grupo": "Hereditariedade e diversidade da vida",
+      "nome": "Princípios básicos que regem a transmissão de características hereditárias",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-2-2",
+      "disciplina": "biologia",
+      "grupo": "Hereditariedade e diversidade da vida",
+      "nome": "Concepções pré-mendelianas sobre a hereditariedade",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-2-3",
+      "disciplina": "biologia",
+      "grupo": "Hereditariedade e diversidade da vida",
+      "nome": "Aspectos genéticos do funcionamento do corpo humano",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-2-4",
+      "disciplina": "biologia",
+      "grupo": "Hereditariedade e diversidade da vida",
+      "nome": "Antígenos e anticorpos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-2-5",
+      "disciplina": "biologia",
+      "grupo": "Hereditariedade e diversidade da vida",
+      "nome": "Grupos sanguíneos, transplantes e doenças auto-imunes",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-2-6",
+      "disciplina": "biologia",
+      "grupo": "Hereditariedade e diversidade da vida",
+      "nome": "Neoplasias e a influência de fatores ambientais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-2-7",
+      "disciplina": "biologia",
+      "grupo": "Hereditariedade e diversidade da vida",
+      "nome": "Mutações gênicas e cromossômicas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-2-8",
+      "disciplina": "biologia",
+      "grupo": "Hereditariedade e diversidade da vida",
+      "nome": "Aconselhamento genético",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 8"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-2-9",
+      "disciplina": "biologia",
+      "grupo": "Hereditariedade e diversidade da vida",
+      "nome": "Fundamentos genéticos da evolução",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 9"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-2-10",
+      "disciplina": "biologia",
+      "grupo": "Hereditariedade e diversidade da vida",
+      "nome": "Aspectos genéticos da formação e manutenção da diversidade biológica",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 2, frase 10"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-3-1",
+      "disciplina": "biologia",
+      "grupo": "Identidade dos seres vivos",
+      "nome": "Níveis de organização dos seres vivos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-3-2",
+      "disciplina": "biologia",
+      "grupo": "Identidade dos seres vivos",
+      "nome": "Vírus, procariontes e eucariontes",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-3-3",
+      "disciplina": "biologia",
+      "grupo": "Identidade dos seres vivos",
+      "nome": "Autótrofos e heterótrofos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-3-4",
+      "disciplina": "biologia",
+      "grupo": "Identidade dos seres vivos",
+      "nome": "Seres unicelulares e pluricelulares",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-3-5",
+      "disciplina": "biologia",
+      "grupo": "Identidade dos seres vivos",
+      "nome": "Sistemática e as grandes linhas da evolução dos seres vivos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-3-6",
+      "disciplina": "biologia",
+      "grupo": "Identidade dos seres vivos",
+      "nome": "Tipos de ciclo de vida",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-3-7",
+      "disciplina": "biologia",
+      "grupo": "Identidade dos seres vivos",
+      "nome": "Evolução e padrões anatômicos e fisiológicos observados nos seres vivos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-3-8",
+      "disciplina": "biologia",
+      "grupo": "Identidade dos seres vivos",
+      "nome": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 8"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-3-9",
+      "disciplina": "biologia",
+      "grupo": "Identidade dos seres vivos",
+      "nome": "Embriologia, anatomia e fisiologia humana",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 9"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-3-10",
+      "disciplina": "biologia",
+      "grupo": "Identidade dos seres vivos",
+      "nome": "Evolução humana",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 10"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-3-11",
+      "disciplina": "biologia",
+      "grupo": "Identidade dos seres vivos",
+      "nome": "Biotecnologia e sistemática",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 3, frase 11"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-4-1",
+      "disciplina": "biologia",
+      "grupo": "Ecologia e ciências ambientais",
+      "nome": "Ecossistemas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-4-2",
+      "disciplina": "biologia",
+      "grupo": "Ecologia e ciências ambientais",
+      "nome": "Fatores bióticos e abióticos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-4-3",
+      "disciplina": "biologia",
+      "grupo": "Ecologia e ciências ambientais",
+      "nome": "Habitat e nicho ecológico",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-4-4",
+      "disciplina": "biologia",
+      "grupo": "Ecologia e ciências ambientais",
+      "nome": "A comunidade biológica: teia alimentar, sucessão e comunidade clímax",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-4-5",
+      "disciplina": "biologia",
+      "grupo": "Ecologia e ciências ambientais",
+      "nome": "Dinâmica de populações",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-4-6",
+      "disciplina": "biologia",
+      "grupo": "Ecologia e ciências ambientais",
+      "nome": "Interações entre os seres vivos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-4-7",
+      "disciplina": "biologia",
+      "grupo": "Ecologia e ciências ambientais",
+      "nome": "Ciclos biogeoquímicos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-4-8",
+      "disciplina": "biologia",
+      "grupo": "Ecologia e ciências ambientais",
+      "nome": "Fluxo de energia no ecossistema",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 8"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-4-9",
+      "disciplina": "biologia",
+      "grupo": "Ecologia e ciências ambientais",
+      "nome": "Biogeografia",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 9"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-4-10",
+      "disciplina": "biologia",
+      "grupo": "Ecologia e ciências ambientais",
+      "nome": "Biomas brasileiros",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 10"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-4-11",
+      "disciplina": "biologia",
+      "grupo": "Ecologia e ciências ambientais",
+      "nome": "Exploração e uso de recursos naturais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 11"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-4-12",
+      "disciplina": "biologia",
+      "grupo": "Ecologia e ciências ambientais",
+      "nome": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 12"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-4-13",
+      "disciplina": "biologia",
+      "grupo": "Ecologia e ciências ambientais",
+      "nome": "Conservação e recuperação de ecossistemas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 13"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-4-14",
+      "disciplina": "biologia",
+      "grupo": "Ecologia e ciências ambientais",
+      "nome": "Conservação da biodiversidade",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 14"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-4-15",
+      "disciplina": "biologia",
+      "grupo": "Ecologia e ciências ambientais",
+      "nome": "Tecnologias ambientais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 15"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-4-16",
+      "disciplina": "biologia",
+      "grupo": "Ecologia e ciências ambientais",
+      "nome": "Noções de saneamento básico",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 16"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-4-17",
+      "disciplina": "biologia",
+      "grupo": "Ecologia e ciências ambientais",
+      "nome": "Noções de legislação ambiental: água, florestas, unidades de conservação; biodiversidade",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 4, frase 17"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-5-1",
+      "disciplina": "biologia",
+      "grupo": "Origem e evolução da vida",
+      "nome": "A biologia como ciência: história, métodos, técnicas e experimentação",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 5, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-5-2",
+      "disciplina": "biologia",
+      "grupo": "Origem e evolução da vida",
+      "nome": "Hipóteses sobre a origem do Universo, da Terra e dos seres vivos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 5, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-5-3",
+      "disciplina": "biologia",
+      "grupo": "Origem e evolução da vida",
+      "nome": "Teorias de evolução",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 5, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-5-4",
+      "disciplina": "biologia",
+      "grupo": "Origem e evolução da vida",
+      "nome": "Explicações pré-darwinistas para a modificação das espécies",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 5, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-5-5",
+      "disciplina": "biologia",
+      "grupo": "Origem e evolução da vida",
+      "nome": "A teoria evolutiva de Charles Darwin",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 5, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-5-6",
+      "disciplina": "biologia",
+      "grupo": "Origem e evolução da vida",
+      "nome": "Teoria sintética da evolução",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 5, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-5-7",
+      "disciplina": "biologia",
+      "grupo": "Origem e evolução da vida",
+      "nome": "Seleção artificial e seu impacto sobre ambientes naturais e sobre populações humanas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 5, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-6-1",
+      "disciplina": "biologia",
+      "grupo": "Qualidade de vida das populações humanas",
+      "nome": "Aspectos biológicos da pobreza e do desenvolvimento humano",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 6, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-6-2",
+      "disciplina": "biologia",
+      "grupo": "Qualidade de vida das populações humanas",
+      "nome": "Indicadores sociais, ambientais e econômicos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 6, frase 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-6-3",
+      "disciplina": "biologia",
+      "grupo": "Qualidade de vida das populações humanas",
+      "nome": "Índice de desenvolvimento humano",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 20, Anexo, 3.3 Biologia, grupo 6, frase 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-6-4",
+      "disciplina": "biologia",
+      "grupo": "Qualidade de vida das populações humanas",
+      "nome": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF pp. 20–21, Anexo, 3.3 Biologia, grupo 6, frase 4"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-6-5",
+      "disciplina": "biologia",
+      "grupo": "Qualidade de vida das populações humanas",
+      "nome": "Noções de primeiros socorros",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 21, Anexo, 3.3 Biologia, grupo 6, frase 5"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-6-6",
+      "disciplina": "biologia",
+      "grupo": "Qualidade de vida das populações humanas",
+      "nome": "Doenças sexualmente transmissíveis",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 21, Anexo, 3.3 Biologia, grupo 6, frase 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-6-7",
+      "disciplina": "biologia",
+      "grupo": "Qualidade de vida das populações humanas",
+      "nome": "Aspectos sociais da biologia: uso indevido de drogas; gravidez na adolescência; obesidade",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 21, Anexo, 3.3 Biologia, grupo 6, frase 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-6-8",
+      "disciplina": "biologia",
+      "grupo": "Qualidade de vida das populações humanas",
+      "nome": "Violência e segurança pública",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 21, Anexo, 3.3 Biologia, grupo 6, frase 8"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-6-9",
+      "disciplina": "biologia",
+      "grupo": "Qualidade de vida das populações humanas",
+      "nome": "Exercícios físicos e vida saudável",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 21, Anexo, 3.3 Biologia, grupo 6, frase 9"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-6-10",
+      "disciplina": "biologia",
+      "grupo": "Qualidade de vida das populações humanas",
+      "nome": "Aspectos biológicos do desenvolvimento sustentável",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 21, Anexo, 3.3 Biologia, grupo 6, frase 10"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-bio-6-11",
+      "disciplina": "biologia",
+      "grupo": "Qualidade de vida das populações humanas",
+      "nome": "Legislação e cidadania",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 21, Anexo, 3.3 Biologia, grupo 6, frase 11"
+      },
+      "revisao": "mapeado"
     }
   ],
   "topicos": [
@@ -5555,6 +6340,965 @@
           "motivo": "Reconhecer a origem do calor no processo nuclear."
         }
       ]
+    },
+    {
+      "id": "biologia-ciencia",
+      "nome": "História e métodos da Biologia",
+      "disciplina": "biologia",
+      "eixo": "biologia-fundamentos",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-origem",
+      "nome": "Origem do Universo, da Terra e da vida",
+      "disciplina": "biologia",
+      "eixo": "biologia-fundamentos",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-biogenese",
+      "nome": "Biogênese e geração espontânea",
+      "disciplina": "biologia",
+      "eixo": "biologia-fundamentos",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-organizacao",
+      "nome": "Níveis de organização dos seres vivos",
+      "disciplina": "biologia",
+      "eixo": "biologia-fundamentos",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-agua",
+      "nome": "Água e sais minerais nas células",
+      "disciplina": "biologia",
+      "eixo": "biologia-bioquimica",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-glicidios",
+      "nome": "Carboidratos e reservas celulares",
+      "disciplina": "biologia",
+      "eixo": "biologia-bioquimica",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-lipidios",
+      "nome": "Lipídios nas células",
+      "disciplina": "biologia",
+      "eixo": "biologia-bioquimica",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-proteinas",
+      "nome": "Estrutura e função das proteínas",
+      "disciplina": "biologia",
+      "eixo": "biologia-bioquimica",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-enzimas",
+      "nome": "Enzimas e atividade metabólica",
+      "disciplina": "biologia",
+      "eixo": "biologia-bioquimica",
+      "requisitos": [
+        {
+          "topico": "biologia-proteinas",
+          "motivo": "Reconhecer como a forma de uma proteína interfere em sua função catalítica."
+        }
+      ]
+    },
+    {
+      "id": "biologia-acidos-nucleicos",
+      "nome": "DNA e RNA",
+      "disciplina": "biologia",
+      "eixo": "biologia-bioquimica",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-celula",
+      "nome": "Organização celular",
+      "disciplina": "biologia",
+      "eixo": "biologia-citologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-membrana",
+      "nome": "Membrana plasmática e transportes",
+      "disciplina": "biologia",
+      "eixo": "biologia-citologia",
+      "requisitos": [],
+      "pai": "biologia-celula"
+    },
+    {
+      "id": "biologia-organelas",
+      "nome": "Citoplasma e organelas",
+      "disciplina": "biologia",
+      "eixo": "biologia-citologia",
+      "requisitos": [],
+      "pai": "biologia-celula"
+    },
+    {
+      "id": "biologia-citoesqueleto",
+      "nome": "Citoesqueleto e movimento celular",
+      "disciplina": "biologia",
+      "eixo": "biologia-citologia",
+      "requisitos": [],
+      "pai": "biologia-celula"
+    },
+    {
+      "id": "biologia-nucleo",
+      "nome": "Núcleo e cromossomos",
+      "disciplina": "biologia",
+      "eixo": "biologia-citologia",
+      "requisitos": [],
+      "pai": "biologia-celula"
+    },
+    {
+      "id": "biologia-evolucao-celular",
+      "nome": "Origem e evolução das células",
+      "disciplina": "biologia",
+      "eixo": "biologia-citologia",
+      "requisitos": [
+        {
+          "topico": "biologia-celula",
+          "motivo": "Distinguir organizações celulares para comparar hipóteses de origem."
+        }
+      ]
+    },
+    {
+      "id": "biologia-metabolismo",
+      "nome": "Metabolismo e transferência de energia",
+      "disciplina": "biologia",
+      "eixo": "biologia-metabolismo-energetico",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-nutricao",
+      "nome": "Autotrofia e heterotrofia",
+      "disciplina": "biologia",
+      "eixo": "biologia-metabolismo-energetico",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-fotossintese",
+      "nome": "Fotossíntese",
+      "disciplina": "biologia",
+      "eixo": "biologia-metabolismo-energetico",
+      "requisitos": [
+        {
+          "topico": "biologia-metabolismo",
+          "motivo": "Interpretar o papel do ATP e as transferências de energia."
+        }
+      ]
+    },
+    {
+      "id": "biologia-respiracao",
+      "nome": "Respiração celular",
+      "disciplina": "biologia",
+      "eixo": "biologia-metabolismo-energetico",
+      "requisitos": [
+        {
+          "topico": "biologia-metabolismo",
+          "motivo": "Interpretar o papel do ATP e as transferências de energia."
+        }
+      ]
+    },
+    {
+      "id": "biologia-fermentacao",
+      "nome": "Fermentação e energia celular",
+      "disciplina": "biologia",
+      "eixo": "biologia-metabolismo-energetico",
+      "requisitos": [
+        {
+          "topico": "biologia-metabolismo",
+          "motivo": "Interpretar o papel do ATP e as transferências de energia."
+        }
+      ]
+    },
+    {
+      "id": "biologia-ciclo",
+      "nome": "Ciclo celular e duplicação do DNA",
+      "disciplina": "biologia",
+      "eixo": "biologia-divisao",
+      "requisitos": [
+        {
+          "topico": "biologia-nucleo",
+          "motivo": "Diferenciar cromossomos de cópias do DNA durante o ciclo."
+        }
+      ]
+    },
+    {
+      "id": "biologia-mitose",
+      "nome": "Mitose",
+      "disciplina": "biologia",
+      "eixo": "biologia-divisao",
+      "requisitos": [
+        {
+          "topico": "biologia-ciclo",
+          "motivo": "Distinguir duplicação prévia do DNA e distribuição das cópias."
+        }
+      ]
+    },
+    {
+      "id": "biologia-meiose",
+      "nome": "Meiose e variabilidade",
+      "disciplina": "biologia",
+      "eixo": "biologia-divisao",
+      "requisitos": [
+        {
+          "topico": "biologia-ciclo",
+          "motivo": "Distinguir duplicação prévia do DNA e distribuição das cópias."
+        }
+      ]
+    },
+    {
+      "id": "biologia-diferenciacao",
+      "nome": "Diferenciação celular e células-tronco",
+      "disciplina": "biologia",
+      "eixo": "biologia-divisao",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-codigo",
+      "nome": "Informação genética e código genético",
+      "disciplina": "biologia",
+      "eixo": "biologia-molecular",
+      "requisitos": [
+        {
+          "topico": "biologia-acidos-nucleicos",
+          "motivo": "Reconhecer as bases e as funções de DNA e RNA."
+        }
+      ]
+    },
+    {
+      "id": "biologia-sintese",
+      "nome": "Transcrição e tradução",
+      "disciplina": "biologia",
+      "eixo": "biologia-molecular",
+      "requisitos": [
+        {
+          "topico": "biologia-codigo",
+          "motivo": "Ler a correspondência entre códons e aminoácidos."
+        }
+      ]
+    },
+    {
+      "id": "biologia-expressao",
+      "nome": "Expressão gênica nos tecidos humanos",
+      "disciplina": "biologia",
+      "eixo": "biologia-molecular",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-mutacoes",
+      "nome": "Mutações gênicas e cromossômicas",
+      "disciplina": "biologia",
+      "eixo": "biologia-molecular",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-neoplasias",
+      "nome": "Neoplasias e fatores ambientais",
+      "disciplina": "biologia",
+      "eixo": "biologia-molecular",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-heranca",
+      "nome": "Hereditariedade e concepções pré-mendelianas",
+      "disciplina": "biologia",
+      "eixo": "biologia-genetica",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-segregacao",
+      "nome": "Segregação de alelos",
+      "disciplina": "biologia",
+      "eixo": "biologia-genetica",
+      "requisitos": [
+        {
+          "topico": "biologia-heranca",
+          "motivo": "Distinguir unidade hereditária e característica observada."
+        }
+      ],
+      "pai": "biologia-heranca"
+    },
+    {
+      "id": "biologia-independencia",
+      "nome": "Segregação independente e ligação gênica",
+      "disciplina": "biologia",
+      "eixo": "biologia-genetica",
+      "requisitos": [
+        {
+          "topico": "biologia-segregacao",
+          "motivo": "Determinar como alelos de um gene passam aos descendentes."
+        }
+      ],
+      "pai": "biologia-heranca"
+    },
+    {
+      "id": "biologia-interacoes",
+      "nome": "Interações entre alelos e genes",
+      "disciplina": "biologia",
+      "eixo": "biologia-genetica",
+      "requisitos": [],
+      "pai": "biologia-heranca"
+    },
+    {
+      "id": "biologia-heredogramas",
+      "nome": "Heredogramas e herança humana",
+      "disciplina": "biologia",
+      "eixo": "biologia-genetica",
+      "requisitos": [
+        {
+          "topico": "biologia-segregacao",
+          "motivo": "Determinar como alelos de um gene passam aos descendentes."
+        }
+      ]
+    },
+    {
+      "id": "biologia-sangue",
+      "nome": "Grupos sanguíneos e herança",
+      "disciplina": "biologia",
+      "eixo": "biologia-genetica",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-aconselhamento",
+      "nome": "Aconselhamento genético",
+      "disciplina": "biologia",
+      "eixo": "biologia-genetica",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-clonagem",
+      "nome": "Clonagem e identidade genética",
+      "disciplina": "biologia",
+      "eixo": "biologia-biotecnologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-recombinante",
+      "nome": "DNA recombinante e transgenia",
+      "disciplina": "biologia",
+      "eixo": "biologia-biotecnologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-produtos",
+      "nome": "Biotecnologia em alimentos e saúde",
+      "disciplina": "biologia",
+      "eixo": "biologia-biotecnologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-identificacao",
+      "nome": "DNA em pesquisas, parentesco e perícia",
+      "disciplina": "biologia",
+      "eixo": "biologia-biotecnologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-bioetica",
+      "nome": "Bioética e sustentabilidade na biotecnologia",
+      "disciplina": "biologia",
+      "eixo": "biologia-biotecnologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-evidencias",
+      "nome": "Evidências da evolução",
+      "disciplina": "biologia",
+      "eixo": "biologia-evolucao",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-lamarck",
+      "nome": "Ideias pré-darwinistas e Lamarck",
+      "disciplina": "biologia",
+      "eixo": "biologia-evolucao",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-darwin",
+      "nome": "Darwin e seleção natural",
+      "disciplina": "biologia",
+      "eixo": "biologia-evolucao",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-sintetica",
+      "nome": "Teoria sintética da evolução",
+      "disciplina": "biologia",
+      "eixo": "biologia-evolucao",
+      "requisitos": [
+        {
+          "topico": "biologia-darwin",
+          "motivo": "Interpretar a seleção natural antes de integrá-la à genética."
+        }
+      ]
+    },
+    {
+      "id": "biologia-diversidade",
+      "nome": "Diversidade genética das populações",
+      "disciplina": "biologia",
+      "eixo": "biologia-evolucao",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-especiacao",
+      "nome": "Especiação e isolamento reprodutivo",
+      "disciplina": "biologia",
+      "eixo": "biologia-evolucao",
+      "requisitos": [],
+      "pai": "biologia-diversidade"
+    },
+    {
+      "id": "biologia-artificial",
+      "nome": "Seleção artificial e seus impactos",
+      "disciplina": "biologia",
+      "eixo": "biologia-evolucao",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-humana",
+      "nome": "Evolução humana",
+      "disciplina": "biologia",
+      "eixo": "biologia-evolucao",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-classificacao",
+      "nome": "Classificação biológica e grandes linhagens",
+      "disciplina": "biologia",
+      "eixo": "biologia-sistematica",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-filogenia",
+      "nome": "Filogenias e evidências moleculares",
+      "disciplina": "biologia",
+      "eixo": "biologia-sistematica",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-virus",
+      "nome": "Vírus e organização acelular",
+      "disciplina": "biologia",
+      "eixo": "biologia-microbiologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-procariontes",
+      "nome": "Bactérias e arqueias",
+      "disciplina": "biologia",
+      "eixo": "biologia-microbiologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-protistas",
+      "nome": "Algas e protozoários",
+      "disciplina": "biologia",
+      "eixo": "biologia-microbiologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-fungos",
+      "nome": "Fungos",
+      "disciplina": "biologia",
+      "eixo": "biologia-microbiologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-tecidos",
+      "nome": "Organização dos tecidos animais",
+      "disciplina": "biologia",
+      "eixo": "biologia-histologia",
+      "requisitos": [
+        {
+          "topico": "biologia-diferenciacao",
+          "motivo": "Relacionar especialização celular e função dos tecidos."
+        }
+      ]
+    },
+    {
+      "id": "biologia-revestimento",
+      "nome": "Tecidos epiteliais e conjuntivos",
+      "disciplina": "biologia",
+      "eixo": "biologia-histologia",
+      "requisitos": [],
+      "pai": "biologia-tecidos"
+    },
+    {
+      "id": "biologia-excitaveis",
+      "nome": "Tecidos muscular e nervoso",
+      "disciplina": "biologia",
+      "eixo": "biologia-histologia",
+      "requisitos": [],
+      "pai": "biologia-tecidos"
+    },
+    {
+      "id": "biologia-plantas",
+      "nome": "Diversidade e evolução das plantas",
+      "disciplina": "biologia",
+      "eixo": "biologia-botanica",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-vegetais",
+      "nome": "Tecidos e órgãos vegetais",
+      "disciplina": "biologia",
+      "eixo": "biologia-botanica",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-seiva",
+      "nome": "Transporte nas plantas e transpiração",
+      "disciplina": "biologia",
+      "eixo": "biologia-botanica",
+      "requisitos": [
+        {
+          "topico": "biologia-vegetais",
+          "motivo": "Localizar vasos condutores e tecidos de revestimento."
+        }
+      ]
+    },
+    {
+      "id": "biologia-tropismos",
+      "nome": "Crescimento e respostas vegetais",
+      "disciplina": "biologia",
+      "eixo": "biologia-botanica",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-reproducao-vegetal",
+      "nome": "Ciclos reprodutivos das plantas",
+      "disciplina": "biologia",
+      "eixo": "biologia-botanica",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-animais",
+      "nome": "Diversidade e planos corporais animais",
+      "disciplina": "biologia",
+      "eixo": "biologia-zoologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-invertebrados",
+      "nome": "Diversidade dos invertebrados",
+      "disciplina": "biologia",
+      "eixo": "biologia-zoologia",
+      "requisitos": [],
+      "pai": "biologia-animais"
+    },
+    {
+      "id": "biologia-vertebrados",
+      "nome": "Adaptações dos vertebrados",
+      "disciplina": "biologia",
+      "eixo": "biologia-zoologia",
+      "requisitos": [],
+      "pai": "biologia-animais"
+    },
+    {
+      "id": "biologia-ciclos",
+      "nome": "Reprodução e ciclos de vida",
+      "disciplina": "biologia",
+      "eixo": "biologia-reproducao",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-reproducao-humana",
+      "nome": "Reprodução humana",
+      "disciplina": "biologia",
+      "eixo": "biologia-reproducao",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-embriologia",
+      "nome": "Desenvolvimento embrionário humano",
+      "disciplina": "biologia",
+      "eixo": "biologia-reproducao",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-gestacao",
+      "nome": "Anexos embrionários e gestação",
+      "disciplina": "biologia",
+      "eixo": "biologia-reproducao",
+      "requisitos": [],
+      "pai": "biologia-embriologia"
+    },
+    {
+      "id": "biologia-homeostase",
+      "nome": "Integração de sistemas e homeostase",
+      "disciplina": "biologia",
+      "eixo": "biologia-fisiologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-digestao",
+      "nome": "Digestão e absorção",
+      "disciplina": "biologia",
+      "eixo": "biologia-fisiologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-ventilacao",
+      "nome": "Ventilação e trocas gasosas",
+      "disciplina": "biologia",
+      "eixo": "biologia-fisiologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-circulacao",
+      "nome": "Circulação sanguínea e linfática",
+      "disciplina": "biologia",
+      "eixo": "biologia-fisiologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-excrecao",
+      "nome": "Excreção e equilíbrio hídrico",
+      "disciplina": "biologia",
+      "eixo": "biologia-fisiologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-hormonios",
+      "nome": "Sistema endócrino",
+      "disciplina": "biologia",
+      "eixo": "biologia-fisiologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-nervoso",
+      "nome": "Sistema nervoso e sentidos",
+      "disciplina": "biologia",
+      "eixo": "biologia-fisiologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-locomocao",
+      "nome": "Sustentação e movimento",
+      "disciplina": "biologia",
+      "eixo": "biologia-fisiologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-defesas",
+      "nome": "Antígenos, anticorpos e resposta imune",
+      "disciplina": "biologia",
+      "eixo": "biologia-imunologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-imunizacao",
+      "nome": "Vacinas, soros e memória imune",
+      "disciplina": "biologia",
+      "eixo": "biologia-imunologia",
+      "requisitos": [
+        {
+          "topico": "biologia-defesas",
+          "motivo": "Relacionar reconhecimento de antígenos e especificidade da resposta."
+        }
+      ]
+    },
+    {
+      "id": "biologia-compatibilidade",
+      "nome": "Transplantes e autoimunidade",
+      "disciplina": "biologia",
+      "eixo": "biologia-imunologia",
+      "requisitos": [
+        {
+          "topico": "biologia-defesas",
+          "motivo": "Relacionar reconhecimento de antígenos e especificidade da resposta."
+        }
+      ]
+    },
+    {
+      "id": "biologia-ecossistema",
+      "nome": "Ecossistemas e fatores ambientais",
+      "disciplina": "biologia",
+      "eixo": "biologia-ecologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-nicho",
+      "nome": "Habitat e nicho ecológico",
+      "disciplina": "biologia",
+      "eixo": "biologia-ecologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-populacoes",
+      "nome": "Dinâmica de populações",
+      "disciplina": "biologia",
+      "eixo": "biologia-ecologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-relacoes",
+      "nome": "Relações ecológicas",
+      "disciplina": "biologia",
+      "eixo": "biologia-ecologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-teias",
+      "nome": "Comunidades e teias alimentares",
+      "disciplina": "biologia",
+      "eixo": "biologia-ecologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-sucessao",
+      "nome": "Sucessão ecológica e comunidade clímax",
+      "disciplina": "biologia",
+      "eixo": "biologia-ecologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-energia",
+      "nome": "Fluxo de energia nos ecossistemas",
+      "disciplina": "biologia",
+      "eixo": "biologia-ciclos-biogeoquimicos",
+      "requisitos": [
+        {
+          "topico": "biologia-teias",
+          "motivo": "Identificar níveis tróficos e o sentido das transferências."
+        }
+      ]
+    },
+    {
+      "id": "biologia-materia",
+      "nome": "Ciclagem de matéria",
+      "disciplina": "biologia",
+      "eixo": "biologia-ciclos-biogeoquimicos",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-ciclo-agua",
+      "nome": "Ciclo da água",
+      "disciplina": "biologia",
+      "eixo": "biologia-ciclos-biogeoquimicos",
+      "requisitos": [],
+      "pai": "biologia-materia"
+    },
+    {
+      "id": "biologia-carbono",
+      "nome": "Ciclos do carbono e do oxigênio",
+      "disciplina": "biologia",
+      "eixo": "biologia-ciclos-biogeoquimicos",
+      "requisitos": [],
+      "pai": "biologia-materia"
+    },
+    {
+      "id": "biologia-nitrogenio",
+      "nome": "Ciclo do nitrogênio",
+      "disciplina": "biologia",
+      "eixo": "biologia-ciclos-biogeoquimicos",
+      "requisitos": [],
+      "pai": "biologia-materia"
+    },
+    {
+      "id": "biologia-distribuicao",
+      "nome": "Distribuição geográfica dos seres vivos",
+      "disciplina": "biologia",
+      "eixo": "biologia-biogeografia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-biomas",
+      "nome": "Biomas brasileiros",
+      "disciplina": "biologia",
+      "eixo": "biologia-biogeografia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-recursos",
+      "nome": "Exploração e uso dos recursos naturais",
+      "disciplina": "biologia",
+      "eixo": "biologia-ambiente",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-clima",
+      "nome": "Efeito estufa e mudanças climáticas",
+      "disciplina": "biologia",
+      "eixo": "biologia-ambiente",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-desmatamento",
+      "nome": "Desmatamento e erosão",
+      "disciplina": "biologia",
+      "eixo": "biologia-ambiente",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-poluicao",
+      "nome": "Poluição da água, do solo e do ar",
+      "disciplina": "biologia",
+      "eixo": "biologia-ambiente",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-eutrofizacao",
+      "nome": "Eutrofização",
+      "disciplina": "biologia",
+      "eixo": "biologia-ambiente",
+      "requisitos": [],
+      "pai": "biologia-poluicao"
+    },
+    {
+      "id": "biologia-restauracao",
+      "nome": "Conservação e recuperação de ecossistemas",
+      "disciplina": "biologia",
+      "eixo": "biologia-conservacao",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-biodiversidade",
+      "nome": "Conservação da biodiversidade",
+      "disciplina": "biologia",
+      "eixo": "biologia-conservacao",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-tecnologias",
+      "nome": "Tecnologias ambientais",
+      "disciplina": "biologia",
+      "eixo": "biologia-conservacao",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-legislacao",
+      "nome": "Legislação ambiental e cidadania",
+      "disciplina": "biologia",
+      "eixo": "biologia-conservacao",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-sustentabilidade",
+      "nome": "Desenvolvimento sustentável",
+      "disciplina": "biologia",
+      "eixo": "biologia-conservacao",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-desenvolvimento",
+      "nome": "Desigualdade, desenvolvimento e indicadores de saúde",
+      "disciplina": "biologia",
+      "eixo": "biologia-saude",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-saneamento",
+      "nome": "Saneamento básico",
+      "disciplina": "biologia",
+      "eixo": "biologia-saude",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-doencas",
+      "nome": "Doenças no Brasil e prevenção",
+      "disciplina": "biologia",
+      "eixo": "biologia-saude",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-infeccoes",
+      "nome": "Viroses e doenças bacterianas",
+      "disciplina": "biologia",
+      "eixo": "biologia-saude",
+      "requisitos": [],
+      "pai": "biologia-doencas"
+    },
+    {
+      "id": "biologia-cronicas",
+      "nome": "Doenças crônicas não transmissíveis",
+      "disciplina": "biologia",
+      "eixo": "biologia-saude",
+      "requisitos": [],
+      "pai": "biologia-doencas"
+    },
+    {
+      "id": "biologia-ist",
+      "nome": "Infecções sexualmente transmissíveis",
+      "disciplina": "biologia",
+      "eixo": "biologia-saude",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-socorros",
+      "nome": "Noções de primeiros socorros",
+      "disciplina": "biologia",
+      "eixo": "biologia-saude",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-substancias",
+      "nome": "Uso indevido de drogas e saúde coletiva",
+      "disciplina": "biologia",
+      "eixo": "biologia-saude",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-adolescencia",
+      "nome": "Gravidez na adolescência",
+      "disciplina": "biologia",
+      "eixo": "biologia-saude",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-habitos",
+      "nome": "Obesidade, atividade física e vida saudável",
+      "disciplina": "biologia",
+      "eixo": "biologia-saude",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-violencia",
+      "nome": "Violência, segurança pública e cidadania",
+      "disciplina": "biologia",
+      "eixo": "biologia-saude",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-parasitos",
+      "nome": "Parasitos, hospedeiros e vetores",
+      "disciplina": "biologia",
+      "eixo": "biologia-parasitologia",
+      "requisitos": []
+    },
+    {
+      "id": "biologia-protozooses",
+      "nome": "Protozooses",
+      "disciplina": "biologia",
+      "eixo": "biologia-parasitologia",
+      "requisitos": [
+        {
+          "topico": "biologia-parasitos",
+          "motivo": "Distinguir hospedeiros de vetores ao interpretar o ciclo."
+        }
+      ],
+      "pai": "biologia-parasitos"
+    },
+    {
+      "id": "biologia-verminoses",
+      "nome": "Verminoses",
+      "disciplina": "biologia",
+      "eixo": "biologia-parasitologia",
+      "requisitos": [
+        {
+          "topico": "biologia-parasitos",
+          "motivo": "Distinguir hospedeiros de vetores ao interpretar o ciclo."
+        }
+      ],
+      "pai": "biologia-parasitos"
     }
   ],
   "cobertura": [
@@ -8537,6 +10281,1681 @@
       "objeto": "enem-2026-qui-10-8",
       "tratamento": "explicito",
       "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-ciencia-5-1",
+      "edicao": "enem-2026",
+      "topico": "biologia-ciencia",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-5-1",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h15",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar o papel da comparação e do controle em um experimento histórico."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-origem-5-2",
+      "edicao": "enem-2026",
+      "topico": "biologia-origem",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-5-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-biogenese-5-2",
+      "edicao": "enem-2026",
+      "topico": "biologia-biogenese",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-5-2",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h3",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar explicações históricas sobre a origem de novos organismos."
+        }
+      ],
+      "justificativa": "Comparar explicações históricas e interpretar o papel dos controles nas evidências sobre a origem dos organismos."
+    },
+    {
+      "id": "enem-2026-biologia-biogenese-5-1",
+      "edicao": "enem-2026",
+      "topico": "biologia-biogenese",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-5-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-organizacao-3-1",
+      "edicao": "enem-2026",
+      "topico": "biologia-organizacao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-organizacao-3-4",
+      "edicao": "enem-2026",
+      "topico": "biologia-organizacao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-4",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-agua-1-3",
+      "edicao": "enem-2026",
+      "topico": "biologia-agua",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-3",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar a água e os íons ao transporte de substâncias e ao equilíbrio do meio celular."
+    },
+    {
+      "id": "enem-2026-biologia-glicidios-1-3",
+      "edicao": "enem-2026",
+      "topico": "biologia-glicidios",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-3",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Distinguir o papel energético e estrutural dos carboidratos em células animais e vegetais."
+    },
+    {
+      "id": "enem-2026-biologia-lipidios-1-3",
+      "edicao": "enem-2026",
+      "topico": "biologia-lipidios",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-3",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar a organização dos lipídios à formação de membranas e ao armazenamento de energia."
+    },
+    {
+      "id": "enem-2026-biologia-proteinas-1-3",
+      "edicao": "enem-2026",
+      "topico": "biologia-proteinas",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-3",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Associar sequência, dobramento e forma à diversidade de funções celulares das proteínas."
+    },
+    {
+      "id": "enem-2026-biologia-enzimas-1-4",
+      "edicao": "enem-2026",
+      "topico": "biologia-enzimas",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-4",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h17",
+          "natureza": "interpretativa",
+          "motivo": "Traduzir curvas de atividade em explicações sobre a influência do meio."
+        }
+      ],
+      "justificativa": "Interpretar gráficos de atividade enzimática e explicar a influência do meio sobre a catálise celular."
+    },
+    {
+      "id": "enem-2026-biologia-enzimas-1-3",
+      "edicao": "enem-2026",
+      "topico": "biologia-enzimas",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-3",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Interpretar gráficos de atividade enzimática e explicar a influência do meio sobre a catálise celular."
+    },
+    {
+      "id": "enem-2026-biologia-acidos-nucleicos-1-3",
+      "edicao": "enem-2026",
+      "topico": "biologia-acidos-nucleicos",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-3",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar organização, componentes e funções dos ácidos nucleicos na célula."
+    },
+    {
+      "id": "enem-2026-biologia-acidos-nucleicos-1-6",
+      "edicao": "enem-2026",
+      "topico": "biologia-acidos-nucleicos",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-6",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar organização, componentes e funções dos ácidos nucleicos na célula."
+    },
+    {
+      "id": "enem-2026-biologia-celula-1-1",
+      "edicao": "enem-2026",
+      "topico": "biologia-celula",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-celula-3-2",
+      "edicao": "enem-2026",
+      "topico": "biologia-celula",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-membrana-1-1",
+      "edicao": "enem-2026",
+      "topico": "biologia-membrana",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-organelas-1-1",
+      "edicao": "enem-2026",
+      "topico": "biologia-organelas",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-citoesqueleto-1-1",
+      "edicao": "enem-2026",
+      "topico": "biologia-citoesqueleto",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-1",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Explicar como a organização do citoplasma permite mudanças de forma e deslocamento."
+    },
+    {
+      "id": "enem-2026-biologia-nucleo-1-1",
+      "edicao": "enem-2026",
+      "topico": "biologia-nucleo",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-evolucao-celular-1-10",
+      "edicao": "enem-2026",
+      "topico": "biologia-evolucao-celular",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-10",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h16",
+          "natureza": "interpretativa",
+          "motivo": "Explicar estruturas celulares pela ancestralidade das organelas."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-metabolismo-1-4",
+      "edicao": "enem-2026",
+      "topico": "biologia-metabolismo",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-4",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-nutricao-3-3",
+      "edicao": "enem-2026",
+      "topico": "biologia-nutricao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-fotossintese-1-5",
+      "edicao": "enem-2026",
+      "topico": "biologia-fotossintese",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-5",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h14",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer o padrão de transformação de matéria no metabolismo fotossintético."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-respiracao-1-5",
+      "edicao": "enem-2026",
+      "topico": "biologia-respiracao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-5",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-fermentacao-1-4",
+      "edicao": "enem-2026",
+      "topico": "biologia-fermentacao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-4",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar o destino dos produtos da glicólise na fermentação e na respiração e explicar a regeneração de cofatores."
+    },
+    {
+      "id": "enem-2026-biologia-ciclo-1-2",
+      "edicao": "enem-2026",
+      "topico": "biologia-ciclo",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-2",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Interpretar variações na quantidade de DNA e distinguir duplicação do material genético de divisão da célula."
+    },
+    {
+      "id": "enem-2026-biologia-mitose-1-2",
+      "edicao": "enem-2026",
+      "topico": "biologia-mitose",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-2",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h14",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer o padrão de distribuição de cromossomos na renovação dos tecidos."
+        }
+      ],
+      "justificativa": "Relacionar a distribuição de cromátides à conservação do conjunto cromossômico no crescimento e na renovação."
+    },
+    {
+      "id": "enem-2026-biologia-meiose-1-2",
+      "edicao": "enem-2026",
+      "topico": "biologia-meiose",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-2",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Distinguir separação de homólogos e de cromátides e explicar redução cromossômica e recombinação."
+    },
+    {
+      "id": "enem-2026-biologia-diferenciacao-1-8",
+      "edicao": "enem-2026",
+      "topico": "biologia-diferenciacao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-8",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-diferenciacao-1-11",
+      "edicao": "enem-2026",
+      "topico": "biologia-diferenciacao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-11",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-codigo-1-6",
+      "edicao": "enem-2026",
+      "topico": "biologia-codigo",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-6",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-sintese-1-7",
+      "edicao": "enem-2026",
+      "topico": "biologia-sintese",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-7",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-sintese-1-6",
+      "edicao": "enem-2026",
+      "topico": "biologia-sintese",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-6",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Interpretar modelos que relacionam DNA, tipos de RNA e produção de uma cadeia polipeptídica."
+    },
+    {
+      "id": "enem-2026-biologia-expressao-2-3",
+      "edicao": "enem-2026",
+      "topico": "biologia-expressao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-2-3",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Explicar como a regulação da expressão permite funções diferentes em células que compartilham o genoma."
+    },
+    {
+      "id": "enem-2026-biologia-expressao-1-8",
+      "edicao": "enem-2026",
+      "topico": "biologia-expressao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-8",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Explicar como a regulação da expressão permite funções diferentes em células que compartilham o genoma."
+    },
+    {
+      "id": "enem-2026-biologia-mutacoes-2-7",
+      "edicao": "enem-2026",
+      "topico": "biologia-mutacoes",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-2-7",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-neoplasias-2-6",
+      "edicao": "enem-2026",
+      "topico": "biologia-neoplasias",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-2-6",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h22",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar exposição à radiação ultravioleta a danos celulares e risco de câncer de pele."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-neoplasias-1-2",
+      "edicao": "enem-2026",
+      "topico": "biologia-neoplasias",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-2",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar alterações do controle da divisão ao desenvolvimento de tumores e avaliar fatores de risco ambientais."
+    },
+    {
+      "id": "enem-2026-biologia-heranca-2-1",
+      "edicao": "enem-2026",
+      "topico": "biologia-heranca",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-2-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-heranca-2-2",
+      "edicao": "enem-2026",
+      "topico": "biologia-heranca",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-2-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-segregacao-2-1",
+      "edicao": "enem-2026",
+      "topico": "biologia-segregacao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-2-1",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h13",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer a transmissão de alelos na descendência."
+        }
+      ],
+      "justificativa": "Prever proporções de descendentes para um caráter e distinguir dominância de frequência."
+    },
+    {
+      "id": "enem-2026-biologia-independencia-2-1",
+      "edicao": "enem-2026",
+      "topico": "biologia-independencia",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-2-1",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar a transmissão conjunta e independente de pares de alelos a partir das proporções observadas."
+    },
+    {
+      "id": "enem-2026-biologia-interacoes-2-1",
+      "edicao": "enem-2026",
+      "topico": "biologia-interacoes",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-2-1",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Interpretar padrões que envolvem codominância, dominância incompleta ou interação entre genes."
+    },
+    {
+      "id": "enem-2026-biologia-heredogramas-2-1",
+      "edicao": "enem-2026",
+      "topico": "biologia-heredogramas",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-2-1",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h13",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar como uma característica se manifesta ao longo das gerações."
+        }
+      ],
+      "justificativa": "Inferir padrões autossômicos ou ligados ao sexo em representações de famílias."
+    },
+    {
+      "id": "enem-2026-biologia-heredogramas-2-3",
+      "edicao": "enem-2026",
+      "topico": "biologia-heredogramas",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-2-3",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Inferir padrões autossômicos ou ligados ao sexo em representações de famílias."
+    },
+    {
+      "id": "enem-2026-biologia-sangue-2-5",
+      "edicao": "enem-2026",
+      "topico": "biologia-sangue",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-2-5",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-sangue-2-1",
+      "edicao": "enem-2026",
+      "topico": "biologia-sangue",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-2-1",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar os alelos dos sistemas ABO e Rh à presença de antígenos e à compatibilidade de hemácias."
+    },
+    {
+      "id": "enem-2026-biologia-aconselhamento-2-8",
+      "edicao": "enem-2026",
+      "topico": "biologia-aconselhamento",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-2-8",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-clonagem-1-11",
+      "edicao": "enem-2026",
+      "topico": "biologia-clonagem",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-11",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-recombinante-1-11",
+      "edicao": "enem-2026",
+      "topico": "biologia-recombinante",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-11",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-recombinante-1-14",
+      "edicao": "enem-2026",
+      "topico": "biologia-recombinante",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-14",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Distinguir os conceitos de DNA recombinante e organismo transgênico e avaliar implicações éticas de seus usos sociais."
+    },
+    {
+      "id": "enem-2026-biologia-produtos-1-12",
+      "edicao": "enem-2026",
+      "topico": "biologia-produtos",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-12",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h2",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar produtos da biotecnologia a necessidades de alimentação e saúde."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-identificacao-1-13",
+      "edicao": "enem-2026",
+      "topico": "biologia-identificacao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-13",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h29",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar evidências e limites da comparação de perfis genéticos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-bioetica-1-14",
+      "edicao": "enem-2026",
+      "topico": "biologia-bioetica",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-14",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h11",
+          "natureza": "interpretativa",
+          "motivo": "Ponderar benefícios e dilemas éticos de produtos biotecnológicos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-bioetica-1-15",
+      "edicao": "enem-2026",
+      "topico": "biologia-bioetica",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-15",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-evidencias-5-3",
+      "edicao": "enem-2026",
+      "topico": "biologia-evidencias",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-5-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-evidencias-3-7",
+      "edicao": "enem-2026",
+      "topico": "biologia-evidencias",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-7",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-lamarck-5-4",
+      "edicao": "enem-2026",
+      "topico": "biologia-lamarck",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-5-4",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Situar uso e desuso e herança de caracteres adquiridos entre as explicações históricas da transformação das espécies."
+    },
+    {
+      "id": "enem-2026-biologia-darwin-5-5",
+      "edicao": "enem-2026",
+      "topico": "biologia-darwin",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-5-5",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-sintetica-5-6",
+      "edicao": "enem-2026",
+      "topico": "biologia-sintetica",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-5-6",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h16",
+          "natureza": "interpretativa",
+          "motivo": "Explicar a diversidade pela ação conjunta de mecanismos evolutivos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-sintetica-2-9",
+      "edicao": "enem-2026",
+      "topico": "biologia-sintetica",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-2-9",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-diversidade-2-10",
+      "edicao": "enem-2026",
+      "topico": "biologia-diversidade",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-2-10",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-especiacao-2-10",
+      "edicao": "enem-2026",
+      "topico": "biologia-especiacao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-2-10",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar redução do fluxo gênico e divergência de populações à formação de espécies."
+    },
+    {
+      "id": "enem-2026-biologia-especiacao-3-5",
+      "edicao": "enem-2026",
+      "topico": "biologia-especiacao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-5",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar redução do fluxo gênico e divergência de populações à formação de espécies."
+    },
+    {
+      "id": "enem-2026-biologia-artificial-5-7",
+      "edicao": "enem-2026",
+      "topico": "biologia-artificial",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-5-7",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-humana-3-10",
+      "edicao": "enem-2026",
+      "topico": "biologia-humana",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-10",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-classificacao-3-5",
+      "edicao": "enem-2026",
+      "topico": "biologia-classificacao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-5",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-filogenia-3-5",
+      "edicao": "enem-2026",
+      "topico": "biologia-filogenia",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-5",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h16",
+          "natureza": "interpretativa",
+          "motivo": "Inferir parentesco evolutivo a partir de ramificações."
+        }
+      ],
+      "justificativa": "Ler ramificações em cladogramas e avaliar como comparações de DNA mudam hipóteses de parentesco."
+    },
+    {
+      "id": "enem-2026-biologia-filogenia-3-11",
+      "edicao": "enem-2026",
+      "topico": "biologia-filogenia",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-11",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-virus-3-2",
+      "edicao": "enem-2026",
+      "topico": "biologia-virus",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-procariontes-3-2",
+      "edicao": "enem-2026",
+      "topico": "biologia-procariontes",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-2",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar a organização procariótica e a diversidade nutricional e ecológica desses dois domínios."
+    },
+    {
+      "id": "enem-2026-biologia-procariontes-3-5",
+      "edicao": "enem-2026",
+      "topico": "biologia-procariontes",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-5",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar a organização procariótica e a diversidade nutricional e ecológica desses dois domínios."
+    },
+    {
+      "id": "enem-2026-biologia-protistas-3-2",
+      "edicao": "enem-2026",
+      "topico": "biologia-protistas",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-2",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar organização celular, nutrição e diversidade dos eucariontes usualmente reunidos nesses grupos."
+    },
+    {
+      "id": "enem-2026-biologia-protistas-3-3",
+      "edicao": "enem-2026",
+      "topico": "biologia-protistas",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-3",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar organização celular, nutrição e diversidade dos eucariontes usualmente reunidos nesses grupos."
+    },
+    {
+      "id": "enem-2026-biologia-protistas-3-4",
+      "edicao": "enem-2026",
+      "topico": "biologia-protistas",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-4",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-fungos-3-2",
+      "edicao": "enem-2026",
+      "topico": "biologia-fungos",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-2",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar heterotrofia por absorção e organização uni ou pluricelular à decomposição e às associações ecológicas."
+    },
+    {
+      "id": "enem-2026-biologia-fungos-3-3",
+      "edicao": "enem-2026",
+      "topico": "biologia-fungos",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-3",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar heterotrofia por absorção e organização uni ou pluricelular à decomposição e às associações ecológicas."
+    },
+    {
+      "id": "enem-2026-biologia-fungos-3-4",
+      "edicao": "enem-2026",
+      "topico": "biologia-fungos",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-4",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-tecidos-1-9",
+      "edicao": "enem-2026",
+      "topico": "biologia-tecidos",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-9",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-revestimento-1-9",
+      "edicao": "enem-2026",
+      "topico": "biologia-revestimento",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-9",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar arquitetura dos epitélios e tipos de conjuntivo a proteção, secreção, sustentação e transporte."
+    },
+    {
+      "id": "enem-2026-biologia-excitaveis-1-9",
+      "edicao": "enem-2026",
+      "topico": "biologia-excitaveis",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-9",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar especializações para contração e comunicação nas fibras musculares e nas células nervosas."
+    },
+    {
+      "id": "enem-2026-biologia-plantas-3-5",
+      "edicao": "enem-2026",
+      "topico": "biologia-plantas",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-5",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar briófitas, pteridófitas, gimnospermas e angiospermas pela aquisição de estruturas associadas à vida terrestre."
+    },
+    {
+      "id": "enem-2026-biologia-plantas-3-8",
+      "edicao": "enem-2026",
+      "topico": "biologia-plantas",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-8",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar briófitas, pteridófitas, gimnospermas e angiospermas pela aquisição de estruturas associadas à vida terrestre."
+    },
+    {
+      "id": "enem-2026-biologia-vegetais-1-9",
+      "edicao": "enem-2026",
+      "topico": "biologia-vegetais",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-1-9",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-vegetais-3-7",
+      "edicao": "enem-2026",
+      "topico": "biologia-vegetais",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-7",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Associar tecidos de crescimento, proteção, preenchimento e condução às funções de raiz, caule e folha."
+    },
+    {
+      "id": "enem-2026-biologia-seiva-3-8",
+      "edicao": "enem-2026",
+      "topico": "biologia-seiva",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-8",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h14",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer o padrão de transporte em resposta à perda de água."
+        }
+      ],
+      "justificativa": "Explicar o transporte de água, sais e substâncias orgânicas e a regulação das perdas de água."
+    },
+    {
+      "id": "enem-2026-biologia-tropismos-3-8",
+      "edicao": "enem-2026",
+      "topico": "biologia-tropismos",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-8",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Interpretar respostas de crescimento, floração e dormência a estímulos ambientais e sinais internos."
+    },
+    {
+      "id": "enem-2026-biologia-reproducao-vegetal-3-6",
+      "edicao": "enem-2026",
+      "topico": "biologia-reproducao-vegetal",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-6",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar alternância de gerações, dependência da água na fecundação, polinização e dispersão."
+    },
+    {
+      "id": "enem-2026-biologia-reproducao-vegetal-3-8",
+      "edicao": "enem-2026",
+      "topico": "biologia-reproducao-vegetal",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-8",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar alternância de gerações, dependência da água na fecundação, polinização e dispersão."
+    },
+    {
+      "id": "enem-2026-biologia-animais-3-5",
+      "edicao": "enem-2026",
+      "topico": "biologia-animais",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-5",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar padrões de simetria, organização do corpo e desenvolvimento entre grandes linhagens."
+    },
+    {
+      "id": "enem-2026-biologia-animais-3-7",
+      "edicao": "enem-2026",
+      "topico": "biologia-animais",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-7",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar padrões de simetria, organização do corpo e desenvolvimento entre grandes linhagens."
+    },
+    {
+      "id": "enem-2026-biologia-invertebrados-3-7",
+      "edicao": "enem-2026",
+      "topico": "biologia-invertebrados",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-7",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar sustentação, obtenção de alimento e trocas gasosas em exemplos de diferentes grupos de invertebrados."
+    },
+    {
+      "id": "enem-2026-biologia-invertebrados-3-8",
+      "edicao": "enem-2026",
+      "topico": "biologia-invertebrados",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-8",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar sustentação, obtenção de alimento e trocas gasosas em exemplos de diferentes grupos de invertebrados."
+    },
+    {
+      "id": "enem-2026-biologia-vertebrados-3-7",
+      "edicao": "enem-2026",
+      "topico": "biologia-vertebrados",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-7",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h28",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar adaptações corporais ao modo de vida em diferentes meios."
+        }
+      ],
+      "justificativa": "Comparar revestimento, reprodução, circulação e controle térmico em ambientes aquáticos e terrestres."
+    },
+    {
+      "id": "enem-2026-biologia-vertebrados-3-8",
+      "edicao": "enem-2026",
+      "topico": "biologia-vertebrados",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-8",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar revestimento, reprodução, circulação e controle térmico em ambientes aquáticos e terrestres."
+    },
+    {
+      "id": "enem-2026-biologia-ciclos-3-6",
+      "edicao": "enem-2026",
+      "topico": "biologia-ciclos",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-6",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-reproducao-humana-3-9",
+      "edicao": "enem-2026",
+      "topico": "biologia-reproducao-humana",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-9",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar anatomia reprodutiva, gametogênese, regulação hormonal e fecundação."
+    },
+    {
+      "id": "enem-2026-biologia-embriologia-3-9",
+      "edicao": "enem-2026",
+      "topico": "biologia-embriologia",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-9",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-gestacao-3-9",
+      "edicao": "enem-2026",
+      "topico": "biologia-gestacao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-9",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Explicar proteção e trocas materno-fetais e diferenciar origens de gestações gemelares."
+    },
+    {
+      "id": "enem-2026-biologia-homeostase-3-9",
+      "edicao": "enem-2026",
+      "topico": "biologia-homeostase",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-9",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h14",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar a resposta fisiológica à variação de temperatura."
+        }
+      ],
+      "justificativa": "Interpretar mecanismos de regulação interna, inclusive respostas térmicas a variações do ambiente."
+    },
+    {
+      "id": "enem-2026-biologia-homeostase-3-8",
+      "edicao": "enem-2026",
+      "topico": "biologia-homeostase",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-8",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Interpretar mecanismos de regulação interna, inclusive respostas térmicas a variações do ambiente."
+    },
+    {
+      "id": "enem-2026-biologia-digestao-3-9",
+      "edicao": "enem-2026",
+      "topico": "biologia-digestao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-9",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar órgãos, secreções e ação enzimática à transformação dos alimentos e à absorção de nutrientes."
+    },
+    {
+      "id": "enem-2026-biologia-ventilacao-3-9",
+      "edicao": "enem-2026",
+      "topico": "biologia-ventilacao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-9",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Distinguir mecânica da ventilação, difusão nos alvéolos e transporte de gases no sangue."
+    },
+    {
+      "id": "enem-2026-biologia-circulacao-3-9",
+      "edicao": "enem-2026",
+      "topico": "biologia-circulacao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-9",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Seguir o trajeto do sangue e relacionar coração, vasos e drenagem linfática ao transporte e ao equilíbrio de líquidos."
+    },
+    {
+      "id": "enem-2026-biologia-excrecao-3-9",
+      "edicao": "enem-2026",
+      "topico": "biologia-excrecao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-9",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar filtração, reabsorção e secreção no néfron à regulação de água e sais."
+    },
+    {
+      "id": "enem-2026-biologia-hormonios-3-9",
+      "edicao": "enem-2026",
+      "topico": "biologia-hormonios",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-9",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Interpretar comunicação hormonal e controle por retroalimentação em exemplos como a regulação da glicemia."
+    },
+    {
+      "id": "enem-2026-biologia-nervoso-3-9",
+      "edicao": "enem-2026",
+      "topico": "biologia-nervoso",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-9",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar receptores, impulsos, sinapses e integração nervosa à percepção e às respostas do organismo."
+    },
+    {
+      "id": "enem-2026-biologia-locomocao-3-9",
+      "edicao": "enem-2026",
+      "topico": "biologia-locomocao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-9",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Articular função de ossos, articulações, músculos e comando nervoso na produção do movimento."
+    },
+    {
+      "id": "enem-2026-biologia-defesas-2-4",
+      "edicao": "enem-2026",
+      "topico": "biologia-defesas",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-2-4",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-imunizacao-2-4",
+      "edicao": "enem-2026",
+      "topico": "biologia-imunizacao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-2-4",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h30",
+          "natureza": "interpretativa",
+          "motivo": "Comparar estratégias de prevenção por imunização."
+        }
+      ],
+      "justificativa": "Comparar imunização ativa e passiva quanto à proteção imediata e à formação de memória."
+    },
+    {
+      "id": "enem-2026-biologia-imunizacao-6-4",
+      "edicao": "enem-2026",
+      "topico": "biologia-imunizacao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-4",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar imunização ativa e passiva quanto à proteção imediata e à formação de memória."
+    },
+    {
+      "id": "enem-2026-biologia-compatibilidade-2-5",
+      "edicao": "enem-2026",
+      "topico": "biologia-compatibilidade",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-2-5",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-ecossistema-4-1",
+      "edicao": "enem-2026",
+      "topico": "biologia-ecossistema",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-1",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-ecossistema-4-2",
+      "edicao": "enem-2026",
+      "topico": "biologia-ecossistema",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-nicho-4-3",
+      "edicao": "enem-2026",
+      "topico": "biologia-nicho",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-populacoes-4-5",
+      "edicao": "enem-2026",
+      "topico": "biologia-populacoes",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-5",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h17",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar curvas de densidade em função do tempo."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-relacoes-4-6",
+      "edicao": "enem-2026",
+      "topico": "biologia-relacoes",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-6",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-teias-4-4",
+      "edicao": "enem-2026",
+      "topico": "biologia-teias",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-4",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-sucessao-4-4",
+      "edicao": "enem-2026",
+      "topico": "biologia-sucessao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-4",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-energia-4-8",
+      "edicao": "enem-2026",
+      "topico": "biologia-energia",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-8",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h9",
+          "natureza": "interpretativa",
+          "motivo": "Explicar a diminuição da energia disponível ao longo da cadeia."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-materia-4-7",
+      "edicao": "enem-2026",
+      "topico": "biologia-materia",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-7",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h9",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer os fluxos de elementos entre reservatórios."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-ciclo-agua-4-7",
+      "edicao": "enem-2026",
+      "topico": "biologia-ciclo-agua",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-7",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar evapotranspiração, infiltração, precipitação e escoamento à cobertura vegetal."
+    },
+    {
+      "id": "enem-2026-biologia-carbono-4-7",
+      "edicao": "enem-2026",
+      "topico": "biologia-carbono",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-7",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar fluxos de carbono e oxigênio à fotossíntese, respiração, decomposição e combustão."
+    },
+    {
+      "id": "enem-2026-biologia-nitrogenio-4-7",
+      "edicao": "enem-2026",
+      "topico": "biologia-nitrogenio",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-7",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Distinguir o papel de microrganismos na disponibilidade de nitrogênio para as plantas e em seu retorno à atmosfera."
+    },
+    {
+      "id": "enem-2026-biologia-distribuicao-4-9",
+      "edicao": "enem-2026",
+      "topico": "biologia-distribuicao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-9",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h28",
+          "natureza": "interpretativa",
+          "motivo": "Explicar limites de ocorrência de uma espécie pela tolerância ambiental."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-distribuicao-3-8",
+      "edicao": "enem-2026",
+      "topico": "biologia-distribuicao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-3-8",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-biomas-4-10",
+      "edicao": "enem-2026",
+      "topico": "biologia-biomas",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-10",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-recursos-4-11",
+      "edicao": "enem-2026",
+      "topico": "biologia-recursos",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-11",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h8",
+          "natureza": "interpretativa",
+          "motivo": "Identificar etapas de extração, uso e reciclagem de recursos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-clima-4-12",
+      "edicao": "enem-2026",
+      "topico": "biologia-clima",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-12",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-desmatamento-4-12",
+      "edicao": "enem-2026",
+      "topico": "biologia-desmatamento",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-12",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h12",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar efeitos da conversão de florestas com interesses de uso da terra."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-poluicao-4-12",
+      "edicao": "enem-2026",
+      "topico": "biologia-poluicao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-12",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h10",
+          "natureza": "interpretativa",
+          "motivo": "Rastrear a passagem de contaminantes pelo ambiente e pelas cadeias."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-eutrofizacao-4-12",
+      "edicao": "enem-2026",
+      "topico": "biologia-eutrofizacao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-12",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar aporte de nutrientes, proliferação de algas, decomposição e queda do oxigênio dissolvido."
+    },
+    {
+      "id": "enem-2026-biologia-restauracao-4-13",
+      "edicao": "enem-2026",
+      "topico": "biologia-restauracao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-13",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h19",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar o uso de bioindicadores para acompanhar a recuperação de áreas."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-biodiversidade-4-14",
+      "edicao": "enem-2026",
+      "topico": "biologia-biodiversidade",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-14",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h4",
+          "natureza": "interpretativa",
+          "motivo": "Comparar intervenções de conservação em paisagens fragmentadas."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-tecnologias-4-15",
+      "edicao": "enem-2026",
+      "topico": "biologia-tecnologias",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-15",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h18",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar as propriedades de um sistema de tratamento à finalidade ambiental."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-legislacao-4-17",
+      "edicao": "enem-2026",
+      "topico": "biologia-legislacao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-17",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-legislacao-6-11",
+      "edicao": "enem-2026",
+      "topico": "biologia-legislacao",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-11",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-sustentabilidade-6-10",
+      "edicao": "enem-2026",
+      "topico": "biologia-sustentabilidade",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-10",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-desenvolvimento-6-1",
+      "edicao": "enem-2026",
+      "topico": "biologia-desenvolvimento",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-1",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h17",
+          "natureza": "interpretativa",
+          "motivo": "Comparar indicadores de saúde e desenvolvimento em tabelas."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-desenvolvimento-6-2",
+      "edicao": "enem-2026",
+      "topico": "biologia-desenvolvimento",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-2",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-desenvolvimento-6-3",
+      "edicao": "enem-2026",
+      "topico": "biologia-desenvolvimento",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-3",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-saneamento-4-16",
+      "edicao": "enem-2026",
+      "topico": "biologia-saneamento",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-16",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-cn-h30",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar o efeito de intervenções sanitárias sobre a saúde coletiva."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-biologia-doencas-6-4",
+      "edicao": "enem-2026",
+      "topico": "biologia-doencas",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-4",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-infeccoes-6-4",
+      "edicao": "enem-2026",
+      "topico": "biologia-infeccoes",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-4",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Distinguir agentes e formas de transmissão de exemplos brasileiros e relacioná-los a medidas coletivas de proteção."
+    },
+    {
+      "id": "enem-2026-biologia-cronicas-6-4",
+      "edicao": "enem-2026",
+      "topico": "biologia-cronicas",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-4",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar fatores sociais, ambientais e hereditários ao risco de diabetes e doenças cardiovasculares."
+    },
+    {
+      "id": "enem-2026-biologia-ist-6-6",
+      "edicao": "enem-2026",
+      "topico": "biologia-ist",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-6",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-socorros-6-5",
+      "edicao": "enem-2026",
+      "topico": "biologia-socorros",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-5",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-substancias-6-7",
+      "edicao": "enem-2026",
+      "topico": "biologia-substancias",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-7",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-adolescencia-6-7",
+      "edicao": "enem-2026",
+      "topico": "biologia-adolescencia",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-7",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-habitos-6-7",
+      "edicao": "enem-2026",
+      "topico": "biologia-habitos",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-7",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-habitos-6-9",
+      "edicao": "enem-2026",
+      "topico": "biologia-habitos",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-9",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-violencia-6-8",
+      "edicao": "enem-2026",
+      "topico": "biologia-violencia",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-8",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-violencia-6-11",
+      "edicao": "enem-2026",
+      "topico": "biologia-violencia",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-11",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-biologia-parasitos-6-4",
+      "edicao": "enem-2026",
+      "topico": "biologia-parasitos",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-4",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Interpretar ciclos representados em diagramas e distinguir hospedeiro, vetor e reservatório em medidas de prevenção."
+    },
+    {
+      "id": "enem-2026-biologia-parasitos-4-6",
+      "edicao": "enem-2026",
+      "topico": "biologia-parasitos",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-4-6",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Interpretar ciclos representados em diagramas e distinguir hospedeiro, vetor e reservatório em medidas de prevenção."
+    },
+    {
+      "id": "enem-2026-biologia-protozooses-6-4",
+      "edicao": "enem-2026",
+      "topico": "biologia-protozooses",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-4",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Comparar transmissão e prevenção de protozooses como malária, doença de Chagas e amebíase."
+    },
+    {
+      "id": "enem-2026-biologia-verminoses-6-4",
+      "edicao": "enem-2026",
+      "topico": "biologia-verminoses",
+      "origem": "programa",
+      "objeto": "enem-2026-bio-6-4",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relacionar saneamento e prevenção a exemplos de helmintíases como esquistossomose, teníase e ascaridíase."
     }
   ],
   "materiais": [
@@ -33876,6 +37295,126 @@
       "id": "quimica-energia",
       "nome": "Combustíveis e energia",
       "disciplina": "quimica"
+    },
+    {
+      "id": "biologia-fundamentos",
+      "nome": "Investigação biológica e origem da vida",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-bioquimica",
+      "nome": "Bioquímica celular",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-citologia",
+      "nome": "Citologia",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-metabolismo-energetico",
+      "nome": "Metabolismo energético",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-divisao",
+      "nome": "Divisão e diferenciação celular",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-molecular",
+      "nome": "Biologia molecular",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-genetica",
+      "nome": "Genética e hereditariedade",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-biotecnologia",
+      "nome": "Biotecnologia e sociedade",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-evolucao",
+      "nome": "Evolução",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-sistematica",
+      "nome": "Sistemática e classificação biológica",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-microbiologia",
+      "nome": "Microbiologia",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-histologia",
+      "nome": "Histologia animal",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-botanica",
+      "nome": "Botânica",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-zoologia",
+      "nome": "Zoologia comparada",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-reproducao",
+      "nome": "Reprodução e embriologia",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-fisiologia",
+      "nome": "Anatomia e fisiologia humana",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-imunologia",
+      "nome": "Imunologia",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-ecologia",
+      "nome": "Ecologia de populações e comunidades",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-ciclos-biogeoquimicos",
+      "nome": "Energia e ciclos biogeoquímicos",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-biogeografia",
+      "nome": "Biogeografia e biomas",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-ambiente",
+      "nome": "Impactos ambientais",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-conservacao",
+      "nome": "Conservação e sustentabilidade",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-saude",
+      "nome": "Saúde pública e qualidade de vida",
+      "disciplina": "biologia"
+    },
+    {
+      "id": "biologia-parasitologia",
+      "nome": "Parasitologia",
+      "disciplina": "biologia"
     }
   ]
 }

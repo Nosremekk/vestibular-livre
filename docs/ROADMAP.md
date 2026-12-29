@@ -56,3 +56,7 @@
 ## 10C.1 a 10E — Consolidação de Química
 
 [Complementação audiovisual, classificação e listas](reports/10c1-10e-quimica.md). Dos 75 itens avaliados, 71 entram na prática de Química, incluindo quatro compartilhados com Física. Quatro listas referenciais estão disponíveis. Permanecem duas lacunas de vídeo, quatro de classificação em Química, a revisão audiovisual e as pendências de direitos e revisão humana.
+
+## 11A — Currículo de Biologia
+
+[Auditoria e navegação de Biologia](reports/11a-biologia.md) com 71 unidades mapeadas e 119 tópicos. O [roteiro de pesquisa](../research/enem/11a-topicos.md) está pronto para a pesquisa externa de aulas em 11B. Os 86 itens da triagem permanecem sem classificação temática de Biologia.
