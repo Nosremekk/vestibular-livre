@@ -36103,6 +36103,76 @@
         "enem-2023-regular-dia2-azul-93",
         "enem-2026-regular-dia2-azul-106"
       ]
+    },
+    {
+      "id": "biologia-celulas",
+      "nome": "Citologia, bioquímica e metabolismo",
+      "questoes": [
+        "enem-2022-regular-dia2-azul-114",
+        "enem-2024-regular-dia2-azul-115",
+        "enem-2025-regular-dia2-azul-103",
+        "enem-2022-regular-dia2-azul-120",
+        "enem-2023-regular-dia2-azul-98",
+        "enem-2022-regular-dia2-azul-127",
+        "enem-2026-regular-dia2-azul-117",
+        "enem-2026-regular-dia2-azul-120"
+      ]
+    },
+    {
+      "id": "biologia-genetica",
+      "nome": "Genética, biotecnologia e evolução",
+      "questoes": [
+        "enem-2022-regular-dia2-azul-98",
+        "enem-2023-regular-dia2-azul-125",
+        "enem-2024-regular-dia2-azul-112",
+        "enem-2025-regular-dia2-azul-107",
+        "enem-2026-regular-dia2-azul-123",
+        "enem-2026-regular-dia2-azul-126",
+        "enem-2026-regular-dia2-azul-109",
+        "enem-2022-regular-dia2-azul-110"
+      ]
+    },
+    {
+      "id": "biologia-ecologia",
+      "nome": "Ecologia e meio ambiente",
+      "questoes": [
+        "enem-2023-regular-dia2-azul-91",
+        "enem-2024-regular-dia2-azul-110",
+        "enem-2024-regular-dia2-azul-108",
+        "enem-2023-regular-dia2-azul-116",
+        "enem-2025-regular-dia2-azul-104",
+        "enem-2025-regular-dia2-azul-111",
+        "enem-2026-regular-dia2-azul-107",
+        "enem-2026-regular-dia2-azul-128"
+      ]
+    },
+    {
+      "id": "biologia-saude",
+      "nome": "Fisiologia, imunologia e saúde",
+      "questoes": [
+        "enem-2022-regular-dia2-azul-104",
+        "enem-2024-regular-dia2-azul-107",
+        "enem-2023-regular-dia2-azul-101",
+        "enem-2025-regular-dia2-azul-101",
+        "enem-2022-regular-dia2-azul-133",
+        "enem-2026-regular-dia2-azul-131",
+        "enem-2025-regular-dia2-azul-97",
+        "enem-2026-regular-dia2-azul-130"
+      ]
+    },
+    {
+      "id": "biologia-diversidade",
+      "nome": "Diversidade, botânica e zoologia",
+      "questoes": [
+        "enem-2023-regular-dia2-azul-103",
+        "enem-2023-regular-dia2-azul-105",
+        "enem-2023-regular-dia2-azul-97",
+        "enem-2026-regular-dia2-azul-124",
+        "enem-2024-regular-dia2-azul-111",
+        "enem-2024-regular-dia2-azul-98",
+        "enem-2025-regular-dia2-azul-93",
+        "enem-2026-regular-dia2-azul-96"
+      ]
     }
   ],
   "revisoesMateriais": [

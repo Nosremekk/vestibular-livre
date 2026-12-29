@@ -232,7 +232,7 @@ def testar(base):
         expect(pagina.locator("[name=topicos]:checked")).to_have_value("areas")
         expect(pagina.locator("[name=secundarios]")).to_be_checked()
         pdfs = pagina.locator("aside a[download]")
-        expect(pdfs).to_have_count(12)
+        expect(pdfs).to_have_count(17)
         for link in pdfs.all():
             with pagina.expect_download() as evento:
                 link.click()
