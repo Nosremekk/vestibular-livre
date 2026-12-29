@@ -11,7 +11,7 @@
       "biologia"
     ],
     "motivo": "Controle de vetores de parasitoses.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2022-regular-dia2-azul-93": {
     "disciplinas": [
@@ -53,14 +53,14 @@
       "biologia"
     ],
     "motivo": "Expressão gênica na terapia.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2022-regular-dia2-azul-99": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Competição e invasão biológica.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2022-regular-dia2-azul-100": {
     "disciplinas": [
@@ -81,7 +81,7 @@
       "biologia"
     ],
     "motivo": "Transcrição reversa do RNA viral.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "ambigua"
   },
   "enem-2022-regular-dia2-azul-103": {
     "disciplinas": [
@@ -95,7 +95,7 @@
       "biologia"
     ],
     "motivo": "Transporte de oxigênio pela hemoglobina.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2022-regular-dia2-azul-105": {
     "disciplinas": [
@@ -137,7 +137,7 @@
       "biologia"
     ],
     "motivo": "Estratégias reprodutivas de anfíbios.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2022-regular-dia2-azul-111": {
     "disciplinas": [
@@ -165,7 +165,7 @@
       "biologia"
     ],
     "motivo": "Osmose em célula vegetal.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2022-regular-dia2-azul-115": {
     "disciplinas": [
@@ -193,7 +193,7 @@
       "biologia"
     ],
     "motivo": "Função dos hormônios sexuais.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2022-regular-dia2-azul-119": {
     "disciplinas": [
@@ -207,21 +207,21 @@
       "biologia"
     ],
     "motivo": "Temperatura e estrutura enzimática.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2022-regular-dia2-azul-121": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Diferenças entre processos celulares de fungos e bactérias.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2022-regular-dia2-azul-122": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Interferência na coagulação sanguínea.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "ambigua"
   },
   "enem-2022-regular-dia2-azul-123": {
     "disciplinas": [
@@ -242,7 +242,7 @@
       "biologia"
     ],
     "motivo": "Inativação do cromossomo X.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2022-regular-dia2-azul-126": {
     "disciplinas": [
@@ -256,7 +256,7 @@
       "biologia"
     ],
     "motivo": "Gradiente de prótons na respiração.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2022-regular-dia2-azul-128": {
     "disciplinas": [
@@ -271,14 +271,15 @@
       "quimica"
     ],
     "motivo": "Relacionar o ciclo microbiano do nitrogênio à protonação em meio ácido.",
-    "revisao": "classificada"
+    "revisao": "classificada",
+    "pendenciaBiologia": "O ciclo do nitrogênio contextualiza a pergunta. A escolha depende da protonação em meio ácido e dispensa identificar a etapa microbiana."
   },
   "enem-2022-regular-dia2-azul-130": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Sensibilidade dos fotorreceptores.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2022-regular-dia2-azul-131": {
     "disciplinas": [
@@ -292,14 +293,14 @@
       "biologia"
     ],
     "motivo": "Competição entre vírus e bactéria no vetor.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2022-regular-dia2-azul-133": {
     "disciplinas": [
       "biologia"
     ],
-    "motivo": "Reação imune contra tecidos próprios.",
-    "revisao": "aguardando-curriculo"
+    "motivo": "Reconhecimento de antígeno específico na resposta imune.",
+    "revisao": "classificada"
   },
   "enem-2022-regular-dia2-azul-134": {
     "disciplinas": [

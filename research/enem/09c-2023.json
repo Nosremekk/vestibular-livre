@@ -4,14 +4,14 @@
       "biologia"
     ],
     "motivo": "Disponibilidade de alimento para polinizadores.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2023-regular-dia2-azul-92": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Deficiência de ferro na formação de hemoglobina.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "ambigua"
   },
   "enem-2023-regular-dia2-azul-93": {
     "disciplinas": [
@@ -33,7 +33,7 @@
       "biologia"
     ],
     "motivo": "Metabolismo aeróbico dos músculos vermelhos.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2023-regular-dia2-azul-96": {
     "disciplinas": [
@@ -47,21 +47,21 @@
       "biologia"
     ],
     "motivo": "Etileno na maturação de frutos.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2023-regular-dia2-azul-98": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Produtos da fotossíntese nos cloroplastos.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2023-regular-dia2-azul-99": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Via de transmissão da leishmaniose.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2023-regular-dia2-azul-100": {
     "disciplinas": [
@@ -75,7 +75,7 @@
       "biologia"
     ],
     "motivo": "Regressão do corpo lúteo e regulação hormonal.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2023-regular-dia2-azul-102": {
     "disciplinas": [
@@ -89,7 +89,7 @@
       "biologia"
     ],
     "motivo": "Independência da água na fecundação vegetal.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2023-regular-dia2-azul-104": {
     "disciplinas": [
@@ -103,21 +103,21 @@
       "biologia"
     ],
     "motivo": "Transporte de seiva pelo floema.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2023-regular-dia2-azul-106": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Tradução de RNA mensageiro vacinal.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2023-regular-dia2-azul-107": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Ação de enzimas acrossomais.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2023-regular-dia2-azul-108": {
     "disciplinas": [
@@ -173,14 +173,14 @@
       "biologia"
     ],
     "motivo": "Acúmulo vegetal de contaminantes.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2023-regular-dia2-azul-116": {
     "disciplinas": [
       "biologia"
     ],
     "motivo": "Papel dos decompositores no ciclo do nitrogênio.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2023-regular-dia2-azul-117": {
     "disciplinas": [
@@ -243,7 +243,7 @@
       "biologia"
     ],
     "motivo": "Segregação cromossômica na trissomia.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2023-regular-dia2-azul-126": {
     "disciplinas": [
@@ -273,7 +273,8 @@
       "quimica"
     ],
     "motivo": "Cruzar lipossolubilidade e composição dos fluidos biológicos.",
-    "revisao": "classificada"
+    "revisao": "classificada",
+    "pendenciaBiologia": "A composição lipídica dos fluidos já aparece nas alternativas. A distinção exigida é de afinidade química, sem análise de reservas ou membranas."
   },
   "enem-2023-regular-dia2-azul-130": {
     "disciplinas": [
@@ -309,7 +310,7 @@
       "biologia"
     ],
     "motivo": "Origem cromossômica de micronúcleos.",
-    "revisao": "aguardando-curriculo"
+    "revisao": "classificada"
   },
   "enem-2023-regular-dia2-azul-135": {
     "disciplinas": [

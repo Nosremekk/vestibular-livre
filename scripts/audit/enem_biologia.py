@@ -52,7 +52,8 @@ def conferir(dados, matriz, paginas):
 
 
 def questoes(dados):
-    """Projetar a triagem anterior sem transformar disciplinas em tópicos."""
+    """Projetar a triagem vigente, preservando o inventário histórico da 11A."""
+    biologia = {t["id"] for t in dados["topicos"] if t["disciplina"] == "biologia"}
     itens = {q["id"]: q for q in dados["questoes"]}
     chaves = {g["questao"]: g for g in dados["gabaritos"]}
     for ano in range(2022, 2027):
@@ -60,11 +61,19 @@ def questoes(dados):
         for id_, ficha in triagem.items():
             if "biologia" in ficha["disciplinas"]:
                 item, chave = itens[id_], chaves[id_]
+                temas = [item["classificacao"].get("principal"), *item["classificacao"].get("secundarios", [])]
+                vinculos = [t for t in temas if t and t in biologia]
                 yield {
                     "id": id_, "ano": ano, "numero": item["numero"], "fonte": item["fonte"],
                     "gabarito": chave["id"], "situacao": chave["situacao"],
                     "disciplinas": ficha["disciplinas"], "motivoTriagem": ficha["motivo"],
                     "estadoNoCatalogo": item["classificacao"]["estado"],
+                    "focoBiologia": vinculos[0] if vinculos else None,
+                    "apoiosBiologia": vinculos[1:],
+                    "principalGlobal": temas[0],
+                    "parecer": ficha.get("pendenciaBiologia", item["classificacao"]["justificativa"]),
+                    "ambiguidade": item["classificacao"].get("ambiguidade"),
+                    "elegivelBiologia": bool(vinculos) and chave["situacao"] == "valida",
                 }
 
 
@@ -111,7 +120,7 @@ if __name__ == "__main__":
     inventario = json.loads((PESQUISA / "11a-topicos.json").read_text(encoding="utf8"))
     arquivos = {
         "11a-topicos.md": markdown(inventario, catalogo),
-        "11a-questoes.json": json.dumps(list(questoes(catalogo)), indent=2, ensure_ascii=False) + "\n",
+        "11d-questoes.json": json.dumps(list(questoes(catalogo)), indent=2, ensure_ascii=False) + "\n",
     }
     for nome, texto in arquivos.items():
         arquivo = PESQUISA / nome

@@ -1,0 +1,2112 @@
+[
+  {
+    "id": "enem-2022-regular-dia2-azul-92",
+    "ano": 2022,
+    "numero": 92,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-92-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Controle de vetores de parasitoses.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-parasitos",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-parasitos",
+    "parecer": "Identificar a intervenção comum a duas parasitoses a partir do papel de seus vetores.",
+    "ambiguidade": "A comparação inclui protozoário e verme, por isso o foco é o vetor.",
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-98",
+    "ano": 2022,
+    "numero": 98,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-98-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Expressão gênica na terapia.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-expressao",
+    "apoiosBiologia": [
+      "biologia-sintese"
+    ],
+    "principalGlobal": "biologia-expressao",
+    "parecer": "Relacionar a presença de uma cópia funcional do gene à produção da enzima nas células do tecido afetado.",
+    "ambiguidade": "Distinguir expressão do gene e alteração do código genético.",
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-99",
+    "ano": 2022,
+    "numero": 99,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-99-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Competição e invasão biológica.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-biodiversidade",
+    "apoiosBiologia": [
+      "biologia-relacoes"
+    ],
+    "principalGlobal": "biologia-biodiversidade",
+    "parecer": "Prever a perda de diversidade quando uma espécie introduzida ocupa espaço antes disponível à flora nativa.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-102",
+    "ano": 2022,
+    "numero": 102,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-102-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Transcrição reversa do RNA viral.",
+    "estadoNoCatalogo": "pendente",
+    "focoBiologia": null,
+    "apoiosBiologia": [],
+    "principalGlobal": null,
+    "parecer": "A transcrição reversa é a distinção decisiva. O recorte de síntese proteica cobre o fluxo usual da informação e não explicita esse sentido inverso.",
+    "ambiguidade": null,
+    "elegivelBiologia": false
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-104",
+    "ano": 2022,
+    "numero": 104,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-104-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Transporte de oxigênio pela hemoglobina.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-ventilacao",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-ventilacao",
+    "parecer": "Associar o aumento de hemácias à capacidade do sangue de transportar oxigênio.",
+    "ambiguidade": "O tópico inclui transporte pela hemoglobina, além da ventilação pulmonar.",
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-110",
+    "ano": 2022,
+    "numero": 110,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-110-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Estratégias reprodutivas de anfíbios.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-darwin",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-darwin",
+    "parecer": "Comparar estratégias de reprodução de anfíbios pelo sucesso reprodutivo alcançado sob condições distintas.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-114",
+    "ano": 2022,
+    "numero": 114,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-114-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Osmose em célula vegetal.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-membrana",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-membrana",
+    "parecer": "Inferir o sentido do fluxo osmótico e o efeito da entrada de água sobre o volume vacuolar e a concentração do pigmento.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-118",
+    "ano": 2022,
+    "numero": 118,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-118-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Função dos hormônios sexuais.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-hormonios",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-hormonios",
+    "parecer": "Interpretar o gráfico de concentração hormonal à luz da alteração de caracteres sexuais masculinos.",
+    "ambiguidade": "Aplica comunicação endócrina a anfíbios. A identificação do hormônio é o foco, não a toxicologia.",
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-120",
+    "ano": 2022,
+    "numero": 120,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-120-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Temperatura e estrutura enzimática.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-enzimas",
+    "apoiosBiologia": [
+      "biologia-proteinas"
+    ],
+    "principalGlobal": "biologia-enzimas",
+    "parecer": "Ler a variação de atividade com a temperatura e relacionar a queda de atividade à conformação da proteína.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-121",
+    "ano": 2022,
+    "numero": 121,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-121-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Diferenças entre processos celulares de fungos e bactérias.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-celula",
+    "apoiosBiologia": [
+      "biologia-mitose"
+    ],
+    "principalGlobal": "biologia-celula",
+    "parecer": "Distinguir organização procariótica e eucariótica pela presença de fuso mitótico na divisão de uma delas.",
+    "ambiguidade": "Leitura comparativa da tabela, sem indicação terapêutica.",
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-122",
+    "ano": 2022,
+    "numero": 122,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-122-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Interferência na coagulação sanguínea.",
+    "estadoNoCatalogo": "pendente",
+    "focoBiologia": null,
+    "apoiosBiologia": [],
+    "principalGlobal": null,
+    "parecer": "A relação entre coagulação e trombose é decisiva. O tópico de circulação delimita trajetos, transporte e equilíbrio de líquidos e não trata da hemostasia.",
+    "ambiguidade": null,
+    "elegivelBiologia": false
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-125",
+    "ano": 2022,
+    "numero": 125,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-125-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Inativação do cromossomo X.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-expressao",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-expressao",
+    "parecer": "Relacionar a inativação diferencial do X a mosaicos celulares e à intensidade variável da manifestação de uma característica.",
+    "ambiguidade": "A questão trata de expressão variável, sem exigir cálculo de transmissão.",
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-127",
+    "ano": 2022,
+    "numero": 127,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-127-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Gradiente de prótons na respiração.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-respiracao",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-respiracao",
+    "parecer": "Localizar a etapa de produção de ATP dependente do gradiente de prótons na mitocôndria.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-129",
+    "ano": 2022,
+    "numero": 129,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-129-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia",
+      "quimica"
+    ],
+    "motivoTriagem": "Relacionar o ciclo microbiano do nitrogênio à protonação em meio ácido.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": null,
+    "apoiosBiologia": [],
+    "principalGlobal": "quimica-equilibrio-acido",
+    "parecer": "O ciclo do nitrogênio contextualiza a pergunta. A escolha depende da protonação em meio ácido e dispensa identificar a etapa microbiana.",
+    "ambiguidade": null,
+    "elegivelBiologia": false
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-130",
+    "ano": 2022,
+    "numero": 130,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-130-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Sensibilidade dos fotorreceptores.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-nervoso",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-nervoso",
+    "parecer": "Relacionar a sensibilidade dos bastonetes à percepção de estímulos luminosos de baixa intensidade.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-132",
+    "ano": 2022,
+    "numero": 132,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-132-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Competição entre vírus e bactéria no vetor.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-relacoes",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-relacoes",
+    "parecer": "Reconhecer a interação de competição descrita no interior de um mesmo hospedeiro.",
+    "ambiguidade": "O contexto de prevenção não exige conhecer o ciclo do mosquito.",
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-133",
+    "ano": 2022,
+    "numero": 133,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-133-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Reconhecimento de antígeno específico na resposta imune.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-defesas",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-defesas",
+    "parecer": "Identificar o papel do reconhecimento de antígeno específico na resposta imune descrita.",
+    "ambiguidade": "O alvo tumoral, por si só, não caracteriza autoimunidade.",
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-91",
+    "ano": 2023,
+    "numero": 91,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-91-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Disponibilidade de alimento para polinizadores.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-nicho",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-nicho",
+    "parecer": "Reconhecer flores de espécies nativas como recurso alimentar para polinizadores e prever o efeito de aumentar sua oferta.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-92",
+    "ano": 2023,
+    "numero": 92,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-92-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Deficiência de ferro na formação de hemoglobina.",
+    "estadoNoCatalogo": "pendente",
+    "focoBiologia": null,
+    "apoiosBiologia": [],
+    "principalGlobal": null,
+    "parecer": "A associação entre deficiência de ferro e anemia requer conhecimentos de carências nutricionais que vão além do transporte de sais na célula.",
+    "ambiguidade": null,
+    "elegivelBiologia": false
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-95",
+    "ano": 2023,
+    "numero": 95,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-95-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Metabolismo aeróbico dos músculos vermelhos.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-respiracao",
+    "apoiosBiologia": [
+      "biologia-excitaveis"
+    ],
+    "principalGlobal": "biologia-respiracao",
+    "parecer": "Relacionar a vascularização de fibras musculares ao suprimento de oxigênio para manter o metabolismo aeróbio no voo prolongado.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-97",
+    "ano": 2023,
+    "numero": 97,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-97-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Etileno na maturação de frutos.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-tropismos",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-tropismos",
+    "parecer": "Inferir como a retenção de um sinal hormonal gasoso acelera o amadurecimento dos frutos.",
+    "ambiguidade": "O vínculo é com a resposta hormonal dos vegetais, não com o crescimento orientado em si.",
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-98",
+    "ano": 2023,
+    "numero": 98,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-98-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Produtos da fotossíntese nos cloroplastos.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-fotossintese",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-fotossintese",
+    "parecer": "Identificar a classe de compostos orgânicos obtida pela atividade dos cloroplastos retidos no animal.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-99",
+    "ano": 2023,
+    "numero": 99,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-99-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Via de transmissão da leishmaniose.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-protozooses",
+    "apoiosBiologia": [
+      "biologia-parasitos"
+    ],
+    "principalGlobal": "biologia-protozooses",
+    "parecer": "Relacionar a alimentação do vetor ao elo entre o reservatório animal e a transmissão da leishmaniose.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-101",
+    "ano": 2023,
+    "numero": 101,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-101-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Regressão do corpo lúteo e regulação hormonal.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-reproducao-humana",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-reproducao-humana",
+    "parecer": "Interpretar a mudança hormonal no fim do ciclo menstrual em função da atividade do corpo lúteo.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-103",
+    "ano": 2023,
+    "numero": 103,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-103-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Independência da água na fecundação vegetal.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-reproducao-vegetal",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-reproducao-vegetal",
+    "parecer": "Reconhecer a estrutura que permite o encontro dos gametas nas plantas com pólen sem depender de água externa.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-105",
+    "ano": 2023,
+    "numero": 105,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-105-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Transporte de seiva pelo floema.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-seiva",
+    "apoiosBiologia": [
+      "biologia-vegetais"
+    ],
+    "principalGlobal": "biologia-seiva",
+    "parecer": "Prever o efeito da interrupção do floema sobre o transporte de compostos orgânicos às raízes.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-106",
+    "ano": 2023,
+    "numero": 106,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-106-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Tradução de RNA mensageiro vacinal.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-sintese",
+    "apoiosBiologia": [
+      "biologia-imunizacao"
+    ],
+    "principalGlobal": "biologia-sintese",
+    "parecer": "Relacionar a leitura do RNA mensageiro à produção do antígeno que desencadeia a resposta imunitária.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-107",
+    "ano": 2023,
+    "numero": 107,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-107-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Ação de enzimas acrossomais.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-reproducao-humana",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-reproducao-humana",
+    "parecer": "Identificar em que etapa da fecundação ocorre a travessia dos envoltórios do ovócito e qual o papel das enzimas nesse processo.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-115",
+    "ano": 2023,
+    "numero": 115,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-115-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Acúmulo vegetal de contaminantes.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-poluicao",
+    "apoiosBiologia": [
+      "biologia-tecnologias"
+    ],
+    "principalGlobal": "biologia-poluicao",
+    "parecer": "Distinguir retenção de metais nos tecidos vegetais de degradação do contaminante em um exemplo de remediação.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-116",
+    "ano": 2023,
+    "numero": 116,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-116-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Papel dos decompositores no ciclo do nitrogênio.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-nitrogenio",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-nitrogenio",
+    "parecer": "Localizar no diagrama a devolução do nitrogênio dos detritos ao meio pelos decompositores.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-125",
+    "ano": 2023,
+    "numero": 125,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-125-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Segregação cromossômica na trissomia.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-meiose",
+    "apoiosBiologia": [
+      "biologia-mutacoes"
+    ],
+    "principalGlobal": "biologia-meiose",
+    "parecer": "Examinar a segregação de cópias extras de um cromossomo e combinar as possibilidades dos gametas na formação dos zigotos.",
+    "ambiguidade": "Considerar as possibilidades cromossômicas do modelo, sem inferir viabilidade clínica.",
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-127",
+    "ano": 2023,
+    "numero": 127,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-127-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia",
+      "quimica"
+    ],
+    "motivoTriagem": "Relacionar bloqueio das transferências de elétrons ao acúmulo de cofator reduzido na respiração.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-respiracao",
+    "apoiosBiologia": [],
+    "principalGlobal": "quimica-redox",
+    "parecer": "Seguir a transferência de elétrons interrompida no esquema respiratório e identificar a forma reduzida que se acumula. Na cadeia respiratória, reconhecer a função dos transportadores no fluxo de elétrons e a relação com a regeneração de cofatores.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-129",
+    "ano": 2023,
+    "numero": 129,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-129-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia",
+      "quimica"
+    ],
+    "motivoTriagem": "Cruzar lipossolubilidade e composição dos fluidos biológicos.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": null,
+    "apoiosBiologia": [],
+    "principalGlobal": "quimica-interacoes",
+    "parecer": "A composição lipídica dos fluidos já aparece nas alternativas. A distinção exigida é de afinidade química, sem análise de reservas ou membranas.",
+    "ambiguidade": null,
+    "elegivelBiologia": false
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-134",
+    "ano": 2023,
+    "numero": 134,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-134-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Origem cromossômica de micronúcleos.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-nucleo",
+    "apoiosBiologia": [
+      "biologia-mitose"
+    ],
+    "principalGlobal": "biologia-nucleo",
+    "parecer": "Reconhecer os cromossomos como origem do material nuclear que não se incorporou ao núcleo principal durante a divisão.",
+    "ambiguidade": "A referência ao fuso situa a segregação e não identifica o fuso como fonte do DNA.",
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-95",
+    "ano": 2024,
+    "numero": 95,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-95-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Identificação de genes transcritos.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-expressao",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-expressao",
+    "parecer": "Distinguir a presença de um gene no genoma da evidência de sua expressão representada por transcritos.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-98",
+    "ano": 2024,
+    "numero": 98,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-98-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Evolução dos anexos embrionários.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-vertebrados",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-vertebrados",
+    "parecer": "Comparar estratégias de nutrição dos descendentes entre linhagens de mamíferos à luz das mudanças nos anexos embrionários.",
+    "ambiguidade": "O cladograma organiza a comparação. A questão não exige reconstruir parentesco molecular.",
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-102",
+    "ano": 2024,
+    "numero": 102,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-102-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Desnaturação térmica de enzimas do alimento.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-enzimas",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-enzimas",
+    "parecer": "Explicar a conservação do sabor pela perda de atividade de enzimas após aquecimento.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-104",
+    "ano": 2024,
+    "numero": 104,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-104-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Alteração ambiental e vetores de doenças.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-relacoes",
+    "apoiosBiologia": [
+      "biologia-infeccoes"
+    ],
+    "principalGlobal": "biologia-relacoes",
+    "parecer": "Seguir o fluxograma de perda de biodiversidade até a redução do controle de vetores por predadores e o aumento do risco de arboviroses.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-105",
+    "ano": 2024,
+    "numero": 105,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-105-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia",
+      "quimica"
+    ],
+    "motivoTriagem": "Relacionar afinidade de poluentes apolares ao acúmulo em tecido lipídico.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-lipidios",
+    "apoiosBiologia": [],
+    "principalGlobal": "quimica-interacoes",
+    "parecer": "Relacionar a afinidade dos contaminantes pouco polares pelos lipídios à composição do tecido de acúmulo. Reconhecer o tecido especializado na reserva de lipídios para localizar o acúmulo no organismo.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-107",
+    "ano": 2024,
+    "numero": 107,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-107-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia",
+      "quimica"
+    ],
+    "motivoTriagem": "Relacionar a acidez requerida pela síntese à fisiologia digestiva.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-digestao",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-digestao",
+    "parecer": "Localizar a secreção de ácido clorídrico no sistema digestório e assim identificar o órgão de início da transformação.",
+    "ambiguidade": "O reagente já é dado. O item não exige deduzir o pH nem identificar um equilíbrio químico.",
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-108",
+    "ano": 2024,
+    "numero": 108,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-108-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Sucessão de comunidades.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-sucessao",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-sucessao",
+    "parecer": "Reconhecer na substituição gradual das comunidades vegetais a analogia com a sucessão ecológica.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-109",
+    "ano": 2024,
+    "numero": 109,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-109-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Metabolismo das fibras musculares.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-excitaveis",
+    "apoiosBiologia": [
+      "biologia-respiracao"
+    ],
+    "principalGlobal": "biologia-excitaveis",
+    "parecer": "Comparar fibras rápidas e lentas pela capacidade oxidativa para distinguir atividades de potência das de resistência.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-110",
+    "ano": 2024,
+    "numero": 110,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-110-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Mimetismo e predação.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-relacoes",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-relacoes",
+    "parecer": "Interpretar a semelhança visual entre duas espécies de serpentes em termos da vantagem diante de predadores.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-111",
+    "ano": 2024,
+    "numero": 111,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-111-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Muda do exoesqueleto.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-invertebrados",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-invertebrados",
+    "parecer": "Associar a rigidez do revestimento externo dos crustáceos à necessidade de mudas durante o crescimento.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-112",
+    "ano": 2024,
+    "numero": 112,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-112-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Herança recessiva ligada ao X.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-heredogramas",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-heredogramas",
+    "parecer": "Combinar os genótipos parentais e conferir quais símbolos do heredograma representam os descendentes possíveis na herança recessiva ligada ao X.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-113",
+    "ano": 2024,
+    "numero": 113,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-113-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia",
+      "quimica"
+    ],
+    "motivoTriagem": "Reconhecer no ciclo biológico a transformação redox análoga à nitrificação.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-nitrogenio",
+    "apoiosBiologia": [
+      "biologia-carbono"
+    ],
+    "principalGlobal": "quimica-redox",
+    "parecer": "Comparar o sentido da variação do estado de oxidação na nitrificação com o das etapas numeradas do ciclo do carbono. Localizar a nitrificação e a transformação de matéria orgânica pelos decompositores nos diagramas dos dois ciclos.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-115",
+    "ano": 2024,
+    "numero": 115,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-115-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Citoesqueleto e formação de pseudópodes.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-citoesqueleto",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-citoesqueleto",
+    "parecer": "Comparar a forma e a mobilidade das células e inferir a função dos microfilamentos nas projeções celulares.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-117",
+    "ano": 2024,
+    "numero": 117,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-117-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Comunicação reprodutiva de anfíbios.",
+    "estadoNoCatalogo": "pendente",
+    "focoBiologia": null,
+    "apoiosBiologia": [],
+    "principalGlobal": null,
+    "parecer": "A atração de parceiros por vocalização é comunicação reprodutiva. Os tópicos de ciclos de vida e de fisiologia de vertebrados não delimitam comportamento de corte.",
+    "ambiguidade": null,
+    "elegivelBiologia": false
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-120",
+    "ano": 2024,
+    "numero": 120,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-120-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Proliferação de linfócitos e neoplasia.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-neoplasias",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-neoplasias",
+    "parecer": "Relacionar a proliferação anormal de células a uma possível consequência neoplásica, distinguindo aumento de destruição celular.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-124",
+    "ano": 2024,
+    "numero": 124,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-124-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Dependência de oxigênio em culturas.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-respiracao",
+    "apoiosBiologia": [
+      "biologia-procariontes"
+    ],
+    "principalGlobal": "biologia-respiracao",
+    "parecer": "Interpretar os padrões representados quanto à dependência ou independência do oxigênio no metabolismo energético.",
+    "ambiguidade": "Metabolismo anaeróbio não implica necessariamente fermentação.",
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-126",
+    "ano": 2024,
+    "numero": 126,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-126-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Reconhecimento de antígenos na vacinação.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-imunizacao",
+    "apoiosBiologia": [
+      "biologia-defesas"
+    ],
+    "principalGlobal": "biologia-imunizacao",
+    "parecer": "Distinguir produção de anticorpos específicos induzida pelo antígeno de transferência passiva de proteção.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-134",
+    "ano": 2024,
+    "numero": 134,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-134-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Remoção de metais por fitoextração.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-tecnologias",
+    "apoiosBiologia": [
+      "biologia-poluicao"
+    ],
+    "principalGlobal": "biologia-tecnologias",
+    "parecer": "Distinguir retirada de um contaminante por acúmulo na biomassa de simples imobilização no ambiente.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-92",
+    "ano": 2025,
+    "numero": 92,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-92-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Transferência gênica e metabolismo.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-recombinante",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-recombinante",
+    "parecer": "Distinguir a origem de uma característica adquirida da permanência das características genéticas do organismo receptor.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-93",
+    "ano": 2025,
+    "numero": 93,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-93-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Impermeabilização de penas por secreção.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-vertebrados",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-vertebrados",
+    "parecer": "Relacionar a proteção oleosa do revestimento das aves aquáticas à manutenção de penas impermeáveis.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-96",
+    "ano": 2025,
+    "numero": 96,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-96-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Origem alimentar das toxinas.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-teias",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-teias",
+    "parecer": "Rastrear a passagem de uma substância pelos elos alimentares e interpretar o efeito da mudança de dieta.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-97",
+    "ano": 2025,
+    "numero": 97,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-97-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Resposta imune induzida por antígeno.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-imunizacao",
+    "apoiosBiologia": [
+      "biologia-defesas"
+    ],
+    "principalGlobal": "biologia-imunizacao",
+    "parecer": "Distinguir o antígeno apresentado pela vacina das moléculas de defesa produzidas em resposta a ele.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-98",
+    "ano": 2025,
+    "numero": 98,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-98-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Competição com espécie invasora.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-relacoes",
+    "apoiosBiologia": [
+      "biologia-biodiversidade"
+    ],
+    "principalGlobal": "biologia-relacoes",
+    "parecer": "Inferir a redução de espécies nativas a partir da competição com uma planta invasora no Cerrado.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-99",
+    "ano": 2025,
+    "numero": 99,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-99-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Adaptações a biomas secos.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-biomas",
+    "apoiosBiologia": [
+      "biologia-distribuicao"
+    ],
+    "principalGlobal": "biologia-biomas",
+    "parecer": "Comparar a escassez de água do ambiente de origem com as condições dos biomas brasileiros que favorecem adaptações semelhantes.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-101",
+    "ano": 2025,
+    "numero": 101,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-101-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Reflexo pupilar na baixa iluminação.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-nervoso",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-nervoso",
+    "parecer": "Relacionar a resposta reflexa da pupila à iluminação ambiente com a entrada de luz na retina.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-102",
+    "ano": 2025,
+    "numero": 102,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-102-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Prevenção da intoxicação por toxina visceral.",
+    "estadoNoCatalogo": "pendente",
+    "focoBiologia": null,
+    "apoiosBiologia": [],
+    "principalGlobal": null,
+    "parecer": "O raciocínio depende da prevenção de intoxicação alimentar por uma toxina termoestável. O tópico de primeiros socorros trata de resposta a emergências, não de segurança no preparo de alimentos.",
+    "ambiguidade": null,
+    "elegivelBiologia": false
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-103",
+    "ano": 2025,
+    "numero": 103,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-103-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Função de organelas na digestão intracelular.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-organelas",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-organelas",
+    "parecer": "Identificar a estrutura celular encarregada da digestão intracelular a partir do efeito da deficiência enzimática.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-104",
+    "ano": 2025,
+    "numero": 104,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-104-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Fixação de carbono por vegetais.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-carbono",
+    "apoiosBiologia": [
+      "biologia-fotossintese"
+    ],
+    "principalGlobal": "biologia-carbono",
+    "parecer": "Distinguir a retirada de gás carbônico atmosférico pela produção de biomassa da redução de novas emissões.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-105",
+    "ano": 2025,
+    "numero": 105,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-105-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia",
+      "quimica"
+    ],
+    "motivoTriagem": "Relacionar aquecimento à solubilidade de oxigênio e ao impacto na vida aquática.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": null,
+    "apoiosBiologia": [],
+    "principalGlobal": "quimica-solubilidade",
+    "parecer": "O efeito pedido é a mudança de solubilidade de um gás com a temperatura. Não se exige inferir resposta de organismos nem há aporte de nutrientes que justifique eutrofização.",
+    "ambiguidade": null,
+    "elegivelBiologia": false
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-107",
+    "ano": 2025,
+    "numero": 107,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-107-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Herança de padrões fenotípicos.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-interacoes",
+    "apoiosBiologia": [
+      "biologia-segregacao"
+    ],
+    "principalGlobal": "biologia-interacoes",
+    "parecer": "Interpretar a expressão simultânea dos dois padrões no heterozigoto e prever a proporção de fenótipos no cruzamento seguinte.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-111",
+    "ano": 2025,
+    "numero": 111,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-111-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Eutrofização por excesso de nutrientes.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-eutrofizacao",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-eutrofizacao",
+    "parecer": "Relacionar a destinação de resíduos ricos em nutrientes à prevenção do enriquecimento excessivo de ambientes aquáticos.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-112",
+    "ano": 2025,
+    "numero": 112,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-112-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Vitamina A e visão.",
+    "estadoNoCatalogo": "pendente",
+    "focoBiologia": null,
+    "apoiosBiologia": [],
+    "principalGlobal": null,
+    "parecer": "O efeito da deficiência de vitamina A exige o elo específico entre nutrição e pigmentos visuais. O estudo geral de receptores sensoriais é insuficiente.",
+    "ambiguidade": null,
+    "elegivelBiologia": false
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-116",
+    "ano": 2025,
+    "numero": 116,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-116-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Distribuição geográfica restrita e endemismo.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-distribuicao",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-distribuicao",
+    "parecer": "Relacionar a ocorrência de espécies restritas a ambientes particulares ao conceito de endemismo.",
+    "ambiguidade": "A questão não apresenta uma sequência de colonização que permita inferir pioneirismo.",
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-123",
+    "ano": 2025,
+    "numero": 123,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-123-gabarito",
+    "situacao": "anulada",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Papel da água na fotossíntese oxigênica.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-fotossintese",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-fotossintese",
+    "parecer": "Comparar a função dos compostos nos dois modelos de fotossíntese descritos.",
+    "ambiguidade": "Item anulado. O vínculo apenas identifica o objeto de estudo.",
+    "elegivelBiologia": false
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-129",
+    "ano": 2025,
+    "numero": 129,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-129-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Identificação do hospedeiro intermediário de uma verminose.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-verminoses",
+    "apoiosBiologia": [
+      "biologia-parasitos"
+    ],
+    "principalGlobal": "biologia-verminoses",
+    "parecer": "Interpretar os dados do quadro à luz do papel de um hospedeiro intermediário no ciclo de uma verminose.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-93",
+    "ano": 2026,
+    "numero": 93,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-93-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Fixação bacteriana do nitrogênio.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-nitrogenio",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-nitrogenio",
+    "parecer": "Distinguir a fixação biológica do nitrogênio atmosférico de outras transformações do elemento no solo.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-96",
+    "ano": 2026,
+    "numero": 96,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-96-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Adaptação do tegumento ao meio terrestre.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-vertebrados",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-vertebrados",
+    "parecer": "Relacionar as características do tegumento de répteis à redução da perda de água no ambiente terrestre.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-102",
+    "ano": 2026,
+    "numero": 102,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-102-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia",
+      "quimica"
+    ],
+    "motivoTriagem": "Relacionar emissões de combustão do etanol e incorporação do carbono por fotossíntese.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-carbono",
+    "apoiosBiologia": [
+      "biologia-fotossintese"
+    ],
+    "principalGlobal": "quimica-biomassa",
+    "parecer": "Relacionar o balanço de carbono do etanol à incorporação de carbono durante o crescimento vegetal. Reconhecer a incorporação fotossintética do carbono atmosférico à biomassa vegetal dentro do ciclo do carbono.",
+    "ambiguidade": "A incorporação biológica não garante emissão líquida zero ao longo de toda a cadeia.",
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-103",
+    "ano": 2026,
+    "numero": 103,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-103-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Vantagem agrícola da transgenia.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-recombinante",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-recombinante",
+    "parecer": "Interpretar no esquema como uma característica da planta transgênica repercute nas perdas agrícolas e na produtividade.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-107",
+    "ano": 2026,
+    "numero": 107,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-107-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Seleção de organismo bioindicador.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-restauracao",
+    "apoiosBiologia": [
+      "biologia-poluicao"
+    ],
+    "principalGlobal": "biologia-restauracao",
+    "parecer": "Escolher um indicador da qualidade ambiental relacionando seu modo de alimentação à exposição a partículas contaminadas.",
+    "ambiguidade": "Trata de monitoramento por bioindicadores, sem avaliar uma técnica de recuperação.",
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-109",
+    "ano": 2026,
+    "numero": 109,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-109-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Variabilidade individual como substrato da seleção natural.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-darwin",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-darwin",
+    "parecer": "Distinguir a variação preexistente entre indivíduos do processo de seleção natural que atua sobre ela.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-117",
+    "ano": 2026,
+    "numero": 117,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-117-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Metabolismo microbiano e fonte de carbono.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-nutricao",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-nutricao",
+    "parecer": "Reconhecer a fonte de carbono orgânico empregada no metabolismo e distingui-la da fixação autotrófica.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-118",
+    "ano": 2026,
+    "numero": 118,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-118-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Origem embrionária de gêmeos.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-gestacao",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-gestacao",
+    "parecer": "Relacionar a origem independente dos embriões à classificação da gestação gemelar e às possibilidades de sexo dos descendentes.",
+    "ambiguidade": "O modelo da questão considera o desenvolvimento dos dois embriões descritos.",
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-120",
+    "ano": 2026,
+    "numero": 120,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-120-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Produtos do metabolismo anaeróbio.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-fermentacao",
+    "apoiosBiologia": [
+      "biologia-respiracao"
+    ],
+    "principalGlobal": "biologia-fermentacao",
+    "parecer": "Comparar as vias de obtenção de ATP e relacionar a mudança de metabolismo muscular à variação do lactato.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-123",
+    "ano": 2026,
+    "numero": 123,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-123-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Epistasia no controle da pigmentação.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-interacoes",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-interacoes",
+    "parecer": "Inferir a cor possível a partir da interação de dois genes e do mascaramento de uma característica por outro locus.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-124",
+    "ano": 2026,
+    "numero": 124,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-124-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Remoção de meristema apical.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-tropismos",
+    "apoiosBiologia": [
+      "biologia-vegetais"
+    ],
+    "principalGlobal": "biologia-tropismos",
+    "parecer": "Relacionar perda da gema apical à mudança do controle hormonal do crescimento das gemas laterais.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-126",
+    "ano": 2026,
+    "numero": 126,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-126-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Origem nuclear do genótipo em clonagem.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-clonagem",
+    "apoiosBiologia": [],
+    "principalGlobal": "biologia-clonagem",
+    "parecer": "Distinguir a origem dos alelos nucleares das contribuições citoplasmática e gestacional no modelo de clonagem animal.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-128",
+    "ano": 2026,
+    "numero": 128,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-128-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Manejo sustentável do estoque pesqueiro.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-recursos",
+    "apoiosBiologia": [
+      "biologia-sustentabilidade"
+    ],
+    "principalGlobal": "biologia-recursos",
+    "parecer": "Identificar o uso sustentável de uma população natural pela compatibilidade entre retirada de indivíduos e recuperação do estoque.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-129",
+    "ano": 2026,
+    "numero": 129,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-129-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Monitoramento de endemismo e biodiversidade.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-biodiversidade",
+    "apoiosBiologia": [
+      "biologia-distribuicao"
+    ],
+    "principalGlobal": "biologia-biodiversidade",
+    "parecer": "Avaliar a necessidade de conhecer as espécies locais antes da intervenção, considerando o risco de perda de espécies endêmicas.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-130",
+    "ano": 2026,
+    "numero": 130,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-130-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Locais de desenvolvimento das larvas.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-infeccoes",
+    "apoiosBiologia": [
+      "biologia-parasitos"
+    ],
+    "principalGlobal": "biologia-infeccoes",
+    "parecer": "Associar a presença de água acumulada ao ciclo do vetor para interpretar uma campanha de prevenção de dengue.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-131",
+    "ano": 2026,
+    "numero": 131,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-131-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Produção de anticorpos na memória imune.",
+    "estadoNoCatalogo": "classificada",
+    "focoBiologia": "biologia-defesas",
+    "apoiosBiologia": [
+      "biologia-imunizacao"
+    ],
+    "principalGlobal": "biologia-defesas",
+    "parecer": "Identificar, na resposta secundária representada, a célula efetora responsável pela produção de anticorpos.",
+    "ambiguidade": null,
+    "elegivelBiologia": true
+  }
+]

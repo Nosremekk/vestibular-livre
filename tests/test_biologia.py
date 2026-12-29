@@ -21,8 +21,15 @@ class Biologia(unittest.TestCase):
         self.assertEqual(markdown(pesquisa, self.dados), (PESQUISA / "11a-topicos.md").read_text(encoding="utf8"))
 
     def test_recorte_da_triagem_sem_duplicar_interdisciplinares(self):
-        itens = list(questoes(self.dados))
-        self.assertEqual(itens, json.loads((PESQUISA / "11a-questoes.json").read_text(encoding="utf8")))
+        itens = json.loads((PESQUISA / "11a-questoes.json").read_text(encoding="utf8"))
+        atuais = list(questoes(self.dados))
+        self.assertEqual(atuais, json.loads((PESQUISA / "11d-questoes.json").read_text(encoding="utf8")))
+        self.assertEqual(len(atuais), 85)
+        self.assertEqual({i["id"] for i in itens} - {i["id"] for i in atuais},
+                         {"enem-2024-regular-dia2-azul-103"})
+        self.assertEqual(sum(i["elegivelBiologia"] for i in atuais), 75)
+        self.assertEqual(sum(i["focoBiologia"] is None for i in atuais), 9)
+        self.assertTrue(all(not i["elegivelBiologia"] for i in atuais if i["situacao"] == "anulada"))
         self.assertEqual(len({i["id"] for i in itens}), 86)
         self.assertEqual(sum(i["disciplinas"] == ["biologia"] for i in itens), 78)
         self.assertEqual(sum("quimica" in i["disciplinas"] for i in itens), 8)
