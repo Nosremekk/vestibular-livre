@@ -23927,6 +23927,4278 @@
           "justificativa": "Discute ancestralidade comum e evidências de mudanças anatômicas, incluindo o bipedalismo. Leitura complementar em inglês."
         }
       ]
+    },
+    {
+      "id": "biologia-video-30306a467079626f4e574d",
+      "nome": "Etapas do método científico",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=00jFpyboNWM",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-ciencia",
+          "prioridade": "principal",
+          "justificativa": "Organiza o estudo das etapas de uma investigação."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-307131366b792d532d3438",
+      "nome": "Método hipotético-dedutivo",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=0q16ky-S-48",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-ciencia",
+          "prioridade": "complementar",
+          "justificativa": "Aprofunda a relação entre hipótese e previsão testável."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-41376d4336713934325163",
+      "nome": "Origem da vida na Terra",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=A7mC6q942Qc",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-origem",
+          "prioridade": "principal",
+          "justificativa": "Delimita a pergunta biológica sobre o surgimento da vida."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-7559414a31464b65507341",
+      "nome": "Origem da vida na história da Terra",
+      "autor": "Khan Academy Brasil",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=uYAJ1FKePsA",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-origem",
+          "prioridade": "alternativa",
+          "justificativa": "Outra sequência didática, da Khan Academy, voltada à história da vida terrestre."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-79313347643572795f4f38",
+      "nome": "Abiogênese e biogênese",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=y13Gd5ry_O8",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-biogenese",
+          "prioridade": "principal",
+          "justificativa": "Introduz as explicações históricas concorrentes."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-683630543637776a474e67",
+      "nome": "Experimento de Pasteur na prova da UnB",
+      "autor": "Umberto Mannarino",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=h60T67wjGNg",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-biogenese",
+          "prioridade": "resolucao",
+          "justificativa": "Permite aplicar o contraste a uma questão identificada da UnB de 2016."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5669746b4362484b51516b",
+      "nome": "Níveis de organização biológica",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=VitkCbHKQQk",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-organizacao",
+          "prioridade": "principal",
+          "justificativa": "Situa a relação hierárquica entre os níveis da vida."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-586d6959666d5844456677",
+      "nome": "Água e sais minerais",
+      "autor": "Rubens Oda — Descomplica",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=XmiYfmXDEfw",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-agua",
+          "prioridade": "principal",
+          "justificativa": "Reúne os dois componentes inorgânicos pedidos no tópico."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-7a45746e5832703755704d",
+      "nome": "Carboidratos como compostos orgânicos",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=zEtnX2p7UpM",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-glicidios",
+          "prioridade": "alternativa",
+          "justificativa": "Amplia a visão da classe além dos polissacarídeos da aula principal."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-395030656f344c55574877",
+      "nome": "Lipídios na bioquímica celular",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=9P0eo4LUWHw",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-lipidios",
+          "prioridade": "principal",
+          "justificativa": "Introdução modular à classe dos lipídios em contexto de bioquímica."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-534834354447356a667530",
+      "nome": "Proteínas entre os compostos orgânicos",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=SH45DG5jfu0",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-proteinas",
+          "prioridade": "alternativa",
+          "justificativa": "Oferece a perspectiva bioquímica geral antes de relacionar estrutura e função."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-47375757642d2d316a7955",
+      "nome": "Estrutura e função celular das proteínas",
+      "autor": "Cláudia de Souza Aguiar — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=G7WWd--1jyU",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-proteinas",
+          "prioridade": "principal",
+          "justificativa": "O recorte combina explicitamente construção da proteína e função na célula."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-3649545f4e745231624f63",
+      "nome": "Função e características das enzimas",
+      "autor": "Cláudia de Souza Aguiar — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=6IT_NtR1bOc",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-enzimas",
+          "prioridade": "alternativa",
+          "justificativa": "Revisão para o ENEM como alternativa ao foco na catálise."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-514e5a6c5a6f6d5a343077",
+      "nome": "DNA e RNA",
+      "autor": "Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=QNZlZomZ40w",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-acidos-nucleicos",
+          "prioridade": "principal",
+          "justificativa": "A revisão reúne os dois ácidos nucleicos necessários à comparação."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-36734d5269464b4b624d6f",
+      "nome": "Introdução aos ácidos nucleicos",
+      "autor": "Rubens Oda — Descomplica",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=6sMRiFKKbMo",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-acidos-nucleicos",
+          "prioridade": "complementar",
+          "justificativa": "Oferece o conceito de classe como apoio à distinção entre DNA e RNA."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-34496f6949556770636e77",
+      "nome": "Diferenças entre células eucarióticas e procarióticas",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=4IoiIUgpcnw",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-celula",
+          "prioridade": "principal",
+          "justificativa": "Focaliza diretamente as diferenças de organização celular."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-584a51727450524b756b6b",
+      "nome": "Transportes de membrana em mapa mental",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=XJQrtPRKukk",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-membrana",
+          "prioridade": "principal",
+          "justificativa": "Organiza as modalidades antes do estudo de cada mecanismo."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-55674f4143546d494c544d",
+      "nome": "Transporte passivo",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=UgOACTmILTM",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-membrana",
+          "prioridade": "complementar",
+          "justificativa": "Isola os fluxos passivos para analisar a relação com o gradiente."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5f416e6b4c306847564a41",
+      "nome": "Transporte ativo",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=_AnkL0hGVJA",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-membrana",
+          "prioridade": "complementar",
+          "justificativa": "Completa a comparação pelo caso em que há gasto energético."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-565f68414f713569577641",
+      "nome": "Organelas citoplasmáticas",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=V_hAOq5iWvA",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-organelas",
+          "prioridade": "alternativa",
+          "justificativa": "Oferece revisão de citoplasma para retomar o vocabulário das estruturas."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-344e6779655134365f5651",
+      "nome": "Organelas, formas e funções",
+      "autor": "Cláudia de Souza Aguiar — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=4NgyeQ46_VQ",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-organelas",
+          "prioridade": "principal",
+          "justificativa": "Relaciona explicitamente morfologia e função em uma aula introdutória."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-394b4933445f3243524d45",
+      "nome": "Centríolos, centrossomo e citoesqueleto",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=9KI3D_2CRME",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-citoesqueleto",
+          "prioridade": "principal",
+          "justificativa": "Apresenta a base estrutural do movimento celular."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6f5f53614c30373044624d",
+      "nome": "Centríolos, cílios e flagelos",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=o_SaL070DbM",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-citoesqueleto",
+          "prioridade": "complementar",
+          "justificativa": "Na sequência do mesmo módulo, acrescenta estruturas relacionadas à locomoção."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6e4a72326978416e697377",
+      "nome": "Núcleo celular",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=nJr2ixAnisw",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-nucleo",
+          "prioridade": "principal",
+          "justificativa": "Introduz o compartimento de organização do material genético."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5f34323264317854636f63",
+      "nome": "Teoria da endossimbiose",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=_422d1xTcoc",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-evolucao-celular",
+          "prioridade": "principal",
+          "justificativa": "Situa a hipótese no módulo sobre a origem da vida."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-584a786368793736424941",
+      "nome": "Origem das células eucarióticas",
+      "autor": "Me Salva! ENEM",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=XJxchy76BIA",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-evolucao-celular",
+          "prioridade": "alternativa",
+          "justificativa": "Retoma a endossimbiose pela transição à organização eucariótica."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-7452786842306570567755",
+      "nome": "Anabolismo e catabolismo",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=tRxhB0epVwU",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-metabolismo",
+          "prioridade": "principal",
+          "justificativa": "Explicita os dois sentidos das transformações metabólicas."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-505054735356376764654d",
+      "nome": "Autótrofos e heterótrofos",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=PPTsSV7gdeM",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-nutricao",
+          "prioridade": "principal",
+          "justificativa": "Apresenta o contraste básico entre os modos de nutrição."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-53444e635f357158613051",
+      "nome": "Etapas da fotossíntese",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=SDNc_5qXa0Q",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-fotossintese",
+          "prioridade": "principal",
+          "justificativa": "Apresenta as reações dependentes de luz e a etapa de fixação em uma mesma exposição."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-3547477051704b615a5059",
+      "nome": "Reações luminosas da fotossíntese",
+      "autor": "Cláudia de Souza Aguiar — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=5GGpQpKaZPY",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-fotossintese",
+          "prioridade": "complementar",
+          "justificativa": "Isola a etapa fotoquímica para aprofundar o papel da luz."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-37575072706d3175634477",
+      "nome": "Respiração celular",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=7WPrpm1ucDw",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-respiracao",
+          "prioridade": "principal",
+          "justificativa": "Aula específica de metabolismo no módulo de Biologia celular."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-35497570676f76376a5930",
+      "nome": "Respiração celular e fermentação",
+      "autor": "Descomplica",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=5Iupgov7jY0",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-respiracao",
+          "prioridade": "complementar",
+          "justificativa": "Oferece o contraste com outra via de aproveitamento energético."
+        },
+        {
+          "topico": "biologia-fermentacao",
+          "prioridade": "complementar",
+          "justificativa": "Situa a fermentação em relação à respiração, além da via tratada isoladamente."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-48414d576f747973576b59",
+      "nome": "Interfase do ciclo celular",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=HAMWotysWkY",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-ciclo",
+          "prioridade": "complementar",
+          "justificativa": "Detalha o intervalo que antecede a divisão."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-42692d6e446a592d634a45",
+      "nome": "Interfase e divisão celular",
+      "autor": "Ciência Traduzida",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Bi-nDjY-cJE",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-ciclo",
+          "prioridade": "principal",
+          "justificativa": "O enquadramento inclui os dois períodos que o estudante precisa distinguir."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-7a7672374f3574714e6959",
+      "nome": "Mitose na divisão celular",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=zvr7O5tqNiY",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-mitose",
+          "prioridade": "alternativa",
+          "justificativa": "Outra exposição focada em mitose para retomada fora da sequência modular."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5351533947636274646155",
+      "nome": "Mitose",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=SQS9GcbtdaU",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-mitose",
+          "prioridade": "principal",
+          "justificativa": "Dá continuidade à aula de interfase do mesmo módulo."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-39644c313836666c513255",
+      "nome": "Meiose no ciclo celular",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=9dL186flQ2U",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-meiose",
+          "prioridade": "complementar",
+          "justificativa": "Revisão para retomar o processo após a introdução."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-554863795f4b7538676d73",
+      "nome": "Divisão celular por meiose",
+      "autor": "Patrick Gomes",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=UHcy_Ku8gms",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-meiose",
+          "prioridade": "principal",
+          "justificativa": "Aula de vestibular dedicada à divisão reducional."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-7147654c71484b366b476b",
+      "nome": "Células-tronco e diferenciação celular",
+      "autor": "Canal USP",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=qGeLqHK6kGk",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-diferenciacao",
+          "prioridade": "principal",
+          "justificativa": "O glossário da USP delimita os dois conceitos básicos da especialização."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-686b6d326b46484a477049",
+      "nome": "Tradução e código genético",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=hkm2kFHJGpI",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-codigo",
+          "prioridade": "principal",
+          "justificativa": "Apresenta o código no contexto de sua interpretação na síntese proteica."
+        },
+        {
+          "topico": "biologia-sintese",
+          "prioridade": "complementar",
+          "justificativa": "Explicita a ligação entre o código e a segunda etapa da síntese."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-4b41422d5a43505f696538",
+      "nome": "Síntese proteica, parte 1 — transcrição",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=KAB-ZCP_ie8",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-sintese",
+          "prioridade": "principal",
+          "justificativa": "Abre o percurso da informação genética pela transcrição."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-46677a3977307a4755784d",
+      "nome": "Síntese proteica, parte 2 — tradução",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Fgz9w0zGUxM",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-sintese",
+          "prioridade": "complementar",
+          "justificativa": "Conclui a sequência do mesmo professor com a tradução."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-43584e6c2d325573664149",
+      "nome": "Padrões de expressão gênica",
+      "autor": "Canal USP",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=CXNl-2UsfAI",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-expressao",
+          "prioridade": "principal",
+          "justificativa": "Apresenta a alternância de atividade dos genes como fonte de diferenças."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-745f6339557174776c3034",
+      "nome": "Regulação da expressão gênica",
+      "autor": "Khan Academy Brasil",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=t_c9Uqtwl04",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-expressao",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta o enfoque regulatório à comparação de padrões."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5569304c4e39616e635334",
+      "nome": "Tipos de mutação gênica",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Ui0LN9ancS4",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-mutacoes",
+          "prioridade": "principal",
+          "justificativa": "Delimita a escala do gene antes das alterações cromossômicas."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-44513247434c4f4b386851",
+      "nome": "Mutações cromossômicas",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=DQ2GCLOK8hQ",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-mutacoes",
+          "prioridade": "complementar",
+          "justificativa": "Introduz a segunda escala de alteração genética."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6c6f584c303432432d2d67",
+      "nome": "Alterações estruturais dos cromossomos",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=loXL042C--g",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-mutacoes",
+          "prioridade": "complementar",
+          "justificativa": "Distingue o recorte estrutural dentro das alterações cromossômicas."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-316e344e4c357878616d45",
+      "nome": "Câncer e ciclo celular",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=1n4NL5xxamE",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-neoplasias",
+          "prioridade": "principal",
+          "justificativa": "Relaciona diretamente neoplasia e ciclo em revisão para o ENEM."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-7455746a3448496734576f",
+      "nome": "Introdução à genética",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=tUtj4HIg4Wo",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-heranca",
+          "prioridade": "complementar",
+          "justificativa": "Fornece vocabulário inicial para o estudo da transmissão de características."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-4668674b6653534d4f5949",
+      "nome": "Genótipo e fenótipo",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=FhgKfSSMOYI",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-heranca",
+          "prioridade": "complementar",
+          "justificativa": "Distingue informação herdada de expressão observável, como apoio conceitual."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-3463336245575776413963",
+      "nome": "Primeira lei de Mendel",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=4c3bEWWvA9c",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-segregacao",
+          "prioridade": "principal",
+          "justificativa": "É o fundamento da segregação dos alelos de um caráter."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-41794a524c78464a36674d",
+      "nome": "Segunda lei de Mendel",
+      "autor": "Rubens Oda — Descomplica",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=AyJRLxFJ6gM",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-independencia",
+          "prioridade": "principal",
+          "justificativa": "Introduz a hipótese de segregação independente."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-694c7748427a7855534130",
+      "nome": "Ligação gênica, parte 1",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=iLwHBzxUSA0",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-independencia",
+          "prioridade": "complementar",
+          "justificativa": "Apresenta a ligação como contraste à distribuição independente."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-7a50495647536e74416e6f",
+      "nome": "Exercício de ligação gênica",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=zPIVGSntAno",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-independencia",
+          "prioridade": "resolucao",
+          "justificativa": "O registro indica exercício específico para aplicar o conceito."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-707345304876627632646b",
+      "nome": "Dominância incompleta e codominância",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=psE0Hvbv2dk",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-interacoes",
+          "prioridade": "principal",
+          "justificativa": "Coloca lado a lado dois padrões de interação entre alelos."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6f4b4761744a345a79496f",
+      "nome": "Epistasia dominante e recessiva",
+      "autor": "BIOLOGIA com o TUBARÃO",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=oKGatJ4ZyIo",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-interacoes",
+          "prioridade": "complementar",
+          "justificativa": "Introduz a interação em que um gene modifica a manifestação de outro."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-52416f656c41515a676177",
+      "nome": "Heredogramas e genealogia",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=RAoelAQZgaw",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-heredogramas",
+          "prioridade": "principal",
+          "justificativa": "Introduz a representação da herança em famílias."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-69756a63674f6e6f6f5659",
+      "nome": "Herança ligada ao sexo, parte 1",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=iujcgOnooVY",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-heredogramas",
+          "prioridade": "complementar",
+          "justificativa": "Oferece apoio sobre herança sexual para interpretar genealogias."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5948564777773744374967",
+      "nome": "Grupos sanguíneos ABO e Rh",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=YHVGww7D7Ig",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-sangue",
+          "prioridade": "principal",
+          "justificativa": "Reúne os dois sistemas para análise genética."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-52454d7378474551304f41",
+      "nome": "Genética do sistema ABO",
+      "autor": "Me Salva! ENEM",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=REMsxGEQ0OA",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-sangue",
+          "prioridade": "complementar",
+          "justificativa": "Isola o sistema com alelos múltiplos para aprofundamento."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5456674c6a79773036686b",
+      "nome": "Desafios éticos do aconselhamento genético",
+      "autor": "Instituto de Biociências da USP",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=TVgLjyw06hk",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-aconselhamento",
+          "prioridade": "complementar",
+          "justificativa": "Recorte do Instituto de Biociências da USP para discussão de decisões informadas, como aprofundamento conceitual."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5663727a6657597a304145",
+      "nome": "Clonagem reprodutiva e terapêutica",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=VcrzfWYz0AE",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-clonagem",
+          "prioridade": "complementar",
+          "justificativa": "Permite distinguir finalidades da clonagem como contexto para discutir identidade."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-374e765a706d3177364941",
+      "nome": "DNA recombinante e transgênicos",
+      "autor": "BIOLOGIA com o TUBARÃO",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=7NvZpm1w6IA",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-recombinante",
+          "prioridade": "principal",
+          "justificativa": "A revisão do ENEM identifica os dois conceitos que precisam ser distinguidos."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-3259562d645435324c5167",
+      "nome": "Biotecnologia na produção de alimentos",
+      "autor": "TV Brasil",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=2YV-dT52LQg",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-produtos",
+          "prioridade": "complementar",
+          "justificativa": "O programa educativo da TV Brasil contextualiza a aplicação alimentar."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-4f4f41544866667046754d",
+      "nome": "DNA e teste de paternidade",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=OOATHffpFuM",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-identificacao",
+          "prioridade": "complementar",
+          "justificativa": "Aplica a comparação genética a uma questão de parentesco."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6739506d61766c71315330",
+      "nome": "Debate sobre bioética, parte 1",
+      "autor": "UFRGS TV",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=g9Pmavlq1S0",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-bioetica",
+          "prioridade": "complementar",
+          "justificativa": "Abertura do debate da UFRGS como introdução à reflexão ética."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-374b48456d72614b535263",
+      "nome": "Evidências da evolução",
+      "autor": "Cláudia de Souza Aguiar — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=7KHEmraKSRc",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-evidencias",
+          "prioridade": "principal",
+          "justificativa": "Panorama de evidências evolutivas com foco no ENEM."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-4c507657754562596b5063",
+      "nome": "Órgãos homólogos e análogos",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=LPvWuEbYkPc",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-evidencias",
+          "prioridade": "complementar",
+          "justificativa": "Delimita o contraste anatômico necessário à leitura de evidências."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-51744848514e6559553130",
+      "nome": "Teoria de Lamarck",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=QtHHQNeYU10",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-lamarck",
+          "prioridade": "principal",
+          "justificativa": "Situa o lamarckismo no estudo histórico da evolução."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-3469503663617a504c4949",
+      "nome": "Seleção natural, darwinismo e neodarwinismo",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=4iP6cazPLII",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-darwin",
+          "prioridade": "principal",
+          "justificativa": "Situa a seleção no contexto das duas explicações evolutivas."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-556f64633043346a465173",
+      "nome": "Seleção natural no ENEM",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Uodc0C4jFQs",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-darwin",
+          "prioridade": "complementar",
+          "justificativa": "Recorte de revisão para retomar a seleção isoladamente."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6535325f36536944493441",
+      "nome": "Teoria sintética da evolução",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=e52_6SiDI4A",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-sintetica",
+          "prioridade": "principal",
+          "justificativa": "Aula dedicada à síntese moderna no módulo de evolução."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-52794a7961615f6d55626b",
+      "nome": "Introdução à genética de populações",
+      "autor": "Rubens Oda — Descomplica",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=RyJyaa_mUbk",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-diversidade",
+          "prioridade": "principal",
+          "justificativa": "Fornece o enquadramento populacional para estudar diversidade."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6b425147685538684c6f73",
+      "nome": "Deriva genética e diversidade",
+      "autor": "Diogo Meyer",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=kBQGhU8hLos",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-diversidade",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta o efeito de um mecanismo específico sobre a variação populacional."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-633461367866676e675973",
+      "nome": "Especiação alopátrica e simpátrica",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=c4a6xfgngYs",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-especiacao",
+          "prioridade": "principal",
+          "justificativa": "Compara explicitamente as duas modalidades."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6762794d66593645547341",
+      "nome": "Seleção artificial",
+      "autor": "Filmes no Ensino de Biologia USP",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=gbyMfY6ETsA",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-artificial",
+          "prioridade": "principal",
+          "justificativa": "O recurso do ensino de Biologia da USP introduz o mecanismo de seleção dirigida."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-78597658585f795a314c73",
+      "nome": "Origem dos primatas",
+      "autor": "Canal USP",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=xYvXX_yZ1Ls",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-humana",
+          "prioridade": "complementar",
+          "justificativa": "Episódio da série da USP para contextualizar a linhagem humana no grupo dos primatas."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6763726e34334235484b38",
+      "nome": "Taxonomia e classificação dos seres vivos",
+      "autor": "Kennedy Ramos",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=gcrn43B5HK8",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-classificacao",
+          "prioridade": "principal",
+          "justificativa": "Focaliza a classificação biológica e a organização taxonômica."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6543454f63374a5f6e7155",
+      "nome": "Sistemática e classificação em esquema",
+      "autor": "Descomplica",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=eCEOc7J_nqU",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-classificacao",
+          "prioridade": "alternativa",
+          "justificativa": "Apresentação esquemática alternativa para retomar a classificação."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-4c3339484b52544d357759",
+      "nome": "Interpretação de cladogramas",
+      "autor": "VestibulandoWeb",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=L39HKRTM5wY",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-filogenia",
+          "prioridade": "principal",
+          "justificativa": "Indica leitura de ramificações com aplicação ligada à Fatec."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-654c6a6c5131486655486b",
+      "nome": "Filogenia e história das espécies",
+      "autor": "Vestibular X",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=eLjlQ1HfUHk",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-filogenia",
+          "prioridade": "complementar",
+          "justificativa": "Situa a leitura da árvore no contexto da história das espécies."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-4b696f6a31655963554d6b",
+      "nome": "Estrutura e características dos vírus",
+      "autor": "Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Kioj1eYcUMk",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-virus",
+          "prioridade": "principal",
+          "justificativa": "O recorte da revisão inclui explicitamente organização e características gerais."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-7862676773463848503467",
+      "nome": "Algas e protozoários",
+      "autor": "Patrick Gomes",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=xbggsF8HP4g",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-protistas",
+          "prioridade": "principal",
+          "justificativa": "A aula de vestibular reúne os dois grupos para comparação."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-52686574332d346b576467",
+      "nome": "Reino dos fungos",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Rhet3-4kWdg",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-fungos",
+          "prioridade": "principal",
+          "justificativa": "Panorama do grupo para iniciar o estudo de sua diversidade."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-386b42444f71726c324a41",
+      "nome": "Introdução à histologia animal",
+      "autor": "Biologia Legal",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=8kBDOqrl2JA",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-tecidos",
+          "prioridade": "principal",
+          "justificativa": "Apresenta o campo de estudo dos tecidos animais."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-565a4643756564774e4563",
+      "nome": "Tecidos epitelial e conjuntivo",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=VZFCuedwNEc",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-revestimento",
+          "prioridade": "complementar",
+          "justificativa": "O aprofundamento une os tecidos estudados nas introduções separadas."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-31734f597168554a627377",
+      "nome": "Introdução ao tecido epitelial",
+      "autor": "Rubens Oda — Descomplica",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=1sOYqhUJbsw",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-revestimento",
+          "prioridade": "principal",
+          "justificativa": "Começa pelo tecido de revestimento antes da comparação com o conjuntivo."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-4d42596d697a4258494e45",
+      "nome": "Histologia do tecido conjuntivo",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=MBYmizBXINE",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-revestimento",
+          "prioridade": "complementar",
+          "justificativa": "Amplia a comparação para o tecido de sustentação."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-644131414e39755374476b",
+      "nome": "Tecido muscular, sarcômero e controle nervoso",
+      "autor": "Ciência Traduzida",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=dA1AN9uStGk",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-excitaveis",
+          "prioridade": "principal",
+          "justificativa": "Relaciona células musculares, estrutura contrátil e controle."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-4b50586c6d466e4d777859",
+      "nome": "Tecido nervoso",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=KPXlmFnMwxY",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-excitaveis",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta o segundo tecido excitável ao estudo do músculo."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-77484e5f716f68696f7573",
+      "nome": "Briófitas, pteridófitas, gimnospermas e angiospermas",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=wHN_qohious",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-plantas",
+          "prioridade": "principal",
+          "justificativa": "Reúne os quatro grupos necessários à comparação em botânica."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-71776b673673693753504d",
+      "nome": "Introdução à histologia vegetal",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=qwkg6si7SPM",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-vegetais",
+          "prioridade": "principal",
+          "justificativa": "Inicia o estudo dos tecidos no módulo de botânica."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-706273696a527254414f63",
+      "nome": "Tecidos embrionários e de revestimento",
+      "autor": "Cláudia de Souza Aguiar — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=pbsijRrTAOc",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-vegetais",
+          "prioridade": "complementar",
+          "justificativa": "Distingue dois tecidos relacionados a crescimento e proteção."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-745957426d46514a45676f",
+      "nome": "Transporte de seiva no xilema e floema",
+      "autor": "Kennedy Ramos",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=tYWBmFQJEgo",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-seiva",
+          "prioridade": "principal",
+          "justificativa": "Delimita as duas vias de condução em fisiologia vegetal."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-754e43676e654548504973",
+      "nome": "Hormônios vegetais",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=uNCgneEHPIs",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-tropismos",
+          "prioridade": "principal",
+          "justificativa": "Oferece um ponto de partida sobre sinais internos na regulação vegetal."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-4c776134735a4e576b4659",
+      "nome": "Tropismos e crescimento das plantas",
+      "autor": "Cláudia de Souza Aguiar — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Lwa4sZNWkFY",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-tropismos",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta respostas direcionais aos estímulos."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-456e5949424c382d614173",
+      "nome": "Fotoperiodismo",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=EnYIBL8-aAs",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-tropismos",
+          "prioridade": "complementar",
+          "justificativa": "Introduz a resposta à duração do período de luz."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-466c707a2d72684a4f5834",
+      "nome": "Reprodução das briófitas",
+      "autor": "Kuadro Oficial",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Flpz-rhJOX4",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-reproducao-vegetal",
+          "prioridade": "principal",
+          "justificativa": "Introduz esporófito e gametófito, necessários para ler a alternância de gerações."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6b743062545a36376d5755",
+      "nome": "Ciclo reprodutivo das pteridófitas",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=kt0bTZ67mWU",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-reproducao-vegetal",
+          "prioridade": "complementar",
+          "justificativa": "Permite comparar o ciclo em um segundo grupo de plantas sem sementes."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5a4178545755736b574438",
+      "nome": "Ciclo reprodutivo das gimnospermas",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=ZAxTWUskWD8",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-reproducao-vegetal",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta um grupo de plantas com sementes à comparação."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-2d68416d3355666b734138",
+      "nome": "Introdução à zoologia",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=-hAm3UfksA8",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-animais",
+          "prioridade": "principal",
+          "justificativa": "Contextualiza a organização animal no módulo de embriologia e zoologia."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6b67615873667257667567",
+      "nome": "Simetria e planos corporais",
+      "autor": "Biologia com Prof. Cabelo",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=kgaXsfrWfug",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-animais",
+          "prioridade": "complementar",
+          "justificativa": "Aprofunda a comparação dos animais pela simetria."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-76326d6b6f675f544c3767",
+      "nome": "Invertebrados no ENEM",
+      "autor": "BemnaBIO",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=v2mkog_TL7g",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-invertebrados",
+          "prioridade": "principal",
+          "justificativa": "Introdução de zoologia especificamente dirigida ao exame."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5532415355423237516959",
+      "nome": "Exoesqueleto e muda",
+      "autor": "Kuadro Oficial",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=U2ASUB27QiY",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-invertebrados",
+          "prioridade": "complementar",
+          "justificativa": "Exemplifica suporte corporal e crescimento em um conjunto de invertebrados."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-344e4f447659734e704f77",
+      "nome": "Características dos grupos de vertebrados",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=4NODvYsNpOw",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-vertebrados",
+          "prioridade": "principal",
+          "justificativa": "Apresenta os grandes grupos para a comparação de adaptações."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5369687831577a4653424d",
+      "nome": "Circulação dos vertebrados",
+      "autor": "TV Oficina",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Sihx1WzFSBM",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-vertebrados",
+          "prioridade": "complementar",
+          "justificativa": "Aprofunda o contraste em um sistema específico."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-366b783559756362425641",
+      "nome": "Reprodução sexuada e ciclos de vida",
+      "autor": "EFICIÊNCIAS",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=6kx5YucbBVA",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-ciclos",
+          "prioridade": "complementar",
+          "justificativa": "O material de nível secundário relaciona os ciclos à reprodução sexuada."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-785f7574637a4d4b777749",
+      "nome": "Sistema reprodutor feminino",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=x_utczMKwwI",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-reproducao-humana",
+          "prioridade": "principal",
+          "justificativa": "Introduz uma das duas anatomias no módulo de fisiologia."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-444d79775a6b73356f3541",
+      "nome": "Sistema reprodutor masculino",
+      "autor": "Kennedy Ramos",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=DMywZks5o5A",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-reproducao-humana",
+          "prioridade": "complementar",
+          "justificativa": "Completa a comparação anatômica com o segundo sistema."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5850537a4f794668354559",
+      "nome": "Introdução à embriologia humana e fecundação",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=XPSzOyFh5EY",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-embriologia",
+          "prioridade": "principal",
+          "justificativa": "Estabelece o ponto inicial do desenvolvimento."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-65724c49336b386f615241",
+      "nome": "Desenvolvimento humano nos primeiros onze dias",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=erLI3k8oaRA",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-embriologia",
+          "prioridade": "complementar",
+          "justificativa": "Delimita uma sequência temporal para os eventos iniciais."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-7a6f45646b493279376d55",
+      "nome": "Blastulação e gastrulação",
+      "autor": "Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=zoEdkI2y7mU",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-embriologia",
+          "prioridade": "complementar",
+          "justificativa": "Destaca duas etapas sucessivas da organização embrionária."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-4a6a6b714b51684b58336b",
+      "nome": "Anexos embrionários e suas funções",
+      "autor": "Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=JjkqKQhKX3k",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-gestacao",
+          "prioridade": "principal",
+          "justificativa": "Relaciona as estruturas ao seu papel durante o desenvolvimento."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6432764a4f785a375a594d",
+      "nome": "Homeostase e retroalimentação positiva e negativa",
+      "autor": "Victor Proença",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=d2vJOxZ7ZYM",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-homeostase",
+          "prioridade": "principal",
+          "justificativa": "A introdução distingue os dois sentidos da retroalimentação em fisiologia."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-7069794279565351726138",
+      "nome": "Anatomia e função do sistema digestório",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=piyByVSQra8",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-digestao",
+          "prioridade": "principal",
+          "justificativa": "Integra a estrutura do sistema ao funcionamento dos órgãos."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-77346b43524c50355f6451",
+      "nome": "Sistema digestório em esquema",
+      "autor": "Descomplica",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=w4kCRLP5_dQ",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-digestao",
+          "prioridade": "alternativa",
+          "justificativa": "Oferece uma síntese visual para acompanhar o percurso dos alimentos."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-77766161456b7174516538",
+      "nome": "Anatomia e função do sistema respiratório",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=wvaaEkqtQe8",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-ventilacao",
+          "prioridade": "principal",
+          "justificativa": "Situa a ventilação no contexto dos órgãos respiratórios."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-36342d504b667657476559",
+      "nome": "Hematose e transporte de gases",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=64-PKfvWGeY",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-ventilacao",
+          "prioridade": "complementar",
+          "justificativa": "Separa trocas gasosas e transporte da apresentação anatômica."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-306650617a742d42393934",
+      "nome": "Sistema circulatório",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=0fPazt-B994",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-circulacao",
+          "prioridade": "principal",
+          "justificativa": "Introduz a circulação sanguínea como via de transporte."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-4265412d7046376e463934",
+      "nome": "Sistema linfático",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=BeA-pF7nF94",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-circulacao",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta o sistema de drenagem à análise."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-456f6d7164597870705934",
+      "nome": "Sistema excretor",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=EomqdYxppY4",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-excrecao",
+          "prioridade": "principal",
+          "justificativa": "Visão geral da função excretora em fisiologia humana."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-685265614c345559553663",
+      "nome": "Sistema endócrino e hormônios",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=hReaL4UYU6c",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-hormonios",
+          "prioridade": "principal",
+          "justificativa": "Apresenta o sistema e suas moléculas sinalizadoras."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-7452314f795a3630782d41",
+      "nome": "Funcionamento dos hormônios",
+      "autor": "Marcos André",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=tR1OyZ60x-A",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-hormonios",
+          "prioridade": "complementar",
+          "justificativa": "Desloca a atenção das glândulas para o modo de ação dos sinais."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5f7072734444675f634a4d",
+      "nome": "Sistema nervoso",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=_prsDDg_cJM",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-nervoso",
+          "prioridade": "principal",
+          "justificativa": "Enquadra o estudo da comunicação no sistema como um todo."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-316c624e666e7a736a7473",
+      "nome": "Sinapses e impulso nervoso",
+      "autor": "Kuadro Oficial",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=1lbNfnzsjts",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-nervoso",
+          "prioridade": "complementar",
+          "justificativa": "Aprofunda a transmissão de informação entre neurônios."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-494e596f69696552567130",
+      "nome": "Introdução ao sistema esquelético",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=INYoiieRVq0",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-locomocao",
+          "prioridade": "principal",
+          "justificativa": "Delimita o componente de sustentação óssea."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-63593869686d5879736338",
+      "nome": "Tecido muscular, parte 1",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=cY8ihmXysc8",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-locomocao",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta o componente muscular ao estudo do esqueleto."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-76646e396c5270785a6a63",
+      "nome": "Antígenos e anticorpos",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=vdn9lRpxZjc",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-defesas",
+          "prioridade": "principal",
+          "justificativa": "Apresenta a base do reconhecimento específico."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-4135777662466149564267",
+      "nome": "Sistema imune, vacinas e soros",
+      "autor": "Canal Professor Ferretto",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=A5wvbFaIVBg",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-imunizacao",
+          "prioridade": "principal",
+          "justificativa": "O recorte reúne os dois exemplos de imunização e o sistema envolvido."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-51454c7553734e5f326767",
+      "nome": "Vacinas, soros e defesas naturais",
+      "autor": "Proenem - Enem 2027",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=QELuSsN_2gg",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-imunizacao",
+          "prioridade": "alternativa",
+          "justificativa": "Oferece abordagem alternativa com ênfase nas defesas naturais."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-776c41525f636966774f4d",
+      "nome": "Ecossistemas para o ENEM",
+      "autor": "Toda Matéria",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=wlAR_cifwOM",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-ecossistema",
+          "prioridade": "principal",
+          "justificativa": "Introdução ao sistema ecológico como unidade de análise."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5646724e426369716b3949",
+      "nome": "Níveis de organização ecológica",
+      "autor": "Marcelo Vieira — Descomplica",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=VFrNBciqk9I",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-ecossistema",
+          "prioridade": "complementar",
+          "justificativa": "Situa o ecossistema na escala de organização da vida."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6f4573637152534f666777",
+      "nome": "Nicho ecológico e habitat",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=oEscqRSOfgw",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-nicho",
+          "prioridade": "principal",
+          "justificativa": "Identifica explicitamente o par de conceitos que o tópico diferencia."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6471774b69644570474438",
+      "nome": "Características e dinâmica das populações",
+      "autor": "Plataforma Gonçalves Dias",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=dqwKidEpGD8",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-populacoes",
+          "prioridade": "principal",
+          "justificativa": "Parte das características populacionais para discutir mudanças no tempo."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-63706d6349636961495763",
+      "nome": "Relações ecológicas harmônicas e desarmônicas",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=cpmcIciaIWc",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-relacoes",
+          "prioridade": "principal",
+          "justificativa": "Organiza a comparação dos efeitos das interações sobre os participantes."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-39634f515a4752624a5949",
+      "nome": "Cadeias e teias alimentares",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=9cOQZGRbJYI",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-teias",
+          "prioridade": "principal",
+          "justificativa": "Coloca a sequência linear em relação com uma rede alimentar."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-7579564879654f34457230",
+      "nome": "Funcionamento de uma teia alimentar",
+      "autor": "Cláudia de Souza Aguiar — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=uyVHyeO4Er0",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-teias",
+          "prioridade": "complementar",
+          "justificativa": "A explicação introdutória focaliza o funcionamento da rede."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-705a5a58696b5839663341",
+      "nome": "Fases da sucessão ecológica",
+      "autor": "Cláudia de Souza Aguiar — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=pZZXikX9f3A",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-sucessao",
+          "prioridade": "principal",
+          "justificativa": "O foco nas fases apoia a leitura da mudança de comunidades ao longo do tempo."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-49687033385378657a684d",
+      "nome": "Pirâmides ecológicas",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Ihp38SxezhM",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-energia",
+          "prioridade": "principal",
+          "justificativa": "Introduz a representação dos níveis tróficos em pirâmides."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-7366664846395949734177",
+      "nome": "Ciclos biogeoquímicos",
+      "autor": "Pré-Calouro UEA",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=sffHF9YIsAw",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-materia",
+          "prioridade": "principal",
+          "justificativa": "Aula pré-universitária da UEA sobre circulação da matéria."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-35494564706d3654577451",
+      "nome": "Ciclos do carbono, oxigênio, água e nitrogênio",
+      "autor": "Juliana dos Santos — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=5IEdpm6TWtQ",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-materia",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta a comparação entre quatro ciclos nomeados."
+        },
+        {
+          "topico": "biologia-carbono",
+          "prioridade": "complementar",
+          "justificativa": "Situa os dois elementos em relação a outros ciclos."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-34436f5a76534e51464d77",
+      "nome": "Ciclo da água no planeta",
+      "autor": "Cláudia de Souza Aguiar — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=4CoZvSNQFMw",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-ciclo-agua",
+          "prioridade": "principal",
+          "justificativa": "Trata do movimento da água entre compartimentos do planeta."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-734c4b385178736b5f5141",
+      "nome": "Ciclos do carbono e do oxigênio",
+      "autor": "Marcos André",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=sLK8Qxsk_QA",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-carbono",
+          "prioridade": "principal",
+          "justificativa": "Concentra a explicação no par de ciclos pedido."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-574e74436b426a4a374549",
+      "nome": "Ciclo do nitrogênio",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=WNtCkBjJ7EI",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-nitrogenio",
+          "prioridade": "principal",
+          "justificativa": "Estuda o elemento dentro dos ciclos biogeoquímicos."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5862574f39687633333034",
+      "nome": "Nitrogênio no módulo de ecologia",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=XbWO9hv3304",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-nitrogenio",
+          "prioridade": "alternativa",
+          "justificativa": "Alternativa para quem acompanha a sequência de ecologia do professor."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6c4d527449656961473549",
+      "nome": "Biomas brasileiros",
+      "autor": "Juliana Evelyn Santos — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=lMRtIeiaG5I",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-biomas",
+          "prioridade": "principal",
+          "justificativa": "Visão de conjunto voltada ao ENEM para situar os estudos regionais."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5f4d7a6c57504d34767a41",
+      "nome": "Cerrado e Caatinga",
+      "autor": "Cláudia de Souza Aguiar — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=_MzlWPM4vzA",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-biomas",
+          "prioridade": "complementar",
+          "justificativa": "Permite contrastar dois biomas no mesmo recorte."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-4c2d627730474d694f376f",
+      "nome": "Pantanal",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=L-bw0GMiO7o",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-biomas",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta o caso de um bioma sujeito a inundações sazonais."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5476725f69636c6e457138",
+      "nome": "Uso sustentável dos recursos naturais",
+      "autor": "profalexcabral",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Tvr_iclnEq8",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-recursos",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona utilização de recursos e desenvolvimento sustentável no ensino de Ciências."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-736f6963536c73776a4f6b",
+      "nome": "Efeito estufa",
+      "autor": "INPEvideoseduc",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=soicSlswjOk",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-clima",
+          "prioridade": "principal",
+          "justificativa": "O material educacional do INPE delimita o fenômeno físico."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-43736b663631766a612d45",
+      "nome": "Efeito estufa e poluição atmosférica",
+      "autor": "Rubens Oda — Descomplica",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Cskf61vja-E",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-clima",
+          "prioridade": "complementar",
+          "justificativa": "Oferece o contexto de poluição para distinguir intensificação do fenômeno natural."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6c3047786e425851666949",
+      "nome": "Queimadas e degradação dos biomas",
+      "autor": "Raphael Carrieri — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=l0GxnBXQfiI",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-desmatamento",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta a discussão das causas e consequências das queimadas."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-535f7568486a73306f7a49",
+      "nome": "Desmatamento e erosão dos solos",
+      "autor": "Djalma Romes",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=S_uhHjs0ozI",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-desmatamento",
+          "prioridade": "principal",
+          "justificativa": "Relaciona diretamente remoção da cobertura e erosão."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-7574787a766a3631576d49",
+      "nome": "Poluição ambiental no ENEM",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=utxzvj61WmI",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-poluicao",
+          "prioridade": "principal",
+          "justificativa": "Enquadra o problema ambiental pela perspectiva do exame."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-7033434a5f6c78314c596b",
+      "nome": "Bioacumulação e magnificação trófica",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=p3CJ_lx1LYk",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-poluicao",
+          "prioridade": "complementar",
+          "justificativa": "Introduz a distinção entre acúmulo no organismo e concentração entre níveis tróficos com exemplos brasileiros."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-35346f7261425030716c59",
+      "nome": "Eutrofização artificial",
+      "autor": "Rubens Oda — Descomplica",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=54oraBP0qlY",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-eutrofizacao",
+          "prioridade": "principal",
+          "justificativa": "Destaca o fenômeno associado ao aporte de nutrientes por ação humana."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6557505035457a524c6a59",
+      "nome": "Conservação e restauração ecológicas",
+      "autor": "UNIVESP",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=eWPP5EzRLjY",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-restauracao",
+          "prioridade": "complementar",
+          "justificativa": "Aula da UNIVESP com os dois conceitos. Usar como aprofundamento universitário."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-4d456f665a486c486b6651",
+      "nome": "Conservação in situ e ex situ",
+      "autor": "Pet Biologia UFVJM",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=MEofZHlHkfQ",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-biodiversidade",
+          "prioridade": "principal",
+          "justificativa": "O material do PET da UFVJM contrapõe duas estratégias de proteção."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-746832733565784138586f",
+      "nome": "Estação Ecológica da Serra das Araras",
+      "autor": "TV Brasil",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=th2s5exA8Xo",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-biodiversidade",
+          "prioridade": "complementar",
+          "justificativa": "O episódio da TV Brasil situa o estudo em uma área protegida brasileira."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-353856705233746e467841",
+      "nome": "Biorremediação e impactos ambientais",
+      "autor": "Kennedy Ramos",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=58VpR3tnFxA",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-tecnologias",
+          "prioridade": "complementar",
+          "justificativa": "Recorte conceitual do ENEM sobre uma estratégia de recuperação ambiental."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-4c643941342d766e67564d",
+      "nome": "Química ambiental, tratamento de água e pH",
+      "autor": "Guilherme Vargas — Descomplica",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Ld9A4-vngVM",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-tecnologias",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta uma aplicação do controle de poluição hídrica na interface com Química."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-2d675f5f41764979696f30",
+      "nome": "Sistema Nacional de Unidades de Conservação",
+      "autor": "Bora Aprender: Meio Ambiente",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=-g__AvIyio0",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-legislacao",
+          "prioridade": "complementar",
+          "justificativa": "O recorte indica diretrizes e categorias do sistema como introdução conceitual."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-415f354b5a383768484a49",
+      "nome": "Sustentabilidade e desenvolvimento sustentável",
+      "autor": "Paulo Jubilut",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=A_5KZ87hHJI",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-sustentabilidade",
+          "prioridade": "principal",
+          "justificativa": "Apresenta os conceitos na preparação para o ENEM."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5a506f30764b5a4c30494d",
+      "nome": "Determinantes sociais em saúde",
+      "autor": "CEPIDSS",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=ZPo0vKZL0IM",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-desenvolvimento",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta o enfoque nas condições sociais que influenciam a saúde."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-346931612d3037566f6351",
+      "nome": "Introdução aos indicadores de saúde",
+      "autor": "Rafaela Lima",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=4i1a-07VocQ",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-desenvolvimento",
+          "prioridade": "complementar",
+          "justificativa": "Revisão de Ciências do ensino fundamental para recuperar o vocabulário dos indicadores."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-3162686671796c69497773",
+      "nome": "Saneamento básico como direito humano",
+      "autor": "Fiocruz",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=1bhfqyliIws",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-saneamento",
+          "prioridade": "principal",
+          "justificativa": "A Fiocruz situa o acesso aos serviços no debate de saúde coletiva."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-562d2d6b796e6c665f5130",
+      "nome": "O que é saneamento básico",
+      "autor": "Confederação Nacional da Indústria",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=V--kynlf_Q0",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-saneamento",
+          "prioridade": "complementar",
+          "justificativa": "Complemento introdutório da CNI para distinguir o conceito da discussão de direitos."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-64666750734467595a5163",
+      "nome": "Ciência e educação para a promoção da saúde",
+      "autor": "TV Brasil",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=dfgPsDgYZQc",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-doencas",
+          "prioridade": "complementar",
+          "justificativa": "A reportagem sobre a Fiocruz oferece contexto para prevenção coletiva."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-7273544f5845714b39486b",
+      "nome": "Viroses no ensino médio",
+      "autor": "Canal Futura",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=rsTOXEqK9Hk",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-infeccoes",
+          "prioridade": "principal",
+          "justificativa": "Introduz o primeiro grupo de doenças em material escolar."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6b4d70335f5972624a7173",
+      "nome": "Doenças causadas por bactérias",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=kMp3_YrbJqs",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-infeccoes",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta o segundo grupo para contrastar agentes."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-667379465a486a796c4838",
+      "nome": "Alimentação e doenças crônicas não transmissíveis",
+      "autor": "Canal USP",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=fsyFZHjylH8",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-cronicas",
+          "prioridade": "complementar",
+          "justificativa": "Recorte da USP sobre um fator associado às doenças crônicas."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6637705a397444324e5773",
+      "nome": "Prevenção do HIV",
+      "autor": "Fiocruz",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=f7pZ9tD2NWs",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-ist",
+          "prioridade": "complementar",
+          "justificativa": "A Fiocruz oferece um exemplo de prevenção no âmbito da saúde pública."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-4a6b6a6461637269395263",
+      "nome": "Mandala da prevenção combinada",
+      "autor": "SescBrasil",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Jkjdacri9Rc",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-ist",
+          "prioridade": "complementar",
+          "justificativa": "O recurso do Sesc apresenta uma representação da combinação de estratégias."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5751317275786444433751",
+      "nome": "Saúde mental e dependência química",
+      "autor": "Faculdade de Medicina da UFMG",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=WQ1ruxdDC7Q",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-substancias",
+          "prioridade": "complementar",
+          "justificativa": "A divulgação da UFMG situa a dependência na saúde mental."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-3245616f52524739427555",
+      "nome": "Gravidez na adolescência",
+      "autor": "UNFPA no Brasil",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=2EaoRRG9BuU",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-adolescencia",
+          "prioridade": "complementar",
+          "justificativa": "O UNFPA contextualiza saúde reprodutiva na adolescência."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-496538793943726f5f5867",
+      "nome": "Prevenção da gravidez na adolescência",
+      "autor": "Câmara dos Deputados",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Ie8y9Cro_Xg",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-adolescencia",
+          "prioridade": "complementar",
+          "justificativa": "O debate da Câmara acrescenta participação social e prevenção. A gravação é de 2020."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-39416d2d566c7757526b34",
+      "nome": "Guia de Atividade Física para a População Brasileira",
+      "autor": "Ministério da Saúde",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=9Am-VlwWRk4",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-habitos",
+          "prioridade": "complementar",
+          "justificativa": "Introduz a referência pública sobre atividade física."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-7835457756426d566b386f",
+      "nome": "Guia Alimentar para a População Brasileira",
+      "autor": "PAHO TV",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=x5EwVBmVk8o",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-habitos",
+          "prioridade": "complementar",
+          "justificativa": "O material da OPAS acrescenta a dimensão alimentar à discussão coletiva."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-5a416178556872766c7934",
+      "nome": "Cultura da paz e impacto da violência na saúde",
+      "autor": "Fiocruz Minas",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=ZAaxUhrvly4",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-violencia",
+          "prioridade": "complementar",
+          "justificativa": "O enfoque da Fiocruz Minas integra prevenção e saúde coletiva."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-4d504b5947577459726563",
+      "nome": "Violência no Brasil",
+      "autor": "Maria Cecília Minayo — Fiocruz",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=MPKYGWtYrec",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-violencia",
+          "prioridade": "complementar",
+          "justificativa": "A fala de Maria Cecília Minayo acrescenta o contexto brasileiro ao debate."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-393379464431564c534655",
+      "nome": "Introdução à parasitologia",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=93yFD1VLSFU",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-parasitos",
+          "prioridade": "principal",
+          "justificativa": "Fornece a base conceitual para a análise das relações parasitárias."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-47694a34346d67354d5a77",
+      "nome": "Doenças causadas por protozoários",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=GiJ44mg5MZw",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-protozooses",
+          "prioridade": "principal",
+          "justificativa": "Introduz os agravos associados ao grupo."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-6173347745594a4f597634",
+      "nome": "Toxoplasmose e tricomoníase",
+      "autor": "Cláudia de Souza Aguiar — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=as4wEYJOYv4",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-protozooses",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta dois exemplos identificados em revisão para o ENEM."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-417443646d575f6b674559",
+      "nome": "Verminoses",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=AtCdmW_kgEY",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-verminoses",
+          "prioridade": "principal",
+          "justificativa": "Visão geral do grupo para iniciar as comparações."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-7a50474531366c307a666f",
+      "nome": "Teníase e cisticercose",
+      "autor": "Guilherme Goulart",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=zPGE16l0zfo",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-verminoses",
+          "prioridade": "complementar",
+          "justificativa": "Diferencia duas condições frequentemente confundidas no estudo dos parasitos."
+        }
+      ]
+    },
+    {
+      "id": "biologia-video-466975703032424754764d",
+      "nome": "Esquistossomose",
+      "autor": "Samuel Cunha",
+      "tipo": "videoaula",
+      "endereco": "https://www.youtube.com/watch?v=Fiup02BGTvM",
+      "plataforma": "YouTube",
+      "verificacao": {
+        "data": "2026-12-28",
+        "publicacao": "documentada-externamente",
+        "metodo": "referencia-externa",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-verminoses",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta uma segunda verminose relevante para a discussão de saneamento."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-origem-ufrgs",
+      "nome": "Cosmologia e idade do Universo",
+      "autor": "UFRGS",
+      "tipo": "artigo",
+      "endereco": "https://astro.if.ufrgs.br/univ/univ.htm",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-origem",
+          "prioridade": "complementar",
+          "justificativa": "Ler os trechos sobre expansão e idade do Universo para distinguir a escala cosmológica da origem da vida. As deduções matemáticas são aprofundamento."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-aconselhamento-nhgri",
+      "nome": "Aconselhamento genético (em inglês)",
+      "autor": "National Human Genome Research Institute",
+      "tipo": "artigo",
+      "endereco": "https://www.genome.gov/genetics-glossary/Genetic-Counseling",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-aconselhamento",
+          "prioridade": "complementar",
+          "justificativa": "O verbete relaciona estimativa de risco, informação familiar e decisão informada, complementando o exemplo do INCA."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-procariontes-berkeley",
+      "nome": "Origem da classificação das arqueias (em inglês)",
+      "autor": "Museu de Paleontologia da Universidade da Califórnia em Berkeley",
+      "tipo": "artigo",
+      "endereco": "https://ucmp.berkeley.edu/archaea/archaea.html",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-procariontes",
+          "prioridade": "complementar",
+          "justificativa": "O texto histórico distingue dois grupos de procariontes e contextualiza o modelo dos três domínios. Falta comparar modos de nutrição."
+        },
+        {
+          "topico": "biologia-filogenia",
+          "prioridade": "complementar",
+          "justificativa": "Exemplifica como a comparação molecular levou à revisão do parentesco entre grupos de organismos."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-compatibilidade-transplantes",
+      "nome": "Compatibilidade e rejeição de transplantes",
+      "autor": "Ministério da Saúde",
+      "tipo": "artigo",
+      "endereco": "https://www.gov.br/saude/pt-br/composicao/saes/snt/faq",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-compatibilidade",
+          "prioridade": "complementar",
+          "justificativa": "Nas perguntas sobre doação e transplante, observar compatibilidade e reconhecimento de tecido alheio. Leitura conceitual."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-compatibilidade-autoimunidade",
+      "nome": "Autoimunidade e lúpus",
+      "autor": "Ministério da Saúde",
+      "tipo": "artigo",
+      "endereco": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/l/lupus",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-compatibilidade",
+          "prioridade": "complementar",
+          "justificativa": "A seção sobre doenças autoimunes exemplifica resposta a tecidos próprios para contrastar com rejeição de enxerto."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-distribuicao-openstax",
+      "nome": "Biogeografia e endemismo (em inglês)",
+      "autor": "OpenStax",
+      "tipo": "artigo",
+      "endereco": "https://openstax.org/books/biology-2e/pages/44-2-biogeography",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-distribuicao",
+          "prioridade": "complementar",
+          "justificativa": "A seção 44.2 de Biology 2e compara espécies endêmicas e generalistas e fatores ambientais de distribuição. Leitura dirigida aos exemplos."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-restauracao-ipea",
+      "nome": "Vida terrestre e indicadores do ODS 15",
+      "autor": "Ipea",
+      "tipo": "artigo",
+      "endereco": "https://www.ipea.gov.br/ods/ods15.html",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-restauracao",
+          "prioridade": "complementar",
+          "justificativa": "Confrontar metas de recuperação com indicadores de acompanhamento da vegetação. Distinguir área recuperada de diversidade biológica."
+        }
+      ]
+    },
+    {
+      "id": "leitura-biologia-ist-prevencao",
+      "nome": "Prevenção combinada",
+      "autor": "Ministério da Saúde",
+      "tipo": "artigo",
+      "endereco": "https://www.gov.br/aids/pt-br/assuntos/prevencao-combinada",
+      "verificacao": {
+        "data": "2026-12-29",
+        "publicacao": "confirmada",
+        "metodo": "trecho"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "biologia-ist",
+          "prioridade": "complementar",
+          "justificativa": "A página situa a prevenção do HIV na combinação de estratégias e no contexto social. Não generalizar as medidas para todas as infecções."
+        }
+      ]
     }
   ],
   "questoes": [
@@ -37519,32 +41791,577 @@
     {
       "id": "biologia-glicidios",
       "suficiencia": "parcial",
-      "justificativa": "Comparar reserva energética e estrutura em células animais e vegetais. A enumeração dos exemplos não garante a comparação."
+      "justificativa": "A visão geral e os três polissacarídeos identificados na aula compartilhada permitem iniciar a comparação. Conferir reserva e estrutura em animais e plantas."
     },
     {
       "id": "biologia-lipidios",
       "suficiencia": "parcial",
-      "justificativa": "Falta demonstrar a organização de fosfolipídios em membranas."
+      "justificativa": "A reserva energética consta na aula anterior. Verificar a organização dos lipídios na membrana."
     },
     {
       "id": "biologia-proteinas",
       "suficiencia": "parcial",
-      "justificativa": "Verificar como sequência e dobramento condicionam a função, além da catálise."
+      "justificativa": "Função e catálise estão representadas. Conferir como a sequência da proteína condiciona seu dobramento."
     },
     {
       "id": "biologia-enzimas",
       "suficiencia": "parcial",
-      "justificativa": "Faltam evidências de interpretação de gráficos de atividade em função de temperatura e pH."
+      "justificativa": "A aula anterior indica especificidade. Nenhum dos resumos comprova interpretação de gráficos de temperatura e pH."
     },
     {
       "id": "biologia-fermentacao",
       "suficiencia": "parcial",
-      "justificativa": "Verificar a regeneração de cofatores e a comparação com a respiração celular."
+      "justificativa": "A comparação das vias complementa a introdução existente. A regeneração de cofatores ainda exige conferência."
     },
     {
       "id": "biologia-poluicao",
+      "suficiencia": "prevista",
+      "justificativa": "A introdução e a aula já existente sobre tipos e consequências são complementadas pelo exame de contaminantes na cadeia alimentar."
+    },
+    {
+      "id": "biologia-ciencia",
       "suficiencia": "parcial",
-      "justificativa": "Conferir transporte de contaminantes e efeitos na cadeia alimentar."
+      "justificativa": "Faltam o percurso histórico da Biologia e exemplos de controle experimental."
+    },
+    {
+      "id": "biologia-origem",
+      "suficiencia": "parcial",
+      "justificativa": "A origem da vida é só uma das escalas. Comparar também a formação do Universo e da Terra."
+    },
+    {
+      "id": "biologia-biogenese",
+      "suficiencia": "prevista",
+      "justificativa": "O contraste de hipóteses ganha uma aplicação em que se interpretam evidências do experimento de Pasteur."
+    },
+    {
+      "id": "biologia-organizacao",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir o contraste entre organismos unicelulares e pluricelulares."
+    },
+    {
+      "id": "biologia-agua",
+      "suficiencia": "parcial",
+      "justificativa": "Não estão documentados os efeitos dos íons e da água sobre transporte e equilíbrio celular."
+    },
+    {
+      "id": "biologia-acidos-nucleicos",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir composição, estrutura e funções comparadas dos dois ácidos."
+    },
+    {
+      "id": "biologia-celula",
+      "suficiencia": "prevista",
+      "justificativa": "A comparação explícita entre os dois tipos celulares atende ao objetivo central. Verificar a leitura de esquemas."
+    },
+    {
+      "id": "biologia-membrana",
+      "suficiencia": "prevista",
+      "justificativa": "O panorama de transportes e as duas aulas específicas sustentam a comparação de fluxos passivos e ativos. Conferir exemplos de gradiente."
+    },
+    {
+      "id": "biologia-organelas",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir a sequência de síntese, secreção e digestão intracelular."
+    },
+    {
+      "id": "biologia-citoesqueleto",
+      "suficiencia": "parcial",
+      "justificativa": "A sequência combina citoesqueleto e estruturas de movimento. Conferir como explica as mudanças de forma."
+    },
+    {
+      "id": "biologia-nucleo",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar a passagem entre cromatina e cromossomos ao longo do ciclo celular."
+    },
+    {
+      "id": "biologia-evolucao-celular",
+      "suficiencia": "parcial",
+      "justificativa": "O recorte cobre a endossimbiose. Faltam evidências sobre as hipóteses para as primeiras células."
+    },
+    {
+      "id": "biologia-metabolismo",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir a participação do ATP no acoplamento entre síntese e degradação."
+    },
+    {
+      "id": "biologia-nutricao",
+      "suficiencia": "parcial",
+      "justificativa": "Falta separar fontes de energia e fontes de carbono em exemplos distintos."
+    },
+    {
+      "id": "biologia-fotossintese",
+      "suficiencia": "parcial",
+      "justificativa": "As etapas aparecem juntas, mas falta confirmar a origem do oxigênio e o destino do carbono. A etapa de fixação não é restrita à noite."
+    },
+    {
+      "id": "biologia-respiracao",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar o destino do oxigênio e a relação entre oxidação e transferência de energia."
+    },
+    {
+      "id": "biologia-ciclo",
+      "suficiencia": "parcial",
+      "justificativa": "Falta verificar a interpretação de curvas de quantidade de DNA."
+    },
+    {
+      "id": "biologia-mitose",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar a ligação entre distribuição das cromátides e conservação do número de cromossomos."
+    },
+    {
+      "id": "biologia-meiose",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar recombinação e a distinção entre as duas divisões."
+    },
+    {
+      "id": "biologia-diferenciacao",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir a ligação entre potencial de diferenciação e expressão gênica."
+    },
+    {
+      "id": "biologia-codigo",
+      "suficiencia": "parcial",
+      "justificativa": "O vínculo entre tradução e código é explícito. Verificar a diferença entre uma sequência específica e a regra de correspondência."
+    },
+    {
+      "id": "biologia-sintese",
+      "suficiencia": "prevista",
+      "justificativa": "A sequência percorre transcrição e tradução e o complemento relaciona tradução e código. Conferir as funções dos diferentes RNA."
+    },
+    {
+      "id": "biologia-expressao",
+      "suficiencia": "prevista",
+      "justificativa": "A variação entre genes ativos e inativos e o conceito de regulação sustentam a comparação entre células. Conferir exemplos de tecidos."
+    },
+    {
+      "id": "biologia-mutacoes",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar alterações numéricas de cromossomos e exemplos de efeito fenotípico."
+    },
+    {
+      "id": "biologia-neoplasias",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar fatores ambientais de risco e sua relação com a regulação celular."
+    },
+    {
+      "id": "biologia-heranca",
+      "suficiencia": "parcial",
+      "justificativa": "Falta o contraste histórico entre herança por mistura e transmissão de unidades discretas."
+    },
+    {
+      "id": "biologia-segregacao",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir cálculos de proporções e a diferença entre frequência e dominância."
+    },
+    {
+      "id": "biologia-independencia",
+      "suficiencia": "prevista",
+      "justificativa": "A segunda lei e a ligação gênica, com exercício identificado, sustentam a comparação de padrões de transmissão."
+    },
+    {
+      "id": "biologia-interacoes",
+      "suficiencia": "prevista",
+      "justificativa": "O contraste entre padrões alélicos é complementado por interação entre genes distintos."
+    },
+    {
+      "id": "biologia-heredogramas",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar no próprio heredograma a inferência de padrão autossômico ou ligado ao sexo."
+    },
+    {
+      "id": "biologia-sangue",
+      "suficiencia": "parcial",
+      "justificativa": "Os sistemas estão documentados. Verificar a relação entre alelos, antígenos e compatibilidade de hemácias."
+    },
+    {
+      "id": "biologia-aconselhamento",
+      "suficiencia": "parcial",
+      "justificativa": "A dimensão ética complementa a leitura sobre risco. Falta a distinção entre estimativa de probabilidade e diagnóstico."
+    },
+    {
+      "id": "biologia-clonagem",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam evidências para separar genoma nuclear, herança mitocondrial e fenótipo."
+    },
+    {
+      "id": "biologia-recombinante",
+      "suficiencia": "parcial",
+      "justificativa": "Falta verificar a discussão de implicações sociais e éticas além dos conceitos."
+    },
+    {
+      "id": "biologia-produtos",
+      "suficiencia": "parcial",
+      "justificativa": "O caso alimentar não abrange aplicações em medicamentos."
+    },
+    {
+      "id": "biologia-identificacao",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam comparações de perfis para outras finalidades, incluindo perícia."
+    },
+    {
+      "id": "biologia-bioetica",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam situações específicas para comparar benefícios e impactos ambientais de tecnologias."
+    },
+    {
+      "id": "biologia-evidencias",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir o papel dos fósseis e dos dados fisiológicos além das comparações anatômicas."
+    },
+    {
+      "id": "biologia-lamarck",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar uso e desuso, caracteres adquiridos e a distinção entre o modelo histórico e as explicações atuais."
+    },
+    {
+      "id": "biologia-darwin",
+      "suficiencia": "parcial",
+      "justificativa": "A seleção natural é explícita. Conferir o vínculo entre variação herdável e sucesso reprodutivo diferencial."
+    },
+    {
+      "id": "biologia-sintetica",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar exemplos que conectem mutação, recombinação e alteração de frequências alélicas."
+    },
+    {
+      "id": "biologia-diversidade",
+      "suficiencia": "parcial",
+      "justificativa": "A deriva tem recorte explícito. Falta verificar o contraste com fluxo gênico e seleção."
+    },
+    {
+      "id": "biologia-especiacao",
+      "suficiencia": "prevista",
+      "justificativa": "A distinção entre especiação alopátrica e simpátrica orienta a comparação da divergência com e sem barreira geográfica."
+    },
+    {
+      "id": "biologia-artificial",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar diversidade dos cultivos e consequências ambientais da domesticação."
+    },
+    {
+      "id": "biologia-humana",
+      "suficiencia": "parcial",
+      "justificativa": "O contexto dos primatas precisa de complemento sobre a diversificação dos hominínios e as evidências fósseis e genéticas."
+    },
+    {
+      "id": "biologia-classificacao",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar exemplos de caracteres compartilhados para identificar grandes linhagens."
+    },
+    {
+      "id": "biologia-filogenia",
+      "suficiencia": "parcial",
+      "justificativa": "A leitura de cladogramas requer complemento sobre evidências moleculares e revisão de hipóteses."
+    },
+    {
+      "id": "biologia-virus",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar a distinção entre material genético, organização acelular e dependência do hospedeiro."
+    },
+    {
+      "id": "biologia-protistas",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir nutrição e diversidade celular. O agrupamento didático não implica uma única linhagem evolutiva."
+    },
+    {
+      "id": "biologia-fungos",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar modos de nutrição e relações ecológicas além das características gerais."
+    },
+    {
+      "id": "biologia-tecidos",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar identificação visual dos tipos de tecido e o papel da matriz extracelular."
+    },
+    {
+      "id": "biologia-revestimento",
+      "suficiencia": "parcial",
+      "justificativa": "O conjunto explicita os dois tipos de tecido. Verificar como a arquitetura se relaciona com secreção, suporte e transporte."
+    },
+    {
+      "id": "biologia-excitaveis",
+      "suficiencia": "prevista",
+      "justificativa": "O recorte muscular explicita o sarcômero e o comando nervoso, e a segunda aula trata do tecido de comunicação."
+    },
+    {
+      "id": "biologia-plantas",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir a relação entre as novidades estruturais dos quatro grupos e a ocupação do ambiente terrestre."
+    },
+    {
+      "id": "biologia-vegetais",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar condução, preenchimento e localização dos tecidos em raiz, caule e folha."
+    },
+    {
+      "id": "biologia-seiva",
+      "suficiencia": "parcial",
+      "justificativa": "Xilema e floema estão explícitos. Confirmar transpiração e regulação das perdas."
+    },
+    {
+      "id": "biologia-tropismos",
+      "suficiencia": "parcial",
+      "justificativa": "O conjunto combina sinais, crescimento e fotoperíodo. Conferir dormência."
+    },
+    {
+      "id": "biologia-reproducao-vegetal",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam as angiospermas e a comparação de polinização e dispersão. Os três recortes permitem iniciar a sequência de ciclos."
+    },
+    {
+      "id": "biologia-animais",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar a relação entre plano corporal, desenvolvimento e segmentação."
+    },
+    {
+      "id": "biologia-invertebrados",
+      "suficiencia": "parcial",
+      "justificativa": "A muda exemplifica sustentação. Verificar alimentação e trocas gasosas entre diferentes filos."
+    },
+    {
+      "id": "biologia-vertebrados",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar reprodução, revestimento e regulação térmica nos dois ambientes."
+    },
+    {
+      "id": "biologia-ciclos",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar ciclos assexuados e a posição relativa de meiose e fecundação. A indicação é em português europeu."
+    },
+    {
+      "id": "biologia-reproducao-humana",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir gametogênese, regulação hormonal e fecundação em conjunto."
+    },
+    {
+      "id": "biologia-embriologia",
+      "suficiencia": "parcial",
+      "justificativa": "A sequência vai da fecundação à gastrulação. A passagem à organogênese exige verificação."
+    },
+    {
+      "id": "biologia-gestacao",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar trocas pela placenta e distinção entre gestações gemelares."
+    },
+    {
+      "id": "biologia-homeostase",
+      "suficiencia": "parcial",
+      "justificativa": "Falta verificar a aplicação dos mecanismos a respostas térmicas."
+    },
+    {
+      "id": "biologia-digestao",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir a sequência de secreções, ação enzimática e absorção."
+    },
+    {
+      "id": "biologia-ventilacao",
+      "suficiencia": "prevista",
+      "justificativa": "Anatomia e função do sistema são complementadas por hematose e transporte. Conferir o contraste entre fluxo de ar e difusão."
+    },
+    {
+      "id": "biologia-circulacao",
+      "suficiencia": "prevista",
+      "justificativa": "Os dois sistemas de transporte estão representados. Conferir a conexão da drenagem linfática com o equilíbrio de líquidos."
+    },
+    {
+      "id": "biologia-excrecao",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar as etapas da formação da urina no néfron e o controle de água e sais."
+    },
+    {
+      "id": "biologia-hormonios",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir o controle da glicemia como exemplo de retroalimentação."
+    },
+    {
+      "id": "biologia-nervoso",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar receptores sensoriais e integração das respostas."
+    },
+    {
+      "id": "biologia-locomocao",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam a ação conjunta de músculos, articulações e tendões e o controle nervoso do movimento."
+    },
+    {
+      "id": "biologia-defesas",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir barreiras e o contraste entre respostas inatas e adaptativas."
+    },
+    {
+      "id": "biologia-imunizacao",
+      "suficiencia": "prevista",
+      "justificativa": "O contraste entre vacinas e soros aparece com o sistema imune e as defesas naturais. Conferir duração e memória da resposta."
+    },
+    {
+      "id": "biologia-ecossistema",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir exemplos que relacionem fatores físicos e componentes vivos."
+    },
+    {
+      "id": "biologia-nicho",
+      "suficiencia": "prevista",
+      "justificativa": "A distinção entre espaço ocupado e papel ecológico pode ser trabalhada a partir do confronto dos dois conceitos."
+    },
+    {
+      "id": "biologia-populacoes",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir gráficos de densidade e efeitos de natalidade, mortalidade e migração."
+    },
+    {
+      "id": "biologia-relacoes",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir distinção entre relações dentro da espécie e entre espécies."
+    },
+    {
+      "id": "biologia-teias",
+      "suficiencia": "parcial",
+      "justificativa": "Falta verificar previsão de efeitos indiretos de mudanças na abundância."
+    },
+    {
+      "id": "biologia-sucessao",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir o contraste entre colonização inicial e reorganização após perturbação."
+    },
+    {
+      "id": "biologia-energia",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar pirâmides especificamente de energia, produtividade e perdas por respiração."
+    },
+    {
+      "id": "biologia-materia",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar o contraste entre reciclagem da matéria e fluxo de energia."
+    },
+    {
+      "id": "biologia-ciclo-agua",
+      "suficiencia": "parcial",
+      "justificativa": "A influência da vegetação na evapotranspiração, infiltração e escoamento exige complemento."
+    },
+    {
+      "id": "biologia-carbono",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar o balanço entre fotossíntese, respiração, decomposição e combustão."
+    },
+    {
+      "id": "biologia-nitrogenio",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar a ação dos microrganismos nas etapas entre atmosfera, solo e plantas."
+    },
+    {
+      "id": "biologia-biomas",
+      "suficiencia": "parcial",
+      "justificativa": "Cerrado, Caatinga e Pantanal são explícitos. Conferir Amazônia, Mata Atlântica e Pampa e a comparação de adaptações."
+    },
+    {
+      "id": "biologia-recursos",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar exemplos de extração, uso do solo e reaproveitamento e seus efeitos sociais."
+    },
+    {
+      "id": "biologia-clima",
+      "suficiencia": "parcial",
+      "justificativa": "Falta a passagem da intensificação do efeito estufa para as consequências sobre a biodiversidade."
+    },
+    {
+      "id": "biologia-desmatamento",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir alterações do escoamento e fragmentação de habitats."
+    },
+    {
+      "id": "biologia-eutrofizacao",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir o elo entre nutrientes, proliferação, decomposição e consumo de oxigênio."
+    },
+    {
+      "id": "biologia-restauracao",
+      "suficiencia": "parcial",
+      "justificativa": "Comparar proteção e restauração. Falta verificar o monitoramento por indicadores biológicos."
+    },
+    {
+      "id": "biologia-biodiversidade",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar corredores ecológicos e medidas para preservar a diversidade genética."
+    },
+    {
+      "id": "biologia-tecnologias",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar limites de uso, reciclagem e gestão de resíduos em diferentes contextos."
+    },
+    {
+      "id": "biologia-legislacao",
+      "suficiencia": "parcial",
+      "justificativa": "Apenas o sistema de unidades de conservação está explícito. Conferir normas vigentes sobre águas, vegetação, biodiversidade e participação social."
+    },
+    {
+      "id": "biologia-sustentabilidade",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir exemplos de produção, consumo e preservação de serviços ecossistêmicos para gerações futuras."
+    },
+    {
+      "id": "biologia-desenvolvimento",
+      "suficiencia": "parcial",
+      "justificativa": "O IDH está na leitura do PNUD. Falta análise conjunta de dados de pobreza, saúde e nutrição."
+    },
+    {
+      "id": "biologia-saneamento",
+      "suficiencia": "parcial",
+      "justificativa": "Os quatro componentes estão documentados na leitura da ANA. Conferir efeitos sobre a prevenção de doenças."
+    },
+    {
+      "id": "biologia-doencas",
+      "suficiencia": "parcial",
+      "justificativa": "A promoção da saúde é pertinente. Falta verificar o contraste de agravos e a leitura de incidência e prevalência."
+    },
+    {
+      "id": "biologia-infeccoes",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar exemplos de transmissão e medidas coletivas nos dois grupos. A leitura sobre dengue cobre apenas um caso."
+    },
+    {
+      "id": "biologia-cronicas",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam fatores ambientais e hereditários e comparação entre diabetes e doenças cardiovasculares."
+    },
+    {
+      "id": "biologia-ist",
+      "suficiencia": "parcial",
+      "justificativa": "A prevenção do HIV tem suporte institucional. Faltam outros agentes e o contraste entre infecção e sintomas."
+    },
+    {
+      "id": "biologia-substancias",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar o estudo dos efeitos biológicos e das ações coletivas de prevenção."
+    },
+    {
+      "id": "biologia-adolescencia",
+      "suficiencia": "parcial",
+      "justificativa": "Falta conferir planejamento reprodutivo, contracepção e acesso às redes de apoio."
+    },
+    {
+      "id": "biologia-habitos",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar a interpretação de fatores sociais, obesidade e acesso à alimentação adequada."
+    },
+    {
+      "id": "biologia-violencia",
+      "suficiencia": "parcial",
+      "justificativa": "Falta verificar a leitura de indicadores e a discussão de prevenção de lesões."
+    },
+    {
+      "id": "biologia-parasitos",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar a leitura de ciclos e a distinção entre hospedeiro, reservatório e vetor."
+    },
+    {
+      "id": "biologia-protozooses",
+      "suficiencia": "parcial",
+      "justificativa": "Os casos específicos não cobrem a comparação entre malária, doença de Chagas e amebíase."
+    },
+    {
+      "id": "biologia-verminoses",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar o contraste com ascaridíase e as relações com saneamento e prevenção."
     }
   ],
   "eixos": [
