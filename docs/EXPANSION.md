@@ -13,7 +13,7 @@ A interface, os IDs globais, o progresso e o seletor permitem reutilização. An
 ## O que precisa de adaptação
 
 - A edição marcada como curricular rege a navegação. Os lotes usam IDs de eixo, inclusive para nomes iguais em disciplinas distintas. Preservar a marca de vigência ao acrescentar históricas.
-- O extrator atual espera nomes de arquivos do segundo dia, caderno 7 e reconhece as faixas de Matemática e Natureza pela capa. Novos formatos exigem conferir identificação, intervalos, colunas e localizadores. Não copiar o catálogo, as rotas ou a lógica de progresso. O validador aceita uma referência por edição, modalidade, dia e tipo, respostas A–E ou anulação. Provas discursivas, cadernos alternativos e opções de língua exigem contrato e testes próprios.
+- O extrator reconhece pela capa as faixas de Matemática e Natureza no segundo dia (azul 7) e de Humanas no primeiro (azul 1). Novos formatos exigem conferir identificação, intervalos, colunas e localizadores. Não copiar o catálogo, as rotas ou a lógica de progresso. O validador aceita uma referência por edição, modalidade, dia e tipo, respostas A–E ou anulação. Provas discursivas, cadernos alternativos e opções de língua exigem contrato e testes próprios.
 - O compositor recorta regiões e a camada textual usa fontes PDF básicas. Validar símbolos, notação científica e quebras antes de liberar comentários. A seleção combinada foi testada com outra origem simulada. Ainda não há segundo vestibular real indexado.
 
 ## Matemática de 2009 a 2021
@@ -27,3 +27,7 @@ Testar uma prova e chave por padrão antes do lote. Registrar hashes e retifica�
 Os [225 itens de Natureza](../research/enem/09c-distribuicao.md) já apontam para os cinco pares de prova e gabarito. Para uma nova disciplina, filtre os pareceres anuais pelo rótulo em `disciplinas`, inclusive nas fichas já classificadas. Use o ID para localizar o registro em `questoes`. Só após a auditoria curricular associe tópicos, conforme a [metodologia](QUESTION_CURATION.md). Mantenha os pareceres de cada área no inventário se os estados de revisão divergirem. O estado global indica se já existe uma classificação utilizável.
 
 Na primeira classificação fora de Física, generalize a asserção de prefixo em `tests/test_natureza.py` para conferir a disciplina real de cada tópico contra a triagem. Atualize os totais de regressão, confira filtros com e sem secundários e preserve a unicidade da resposta por questão. Sem classificação suficiente, mantenha o item fora das listas da respectiva disciplina.
+
+## Ciências Humanas
+
+Reutilizar a área `ciencias-humanas`, os seis descritores de competência, as 30 habilidades e os 48 objetos do anexo 4. Verificar primeiro o [inventário de História](../research/enem/historia-2026.md). A existência de um vínculo histórico não dispensa a revisão do escopo para outra disciplina. Para uma nova abordagem, criar apenas o tópico disciplinar necessário e o vínculo ao objeto existente. Ao mapear uma reserva, atualizar seu estado e retirar a justificativa de pendência. Manter a cobertura independente de cada disciplina e reconferir o recorte de História.
