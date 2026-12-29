@@ -61,6 +61,41 @@ def conferir_banco(pagina):
     assert not itens
 
 
+def conferir_curriculo(pagina, base):
+    localizar = pagina.locator
+    pagina.goto(base + "/enem/")
+    totais = localizar("main [data-total]")
+    expect(totais).to_have_text(["0"] * 4)
+    localizar('main [href="/enem/biologia/"]').press("Enter")
+    expect(localizar("h1")).to_have_text("Biologia")
+    expect(localizar("main details")).to_have_count(24)
+    expect(localizar("main [data-topico]")).to_have_count(119)
+    localizar("main summary").first.press("Enter")
+    assert not localizar("main details").first.evaluate("e => e.open")
+    localizar("main details").evaluate_all("grupos => grupos.forEach(g => g.open = true)")
+    pagina.evaluate("document.documentElement.style.fontSize = '200%'")
+    conferir_largura(pagina)
+    localizar('[value="biologia-fotossintese"]').press("Space")
+    localizar("#topico-biologia-fotossintese").press("Enter")
+    pagina.reload()
+    controle = localizar("main [data-topico]")
+    expect(controle).to_be_checked()
+    localizar("main summary").last.press("Enter")
+    pagina.evaluate("document.documentElement.style.fontSize = '200%'")
+    conferir_largura(pagina)
+    pagina.goto(base + "/enem/")
+    expect(totais).to_have_text(["0", "0", "0", "1"])
+    for rota in ("matematica/proporcoes", "fisica/fisica-radiacao", "quimica/quimica-fissao"):
+        pagina.goto(f"{base}/enem/{rota}/")
+        controle.press("Space")
+    pagina.goto(base + "/enem/")
+    expect(totais).to_have_text(["1"] * 4)
+    pagina.goto(base + "/enem/biologia/biologia-fotossintese/")
+    controle.press("Space")
+    pagina.goto(base + "/enem/")
+    expect(totais).to_have_text(["1", "1", "1", "0"])
+
+
 def exercitar(pagina, base):
     pagina.goto(base + "/listas/")
     localizar = pagina.locator
@@ -148,6 +183,10 @@ def testar(base):
         pagina.on("pageerror", lambda erro: erros.append(str(erro)))
         for largura, altura in TELAS:
             pagina.set_viewport_size(dict(width=largura, height=altura))
+            # Isolar o progresso do perfil temporário entre as larguras.
+            perfil = navegador.new_context(locale="pt-BR", viewport=pagina.viewport_size)
+            conferir_curriculo(perfil.new_page(), base)
+            perfil.close()
             exercitar(pagina, base)
             print(largura, "px OK")
 
