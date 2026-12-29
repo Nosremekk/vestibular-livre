@@ -59,4 +59,8 @@
 
 ## 11A — Currículo de Biologia
 
-[Auditoria e navegação de Biologia](reports/11a-biologia.md) com 71 unidades mapeadas e 119 tópicos. O [roteiro de pesquisa](../research/enem/11a-topicos.md) está pronto para a pesquisa externa de aulas em 11B. Os 86 itens da triagem permanecem sem classificação temática de Biologia.
+[Auditoria e navegação de Biologia](reports/11a-biologia.md) com 71 unidades mapeadas e 119 tópicos. O [roteiro de pesquisa](../research/enem/11a-topicos.md) está pronto para a pesquisa externa de aulas em 11B. A 11A reservou 86 itens para revisão.
+
+## 11B a 11E — Materiais e prática de Biologia
+
+A [curadoria parcial](reports/11c-curadoria-biologia.md) avaliou 12 possibilidades de reutilização. A revisão do lote externo depende do arquivo da 11B. A [classificação](reports/11d-questoes-biologia.md) oferece 71 itens principais e quatro com vínculo secundário. A [validação das cinco listas](reports/11e-listas-biologia.md) inclui filtros das quatro disciplinas, impressão e distribuição estática.
