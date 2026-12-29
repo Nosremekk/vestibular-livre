@@ -53996,6 +53996,76 @@
         "enem-2025-regular-dia2-azul-93",
         "enem-2026-regular-dia2-azul-96"
       ]
+    },
+    {
+      "id": "historia-brasil",
+      "nome": "Brasil colonial, escravidão e Império",
+      "questoes": [
+        "enem-2023-regular-dia1-azul-63",
+        "enem-2026-regular-dia1-azul-58",
+        "enem-2026-regular-dia1-azul-87",
+        "enem-2025-regular-dia1-azul-83",
+        "enem-2022-regular-dia1-azul-66",
+        "enem-2025-regular-dia1-azul-58",
+        "enem-2022-regular-dia1-azul-54",
+        "enem-2024-regular-dia1-azul-64"
+      ]
+    },
+    {
+      "id": "historia-republica",
+      "nome": "Brasil republicano e disputas políticas",
+      "questoes": [
+        "enem-2024-regular-dia1-azul-49",
+        "enem-2026-regular-dia1-azul-81",
+        "enem-2022-regular-dia1-azul-81",
+        "enem-2025-regular-dia1-azul-64",
+        "enem-2023-regular-dia1-azul-80",
+        "enem-2023-regular-dia1-azul-70",
+        "enem-2026-regular-dia1-azul-65",
+        "enem-2024-regular-dia1-azul-81"
+      ]
+    },
+    {
+      "id": "historia-poder",
+      "nome": "Poder, religião e revoluções",
+      "questoes": [
+        "enem-2025-regular-dia1-azul-87",
+        "enem-2022-regular-dia1-azul-63",
+        "enem-2026-regular-dia1-azul-62",
+        "enem-2025-regular-dia1-azul-69",
+        "enem-2022-regular-dia1-azul-85",
+        "enem-2024-regular-dia1-azul-75",
+        "enem-2026-regular-dia1-azul-73",
+        "enem-2023-regular-dia1-azul-86"
+      ]
+    },
+    {
+      "id": "historia-conflitos",
+      "nome": "Imperialismo e conflitos contemporâneos",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-77",
+        "enem-2025-regular-dia1-azul-90",
+        "enem-2023-regular-dia1-azul-51",
+        "enem-2025-regular-dia1-azul-52",
+        "enem-2026-regular-dia1-azul-69",
+        "enem-2023-regular-dia1-azul-62",
+        "enem-2025-regular-dia1-azul-71",
+        "enem-2024-regular-dia1-azul-85"
+      ]
+    },
+    {
+      "id": "historia-identidades",
+      "nome": "Povos, identidades e patrimônio",
+      "questoes": [
+        "enem-2023-regular-dia1-azul-74",
+        "enem-2025-regular-dia1-azul-73",
+        "enem-2026-regular-dia1-azul-66",
+        "enem-2022-regular-dia1-azul-75",
+        "enem-2026-regular-dia1-azul-55",
+        "enem-2023-regular-dia1-azul-50",
+        "enem-2024-regular-dia1-azul-56",
+        "enem-2026-regular-dia1-azul-79"
+      ]
     }
   ],
   "revisoesMateriais": [

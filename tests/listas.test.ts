@@ -122,7 +122,11 @@ test('seleção de Natureza combina áreas, eixos, anos e vínculos sem duplica�
   })
   assert.deepEqual(restrito.map(i => i.id), ['enem-2025-regular-dia2-azul-122'])
   const quimica = filtrar(banco, { disciplinas: ['quimica'] })
-  assert.equal(banco.listas.length, 17)
+  assert.equal(banco.listas.length, 22)
+  const historia = filtrar(banco, { disciplinas: ['historia'] })
+  const humanas = banco.listas.filter(l => l.id.startsWith('historia-'))
+  assert.equal(humanas.length, 5)
+  assert.equal(new Set(humanas.flatMap(l => l.questoes)).size, 40)
   const biologia = filtrar(banco, { disciplinas: ['biologia'] })
   const bio = banco.listas.filter(l => l.id.startsWith('biologia-'))
   assert.equal(bio.length, 5)
@@ -132,7 +136,8 @@ test('seleção de Natureza combina áreas, eixos, anos e vínculos sem duplica�
   assert.equal(new Set(novas.flatMap(l => l.questoes)).size, 32)
   for (const l of banco.listas) {
     assert.equal(l.questoes.length, 8)
-    const base = l.id.startsWith('biologia-') ? biologia
+    const base = l.id.startsWith('historia-') ? historia
+      : l.id.startsWith('biologia-') ? biologia
       : l.id.startsWith('quimica-') ? quimica : l.id.startsWith('fisica-') ? fisica : matematica
     assert.ok(l.questoes.every(id => base.some(q => q.id === id)))
   }
