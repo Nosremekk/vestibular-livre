@@ -1,0 +1,1558 @@
+[
+  {
+    "id": "enem-2022-regular-dia2-azul-92",
+    "ano": 2022,
+    "numero": 92,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-92-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Controle de vetores de parasitoses.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-98",
+    "ano": 2022,
+    "numero": 98,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-98-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Expressão gênica na terapia.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-99",
+    "ano": 2022,
+    "numero": 99,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-99-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Competição e invasão biológica.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-102",
+    "ano": 2022,
+    "numero": 102,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-102-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Transcrição reversa do RNA viral.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-104",
+    "ano": 2022,
+    "numero": 104,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-104-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Transporte de oxigênio pela hemoglobina.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-110",
+    "ano": 2022,
+    "numero": 110,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-110-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Estratégias reprodutivas de anfíbios.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-114",
+    "ano": 2022,
+    "numero": 114,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-114-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Osmose em célula vegetal.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-118",
+    "ano": 2022,
+    "numero": 118,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-118-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Função dos hormônios sexuais.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-120",
+    "ano": 2022,
+    "numero": 120,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-120-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Temperatura e estrutura enzimática.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-121",
+    "ano": 2022,
+    "numero": 121,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-121-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Diferenças entre processos celulares de fungos e bactérias.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-122",
+    "ano": 2022,
+    "numero": 122,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-122-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Interferência na coagulação sanguínea.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-125",
+    "ano": 2022,
+    "numero": 125,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-125-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Inativação do cromossomo X.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-127",
+    "ano": 2022,
+    "numero": 127,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-127-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Gradiente de prótons na respiração.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-129",
+    "ano": 2022,
+    "numero": 129,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-129-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia",
+      "quimica"
+    ],
+    "motivoTriagem": "Relacionar o ciclo microbiano do nitrogênio à protonação em meio ácido.",
+    "estadoNoCatalogo": "classificada"
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-130",
+    "ano": 2022,
+    "numero": 130,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-130-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Sensibilidade dos fotorreceptores.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-132",
+    "ano": 2022,
+    "numero": 132,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-132-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Competição entre vírus e bactéria no vetor.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia2-azul-133",
+    "ano": 2022,
+    "numero": 133,
+    "fonte": {
+      "documento": "enem-2022-regular-dia2-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia2-azul-133-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Reação imune contra tecidos próprios.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-91",
+    "ano": 2023,
+    "numero": 91,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-91-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Disponibilidade de alimento para polinizadores.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-92",
+    "ano": 2023,
+    "numero": 92,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-92-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Deficiência de ferro na formação de hemoglobina.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-95",
+    "ano": 2023,
+    "numero": 95,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-95-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Metabolismo aeróbico dos músculos vermelhos.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-97",
+    "ano": 2023,
+    "numero": 97,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-97-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Etileno na maturação de frutos.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-98",
+    "ano": 2023,
+    "numero": 98,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-98-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Produtos da fotossíntese nos cloroplastos.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-99",
+    "ano": 2023,
+    "numero": 99,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-99-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Via de transmissão da leishmaniose.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-101",
+    "ano": 2023,
+    "numero": 101,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-101-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Regressão do corpo lúteo e regulação hormonal.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-103",
+    "ano": 2023,
+    "numero": 103,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-103-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Independência da água na fecundação vegetal.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-105",
+    "ano": 2023,
+    "numero": 105,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-105-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Transporte de seiva pelo floema.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-106",
+    "ano": 2023,
+    "numero": 106,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-106-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Tradução de RNA mensageiro vacinal.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-107",
+    "ano": 2023,
+    "numero": 107,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-107-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Ação de enzimas acrossomais.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-115",
+    "ano": 2023,
+    "numero": 115,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-115-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Acúmulo vegetal de contaminantes.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-116",
+    "ano": 2023,
+    "numero": 116,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-116-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Papel dos decompositores no ciclo do nitrogênio.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-125",
+    "ano": 2023,
+    "numero": 125,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-125-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Segregação cromossômica na trissomia.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-127",
+    "ano": 2023,
+    "numero": 127,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-127-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia",
+      "quimica"
+    ],
+    "motivoTriagem": "Relacionar bloqueio das transferências de elétrons ao acúmulo de cofator reduzido na respiração.",
+    "estadoNoCatalogo": "classificada"
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-129",
+    "ano": 2023,
+    "numero": 129,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-129-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia",
+      "quimica"
+    ],
+    "motivoTriagem": "Cruzar lipossolubilidade e composição dos fluidos biológicos.",
+    "estadoNoCatalogo": "classificada"
+  },
+  {
+    "id": "enem-2023-regular-dia2-azul-134",
+    "ano": 2023,
+    "numero": 134,
+    "fonte": {
+      "documento": "enem-2023-regular-dia2-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia2-azul-134-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Origem cromossômica de micronúcleos.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-95",
+    "ano": 2024,
+    "numero": 95,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-95-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Identificação de genes transcritos.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-98",
+    "ano": 2024,
+    "numero": 98,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-98-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Evolução dos anexos embrionários.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-102",
+    "ano": 2024,
+    "numero": 102,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-102-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Desnaturação térmica de enzimas do alimento.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-103",
+    "ano": 2024,
+    "numero": 103,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-103-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Desenvolvimento do tubo polínico.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-104",
+    "ano": 2024,
+    "numero": 104,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-104-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Alteração ambiental e vetores de doenças.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-105",
+    "ano": 2024,
+    "numero": 105,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-105-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia",
+      "quimica"
+    ],
+    "motivoTriagem": "Relacionar afinidade de poluentes apolares ao acúmulo em tecido lipídico.",
+    "estadoNoCatalogo": "classificada"
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-107",
+    "ano": 2024,
+    "numero": 107,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-107-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia",
+      "quimica"
+    ],
+    "motivoTriagem": "Relacionar a acidez requerida pela síntese à fisiologia digestiva.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-108",
+    "ano": 2024,
+    "numero": 108,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-108-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Sucessão de comunidades.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-109",
+    "ano": 2024,
+    "numero": 109,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-109-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Metabolismo das fibras musculares.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-110",
+    "ano": 2024,
+    "numero": 110,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-110-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Mimetismo e predação.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-111",
+    "ano": 2024,
+    "numero": 111,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-111-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Muda do exoesqueleto.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-112",
+    "ano": 2024,
+    "numero": 112,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-112-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Herança recessiva ligada ao X.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-113",
+    "ano": 2024,
+    "numero": 113,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-113-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia",
+      "quimica"
+    ],
+    "motivoTriagem": "Reconhecer no ciclo biológico a transformação redox análoga à nitrificação.",
+    "estadoNoCatalogo": "classificada"
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-115",
+    "ano": 2024,
+    "numero": 115,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-115-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Citoesqueleto e formação de pseudópodes.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-117",
+    "ano": 2024,
+    "numero": 117,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-117-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Comunicação reprodutiva de anfíbios.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-120",
+    "ano": 2024,
+    "numero": 120,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-120-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Proliferação de linfócitos e neoplasia.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-124",
+    "ano": 2024,
+    "numero": 124,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-124-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Dependência de oxigênio em culturas.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-126",
+    "ano": 2024,
+    "numero": 126,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-126-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Reconhecimento de antígenos na vacinação.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia2-azul-134",
+    "ano": 2024,
+    "numero": 134,
+    "fonte": {
+      "documento": "enem-2024-regular-dia2-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia2-azul-134-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Remoção de metais por fitoextração.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-92",
+    "ano": 2025,
+    "numero": 92,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-92-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Transferência gênica e metabolismo.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-93",
+    "ano": 2025,
+    "numero": 93,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-93-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Impermeabilização de penas por secreção.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-96",
+    "ano": 2025,
+    "numero": 96,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-96-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Origem alimentar das toxinas.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-97",
+    "ano": 2025,
+    "numero": 97,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-97-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Resposta imune induzida por antígeno.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-98",
+    "ano": 2025,
+    "numero": 98,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-98-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Competição com espécie invasora.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-99",
+    "ano": 2025,
+    "numero": 99,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-99-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Adaptações a biomas secos.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-101",
+    "ano": 2025,
+    "numero": 101,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-101-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Reflexo pupilar na baixa iluminação.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-102",
+    "ano": 2025,
+    "numero": 102,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-102-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Prevenção da intoxicação por toxina visceral.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-103",
+    "ano": 2025,
+    "numero": 103,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-103-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Função de organelas na digestão intracelular.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-104",
+    "ano": 2025,
+    "numero": 104,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-104-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Fixação de carbono por vegetais.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-105",
+    "ano": 2025,
+    "numero": 105,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-105-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia",
+      "quimica"
+    ],
+    "motivoTriagem": "Relacionar aquecimento à solubilidade de oxigênio e ao impacto na vida aquática.",
+    "estadoNoCatalogo": "classificada"
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-107",
+    "ano": 2025,
+    "numero": 107,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-107-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Herança de padrões fenotípicos.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-111",
+    "ano": 2025,
+    "numero": 111,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-111-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Eutrofização por excesso de nutrientes.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-112",
+    "ano": 2025,
+    "numero": 112,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-112-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Vitamina A e visão.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-116",
+    "ano": 2025,
+    "numero": 116,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-116-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Sucessão e espécies pioneiras.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-123",
+    "ano": 2025,
+    "numero": 123,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-123-gabarito",
+    "situacao": "anulada",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Papel da água na fotossíntese oxigênica.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia2-azul-129",
+    "ano": 2025,
+    "numero": 129,
+    "fonte": {
+      "documento": "enem-2025-regular-dia2-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia2-azul-129-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Associação entre agentes biológicos e doenças.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-93",
+    "ano": 2026,
+    "numero": 93,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-93-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Fixação bacteriana do nitrogênio.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-96",
+    "ano": 2026,
+    "numero": 96,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-96-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Adaptação do tegumento ao meio terrestre.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-102",
+    "ano": 2026,
+    "numero": 102,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-102-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia",
+      "quimica"
+    ],
+    "motivoTriagem": "Relacionar emissões de combustão do etanol e incorporação do carbono por fotossíntese.",
+    "estadoNoCatalogo": "classificada"
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-103",
+    "ano": 2026,
+    "numero": 103,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-103-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Vantagem agrícola da transgenia.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-107",
+    "ano": 2026,
+    "numero": 107,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-107-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Seleção de organismo bioindicador.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-109",
+    "ano": 2026,
+    "numero": 109,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-109-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Variabilidade individual como substrato da seleção natural.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-117",
+    "ano": 2026,
+    "numero": 117,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-117-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Metabolismo microbiano e fonte de carbono.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-118",
+    "ano": 2026,
+    "numero": 118,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-118-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Origem embrionária de gêmeos.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-120",
+    "ano": 2026,
+    "numero": 120,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-120-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Produtos do metabolismo anaeróbio.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-123",
+    "ano": 2026,
+    "numero": 123,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-123-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Epistasia no controle da pigmentação.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-124",
+    "ano": 2026,
+    "numero": 124,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-124-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Remoção de meristema apical.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-126",
+    "ano": 2026,
+    "numero": 126,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-126-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Origem nuclear do genótipo em clonagem.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-128",
+    "ano": 2026,
+    "numero": 128,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-128-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Manejo sustentável do estoque pesqueiro.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-129",
+    "ano": 2026,
+    "numero": 129,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-129-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Monitoramento de endemismo e biodiversidade.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-130",
+    "ano": 2026,
+    "numero": 130,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-130-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Locais de desenvolvimento das larvas.",
+    "estadoNoCatalogo": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia2-azul-131",
+    "ano": 2026,
+    "numero": 131,
+    "fonte": {
+      "documento": "enem-2026-regular-dia2-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia2-azul-131-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "biologia"
+    ],
+    "motivoTriagem": "Produção de anticorpos na memória imune.",
+    "estadoNoCatalogo": "pendente"
+  }
+]
