@@ -275,6 +275,176 @@
         "cor": "azul",
         "retificacoes": "Sem indicação de retificação deste documento na página da edição consultada."
       }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-prova",
+      "nome": "ENEM 2022 — Prova do 1º dia, caderno 1 azul (aplicação regular)",
+      "orgao": "Inep",
+      "edicao": "enem-2022",
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2022_PV_impresso_D1_CD1.pdf",
+      "consulta": "2026-12-29",
+      "sha256": "4aafd3567873578507f2bd47970c71d701c3db776654188b7d597e7284303adc",
+      "caderno": {
+        "tipo": "prova",
+        "modalidade": "regular",
+        "dia": 1,
+        "numero": 1,
+        "cor": "azul",
+        "retificacoes": "Sem indicação de retificação no inventário da etapa 12A."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-gabarito",
+      "nome": "ENEM 2022 — Gabarito do 1º dia, caderno 1 azul (aplicação regular)",
+      "orgao": "Inep",
+      "edicao": "enem-2022",
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2022_GB_impresso_D1_CD1.pdf",
+      "consulta": "2026-12-29",
+      "sha256": "023dda43b3b4e7b275d7155d9d856451dc14d607f891601c65f9a0fcc3c8ed7e",
+      "caderno": {
+        "tipo": "gabarito",
+        "modalidade": "regular",
+        "dia": 1,
+        "numero": 1,
+        "cor": "azul",
+        "retificacoes": "Sem indicação de retificação no inventário da etapa 12A."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-prova",
+      "nome": "ENEM 2023 — Prova do 1º dia, caderno 1 azul (aplicação regular)",
+      "orgao": "Inep",
+      "edicao": "enem-2023",
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2023_PV_impresso_D1_CD1.pdf",
+      "consulta": "2026-12-29",
+      "sha256": "8f0f7ff3ae3bdf64754fdc48d7c79bad696b053f80d3083373580dc48b484fc8",
+      "caderno": {
+        "tipo": "prova",
+        "modalidade": "regular",
+        "dia": 1,
+        "numero": 1,
+        "cor": "azul",
+        "retificacoes": "Sem indicação de retificação no inventário da etapa 12A."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-gabarito",
+      "nome": "ENEM 2023 — Gabarito do 1º dia, caderno 1 azul (aplicação regular)",
+      "orgao": "Inep",
+      "edicao": "enem-2023",
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2023_GB_impresso_D1_CD1.pdf",
+      "consulta": "2026-12-29",
+      "sha256": "d01f0ca9e0855b69428cf0942585259d046a2d63706568fa73a1efefb760d5c1",
+      "caderno": {
+        "tipo": "gabarito",
+        "modalidade": "regular",
+        "dia": 1,
+        "numero": 1,
+        "cor": "azul",
+        "retificacoes": "Sem indicação de retificação no inventário da etapa 12A."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-prova",
+      "nome": "ENEM 2024 — Prova do 1º dia, caderno 1 azul (aplicação regular)",
+      "orgao": "Inep",
+      "edicao": "enem-2024",
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D1_CD1.pdf",
+      "consulta": "2026-12-29",
+      "sha256": "b0adc1dc79a002aba36f725f1ef792cf53e47ff75ee012638ef34a4e6fbb18f5",
+      "caderno": {
+        "tipo": "prova",
+        "modalidade": "regular",
+        "dia": 1,
+        "numero": 1,
+        "cor": "azul",
+        "retificacoes": "Sem indicação de retificação no inventário da etapa 12A."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-gabarito",
+      "nome": "ENEM 2024 — Gabarito do 1º dia, caderno 1 azul (aplicação regular)",
+      "orgao": "Inep",
+      "edicao": "enem-2024",
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D1_CD1.pdf",
+      "consulta": "2026-12-29",
+      "sha256": "673d3d060156d6ad610ecf96c3dd0b8c61f361e16c57860c4ca5b5fecc8be050",
+      "caderno": {
+        "tipo": "gabarito",
+        "modalidade": "regular",
+        "dia": 1,
+        "numero": 1,
+        "cor": "azul",
+        "retificacoes": "Sem indicação de retificação no inventário da etapa 12A."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-prova",
+      "nome": "ENEM 2025 — Prova do 1º dia, caderno 1 azul (aplicação regular)",
+      "orgao": "Inep",
+      "edicao": "enem-2025",
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_PV_impresso_D1_CD1.pdf",
+      "consulta": "2026-12-29",
+      "sha256": "a0f19f878d4ef3ba94c3e0f5ef9e57c13fb046d4bb362f72651898b473ddb7c8",
+      "caderno": {
+        "tipo": "prova",
+        "modalidade": "regular",
+        "dia": 1,
+        "numero": 1,
+        "cor": "azul",
+        "retificacoes": "Sem indicação de retificação no inventário da etapa 12A."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-gabarito",
+      "nome": "ENEM 2025 — Gabarito do 1º dia, caderno 1 azul (aplicação regular)",
+      "orgao": "Inep",
+      "edicao": "enem-2025",
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_GB_impresso_D1_CD1.pdf",
+      "consulta": "2026-12-29",
+      "sha256": "583ac1950cd1927c42c971c270f96c0e33816844084fd5866a13bf94d8e08a81",
+      "caderno": {
+        "tipo": "gabarito",
+        "modalidade": "regular",
+        "dia": 1,
+        "numero": 1,
+        "cor": "azul",
+        "retificacoes": "Sem indicação de retificação no inventário da etapa 12A."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-prova",
+      "nome": "ENEM 2026 — Prova do 1º dia, caderno 1 azul (aplicação regular)",
+      "orgao": "Inep",
+      "edicao": "enem-2026",
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2026_PV_impresso_D1_CD1.pdf",
+      "consulta": "2026-12-29",
+      "sha256": "a3619d4d70cf62e47c07a5b53d3319de8b34d5766a90e0e690db5a2c2647d9ea",
+      "caderno": {
+        "tipo": "prova",
+        "modalidade": "regular",
+        "dia": 1,
+        "numero": 1,
+        "cor": "azul",
+        "retificacoes": "Sem indicação de retificação no inventário da etapa 12A."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-gabarito",
+      "nome": "ENEM 2026 — Gabarito do 1º dia, caderno 1 azul (aplicação regular)",
+      "orgao": "Inep",
+      "edicao": "enem-2026",
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2026_GB_impresso_D1_CD1.pdf",
+      "consulta": "2026-12-29",
+      "sha256": "fa646f7a4ba5a43e1202f720572092b70d225eca420bed891153e93c3f6c887e",
+      "caderno": {
+        "tipo": "gabarito",
+        "modalidade": "regular",
+        "dia": 1,
+        "numero": 1,
+        "cor": "azul",
+        "retificacoes": "Sem indicação de retificação no inventário da etapa 12A."
+      }
     }
   ],
   "competencias": [
@@ -43379,6 +43549,3388 @@
         ],
         "justificativa": "Interpretar o fluxo de elétrons na célula a combustível e combinar as transformações dos eletrodos em uma equação global."
       }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-46",
+      "numero": 46,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar leitura do clima e paisagem da Caatinga. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-47",
+      "numero": 47,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar a função política da linguagem na convivência. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-48",
+      "numero": 48,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer discriminação estrutural no episódio cotidiano. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-49",
+      "numero": 49,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Inferir o efeito da impermeabilização sobre o ciclo da água. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-50",
+      "numero": 50,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-borracha",
+        "secundarios": [],
+        "justificativa": "Confrontar a integração ferroviária na Amazônia da borracha com o custo humano das obras."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-51",
+      "numero": 51,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Localizar a produção em redes econômicas dispersas. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-52",
+      "numero": 52,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar abastecimento urbano à produção rural. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-53",
+      "numero": 53,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-genero",
+        "secundarios": [
+          "historia-segundo-reinado"
+        ],
+        "justificativa": "Examinar a mudança das práticas de leitura e escrita das mulheres na sociedade imperial."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-54",
+      "numero": 54,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-segundo-reinado",
+        "secundarios": [
+          "historia-direitos"
+        ],
+        "justificativa": "Situar a ação coletiva dos caixeiros na crise da legitimidade monárquica."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-55",
+      "numero": 55,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Associar salinização e drenagem na agricultura irrigada. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-56",
+      "numero": 56,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar exclusão no acesso ao ensino remoto. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-57",
+      "numero": 57,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer a disciplina dos corpos como mecanismo de poder. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-58",
+      "numero": 58,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-patrimonio",
+        "secundarios": [],
+        "justificativa": "Comparar a construção de lugares de devoção e práticas populares de religiosidade no Brasil."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-59",
+      "numero": 59,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar a função da compra pública na agricultura familiar. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-60",
+      "numero": 60,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Analisar reciprocidade mediada por tecnologias digitais. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-61",
+      "numero": 61,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar automação à substituição de trabalho humano. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-62",
+      "numero": 62,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer o regime tarifário do bloco econômico. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-63",
+      "numero": 63,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-poder-medieval",
+        "secundarios": [
+          "historia-fontes"
+        ],
+        "justificativa": "Distinguir dever da realeza cristã e representação da caridade nas fontes da Alta Idade Média.",
+        "ambiguidade": "Evitar projetar o senhorio feudal tardio no século VI."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-64",
+      "numero": 64,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar vulcanismo e formação de solos. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-65",
+      "numero": 65,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar o extremo da violência de gênero. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-66",
+      "numero": 66,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-genero",
+        "secundarios": [],
+        "justificativa": "Comparar discursos sobre educação feminina e igualdade no Senado imperial."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-67",
+      "numero": 67,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar a mobilização por moradia como reivindicação de direito. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-68",
+      "numero": 68,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Inferir uma estratégia econômica da distribuição espacial de interesses estratégicos. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-69",
+      "numero": 69,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer o uso geopolítico da identidade linguística. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-70",
+      "numero": 70,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Cruzar indicadores de desigualdade por raça e gênero. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-71",
+      "numero": 71,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aplicar um princípio de legitimidade política a eleições. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-72",
+      "numero": 72,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar deslocamento cotidiano casa-trabalho. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-73",
+      "numero": 73,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-socialismo",
+        "secundarios": [
+          "historia-memoria"
+        ],
+        "justificativa": "Explicar o calendário de mobilização operária como construção de identidade do movimento."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-74",
+      "numero": 74,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar a incidência solar em função da cobertura de nuvens. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-75",
+      "numero": 75,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-patrimonio",
+        "secundarios": [
+          "historia-indigenas"
+        ],
+        "justificativa": "Ler a memória coletiva dos Kambeba na relação cultural com o rio."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-76",
+      "numero": 76,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Analisar o trabalho na produção do espaço do açude. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-77",
+      "numero": 77,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-imperialismo",
+        "secundarios": [],
+        "justificativa": "Explicar a medicina colonial em função dos interesses econômicos imperiais."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-78",
+      "numero": 78,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Calcular a escala de representação do trajeto. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-79",
+      "numero": 79,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-fontes",
+        "secundarios": [],
+        "justificativa": "Interpretar uma peça de museu como testemunho das práticas de quem a produziu."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-80",
+      "numero": 80,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-cidadania-antiga",
+        "secundarios": [],
+        "justificativa": "Vincular o ensino sofista da retórica à participação pública na pólis."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-81",
+      "numero": 81,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-estado-novo",
+        "secundarios": [
+          "historia-midia"
+        ],
+        "justificativa": "Inferir do decreto o controle estatal da comunicação durante o Estado Novo."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-82",
+      "numero": 82,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Associar distribuição de rochas e potencial mineral. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-83",
+      "numero": 83,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer a ausência de vínculo jurídico de nacionalidade. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-84",
+      "numero": 84,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Comparar concepções da sensibilidade como fonte de saber. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-85",
+      "numero": 85,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-reformas",
+        "secundarios": [],
+        "justificativa": "Analisar a imposição de normas pela Inquisição na época moderna.",
+        "ambiguidade": "O foco é o poder disciplinador religioso, sem pressupor que o tribunal surgiu na Reforma."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-86",
+      "numero": 86,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Distinguir uma explicação filosófica da origem do cosmos. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-87",
+      "numero": 87,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar o mecanismo migratório da concentração urbana. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-88",
+      "numero": 88,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer o domínio estoico das paixões. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-89",
+      "numero": 89,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-americas",
+        "secundarios": [],
+        "justificativa": "Reconhecer permanências de saberes das sociedades americanas no contexto da conquista."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-90",
+      "numero": 90,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-patrimonio",
+        "secundarios": [
+          "historia-natureza"
+        ],
+        "justificativa": "Interpretar a transmissão do ofício das paneleiras em relação aos recursos locais."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-46",
+      "numero": 46,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          20
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar o sertão como lugar vivido e afetivo. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-47",
+      "numero": 47,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          20
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-genero",
+        "secundarios": [],
+        "justificativa": "Relacionar mudanças oitocentistas nos costumes femininos à expansão do letramento."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-48",
+      "numero": 48,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          20
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Explicar o impacto da expansão produtiva nos territórios camponeses. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-49",
+      "numero": 49,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          20
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar política populacional e soberania territorial chinesa. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-50",
+      "numero": 50,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-afro-brasil",
+        "secundarios": [
+          "historia-fontes"
+        ],
+        "justificativa": "Reconhecer a crítica à narrativa eurocêntrica que reduz a história negra ao cativeiro."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-51",
+      "numero": 51,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-imperialismo",
+        "secundarios": [
+          "historia-primeira-guerra"
+        ],
+        "justificativa": "Confrontar compromissos britânicos de 1917 com os conflitos territoriais na Palestina."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-52",
+      "numero": 52,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Extrair uma consequência política da ética pedagógica. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-53",
+      "numero": 53,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Explicar orogênese por colisão de placas. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-54",
+      "numero": 54,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Contrapor concepções da relação mente-corpo. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-55",
+      "numero": 55,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar o lazer segundo a crítica à indústria cultural. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-56",
+      "numero": 56,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Distinguir participação nas decisões de outras formas de poder. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-57",
+      "numero": 57,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar autonomia e perdão nas relações éticas. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-58",
+      "numero": 58,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-patrimonio",
+        "secundarios": [],
+        "justificativa": "Perceber a transformação de uma tradição religiosa pela incorporação de elementos novos."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-59",
+      "numero": 59,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar a etiqueta moderna como construção histórica de distinção social. O currículo não individualiza a sociabilidade de corte. A cronologia só não justifica vincular a Estados modernos."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-60",
+      "numero": 60,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar controle econômico como violência patrimonial. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-61",
+      "numero": 61,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer trabalho invisibilizado em serviços automatizados. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-62",
+      "numero": 62,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-guerra-fria",
+        "secundarios": [],
+        "justificativa": "Explicar a rivalidade entre as Coreias pela polarização política do pós-guerra."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-63",
+      "numero": 63,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-mineracao",
+        "secundarios": [
+          "historia-patrimonio"
+        ],
+        "justificativa": "Relacionar circulação comercial na região das minas à presença de motivos chineses no barroco."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-64",
+      "numero": 64,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer o padrão de exploração ambiental denunciado. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-65",
+      "numero": 65,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar a demanda de reconhecimento profissional das mulheres. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-66",
+      "numero": 66,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Comparar testemunhos da persistência da pobreza. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-67",
+      "numero": 67,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Analisar conservação associada ao manejo do cacau. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-68",
+      "numero": 68,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar efeitos do adensamento urbano no espaço vivido. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-69",
+      "numero": 69,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar violação de dignidade na perseguição às magistradas. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-70",
+      "numero": 70,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-oposicao",
+        "secundarios": [
+          "historia-ditadura-brasil"
+        ],
+        "justificativa": "Inferir a atuação da repressão institucional sobre opositores na década de 1970."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-71",
+      "numero": 71,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar a apropriação de terras públicas na fronteira econômica. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-72",
+      "numero": 72,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Comparar percepções sociais sobre o turismo espacial. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-73",
+      "numero": 73,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-mercantilismo",
+        "secundarios": [],
+        "justificativa": "Relacionar a conjuntura europeia dos séculos XV e XVI às navegações oceânicas."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-74",
+      "numero": 74,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-americas",
+        "secundarios": [],
+        "justificativa": "Distinguir domínio político inca e diversidade das práticas religiosas."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-75",
+      "numero": 75,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar mudança na percepção social do racismo no futebol. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-76",
+      "numero": 76,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar queda da fecundidade e trabalho feminino. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-77",
+      "numero": 77,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-iluminismo",
+        "secundarios": [],
+        "justificativa": "Reconhecer em fonte de 1828 a concepção ilustrada de responsabilidade pública pela saúde."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-78",
+      "numero": 78,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar uso de terrenos urbanos disponíveis para cultivo. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-79",
+      "numero": 79,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aplicar a noção existencialista de transcendência. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-80",
+      "numero": 80,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-ditadura-brasil",
+        "secundarios": [
+          "historia-terra"
+        ],
+        "justificativa": "Interpretar a intervenção nos sindicatos do campo como instrumento de controle após 1964."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-81",
+      "numero": 81,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar a gestão diferencial das ilegalidades em Foucault. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-82",
+      "numero": 82,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-migracoes",
+        "secundarios": [],
+        "justificativa": "Explicar o intercâmbio cultural de imigrantes por redes transatlânticas de comunicação."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-83",
+      "numero": 83,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Analisar degradação das propriedades do solo. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-84",
+      "numero": 84,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-genero",
+        "secundarios": [],
+        "justificativa": "Explicar a ampliação da sociabilidade feminina a partir dos anos 1930."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-85",
+      "numero": 85,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Comparar posições setoriais sobre barreiras de comércio. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-86",
+      "numero": 86,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-francesa",
+        "secundarios": [],
+        "justificativa": "Interpretar a ruptura com valores tradicionais no contexto revolucionário francês."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-87",
+      "numero": 87,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-migracoes",
+        "secundarios": [],
+        "justificativa": "Relacionar a hostilidade a imigrantes judeus no Brasil ao nacionalismo e à disputa por trabalho."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-88",
+      "numero": 88,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Avaliar práticas comerciais segundo critérios morais de competição. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-89",
+      "numero": 89,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar mitigação climática e emissões. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-90",
+      "numero": 90,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer a persuasão como objetivo do discurso sofístico. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-46",
+      "numero": 46,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          20
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Explicar o risco sísmico pela proximidade das placas em subducção. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-47",
+      "numero": 47,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          20
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar a analogia militar como legitimação da hierarquia profissional. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-48",
+      "numero": 48,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          20
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar a ruptura de vínculos com o lugar após desastre ambiental. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-49",
+      "numero": 49,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          20
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-republica",
+        "secundarios": [],
+        "justificativa": "Situar a valorização de invenções no projeto de nação do início republicano."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-50",
+      "numero": 50,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-conquista",
+        "secundarios": [
+          "historia-colonizacao"
+        ],
+        "justificativa": "Explicar avaliações conflitantes de Las Casas a partir das relações de dominação colonial."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-51",
+      "numero": 51,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer o conflito de classe na recepção histórica de uma dança popular. Falta recorte de história social da dança europeia. O período não basta para associar a Renascimento."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-52",
+      "numero": 52,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer a diversidade interna reivindicada pelo movimento antirracista. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-53",
+      "numero": 53,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Comparar escoamento e declividade do terreno. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-54",
+      "numero": 54,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar injustiça no reconhecimento de sujeitos como produtores de saber. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-55",
+      "numero": 55,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer dualismo na separação entre alma e corpo. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-56",
+      "numero": 56,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-memoria",
+        "secundarios": [
+          "historia-afro-brasil"
+        ],
+        "justificativa": "Relacionar a transmissão ritual afro-brasileira à continuidade da memória da comunidade."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-57",
+      "numero": 57,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar apropriação do espaço público e participação democrática. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-58",
+      "numero": 58,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar a aquisição da virtude na ética aristotélica. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-59",
+      "numero": 59,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Analisar o legado intelectual das universidades medievais. Instituições universitárias não se reduzem a poder senhorial ou trocas mercantis."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-60",
+      "numero": 60,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer a dimensão local da gestão coletiva do território. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-61",
+      "numero": 61,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar o problema existencial da finitude. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-62",
+      "numero": 62,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Comparar a função da linguagem em teorias do conhecimento. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-63",
+      "numero": 63,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar o mecanismo de controle social apresentado. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-64",
+      "numero": 64,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-abolicao",
+        "secundarios": [],
+        "justificativa": "Reconhecer a intervenção cultural e intelectual na campanha pelo fim do cativeiro."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-65",
+      "numero": 65,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar transformação das identidades e reivindicação de minorias. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-66",
+      "numero": 66,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-genero",
+        "secundarios": [],
+        "justificativa": "Situar a mudança no debate sobre planejamento familiar após a difusão da contracepção."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-67",
+      "numero": 67,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar conectividade e valorização produtiva local. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-68",
+      "numero": 68,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar a relação entre cobertura vegetal, umidade e convecção. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-69",
+      "numero": 69,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-genero",
+        "secundarios": [
+          "historia-iluminismo"
+        ],
+        "justificativa": "Contextualizar a reivindicação do papel social das mulheres no debate setecentista sobre direitos."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-70",
+      "numero": 70,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar a função de infraestruturas nos fluxos territoriais. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-71",
+      "numero": 71,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Distinguir atores da pressão internacional por compromissos climáticos. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-72",
+      "numero": 72,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar o princípio ético do cuidado nas relações interpessoais. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-73",
+      "numero": 73,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-patrimonio",
+        "secundarios": [],
+        "justificativa": "Explicar a renovação das capas do cordel por mudança da técnica gráfica."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-74",
+      "numero": 74,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-patrimonio",
+        "secundarios": [],
+        "justificativa": "Distinguir o registro da celebração do Círio da proteção de bens materiais."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-75",
+      "numero": 75,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-iluminismo",
+        "secundarios": [],
+        "justificativa": "Relacionar os salões à circulação seletiva das ideias iluministas."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-76",
+      "numero": 76,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar multiplicidade de conexões como traço do rizoma. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-77",
+      "numero": 77,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-estado-novo",
+        "secundarios": [
+          "historia-midia"
+        ],
+        "justificativa": "Analisar as capas do DIP como construção oficial de estereótipos nacionais."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-78",
+      "numero": 78,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Vincular a regra moral à exigência de universalização. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-79",
+      "numero": 79,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar barreiras sociais e econômicas à integração de refugiados. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-80",
+      "numero": 80,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar a apropriação de costumes pela recepção de novelas. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-81",
+      "numero": 81,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-constituicao",
+        "secundarios": [
+          "historia-afro-brasil"
+        ],
+        "justificativa": "Situar o reconhecimento territorial de comunidades quilombolas na ordem constitucional de 1988."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-82",
+      "numero": 82,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar a passagem indutiva de casos a generalizações. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-83",
+      "numero": 83,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-mapas",
+        "secundarios": [],
+        "justificativa": "Ler a produção histórica de mapas como instrumento de legitimação do domínio territorial."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-84",
+      "numero": 84,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-patrimonio",
+        "secundarios": [],
+        "justificativa": "Explicar as redes de sociabilidade amazônica ligadas ao comércio itinerante no século XIX."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-85",
+      "numero": 85,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-ditaduras",
+        "secundarios": [
+          "historia-direitos"
+        ],
+        "justificativa": "Identificar a denúncia internacional da repressão argentina pela mobilização de familiares."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-86",
+      "numero": 86,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer a transformação antrópica por comparação de imagens orbitais. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-87",
+      "numero": 87,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Deduzir o fundamento popular da autoridade democrática. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-88",
+      "numero": 88,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar espaços verdes urbanos e mitigação de calor. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-89",
+      "numero": 89,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Analisar desigualdade de poder na composição do Conselho de Segurança. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-90",
+      "numero": 90,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer alienação na organização capitalista do trabalho. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-46",
+      "numero": 46,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar a mudança do topônimo como negociação para integração regional. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-47",
+      "numero": 47,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Explicar dispersão de emissões por circulação atmosférica. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-48",
+      "numero": 48,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer a crítica filosófica à retórica persuasiva. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-49",
+      "numero": 49,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Ler o cosmopolitismo veneziano moderno à luz do comércio mediterrâneo. O tópico de trocas medievais não abrange adequadamente os séculos XVII e XVIII."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-50",
+      "numero": 50,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Distinguir legalidade e justiça na desobediência civil. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-51",
+      "numero": 51,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar a brevidade das relações afetivas na rotina social. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-52",
+      "numero": 52,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-primeira-guerra",
+        "secundarios": [
+          "historia-midia"
+        ],
+        "justificativa": "Relacionar censura de guerra e difusão desigual de notícias à denominação da pandemia."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-53",
+      "numero": 53,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-tempo",
+        "secundarios": [],
+        "justificativa": "Contrastar os sentidos religiosos da dança no cristianismo antigo e atual.",
+        "ambiguidade": "Comparação temporal de práticas, sem supor uma tradição religiosa uniforme."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-54",
+      "numero": 54,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Analisar seletividade social da saída das cidades. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-55",
+      "numero": 55,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar a dispersão das técnicas disciplinares. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-56",
+      "numero": 56,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Prever o custo logístico da redução de navegabilidade. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-57",
+      "numero": 57,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar experiências afetivas e identificação com o lugar. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-58",
+      "numero": 58,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-imperio",
+        "secundarios": [
+          "historia-segundo-reinado"
+        ],
+        "justificativa": "Explicar a retração eleitoral pela restrição introduzida em 1881."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-59",
+      "numero": 59,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar paisagens estratégicas à disponibilidade hídrica para energia. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-60",
+      "numero": 60,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Articular ética e interesse econômico. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-61",
+      "numero": 61,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Distinguir regimes clássicos segundo a titularidade do poder. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-62",
+      "numero": 62,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar na utopia uma crítica das possibilidades sociais. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-63",
+      "numero": 63,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar indicadores da expansão agroindustrial. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-64",
+      "numero": 64,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-democracia-1946",
+        "secundarios": [],
+        "justificativa": "Localizar o atentado da Tonelero na crise política de 1954 e na oposição udenista.",
+        "ambiguidade": "O governo eleito é posterior ao Estado Novo."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-65",
+      "numero": 65,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar a motivação altruísta na reflexão ética. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-66",
+      "numero": 66,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer o diagnóstico de integração unidimensional na sociedade industrial. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-67",
+      "numero": 67,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar a função redistributiva da justiça. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-68",
+      "numero": 68,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer verticalização na paisagem urbana. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-69",
+      "numero": 69,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-poder-medieval",
+        "secundarios": [],
+        "justificativa": "Relacionar práticas voluntárias dos fiéis ao ideal de salvação difundido pelo clero medieval."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-70",
+      "numero": 70,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar dissolução química do substrato. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-71",
+      "numero": 71,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-memoria",
+        "secundarios": [],
+        "justificativa": "Interpretar a disputa em torno de um vestígio de Berlim como defesa da memória pública."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-72",
+      "numero": 72,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Distinguir o papel dos opostos no pensamento de Heráclito. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-73",
+      "numero": 73,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-conquista",
+        "secundarios": [
+          "historia-fontes"
+        ],
+        "justificativa": "Contrastar os sentidos atribuídos à prática indígena por observadores europeus e ameríndios."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-74",
+      "numero": 74,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-afro-brasil",
+        "secundarios": [],
+        "justificativa": "Interpretar a invisibilização de cultos afro-brasileiros por barreiras de representação e intolerância."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-75",
+      "numero": 75,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar mudança técnica agrícola e perda de polinizadores. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-76",
+      "numero": 76,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar o caráter convencional da fundamentação dos direitos. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-77",
+      "numero": 77,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Confrontar eletrificação dos veículos e matriz energética. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-78",
+      "numero": 78,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Explicar os fundamentos religiosos da assistência a crianças na Salvador colonial. Assistência e infância não equivalem à administração territorial da colônia."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-79",
+      "numero": 79,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar a relação instrumental entre pena e felicidade. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-80",
+      "numero": 80,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Examinar os efeitos da canalização na sustentabilidade urbana. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-81",
+      "numero": 81,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Vincular proteção contra violência a uma instituição especializada. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-82",
+      "numero": 82,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar virtude e governo na cidade platônica. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-83",
+      "numero": 83,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-america-portuguesa",
+        "secundarios": [],
+        "justificativa": "Analisar como a circulação de impressos articulava o território à corte transferida para o Rio."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-84",
+      "numero": 84,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar a função da pesquisa aplicada na prevenção de danos ambientais. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-85",
+      "numero": 85,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-midia",
+        "secundarios": [
+          "historia-fontes"
+        ],
+        "justificativa": "Confrontar avaliações históricas da difusão do cinema em fontes da imprensa brasileira."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-86",
+      "numero": 86,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Examinar diversificação da matriz elétrica. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-87",
+      "numero": 87,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-roma",
+        "secundarios": [],
+        "justificativa": "Identificar a oposição plebeia ao monopólio político patrício."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-88",
+      "numero": 88,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer a diversidade de conhecimentos protegidos pela declaração indígena. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-89",
+      "numero": 89,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-fontes",
+        "secundarios": [
+          "historia-tempo"
+        ],
+        "justificativa": "Comparar documentos religiosos de períodos distintos quanto à valorização do saber e do trabalho."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-90",
+      "numero": 90,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-imperialismo",
+        "secundarios": [],
+        "justificativa": "Interpretar a expedição científica de 1914 como parte da legitimação colonial."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-46",
+      "numero": 46,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          20,
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar a condição bioclimática favorável à diversidade das coleções. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-47",
+      "numero": 47,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          20,
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-fontes",
+        "secundarios": [
+          "historia-natureza"
+        ],
+        "justificativa": "Reconstruir a formação dos acervos científicos por redes históricas de coleta e circulação."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-48",
+      "numero": 48,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          20,
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar a investigação pré-socrática da natureza. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-49",
+      "numero": 49,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          20,
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-fontes",
+        "secundarios": [
+          "historia-memoria"
+        ],
+        "justificativa": "Explicar a transformação histórica do museu como arquivo de documentos."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-50",
+      "numero": 50,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          20,
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-fontes",
+        "secundarios": [],
+        "justificativa": "Identificar pressupostos etnocêntricos na organização histórica das coleções científicas."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-51",
+      "numero": 51,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Comparar justificações contratualistas da soberania. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-52",
+      "numero": 52,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          21
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-socialismo",
+        "secundarios": [
+          "historia-direitos"
+        ],
+        "justificativa": "Relacionar organização operária e ampliação histórica de direitos sociais."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-53",
+      "numero": 53,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Contrastar os impactos do descarte de tecnologia e o discurso de sustentabilidade. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-54",
+      "numero": 54,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Inferir a função ética da sátira na censura a autoridades. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-55",
+      "numero": 55,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-territorios-indigenas",
+        "secundarios": [],
+        "justificativa": "Interpretar a defesa da demarcação de Raposa Serra do Sol pela relação ancestral com a terra."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-56",
+      "numero": 56,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          22
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar transformação dos recursos e acumulação privada. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-57",
+      "numero": 57,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar efeitos da gestão tradicional sobre a biodiversidade. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-58",
+      "numero": 58,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-acucar",
+        "secundarios": [
+          "historia-trafico"
+        ],
+        "justificativa": "Analisar a crítica de um cronista às relações entre domínio senhorial e obrigações religiosas no canavial.",
+        "ambiguidade": "A crítica cristã não equivale a uma defesa da abolição."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-59",
+      "numero": 59,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer a orientação prática da ética helenística. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-60",
+      "numero": 60,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          23
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-genero",
+        "secundarios": [
+          "historia-midia"
+        ],
+        "justificativa": "Contrastar representações da participação pública e doméstica das mulheres na imprensa de 1915."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-61",
+      "numero": 61,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar o sentido de autonomia coletiva atribuído à tecnologia. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-62",
+      "numero": 62,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-poder-medieval",
+        "secundarios": [],
+        "justificativa": "Reconhecer o papel da pregação mendicante na construção de estigmas sobre mulheres."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-63",
+      "numero": 63,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          24
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar reconhecimento identitário e inclusão social dos ciganos. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-64",
+      "numero": 64,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Explicar o desvio de uma rota marítima por negociação geopolítica. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-65",
+      "numero": 65,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-abertura",
+        "secundarios": [
+          "historia-oposicao"
+        ],
+        "justificativa": "Ler nas canções do fim da década de 1970 a demanda por anistia e retorno de exilados."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-66",
+      "numero": 66,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          25
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-fontes",
+        "secundarios": [
+          "historia-indigenas"
+        ],
+        "justificativa": "Comparar relatos de tradições originárias nas duas Américas e identificar reafirmação cultural.",
+        "ambiguidade": "A comparação atravessa regiões e séculos, sem generalizar a experiência brasileira."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-67",
+      "numero": 67,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Distinguir políticas de ingresso e de permanência universitária. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-68",
+      "numero": 68,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Diferenciar funções sociais de organizações de leitura no Brasil oitocentista. Os objetivos dos gabinetes de leitura não se confundem com o regime político imperial."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-69",
+      "numero": 69,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-memoria",
+        "secundarios": [
+          "historia-holocausto"
+        ],
+        "justificativa": "Interpretar o testemunho de perseguição nazista como elaboração da culpa e da responsabilidade moral.",
+        "ambiguidade": "Cruza ética e memória da violência, sem cobrar a cronologia da guerra."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-70",
+      "numero": 70,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          26
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Explicar intensificação de processos costeiros pela intervenção humana. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-71",
+      "numero": 71,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer a liberdade pressuposta pelo conflito moral. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-72",
+      "numero": 72,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Inferir a relação entre técnicas tradicionais e meio natural. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-73",
+      "numero": 73,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-iluminismo",
+        "secundarios": [],
+        "justificativa": "Identificar veículos de circulação popular e científica das propostas ilustradas."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-74",
+      "numero": 74,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          27
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Associar disposição de resíduos às técnicas de contenção de poluentes. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-75",
+      "numero": 75,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer a apropriação privada do interesse público pelo patrimonialismo. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-76",
+      "numero": 76,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar organização social e transformação da estrutura agrária. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-77",
+      "numero": 77,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar escolha voluntária e responsabilidade em Aristóteles. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-78",
+      "numero": 78,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-poder-medieval",
+        "secundarios": [],
+        "justificativa": "Analisar a reprodução de hierarquias externas no interior dos mosteiros medievais."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-79",
+      "numero": 79,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          28
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-patrimonio",
+        "secundarios": [
+          "historia-afro-brasil"
+        ],
+        "justificativa": "Relacionar o tombamento à memória das resistências negras no Brasil."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-80",
+      "numero": 80,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar políticas de financiamento para a agricultura familiar. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-81",
+      "numero": 81,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-revoltas",
+        "secundarios": [
+          "historia-terra"
+        ],
+        "justificativa": "Relacionar ferrovia e perda de condições de vida no conflito do Contestado."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-82",
+      "numero": 82,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-ditadura-brasil",
+        "secundarios": [],
+        "justificativa": "Relacionar recessão e financiamento externo no modelo econômico da ditadura."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-83",
+      "numero": 83,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          29
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar o papel das comunicações na integração campo-cidade. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-84",
+      "numero": 84,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-genero",
+        "secundarios": [
+          "historia-direitos"
+        ],
+        "justificativa": "Identificar a continuidade da reivindicação feminina de participação política em momentos distintos."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-85",
+      "numero": 85,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar a racionalização da experiência de morar na cidade. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-86",
+      "numero": 86,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar a distribuição de recursos estratégicos e autonomia geopolítica. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-87",
+      "numero": 87,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          30
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-colonizacao",
+        "secundarios": [],
+        "justificativa": "Reconhecer a apropriação colonial do trabalho guarani nas missões."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-88",
+      "numero": 88,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar a proteção contra o acúmulo de sais no solo. Aguarda currículo da disciplina indicada na triagem."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-89",
+      "numero": 89,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "principal": "historia-patrimonio",
+        "secundarios": [],
+        "justificativa": "Interpretar a continuidade cultural da feira de Campina Grande diante da padronização urbana."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-90",
+      "numero": 90,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          31
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer a padronização de símbolos em redes cartográficas. Aguarda currículo da disciplina indicada na triagem."
+      }
     }
   ],
   "gabaritos": [
@@ -47950,6 +51502,2256 @@
       "questao": "enem-2026-regular-dia2-azul-135",
       "fonte": {
         "documento": "enem-2026-regular-dia2-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-46-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-46",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-47-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-47",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-48-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-48",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-49-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-49",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-50-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-50",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-51-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-51",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-52-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-52",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-53-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-53",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-54-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-54",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-55-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-55",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-56-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-56",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-57-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-57",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-58-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-58",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-59-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-59",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-60-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-60",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-61-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-61",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-62-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-62",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-63-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-63",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-64-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-64",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-65-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-65",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-66-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-66",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-67-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-67",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-68-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-68",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-69-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-69",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-70-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-70",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-71-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-71",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-72-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-72",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-73-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-73",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-74-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-74",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-75-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-75",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-76-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-76",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-77-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-77",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-78-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-78",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-79-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-79",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-80-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-80",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-81-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-81",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-82-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-82",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-83-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-83",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-84-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-84",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-85-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-85",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-86-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-86",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-87-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-87",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-88-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-88",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-89-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-89",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-90-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-90",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-46-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-46",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-47-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-47",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-48-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-48",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-49-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-49",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-50-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-50",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-51-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-51",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-52-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-52",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-53-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-53",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-54-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-54",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-55-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-55",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-56-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-56",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-57-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-57",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-58-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-58",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-59-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-59",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-60-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-60",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-61-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-61",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-62-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-62",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-63-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-63",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-64-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-64",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-65-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-65",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-66-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-66",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-67-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-67",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-68-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-68",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-69-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-69",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-70-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-70",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-71-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-71",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-72-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-72",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-73-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-73",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-74-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-74",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-75-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-75",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-76-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-76",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-77-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-77",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-78-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-78",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-79-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-79",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-80-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-80",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-81-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-81",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-82-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-82",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-83-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-83",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-84-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-84",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-85-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-85",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-86-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-86",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-87-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-87",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-88-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-88",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-89-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-89",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-90-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-90",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-46-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-46",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-47-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-47",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-48-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-48",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-49-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-49",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-50-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-50",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-51-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-51",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-52-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-52",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-53-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-53",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-54-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-54",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-55-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-55",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-56-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-56",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-57-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-57",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-58-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-58",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-59-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-59",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-60-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-60",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-61-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-61",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-62-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-62",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-63-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-63",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-64-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-64",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-65-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-65",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-66-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-66",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-67-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-67",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-68-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-68",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-69-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-69",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-70-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-70",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-71-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-71",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-72-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-72",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-73-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-73",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-74-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-74",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-75-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-75",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-76-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-76",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-77-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-77",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-78-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-78",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-79-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-79",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-80-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-80",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-81-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-81",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-82-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-82",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-83-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-83",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-84-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-84",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-85-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-85",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-86-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-86",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-87-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-87",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-88-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-88",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-89-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-89",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-90-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-90",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-46-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-46",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-47-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-47",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-48-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-48",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-49-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-49",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-50-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-50",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-51-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-51",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-52-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-52",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-53-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-53",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-54-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-54",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-55-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-55",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-56-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-56",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-57-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-57",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-58-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-58",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-59-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-59",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-60-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-60",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-61-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-61",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-62-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-62",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-63-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-63",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-64-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-64",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-65-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-65",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-66-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-66",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-67-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-67",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-68-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-68",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-69-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-69",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-70-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-70",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-71-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-71",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-72-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-72",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-73-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-73",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-74-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-74",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-75-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-75",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-76-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-76",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-77-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-77",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-78-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-78",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-79-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-79",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-80-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-80",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-81-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-81",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-82-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-82",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-83-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-83",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-84-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-84",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-85-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-85",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-86-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-86",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-87-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-87",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-88-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-88",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-89-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-89",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-90-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-90",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-46-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-46",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-47-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-47",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-48-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-48",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-49-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-49",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-50-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-50",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-51-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-51",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-52-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-52",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-53-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-53",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-54-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-54",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-55-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-55",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-56-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-56",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-57-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-57",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-58-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-58",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-59-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-59",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-60-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-60",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-61-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-61",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-62-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-62",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-63-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-63",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-64-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-64",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-65-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-65",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-66-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-66",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-67-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-67",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-68-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-68",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-69-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-69",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-70-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-70",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-71-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-71",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-72-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-72",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-73-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-73",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-74-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-74",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-75-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-75",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-76-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-76",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-77-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-77",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-78-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-78",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-79-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-79",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-80-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-80",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-81-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-81",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-82-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-82",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-83-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-83",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-84-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-84",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-85-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-85",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-86-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-86",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-87-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-87",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-88-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-88",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-89-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-89",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-90-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-90",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
         "pagina": 1
       },
       "situacao": "valida",

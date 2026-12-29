@@ -26,7 +26,7 @@ test('o anexo de Humanas preserva os cinco grupos e os descritores por competên
   }
   assert.equal(programa.length, 134)
   assert.equal(programa.flatMap(c => c.habilidades).length, 95)
-  assert.equal(montarBanco(catalogo).disciplinas.some(d => d.id === 'historia'), false)
+  assert.equal(montarBanco(catalogo).disciplinas.some(d => d.id === 'historia'), true)
 })
 
 test('o roteiro de História segue a navegação e reproduz os vínculos e localizadores', () => {

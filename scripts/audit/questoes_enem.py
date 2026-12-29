@@ -78,9 +78,21 @@ def extrair(ano, prova, gabarito, area="matematica", pareceres=None):
         raise ValueError("Pareceres devem ser indexados por ID")
     pareceres = dict(pareceres or {})
     inicios = {}
+    apoios = {}
     respostas = {}
     for pagina, conteudo in enumerate(paginas, 1):
         for linha, texto in enumerate(conteudo.splitlines(), 1):
+            # O comando pode começar na página seguinte ao texto comum.
+            apoio = re.search(r"TEXTO PARA AS QUESTÕES DE (\d+) A (\d+)\b", " ".join(texto.upper().split()))
+            if apoio:
+                primeiro, ultimo = map(int, apoio.groups())
+                if primeiro in numeros or ultimo in numeros:
+                    if not (primeiro in numeros and ultimo in numeros and primeiro <= ultimo):
+                        raise ValueError("Intervalo de texto comum inválido")
+                    for n in range(primeiro, ultimo + 1):
+                        if n in apoios:
+                            raise ValueError("Texto comum duplicado")
+                        apoios[n] = pagina
             for marca in CABECALHO.finditer(texto):
                 n = int(marca[1])
                 if n not in numeros and not (seguinte and n == numeros.stop):
@@ -122,6 +134,10 @@ def extrair(ano, prova, gabarito, area="matematica", pareceres=None):
             raise ValueError(f"Rever transição de páginas após {n}")
         chave_item = f"enem-{ano}-regular-dia{dia}-azul-{n}"
         item = dict(id=chave_item, numero=n, inicio=inicio, fimExclusivo=fim, gabarito=respostas[n])
+        if n in apoios:
+            if inicio["pagina"] - apoios[n] not in (0, 1):
+                raise ValueError("Rever localização do texto comum")
+            item["paginaApoio"] = apoios[n]
         if area in DISCIPLINAS:
             item["triagem"] = classificar(pareceres.pop(chave_item, None), area)
         itens.append(item)
@@ -153,7 +169,9 @@ def conferir(resultado, catalogo):
     for q, item in zip(sorted(questoes, key=lambda q: q["numero"]), resultado["questoes"]):
         g = respostas[q["id"]]
         esperado = item["gabarito"]
-        if (item["numero"] != q["numero"] or q["fonte"]["paginas"] != [item["inicio"]["pagina"]]
+        pagina = item["inicio"]["pagina"]
+        paginas = list(range(item.get("paginaApoio", pagina), pagina + 1))
+        if (item["numero"] != q["numero"] or q["fonte"]["paginas"] != paginas
                 or g["fonte"] != {"documento": ids["gabarito"], "pagina": esperado["pagina"]}
                 or g["situacao"] != esperado["situacao"]
                 or g.get("resposta") != esperado.get("resposta")):
