@@ -63,7 +63,7 @@ As páginas 8–10 permitem conferir a distribuição oficial das 30 habilidades
 | Ciclos e poluição | Relacionar organismos, reservatórios, teias e efeitos da contaminação. | O ciclo físico da água e as transformações de contaminantes são bases possíveis. Verificar o papel dos seres vivos. |
 | Radiações | Avaliar risco ambiental no contexto das neoplasias. | A interação física com a matéria precisa de contexto sobre danos celulares. |
 
-O [JSON para pesquisa](11a-topicos.json) indica 12 materiais já existentes a examinar. Cada hipótese tem um ID e uma pergunta de escopo. Na 11A não houve alteração em materiais, prioridade ou revisão. Veja a [avaliação posterior](11c-materiais.md).
+O [JSON para pesquisa](11a-topicos.json) indica 12 materiais já existentes a examinar. Cada hipótese tem um ID e uma pergunta de escopo. Na 11A não houve alteração em materiais, prioridade ou revisão. Veja a [avaliação de reutilização](11c-materiais.md) e os [pareceres atualizados dos 119 tópicos](11c1-materiais.md).
 
 ## Recorte de questões para revisão futura
 

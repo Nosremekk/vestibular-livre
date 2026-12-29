@@ -63,4 +63,8 @@
 
 ## 11B a 11E — Materiais e prática de Biologia
 
-A [curadoria parcial](reports/11c-curadoria-biologia.md) avaliou 12 possibilidades de reutilização. A revisão do lote externo depende do arquivo da 11B. A [classificação](reports/11d-questoes-biologia.md) oferece 71 itens principais e quatro com vínculo secundário. A [validação das cinco listas](reports/11e-listas-biologia.md) inclui filtros das quatro disciplinas, impressão e distribuição estática.
+A [curadoria parcial](reports/11c-curadoria-biologia.md) avaliou 12 possibilidades de reutilização. O lote externo foi analisado na 11C.1. A [classificação](reports/11d-questoes-biologia.md) oferece 71 itens principais e quatro com vínculo secundário. A [validação das cinco listas](reports/11e-listas-biologia.md) inclui filtros das quatro disciplinas, impressão e distribuição estática.
+
+## 11C.1 — Avaliação do lote externo de Biologia
+
+[Curadoria documental concluída](reports/11c1-curadoria-biologia.md) para as 230 candidatas. Dos 119 tópicos, 115 têm vídeo e quatro têm somente leitura. Permanecem 17 candidatas em revisão, 101 pareceres de suficiência parcial e a conferência audiovisual. Os filtros, questões e PDFs das etapas 11D e 11E permanecem inalterados.

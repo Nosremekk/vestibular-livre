@@ -1,0 +1,2971 @@
+[
+  {
+    "youtubeId": "00jFpyboNWM",
+    "decisao": "aprovada",
+    "material": "biologia-video-30306a467079626f4e574d",
+    "associacoes": [
+      {
+        "topico": "biologia-ciencia",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Organiza o estudo das etapas de uma investigação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "0q16ky-S-48",
+    "decisao": "aprovada",
+    "material": "biologia-video-307131366b792d532d3438",
+    "associacoes": [
+      {
+        "topico": "biologia-ciencia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aprofunda a relação entre hipótese e previsão testável."
+      }
+    ]
+  },
+  {
+    "youtubeId": "A7mC6q942Qc",
+    "decisao": "aprovada",
+    "material": "biologia-video-41376d4336713934325163",
+    "associacoes": [
+      {
+        "topico": "biologia-origem",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Delimita a pergunta biológica sobre o surgimento da vida."
+      }
+    ]
+  },
+  {
+    "youtubeId": "uYAJ1FKePsA",
+    "decisao": "aprovada",
+    "material": "biologia-video-7559414a31464b65507341",
+    "associacoes": [
+      {
+        "topico": "biologia-origem",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Outra sequência didática, da Khan Academy, voltada à história da vida terrestre."
+      }
+    ]
+  },
+  {
+    "youtubeId": "y13Gd5ry_O8",
+    "decisao": "aprovada",
+    "material": "biologia-video-79313347643572795f4f38",
+    "associacoes": [
+      {
+        "topico": "biologia-biogenese",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz as explicações históricas concorrentes."
+      }
+    ]
+  },
+  {
+    "youtubeId": "h60T67wjGNg",
+    "decisao": "aprovada",
+    "material": "biologia-video-683630543637776a474e67",
+    "associacoes": [
+      {
+        "topico": "biologia-biogenese",
+        "decisao": "aprovada",
+        "prioridade": "resolucao",
+        "motivo": "Permite aplicar o contraste a uma questão identificada da UnB de 2016."
+      }
+    ]
+  },
+  {
+    "youtubeId": "VitkCbHKQQk",
+    "decisao": "aprovada",
+    "material": "biologia-video-5669746b4362484b51516b",
+    "associacoes": [
+      {
+        "topico": "biologia-organizacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Situa a relação hierárquica entre os níveis da vida."
+      }
+    ]
+  },
+  {
+    "youtubeId": "XmiYfmXDEfw",
+    "decisao": "aprovada",
+    "material": "biologia-video-586d6959666d5844456677",
+    "associacoes": [
+      {
+        "topico": "biologia-agua",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Reúne os dois componentes inorgânicos pedidos no tópico."
+      }
+    ]
+  },
+  {
+    "youtubeId": "e3M9LezMxRY",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-agua",
+        "decisao": "rejeitada",
+        "motivo": "O resumo de substâncias inorgânicas é mais amplo e não explicita função adicional diante da aula sobre água e sais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "zEtnX2p7UpM",
+    "decisao": "aprovada",
+    "material": "biologia-video-7a45746e5832703755704d",
+    "associacoes": [
+      {
+        "topico": "biologia-glicidios",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Amplia a visão da classe além dos polissacarídeos da aula principal."
+      }
+    ]
+  },
+  {
+    "youtubeId": "9P0eo4LUWHw",
+    "decisao": "aprovada",
+    "material": "biologia-video-395030656f344c55574877",
+    "associacoes": [
+      {
+        "topico": "biologia-lipidios",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução modular à classe dos lipídios em contexto de bioquímica."
+      }
+    ]
+  },
+  {
+    "youtubeId": "MqQQhsQSUiI",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-lipidios",
+        "decisao": "rejeitada",
+        "motivo": "A segunda introdução a lipídios não identifica membranas nem um recorte adicional à dupla já selecionada."
+      }
+    ]
+  },
+  {
+    "youtubeId": "SH45DG5jfu0",
+    "decisao": "aprovada",
+    "material": "biologia-video-534834354447356a667530",
+    "associacoes": [
+      {
+        "topico": "biologia-proteinas",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Oferece a perspectiva bioquímica geral antes de relacionar estrutura e função."
+      }
+    ]
+  },
+  {
+    "youtubeId": "G7WWd--1jyU",
+    "decisao": "aprovada",
+    "material": "biologia-video-47375757642d2d316a7955",
+    "associacoes": [
+      {
+        "topico": "biologia-proteinas",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "O recorte combina explicitamente construção da proteína e função na célula."
+      }
+    ]
+  },
+  {
+    "youtubeId": "3Mgkx0vDPVc",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-enzimas",
+        "decisao": "rejeitada",
+        "motivo": "O recorte genérico sobre enzimas se sobrepõe à introdução cadastrada sem identificar fatores ambientais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "6IT_NtR1bOc",
+    "decisao": "aprovada",
+    "material": "biologia-video-3649545f4e745231624f63",
+    "associacoes": [
+      {
+        "topico": "biologia-enzimas",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Revisão para o ENEM como alternativa ao foco na catálise."
+      }
+    ]
+  },
+  {
+    "youtubeId": "QNZlZomZ40w",
+    "decisao": "aprovada",
+    "material": "biologia-video-514e5a6c5a6f6d5a343077",
+    "associacoes": [
+      {
+        "topico": "biologia-acidos-nucleicos",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "A revisão reúne os dois ácidos nucleicos necessários à comparação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "6sMRiFKKbMo",
+    "decisao": "aprovada",
+    "material": "biologia-video-36734d5269464b4b624d6f",
+    "associacoes": [
+      {
+        "topico": "biologia-acidos-nucleicos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Oferece o conceito de classe como apoio à distinção entre DNA e RNA."
+      }
+    ]
+  },
+  {
+    "youtubeId": "4IoiIUgpcnw",
+    "decisao": "aprovada",
+    "material": "biologia-video-34496f6949556770636e77",
+    "associacoes": [
+      {
+        "topico": "biologia-celula",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Focaliza diretamente as diferenças de organização celular."
+      }
+    ]
+  },
+  {
+    "youtubeId": "tl8kHKg6CsY",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-celula",
+        "decisao": "rejeitada",
+        "motivo": "A organização celular genérica não documenta contraste adicional entre os dois tipos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "XJQrtPRKukk",
+    "decisao": "aprovada",
+    "material": "biologia-video-584a51727450524b756b6b",
+    "associacoes": [
+      {
+        "topico": "biologia-membrana",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Organiza as modalidades antes do estudo de cada mecanismo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "UgOACTmILTM",
+    "decisao": "aprovada",
+    "material": "biologia-video-55674f4143546d494c544d",
+    "associacoes": [
+      {
+        "topico": "biologia-membrana",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Isola os fluxos passivos para analisar a relação com o gradiente."
+      }
+    ]
+  },
+  {
+    "youtubeId": "_AnkL0hGVJA",
+    "decisao": "aprovada",
+    "material": "biologia-video-5f416e6b4c306847564a41",
+    "associacoes": [
+      {
+        "topico": "biologia-membrana",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Completa a comparação pelo caso em que há gasto energético."
+      }
+    ]
+  },
+  {
+    "youtubeId": "3aDdZhgIY48",
+    "decisao": "pendente",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-organelas",
+        "decisao": "pendente",
+        "motivo": "A primeira parte não delimita as organelas tratadas nem informa se é autônoma."
+      }
+    ]
+  },
+  {
+    "youtubeId": "V_hAOq5iWvA",
+    "decisao": "aprovada",
+    "material": "biologia-video-565f68414f713569577641",
+    "associacoes": [
+      {
+        "topico": "biologia-organelas",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Oferece revisão de citoplasma para retomar o vocabulário das estruturas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "4NgyeQ46_VQ",
+    "decisao": "aprovada",
+    "material": "biologia-video-344e6779655134365f5651",
+    "associacoes": [
+      {
+        "topico": "biologia-organelas",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Relaciona explicitamente morfologia e função em uma aula introdutória."
+      }
+    ]
+  },
+  {
+    "youtubeId": "9KI3D_2CRME",
+    "decisao": "aprovada",
+    "material": "biologia-video-394b4933445f3243524d45",
+    "associacoes": [
+      {
+        "topico": "biologia-citoesqueleto",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Apresenta a base estrutural do movimento celular."
+      }
+    ]
+  },
+  {
+    "youtubeId": "o_SaL070DbM",
+    "decisao": "aprovada",
+    "material": "biologia-video-6f5f53614c30373044624d",
+    "associacoes": [
+      {
+        "topico": "biologia-citoesqueleto",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Na sequência do mesmo módulo, acrescenta estruturas relacionadas à locomoção."
+      }
+    ]
+  },
+  {
+    "youtubeId": "nJr2ixAnisw",
+    "decisao": "aprovada",
+    "material": "biologia-video-6e4a72326978416e697377",
+    "associacoes": [
+      {
+        "topico": "biologia-nucleo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz o compartimento de organização do material genético."
+      }
+    ]
+  },
+  {
+    "youtubeId": "_422d1xTcoc",
+    "decisao": "aprovada",
+    "material": "biologia-video-5f34323264317854636f63",
+    "associacoes": [
+      {
+        "topico": "biologia-evolucao-celular",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Situa a hipótese no módulo sobre a origem da vida."
+      }
+    ]
+  },
+  {
+    "youtubeId": "XJxchy76BIA",
+    "decisao": "aprovada",
+    "material": "biologia-video-584a786368793736424941",
+    "associacoes": [
+      {
+        "topico": "biologia-evolucao-celular",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Retoma a endossimbiose pela transição à organização eucariótica."
+      }
+    ]
+  },
+  {
+    "youtubeId": "tRxhB0epVwU",
+    "decisao": "aprovada",
+    "material": "biologia-video-7452786842306570567755",
+    "associacoes": [
+      {
+        "topico": "biologia-metabolismo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Explicita os dois sentidos das transformações metabólicas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "PPTsSV7gdeM",
+    "decisao": "aprovada",
+    "material": "biologia-video-505054735356376764654d",
+    "associacoes": [
+      {
+        "topico": "biologia-nutricao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Apresenta o contraste básico entre os modos de nutrição."
+      }
+    ]
+  },
+  {
+    "youtubeId": "SDNc_5qXa0Q",
+    "decisao": "aprovada",
+    "material": "biologia-video-53444e635f357158613051",
+    "associacoes": [
+      {
+        "topico": "biologia-fotossintese",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Apresenta as reações dependentes de luz e a etapa de fixação em uma mesma exposição."
+      }
+    ]
+  },
+  {
+    "youtubeId": "5GGpQpKaZPY",
+    "decisao": "aprovada",
+    "material": "biologia-video-3547477051704b615a5059",
+    "associacoes": [
+      {
+        "topico": "biologia-fotossintese",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Isola a etapa fotoquímica para aprofundar o papel da luz."
+      }
+    ]
+  },
+  {
+    "youtubeId": "7WPrpm1ucDw",
+    "decisao": "aprovada",
+    "material": "biologia-video-37575072706d3175634477",
+    "associacoes": [
+      {
+        "topico": "biologia-respiracao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Aula específica de metabolismo no módulo de Biologia celular."
+      }
+    ]
+  },
+  {
+    "youtubeId": "5Iupgov7jY0",
+    "decisao": "aprovada",
+    "material": "biologia-video-35497570676f76376a5930",
+    "associacoes": [
+      {
+        "topico": "biologia-respiracao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Oferece o contraste com outra via de aproveitamento energético."
+      },
+      {
+        "topico": "biologia-fermentacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Situa a fermentação em relação à respiração, além da via tratada isoladamente."
+      }
+    ]
+  },
+  {
+    "youtubeId": "vUZcNXLa1UM",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-fermentacao",
+        "decisao": "rejeitada",
+        "motivo": "A aula existente é do mesmo professor e tem o mesmo recorte de fermentação. Não há evidência de ganho em uma segunda indicação isolada."
+      }
+    ]
+  },
+  {
+    "youtubeId": "HAMWotysWkY",
+    "decisao": "aprovada",
+    "material": "biologia-video-48414d576f747973576b59",
+    "associacoes": [
+      {
+        "topico": "biologia-ciclo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Detalha o intervalo que antecede a divisão."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Bi-nDjY-cJE",
+    "decisao": "aprovada",
+    "material": "biologia-video-42692d6e446a592d634a45",
+    "associacoes": [
+      {
+        "topico": "biologia-ciclo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "O enquadramento inclui os dois períodos que o estudante precisa distinguir."
+      }
+    ]
+  },
+  {
+    "youtubeId": "zvr7O5tqNiY",
+    "decisao": "aprovada",
+    "material": "biologia-video-7a7672374f3574714e6959",
+    "associacoes": [
+      {
+        "topico": "biologia-mitose",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Outra exposição focada em mitose para retomada fora da sequência modular."
+      }
+    ]
+  },
+  {
+    "youtubeId": "SQS9GcbtdaU",
+    "decisao": "aprovada",
+    "material": "biologia-video-5351533947636274646155",
+    "associacoes": [
+      {
+        "topico": "biologia-mitose",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Dá continuidade à aula de interfase do mesmo módulo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "9dL186flQ2U",
+    "decisao": "aprovada",
+    "material": "biologia-video-39644c313836666c513255",
+    "associacoes": [
+      {
+        "topico": "biologia-meiose",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Revisão para retomar o processo após a introdução."
+      }
+    ]
+  },
+  {
+    "youtubeId": "UHcy_Ku8gms",
+    "decisao": "aprovada",
+    "material": "biologia-video-554863795f4b7538676d73",
+    "associacoes": [
+      {
+        "topico": "biologia-meiose",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Aula de vestibular dedicada à divisão reducional."
+      }
+    ]
+  },
+  {
+    "youtubeId": "qGeLqHK6kGk",
+    "decisao": "aprovada",
+    "material": "biologia-video-7147654c71484b366b476b",
+    "associacoes": [
+      {
+        "topico": "biologia-diferenciacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "O glossário da USP delimita os dois conceitos básicos da especialização."
+      }
+    ]
+  },
+  {
+    "youtubeId": "iLkhGw6n8G8",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-diferenciacao",
+        "decisao": "rejeitada",
+        "motivo": "O mesmo par conceitual já está no glossário, sem evidência de um exemplo distinto."
+      }
+    ]
+  },
+  {
+    "youtubeId": "hkm2kFHJGpI",
+    "decisao": "aprovada",
+    "material": "biologia-video-686b6d326b46484a477049",
+    "associacoes": [
+      {
+        "topico": "biologia-codigo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Apresenta o código no contexto de sua interpretação na síntese proteica."
+      },
+      {
+        "topico": "biologia-sintese",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Explicita a ligação entre o código e a segunda etapa da síntese."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Xl8fN49EQtQ",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-codigo",
+        "decisao": "rejeitada",
+        "motivo": "Introdução à genética não identifica a diferença entre sequência e código."
+      }
+    ]
+  },
+  {
+    "youtubeId": "KAB-ZCP_ie8",
+    "decisao": "aprovada",
+    "material": "biologia-video-4b41422d5a43505f696538",
+    "associacoes": [
+      {
+        "topico": "biologia-sintese",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Abre o percurso da informação genética pela transcrição."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Fgz9w0zGUxM",
+    "decisao": "aprovada",
+    "material": "biologia-video-46677a3977307a4755784d",
+    "associacoes": [
+      {
+        "topico": "biologia-sintese",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Conclui a sequência do mesmo professor com a tradução."
+      }
+    ]
+  },
+  {
+    "youtubeId": "CXNl-2UsfAI",
+    "decisao": "aprovada",
+    "material": "biologia-video-43584e6c2d325573664149",
+    "associacoes": [
+      {
+        "topico": "biologia-expressao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Apresenta a alternância de atividade dos genes como fonte de diferenças."
+      }
+    ]
+  },
+  {
+    "youtubeId": "t_c9Uqtwl04",
+    "decisao": "aprovada",
+    "material": "biologia-video-745f6339557174776c3034",
+    "associacoes": [
+      {
+        "topico": "biologia-expressao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Acrescenta o enfoque regulatório à comparação de padrões."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Ui0LN9ancS4",
+    "decisao": "aprovada",
+    "material": "biologia-video-5569304c4e39616e635334",
+    "associacoes": [
+      {
+        "topico": "biologia-mutacoes",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Delimita a escala do gene antes das alterações cromossômicas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "DQ2GCLOK8hQ",
+    "decisao": "aprovada",
+    "material": "biologia-video-44513247434c4f4b386851",
+    "associacoes": [
+      {
+        "topico": "biologia-mutacoes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Introduz a segunda escala de alteração genética."
+      }
+    ]
+  },
+  {
+    "youtubeId": "loXL042C--g",
+    "decisao": "aprovada",
+    "material": "biologia-video-6c6f584c303432432d2d67",
+    "associacoes": [
+      {
+        "topico": "biologia-mutacoes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Distingue o recorte estrutural dentro das alterações cromossômicas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "1n4NL5xxamE",
+    "decisao": "aprovada",
+    "material": "biologia-video-316e344e4c357878616d45",
+    "associacoes": [
+      {
+        "topico": "biologia-neoplasias",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Relaciona diretamente neoplasia e ciclo em revisão para o ENEM."
+      }
+    ]
+  },
+  {
+    "youtubeId": "mPQJ3sbJ5Us",
+    "decisao": "pendente",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-neoplasias",
+        "decisao": "pendente",
+        "motivo": "O recorte de patologia da FMUSP é pertinente, mas exige conferir pré-requisitos e profundidade clínica antes de indicá-lo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "tUtj4HIg4Wo",
+    "decisao": "aprovada",
+    "material": "biologia-video-7455746a3448496734576f",
+    "associacoes": [
+      {
+        "topico": "biologia-heranca",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Fornece vocabulário inicial para o estudo da transmissão de características."
+      }
+    ]
+  },
+  {
+    "youtubeId": "FhgKfSSMOYI",
+    "decisao": "aprovada",
+    "material": "biologia-video-4668674b6653534d4f5949",
+    "associacoes": [
+      {
+        "topico": "biologia-heranca",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Distingue informação herdada de expressão observável, como apoio conceitual."
+      }
+    ]
+  },
+  {
+    "youtubeId": "4c3bEWWvA9c",
+    "decisao": "aprovada",
+    "material": "biologia-video-3463336245575776413963",
+    "associacoes": [
+      {
+        "topico": "biologia-segregacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "É o fundamento da segregação dos alelos de um caráter."
+      }
+    ]
+  },
+  {
+    "youtubeId": "AyJRLxFJ6gM",
+    "decisao": "aprovada",
+    "material": "biologia-video-41794a524c78464a36674d",
+    "associacoes": [
+      {
+        "topico": "biologia-independencia",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz a hipótese de segregação independente."
+      }
+    ]
+  },
+  {
+    "youtubeId": "iLwHBzxUSA0",
+    "decisao": "aprovada",
+    "material": "biologia-video-694c7748427a7855534130",
+    "associacoes": [
+      {
+        "topico": "biologia-independencia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Apresenta a ligação como contraste à distribuição independente."
+      }
+    ]
+  },
+  {
+    "youtubeId": "zPIVGSntAno",
+    "decisao": "aprovada",
+    "material": "biologia-video-7a50495647536e74416e6f",
+    "associacoes": [
+      {
+        "topico": "biologia-independencia",
+        "decisao": "aprovada",
+        "prioridade": "resolucao",
+        "motivo": "O registro indica exercício específico para aplicar o conceito."
+      }
+    ]
+  },
+  {
+    "youtubeId": "psE0Hvbv2dk",
+    "decisao": "aprovada",
+    "material": "biologia-video-707345304876627632646b",
+    "associacoes": [
+      {
+        "topico": "biologia-interacoes",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Coloca lado a lado dois padrões de interação entre alelos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "oKGatJ4ZyIo",
+    "decisao": "aprovada",
+    "material": "biologia-video-6f4b4761744a345a79496f",
+    "associacoes": [
+      {
+        "topico": "biologia-interacoes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Introduz a interação em que um gene modifica a manifestação de outro."
+      }
+    ]
+  },
+  {
+    "youtubeId": "RAoelAQZgaw",
+    "decisao": "aprovada",
+    "material": "biologia-video-52416f656c41515a676177",
+    "associacoes": [
+      {
+        "topico": "biologia-heredogramas",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz a representação da herança em famílias."
+      }
+    ]
+  },
+  {
+    "youtubeId": "iujcgOnooVY",
+    "decisao": "aprovada",
+    "material": "biologia-video-69756a63674f6e6f6f5659",
+    "associacoes": [
+      {
+        "topico": "biologia-heredogramas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Oferece apoio sobre herança sexual para interpretar genealogias."
+      }
+    ]
+  },
+  {
+    "youtubeId": "YHVGww7D7Ig",
+    "decisao": "aprovada",
+    "material": "biologia-video-5948564777773744374967",
+    "associacoes": [
+      {
+        "topico": "biologia-sangue",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Reúne os dois sistemas para análise genética."
+      }
+    ]
+  },
+  {
+    "youtubeId": "REMsxGEQ0OA",
+    "decisao": "aprovada",
+    "material": "biologia-video-52454d7378474551304f41",
+    "associacoes": [
+      {
+        "topico": "biologia-sangue",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Isola o sistema com alelos múltiplos para aprofundamento."
+      }
+    ]
+  },
+  {
+    "youtubeId": "WX_DCE5xxCw",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-sangue",
+        "decisao": "rejeitada",
+        "motivo": "O resumo do mesmo professor repete o recorte Rh sem indicar comparação adicional."
+      }
+    ]
+  },
+  {
+    "youtubeId": "TVgLjyw06hk",
+    "decisao": "aprovada",
+    "material": "biologia-video-5456674c6a79773036686b",
+    "associacoes": [
+      {
+        "topico": "biologia-aconselhamento",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte do Instituto de Biociências da USP para discussão de decisões informadas, como aprofundamento conceitual."
+      }
+    ]
+  },
+  {
+    "youtubeId": "VcrzfWYz0AE",
+    "decisao": "aprovada",
+    "material": "biologia-video-5663727a6657597a304145",
+    "associacoes": [
+      {
+        "topico": "biologia-clonagem",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Permite distinguir finalidades da clonagem como contexto para discutir identidade."
+      }
+    ]
+  },
+  {
+    "youtubeId": "7NvZpm1w6IA",
+    "decisao": "aprovada",
+    "material": "biologia-video-374e765a706d3177364941",
+    "associacoes": [
+      {
+        "topico": "biologia-recombinante",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "A revisão do ENEM identifica os dois conceitos que precisam ser distinguidos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "R451jZW3Ias",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-recombinante",
+        "decisao": "rejeitada",
+        "motivo": "O escopo amplo de engenharia genética não especifica um contraste adicional ou debate ético."
+      }
+    ]
+  },
+  {
+    "youtubeId": "2YV-dT52LQg",
+    "decisao": "aprovada",
+    "material": "biologia-video-3259562d645435324c5167",
+    "associacoes": [
+      {
+        "topico": "biologia-produtos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "O programa educativo da TV Brasil contextualiza a aplicação alimentar."
+      }
+    ]
+  },
+  {
+    "youtubeId": "okn4Ep4ifIU",
+    "decisao": "pendente",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-produtos",
+        "decisao": "pendente",
+        "motivo": "O título sobre insulina não permite distinguir fabricação biotecnológica de função hormonal."
+      }
+    ]
+  },
+  {
+    "youtubeId": "OOATHffpFuM",
+    "decisao": "aprovada",
+    "material": "biologia-video-4f4f41544866667046754d",
+    "associacoes": [
+      {
+        "topico": "biologia-identificacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aplica a comparação genética a uma questão de parentesco."
+      }
+    ]
+  },
+  {
+    "youtubeId": "eMTxfSWp-G8",
+    "decisao": "pendente",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-identificacao",
+        "decisao": "pendente",
+        "motivo": "A indicação de hereditariedade em questão de 2009 não demonstra no trecho indexado a interpretação de perfis de DNA."
+      }
+    ]
+  },
+  {
+    "youtubeId": "g9Pmavlq1S0",
+    "decisao": "aprovada",
+    "material": "biologia-video-6739506d61766c71315330",
+    "associacoes": [
+      {
+        "topico": "biologia-bioetica",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Abertura do debate da UFRGS como introdução à reflexão ética."
+      }
+    ]
+  },
+  {
+    "youtubeId": "_VqPDksKbeg",
+    "decisao": "pendente",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-bioetica",
+        "decisao": "pendente",
+        "motivo": "Bioética e biodireito podem exigir conceitos jurídicos avançados. Conferir exemplos de produtos biotecnológicos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "7KHEmraKSRc",
+    "decisao": "aprovada",
+    "material": "biologia-video-374b48456d72614b535263",
+    "associacoes": [
+      {
+        "topico": "biologia-evidencias",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Panorama de evidências evolutivas com foco no ENEM."
+      }
+    ]
+  },
+  {
+    "youtubeId": "LPvWuEbYkPc",
+    "decisao": "aprovada",
+    "material": "biologia-video-4c507657754562596b5063",
+    "associacoes": [
+      {
+        "topico": "biologia-evidencias",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Delimita o contraste anatômico necessário à leitura de evidências."
+      }
+    ]
+  },
+  {
+    "youtubeId": "QtHHQNeYU10",
+    "decisao": "aprovada",
+    "material": "biologia-video-51744848514e6559553130",
+    "associacoes": [
+      {
+        "topico": "biologia-lamarck",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Situa o lamarckismo no estudo histórico da evolução."
+      }
+    ]
+  },
+  {
+    "youtubeId": "4iP6cazPLII",
+    "decisao": "aprovada",
+    "material": "biologia-video-3469503663617a504c4949",
+    "associacoes": [
+      {
+        "topico": "biologia-darwin",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Situa a seleção no contexto das duas explicações evolutivas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Uodc0C4jFQs",
+    "decisao": "aprovada",
+    "material": "biologia-video-556f64633043346a465173",
+    "associacoes": [
+      {
+        "topico": "biologia-darwin",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte de revisão para retomar a seleção isoladamente."
+      }
+    ]
+  },
+  {
+    "youtubeId": "e52_6SiDI4A",
+    "decisao": "aprovada",
+    "material": "biologia-video-6535325f36536944493441",
+    "associacoes": [
+      {
+        "topico": "biologia-sintetica",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Aula dedicada à síntese moderna no módulo de evolução."
+      }
+    ]
+  },
+  {
+    "youtubeId": "RyJyaa_mUbk",
+    "decisao": "aprovada",
+    "material": "biologia-video-52794a7961615f6d55626b",
+    "associacoes": [
+      {
+        "topico": "biologia-diversidade",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Fornece o enquadramento populacional para estudar diversidade."
+      }
+    ]
+  },
+  {
+    "youtubeId": "kBQGhU8hLos",
+    "decisao": "aprovada",
+    "material": "biologia-video-6b425147685538684c6f73",
+    "associacoes": [
+      {
+        "topico": "biologia-diversidade",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Acrescenta o efeito de um mecanismo específico sobre a variação populacional."
+      }
+    ]
+  },
+  {
+    "youtubeId": "c4a6xfgngYs",
+    "decisao": "aprovada",
+    "material": "biologia-video-633461367866676e675973",
+    "associacoes": [
+      {
+        "topico": "biologia-especiacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Compara explicitamente as duas modalidades."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ZH7wsVNaabk",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-especiacao",
+        "decisao": "rejeitada",
+        "motivo": "Os tipos de especiação já aparecem na comparação anterior, sem recorte adicional identificado."
+      }
+    ]
+  },
+  {
+    "youtubeId": "gbyMfY6ETsA",
+    "decisao": "aprovada",
+    "material": "biologia-video-6762794d66593645547341",
+    "associacoes": [
+      {
+        "topico": "biologia-artificial",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "O recurso do ensino de Biologia da USP introduz o mecanismo de seleção dirigida."
+      }
+    ]
+  },
+  {
+    "youtubeId": "z96-zRDbqSQ",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-artificial",
+        "decisao": "rejeitada",
+        "motivo": "A mesma introdução não identifica um exemplo de domesticação adicional."
+      }
+    ]
+  },
+  {
+    "youtubeId": "xYvXX_yZ1Ls",
+    "decisao": "aprovada",
+    "material": "biologia-video-78597658585f795a314c73",
+    "associacoes": [
+      {
+        "topico": "biologia-humana",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Episódio da série da USP para contextualizar a linhagem humana no grupo dos primatas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "7S6qCWqDstQ",
+    "decisao": "pendente",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-humana",
+        "decisao": "pendente",
+        "motivo": "É o episódio intermediário de uma série. O título não delimita o período ou as linhagens tratadas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "gcrn43B5HK8",
+    "decisao": "aprovada",
+    "material": "biologia-video-6763726e34334235484b38",
+    "associacoes": [
+      {
+        "topico": "biologia-classificacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Focaliza a classificação biológica e a organização taxonômica."
+      }
+    ]
+  },
+  {
+    "youtubeId": "eCEOc7J_nqU",
+    "decisao": "aprovada",
+    "material": "biologia-video-6543454f63374a5f6e7155",
+    "associacoes": [
+      {
+        "topico": "biologia-classificacao",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Apresentação esquemática alternativa para retomar a classificação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "L39HKRTM5wY",
+    "decisao": "aprovada",
+    "material": "biologia-video-4c3339484b52544d357759",
+    "associacoes": [
+      {
+        "topico": "biologia-filogenia",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Indica leitura de ramificações com aplicação ligada à Fatec."
+      }
+    ]
+  },
+  {
+    "youtubeId": "eLjlQ1HfUHk",
+    "decisao": "aprovada",
+    "material": "biologia-video-654c6a6c5131486655486b",
+    "associacoes": [
+      {
+        "topico": "biologia-filogenia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Situa a leitura da árvore no contexto da história das espécies."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Kioj1eYcUMk",
+    "decisao": "aprovada",
+    "material": "biologia-video-4b696f6a31655963554d6b",
+    "associacoes": [
+      {
+        "topico": "biologia-virus",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "O recorte da revisão inclui explicitamente organização e características gerais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "0Rjh_0x8rn4",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-virus",
+        "decisao": "rejeitada",
+        "motivo": "A outra introdução não identifica contraste adicional com organismos celulares."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Jn77m3raKDc",
+    "decisao": "pendente",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-procariontes",
+        "decisao": "pendente",
+        "motivo": "O registro menciona bactérias e arqueias sob Monera. Conferir se contextualiza o agrupamento histórico diante da classificação em domínios."
+      }
+    ]
+  },
+  {
+    "youtubeId": "94dH_cu99-I",
+    "decisao": "pendente",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-procariontes",
+        "decisao": "pendente",
+        "motivo": "A entrada usa Monera e destaca apenas bactérias. Verificar se distingue adequadamente arqueias e bactérias."
+      }
+    ]
+  },
+  {
+    "youtubeId": "xbggsF8HP4g",
+    "decisao": "aprovada",
+    "material": "biologia-video-7862676773463848503467",
+    "associacoes": [
+      {
+        "topico": "biologia-protistas",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "A aula de vestibular reúne os dois grupos para comparação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Rhet3-4kWdg",
+    "decisao": "aprovada",
+    "material": "biologia-video-52686574332d346b576467",
+    "associacoes": [
+      {
+        "topico": "biologia-fungos",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Panorama do grupo para iniciar o estudo de sua diversidade."
+      }
+    ]
+  },
+  {
+    "youtubeId": "8kBDOqrl2JA",
+    "decisao": "aprovada",
+    "material": "biologia-video-386b42444f71726c324a41",
+    "associacoes": [
+      {
+        "topico": "biologia-tecidos",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Apresenta o campo de estudo dos tecidos animais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "VZFCuedwNEc",
+    "decisao": "aprovada",
+    "material": "biologia-video-565a4643756564774e4563",
+    "associacoes": [
+      {
+        "topico": "biologia-revestimento",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "O aprofundamento une os tecidos estudados nas introduções separadas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "1sOYqhUJbsw",
+    "decisao": "aprovada",
+    "material": "biologia-video-31734f597168554a627377",
+    "associacoes": [
+      {
+        "topico": "biologia-revestimento",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Começa pelo tecido de revestimento antes da comparação com o conjuntivo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "MBYmizBXINE",
+    "decisao": "aprovada",
+    "material": "biologia-video-4d42596d697a4258494e45",
+    "associacoes": [
+      {
+        "topico": "biologia-revestimento",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Amplia a comparação para o tecido de sustentação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "dA1AN9uStGk",
+    "decisao": "aprovada",
+    "material": "biologia-video-644131414e39755374476b",
+    "associacoes": [
+      {
+        "topico": "biologia-excitaveis",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Relaciona células musculares, estrutura contrátil e controle."
+      }
+    ]
+  },
+  {
+    "youtubeId": "KPXlmFnMwxY",
+    "decisao": "aprovada",
+    "material": "biologia-video-4b50586c6d466e4d777859",
+    "associacoes": [
+      {
+        "topico": "biologia-excitaveis",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Acrescenta o segundo tecido excitável ao estudo do músculo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "wHN_qohious",
+    "decisao": "aprovada",
+    "material": "biologia-video-77484e5f716f68696f7573",
+    "associacoes": [
+      {
+        "topico": "biologia-plantas",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Reúne os quatro grupos necessários à comparação em botânica."
+      },
+      {
+        "topico": "biologia-reproducao-vegetal",
+        "decisao": "rejeitada",
+        "motivo": "A simples enumeração dos quatro grupos não documenta seus ciclos reprodutivos. Manter somente em diversidade vegetal."
+      }
+    ]
+  },
+  {
+    "youtubeId": "qwkg6si7SPM",
+    "decisao": "aprovada",
+    "material": "biologia-video-71776b673673693753504d",
+    "associacoes": [
+      {
+        "topico": "biologia-vegetais",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Inicia o estudo dos tecidos no módulo de botânica."
+      }
+    ]
+  },
+  {
+    "youtubeId": "pbsijRrTAOc",
+    "decisao": "aprovada",
+    "material": "biologia-video-706273696a527254414f63",
+    "associacoes": [
+      {
+        "topico": "biologia-vegetais",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Distingue dois tecidos relacionados a crescimento e proteção."
+      }
+    ]
+  },
+  {
+    "youtubeId": "dDbzOHamhWM",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-vegetais",
+        "decisao": "rejeitada",
+        "motivo": "O revestimento já está no complemento e o registro não indica outro sistema de tecidos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "tYWBmFQJEgo",
+    "decisao": "aprovada",
+    "material": "biologia-video-745957426d46514a45676f",
+    "associacoes": [
+      {
+        "topico": "biologia-seiva",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Delimita as duas vias de condução em fisiologia vegetal."
+      }
+    ]
+  },
+  {
+    "youtubeId": "BbV2wdWk4Rg",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-seiva",
+        "decisao": "rejeitada",
+        "motivo": "Repete função dos vasos e transporte sem evidência adicional sobre transpiração."
+      }
+    ]
+  },
+  {
+    "youtubeId": "uNCgneEHPIs",
+    "decisao": "aprovada",
+    "material": "biologia-video-754e43676e654548504973",
+    "associacoes": [
+      {
+        "topico": "biologia-tropismos",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Oferece um ponto de partida sobre sinais internos na regulação vegetal."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Lwa4sZNWkFY",
+    "decisao": "aprovada",
+    "material": "biologia-video-4c776134735a4e576b4659",
+    "associacoes": [
+      {
+        "topico": "biologia-tropismos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Acrescenta respostas direcionais aos estímulos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "EnYIBL8-aAs",
+    "decisao": "aprovada",
+    "material": "biologia-video-456e5949424c382d614173",
+    "associacoes": [
+      {
+        "topico": "biologia-tropismos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Introduz a resposta à duração do período de luz."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Flpz-rhJOX4",
+    "decisao": "aprovada",
+    "material": "biologia-video-466c707a2d72684a4f5834",
+    "associacoes": [
+      {
+        "topico": "biologia-reproducao-vegetal",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz esporófito e gametófito, necessários para ler a alternância de gerações."
+      }
+    ]
+  },
+  {
+    "youtubeId": "kt0bTZ67mWU",
+    "decisao": "aprovada",
+    "material": "biologia-video-6b743062545a36376d5755",
+    "associacoes": [
+      {
+        "topico": "biologia-reproducao-vegetal",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Permite comparar o ciclo em um segundo grupo de plantas sem sementes."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ZAxTWUskWD8",
+    "decisao": "aprovada",
+    "material": "biologia-video-5a4178545755736b574438",
+    "associacoes": [
+      {
+        "topico": "biologia-reproducao-vegetal",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Acrescenta um grupo de plantas com sementes à comparação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "-hAm3UfksA8",
+    "decisao": "aprovada",
+    "material": "biologia-video-2d68416d3355666b734138",
+    "associacoes": [
+      {
+        "topico": "biologia-animais",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Contextualiza a organização animal no módulo de embriologia e zoologia."
+      }
+    ]
+  },
+  {
+    "youtubeId": "kgaXsfrWfug",
+    "decisao": "aprovada",
+    "material": "biologia-video-6b67615873667257667567",
+    "associacoes": [
+      {
+        "topico": "biologia-animais",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aprofunda a comparação dos animais pela simetria."
+      }
+    ]
+  },
+  {
+    "youtubeId": "v2mkog_TL7g",
+    "decisao": "aprovada",
+    "material": "biologia-video-76326d6b6f675f544c3767",
+    "associacoes": [
+      {
+        "topico": "biologia-invertebrados",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução de zoologia especificamente dirigida ao exame."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Y4ZcVgscv9I",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-invertebrados",
+        "decisao": "rejeitada",
+        "motivo": "O foco é circulação. O roteiro prioriza sustentação, alimentação e trocas gasosas, sem evidência dessa ponte no registro."
+      }
+    ]
+  },
+  {
+    "youtubeId": "U2ASUB27QiY",
+    "decisao": "aprovada",
+    "material": "biologia-video-5532415355423237516959",
+    "associacoes": [
+      {
+        "topico": "biologia-invertebrados",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Exemplifica suporte corporal e crescimento em um conjunto de invertebrados."
+      }
+    ]
+  },
+  {
+    "youtubeId": "4NODvYsNpOw",
+    "decisao": "aprovada",
+    "material": "biologia-video-344e4f447659734e704f77",
+    "associacoes": [
+      {
+        "topico": "biologia-vertebrados",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Apresenta os grandes grupos para a comparação de adaptações."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Sihx1WzFSBM",
+    "decisao": "aprovada",
+    "material": "biologia-video-5369687831577a4653424d",
+    "associacoes": [
+      {
+        "topico": "biologia-vertebrados",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aprofunda o contraste em um sistema específico."
+      }
+    ]
+  },
+  {
+    "youtubeId": "6kx5YucbBVA",
+    "decisao": "aprovada",
+    "material": "biologia-video-366b783559756362425641",
+    "associacoes": [
+      {
+        "topico": "biologia-ciclos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "O material de nível secundário relaciona os ciclos à reprodução sexuada."
+      }
+    ]
+  },
+  {
+    "youtubeId": "JcnqL-fZOJo",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-ciclos",
+        "decisao": "rejeitada",
+        "motivo": "O recorte do oitavo ano se estende à sexualidade e não explicita a leitura dos ciclos de vida."
+      }
+    ]
+  },
+  {
+    "youtubeId": "x_utczMKwwI",
+    "decisao": "aprovada",
+    "material": "biologia-video-785f7574637a4d4b777749",
+    "associacoes": [
+      {
+        "topico": "biologia-reproducao-humana",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz uma das duas anatomias no módulo de fisiologia."
+      }
+    ]
+  },
+  {
+    "youtubeId": "DMywZks5o5A",
+    "decisao": "aprovada",
+    "material": "biologia-video-444d79775a6b73356f3541",
+    "associacoes": [
+      {
+        "topico": "biologia-reproducao-humana",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Completa a comparação anatômica com o segundo sistema."
+      }
+    ]
+  },
+  {
+    "youtubeId": "XPSzOyFh5EY",
+    "decisao": "aprovada",
+    "material": "biologia-video-5850537a4f794668354559",
+    "associacoes": [
+      {
+        "topico": "biologia-embriologia",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Estabelece o ponto inicial do desenvolvimento."
+      }
+    ]
+  },
+  {
+    "youtubeId": "erLI3k8oaRA",
+    "decisao": "aprovada",
+    "material": "biologia-video-65724c49336b386f615241",
+    "associacoes": [
+      {
+        "topico": "biologia-embriologia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Delimita uma sequência temporal para os eventos iniciais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "zoEdkI2y7mU",
+    "decisao": "aprovada",
+    "material": "biologia-video-7a6f45646b493279376d55",
+    "associacoes": [
+      {
+        "topico": "biologia-embriologia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Destaca duas etapas sucessivas da organização embrionária."
+      }
+    ]
+  },
+  {
+    "youtubeId": "3U3GDuzRORE",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-gestacao",
+        "decisao": "rejeitada",
+        "motivo": "O panorama dos anexos se sobrepõe à revisão que indica também suas funções."
+      }
+    ]
+  },
+  {
+    "youtubeId": "JjkqKQhKX3k",
+    "decisao": "aprovada",
+    "material": "biologia-video-4a6a6b714b51684b58336b",
+    "associacoes": [
+      {
+        "topico": "biologia-gestacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Relaciona as estruturas ao seu papel durante o desenvolvimento."
+      }
+    ]
+  },
+  {
+    "youtubeId": "d2vJOxZ7ZYM",
+    "decisao": "aprovada",
+    "material": "biologia-video-6432764a4f785a375a594d",
+    "associacoes": [
+      {
+        "topico": "biologia-homeostase",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "A introdução distingue os dois sentidos da retroalimentação em fisiologia."
+      }
+    ]
+  },
+  {
+    "youtubeId": "9NtgCuxT-vU",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-homeostase",
+        "decisao": "rejeitada",
+        "motivo": "A segunda introdução não identifica uma aplicação adicional da regulação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "piyByVSQra8",
+    "decisao": "aprovada",
+    "material": "biologia-video-7069794279565351726138",
+    "associacoes": [
+      {
+        "topico": "biologia-digestao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Integra a estrutura do sistema ao funcionamento dos órgãos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "w4kCRLP5_dQ",
+    "decisao": "aprovada",
+    "material": "biologia-video-77346b43524c50355f6451",
+    "associacoes": [
+      {
+        "topico": "biologia-digestao",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Oferece uma síntese visual para acompanhar o percurso dos alimentos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "wvaaEkqtQe8",
+    "decisao": "aprovada",
+    "material": "biologia-video-77766161456b7174516538",
+    "associacoes": [
+      {
+        "topico": "biologia-ventilacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Situa a ventilação no contexto dos órgãos respiratórios."
+      }
+    ]
+  },
+  {
+    "youtubeId": "64-PKfvWGeY",
+    "decisao": "aprovada",
+    "material": "biologia-video-36342d504b667657476559",
+    "associacoes": [
+      {
+        "topico": "biologia-ventilacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Separa trocas gasosas e transporte da apresentação anatômica."
+      }
+    ]
+  },
+  {
+    "youtubeId": "0fPazt-B994",
+    "decisao": "aprovada",
+    "material": "biologia-video-306650617a742d42393934",
+    "associacoes": [
+      {
+        "topico": "biologia-circulacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz a circulação sanguínea como via de transporte."
+      }
+    ]
+  },
+  {
+    "youtubeId": "BeA-pF7nF94",
+    "decisao": "aprovada",
+    "material": "biologia-video-4265412d7046376e463934",
+    "associacoes": [
+      {
+        "topico": "biologia-circulacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Acrescenta o sistema de drenagem à análise."
+      }
+    ]
+  },
+  {
+    "youtubeId": "EomqdYxppY4",
+    "decisao": "aprovada",
+    "material": "biologia-video-456f6d7164597870705934",
+    "associacoes": [
+      {
+        "topico": "biologia-excrecao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Visão geral da função excretora em fisiologia humana."
+      }
+    ]
+  },
+  {
+    "youtubeId": "u3_msuYMM5g",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-excrecao",
+        "decisao": "rejeitada",
+        "motivo": "O recorte urinário repete a introdução sem identificar processos específicos do néfron."
+      }
+    ]
+  },
+  {
+    "youtubeId": "hReaL4UYU6c",
+    "decisao": "aprovada",
+    "material": "biologia-video-685265614c345559553663",
+    "associacoes": [
+      {
+        "topico": "biologia-hormonios",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Apresenta o sistema e suas moléculas sinalizadoras."
+      }
+    ]
+  },
+  {
+    "youtubeId": "tR1OyZ60x-A",
+    "decisao": "aprovada",
+    "material": "biologia-video-7452314f795a3630782d41",
+    "associacoes": [
+      {
+        "topico": "biologia-hormonios",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Desloca a atenção das glândulas para o modo de ação dos sinais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "_prsDDg_cJM",
+    "decisao": "aprovada",
+    "material": "biologia-video-5f7072734444675f634a4d",
+    "associacoes": [
+      {
+        "topico": "biologia-nervoso",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Enquadra o estudo da comunicação no sistema como um todo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "1lbNfnzsjts",
+    "decisao": "aprovada",
+    "material": "biologia-video-316c624e666e7a736a7473",
+    "associacoes": [
+      {
+        "topico": "biologia-nervoso",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aprofunda a transmissão de informação entre neurônios."
+      }
+    ]
+  },
+  {
+    "youtubeId": "INYoiieRVq0",
+    "decisao": "aprovada",
+    "material": "biologia-video-494e596f69696552567130",
+    "associacoes": [
+      {
+        "topico": "biologia-locomocao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Delimita o componente de sustentação óssea."
+      }
+    ]
+  },
+  {
+    "youtubeId": "cY8ihmXysc8",
+    "decisao": "aprovada",
+    "material": "biologia-video-63593869686d5879736338",
+    "associacoes": [
+      {
+        "topico": "biologia-locomocao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Acrescenta o componente muscular ao estudo do esqueleto."
+      }
+    ]
+  },
+  {
+    "youtubeId": "vdn9lRpxZjc",
+    "decisao": "aprovada",
+    "material": "biologia-video-76646e396c5270785a6a63",
+    "associacoes": [
+      {
+        "topico": "biologia-defesas",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Apresenta a base do reconhecimento específico."
+      }
+    ]
+  },
+  {
+    "youtubeId": "A5wvbFaIVBg",
+    "decisao": "aprovada",
+    "material": "biologia-video-4135777662466149564267",
+    "associacoes": [
+      {
+        "topico": "biologia-imunizacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "O recorte reúne os dois exemplos de imunização e o sistema envolvido."
+      }
+    ]
+  },
+  {
+    "youtubeId": "QELuSsN_2gg",
+    "decisao": "aprovada",
+    "material": "biologia-video-51454c7553734e5f326767",
+    "associacoes": [
+      {
+        "topico": "biologia-imunizacao",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Oferece abordagem alternativa com ênfase nas defesas naturais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "quhajAGWXhQ",
+    "decisao": "pendente",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-compatibilidade",
+        "decisao": "pendente",
+        "motivo": "O título da USP é amplo e não identifica rejeição de enxerto ou autoimunidade."
+      }
+    ]
+  },
+  {
+    "youtubeId": "z5MjHiTpzfU",
+    "decisao": "pendente",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-compatibilidade",
+        "decisao": "pendente",
+        "motivo": "A imunologia de transplantes está identificada, mas falta conferir nível, caráter conceitual e adequação ao ensino médio."
+      }
+    ]
+  },
+  {
+    "youtubeId": "wlAR_cifwOM",
+    "decisao": "aprovada",
+    "material": "biologia-video-776c41525f636966774f4d",
+    "associacoes": [
+      {
+        "topico": "biologia-ecossistema",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução ao sistema ecológico como unidade de análise."
+      }
+    ]
+  },
+  {
+    "youtubeId": "VFrNBciqk9I",
+    "decisao": "aprovada",
+    "material": "biologia-video-5646724e426369716b3949",
+    "associacoes": [
+      {
+        "topico": "biologia-ecossistema",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Situa o ecossistema na escala de organização da vida."
+      }
+    ]
+  },
+  {
+    "youtubeId": "oEscqRSOfgw",
+    "decisao": "aprovada",
+    "material": "biologia-video-6f4573637152534f666777",
+    "associacoes": [
+      {
+        "topico": "biologia-nicho",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Identifica explicitamente o par de conceitos que o tópico diferencia."
+      }
+    ]
+  },
+  {
+    "youtubeId": "dqwKidEpGD8",
+    "decisao": "aprovada",
+    "material": "biologia-video-6471774b69644570474438",
+    "associacoes": [
+      {
+        "topico": "biologia-populacoes",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Parte das características populacionais para discutir mudanças no tempo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "_rtnu09yLfw",
+    "decisao": "pendente",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-populacoes",
+        "decisao": "pendente",
+        "motivo": "Dinâmica populacional sem contexto suficiente pode se referir a demografia humana. Verificar os exemplos ecológicos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "cpmcIciaIWc",
+    "decisao": "aprovada",
+    "material": "biologia-video-63706d6349636961495763",
+    "associacoes": [
+      {
+        "topico": "biologia-relacoes",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Organiza a comparação dos efeitos das interações sobre os participantes."
+      }
+    ]
+  },
+  {
+    "youtubeId": "9cOQZGRbJYI",
+    "decisao": "aprovada",
+    "material": "biologia-video-39634f515a4752624a5949",
+    "associacoes": [
+      {
+        "topico": "biologia-teias",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Coloca a sequência linear em relação com uma rede alimentar."
+      }
+    ]
+  },
+  {
+    "youtubeId": "uyVHyeO4Er0",
+    "decisao": "aprovada",
+    "material": "biologia-video-7579564879654f34457230",
+    "associacoes": [
+      {
+        "topico": "biologia-teias",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "A explicação introdutória focaliza o funcionamento da rede."
+      }
+    ]
+  },
+  {
+    "youtubeId": "pZZXikX9f3A",
+    "decisao": "aprovada",
+    "material": "biologia-video-705a5a58696b5839663341",
+    "associacoes": [
+      {
+        "topico": "biologia-sucessao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "O foco nas fases apoia a leitura da mudança de comunidades ao longo do tempo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "IZ2MjAbJSgg",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-sucessao",
+        "decisao": "rejeitada",
+        "motivo": "A segunda síntese não destaca outro tipo de sucessão nem estudo de caso complementar."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Ihp38SxezhM",
+    "decisao": "aprovada",
+    "material": "biologia-video-49687033385378657a684d",
+    "associacoes": [
+      {
+        "topico": "biologia-energia",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz a representação dos níveis tróficos em pirâmides."
+      }
+    ]
+  },
+  {
+    "youtubeId": "qQEFngqVaaA",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-energia",
+        "decisao": "rejeitada",
+        "motivo": "A animação trata de cadeias e teias sem explicitar produtividade ou pirâmides de energia."
+      }
+    ]
+  },
+  {
+    "youtubeId": "sffHF9YIsAw",
+    "decisao": "aprovada",
+    "material": "biologia-video-7366664846395949734177",
+    "associacoes": [
+      {
+        "topico": "biologia-materia",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Aula pré-universitária da UEA sobre circulação da matéria."
+      }
+    ]
+  },
+  {
+    "youtubeId": "5IEdpm6TWtQ",
+    "decisao": "aprovada",
+    "material": "biologia-video-35494564706d3654577451",
+    "associacoes": [
+      {
+        "topico": "biologia-materia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Acrescenta a comparação entre quatro ciclos nomeados."
+      },
+      {
+        "topico": "biologia-carbono",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Situa os dois elementos em relação a outros ciclos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "4CoZvSNQFMw",
+    "decisao": "aprovada",
+    "material": "biologia-video-34436f5a76534e51464d77",
+    "associacoes": [
+      {
+        "topico": "biologia-ciclo-agua",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Trata do movimento da água entre compartimentos do planeta."
+      }
+    ]
+  },
+  {
+    "youtubeId": "sLK8Qxsk_QA",
+    "decisao": "aprovada",
+    "material": "biologia-video-734c4b385178736b5f5141",
+    "associacoes": [
+      {
+        "topico": "biologia-carbono",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Concentra a explicação no par de ciclos pedido."
+      }
+    ]
+  },
+  {
+    "youtubeId": "WNtCkBjJ7EI",
+    "decisao": "aprovada",
+    "material": "biologia-video-574e74436b426a4a374549",
+    "associacoes": [
+      {
+        "topico": "biologia-nitrogenio",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Estuda o elemento dentro dos ciclos biogeoquímicos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "XbWO9hv3304",
+    "decisao": "aprovada",
+    "material": "biologia-video-5862574f39687633333034",
+    "associacoes": [
+      {
+        "topico": "biologia-nitrogenio",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Alternativa para quem acompanha a sequência de ecologia do professor."
+      }
+    ]
+  },
+  {
+    "youtubeId": "f3AGiGY9ZRo",
+    "decisao": "pendente",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-distribuicao",
+        "decisao": "pendente",
+        "motivo": "O tema coincide, mas o registro não esclarece o nível da exposição nem quais padrões aborda. Conferir a procedência docente."
+      }
+    ]
+  },
+  {
+    "youtubeId": "kJnV6n5MewA",
+    "decisao": "pendente",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-distribuicao",
+        "decisao": "pendente",
+        "motivo": "A sigla do canal e o recorte de biogeografia histórica não permitem confirmar o nível nem a discussão de barreiras e dispersão."
+      }
+    ]
+  },
+  {
+    "youtubeId": "lMRtIeiaG5I",
+    "decisao": "aprovada",
+    "material": "biologia-video-6c4d527449656961473549",
+    "associacoes": [
+      {
+        "topico": "biologia-biomas",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Visão de conjunto voltada ao ENEM para situar os estudos regionais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "_MzlWPM4vzA",
+    "decisao": "aprovada",
+    "material": "biologia-video-5f4d7a6c57504d34767a41",
+    "associacoes": [
+      {
+        "topico": "biologia-biomas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Permite contrastar dois biomas no mesmo recorte."
+      }
+    ]
+  },
+  {
+    "youtubeId": "L-bw0GMiO7o",
+    "decisao": "aprovada",
+    "material": "biologia-video-4c2d627730474d694f376f",
+    "associacoes": [
+      {
+        "topico": "biologia-biomas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Acrescenta o caso de um bioma sujeito a inundações sazonais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Tvr_iclnEq8",
+    "decisao": "aprovada",
+    "material": "biologia-video-5476725f69636c6e457138",
+    "associacoes": [
+      {
+        "topico": "biologia-recursos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Relaciona utilização de recursos e desenvolvimento sustentável no ensino de Ciências."
+      }
+    ]
+  },
+  {
+    "youtubeId": "soicSlswjOk",
+    "decisao": "aprovada",
+    "material": "biologia-video-736f6963536c73776a4f6b",
+    "associacoes": [
+      {
+        "topico": "biologia-clima",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "O material educacional do INPE delimita o fenômeno físico."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Cskf61vja-E",
+    "decisao": "aprovada",
+    "material": "biologia-video-43736b663631766a612d45",
+    "associacoes": [
+      {
+        "topico": "biologia-clima",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Oferece o contexto de poluição para distinguir intensificação do fenômeno natural."
+      }
+    ]
+  },
+  {
+    "youtubeId": "l0GxnBXQfiI",
+    "decisao": "aprovada",
+    "material": "biologia-video-6c3047786e425851666949",
+    "associacoes": [
+      {
+        "topico": "biologia-desmatamento",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Acrescenta a discussão das causas e consequências das queimadas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "S_uhHjs0ozI",
+    "decisao": "aprovada",
+    "material": "biologia-video-535f7568486a73306f7a49",
+    "associacoes": [
+      {
+        "topico": "biologia-desmatamento",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Relaciona diretamente remoção da cobertura e erosão."
+      }
+    ]
+  },
+  {
+    "youtubeId": "utxzvj61WmI",
+    "decisao": "aprovada",
+    "material": "biologia-video-7574787a766a3631576d49",
+    "associacoes": [
+      {
+        "topico": "biologia-poluicao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Enquadra o problema ambiental pela perspectiva do exame."
+      }
+    ]
+  },
+  {
+    "youtubeId": "p3CJ_lx1LYk",
+    "decisao": "aprovada",
+    "material": "biologia-video-7033434a5f6c78314c596b",
+    "associacoes": [
+      {
+        "topico": "biologia-poluicao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Introduz a distinção entre acúmulo no organismo e concentração entre níveis tróficos com exemplos brasileiros."
+      }
+    ]
+  },
+  {
+    "youtubeId": "UzndpTBCr78",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-poluicao",
+        "decisao": "rejeitada",
+        "motivo": "A abordagem ampla de tipos e consequências se sobrepõe ao vídeo do Brasil Escola já preservado."
+      }
+    ]
+  },
+  {
+    "youtubeId": "54oraBP0qlY",
+    "decisao": "aprovada",
+    "material": "biologia-video-35346f7261425030716c59",
+    "associacoes": [
+      {
+        "topico": "biologia-eutrofizacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Destaca o fenômeno associado ao aporte de nutrientes por ação humana."
+      }
+    ]
+  },
+  {
+    "youtubeId": "HFDJ7GCrh8o",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-eutrofizacao",
+        "decisao": "rejeitada",
+        "motivo": "A menção ao exame não identifica exemplo ou mecanismo adicional à aula selecionada."
+      }
+    ]
+  },
+  {
+    "youtubeId": "eWPP5EzRLjY",
+    "decisao": "aprovada",
+    "material": "biologia-video-6557505035457a524c6a59",
+    "associacoes": [
+      {
+        "topico": "biologia-restauracao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aula da UNIVESP com os dois conceitos. Usar como aprofundamento universitário."
+      }
+    ]
+  },
+  {
+    "youtubeId": "dUuJuyGNIFI",
+    "decisao": "pendente",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-restauracao",
+        "decisao": "pendente",
+        "motivo": "Confirmar idioma e contexto didático da reportagem. A consulta mencionar uma instituição não estabelece sua autoria."
+      }
+    ]
+  },
+  {
+    "youtubeId": "MEofZHlHkfQ",
+    "decisao": "aprovada",
+    "material": "biologia-video-4d456f665a486c486b6651",
+    "associacoes": [
+      {
+        "topico": "biologia-biodiversidade",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "O material do PET da UFVJM contrapõe duas estratégias de proteção."
+      }
+    ]
+  },
+  {
+    "youtubeId": "th2s5exA8Xo",
+    "decisao": "aprovada",
+    "material": "biologia-video-746832733565784138586f",
+    "associacoes": [
+      {
+        "topico": "biologia-biodiversidade",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "O episódio da TV Brasil situa o estudo em uma área protegida brasileira."
+      }
+    ]
+  },
+  {
+    "youtubeId": "58VpR3tnFxA",
+    "decisao": "aprovada",
+    "material": "biologia-video-353856705233746e467841",
+    "associacoes": [
+      {
+        "topico": "biologia-tecnologias",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte conceitual do ENEM sobre uma estratégia de recuperação ambiental."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Ld9A4-vngVM",
+    "decisao": "aprovada",
+    "material": "biologia-video-4c643941342d766e67564d",
+    "associacoes": [
+      {
+        "topico": "biologia-tecnologias",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Acrescenta uma aplicação do controle de poluição hídrica na interface com Química."
+      }
+    ]
+  },
+  {
+    "youtubeId": "-g__AvIyio0",
+    "decisao": "aprovada",
+    "material": "biologia-video-2d675f5f41764979696f30",
+    "associacoes": [
+      {
+        "topico": "biologia-legislacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "O recorte indica diretrizes e categorias do sistema como introdução conceitual."
+      }
+    ]
+  },
+  {
+    "youtubeId": "AmiEXIPd44I",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-legislacao",
+        "decisao": "rejeitada",
+        "motivo": "O caráter comemorativo não demonstra explicação das categorias ou das finalidades das normas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "A_5KZ87hHJI",
+    "decisao": "aprovada",
+    "material": "biologia-video-415f354b5a383768484a49",
+    "associacoes": [
+      {
+        "topico": "biologia-sustentabilidade",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Apresenta os conceitos na preparação para o ENEM."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ZPo0vKZL0IM",
+    "decisao": "aprovada",
+    "material": "biologia-video-5a506f30764b5a4c30494d",
+    "associacoes": [
+      {
+        "topico": "biologia-desenvolvimento",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Acrescenta o enfoque nas condições sociais que influenciam a saúde."
+      }
+    ]
+  },
+  {
+    "youtubeId": "4i1a-07VocQ",
+    "decisao": "aprovada",
+    "material": "biologia-video-346931612d3037566f6351",
+    "associacoes": [
+      {
+        "topico": "biologia-desenvolvimento",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Revisão de Ciências do ensino fundamental para recuperar o vocabulário dos indicadores."
+      }
+    ]
+  },
+  {
+    "youtubeId": "1bhfqyliIws",
+    "decisao": "aprovada",
+    "material": "biologia-video-3162686671796c69497773",
+    "associacoes": [
+      {
+        "topico": "biologia-saneamento",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "A Fiocruz situa o acesso aos serviços no debate de saúde coletiva."
+      }
+    ]
+  },
+  {
+    "youtubeId": "V--kynlf_Q0",
+    "decisao": "aprovada",
+    "material": "biologia-video-562d2d6b796e6c665f5130",
+    "associacoes": [
+      {
+        "topico": "biologia-saneamento",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Complemento introdutório da CNI para distinguir o conceito da discussão de direitos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "G1Kxm8BH6RI",
+    "decisao": "pendente",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-doencas",
+        "decisao": "pendente",
+        "motivo": "O recorte epidemiológico é preciso, mas requer verificar o nível do material de formação médica e sua autonomia para o ensino médio."
+      }
+    ]
+  },
+  {
+    "youtubeId": "dfgPsDgYZQc",
+    "decisao": "aprovada",
+    "material": "biologia-video-64666750734467595a5163",
+    "associacoes": [
+      {
+        "topico": "biologia-doencas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "A reportagem sobre a Fiocruz oferece contexto para prevenção coletiva."
+      }
+    ]
+  },
+  {
+    "youtubeId": "rsTOXEqK9Hk",
+    "decisao": "aprovada",
+    "material": "biologia-video-7273544f5845714b39486b",
+    "associacoes": [
+      {
+        "topico": "biologia-infeccoes",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz o primeiro grupo de doenças em material escolar."
+      }
+    ]
+  },
+  {
+    "youtubeId": "kMp3_YrbJqs",
+    "decisao": "aprovada",
+    "material": "biologia-video-6b4d70335f5972624a7173",
+    "associacoes": [
+      {
+        "topico": "biologia-infeccoes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Acrescenta o segundo grupo para contrastar agentes."
+      }
+    ]
+  },
+  {
+    "youtubeId": "fsyFZHjylH8",
+    "decisao": "aprovada",
+    "material": "biologia-video-667379465a486a796c4838",
+    "associacoes": [
+      {
+        "topico": "biologia-cronicas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorte da USP sobre um fator associado às doenças crônicas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "0dV-4goYxzs",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-cronicas",
+        "decisao": "rejeitada",
+        "motivo": "O foco em segurança do cuidado não explicita fatores populacionais de risco."
+      }
+    ]
+  },
+  {
+    "youtubeId": "f7pZ9tD2NWs",
+    "decisao": "aprovada",
+    "material": "biologia-video-6637705a397444324e5773",
+    "associacoes": [
+      {
+        "topico": "biologia-ist",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "A Fiocruz oferece um exemplo de prevenção no âmbito da saúde pública."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Jkjdacri9Rc",
+    "decisao": "aprovada",
+    "material": "biologia-video-4a6b6a6461637269395263",
+    "associacoes": [
+      {
+        "topico": "biologia-ist",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "O recurso do Sesc apresenta uma representação da combinação de estratégias."
+      }
+    ]
+  },
+  {
+    "youtubeId": "F8CzwNwONB4",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-ist",
+        "decisao": "rejeitada",
+        "motivo": "A identificação como peça de campanha não comprova abrangência didática sobre outras infecções."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ReQSELW26-M",
+    "decisao": "pendente",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-socorros",
+        "decisao": "pendente",
+        "motivo": "A webaula escolar da ESPSC requer avaliação especializada das orientações de emergência antes do uso."
+      }
+    ]
+  },
+  {
+    "youtubeId": "WQ1ruxdDC7Q",
+    "decisao": "aprovada",
+    "material": "biologia-video-5751317275786444433751",
+    "associacoes": [
+      {
+        "topico": "biologia-substancias",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "A divulgação da UFMG situa a dependência na saúde mental."
+      }
+    ]
+  },
+  {
+    "youtubeId": "vXguxhzL8cs",
+    "decisao": "pendente",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-substancias",
+        "decisao": "pendente",
+        "motivo": "Verificar atualização da terminologia e das mensagens preventivas antes de usar o episódio sobre adolescência."
+      }
+    ]
+  },
+  {
+    "youtubeId": "2EaoRRG9BuU",
+    "decisao": "aprovada",
+    "material": "biologia-video-3245616f52524739427555",
+    "associacoes": [
+      {
+        "topico": "biologia-adolescencia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "O UNFPA contextualiza saúde reprodutiva na adolescência."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Ie8y9Cro_Xg",
+    "decisao": "aprovada",
+    "material": "biologia-video-496538793943726f5f5867",
+    "associacoes": [
+      {
+        "topico": "biologia-adolescencia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "O debate da Câmara acrescenta participação social e prevenção. A gravação é de 2020."
+      }
+    ]
+  },
+  {
+    "youtubeId": "9Am-VlwWRk4",
+    "decisao": "aprovada",
+    "material": "biologia-video-39416d2d566c7757526b34",
+    "associacoes": [
+      {
+        "topico": "biologia-habitos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Introduz a referência pública sobre atividade física."
+      }
+    ]
+  },
+  {
+    "youtubeId": "x5EwVBmVk8o",
+    "decisao": "aprovada",
+    "material": "biologia-video-7835457756426d566b386f",
+    "associacoes": [
+      {
+        "topico": "biologia-habitos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "O material da OPAS acrescenta a dimensão alimentar à discussão coletiva."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ZAaxUhrvly4",
+    "decisao": "aprovada",
+    "material": "biologia-video-5a416178556872766c7934",
+    "associacoes": [
+      {
+        "topico": "biologia-violencia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "O enfoque da Fiocruz Minas integra prevenção e saúde coletiva."
+      }
+    ]
+  },
+  {
+    "youtubeId": "MPKYGWtYrec",
+    "decisao": "aprovada",
+    "material": "biologia-video-4d504b5947577459726563",
+    "associacoes": [
+      {
+        "topico": "biologia-violencia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "A fala de Maria Cecília Minayo acrescenta o contexto brasileiro ao debate."
+      }
+    ]
+  },
+  {
+    "youtubeId": "93yFD1VLSFU",
+    "decisao": "aprovada",
+    "material": "biologia-video-393379464431564c534655",
+    "associacoes": [
+      {
+        "topico": "biologia-parasitos",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Fornece a base conceitual para a análise das relações parasitárias."
+      }
+    ]
+  },
+  {
+    "youtubeId": "GiJ44mg5MZw",
+    "decisao": "aprovada",
+    "material": "biologia-video-47694a34346d67354d5a77",
+    "associacoes": [
+      {
+        "topico": "biologia-protozooses",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz os agravos associados ao grupo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "as4wEYJOYv4",
+    "decisao": "aprovada",
+    "material": "biologia-video-6173347745594a4f597634",
+    "associacoes": [
+      {
+        "topico": "biologia-protozooses",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Acrescenta dois exemplos identificados em revisão para o ENEM."
+      }
+    ]
+  },
+  {
+    "youtubeId": "AtCdmW_kgEY",
+    "decisao": "aprovada",
+    "material": "biologia-video-417443646d575f6b674559",
+    "associacoes": [
+      {
+        "topico": "biologia-verminoses",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Visão geral do grupo para iniciar as comparações."
+      }
+    ]
+  },
+  {
+    "youtubeId": "jhT8q4FYaYA",
+    "decisao": "rejeitada",
+    "material": null,
+    "associacoes": [
+      {
+        "topico": "biologia-verminoses",
+        "decisao": "rejeitada",
+        "motivo": "A segunda visão geral não nomeia exemplos que ampliem o conjunto escolhido."
+      }
+    ]
+  },
+  {
+    "youtubeId": "zPGE16l0zfo",
+    "decisao": "aprovada",
+    "material": "biologia-video-7a50474531366c307a666f",
+    "associacoes": [
+      {
+        "topico": "biologia-verminoses",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Diferencia duas condições frequentemente confundidas no estudo dos parasitos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Fiup02BGTvM",
+    "decisao": "aprovada",
+    "material": "biologia-video-466975703032424754764d",
+    "associacoes": [
+      {
+        "topico": "biologia-verminoses",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Acrescenta uma segunda verminose relevante para a discussão de saneamento."
+      }
+    ]
+  }
+]

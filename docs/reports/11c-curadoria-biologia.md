@@ -4,6 +4,8 @@ O [inventário de materiais](../../research/enem/11c-materiais.md) registra as d
 
 ## Limite da entrega
 
+**Atualização posterior.** O lote foi recebido e avaliado na [11C.1](11c1-curadoria-biologia.md). Os números abaixo preservam o estado anterior ao recebimento.
+
 O original `11b-candidatas-biologia.json` não estava disponível nesta rodada. Os totais informados de 230 candidatas, 234 associações e 95 tópicos com indicação principal não foram reconferidos. O lote inteiro aguarda recebimento. Não há contagens válidas de aprovações, recusas ou pendências individuais desse lote. Nenhuma pesquisa foi reconstruída por aproximação.
 
 Ao receber o original, preservá-lo em `research/enem/`, verificar o [esquema](../../research/enem/11a-candidatas.schema.json), cruzar IDs e URLs com o catálogo e conferir cada associação contra o [roteiro](../../research/enem/11a-topicos.json). Registrar títulos de localização como sínteses quando houver risco de tradução. Distinguir autoria do canal, professor e instituição. Verificar gratuidade, nível e limites de cada aula antes de escolher a prioridade por tópico. Reavaliar as associações abaixo se aparecer uma aula mais adequada.
