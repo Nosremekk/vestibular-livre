@@ -283,18 +283,6 @@ Use o [JSON](13a-topicos.json) e o [esquema de retorno](13a-candidatas.schema.js
 - Atenção — Crescimento da população urbana e aumento de sua proporção são medidas diferentes.
 - enem-2026-ch-3-6 (explícito) — PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 6. A industrialização brasileira, a urbanização e as transformações sociais e trabalhistas.
 
-### Formação do espaço urbano-industrial
-
-`geografia-cidades-industriais` · Relacionar concentração fabril, eixos de transporte e bairros operários na formação do espaço urbano-industrial europeu.
-
-- Conceitos — fábrica, ferrovia, bairro operário
-- Pesquisas — Formação do espaço urbano-industrial Geografia ENEM / fábrica ferrovia bairro operário geografia ensino médio
-- Diálogo — História — Formação de bairros e cidades industriais
-- Reuso possível — Buscar uma aula com planta urbana e cronologia da expansão fabril para responder também à lacuna de História.
-- Atenção — A história da máquina a vapor isolada não explica a cidade industrial.
-- enem-2026-ch-3-4 (explícito) — PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 4. Formação do espaço urbano-industrial.
-- enem-2026-ch-3-3 (desdobramento editorial) — PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 3. Revolução Industrial: criação do sistema de fábrica na Europa e transformações no processo de produção.
-
 ### Metropolização e expansão urbana
 
 `geografia-metropoles` · Reconhecer como transportes e técnicas construtivas permitem expansão horizontal e adensamento urbano.
@@ -307,6 +295,18 @@ Use o [JSON](13a-topicos.json) e o [esquema de retorno](13a-candidatas.schema.js
 - Atenção — Integração funcional independe da continuidade das manchas urbanas.
 - enem-2026-ch-2-16 (desdobramento editorial) — PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 16. Vida urbana: redes e hierarquia nas cidades, pobreza e segregação espacial.
 - enem-2026-ch-3-6 (desdobramento editorial) — PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 6. A industrialização brasileira, a urbanização e as transformações sociais e trabalhistas.
+
+### Formação do espaço urbano-industrial
+
+`geografia-cidades-industriais` · Relacionar concentração fabril, eixos de transporte e bairros operários na formação do espaço urbano-industrial europeu.
+
+- Conceitos — fábrica, ferrovia, bairro operário
+- Pesquisas — Formação do espaço urbano-industrial Geografia ENEM / fábrica ferrovia bairro operário geografia ensino médio
+- Diálogo — História — Formação de bairros e cidades industriais
+- Reuso possível — Buscar uma aula com planta urbana e cronologia da expansão fabril para responder também à lacuna de História.
+- Atenção — A história da máquina a vapor isolada não explica a cidade industrial.
+- enem-2026-ch-3-4 (explícito) — PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 4. Formação do espaço urbano-industrial.
+- enem-2026-ch-3-3 (desdobramento editorial) — PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 3. Revolução Industrial: criação do sistema de fábrica na Europa e transformações no processo de produção.
 
 ### Redes e hierarquia urbanas
 

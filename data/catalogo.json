@@ -9312,19 +9312,19 @@
       "requisitos": []
     },
     {
-      "id": "geografia-cidades-industriais",
-      "nome": "Formação do espaço urbano-industrial",
-      "disciplina": "geografia",
-      "eixo": "geografia-eixo-urbano",
-      "requisitos": []
-    },
-    {
       "id": "geografia-metropoles",
       "nome": "Metropolização e expansão urbana",
       "disciplina": "geografia",
       "eixo": "geografia-eixo-urbano",
       "requisitos": [],
       "pai": "geografia-urbanizacao"
+    },
+    {
+      "id": "geografia-cidades-industriais",
+      "nome": "Formação do espaço urbano-industrial",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-urbano",
+      "requisitos": []
     },
     {
       "id": "geografia-redes",
@@ -16754,31 +16754,6 @@
       ]
     },
     {
-      "id": "enem-2026-geografia-cidades-industriais-3-4",
-      "edicao": "enem-2026",
-      "topico": "geografia-cidades-industriais",
-      "origem": "programa",
-      "objeto": "enem-2026-ch-3-4",
-      "tratamento": "explicito",
-      "habilidades": [
-        {
-          "id": "enem-2026-ch-h18",
-          "natureza": "interpretativa",
-          "motivo": "Relacionar concentração fabril, eixos de transporte e bairros operários na formação do espaço urbano-industrial europeu."
-        }
-      ]
-    },
-    {
-      "id": "enem-2026-geografia-cidades-industriais-3-3",
-      "edicao": "enem-2026",
-      "topico": "geografia-cidades-industriais",
-      "origem": "programa",
-      "objeto": "enem-2026-ch-3-3",
-      "tratamento": "desdobramento",
-      "habilidades": [],
-      "justificativa": "A reunião de trabalhadores na fábrica criou demandas de moradia e transporte no entorno."
-    },
-    {
       "id": "enem-2026-geografia-metropoles-2-16",
       "edicao": "enem-2026",
       "topico": "geografia-metropoles",
@@ -16803,6 +16778,31 @@
       "tratamento": "desdobramento",
       "habilidades": [],
       "justificativa": "A expansão da mancha urbana é uma expressão espacial da urbanização brasileira."
+    },
+    {
+      "id": "enem-2026-geografia-cidades-industriais-3-4",
+      "edicao": "enem-2026",
+      "topico": "geografia-cidades-industriais",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-4",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar concentração fabril, eixos de transporte e bairros operários na formação do espaço urbano-industrial europeu."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-cidades-industriais-3-3",
+      "edicao": "enem-2026",
+      "topico": "geografia-cidades-industriais",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-3",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "A reunião de trabalhadores na fábrica criou demandas de moradia e transporte no entorno."
     },
     {
       "id": "enem-2026-geografia-redes-2-16",

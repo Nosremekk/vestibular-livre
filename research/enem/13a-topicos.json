@@ -883,49 +883,6 @@
     "possibilidade": "Combinar a explicação histórica com mapas de expansão urbana ou de acesso a serviços."
   },
   {
-    "id": "geografia-cidades-industriais",
-    "nome": "Formação do espaço urbano-industrial",
-    "eixo": {
-      "id": "geografia-eixo-urbano",
-      "nome": "Urbanização e redes urbanas"
-    },
-    "requisitos": [],
-    "escopo": "Relacionar concentração fabril, eixos de transporte e bairros operários na formação do espaço urbano-industrial europeu.",
-    "conceitos": [
-      "fábrica",
-      "ferrovia",
-      "bairro operário"
-    ],
-    "objetos": [
-      {
-        "id": "enem-2026-ch-3-4",
-        "grupo": "Características e transformações das estruturas produtivas",
-        "nome": "Formação do espaço urbano-industrial",
-        "documento": "enem-2026-matriz",
-        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 4",
-        "tratamento": "explicito"
-      },
-      {
-        "id": "enem-2026-ch-3-3",
-        "grupo": "Características e transformações das estruturas produtivas",
-        "nome": "Revolução Industrial: criação do sistema de fábrica na Europa e transformações no processo de produção",
-        "documento": "enem-2026-matriz",
-        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 3",
-        "tratamento": "desdobramento"
-      }
-    ],
-    "buscas": [
-      "Formação do espaço urbano-industrial Geografia ENEM",
-      "fábrica ferrovia bairro operário geografia ensino médio"
-    ],
-    "ambiguidades": "A história da máquina a vapor isolada não explica a cidade industrial.",
-    "interdisciplinaridade": [
-      "História — Formação de bairros e cidades industriais"
-    ],
-    "reutilizacao": [],
-    "possibilidade": "Buscar uma aula com planta urbana e cronologia da expansão fabril para responder também à lacuna de História."
-  },
-  {
     "id": "geografia-metropoles",
     "nome": "Metropolização e expansão urbana",
     "eixo": {
@@ -968,6 +925,49 @@
     ],
     "reutilizacao": [],
     "possibilidade": "Combinar a explicação histórica com mapas de expansão urbana ou de acesso a serviços."
+  },
+  {
+    "id": "geografia-cidades-industriais",
+    "nome": "Formação do espaço urbano-industrial",
+    "eixo": {
+      "id": "geografia-eixo-urbano",
+      "nome": "Urbanização e redes urbanas"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar concentração fabril, eixos de transporte e bairros operários na formação do espaço urbano-industrial europeu.",
+    "conceitos": [
+      "fábrica",
+      "ferrovia",
+      "bairro operário"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-4",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Formação do espaço urbano-industrial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 4",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-ch-3-3",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Revolução Industrial: criação do sistema de fábrica na Europa e transformações no processo de produção",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 3",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Formação do espaço urbano-industrial Geografia ENEM",
+      "fábrica ferrovia bairro operário geografia ensino médio"
+    ],
+    "ambiguidades": "A história da máquina a vapor isolada não explica a cidade industrial.",
+    "interdisciplinaridade": [
+      "História — Formação de bairros e cidades industriais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Buscar uma aula com planta urbana e cronologia da expansão fabril para responder também à lacuna de História."
   },
   {
     "id": "geografia-redes",
