@@ -107,6 +107,32 @@ Industrialização e problemas atmosféricos | [Poluição atmosférica](https:/
 Sustentabilidade e políticas ambientais | [Conferências ambientais e COPs](https://www.youtube.com/watch?v=sHyFNzy5Uyg) (principal), [Desenvolvimento sustentável](https://www.youtube.com/watch?v=ylguAe_qWJA) (complementar) | parcial | Verificar a evolução do conceito e os efeitos de acordos ambientais.
 Território e políticas de conservação no Brasil | [Políticas ambientais no Brasil](https://www.youtube.com/watch?v=WRhtWXWnYSQ) (complementar), [Unidades de conservação e povos tradicionais na Amazônia](https://www.youtube.com/watch?v=Rob5EIP0xJA) (complementar) | parcial | A audiência é fonte para análise. Falta discutir corredores e zoneamento.
 
+## Distribuição por eixo
+
+Uma publicação em dois tópicos conta uma vez por vínculo. A suficiência considera apenas vídeos. O tópico sem indicação não recebe parecer de suficiência.
+
+Eixo | Tópicos | Com vídeo | Com principal | Vínculos de vídeo | Prevista | Parcial
+---|---:|---:|---:|---:|---:|---:
+Fontes, memória e patrimônio | 5 | 5 | 4 | 10 | 1 | 4
+Cidadania e trabalho na Antiguidade | 4 | 4 | 3 | 9 | 0 | 4
+Sociedades africanas e redes de intercâmbio | 4 | 4 | 1 | 7 | 0 | 4
+Relações feudais e intercâmbios medievais | 3 | 3 | 2 | 4 | 0 | 3
+Cultura e poder na época moderna | 5 | 5 | 5 | 9 | 0 | 5
+Povos indígenas e conquista das Américas | 5 | 5 | 3 | 9 | 0 | 5
+Brasil colonial e escravidão atlântica | 6 | 6 | 3 | 10 | 0 | 6
+Revoluções e independências atlânticas | 7 | 7 | 7 | 12 | 0 | 7
+Brasil imperial e construção da nação | 6 | 6 | 4 | 12 | 0 | 6
+Industrialização e pensamento político | 6 | 5 | 4 | 12 | 0 | 5
+Imperialismo e descolonização | 4 | 4 | 3 | 7 | 0 | 4
+Primeira República e Era Vargas | 6 | 6 | 5 | 10 | 0 | 6
+Guerras mundiais e regimes autoritários | 8 | 8 | 7 | 16 | 0 | 8
+Guerra Fria e ordem internacional | 6 | 6 | 4 | 11 | 0 | 6
+Democracia e ditadura no Brasil | 6 | 6 | 3 | 11 | 0 | 6
+Cidadania e movimentos sociais | 4 | 4 | 3 | 8 | 1 | 3
+Território, migração e urbanização no Brasil | 6 | 6 | 5 | 13 | 0 | 6
+Tecnologia, trabalho e globalização | 3 | 3 | 2 | 6 | 0 | 3
+História ambiental | 6 | 6 | 2 | 9 | 1 | 5
+
 ## Publicações únicas indicadas
 
 Canal | Docente identificado no índice | Vídeos

@@ -71,4 +71,8 @@ A [curadoria parcial](reports/11c-curadoria-biologia.md) avaliou 12 possibilidad
 
 ## 12A — História e fontes de Ciências Humanas
 
-[Auditoria curricular](reports/12a-historia.md) com 100 tópicos de História, 43 das 48 unidades de Humanas vinculadas e cinco reservadas a Geografia física. Os dez documentos do primeiro dia foram conferidos sem importar questões. A etapa 12B poderá usar o [roteiro de pesquisa externa](../research/enem/12a-topicos.md).
+[Auditoria curricular](reports/12a-historia.md) com 100 tópicos de História, 43 das 48 unidades de Humanas vinculadas e cinco reservadas a Geografia física. Os dez documentos do primeiro dia foram conferidos sem importar questões. A etapa 12B utilizou o [roteiro de pesquisa externa](../research/enem/12a-topicos.md).
+
+## 12B a 12E — Materiais e prática de História
+
+[Consolidação de História](reports/12cde-historia.md) com 99 tópicos com vídeo, uma leitura em dois tópicos e 76 questões elegíveis. A [triagem dos 225 itens](../research/enem/12d-questoes.md) permite reutilizar os cadernos sem uma nova importação. Aguardam revisão seis enquadramentos históricos, 18 candidatas e a suficiência das indicações. A etapa 13A de Geografia permanece planejada.

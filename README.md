@@ -4,11 +4,11 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 ## Beta v0.1.0-beta.1
 
-O ENEM tem currículos de Matemática, Física, Química, Biologia e História. As quatro primeiras disciplinas oferecem prática por tópico. A revisão audiovisual permanece pendente. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
+O ENEM tem currículos de Matemática, Física, Química, Biologia e História. As cinco disciplinas oferecem prática nos tópicos com questões classificadas. A revisão audiovisual permanece pendente. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
 
 ## Estado do projeto
 
-[História do ENEM 2026](research/enem/historia-2026.md) está disponível em `/enem/historia/` com 19 eixos, 100 tópicos e progresso local. A [auditoria de Humanas](docs/reports/12a-historia.md) identificou 48 unidades compartilháveis, 43 com recorte histórico. Aulas e questões de História ainda não estão cadastradas. A pesquisa externa pode usar o [roteiro por tópico](research/enem/12a-topicos.md).
+[História do ENEM 2026](research/enem/historia-2026.md) está disponível em `/enem/historia/` com 19 eixos, 100 tópicos e progresso local. A [auditoria de Humanas](docs/reports/12a-historia.md) identificou 48 unidades compartilháveis, 43 com recorte histórico. A [curadoria](research/enem/12c-materiais.md) indica 183 vídeos em 99 tópicos e uma leitura do Iphan. A [triagem de Humanas](research/enem/12d-questoes.md) indexa 225 itens, com 76 elegíveis em História e cinco [listas referenciais](docs/reports/12e-listas-historia.md). Veja as [limitações da revisão](docs/reports/12cde-historia.md).
 
 [Biologia do ENEM 2026](research/enem/biologia-2026.md) está disponível em `/enem/biologia/` com as 71 unidades documentais mapeadas, 24 eixos e 119 tópicos. A [curadoria de Biologia](docs/reports/11c1-curadoria-biologia.md) reúne 192 vídeos em 115 tópicos e 15 leituras em 14 tópicos. Quatro tópicos têm somente leitura. A [avaliação por tópico](research/enem/11c1-materiais.md) indica suficiência audiovisual prevista em 14 casos e parcial em 101. Consulte as [questões por tema](research/enem/11d-distribuicao.md) e as [cinco listas referenciais](docs/reports/11e-listas-biologia.md).
 
@@ -22,7 +22,7 @@ A [auditoria de Matemática do ENEM 2026](research/enem/2026.md) mapeou as 33 un
 
 O [índice de questões de Matemática](research/enem/questoes.md) localiza 225 itens das provas regulares do ENEM de 2022 a 2026. Há 224 classificações editoriais e uma pendência. Os gabaritos registram quatro anulações. São 220 questões elegíveis de Matemática.
 
-A [triagem de Natureza](research/enem/09c-distribuicao.md) abrange 225 itens das mesmas provas. Há 75 elegíveis com tema principal de Física, 67 de [Química](research/enem/10d-questoes.md) e 71 de [Biologia](docs/reports/11d-questoes-biologia.md). Em **Mais filtros**, marque **Incluir tópicos secundários** para incluir também questões com outro tema principal. **Listas** oferece 433 questões únicas e 17 PDFs referenciais de oito questões. Os links abrem os cadernos oficiais na página indicada. Consulte a [metodologia](docs/QUESTION_CURATION.md).
+A [triagem de Natureza](research/enem/09c-distribuicao.md) abrange 225 itens das mesmas provas. Há 75 elegíveis com tema principal de Física, 67 de [Química](research/enem/10d-questoes.md) e 71 de [Biologia](docs/reports/11d-questoes-biologia.md). Em **Mais filtros**, marque **Incluir tópicos secundários** para incluir também questões com outro tema principal. Das 675 questões catalogadas, **Listas** oferece 509 questões únicas para prática e 22 PDFs referenciais de oito questões. Os links abrem os cadernos oficiais na página indicada. Consulte a [metodologia](docs/QUESTION_CURATION.md).
 
 A [curadoria de videoaulas de Matemática](docs/reports/08d-curadoria-matematica.md) reúne 181 publicações para os 61 tópicos. Há 59 tópicos com indicação principal e dois apenas com complemento. Pelas descrições institucionais, a suficiência é prevista em 54 tópicos e parcial em sete. A reprodução e a revisão integral das aulas ainda estão pendentes.
 
