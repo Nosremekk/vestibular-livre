@@ -87,7 +87,18 @@
 }
 @media screen and (max-width: 24rem) {
   #montagem .colunas { margin-top: var(--md); }
-  #montagem .par { margin-bottom: var(--sm); }
+  #montagem .par { grid-template-columns: minmax(0, 1fr); gap: var(--xs); margin-bottom: var(--sm); }
+  #montagem .par fieldset:first-child legend {
+    float: left;
+    display: flex;
+    align-items: center;
+    width: 50%;
+    min-height: var(--alvo);
+  }
+  #montagem .par fieldset:last-child {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+  }
   #montagem details summary { padding-block: var(--sm); }
   #montagem .topo h2 { padding-block: var(--md); }
   #montagem .gerar { padding-top: var(--sm); }
