@@ -46,3 +46,7 @@ Calcule **100 × objetos mapeados / objetos inventariados** no mesmo recorte. Co
 Um revisor deve conseguir partir do ID de cobertura, chegar à edição e ao trecho exato e refazer a decisão sem consultar material comercial. Confira a cadeia de aplicabilidade, o sentido de cada recorte, a numeração oficial, as duplicidades conceituais e os pré-requisitos. Anote dúvidas e exclusões. Não publique um vínculo que dependa de uma lacuna em aberto.
 
 Execute `npm run verify`, confira a quantidade de registros e revise o diff. A validação estrutural não atesta autenticidade nem interpretação. Em nova edição, reabra o original e repita as verificações antes de criar outra cobertura. Preserve o histórico da edição anterior.
+
+## 6. Recortes de uma área compartilhada
+
+Reexaminar todas as unidades da área, inclusive as já mapeadas. Registrar os motivos das exclusões e distinguir recorte de disciplina, interseção e união por ID. Em [Geografia](../research/enem/geografia-2026.md), 36 unidades de 48 têm recorte geográfico. As cinco sem vínculo histórico entram nesse conjunto. A união com História é 48, pois 31 unidades são comuns. A cobertura da área não mede a suficiência dos materiais ou a conclusão das outras disciplinas.

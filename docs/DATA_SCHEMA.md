@@ -131,3 +131,9 @@ O [inventário 12A](../research/enem/12a-topicos.json) mantém os campos de 11A.
 O [esquema 12A](../research/enem/12a-candidatas.schema.json) exige título e canal documentados. Sem esses dados, aguarde identificação antes do envio. Use `null` para professor ou instituição desconhecidos, `[]` para capítulos ausentes. Título indexado ou traduzido exige ressalva na evidência. Uma entrada por vídeo, com escopo, prioridade e capítulos por associação. Na recepção, além do esquema, cruzar cada tópico com o inventário, o ID com a URL, verificar duplicidades e registrar o que foi efetivamente consultado.
 
 O [lote original 12B](../research/enem/12b-candidatas-historia.json) mantém os metadados indexados. Em [12C](../research/enem/12c-decisoes.json), `youtubeId` liga a decisão à candidata. Cada associação tem parecer próprio. A aprovação de pelo menos uma associação gera um único `material`. Nos demais casos, o campo é nulo. O catálogo conserva apenas as associações aprovadas. A justificativa de suficiência pertence ao conjunto do tópico.
+
+## Pesquisa de Geografia
+
+O [roteiro 13A](../research/enem/13a-topicos.json) usa os mesmos campos de História. O [esquema de candidatas](../research/enem/13a-candidatas.schema.json) muda o prefixo do tópico para `geografia-`. Conferir ainda a existência do ID, a unicidade por vídeo, a correspondência de `youtubeId` com `urlOficial` e a origem de cada marca temporal. As sugestões em `reutilizacao` não criam associações.
+
+A [fila de questões](../research/enem/13a-questoes.json) é um retrato da triagem 12D. `estadoNoCatalogo` registra a situação global naquele momento. `revisaoGeografia` permanece pendente inclusive quando a questão já está classificada em História. `gabarito` referencia o ID existente. A fila não alimenta filtros de prática.

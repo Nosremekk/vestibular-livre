@@ -75,4 +75,8 @@ A [curadoria parcial](reports/11c-curadoria-biologia.md) avaliou 12 possibilidad
 
 ## 12B a 12E — Materiais e prática de História
 
-[Consolidação de História](reports/12cde-historia.md) com 99 tópicos com vídeo, uma leitura em dois tópicos e 76 questões elegíveis. A [triagem dos 225 itens](../research/enem/12d-questoes.md) permite reutilizar os cadernos sem uma nova importação. Aguardam revisão seis enquadramentos históricos, 18 candidatas e a suficiência das indicações. A etapa 13A de Geografia permanece planejada.
+[Consolidação de História](reports/12cde-historia.md) com 99 tópicos com vídeo, uma leitura em dois tópicos e 76 questões elegíveis. A [triagem dos 225 itens](../research/enem/12d-questoes.md) permite reutilizar os cadernos sem uma nova importação. Aguardam revisão seis enquadramentos históricos, 18 candidatas e a suficiência das indicações.
+
+## 13A — Currículo de Geografia
+
+[A auditoria](reports/13a-geografia.md) organizou 83 tópicos em 16 eixos. História e Geografia compartilham 31 unidades e juntas mapeiam as 48 unidades de Humanas. Os [80 itens da triagem](../research/enem/13a-questoes.json) aguardam classificação em Geografia. A próxima pesquisa externa usará o [roteiro 13A](../research/enem/13a-topicos.md) e os [critérios de atualização](RESOURCE_CURATION.md#geografia-e-dados-variáveis).

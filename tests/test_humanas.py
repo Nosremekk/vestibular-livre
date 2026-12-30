@@ -1,8 +1,10 @@
+import json
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
+from scripts.audit.enem_geografia import fila
 from scripts.audit.questoes_enem import classificar, extrair
 
 
@@ -31,9 +33,9 @@ class Humanas(unittest.TestCase):
                 classificar(dict(disciplinas=["fisica"], motivo="Teste"), "humanas")
 
     def test_inventario_humanas(self):
-        import json
         raiz = Path(__file__).resolve().parents[1]
         dados = json.loads((raiz / "data/catalogo.json").read_text())
+        disciplinas = {t["id"]: t["disciplina"] for t in dados["topicos"]}
         questoes = {q["id"]: q for q in dados["questoes"] if "-dia1-" in q["id"]}
         chaves = {g["questao"]: g for g in dados["gabaritos"]}
         documentos = {d["id"]: d for d in dados["documentos"]}
@@ -70,9 +72,24 @@ class Humanas(unittest.TestCase):
                     self.assertIn("historia", triagem["disciplinas"])
                     self.assertEqual(parecer["revisao"], "classificada")
                     for tema in [c["principal"], *c["secundarios"]]:
+                        self.assertIn(disciplinas[tema], triagem["disciplinas"])
+                        self.assertEqual(disciplinas[tema], "historia")
                         self.assertTrue(tema.startswith("historia-"))
                 elif "historia" in triagem["disciplinas"]:
                     self.assertEqual(parecer["revisao"], "ambigua")
                     self.assertTrue(parecer["ambiguidade"])
                 else:
                     self.assertEqual(parecer["revisao"], "aguardando-curriculo")
+
+    def test_recorte_preliminar_de_geografia(self):
+        raiz = Path(__file__).resolve().parents[1]
+        dados = json.loads((raiz / "data/catalogo.json").read_text())
+        recorte = json.loads((raiz / "research/enem/13a-questoes.json").read_text())
+        self.assertEqual(recorte, fila(dados))
+        self.assertEqual(len({q["id"] for q in recorte}), 80)
+        self.assertEqual(sum(q["disciplinas"] == ["geografia"] for q in recorte), 63)
+        for disciplina, esperado in (("historia", 10), ("sociologia", 6), ("filosofia", 1)):
+            self.assertEqual(sum(disciplina in q["disciplinas"] for q in recorte), esperado)
+        for q in recorte:
+            self.assertEqual(q["revisaoGeografia"], "pendente")
+            self.assertEqual(q["estadoNoCatalogo"] == "classificada", "historia" in q["disciplinas"])
