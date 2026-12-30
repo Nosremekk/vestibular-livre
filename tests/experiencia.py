@@ -46,13 +46,15 @@ def conferir_banco(pagina):
     chaves = {g["questao"]: g for g in dados["gabaritos"]}
     itens = {q["id"]: q for q in dados["questoes"] if q["classificacao"]["estado"] == "classificada"
              and chaves[q["id"]]["situacao"] == "valida"}
+    por_numero = {(id_.split("-")[1], str(q["numero"])): id_ for id_, q in itens.items()}
+    assert len(por_numero) == len(itens)
     questoes = pagina.locator("#questoes li").evaluate_all("""itens => itens.map(li =>
         [li.querySelector('strong').textContent, li.querySelector('a').href])""")
     respostas = pagina.locator("#respostas a").evaluate_all("itens => itens.map(a => [a.textContent.trim(), a.href])")
     assert len(questoes) == len(respostas) == len(itens)
     for (titulo, prova), (letra, chave) in zip(questoes, respostas):
         ano, numero = re.findall(r"\d+", titulo)
-        identificador = f"enem-{ano}-regular-dia2-azul-{numero}"
+        identificador = por_numero[ano, numero]
         fonte = itens.pop(identificador)["fonte"]
         gabarito = chaves[identificador]
         assert prova == documentos[fonte["documento"]] + "#page=" + str(fonte["paginas"][0])
@@ -93,7 +95,7 @@ def conferir_curriculo(pagina, base):
     localizar("#topico-historia-fontes").press("Enter")
     pagina.reload()
     expect(controle).to_be_checked()
-    localizar("main summary").press("Enter")
+    localizar("main details:not(.materiais) summary").press("Enter")
     pagina.evaluate("document.documentElement.style.fontSize = '200%'")
     conferir_largura(pagina)
     for rota in ("matematica/proporcoes", "fisica/fisica-radiacao", "quimica/quimica-fissao"):
@@ -115,7 +117,9 @@ def exercitar(pagina, base):
     quantidade = localizar("[name=quantidade]")
     expect(gerar).to_be_in_viewport(ratio=1)
     expect(quantidade).to_be_hidden()
-    expect(localizar("output")).to_contain_text("433")
+    expect(localizar("output")).to_contain_text("509")
+    localizar('[value="historia"]').uncheck()
+    expect(localizar("output")).to_contain_text("433 questões")
     localizar('[value="matematica"]').uncheck()
     localizar('[value="fisica"]').uncheck()
     localizar('[value="quimica"]').uncheck()
@@ -131,7 +135,7 @@ def exercitar(pagina, base):
     localizar('[value="quimica"]').uncheck()
     expect(localizar("output")).to_contain_text("75 questões")
     localizar("[type=reset]").click()
-    expect(localizar("output")).to_contain_text("433 questões")
+    expect(localizar("output")).to_contain_text("509 questões")
     mais.focus()
     pagina.keyboard.press("Enter")
     pagina.keyboard.press("Tab")
@@ -157,7 +161,7 @@ def exercitar(pagina, base):
     expect(gerar).to_be_focused()
     expect(quantidade).to_have_value("3")
     localizar("[type=reset]").click()
-    expect(localizar("output")).to_contain_text("433")
+    expect(localizar("output")).to_contain_text("509")
     localizar("#eixos summary").click()
     localizar('[value="matematica-estatistica"]').check()
     localizar('[value="matematica-probabilidade"]').check()
@@ -172,7 +176,7 @@ def exercitar(pagina, base):
     localizar("[type=reset]").click()
     expect(mais).to_contain_text("10")
     mais.click()
-    quantidade.fill("433")
+    quantidade.fill("509")
     gerar.click()
     conferir_banco(pagina)
     conferir_links(pagina)
@@ -243,7 +247,7 @@ def testar(base):
         expect(pagina.locator("[name=topicos]:checked")).to_have_value("areas")
         expect(pagina.locator("[name=secundarios]")).to_be_checked()
         pdfs = pagina.locator("aside a[download]")
-        expect(pdfs).to_have_count(17)
+        expect(pdfs).to_have_count(22)
         for link in pdfs.all():
             with pagina.expect_download() as evento:
                 link.click()

@@ -28,7 +28,7 @@ Para uma edição nova, omita `--conferir data/catalogo.json` na primeira leitur
 - `inicio` e `fimExclusivo` usam página física do PDF, linha e coluna do texto em modo layout, a partir de 1. O próximo cabeçalho delimita o fim lógico. Na transição entre áreas, o primeiro cabeçalho seguinte delimita o último item da área anterior. No fim do caderno vale a contracapa. As coordenadas não servem para recortar texto linearmente. Mudanças de coluna podem fazer a linha diminuir na mesma página.
 - O leitor percorre os pares número e resposta nas duas colunas e retém somente a faixa solicitada. Vincule por número. Nunca complete uma lacuna por cálculo. Preserve a anulação sem alternativa, inclusive quando a questão admitir classificação temática.
 - Cabeçalhos ou respostas ausentes ou repetidos dentro da faixa e saltos de páginas exigem investigação. Confira a capa visualmente mesmo com extração bem-sucedida. Em 2023 o ano da prova não aparece na camada de texto.
-- Abra as páginas originais e confira todos os limites, as duas colunas, figuras, tabelas, fórmulas, unidades e alternativas. Nas cinco provas cada questão coube numa página. O modo de conferência exige essa condição e compara o par de hashes, números, páginas, situação e resposta com o catálogo. Para um novo formato ou item em várias páginas, revise o extrator e os testes antes de importar.
+- Abra as páginas originais e confira todos os limites, as duas colunas, figuras, tabelas, fórmulas, unidades e alternativas. No segundo dia auditado cada questão coube numa página. O modo de conferência compara o par de hashes, números, páginas, situação e resposta com o catálogo. Para um novo formato ou item em várias páginas, revise o extrator e os testes antes de importar.
 
 ## Triagem de Ciências da Natureza
 
@@ -87,11 +87,12 @@ ano=2026
 pasta=/caminho/dos/originais
 python scripts/audit/questoes_enem.py "$ano" \
   "$pasta/${ano}_PV_impresso_D1_CD1.pdf" \
-  "$pasta/${ano}_GB_impresso_D1_CD1.pdf" --area humanas
+  "$pasta/${ano}_GB_impresso_D1_CD1.pdf" --area humanas \
+  --pareceres "research/enem/12d-$ano.json" --conferir data/catalogo.json
 ```
 
-A saída temporária inclui somente metadados e chave por item. Não usar `--conferir` com o catálogo até a importação autorizada. O indicador `paginasIniciais` do inventário registra as páginas onde começam a primeira e a última questão da faixa. Antes de importar, revisar visualmente limites, colunas, imagens e fontes. A identificação do ano em texto de capa é incompleta em 2023.
+A saída temporária inclui somente metadados e chave por item. Para 2026, as questões 46 a 50 começam na página 21 e dependem do texto comum na 20. O extrator registra `paginaApoio` quando reconhece “Texto para as Questões de … a …”. Confira também visualmente. O link começa na primeira página necessária. O indicador `paginasIniciais` do inventário registra as páginas onde começam a primeira e a última questão da faixa. Antes de importar, revisar visualmente limites, colunas, imagens e fontes. A identificação do ano em texto de capa é incompleta em 2023.
 
-Na futura triagem, registrar por ID o comando, o conhecimento indispensável e a operação requerida. Uma fonte antiga pode exigir interpretação espacial ou argumentativa sem depender de contexto histórico adicional. Distinguir mudança no tempo e crítica documental, produção do espaço, análise de argumentos e conceitos, relações sociais e instituições. Justificar a escolha com a operação usada para descartar distratores. Não deduzir uma habilidade oficial do assunto.
+Na [triagem de Humanas](../research/enem/12d-questoes.md), registrar por ID o comando, o conhecimento indispensável e a operação requerida. Uma fonte antiga pode exigir interpretação espacial ou argumentativa sem depender de contexto histórico adicional. Distinguir mudança no tempo e crítica documental, produção do espaço, análise de argumentos e conceitos, relações sociais e instituições. Justificar a escolha com a operação usada para descartar distratores. Não deduzir uma habilidade oficial do assunto.
 
 O parâmetro opcional `--pareceres` aceita por ID `disciplinas` e `motivo`. Usar os rótulos de triagem `historia`, `geografia`, `filosofia` e `sociologia`, sem criar currículos. Exigir justificativa para cada disciplina indispensável. Sem evidência, deixar o item pendente. Conservar um único ID, documento e gabarito por item, com pareceres locais de espera curricular ou ambiguidade. Na classificação futura, preservar os vínculos anteriores, deduplicar por ID e manter pendências e anulações fora da prática correspondente.

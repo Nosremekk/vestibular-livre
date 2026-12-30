@@ -84,15 +84,15 @@ Em `documentos`, registre `consulta` em AAAA-MM-DD. Inclua `publicacao`, `versao
 Informe `edicoes[].ano` como inteiro de quatro dígitos nas edições com caderno. O filtro considera esse valor, independentemente do formato do nome.
 
 - `documentos.caderno` identifica `tipo` (prova ou gabarito), `modalidade` (regular), `dia` (inteiro positivo), `numero`, `cor` e `retificacoes`. Cada tipo tem um único documento de referência por edição, modalidade e dia. Os cadernos exigem `sha256` e URL HTTPS sem credenciais ou fragmento. Para o ENEM, a origem obrigatória é `https://download.inep.gov.br`. A edição remete ao vestibular.
-- `questoes.id` segue o padrão `{edicao}-{modalidade}-dia{dia}-{cor}-{numero da questão}`, por exemplo `enem-2026-regular-dia2-azul-136`. O campo `numero` é inteiro positivo. A fonte indica `documento` da prova e `paginas` físicas consecutivas, começando pela página inicial e contando a capa como 1.
+- `questoes.id` segue o padrão `{edicao}-{modalidade}-dia{dia}-{cor}-{numero da questão}`, por exemplo `enem-2026-regular-dia2-azul-136`. O campo `numero` é inteiro positivo. A fonte indica `documento` da prova e `paginas` físicas consecutivas, contando a capa como 1. Inclua a página do texto de apoio quando ele anteceder o cabeçalho. O link abre na primeira página necessária.
 - `classificacao` exige `justificativa`. Com `estado` igual a `classificada`, informe `principal`, `secundarios` (pode ser vazio) e, se necessário, `ambiguidade`. Use IDs existentes e distintos. Em `pendente`, explique a lacuna sem atribuir tópicos. O estado indica uma decisão editorial, sem certificação pelo Inep.
 - Em `gabaritos`, `questao` aponta para o item e `id` acrescenta `-gabarito` ao ID dele. Há exatamente um registro por questão. A fonte informa `documento` e `pagina` no gabarito do mesmo caderno e edição. Com `situacao` igual a `valida`, `resposta` exige uma letra de A a E. Em `anulada`, esse campo é proibido. A situação independe da classificação.
 
 Consulte a [metodologia de curadoria](QUESTION_CURATION.md) para conferir os PDFs. Uma ocorrência histórica no índice não gera automaticamente uma associação em `cobertura`.
 
-### Triagem de Natureza
+### Triagem de Natureza e Humanas
 
-Cada arquivo `research/enem/09c-ANO.json` indexa os pareceres pelo ID permanente. O campo `disciplinas` contém rótulos de triagem, sem criar entidades curriculares. Duas ou mais entradas indicam interdisciplinaridade. `motivo` identifica a operação exigida. A ausência de parecer indica triagem pendente no extrator.
+Cada arquivo `research/enem/09c-ANO.json` (Natureza) ou `research/enem/12d-ANO.json` (Humanas) indexa os pareceres pelo ID permanente. O campo `disciplinas` contém rótulos de triagem, sem criar entidades curriculares. Duas ou mais entradas indicam interdisciplinaridade. `motivo` identifica a operação exigida. A ausência de parecer indica triagem pendente no extrator.
 
 Em `revisao`, `aguardando-curriculo` registra a espera por outra disciplina e `ambigua` registra uma correspondência temática insuficiente. Ambas mantêm `classificacao.estado` pendente. Uma ficha `classificada` identifica tópico disponível, mesmo que uma segunda disciplina ainda aguarde currículo. Somente o catálogo validado e o gabarito oficial determinam a elegibilidade. Anulações conservam a triagem e não entram nas listas.
 
@@ -129,3 +129,5 @@ O índice de distribuição `data/integrais.json` começa vazio, separado do cat
 O [inventário 12A](../research/enem/12a-topicos.json) mantém os campos de 11A. Em cada tópico, `interdisciplinaridade` identifica diálogos possíveis, `possibilidade` indica o tipo de recurso que poderia ser compartilhado e `reutilizacao` aponta hipóteses concretas por ID. Esses campos não ativam outras disciplinas nem publicam materiais.
 
 O [esquema 12A](../research/enem/12a-candidatas.schema.json) exige título e canal documentados. Sem esses dados, aguarde identificação antes do envio. Use `null` para professor ou instituição desconhecidos, `[]` para capítulos ausentes. Título indexado ou traduzido exige ressalva na evidência. Uma entrada por vídeo, com escopo, prioridade e capítulos por associação. Na recepção, além do esquema, cruzar cada tópico com o inventário, o ID com a URL, verificar duplicidades e registrar o que foi efetivamente consultado.
+
+O [lote original 12B](../research/enem/12b-candidatas-historia.json) mantém os metadados indexados. Em [12C](../research/enem/12c-decisoes.json), `youtubeId` liga a decisão à candidata. Cada associação tem parecer próprio. A aprovação de pelo menos uma associação gera um único `material`. Nos demais casos, o campo é nulo. O catálogo conserva apenas as associações aprovadas. A justificativa de suficiência pertence ao conjunto do tópico.
