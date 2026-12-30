@@ -1,0 +1,1540 @@
+[
+  {
+    "id": "enem-2022-regular-dia1-azul-46",
+    "ano": 2022,
+    "numero": 46,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-46-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Relacionar leitura do clima e paisagem da Caatinga.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-49",
+    "ano": 2022,
+    "numero": 49,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-49-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Inferir o efeito da impermeabilização sobre o ciclo da água.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-50",
+    "ano": 2022,
+    "numero": 50,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-50-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "historia",
+      "geografia"
+    ],
+    "motivoTriagem": "Confrontar a integração ferroviária na Amazônia da borracha com o custo humano das obras.",
+    "estadoNoCatalogo": "classificada",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-51",
+    "ano": 2022,
+    "numero": 51,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-51-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Localizar a produção em redes econômicas dispersas.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-52",
+    "ano": 2022,
+    "numero": 52,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-52-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Relacionar abastecimento urbano à produção rural.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-55",
+    "ano": 2022,
+    "numero": 55,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-55-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Associar salinização e drenagem na agricultura irrigada.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-58",
+    "ano": 2022,
+    "numero": 58,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-58-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "historia",
+      "geografia"
+    ],
+    "motivoTriagem": "Comparar a construção de lugares de devoção e práticas populares de religiosidade no Brasil.",
+    "estadoNoCatalogo": "classificada",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-59",
+    "ano": 2022,
+    "numero": 59,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-59-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Identificar a função da compra pública na agricultura familiar.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-62",
+    "ano": 2022,
+    "numero": 62,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-62-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Reconhecer o regime tarifário do bloco econômico.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-64",
+    "ano": 2022,
+    "numero": 64,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-64-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Relacionar vulcanismo e formação de solos.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-68",
+    "ano": 2022,
+    "numero": 68,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-68-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Inferir uma estratégia econômica da distribuição espacial de interesses estratégicos.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-69",
+    "ano": 2022,
+    "numero": 69,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-69-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Reconhecer o uso geopolítico da identidade linguística.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-72",
+    "ano": 2022,
+    "numero": 72,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-72-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Identificar deslocamento cotidiano casa-trabalho.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-74",
+    "ano": 2022,
+    "numero": 74,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-74-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Interpretar a incidência solar em função da cobertura de nuvens.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-75",
+    "ano": 2022,
+    "numero": 75,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-75-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "historia",
+      "geografia"
+    ],
+    "motivoTriagem": "Ler a memória coletiva dos Kambeba na relação cultural com o rio.",
+    "estadoNoCatalogo": "classificada",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-76",
+    "ano": 2022,
+    "numero": 76,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-76-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Analisar o trabalho na produção do espaço do açude.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-78",
+    "ano": 2022,
+    "numero": 78,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-78-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Calcular a escala de representação do trajeto.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-82",
+    "ano": 2022,
+    "numero": 82,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-82-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Associar distribuição de rochas e potencial mineral.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-87",
+    "ano": 2022,
+    "numero": 87,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-87-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Identificar o mecanismo migratório da concentração urbana.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-90",
+    "ano": 2022,
+    "numero": 90,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-90-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "historia",
+      "geografia"
+    ],
+    "motivoTriagem": "Interpretar a transmissão do ofício das paneleiras em relação aos recursos locais.",
+    "estadoNoCatalogo": "classificada",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-46",
+    "ano": 2023,
+    "numero": 46,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        20
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-46-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Interpretar o sertão como lugar vivido e afetivo.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-48",
+    "ano": 2023,
+    "numero": 48,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        20
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-48-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Explicar o impacto da expansão produtiva nos territórios camponeses.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-49",
+    "ano": 2023,
+    "numero": 49,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        20
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-49-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Relacionar política populacional e soberania territorial chinesa.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-51",
+    "ano": 2023,
+    "numero": 51,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-51-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "historia",
+      "geografia"
+    ],
+    "motivoTriagem": "Confrontar compromissos britânicos de 1917 com os conflitos territoriais na Palestina.",
+    "estadoNoCatalogo": "classificada",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-53",
+    "ano": 2023,
+    "numero": 53,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-53-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Explicar orogênese por colisão de placas.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-64",
+    "ano": 2023,
+    "numero": 64,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-64-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Reconhecer o padrão de exploração ambiental denunciado.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-67",
+    "ano": 2023,
+    "numero": 67,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-67-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Analisar conservação associada ao manejo do cacau.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-68",
+    "ano": 2023,
+    "numero": 68,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-68-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Interpretar efeitos do adensamento urbano no espaço vivido.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-71",
+    "ano": 2023,
+    "numero": 71,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-71-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Identificar a apropriação de terras públicas na fronteira econômica.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-76",
+    "ano": 2023,
+    "numero": 76,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-76-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Relacionar queda da fecundidade e trabalho feminino.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-78",
+    "ano": 2023,
+    "numero": 78,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-78-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Identificar uso de terrenos urbanos disponíveis para cultivo.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-83",
+    "ano": 2023,
+    "numero": 83,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-83-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Analisar degradação das propriedades do solo.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-85",
+    "ano": 2023,
+    "numero": 85,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-85-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Comparar posições setoriais sobre barreiras de comércio.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-89",
+    "ano": 2023,
+    "numero": 89,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-89-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Relacionar mitigação climática e emissões.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-46",
+    "ano": 2024,
+    "numero": 46,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        20
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-46-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Explicar o risco sísmico pela proximidade das placas em subducção.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-48",
+    "ano": 2024,
+    "numero": 48,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        20
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-48-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Identificar a ruptura de vínculos com o lugar após desastre ambiental.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-53",
+    "ano": 2024,
+    "numero": 53,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-53-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Comparar escoamento e declividade do terreno.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-60",
+    "ano": 2024,
+    "numero": 60,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-60-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Reconhecer a dimensão local da gestão coletiva do território.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-67",
+    "ano": 2024,
+    "numero": 67,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-67-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Relacionar conectividade e valorização produtiva local.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-68",
+    "ano": 2024,
+    "numero": 68,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-68-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Interpretar a relação entre cobertura vegetal, umidade e convecção.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-70",
+    "ano": 2024,
+    "numero": 70,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-70-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Identificar a função de infraestruturas nos fluxos territoriais.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-71",
+    "ano": 2024,
+    "numero": 71,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-71-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Distinguir atores da pressão internacional por compromissos climáticos.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-79",
+    "ano": 2024,
+    "numero": 79,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-79-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Identificar barreiras sociais e econômicas à integração de refugiados.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-81",
+    "ano": 2024,
+    "numero": 81,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-81-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "historia",
+      "geografia"
+    ],
+    "motivoTriagem": "Situar o reconhecimento territorial de comunidades quilombolas na ordem constitucional de 1988.",
+    "estadoNoCatalogo": "classificada",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-83",
+    "ano": 2024,
+    "numero": 83,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-83-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia",
+      "historia"
+    ],
+    "motivoTriagem": "Ler a produção histórica de mapas como instrumento de legitimação do domínio territorial.",
+    "estadoNoCatalogo": "classificada",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-86",
+    "ano": 2024,
+    "numero": 86,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-86-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Reconhecer a transformação antrópica por comparação de imagens orbitais.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-88",
+    "ano": 2024,
+    "numero": 88,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-88-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Relacionar espaços verdes urbanos e mitigação de calor.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-89",
+    "ano": 2024,
+    "numero": 89,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-89-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Analisar desigualdade de poder na composição do Conselho de Segurança.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-46",
+    "ano": 2025,
+    "numero": 46,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-46-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Interpretar a mudança do topônimo como negociação para integração regional.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-47",
+    "ano": 2025,
+    "numero": 47,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-47-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Explicar dispersão de emissões por circulação atmosférica.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-54",
+    "ano": 2025,
+    "numero": 54,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-54-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Analisar seletividade social da saída das cidades.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-56",
+    "ano": 2025,
+    "numero": 56,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-56-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Prever o custo logístico da redução de navegabilidade.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-57",
+    "ano": 2025,
+    "numero": 57,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-57-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Relacionar experiências afetivas e identificação com o lugar.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-59",
+    "ano": 2025,
+    "numero": 59,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-59-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Relacionar paisagens estratégicas à disponibilidade hídrica para energia.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-63",
+    "ano": 2025,
+    "numero": 63,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-63-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Interpretar indicadores da expansão agroindustrial.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-68",
+    "ano": 2025,
+    "numero": 68,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-68-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Reconhecer verticalização na paisagem urbana.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-70",
+    "ano": 2025,
+    "numero": 70,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-70-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Identificar dissolução química do substrato.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-75",
+    "ano": 2025,
+    "numero": 75,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-75-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Relacionar mudança técnica agrícola e perda de polinizadores.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-77",
+    "ano": 2025,
+    "numero": 77,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-77-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Confrontar eletrificação dos veículos e matriz energética.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-80",
+    "ano": 2025,
+    "numero": 80,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-80-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Examinar os efeitos da canalização na sustentabilidade urbana.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-84",
+    "ano": 2025,
+    "numero": 84,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-84-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Interpretar a função da pesquisa aplicada na prevenção de danos ambientais.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-86",
+    "ano": 2025,
+    "numero": 86,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-86-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Examinar diversificação da matriz elétrica.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-46",
+    "ano": 2026,
+    "numero": 46,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        20,
+        21
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-46-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Identificar a condição bioclimática favorável à diversidade das coleções.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-53",
+    "ano": 2026,
+    "numero": 53,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-53-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Contrastar os impactos do descarte de tecnologia e o discurso de sustentabilidade.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-55",
+    "ano": 2026,
+    "numero": 55,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-55-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "historia",
+      "geografia"
+    ],
+    "motivoTriagem": "Interpretar a defesa da demarcação de Raposa Serra do Sol pela relação ancestral com a terra.",
+    "estadoNoCatalogo": "classificada",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-56",
+    "ano": 2026,
+    "numero": 56,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-56-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Relacionar transformação dos recursos e acumulação privada.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-57",
+    "ano": 2026,
+    "numero": 57,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-57-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Identificar efeitos da gestão tradicional sobre a biodiversidade.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-64",
+    "ano": 2026,
+    "numero": 64,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-64-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Explicar o desvio de uma rota marítima por negociação geopolítica.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-70",
+    "ano": 2026,
+    "numero": 70,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-70-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Explicar intensificação de processos costeiros pela intervenção humana.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-72",
+    "ano": 2026,
+    "numero": 72,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-72-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Inferir a relação entre técnicas tradicionais e meio natural.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-74",
+    "ano": 2026,
+    "numero": 74,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-74-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Associar disposição de resíduos às técnicas de contenção de poluentes.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-76",
+    "ano": 2026,
+    "numero": 76,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-76-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Relacionar organização social e transformação da estrutura agrária.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-80",
+    "ano": 2026,
+    "numero": 80,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-80-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Identificar políticas de financiamento para a agricultura familiar.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-81",
+    "ano": 2026,
+    "numero": 81,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-81-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "historia",
+      "geografia"
+    ],
+    "motivoTriagem": "Relacionar ferrovia e perda de condições de vida no conflito do Contestado.",
+    "estadoNoCatalogo": "classificada",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-83",
+    "ano": 2026,
+    "numero": 83,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-83-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Identificar o papel das comunicações na integração campo-cidade.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-85",
+    "ano": 2026,
+    "numero": 85,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-85-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "filosofia",
+      "geografia"
+    ],
+    "motivoTriagem": "Interpretar a racionalização da experiência de morar na cidade.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-86",
+    "ano": 2026,
+    "numero": 86,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-86-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Relacionar a distribuição de recursos estratégicos e autonomia geopolítica.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-88",
+    "ano": 2026,
+    "numero": 88,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-88-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Identificar a proteção contra o acúmulo de sais no solo.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-89",
+    "ano": 2026,
+    "numero": 89,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-89-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia",
+      "historia"
+    ],
+    "motivoTriagem": "Interpretar a continuidade cultural da feira de Campina Grande diante da padronização urbana.",
+    "estadoNoCatalogo": "classificada",
+    "revisaoGeografia": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-90",
+    "ano": 2026,
+    "numero": 90,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-90-gabarito",
+    "situacao": "valida",
+    "disciplinas": [
+      "geografia"
+    ],
+    "motivoTriagem": "Reconhecer a padronização de símbolos em redes cartográficas.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoGeografia": "pendente"
+  }
+]

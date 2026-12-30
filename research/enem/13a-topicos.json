@@ -1,0 +1,3266 @@
+[
+  {
+    "id": "geografia-mapas",
+    "nome": "Leitura de mapas físicos e políticos",
+    "eixo": {
+      "id": "geografia-eixo-mapas",
+      "nome": "Cartografia e orientação"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar direção, limites e feições usando a orientação e a legenda de uma carta.",
+    "conceitos": [
+      "orientação",
+      "legenda",
+      "símbolos"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-5-1",
+        "grupo": "Representação espacial",
+        "nome": "Projeções cartográficas; leitura de mapas temáticos, físicos e políticos; tecnologias modernas aplicadas à cartografia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 5, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Leitura de mapas físicos e políticos Geografia ENEM",
+      "orientação legenda símbolos geografia ensino médio"
+    ],
+    "ambiguidades": "O norte não fica necessariamente no topo.",
+    "interdisciplinaridade": [
+      "Matemática — Proporções e leitura de representações gráficas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Aproveitar apenas o cálculo ou a interpretação visual e buscar uma aplicação com carta orientada e legenda."
+  },
+  {
+    "id": "geografia-coordenadas",
+    "nome": "Coordenadas geográficas e fusos horários",
+    "eixo": {
+      "id": "geografia-eixo-mapas",
+      "nome": "Cartografia e orientação"
+    },
+    "requisitos": [
+      "geografia-mapas"
+    ],
+    "escopo": "Localizar pontos pela grade do mapa e comparar horários pela longitude e pelos fusos civis.",
+    "conceitos": [
+      "latitude",
+      "longitude",
+      "meridiano",
+      "UTC"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-5-1",
+        "grupo": "Representação espacial",
+        "nome": "Projeções cartográficas; leitura de mapas temáticos, físicos e políticos; tecnologias modernas aplicadas à cartografia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 5, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-mapas",
+    "buscas": [
+      "Coordenadas geográficas e fusos horários Geografia ENEM",
+      "latitude longitude meridiano UTC geografia ensino médio"
+    ],
+    "ambiguidades": "Distinguir hora solar e limites legais de fuso.",
+    "interdisciplinaridade": [
+      "Matemática — Proporções e leitura de representações gráficas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Aproveitar apenas o cálculo ou a interpretação visual e buscar uma aplicação com carta orientada e legenda."
+  },
+  {
+    "id": "geografia-escala",
+    "nome": "Escala cartográfica",
+    "eixo": {
+      "id": "geografia-eixo-mapas",
+      "nome": "Cartografia e orientação"
+    },
+    "requisitos": [
+      "geografia-mapas"
+    ],
+    "escopo": "Estimar distâncias de trajetos no mapa convertendo unidades e comparando escalas.",
+    "conceitos": [
+      "escala gráfica",
+      "escala numérica",
+      "distância"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-5-1",
+        "grupo": "Representação espacial",
+        "nome": "Projeções cartográficas; leitura de mapas temáticos, físicos e políticos; tecnologias modernas aplicadas à cartografia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 5, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-mapas",
+    "buscas": [
+      "Escala cartográfica Geografia ENEM",
+      "escala gráfica escala numérica distância geografia ensino médio"
+    ],
+    "ambiguidades": "Redimensionar uma imagem altera a relação numérica impressa.",
+    "interdisciplinaridade": [
+      "Matemática — Proporções e leitura de representações gráficas"
+    ],
+    "reutilizacao": [
+      {
+        "material": "dge-resolucao-de-proporcionalidade-direta-escalas",
+        "motivo": "Verificar a conversão de medidas de um mapa real."
+      }
+    ],
+    "possibilidade": "Avaliar como apoio conceitual. Exigir o recorte espacial para uma aula principal."
+  },
+  {
+    "id": "geografia-tematicos",
+    "nome": "Mapas temáticos",
+    "eixo": {
+      "id": "geografia-eixo-mapas",
+      "nome": "Cartografia e orientação"
+    },
+    "requisitos": [
+      "geografia-mapas"
+    ],
+    "escopo": "Comparar padrões espaciais em mapas de totais e de taxas com diferentes intervalos de classe.",
+    "conceitos": [
+      "legenda",
+      "classes",
+      "cartograma"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-5-1",
+        "grupo": "Representação espacial",
+        "nome": "Projeções cartográficas; leitura de mapas temáticos, físicos e políticos; tecnologias modernas aplicadas à cartografia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 5, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "pai": "geografia-mapas",
+    "buscas": [
+      "Mapas temáticos Geografia ENEM",
+      "legenda classes cartograma geografia ensino médio"
+    ],
+    "ambiguidades": "A cor de uma área não informa sua população absoluta por si só.",
+    "interdisciplinaridade": [
+      "Matemática — Proporções e leitura de representações gráficas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Aproveitar apenas o cálculo ou a interpretação visual e buscar uma aplicação com carta orientada e legenda."
+  },
+  {
+    "id": "geografia-projecoes",
+    "nome": "Projeções cartográficas",
+    "eixo": {
+      "id": "geografia-eixo-mapas",
+      "nome": "Cartografia e orientação"
+    },
+    "requisitos": [],
+    "escopo": "Comparar áreas e formas em planisférios e reconhecer a propriedade preservada pela projeção.",
+    "conceitos": [
+      "equivalência",
+      "conformidade",
+      "distorção"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-5-1",
+        "grupo": "Representação espacial",
+        "nome": "Projeções cartográficas; leitura de mapas temáticos, físicos e políticos; tecnologias modernas aplicadas à cartografia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 5, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Projeções cartográficas Geografia ENEM",
+      "equivalência conformidade distorção geografia ensino médio"
+    ],
+    "ambiguidades": "Toda projeção plana implica deformações.",
+    "interdisciplinaridade": [
+      "Matemática — Proporções e leitura de representações gráficas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Aproveitar apenas o cálculo ou a interpretação visual e buscar uma aplicação com carta orientada e legenda."
+  },
+  {
+    "id": "geografia-tecnologias",
+    "nome": "Tecnologias cartográficas",
+    "eixo": {
+      "id": "geografia-eixo-mapas",
+      "nome": "Cartografia e orientação"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar sobreposições de coordenadas, redes e usos do solo em sistemas de informação geográfica.",
+    "conceitos": [
+      "SIG",
+      "posicionamento por satélite",
+      "camadas"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-5-1",
+        "grupo": "Representação espacial",
+        "nome": "Projeções cartográficas; leitura de mapas temáticos, físicos e políticos; tecnologias modernas aplicadas à cartografia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 5, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Tecnologias cartográficas Geografia ENEM",
+      "SIG posicionamento por satélite camadas geografia ensino médio"
+    ],
+    "ambiguidades": "Posicionamento e obtenção de imagens são operações distintas.",
+    "interdisciplinaridade": [
+      "Matemática — Proporções e leitura de representações gráficas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Aproveitar apenas o cálculo ou a interpretação visual e buscar uma aplicação com carta orientada e legenda."
+  },
+  {
+    "id": "geografia-imagens",
+    "nome": "Sensoriamento remoto",
+    "eixo": {
+      "id": "geografia-eixo-mapas",
+      "nome": "Cartografia e orientação"
+    },
+    "requisitos": [],
+    "escopo": "Comparar imagens de satélite de duas datas para identificar conversões no uso da terra.",
+    "conceitos": [
+      "imagem orbital",
+      "resolução espacial",
+      "cobertura do solo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-5-1",
+        "grupo": "Representação espacial",
+        "nome": "Projeções cartográficas; leitura de mapas temáticos, físicos e políticos; tecnologias modernas aplicadas à cartografia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 5, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-tecnologias",
+    "buscas": [
+      "Sensoriamento remoto Geografia ENEM",
+      "imagem orbital resolução espacial cobertura do solo geografia ensino médio"
+    ],
+    "ambiguidades": "Conferir sazonalidade, resolução e convenção de cores.",
+    "interdisciplinaridade": [
+      "Matemática — Proporções e leitura de representações gráficas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Aproveitar apenas o cálculo ou a interpretação visual e buscar uma aplicação com carta orientada e legenda."
+  },
+  {
+    "id": "geografia-lugar",
+    "nome": "Paisagem, lugar e pertencimento",
+    "eixo": {
+      "id": "geografia-eixo-territorios",
+      "nome": "Paisagens, identidades e territórios"
+    },
+    "requisitos": [],
+    "escopo": "Identificar em relatos e imagens como práticas e vínculos afetivos transformam a leitura de uma paisagem.",
+    "conceitos": [
+      "paisagem",
+      "lugar vivido",
+      "memória"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-1",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Cultura Material e imaterial; patrimônio e diversidade cultural no Brasil",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 1",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-4-1",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Relação homem-natureza, a apropriação dos recursos naturais pelas sociedades ao longo do tempo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Paisagem, lugar e pertencimento Geografia ENEM",
+      "paisagem lugar vivido memória geografia ensino médio"
+    ],
+    "ambiguidades": "Experiências distintas podem coexistir no mesmo lugar.",
+    "interdisciplinaridade": [
+      "História — Patrimônio e formação de territorialidades no Brasil"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Cruzar uma fonte histórica local com a representação da área ocupada pelo grupo."
+  },
+  {
+    "id": "geografia-patrimonio",
+    "nome": "Patrimônio material e imaterial no Brasil",
+    "eixo": {
+      "id": "geografia-eixo-territorios",
+      "nome": "Paisagens, identidades e territórios"
+    },
+    "requisitos": [],
+    "escopo": "Reconhecer a diversidade cultural em itinerários religiosos, feiras e ofícios vinculados a recursos locais.",
+    "conceitos": [
+      "patrimônio imaterial",
+      "ofício",
+      "lugar de memória"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-1",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Cultura Material e imaterial; patrimônio e diversidade cultural no Brasil",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Patrimônio material e imaterial no Brasil Geografia ENEM",
+      "patrimônio imaterial ofício lugar de memória geografia ensino médio"
+    ],
+    "ambiguidades": "Patrimônio vivo admite mudanças de uso e significado.",
+    "interdisciplinaridade": [
+      "História — Patrimônio e formação de territorialidades no Brasil"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Cruzar uma fonte histórica local com a representação da área ocupada pelo grupo."
+  },
+  {
+    "id": "geografia-indigenas",
+    "nome": "Territórios indígenas e disputas pela terra",
+    "eixo": {
+      "id": "geografia-eixo-territorios",
+      "nome": "Paisagens, identidades e territórios"
+    },
+    "requisitos": [],
+    "escopo": "Comparar disputas pela terra na conquista da América e reivindicações territoriais indígenas no Brasil atual.",
+    "conceitos": [
+      "territorialidade",
+      "ocupação",
+      "demarcação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-2",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A Conquista da América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 2",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-1-3",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Conflitos entre europeus e indígenas na América colonial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 3",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-1-7",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "História dos povos indígenas e a formação sócio-cultural brasileira",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 7",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Territórios indígenas e disputas pela terra Geografia ENEM",
+      "territorialidade ocupação demarcação geografia ensino médio"
+    ],
+    "ambiguidades": "Distinguir ocupação ancestral e reconhecimento jurídico contemporâneo.",
+    "interdisciplinaridade": [
+      "História — Patrimônio e formação de territorialidades no Brasil"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Cruzar uma fonte histórica local com a representação da área ocupada pelo grupo."
+  },
+  {
+    "id": "geografia-quilombos",
+    "nome": "Territórios quilombolas",
+    "eixo": {
+      "id": "geografia-eixo-territorios",
+      "nome": "Paisagens, identidades e territórios"
+    },
+    "requisitos": [],
+    "escopo": "Analisar como a mobilização de comunidades quilombolas transforma o acesso à terra e a proteção do território.",
+    "conceitos": [
+      "resistência",
+      "território coletivo",
+      "reconhecimento"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-4",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A escravidão e formas de resistência indígena e africana na América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 4",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-1-6",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A luta dos negros no Brasil e o negro na formação da sociedade brasileira",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 6",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-2-13",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 13",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Territórios quilombolas Geografia ENEM",
+      "resistência território coletivo reconhecimento geografia ensino médio"
+    ],
+    "ambiguidades": "Evitar reduzir comunidades contemporâneas a vestígios da escravidão.",
+    "interdisciplinaridade": [
+      "História — Patrimônio e formação de territorialidades no Brasil"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Cruzar uma fonte histórica local com a representação da área ocupada pelo grupo."
+  },
+  {
+    "id": "geografia-formacao",
+    "nome": "Formação territorial brasileira",
+    "eixo": {
+      "id": "geografia-eixo-brasil",
+      "nome": "Formação e organização do território brasileiro"
+    },
+    "requisitos": [],
+    "escopo": "Identificar em cartas de épocas distintas como avanços de fronteira e redes de circulação reorganizaram a ocupação.",
+    "conceitos": [
+      "fronteira",
+      "ocupação",
+      "integração"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-3",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Formação territorial brasileira; as regiões brasileiras; políticas de reordenamento territorial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 3",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Formação territorial brasileira Geografia ENEM",
+      "fronteira ocupação integração geografia ensino médio"
+    ],
+    "ambiguidades": "Mapas oficiais expressam também pretensões de domínio.",
+    "interdisciplinaridade": [
+      "História — Ocupação do interior e integração dos mercados regionais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Confrontar mapas de diferentes épocas com os interesses dos agentes que reorganizaram o território."
+  },
+  {
+    "id": "geografia-exportacao",
+    "nome": "Exportação e ocupação do território",
+    "eixo": {
+      "id": "geografia-eixo-brasil",
+      "nome": "Formação e organização do território brasileiro"
+    },
+    "requisitos": [],
+    "escopo": "Comparar áreas produtoras, portos e caminhos ligados ao açúcar, à mineração, ao café e à borracha amazônica.",
+    "conceitos": [
+      "açúcar",
+      "mineração",
+      "café",
+      "borracha"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-2",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Economia agro-exportadora brasileira: complexo açucareiro; a mineração no período colonial; a economia cafeeira; a borracha na Amazônia",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 2",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-formacao",
+    "buscas": [
+      "Exportação e ocupação do território Geografia ENEM",
+      "açúcar mineração café borracha geografia ensino médio"
+    ],
+    "ambiguidades": "As economias regionais coexistiram com mercados internos.",
+    "interdisciplinaridade": [
+      "História — Ocupação do interior e integração dos mercados regionais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Confrontar mapas de diferentes épocas com os interesses dos agentes que reorganizaram o território."
+  },
+  {
+    "id": "geografia-regioes",
+    "nome": "Regiões brasileiras e regionalização",
+    "eixo": {
+      "id": "geografia-eixo-brasil",
+      "nome": "Formação e organização do território brasileiro"
+    },
+    "requisitos": [],
+    "escopo": "Comparar divisões do Brasil em mapas regionais conforme critérios naturais, econômicos e administrativos.",
+    "conceitos": [
+      "região",
+      "critério de divisão",
+      "escala de análise"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-3",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Formação territorial brasileira; as regiões brasileiras; políticas de reordenamento territorial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 3",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Regiões brasileiras e regionalização Geografia ENEM",
+      "região critério de divisão escala de análise geografia ensino médio"
+    ],
+    "ambiguidades": "Recortes analíticos podem atravessar limites estaduais.",
+    "interdisciplinaridade": [
+      "História — Ocupação do interior e integração dos mercados regionais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Confrontar mapas de diferentes épocas com os interesses dos agentes que reorganizaram o território."
+  },
+  {
+    "id": "geografia-desigualdades",
+    "nome": "Desenvolvimento e desigualdades regionais",
+    "eixo": {
+      "id": "geografia-eixo-brasil",
+      "nome": "Formação e organização do território brasileiro"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar mapas e gráficos de renda e serviços em diferentes escalas regionais e urbanas.",
+    "conceitos": [
+      "renda por habitante",
+      "acesso a serviços",
+      "desigualdade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-3",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Formação territorial brasileira; as regiões brasileiras; políticas de reordenamento territorial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 3",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-2-16",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Vida urbana: redes e hierarquia nas cidades, pobreza e segregação espacial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 16",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-regioes",
+    "buscas": [
+      "Desenvolvimento e desigualdades regionais Geografia ENEM",
+      "renda por habitante acesso a serviços desigualdade geografia ensino médio"
+    ],
+    "ambiguidades": "Médias regionais podem ocultar desigualdades internas.",
+    "interdisciplinaridade": [
+      "História — Ocupação do interior e integração dos mercados regionais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Confrontar mapas de diferentes épocas com os interesses dos agentes que reorganizaram o território."
+  },
+  {
+    "id": "geografia-politicas",
+    "nome": "Políticas de reordenamento territorial",
+    "eixo": {
+      "id": "geografia-eixo-brasil",
+      "nome": "Formação e organização do território brasileiro"
+    },
+    "requisitos": [],
+    "escopo": "Comparar projetos regionais de integração e seus efeitos sobre centros e periferias do país.",
+    "conceitos": [
+      "planejamento regional",
+      "infraestrutura",
+      "integração nacional"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-3",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Formação territorial brasileira; as regiões brasileiras; políticas de reordenamento territorial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 3",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Políticas de reordenamento territorial Geografia ENEM",
+      "planejamento regional infraestrutura integração nacional geografia ensino médio"
+    ],
+    "ambiguidades": "Integração física não implica redistribuição dos benefícios.",
+    "interdisciplinaridade": [
+      "História — Ocupação do interior e integração dos mercados regionais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Confrontar mapas de diferentes épocas com os interesses dos agentes que reorganizaram o território."
+  },
+  {
+    "id": "geografia-populacao",
+    "nome": "Distribuição e dinâmica da população",
+    "eixo": {
+      "id": "geografia-eixo-populacao",
+      "nome": "População e mobilidade"
+    },
+    "requisitos": [],
+    "escopo": "Ler mapas de densidade e separar crescimento natural de saldo migratório na comparação entre regiões.",
+    "conceitos": [
+      "densidade",
+      "crescimento vegetativo",
+      "saldo migratório"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-3",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Formação territorial brasileira; as regiões brasileiras; políticas de reordenamento territorial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 3",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-2-7",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Políticas de colonização, migração, imigração e emigração no Brasil nos séculos XIX e XX",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 7",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Distribuição e dinâmica da população Geografia ENEM",
+      "densidade crescimento vegetativo saldo migratório geografia ensino médio"
+    ],
+    "ambiguidades": "Densidade média não descreve a distribuição interna.",
+    "interdisciplinaridade": [
+      "Matemática — Taxas, séries temporais e composição percentual"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Reaproveitar leitura de taxas quando houver local, intervalo e população de referência."
+  },
+  {
+    "id": "geografia-transicao",
+    "nome": "Transição demográfica e estrutura etária",
+    "eixo": {
+      "id": "geografia-eixo-populacao",
+      "nome": "População e mobilidade"
+    },
+    "requisitos": [
+      "geografia-populacao"
+    ],
+    "escopo": "Interpretar mudanças na estrutura etária em gráficos regionais e relacioná-las à demanda urbana por serviços.",
+    "conceitos": [
+      "fecundidade",
+      "mortalidade",
+      "pirâmide etária"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-16",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Vida urbana: redes e hierarquia nas cidades, pobreza e segregação espacial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 16",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-2-3",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Formação territorial brasileira; as regiões brasileiras; políticas de reordenamento territorial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 3",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-populacao",
+    "buscas": [
+      "Transição demográfica e estrutura etária Geografia ENEM",
+      "fecundidade mortalidade pirâmide etária geografia ensino médio"
+    ],
+    "ambiguidades": "A transição é uma ferramenta de análise, sem sequência universal de datas.",
+    "interdisciplinaridade": [
+      "Matemática — Taxas, séries temporais e composição percentual"
+    ],
+    "reutilizacao": [
+      {
+        "material": "brasil-escola-matematica-do-zero-grafico-de-linha-barra-coluna-e-setor-pizza",
+        "motivo": "Aproveitar a leitura de barras apenas como apoio às pirâmides."
+      }
+    ],
+    "possibilidade": "Avaliar como apoio conceitual. Exigir o recorte espacial para uma aula principal."
+  },
+  {
+    "id": "geografia-migracoes",
+    "nome": "Migrações e políticas de colonização no Brasil",
+    "eixo": {
+      "id": "geografia-eixo-populacao",
+      "nome": "População e mobilidade"
+    },
+    "requisitos": [],
+    "escopo": "Analisar o papel do Estado na atração e redistribuição de populações no Brasil dos séculos XIX e XX.",
+    "conceitos": [
+      "imigração",
+      "emigração",
+      "migração interna"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-7",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Políticas de colonização, migração, imigração e emigração no Brasil nos séculos XIX e XX",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 7",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Migrações e políticas de colonização no Brasil Geografia ENEM",
+      "imigração emigração migração interna geografia ensino médio"
+    ],
+    "ambiguidades": "A mesma trajetória muda de nome conforme o lugar de referência.",
+    "interdisciplinaridade": [
+      "Matemática — Taxas, séries temporais e composição percentual"
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-38655831456b49434f6638",
+        "motivo": "Procurar origens, destinos e políticas associadas aos fluxos."
+      }
+    ],
+    "possibilidade": "Avaliar como apoio conceitual. Exigir o recorte espacial para uma aula principal."
+  },
+  {
+    "id": "geografia-exodo",
+    "nome": "Êxodo rural e migração de retorno",
+    "eixo": {
+      "id": "geografia-eixo-populacao",
+      "nome": "População e mobilidade"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar a redistribuição dos empregos industriais e rurais aos deslocamentos entre regiões brasileiras.",
+    "conceitos": [
+      "mercado de trabalho",
+      "retorno",
+      "desconcentração"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-7",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Políticas de colonização, migração, imigração e emigração no Brasil nos séculos XIX e XX",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 7",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-3-6",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A industrialização brasileira, a urbanização e as transformações sociais e trabalhistas",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 6",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-migracoes",
+    "buscas": [
+      "Êxodo rural e migração de retorno Geografia ENEM",
+      "mercado de trabalho retorno desconcentração geografia ensino médio"
+    ],
+    "ambiguidades": "Mudança de residência difere de deslocamento diário.",
+    "interdisciplinaridade": [
+      "Matemática — Taxas, séries temporais e composição percentual"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Reaproveitar leitura de taxas quando houver local, intervalo e população de referência."
+  },
+  {
+    "id": "geografia-refugio",
+    "nome": "Fronteiras, refúgio e migração internacional",
+    "eixo": {
+      "id": "geografia-eixo-populacao",
+      "nome": "População e mobilidade"
+    },
+    "requisitos": [],
+    "escopo": "Examinar respostas dos Estados a deslocamentos por conflitos e barreiras à integração social.",
+    "conceitos": [
+      "asilo",
+      "refúgio",
+      "integração"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-12",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Conflitos político-culturais pós-Guerra Fria, reorganização política internacional e os organismos multilaterais nos séculos XX e XXI",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 12",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-2-13",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 13",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Fronteiras, refúgio e migração internacional Geografia ENEM",
+      "asilo refúgio integração geografia ensino médio"
+    ],
+    "ambiguidades": "Nem toda pessoa migrante tem condição jurídica de refugiada.",
+    "interdisciplinaridade": [
+      "Matemática — Taxas, séries temporais e composição percentual"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Reaproveitar leitura de taxas quando houver local, intervalo e população de referência."
+  },
+  {
+    "id": "geografia-urbanizacao",
+    "nome": "Urbanização brasileira",
+    "eixo": {
+      "id": "geografia-eixo-urbano",
+      "nome": "Urbanização e redes urbanas"
+    },
+    "requisitos": [],
+    "escopo": "Reconhecer mudanças técnicas na indústria e nos serviços que alteraram a ocupação urbana brasileira.",
+    "conceitos": [
+      "urbanização",
+      "industrialização",
+      "serviços"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-6",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A industrialização brasileira, a urbanização e as transformações sociais e trabalhistas",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 6",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Urbanização brasileira Geografia ENEM",
+      "urbanização industrialização serviços geografia ensino médio"
+    ],
+    "ambiguidades": "Crescimento da população urbana e aumento de sua proporção são medidas diferentes.",
+    "interdisciplinaridade": [
+      "História — Formação de bairros e cidades industriais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Combinar a explicação histórica com mapas de expansão urbana ou de acesso a serviços."
+  },
+  {
+    "id": "geografia-cidades-industriais",
+    "nome": "Formação do espaço urbano-industrial",
+    "eixo": {
+      "id": "geografia-eixo-urbano",
+      "nome": "Urbanização e redes urbanas"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar concentração fabril, eixos de transporte e bairros operários na formação do espaço urbano-industrial europeu.",
+    "conceitos": [
+      "fábrica",
+      "ferrovia",
+      "bairro operário"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-4",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Formação do espaço urbano-industrial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 4",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-ch-3-3",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Revolução Industrial: criação do sistema de fábrica na Europa e transformações no processo de produção",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 3",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Formação do espaço urbano-industrial Geografia ENEM",
+      "fábrica ferrovia bairro operário geografia ensino médio"
+    ],
+    "ambiguidades": "A história da máquina a vapor isolada não explica a cidade industrial.",
+    "interdisciplinaridade": [
+      "História — Formação de bairros e cidades industriais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Buscar uma aula com planta urbana e cronologia da expansão fabril para responder também à lacuna de História."
+  },
+  {
+    "id": "geografia-metropoles",
+    "nome": "Metropolização e expansão urbana",
+    "eixo": {
+      "id": "geografia-eixo-urbano",
+      "nome": "Urbanização e redes urbanas"
+    },
+    "requisitos": [],
+    "escopo": "Reconhecer como transportes e técnicas construtivas permitem expansão horizontal e adensamento urbano.",
+    "conceitos": [
+      "conurbação",
+      "verticalização",
+      "periferização"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-16",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Vida urbana: redes e hierarquia nas cidades, pobreza e segregação espacial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 16",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-3-6",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A industrialização brasileira, a urbanização e as transformações sociais e trabalhistas",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 6",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-urbanizacao",
+    "buscas": [
+      "Metropolização e expansão urbana Geografia ENEM",
+      "conurbação verticalização periferização geografia ensino médio"
+    ],
+    "ambiguidades": "Integração funcional independe da continuidade das manchas urbanas.",
+    "interdisciplinaridade": [
+      "História — Formação de bairros e cidades industriais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Combinar a explicação histórica com mapas de expansão urbana ou de acesso a serviços."
+  },
+  {
+    "id": "geografia-redes",
+    "nome": "Redes e hierarquia urbanas",
+    "eixo": {
+      "id": "geografia-eixo-urbano",
+      "nome": "Urbanização e redes urbanas"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar mapas de fluxos de serviços para comparar a influência de centros urbanos.",
+    "conceitos": [
+      "centralidade",
+      "área de influência",
+      "fluxo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-16",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Vida urbana: redes e hierarquia nas cidades, pobreza e segregação espacial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 16",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Redes e hierarquia urbanas Geografia ENEM",
+      "centralidade área de influência fluxo geografia ensino médio"
+    ],
+    "ambiguidades": "Tamanho populacional não basta para definir centralidade.",
+    "interdisciplinaridade": [
+      "História — Formação de bairros e cidades industriais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Combinar a explicação histórica com mapas de expansão urbana ou de acesso a serviços."
+  },
+  {
+    "id": "geografia-segregacao",
+    "nome": "Pobreza e segregação socioespacial",
+    "eixo": {
+      "id": "geografia-eixo-urbano",
+      "nome": "Urbanização e redes urbanas"
+    },
+    "requisitos": [],
+    "escopo": "Identificar políticas de inclusão diante das desigualdades de acesso à moradia e aos equipamentos urbanos.",
+    "conceitos": [
+      "segregação",
+      "moradia",
+      "acessibilidade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-16",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Vida urbana: redes e hierarquia nas cidades, pobreza e segregação espacial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 16",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Pobreza e segregação socioespacial Geografia ENEM",
+      "segregação moradia acessibilidade geografia ensino médio"
+    ],
+    "ambiguidades": "Distinguir proximidade física e acesso efetivo.",
+    "interdisciplinaridade": [
+      "História — Formação de bairros e cidades industriais"
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-45683577736b5563457067",
+        "motivo": "Examinar a relação entre moradia, renda e serviços."
+      }
+    ],
+    "possibilidade": "Avaliar como apoio conceitual. Exigir o recorte espacial para uma aula principal."
+  },
+  {
+    "id": "geografia-mobilidade",
+    "nome": "Mobilidade urbana e deslocamento pendular",
+    "eixo": {
+      "id": "geografia-eixo-urbano",
+      "nome": "Urbanização e redes urbanas"
+    },
+    "requisitos": [],
+    "escopo": "Ler mapas de viagens casa-trabalho para relacionar periferização e acesso ao emprego.",
+    "conceitos": [
+      "pendularidade",
+      "tempo de viagem",
+      "transporte coletivo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-16",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Vida urbana: redes e hierarquia nas cidades, pobreza e segregação espacial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 16",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-segregacao",
+    "buscas": [
+      "Mobilidade urbana e deslocamento pendular Geografia ENEM",
+      "pendularidade tempo de viagem transporte coletivo geografia ensino médio"
+    ],
+    "ambiguidades": "Um fluxo diário não mede migração permanente.",
+    "interdisciplinaridade": [
+      "História — Formação de bairros e cidades industriais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Combinar a explicação histórica com mapas de expansão urbana ou de acesso a serviços."
+  },
+  {
+    "id": "geografia-producao",
+    "nome": "Organização da produção e do espaço",
+    "eixo": {
+      "id": "geografia-eixo-industria",
+      "nome": "Industrialização e trabalho"
+    },
+    "requisitos": [],
+    "escopo": "Comparar os efeitos espaciais de diferentes formas de organizar a terra e o trabalho, da economia senhorial à industrial.",
+    "conceitos": [
+      "propriedade",
+      "divisão do trabalho",
+      "planejamento"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-1",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Diferentes formas de organização da produção: escravismo antigo, feudalismo, capitalismo, socialismo e suas diferentes experiências",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 1",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Organização da produção e do espaço Geografia ENEM",
+      "propriedade divisão do trabalho planejamento geografia ensino médio"
+    ],
+    "ambiguidades": "Não supor trajetória linear entre modos de produção.",
+    "interdisciplinaridade": [
+      "História — Organização das fábricas e mudanças nas relações trabalhistas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Verificar se a explicação das técnicas permite situar estabelecimentos e trabalhadores em uma rede de produção."
+  },
+  {
+    "id": "geografia-industria",
+    "nome": "Localização e desconcentração industrial",
+    "eixo": {
+      "id": "geografia-eixo-industria",
+      "nome": "Industrialização e trabalho"
+    },
+    "requisitos": [],
+    "escopo": "Explicar como mudanças técnicas alteram o peso da energia, dos insumos e do mercado na localização de fábricas.",
+    "conceitos": [
+      "matéria-prima",
+      "mercado",
+      "custo de transporte"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-3",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Revolução Industrial: criação do sistema de fábrica na Europa e transformações no processo de produção",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 3",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-3-5",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Transformações na estrutura produtiva no século XX: o fordismo, o toyotismo, as novas técnicas de produção e seus impactos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 5",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Localização e desconcentração industrial Geografia ENEM",
+      "matéria-prima mercado custo de transporte geografia ensino médio"
+    ],
+    "ambiguidades": "Desconcentração de fábricas pode coexistir com concentração do comando.",
+    "interdisciplinaridade": [
+      "História — Organização das fábricas e mudanças nas relações trabalhistas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Verificar se a explicação das técnicas permite situar estabelecimentos e trabalhadores em uma rede de produção."
+  },
+  {
+    "id": "geografia-modelos",
+    "nome": "Fordismo, toyotismo e novas técnicas produtivas",
+    "eixo": {
+      "id": "geografia-eixo-industria",
+      "nome": "Industrialização e trabalho"
+    },
+    "requisitos": [],
+    "escopo": "Comparar registros de organização das linhas de montagem e de suas redes de fornecedores.",
+    "conceitos": [
+      "produção em massa",
+      "estoques",
+      "produção flexível"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-5",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Transformações na estrutura produtiva no século XX: o fordismo, o toyotismo, as novas técnicas de produção e seus impactos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 5",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Fordismo, toyotismo e novas técnicas produtivas Geografia ENEM",
+      "produção em massa estoques produção flexível geografia ensino médio"
+    ],
+    "ambiguidades": "Estratégias de organização podem coexistir.",
+    "interdisciplinaridade": [
+      "História — Organização das fábricas e mudanças nas relações trabalhistas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Verificar se a explicação das técnicas permite situar estabelecimentos e trabalhadores em uma rede de produção."
+  },
+  {
+    "id": "geografia-trabalho",
+    "nome": "Automação e relações de trabalho",
+    "eixo": {
+      "id": "geografia-eixo-industria",
+      "nome": "Industrialização e trabalho"
+    },
+    "requisitos": [],
+    "escopo": "Confrontar argumentos sobre as mudanças do emprego industrial brasileiro com a automação e a terceirização.",
+    "conceitos": [
+      "automação",
+      "terceirização",
+      "qualificação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-5",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Transformações na estrutura produtiva no século XX: o fordismo, o toyotismo, as novas técnicas de produção e seus impactos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 5",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-3-6",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A industrialização brasileira, a urbanização e as transformações sociais e trabalhistas",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 6",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-modelos",
+    "buscas": [
+      "Automação e relações de trabalho Geografia ENEM",
+      "automação terceirização qualificação geografia ensino médio"
+    ],
+    "ambiguidades": "A mudança tecnológica tem efeitos diferentes entre setores.",
+    "interdisciplinaridade": [
+      "História — Organização das fábricas e mudanças nas relações trabalhistas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Verificar se a explicação das técnicas permite situar estabelecimentos e trabalhadores em uma rede de produção."
+  },
+  {
+    "id": "geografia-industria-brasil",
+    "nome": "Industrialização brasileira",
+    "eixo": {
+      "id": "geografia-eixo-industria",
+      "nome": "Industrialização e trabalho"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar a formação e a redistribuição de polos produtivos no Brasil às redes urbanas e ao trabalho.",
+    "conceitos": [
+      "concentração industrial",
+      "mercado interno",
+      "polos industriais"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-6",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A industrialização brasileira, a urbanização e as transformações sociais e trabalhistas",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 6",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Industrialização brasileira Geografia ENEM",
+      "concentração industrial mercado interno polos industriais geografia ensino médio"
+    ],
+    "ambiguidades": "Comparar emprego e valor produzido exige indicadores distintos.",
+    "interdisciplinaridade": [
+      "História — Organização das fábricas e mudanças nas relações trabalhistas"
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-597376496d356f4c706c55",
+        "motivo": "Conferir se a aula explica a localização dos polos."
+      }
+    ],
+    "possibilidade": "Avaliar como apoio conceitual. Exigir o recorte espacial para uma aula principal."
+  },
+  {
+    "id": "geografia-globalizacao",
+    "nome": "Globalização e telecomunicações",
+    "eixo": {
+      "id": "geografia-eixo-redes",
+      "nome": "Globalização e circulação"
+    },
+    "requisitos": [],
+    "escopo": "Analisar como a comunicação em tempo real permite coordenar unidades produtivas distantes.",
+    "conceitos": [
+      "conectividade",
+      "redes digitais",
+      "integração"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-7",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 7",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Globalização e telecomunicações Geografia ENEM",
+      "conectividade redes digitais integração geografia ensino médio"
+    ],
+    "ambiguidades": "Conectividade não é uniforme entre territórios.",
+    "interdisciplinaridade": [
+      "História — Integração econômica e revoluções técnicas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Confrontar um exemplo histórico de integração com a geografia atual dos fluxos."
+  },
+  {
+    "id": "geografia-divisao",
+    "nome": "Divisão internacional do trabalho",
+    "eixo": {
+      "id": "geografia-eixo-redes",
+      "nome": "Globalização e circulação"
+    },
+    "requisitos": [],
+    "escopo": "Localizar etapas de uma cadeia produtiva e comparar onde se concentram comando, trabalho e valor.",
+    "conceitos": [
+      "cadeia global de valor",
+      "especialização",
+      "comando"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-7",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 7",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-globalizacao",
+    "buscas": [
+      "Divisão internacional do trabalho Geografia ENEM",
+      "cadeia global de valor especialização comando geografia ensino médio"
+    ],
+    "ambiguidades": "Local de montagem e sede da empresa podem divergir.",
+    "interdisciplinaridade": [
+      "História — Integração econômica e revoluções técnicas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Confrontar um exemplo histórico de integração com a geografia atual dos fluxos."
+  },
+  {
+    "id": "geografia-exclusao",
+    "nome": "Redes de informação e desigualdade digital",
+    "eixo": {
+      "id": "geografia-eixo-redes",
+      "nome": "Globalização e circulação"
+    },
+    "requisitos": [],
+    "escopo": "Identificar como o acesso desigual às redes de comunicação afeta trabalho e participação social.",
+    "conceitos": [
+      "infraestrutura digital",
+      "acesso à informação",
+      "exclusão"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-7",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 7",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-globalizacao",
+    "buscas": [
+      "Redes de informação e desigualdade digital Geografia ENEM",
+      "infraestrutura digital acesso à informação exclusão geografia ensino médio"
+    ],
+    "ambiguidades": "Distinguir infraestrutura instalada de acesso de fato.",
+    "interdisciplinaridade": [
+      "História — Integração econômica e revoluções técnicas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Confrontar um exemplo histórico de integração com a geografia atual dos fluxos."
+  },
+  {
+    "id": "geografia-comercio",
+    "nome": "Comércio internacional e barreiras",
+    "eixo": {
+      "id": "geografia-eixo-redes",
+      "nome": "Globalização e circulação"
+    },
+    "requisitos": [],
+    "escopo": "Comparar argumentos de governos e setores produtivos sobre barreiras comerciais e acesso a mercados.",
+    "conceitos": [
+      "exportação",
+      "tarifa",
+      "protecionismo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-7",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 7",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-2-12",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Conflitos político-culturais pós-Guerra Fria, reorganização política internacional e os organismos multilaterais nos séculos XX e XXI",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 12",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Comércio internacional e barreiras Geografia ENEM",
+      "exportação tarifa protecionismo geografia ensino médio"
+    ],
+    "ambiguidades": "Datar mudanças tarifárias e distinguir valor de volume.",
+    "interdisciplinaridade": [
+      "História — Integração econômica e revoluções técnicas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Confrontar um exemplo histórico de integração com a geografia atual dos fluxos."
+  },
+  {
+    "id": "geografia-blocos",
+    "nome": "Blocos econômicos e integração regional",
+    "eixo": {
+      "id": "geografia-eixo-redes",
+      "nome": "Globalização e circulação"
+    },
+    "requisitos": [
+      "geografia-comercio"
+    ],
+    "escopo": "Comparar formas de integração regional pelas regras internas e pela relação com países terceiros.",
+    "conceitos": [
+      "livre comércio",
+      "união aduaneira",
+      "tarifa externa"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-12",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Conflitos político-culturais pós-Guerra Fria, reorganização política internacional e os organismos multilaterais nos séculos XX e XXI",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 12",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-3-7",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 7",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Blocos econômicos e integração regional Geografia ENEM",
+      "livre comércio união aduaneira tarifa externa geografia ensino médio"
+    ],
+    "ambiguidades": "Verificar a vigência de acordos e exceções.",
+    "interdisciplinaridade": [
+      "História — Integração econômica e revoluções técnicas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Confrontar um exemplo histórico de integração com a geografia atual dos fluxos."
+  },
+  {
+    "id": "geografia-logistica",
+    "nome": "Transportes e logística",
+    "eixo": {
+      "id": "geografia-eixo-redes",
+      "nome": "Globalização e circulação"
+    },
+    "requisitos": [],
+    "escopo": "Comparar rotas entre áreas de produção, cidades e portos considerando tempo, custo e capacidade de carga.",
+    "conceitos": [
+      "modal",
+      "intermodalidade",
+      "corredor de exportação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-7",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 7",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-3-11",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A relação campo-cidade",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 11",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Transportes e logística Geografia ENEM",
+      "modal intermodalidade corredor de exportação geografia ensino médio"
+    ],
+    "ambiguidades": "Menor distância não implica menor custo.",
+    "interdisciplinaridade": [
+      "História — Integração econômica e revoluções técnicas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Confrontar um exemplo histórico de integração com a geografia atual dos fluxos."
+  },
+  {
+    "id": "geografia-campo",
+    "nome": "Produção do espaço agrário",
+    "eixo": {
+      "id": "geografia-eixo-campo",
+      "nome": "Espaço agrário e relações campo-cidade"
+    },
+    "requisitos": [],
+    "escopo": "Identificar em mapas e fotografias mudanças na ocupação das terras rurais e na distribuição das propriedades.",
+    "conceitos": [
+      "uso da terra",
+      "estrutura fundiária",
+      "fronteira agrícola"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-8",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Produção e transformação dos espaços agrários",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 8",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Produção do espaço agrário Geografia ENEM",
+      "uso da terra estrutura fundiária fronteira agrícola geografia ensino médio"
+    ],
+    "ambiguidades": "Tamanho de imóvel e uso produtivo são dimensões distintas.",
+    "interdisciplinaridade": [
+      "História — Acesso à terra, fronteiras agrícolas e conflitos fundiários"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Aproveitar o contexto histórico se houver distinção entre propriedade, uso da terra e trabalho."
+  },
+  {
+    "id": "geografia-tecnicas",
+    "nome": "Modernização agrícola e sistemas tradicionais",
+    "eixo": {
+      "id": "geografia-eixo-campo",
+      "nome": "Espaço agrário e relações campo-cidade"
+    },
+    "requisitos": [],
+    "escopo": "Comparar como mecanização, irrigação e técnicas tradicionais modificam o uso das terras.",
+    "conceitos": [
+      "mecanização",
+      "irrigação",
+      "manejo tradicional"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-9",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Modernização da agricultura e estruturas agrárias tradicionais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 9",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Modernização agrícola e sistemas tradicionais Geografia ENEM",
+      "mecanização irrigação manejo tradicional geografia ensino médio"
+    ],
+    "ambiguidades": "Evitar associar toda técnica tradicional à baixa produtividade.",
+    "interdisciplinaridade": [
+      "História — Acesso à terra, fronteiras agrícolas e conflitos fundiários"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Aproveitar o contexto histórico se houver distinção entre propriedade, uso da terra e trabalho."
+  },
+  {
+    "id": "geografia-agro",
+    "nome": "Agronegócio e agricultura familiar",
+    "eixo": {
+      "id": "geografia-eixo-campo",
+      "nome": "Espaço agrário e relações campo-cidade"
+    },
+    "requisitos": [],
+    "escopo": "Analisar canais de financiamento e comercialização da produção familiar e das cadeias agroindustriais.",
+    "conceitos": [
+      "cadeia agroindustrial",
+      "gestão familiar",
+      "mercados"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-10",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "O agronegócio, a agricultura familiar, os assalariados do campo e as lutas sociais no campo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 10",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Agronegócio e agricultura familiar Geografia ENEM",
+      "cadeia agroindustrial gestão familiar mercados geografia ensino médio"
+    ],
+    "ambiguidades": "Os dois recortes não são mutuamente excludentes.",
+    "interdisciplinaridade": [
+      "História — Acesso à terra, fronteiras agrícolas e conflitos fundiários"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Aproveitar o contexto histórico se houver distinção entre propriedade, uso da terra e trabalho."
+  },
+  {
+    "id": "geografia-lutas",
+    "nome": "Trabalho e lutas sociais no campo",
+    "eixo": {
+      "id": "geografia-eixo-campo",
+      "nome": "Espaço agrário e relações campo-cidade"
+    },
+    "requisitos": [],
+    "escopo": "Reconhecer formas de organização de trabalhadores assalariados e movimentos de acesso à terra.",
+    "conceitos": [
+      "assalariamento",
+      "concentração fundiária",
+      "reforma agrária"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-10",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "O agronegócio, a agricultura familiar, os assalariados do campo e as lutas sociais no campo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 10",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Trabalho e lutas sociais no campo Geografia ENEM",
+      "assalariamento concentração fundiária reforma agrária geografia ensino médio"
+    ],
+    "ambiguidades": "Distinguir relações de trabalho, posse e propriedade.",
+    "interdisciplinaridade": [
+      "História — Acesso à terra, fronteiras agrícolas e conflitos fundiários"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Aproveitar o contexto histórico se houver distinção entre propriedade, uso da terra e trabalho."
+  },
+  {
+    "id": "geografia-abastecimento",
+    "nome": "Relações campo-cidade",
+    "eixo": {
+      "id": "geografia-eixo-campo",
+      "nome": "Espaço agrário e relações campo-cidade"
+    },
+    "requisitos": [],
+    "escopo": "Analisar circuitos de alimentos, serviços e informação que conectam áreas rurais e cidades.",
+    "conceitos": [
+      "abastecimento",
+      "serviços rurais",
+      "agricultura urbana"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-11",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A relação campo-cidade",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 11",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Relações campo-cidade Geografia ENEM",
+      "abastecimento serviços rurais agricultura urbana geografia ensino médio"
+    ],
+    "ambiguidades": "O limite administrativo urbano não encerra as atividades agrícolas.",
+    "interdisciplinaridade": [
+      "História — Acesso à terra, fronteiras agrícolas e conflitos fundiários"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Aproveitar o contexto histórico se houver distinção entre propriedade, uso da terra e trabalho."
+  },
+  {
+    "id": "geografia-estado",
+    "nome": "Estado, território e fronteiras",
+    "eixo": {
+      "id": "geografia-eixo-geopolitica",
+      "nome": "Geopolítica e ordem mundial"
+    },
+    "requisitos": [],
+    "escopo": "Identificar como relações de poder se materializam no controle de fronteiras e recursos estratégicos.",
+    "conceitos": [
+      "soberania",
+      "fronteira",
+      "poder"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-9",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Geopolítica e conflitos entre os séculos XIX e XX: Imperialismo, a ocupação da Ásia e da África, as Guerras Mundiais e a Guerra Fria",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 9",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-2-12",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Conflitos político-culturais pós-Guerra Fria, reorganização política internacional e os organismos multilaterais nos séculos XX e XXI",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 12",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Estado, território e fronteiras Geografia ENEM",
+      "soberania fronteira poder geografia ensino médio"
+    ],
+    "ambiguidades": "Não tomar Estado, nação e território como sinônimos.",
+    "interdisciplinaridade": [
+      "História — Disputas de poder e reorganização de fronteiras"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Comparar mapas datados e fontes históricas sem transferir fronteiras atuais ao passado."
+  },
+  {
+    "id": "geografia-imperialismo",
+    "nome": "Imperialismo na África e na Ásia",
+    "eixo": {
+      "id": "geografia-eixo-geopolitica",
+      "nome": "Geopolítica e ordem mundial"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar o controle de terras e rotas à competição entre potências na África e na Ásia dos séculos XIX e XX.",
+    "conceitos": [
+      "ocupação colonial",
+      "partilha",
+      "rotas estratégicas"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-9",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Geopolítica e conflitos entre os séculos XIX e XX: Imperialismo, a ocupação da Ásia e da África, as Guerras Mundiais e a Guerra Fria",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 9",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Imperialismo na África e na Ásia Geografia ENEM",
+      "ocupação colonial partilha rotas estratégicas geografia ensino médio"
+    ],
+    "ambiguidades": "Considerar os interesses e resistências das populações locais.",
+    "interdisciplinaridade": [
+      "História — Disputas de poder e reorganização de fronteiras"
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-774a346267347a33684245",
+        "motivo": "Buscar mapas que situem resistências e disputas territoriais."
+      }
+    ],
+    "possibilidade": "Avaliar como apoio conceitual. Exigir o recorte espacial para uma aula principal."
+  },
+  {
+    "id": "geografia-guerras",
+    "nome": "Guerras mundiais e reorganização territorial",
+    "eixo": {
+      "id": "geografia-eixo-geopolitica",
+      "nome": "Geopolítica e ordem mundial"
+    },
+    "requisitos": [],
+    "escopo": "Comparar mapas políticos de antes e depois das duas guerras mundiais para localizar mudanças de fronteira.",
+    "conceitos": [
+      "fronteiras",
+      "alianças",
+      "tratados"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-9",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Geopolítica e conflitos entre os séculos XIX e XX: Imperialismo, a ocupação da Ásia e da África, as Guerras Mundiais e a Guerra Fria",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Guerras mundiais e reorganização territorial Geografia ENEM",
+      "fronteiras alianças tratados geografia ensino médio"
+    ],
+    "ambiguidades": "Considerar a data de produção de cada mapa.",
+    "interdisciplinaridade": [
+      "História — Disputas de poder e reorganização de fronteiras"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Comparar mapas datados e fontes históricas sem transferir fronteiras atuais ao passado."
+  },
+  {
+    "id": "geografia-ordem",
+    "nome": "Guerra Fria e ordem internacional posterior",
+    "eixo": {
+      "id": "geografia-eixo-geopolitica",
+      "nome": "Geopolítica e ordem mundial"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar disputas de influência durante a Guerra Fria e a redistribuição do poder no fim do século XX.",
+    "conceitos": [
+      "bipolaridade",
+      "área de influência",
+      "multipolaridade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-9",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Geopolítica e conflitos entre os séculos XIX e XX: Imperialismo, a ocupação da Ásia e da África, as Guerras Mundiais e a Guerra Fria",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 9",
+        "tratamento": "explicito"
+      },
+      {
+        "id": "enem-2026-ch-2-12",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Conflitos político-culturais pós-Guerra Fria, reorganização política internacional e os organismos multilaterais nos séculos XX e XXI",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 12",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Guerra Fria e ordem internacional posterior Geografia ENEM",
+      "bipolaridade área de influência multipolaridade geografia ensino médio"
+    ],
+    "ambiguidades": "Um modelo de polaridade depende do critério de poder utilizado.",
+    "interdisciplinaridade": [
+      "História — Disputas de poder e reorganização de fronteiras"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Comparar mapas datados e fontes históricas sem transferir fronteiras atuais ao passado."
+  },
+  {
+    "id": "geografia-conflitos",
+    "nome": "Conflitos político-culturais após a Guerra Fria",
+    "eixo": {
+      "id": "geografia-eixo-geopolitica",
+      "nome": "Geopolítica e ordem mundial"
+    },
+    "requisitos": [],
+    "escopo": "Avaliar disputas por território, identidade e rotas considerando interesses dos diferentes atores.",
+    "conceitos": [
+      "identidade",
+      "território",
+      "recursos estratégicos"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-12",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Conflitos político-culturais pós-Guerra Fria, reorganização política internacional e os organismos multilaterais nos séculos XX e XXI",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 12",
+        "tratamento": "explicito"
+      }
+    ],
+    "pai": "geografia-ordem",
+    "buscas": [
+      "Conflitos político-culturais após a Guerra Fria Geografia ENEM",
+      "identidade território recursos estratégicos geografia ensino médio"
+    ],
+    "ambiguidades": "Evitar explicar conflitos somente pela religião ou etnia.",
+    "interdisciplinaridade": [
+      "História — Disputas de poder e reorganização de fronteiras"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Comparar mapas datados e fontes históricas sem transferir fronteiras atuais ao passado."
+  },
+  {
+    "id": "geografia-organismos",
+    "nome": "Organismos multilaterais",
+    "eixo": {
+      "id": "geografia-eixo-geopolitica",
+      "nome": "Geopolítica e ordem mundial"
+    },
+    "requisitos": [],
+    "escopo": "Comparar escalas de atuação e poder de decisão em organizações internacionais dos séculos XX e XXI.",
+    "conceitos": [
+      "ONU",
+      "representação",
+      "veto"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-12",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Conflitos político-culturais pós-Guerra Fria, reorganização política internacional e os organismos multilaterais nos séculos XX e XXI",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 12",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Organismos multilaterais Geografia ENEM",
+      "ONU representação veto geografia ensino médio"
+    ],
+    "ambiguidades": "Distinguir composição, mandato e alcance das decisões.",
+    "interdisciplinaridade": [
+      "História — Disputas de poder e reorganização de fronteiras"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Comparar mapas datados e fontes históricas sem transferir fronteiras atuais ao passado."
+  },
+  {
+    "id": "geografia-terra",
+    "nome": "Estrutura interna da Terra",
+    "eixo": {
+      "id": "geografia-eixo-relevo",
+      "nome": "Estrutura terrestre e relevo"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir as camadas por composição e comportamento mecânico em cortes esquemáticos.",
+    "conceitos": [
+      "crosta",
+      "manto",
+      "núcleo",
+      "litosfera"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-8",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Estrutura interna da terra",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 8",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Estrutura interna da Terra Geografia ENEM",
+      "crosta manto núcleo litosfera geografia ensino médio"
+    ],
+    "ambiguidades": "A litosfera inclui parte do manto.",
+    "interdisciplinaridade": [
+      "Química — Composição e alteração dos minerais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "A composição dos materiais pode apoiar a leitura do terreno. Buscar também perfis e mapas físicos."
+  },
+  {
+    "id": "geografia-placas",
+    "nome": "Tectônica de placas",
+    "eixo": {
+      "id": "geografia-eixo-relevo",
+      "nome": "Estrutura terrestre e relevo"
+    },
+    "requisitos": [
+      "geografia-terra"
+    ],
+    "escopo": "Relacionar limites de placas à distribuição cartográfica de sismos, vulcões e cadeias montanhosas.",
+    "conceitos": [
+      "convergência",
+      "divergência",
+      "subducção"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-8",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Estrutura interna da terra",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 8",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-4-9",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Estruturas do solo e do relevo; agentes internos e externos modeladores do relevo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-terra",
+    "buscas": [
+      "Tectônica de placas Geografia ENEM",
+      "convergência divergência subducção geografia ensino médio"
+    ],
+    "ambiguidades": "Nem todo terremoto ocorre no limite de placas.",
+    "interdisciplinaridade": [
+      "Química — Composição e alteração dos minerais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "A composição dos materiais pode apoiar a leitura do terreno. Buscar também perfis e mapas físicos."
+  },
+  {
+    "id": "geografia-rochas",
+    "nome": "Rochas e estruturas geológicas",
+    "eixo": {
+      "id": "geografia-eixo-relevo",
+      "nome": "Estrutura terrestre e relevo"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar mapas geológicos para relacionar tipos de rocha, estruturas e ocorrência de recursos minerais.",
+    "conceitos": [
+      "escudo cristalino",
+      "bacia sedimentar",
+      "ciclo das rochas"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-9",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Estruturas do solo e do relevo; agentes internos e externos modeladores do relevo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 9",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-4-3",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Recursos minerais e energéticos: exploração e impactos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 3",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Rochas e estruturas geológicas Geografia ENEM",
+      "escudo cristalino bacia sedimentar ciclo das rochas geografia ensino médio"
+    ],
+    "ambiguidades": "Ocorrência mineral não garante exploração econômica.",
+    "interdisciplinaridade": [
+      "Química — Composição e alteração dos minerais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "A composição dos materiais pode apoiar a leitura do terreno. Buscar também perfis e mapas físicos."
+  },
+  {
+    "id": "geografia-relevo",
+    "nome": "Estruturas e agentes do relevo",
+    "eixo": {
+      "id": "geografia-eixo-relevo",
+      "nome": "Estrutura terrestre e relevo"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar perfis de relevo distinguindo soerguimento, desgaste, transporte e deposição.",
+    "conceitos": [
+      "agente interno",
+      "erosão",
+      "sedimentação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-9",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Estruturas do solo e do relevo; agentes internos e externos modeladores do relevo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 9",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Estruturas e agentes do relevo Geografia ENEM",
+      "agente interno erosão sedimentação geografia ensino médio"
+    ],
+    "ambiguidades": "Altitude isolada não define o processo predominante.",
+    "interdisciplinaridade": [
+      "Química — Composição e alteração dos minerais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "A composição dos materiais pode apoiar a leitura do terreno. Buscar também perfis e mapas físicos."
+  },
+  {
+    "id": "geografia-formas",
+    "nome": "Planaltos, planícies e depressões no Brasil",
+    "eixo": {
+      "id": "geografia-eixo-relevo",
+      "nome": "Estrutura terrestre e relevo"
+    },
+    "requisitos": [
+      "geografia-relevo"
+    ],
+    "escopo": "Ler mapas e perfis para diferenciar compartimentos do relevo brasileiro por forma e processos.",
+    "conceitos": [
+      "declividade",
+      "denudação",
+      "acumulação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-9",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Estruturas do solo e do relevo; agentes internos e externos modeladores do relevo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-relevo",
+    "buscas": [
+      "Planaltos, planícies e depressões no Brasil Geografia ENEM",
+      "declividade denudação acumulação geografia ensino médio"
+    ],
+    "ambiguidades": "Depressões relativas podem estar acima do nível do mar.",
+    "interdisciplinaridade": [
+      "Química — Composição e alteração dos minerais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "A composição dos materiais pode apoiar a leitura do terreno. Buscar também perfis e mapas físicos."
+  },
+  {
+    "id": "geografia-intemperismo",
+    "nome": "Intemperismo e modelagem do relevo",
+    "eixo": {
+      "id": "geografia-eixo-relevo",
+      "nome": "Estrutura terrestre e relevo"
+    },
+    "requisitos": [],
+    "escopo": "Explicar a alteração local das rochas, inclusive a formação de feições por dissolução.",
+    "conceitos": [
+      "intemperismo físico",
+      "intemperismo químico",
+      "dissolução"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-9",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Estruturas do solo e do relevo; agentes internos e externos modeladores do relevo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-relevo",
+    "buscas": [
+      "Intemperismo e modelagem do relevo Geografia ENEM",
+      "intemperismo físico intemperismo químico dissolução geografia ensino médio"
+    ],
+    "ambiguidades": "Distinguir alteração no local e remoção de material.",
+    "interdisciplinaridade": [
+      "Química — Composição e alteração dos minerais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "A composição dos materiais pode apoiar a leitura do terreno. Buscar também perfis e mapas físicos."
+  },
+  {
+    "id": "geografia-litoral",
+    "nome": "Dinâmica costeira e ocupação do litoral",
+    "eixo": {
+      "id": "geografia-eixo-relevo",
+      "nome": "Estrutura terrestre e relevo"
+    },
+    "requisitos": [],
+    "escopo": "Analisar o efeito de obras costeiras sobre o transporte de sedimentos e a linha de praia.",
+    "conceitos": [
+      "ondas",
+      "deriva litorânea",
+      "erosão costeira"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-9",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Estruturas do solo e do relevo; agentes internos e externos modeladores do relevo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 9",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-4-2",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Impacto ambiental das atividades econômicas no Brasil",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 2",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-relevo",
+    "buscas": [
+      "Dinâmica costeira e ocupação do litoral Geografia ENEM",
+      "ondas deriva litorânea erosão costeira geografia ensino médio"
+    ],
+    "ambiguidades": "Separar variação sazonal e tendência de recuo.",
+    "interdisciplinaridade": [
+      "Química — Composição e alteração dos minerais"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "A composição dos materiais pode apoiar a leitura do terreno. Buscar também perfis e mapas físicos."
+  },
+  {
+    "id": "geografia-solos",
+    "nome": "Estrutura e formação dos solos",
+    "eixo": {
+      "id": "geografia-eixo-solos",
+      "nome": "Solos e uso da terra"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar material de origem, clima, organismos e tempo às propriedades de um perfil de solo.",
+    "conceitos": [
+      "horizonte",
+      "textura",
+      "porosidade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-9",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Estruturas do solo e do relevo; agentes internos e externos modeladores do relevo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 9",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Estrutura e formação dos solos Geografia ENEM",
+      "horizonte textura porosidade geografia ensino médio"
+    ],
+    "ambiguidades": "Cor isolada não determina fertilidade.",
+    "interdisciplinaridade": [
+      "Química — Água e sais nos solos agrícolas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Confrontar os processos químicos com declividade, cobertura vegetal e uso do solo."
+  },
+  {
+    "id": "geografia-degradacao",
+    "nome": "Erosão e conservação dos solos",
+    "eixo": {
+      "id": "geografia-eixo-solos",
+      "nome": "Solos e uso da terra"
+    },
+    "requisitos": [
+      "geografia-solos"
+    ],
+    "escopo": "Comparar como declive, cobertura e práticas agrícolas afetam a perda de solo e o assoreamento.",
+    "conceitos": [
+      "escoamento superficial",
+      "cobertura vegetal",
+      "voçoroca"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-9",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Estruturas do solo e do relevo; agentes internos e externos modeladores do relevo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 9",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-4-2",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Impacto ambiental das atividades econômicas no Brasil",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 2",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-solos",
+    "buscas": [
+      "Erosão e conservação dos solos Geografia ENEM",
+      "escoamento superficial cobertura vegetal voçoroca geografia ensino médio"
+    ],
+    "ambiguidades": "Separar remoção de partículas e perda de nutrientes.",
+    "interdisciplinaridade": [
+      "Química — Água e sais nos solos agrícolas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Confrontar os processos químicos com declividade, cobertura vegetal e uso do solo."
+  },
+  {
+    "id": "geografia-salinizacao",
+    "nome": "Irrigação e salinização",
+    "eixo": {
+      "id": "geografia-eixo-solos",
+      "nome": "Solos e uso da terra"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar técnicas de irrigação e drenagem ao acúmulo de sais em áreas secas.",
+    "conceitos": [
+      "drenagem",
+      "evaporação",
+      "sais dissolvidos"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-9",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Modernização da agricultura e estruturas agrárias tradicionais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 9",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-4-2",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Impacto ambiental das atividades econômicas no Brasil",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 2",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-solos",
+    "buscas": [
+      "Irrigação e salinização Geografia ENEM",
+      "drenagem evaporação sais dissolvidos geografia ensino médio"
+    ],
+    "ambiguidades": "Salinização difere de lixiviação.",
+    "interdisciplinaridade": [
+      "Química — Água e sais nos solos agrícolas"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Confrontar os processos químicos com declividade, cobertura vegetal e uso do solo."
+  },
+  {
+    "id": "geografia-atmosfera",
+    "nome": "Atmosfera, tempo e clima",
+    "eixo": {
+      "id": "geografia-eixo-atmosfera",
+      "nome": "Climatologia"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir condições momentâneas de padrões climáticos e relacionar insolação, nebulosidade e temperatura.",
+    "conceitos": [
+      "temperatura",
+      "umidade",
+      "pressão atmosférica"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-10",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Situação geral da atmosfera e classificação climática",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 10",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Atmosfera, tempo e clima Geografia ENEM",
+      "temperatura umidade pressão atmosférica geografia ensino médio"
+    ],
+    "ambiguidades": "Uma sequência curta de dias não caracteriza o clima.",
+    "interdisciplinaridade": [
+      "Física — Radiação solar e trocas de calor"
+    ],
+    "reutilizacao": [
+      {
+        "material": "fisica-video-534f6e5072444454353859",
+        "motivo": "Aproveitar a explicação física das transferências de calor."
+      }
+    ],
+    "possibilidade": "Avaliar como apoio conceitual. Exigir o recorte espacial para uma aula principal."
+  },
+  {
+    "id": "geografia-circulacao",
+    "nome": "Circulação atmosférica e chuvas",
+    "eixo": {
+      "id": "geografia-eixo-atmosfera",
+      "nome": "Climatologia"
+    },
+    "requisitos": [
+      "geografia-atmosfera"
+    ],
+    "escopo": "Interpretar cartas de pressão e esquemas de precipitação para explicar a circulação de ar e umidade.",
+    "conceitos": [
+      "ventos",
+      "convecção",
+      "frentes",
+      "massas de ar"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-10",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Situação geral da atmosfera e classificação climática",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 10",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-atmosfera",
+    "buscas": [
+      "Circulação atmosférica e chuvas Geografia ENEM",
+      "ventos convecção frentes massas de ar geografia ensino médio"
+    ],
+    "ambiguidades": "Separar subida convectiva, barreira de relevo e encontro de massas.",
+    "interdisciplinaridade": [
+      "Física — Radiação solar e trocas de calor"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Usar as trocas de energia como apoio à interpretação de mapas ou séries climáticas."
+  },
+  {
+    "id": "geografia-climas",
+    "nome": "Classificação climática",
+    "eixo": {
+      "id": "geografia-eixo-atmosfera",
+      "nome": "Climatologia"
+    },
+    "requisitos": [],
+    "escopo": "Comparar climogramas por distribuição anual de chuvas e temperatura e distinguir tipos climáticos.",
+    "conceitos": [
+      "climograma",
+      "amplitude térmica",
+      "sazonalidade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-10",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Situação geral da atmosfera e classificação climática",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 10",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Classificação climática Geografia ENEM",
+      "climograma amplitude térmica sazonalidade geografia ensino médio"
+    ],
+    "ambiguidades": "Indicar o sistema de classificação adotado.",
+    "interdisciplinaridade": [
+      "Física — Radiação solar e trocas de calor"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Usar as trocas de energia como apoio à interpretação de mapas ou séries climáticas."
+  },
+  {
+    "id": "geografia-climas-brasil",
+    "nome": "Climas do Brasil",
+    "eixo": {
+      "id": "geografia-eixo-atmosfera",
+      "nome": "Climatologia"
+    },
+    "requisitos": [
+      "geografia-climas"
+    ],
+    "escopo": "Explicar contrastes regionais brasileiros com mapas de circulação, relevo e distância ao oceano.",
+    "conceitos": [
+      "latitude",
+      "altitude",
+      "maritimidade",
+      "continentalidade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-11",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "As características climáticas do território brasileiro",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 11",
+        "tratamento": "explicito"
+      }
+    ],
+    "pai": "geografia-climas",
+    "buscas": [
+      "Climas do Brasil Geografia ENEM",
+      "latitude altitude maritimidade continentalidade geografia ensino médio"
+    ],
+    "ambiguidades": "Fronteiras climáticas não coincidem com divisas estaduais.",
+    "interdisciplinaridade": [
+      "Física — Radiação solar e trocas de calor"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Usar as trocas de energia como apoio à interpretação de mapas ou séries climáticas."
+  },
+  {
+    "id": "geografia-clima-urbano",
+    "nome": "Ilhas de calor",
+    "eixo": {
+      "id": "geografia-eixo-atmosfera",
+      "nome": "Climatologia"
+    },
+    "requisitos": [],
+    "escopo": "Analisar como materiais urbanos e vegetação alteram a temperatura em bairros distintos.",
+    "conceitos": [
+      "albedo",
+      "impermeabilização",
+      "arborização"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-5",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "As questões ambientais contemporâneas: mudança climática, ilhas de calor, efeito estufa, chuva ácida, a destruição da camada de ozônio",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 5",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Ilhas de calor Geografia ENEM",
+      "albedo impermeabilização arborização geografia ensino médio"
+    ],
+    "ambiguidades": "Ilha de calor local e mudança climática global têm escalas diferentes.",
+    "interdisciplinaridade": [
+      "Física — Radiação solar e trocas de calor"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Usar as trocas de energia como apoio à interpretação de mapas ou séries climáticas."
+  },
+  {
+    "id": "geografia-bacias",
+    "nome": "Bacias hidrográficas",
+    "eixo": {
+      "id": "geografia-eixo-aguas",
+      "nome": "Hidrografia e gestão da água"
+    },
+    "requisitos": [],
+    "escopo": "Delimitar uma bacia em mapas de relevo e identificar montante, jusante e rede de drenagem.",
+    "conceitos": [
+      "divisor de águas",
+      "afluente",
+      "foz"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-4",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Recursos hídricos; bacias hidrográficas e seus aproveitamentos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 4",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Bacias hidrográficas Geografia ENEM",
+      "divisor de águas afluente foz geografia ensino médio"
+    ],
+    "ambiguidades": "Limites de bacias atravessam fronteiras políticas.",
+    "interdisciplinaridade": [
+      "Biologia — Ciclo da água e ecossistemas aquáticos"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Combinar o ciclo da água com o recorte de uma bacia e seus usos."
+  },
+  {
+    "id": "geografia-regime",
+    "nome": "Regimes fluviais e águas subterrâneas",
+    "eixo": {
+      "id": "geografia-eixo-aguas",
+      "nome": "Hidrografia e gestão da água"
+    },
+    "requisitos": [
+      "geografia-bacias"
+    ],
+    "escopo": "Interpretar gráficos de vazão e chuva para explicar a sazonalidade e a contribuição das águas subterrâneas.",
+    "conceitos": [
+      "vazão",
+      "infiltração",
+      "aquífero"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-4",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Recursos hídricos; bacias hidrográficas e seus aproveitamentos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 4",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-bacias",
+    "buscas": [
+      "Regimes fluviais e águas subterrâneas Geografia ENEM",
+      "vazão infiltração aquífero geografia ensino médio"
+    ],
+    "ambiguidades": "Chuva e pico de vazão podem ocorrer em datas diferentes.",
+    "interdisciplinaridade": [
+      "Biologia — Ciclo da água e ecossistemas aquáticos"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Combinar o ciclo da água com o recorte de uma bacia e seus usos."
+  },
+  {
+    "id": "geografia-agua",
+    "nome": "Recursos hídricos e aproveitamento de bacias",
+    "eixo": {
+      "id": "geografia-eixo-aguas",
+      "nome": "Hidrografia e gestão da água"
+    },
+    "requisitos": [],
+    "escopo": "Comparar usos concorrentes em bacias brasileiras e os efeitos das barragens sobre comunidades e navegação.",
+    "conceitos": [
+      "abastecimento",
+      "navegação",
+      "irrigação",
+      "geração elétrica"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-4",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Recursos hídricos; bacias hidrográficas e seus aproveitamentos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 4",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Recursos hídricos e aproveitamento de bacias Geografia ENEM",
+      "abastecimento navegação irrigação geração elétrica geografia ensino médio"
+    ],
+    "ambiguidades": "Distinguir disponibilidade física, qualidade e acesso à água.",
+    "interdisciplinaridade": [
+      "Biologia — Ciclo da água e ecossistemas aquáticos"
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-6957644956686157445763",
+        "motivo": "Comparar impactos locais da geração em bacias amazônicas."
+      }
+    ],
+    "possibilidade": "Avaliar como apoio conceitual. Exigir o recorte espacial para uma aula principal."
+  },
+  {
+    "id": "geografia-cheias",
+    "nome": "Drenagem urbana e inundações",
+    "eixo": {
+      "id": "geografia-eixo-aguas",
+      "nome": "Hidrografia e gestão da água"
+    },
+    "requisitos": [],
+    "escopo": "Avaliar como obras de drenagem e ocupação das várzeas redistribuem riscos de inundação.",
+    "conceitos": [
+      "impermeabilização",
+      "canalização",
+      "várzea"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-4",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Recursos hídricos; bacias hidrográficas e seus aproveitamentos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 4",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-4-2",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Impacto ambiental das atividades econômicas no Brasil",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 2",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Drenagem urbana e inundações Geografia ENEM",
+      "impermeabilização canalização várzea geografia ensino médio"
+    ],
+    "ambiguidades": "Considerar impactos transferidos a jusante.",
+    "interdisciplinaridade": [
+      "Biologia — Ciclo da água e ecossistemas aquáticos"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Combinar o ciclo da água com o recorte de uma bacia e seus usos."
+  },
+  {
+    "id": "geografia-vegetacao",
+    "nome": "Domínios de vegetação no mundo",
+    "eixo": {
+      "id": "geografia-eixo-vegetacao",
+      "nome": "Vegetação e domínios naturais"
+    },
+    "requisitos": [],
+    "escopo": "Comparar mapas de vegetação e clima para explicar padrões de distribuição das formações vegetais mundiais.",
+    "conceitos": [
+      "florestas",
+      "savanas",
+      "estepes",
+      "tundra"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-12",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Os grandes domínios da vegetação no Brasil e no mundo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 12",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Domínios de vegetação no mundo Geografia ENEM",
+      "florestas savanas estepes tundra geografia ensino médio"
+    ],
+    "ambiguidades": "A distribuição potencial difere da cobertura observada.",
+    "interdisciplinaridade": [
+      "Biologia — Biomas e diversidade de espécies"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Passar das adaptações dos organismos à distribuição das formações em mapas de vegetação e clima."
+  },
+  {
+    "id": "geografia-vegetacao-brasil",
+    "nome": "Domínios de vegetação no Brasil",
+    "eixo": {
+      "id": "geografia-eixo-vegetacao",
+      "nome": "Vegetação e domínios naturais"
+    },
+    "requisitos": [],
+    "escopo": "Comparar em mapas as fisionomias vegetais dos biomas brasileiros e suas transições.",
+    "conceitos": [
+      "Amazônia",
+      "Cerrado",
+      "Caatinga",
+      "Mata Atlântica",
+      "Pampa",
+      "Pantanal"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-12",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Os grandes domínios da vegetação no Brasil e no mundo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 12",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Domínios de vegetação no Brasil Geografia ENEM",
+      "Amazônia Cerrado Caatinga Mata Atlântica Pampa Pantanal geografia ensino médio"
+    ],
+    "ambiguidades": "Os limites das formações vegetais variam com o recorte adotado.",
+    "interdisciplinaridade": [
+      "Biologia — Biomas e diversidade de espécies"
+    ],
+    "reutilizacao": [
+      {
+        "material": "biologia-video-6c4d527449656961473549",
+        "motivo": "Comparar as distribuições espaciais e os fatores climáticos."
+      }
+    ],
+    "possibilidade": "Avaliar como apoio conceitual. Exigir o recorte espacial para uma aula principal."
+  },
+  {
+    "id": "geografia-dominios",
+    "nome": "Domínios morfoclimáticos brasileiros",
+    "eixo": {
+      "id": "geografia-eixo-vegetacao",
+      "nome": "Vegetação e domínios naturais"
+    },
+    "requisitos": [],
+    "escopo": "Cruzar mapas físicos para reconhecer conjuntos de paisagens brasileiras e suas transições.",
+    "conceitos": [
+      "relevo",
+      "solo",
+      "clima",
+      "faixa de transição"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-12",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Os grandes domínios da vegetação no Brasil e no mundo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 12",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-4-11",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "As características climáticas do território brasileiro",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 11",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-4-9",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Estruturas do solo e do relevo; agentes internos e externos modeladores do relevo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 9",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Domínios morfoclimáticos brasileiros Geografia ENEM",
+      "relevo solo clima faixa de transição geografia ensino médio"
+    ],
+    "ambiguidades": "A regionalização por domínio morfoclimático difere da divisão em biomas.",
+    "interdisciplinaridade": [
+      "Biologia — Biomas e diversidade de espécies"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Passar das adaptações dos organismos à distribuição das formações em mapas de vegetação e clima."
+  },
+  {
+    "id": "geografia-recursos",
+    "nome": "Apropriação dos recursos naturais",
+    "eixo": {
+      "id": "geografia-eixo-recursos",
+      "nome": "Recursos minerais e energia"
+    },
+    "requisitos": [],
+    "escopo": "Comparar como técnicas e demandas sociais mudam o valor de um recurso e a ocupação de uma região no tempo.",
+    "conceitos": [
+      "recurso natural",
+      "técnica",
+      "apropriação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-1",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Relação homem-natureza, a apropriação dos recursos naturais pelas sociedades ao longo do tempo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Apropriação dos recursos naturais Geografia ENEM",
+      "recurso natural técnica apropriação geografia ensino médio"
+    ],
+    "ambiguidades": "O valor econômico de um recurso varia historicamente.",
+    "interdisciplinaridade": [
+      "Física — Conversão de energia e geração de eletricidade"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Distinguir o processo físico de conversão da localização das fontes e dos impactos."
+  },
+  {
+    "id": "geografia-mineracao",
+    "nome": "Exploração mineral e impactos",
+    "eixo": {
+      "id": "geografia-eixo-recursos",
+      "nome": "Recursos minerais e energia"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar a exploração mineral à abertura de vias, à ocupação local e aos impactos sobre a água e o solo.",
+    "conceitos": [
+      "minério",
+      "extração",
+      "rejeito"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-3",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Recursos minerais e energéticos: exploração e impactos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 3",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Exploração mineral e impactos Geografia ENEM",
+      "minério extração rejeito geografia ensino médio"
+    ],
+    "ambiguidades": "Comparar impactos na mina e ao longo do circuito de transporte.",
+    "interdisciplinaridade": [
+      "Física — Conversão de energia e geração de eletricidade"
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-4c2d3279414a784f375734",
+        "motivo": "Rever como as minas alteraram os caminhos de circulação."
+      }
+    ],
+    "possibilidade": "Avaliar como apoio conceitual. Exigir o recorte espacial para uma aula principal."
+  },
+  {
+    "id": "geografia-energia",
+    "nome": "Recursos energéticos e impactos",
+    "eixo": {
+      "id": "geografia-eixo-recursos",
+      "nome": "Recursos minerais e energia"
+    },
+    "requisitos": [],
+    "escopo": "Avaliar mudanças no uso da terra e emissões associadas a diferentes tecnologias de produção de energia.",
+    "conceitos": [
+      "combustíveis fósseis",
+      "renováveis",
+      "geração nuclear"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-3",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Recursos minerais e energéticos: exploração e impactos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 3",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Recursos energéticos e impactos Geografia ENEM",
+      "combustíveis fósseis renováveis geração nuclear geografia ensino médio"
+    ],
+    "ambiguidades": "Renovabilidade não implica ausência de impactos.",
+    "interdisciplinaridade": [
+      "Física — Conversão de energia e geração de eletricidade"
+    ],
+    "reutilizacao": [
+      {
+        "material": "fisica-video-346941625f6b537a65456f",
+        "motivo": "Limitar o apoio às formas de energia antes de avaliar impactos territoriais."
+      }
+    ],
+    "possibilidade": "Avaliar como apoio conceitual. Exigir o recorte espacial para uma aula principal."
+  },
+  {
+    "id": "geografia-matriz",
+    "nome": "Matrizes energética e elétrica do Brasil",
+    "eixo": {
+      "id": "geografia-eixo-recursos",
+      "nome": "Recursos minerais e energia"
+    },
+    "requisitos": [
+      "geografia-energia"
+    ],
+    "escopo": "Comparar séries e gráficos brasileiros distinguindo a oferta total de energia da composição da geração elétrica.",
+    "conceitos": [
+      "oferta de energia",
+      "eletricidade",
+      "participação percentual"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-3",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Recursos minerais e energéticos: exploração e impactos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 3",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-energia",
+    "buscas": [
+      "Matrizes energética e elétrica do Brasil Geografia ENEM",
+      "oferta de energia eletricidade participação percentual geografia ensino médio"
+    ],
+    "ambiguidades": "Explicitar ano, unidade e denominador.",
+    "interdisciplinaridade": [
+      "Física — Conversão de energia e geração de eletricidade"
+    ],
+    "reutilizacao": [
+      {
+        "material": "obmep-v1242",
+        "motivo": "Verificar como o gráfico representa partes do total antes de comparar as matrizes."
+      }
+    ],
+    "possibilidade": "Avaliar como apoio conceitual. Exigir o recorte espacial para uma aula principal."
+  },
+  {
+    "id": "geografia-seguranca",
+    "nome": "Geopolítica da energia e dos minerais",
+    "eixo": {
+      "id": "geografia-eixo-recursos",
+      "nome": "Recursos minerais e energia"
+    },
+    "requisitos": [],
+    "escopo": "Analisar relações de poder associadas à concentração de recursos estratégicos e ao controle de rotas.",
+    "conceitos": [
+      "dependência externa",
+      "reservas",
+      "rota de abastecimento"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-3",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Recursos minerais e energéticos: exploração e impactos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 3",
+        "tratamento": "desdobramento"
+      },
+      {
+        "id": "enem-2026-ch-2-12",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Conflitos político-culturais pós-Guerra Fria, reorganização política internacional e os organismos multilaterais nos séculos XX e XXI",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 12",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "buscas": [
+      "Geopolítica da energia e dos minerais Geografia ENEM",
+      "dependência externa reservas rota de abastecimento geografia ensino médio"
+    ],
+    "ambiguidades": "Distinguir reservas conhecidas, produção e comércio.",
+    "interdisciplinaridade": [
+      "Física — Conversão de energia e geração de eletricidade"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Distinguir o processo físico de conversão da localização das fontes e dos impactos."
+  },
+  {
+    "id": "geografia-impactos",
+    "nome": "Impactos ambientais das atividades econômicas no Brasil",
+    "eixo": {
+      "id": "geografia-eixo-ambiente",
+      "nome": "Impactos e políticas ambientais"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar atividades produtivas brasileiras à perda de cobertura vegetal e à exposição desigual à poluição.",
+    "conceitos": [
+      "desmatamento",
+      "contaminação",
+      "pressão sobre habitats"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-2",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Impacto ambiental das atividades econômicas no Brasil",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 2",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Impactos ambientais das atividades econômicas no Brasil Geografia ENEM",
+      "desmatamento contaminação pressão sobre habitats geografia ensino médio"
+    ],
+    "ambiguidades": "Separar pressão econômica, dano observado e população exposta.",
+    "interdisciplinaridade": [
+      "Química — Poluição do ar, da água e do solo"
+    ],
+    "reutilizacao": [
+      {
+        "material": "biologia-video-6c3047786e425851666949",
+        "motivo": "Relacionar a perda de habitats ao uso territorial."
+      }
+    ],
+    "possibilidade": "Avaliar como apoio conceitual. Exigir o recorte espacial para uma aula principal."
+  },
+  {
+    "id": "geografia-residuos",
+    "nome": "Resíduos e saneamento",
+    "eixo": {
+      "id": "geografia-eixo-ambiente",
+      "nome": "Impactos e políticas ambientais"
+    },
+    "requisitos": [],
+    "escopo": "Comparar tecnologias de tratamento e suas consequências para o solo, a água e as populações vizinhas.",
+    "conceitos": [
+      "coleta",
+      "tratamento",
+      "disposição final"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-2",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Impacto ambiental das atividades econômicas no Brasil",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 2",
+        "tratamento": "desdobramento"
+      }
+    ],
+    "pai": "geografia-impactos",
+    "buscas": [
+      "Resíduos e saneamento Geografia ENEM",
+      "coleta tratamento disposição final geografia ensino médio"
+    ],
+    "ambiguidades": "Cobertura da coleta não informa o destino final.",
+    "interdisciplinaridade": [
+      "Química — Poluição do ar, da água e do solo"
+    ],
+    "reutilizacao": [
+      {
+        "material": "quimica-video-582d5853506b785f6b4b4d",
+        "motivo": "Distinguir tratamento e distribuição territorial do saneamento."
+      }
+    ],
+    "possibilidade": "Avaliar como apoio conceitual. Exigir o recorte espacial para uma aula principal."
+  },
+  {
+    "id": "geografia-aquecimento",
+    "nome": "Efeito estufa e mudança climática",
+    "eixo": {
+      "id": "geografia-eixo-ambiente",
+      "nome": "Impactos e políticas ambientais"
+    },
+    "requisitos": [],
+    "escopo": "Comparar impactos regionais do aquecimento e respostas de mitigação e adaptação em diferentes escalas.",
+    "conceitos": [
+      "emissões",
+      "mitigação",
+      "adaptação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-5",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "As questões ambientais contemporâneas: mudança climática, ilhas de calor, efeito estufa, chuva ácida, a destruição da camada de ozônio",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 5",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Efeito estufa e mudança climática Geografia ENEM",
+      "emissões mitigação adaptação geografia ensino médio"
+    ],
+    "ambiguidades": "Distinguir o processo natural de sua intensificação antrópica.",
+    "interdisciplinaridade": [
+      "Química — Poluição do ar, da água e do solo"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Complementar a explicação dos processos com mapas dos agentes, das áreas atingidas e da gestão ambiental."
+  },
+  {
+    "id": "geografia-poluicao",
+    "nome": "Chuva ácida e destruição da camada de ozônio",
+    "eixo": {
+      "id": "geografia-eixo-ambiente",
+      "nome": "Impactos e políticas ambientais"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir mecanismos, áreas de emissão e alcance dos impactos desses dois problemas atmosféricos.",
+    "conceitos": [
+      "emissões atmosféricas",
+      "deposição ácida",
+      "ozônio estratosférico"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-5",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "As questões ambientais contemporâneas: mudança climática, ilhas de calor, efeito estufa, chuva ácida, a destruição da camada de ozônio",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 5",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Chuva ácida e destruição da camada de ozônio Geografia ENEM",
+      "emissões atmosféricas deposição ácida ozônio estratosférico geografia ensino médio"
+    ],
+    "ambiguidades": "Evitar confundir poluição local, perda de ozônio e aquecimento.",
+    "interdisciplinaridade": [
+      "Química — Poluição do ar, da água e do solo"
+    ],
+    "reutilizacao": [
+      {
+        "material": "quimica-video-677446764e635f64756849",
+        "motivo": "Recuperar o mecanismo da chuva ácida e buscar separadamente a perda de ozônio."
+      }
+    ],
+    "possibilidade": "Avaliar como apoio conceitual. Exigir o recorte espacial para uma aula principal."
+  },
+  {
+    "id": "geografia-sustentabilidade",
+    "nome": "Origem e evolução da sustentabilidade",
+    "eixo": {
+      "id": "geografia-eixo-ambiente",
+      "nome": "Impactos e políticas ambientais"
+    },
+    "requisitos": [],
+    "escopo": "Comparar usos do conceito ao longo do tempo e avaliar propostas locais e globais frente à degradação.",
+    "conceitos": [
+      "conservação",
+      "desenvolvimento",
+      "justiça ambiental"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-7",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Origem e evolução do conceito de sustentabilidade",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 7",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Origem e evolução da sustentabilidade Geografia ENEM",
+      "conservação desenvolvimento justiça ambiental geografia ensino médio"
+    ],
+    "ambiguidades": "Uma declaração de compromisso não demonstra resultados.",
+    "interdisciplinaridade": [
+      "Química — Poluição do ar, da água e do solo"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Complementar a explicação dos processos com mapas dos agentes, das áreas atingidas e da gestão ambiental."
+  },
+  {
+    "id": "geografia-governanca",
+    "nome": "Ordem ambiental internacional",
+    "eixo": {
+      "id": "geografia-eixo-ambiente",
+      "nome": "Impactos e políticas ambientais"
+    },
+    "requisitos": [],
+    "escopo": "Comparar formas de cooperação ambiental, poder de negociação e atribuições de organismos internacionais.",
+    "conceitos": [
+      "tratado",
+      "cooperação",
+      "responsabilidades diferenciadas"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-6",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "A nova ordem ambiental internacional; políticas territoriais ambientais; uso e conservação dos recursos naturais, unidades de conservação, corredores ecológicos, zoneamento ecológico e econômico",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF pp. 23–24, Anexo, 4 Ciências Humanas, grupo 4, frase 6",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Ordem ambiental internacional Geografia ENEM",
+      "tratado cooperação responsabilidades diferenciadas geografia ensino médio"
+    ],
+    "ambiguidades": "Datar adesões e separar metas de resultados.",
+    "interdisciplinaridade": [
+      "Química — Poluição do ar, da água e do solo"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Complementar a explicação dos processos com mapas dos agentes, das áreas atingidas e da gestão ambiental."
+  },
+  {
+    "id": "geografia-conservacao",
+    "nome": "Políticas territoriais de conservação",
+    "eixo": {
+      "id": "geografia-eixo-ambiente",
+      "nome": "Impactos e políticas ambientais"
+    },
+    "requisitos": [],
+    "escopo": "Avaliar como zoneamento, proteção de áreas e conectividade conciliam conservação e uso de recursos em diferentes escalas.",
+    "conceitos": [
+      "unidade de conservação",
+      "corredor ecológico",
+      "zoneamento ecológico-econômico"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-6",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "A nova ordem ambiental internacional; políticas territoriais ambientais; uso e conservação dos recursos naturais, unidades de conservação, corredores ecológicos, zoneamento ecológico e econômico",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF pp. 23–24, Anexo, 4 Ciências Humanas, grupo 4, frase 6",
+        "tratamento": "explicito"
+      }
+    ],
+    "buscas": [
+      "Políticas territoriais de conservação Geografia ENEM",
+      "unidade de conservação corredor ecológico zoneamento ecológico-econômico geografia ensino médio"
+    ],
+    "ambiguidades": "Conferir categoria de manejo e direitos das populações locais.",
+    "interdisciplinaridade": [
+      "Química — Poluição do ar, da água e do solo"
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Complementar a explicação dos processos com mapas dos agentes, das áreas atingidas e da gestão ambiental."
+  }
+]

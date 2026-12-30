@@ -71,6 +71,11 @@
       "id": "historia",
       "nome": "História",
       "area": "ciencias-humanas"
+    },
+    {
+      "id": "geografia",
+      "nome": "Geografia",
+      "area": "ciencias-humanas"
     }
   ],
   "documentos": [
@@ -5256,8 +5261,7 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 8"
       },
-      "revisao": "pendente",
-      "justificativa": "Reservado para a auditoria de Geografia física. A descrição dos processos naturais desta unidade não exige um recorte histórico."
+      "revisao": "mapeado"
     },
     {
       "id": "enem-2026-ch-4-9",
@@ -5268,8 +5272,7 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 9"
       },
-      "revisao": "pendente",
-      "justificativa": "Reservado para a auditoria de Geografia física. A descrição dos processos naturais desta unidade não exige um recorte histórico."
+      "revisao": "mapeado"
     },
     {
       "id": "enem-2026-ch-4-10",
@@ -5280,8 +5283,7 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 10"
       },
-      "revisao": "pendente",
-      "justificativa": "Reservado para a auditoria de Geografia física. A descrição dos processos naturais desta unidade não exige um recorte histórico."
+      "revisao": "mapeado"
     },
     {
       "id": "enem-2026-ch-4-11",
@@ -5292,8 +5294,7 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 11"
       },
-      "revisao": "pendente",
-      "justificativa": "Reservado para a auditoria de Geografia física. A descrição dos processos naturais desta unidade não exige um recorte histórico."
+      "revisao": "mapeado"
     },
     {
       "id": "enem-2026-ch-4-12",
@@ -5304,8 +5305,7 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 12"
       },
-      "revisao": "pendente",
-      "justificativa": "Reservado para a auditoria de Geografia física. A descrição dos processos naturais desta unidade não exige um recorte histórico."
+      "revisao": "mapeado"
     },
     {
       "id": "enem-2026-ch-5-1",
@@ -9128,6 +9128,672 @@
       "eixo": "historia-eixo-ambiente",
       "requisitos": [],
       "pai": "historia-sustentabilidade"
+    },
+    {
+      "id": "geografia-mapas",
+      "nome": "Leitura de mapas físicos e políticos",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-mapas",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-coordenadas",
+      "nome": "Coordenadas geográficas e fusos horários",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-mapas",
+      "requisitos": [
+        {
+          "topico": "geografia-mapas",
+          "motivo": "Ler a orientação das linhas de referência."
+        }
+      ],
+      "pai": "geografia-mapas"
+    },
+    {
+      "id": "geografia-escala",
+      "nome": "Escala cartográfica",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-mapas",
+      "requisitos": [
+        {
+          "topico": "geografia-mapas",
+          "motivo": "Reconhecer a legenda para localizar a escala e o trecho medido."
+        }
+      ],
+      "pai": "geografia-mapas"
+    },
+    {
+      "id": "geografia-tematicos",
+      "nome": "Mapas temáticos",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-mapas",
+      "requisitos": [
+        {
+          "topico": "geografia-mapas",
+          "motivo": "Decodificar a legenda antes de comparar classes."
+        }
+      ],
+      "pai": "geografia-mapas"
+    },
+    {
+      "id": "geografia-projecoes",
+      "nome": "Projeções cartográficas",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-mapas",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-tecnologias",
+      "nome": "Tecnologias cartográficas",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-mapas",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-imagens",
+      "nome": "Sensoriamento remoto",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-mapas",
+      "requisitos": [],
+      "pai": "geografia-tecnologias"
+    },
+    {
+      "id": "geografia-lugar",
+      "nome": "Paisagem, lugar e pertencimento",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-territorios",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-patrimonio",
+      "nome": "Patrimônio material e imaterial no Brasil",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-territorios",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-indigenas",
+      "nome": "Territórios indígenas e disputas pela terra",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-territorios",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-quilombos",
+      "nome": "Territórios quilombolas",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-territorios",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-formacao",
+      "nome": "Formação territorial brasileira",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-brasil",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-exportacao",
+      "nome": "Exportação e ocupação do território",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-brasil",
+      "requisitos": [],
+      "pai": "geografia-formacao"
+    },
+    {
+      "id": "geografia-regioes",
+      "nome": "Regiões brasileiras e regionalização",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-brasil",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-desigualdades",
+      "nome": "Desenvolvimento e desigualdades regionais",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-brasil",
+      "requisitos": [],
+      "pai": "geografia-regioes"
+    },
+    {
+      "id": "geografia-politicas",
+      "nome": "Políticas de reordenamento territorial",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-brasil",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-populacao",
+      "nome": "Distribuição e dinâmica da população",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-populacao",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-transicao",
+      "nome": "Transição demográfica e estrutura etária",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-populacao",
+      "requisitos": [
+        {
+          "topico": "geografia-populacao",
+          "motivo": "Distinguir as componentes do crescimento para interpretar a transição."
+        }
+      ],
+      "pai": "geografia-populacao"
+    },
+    {
+      "id": "geografia-migracoes",
+      "nome": "Migrações e políticas de colonização no Brasil",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-populacao",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-exodo",
+      "nome": "Êxodo rural e migração de retorno",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-populacao",
+      "requisitos": [],
+      "pai": "geografia-migracoes"
+    },
+    {
+      "id": "geografia-refugio",
+      "nome": "Fronteiras, refúgio e migração internacional",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-populacao",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-urbanizacao",
+      "nome": "Urbanização brasileira",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-urbano",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-cidades-industriais",
+      "nome": "Formação do espaço urbano-industrial",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-urbano",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-metropoles",
+      "nome": "Metropolização e expansão urbana",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-urbano",
+      "requisitos": [],
+      "pai": "geografia-urbanizacao"
+    },
+    {
+      "id": "geografia-redes",
+      "nome": "Redes e hierarquia urbanas",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-urbano",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-segregacao",
+      "nome": "Pobreza e segregação socioespacial",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-urbano",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-mobilidade",
+      "nome": "Mobilidade urbana e deslocamento pendular",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-urbano",
+      "requisitos": [],
+      "pai": "geografia-segregacao"
+    },
+    {
+      "id": "geografia-producao",
+      "nome": "Organização da produção e do espaço",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-industria",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-industria",
+      "nome": "Localização e desconcentração industrial",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-industria",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-modelos",
+      "nome": "Fordismo, toyotismo e novas técnicas produtivas",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-industria",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-trabalho",
+      "nome": "Automação e relações de trabalho",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-industria",
+      "requisitos": [],
+      "pai": "geografia-modelos"
+    },
+    {
+      "id": "geografia-industria-brasil",
+      "nome": "Industrialização brasileira",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-industria",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-globalizacao",
+      "nome": "Globalização e telecomunicações",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-redes",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-divisao",
+      "nome": "Divisão internacional do trabalho",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-redes",
+      "requisitos": [],
+      "pai": "geografia-globalizacao"
+    },
+    {
+      "id": "geografia-exclusao",
+      "nome": "Redes de informação e desigualdade digital",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-redes",
+      "requisitos": [],
+      "pai": "geografia-globalizacao"
+    },
+    {
+      "id": "geografia-comercio",
+      "nome": "Comércio internacional e barreiras",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-redes",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-blocos",
+      "nome": "Blocos econômicos e integração regional",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-redes",
+      "requisitos": [
+        {
+          "topico": "geografia-comercio",
+          "motivo": "Reconhecer tarifas para distinguir graus de integração."
+        }
+      ]
+    },
+    {
+      "id": "geografia-logistica",
+      "nome": "Transportes e logística",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-redes",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-campo",
+      "nome": "Produção do espaço agrário",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-campo",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-tecnicas",
+      "nome": "Modernização agrícola e sistemas tradicionais",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-campo",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-agro",
+      "nome": "Agronegócio e agricultura familiar",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-campo",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-lutas",
+      "nome": "Trabalho e lutas sociais no campo",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-campo",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-abastecimento",
+      "nome": "Relações campo-cidade",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-campo",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-estado",
+      "nome": "Estado, território e fronteiras",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-geopolitica",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-imperialismo",
+      "nome": "Imperialismo na África e na Ásia",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-geopolitica",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-guerras",
+      "nome": "Guerras mundiais e reorganização territorial",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-geopolitica",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-ordem",
+      "nome": "Guerra Fria e ordem internacional posterior",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-geopolitica",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-conflitos",
+      "nome": "Conflitos político-culturais após a Guerra Fria",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-geopolitica",
+      "requisitos": [],
+      "pai": "geografia-ordem"
+    },
+    {
+      "id": "geografia-organismos",
+      "nome": "Organismos multilaterais",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-geopolitica",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-terra",
+      "nome": "Estrutura interna da Terra",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-relevo",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-placas",
+      "nome": "Tectônica de placas",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-relevo",
+      "requisitos": [
+        {
+          "topico": "geografia-terra",
+          "motivo": "Situar a litosfera antes de interpretar os seus limites."
+        }
+      ],
+      "pai": "geografia-terra"
+    },
+    {
+      "id": "geografia-rochas",
+      "nome": "Rochas e estruturas geológicas",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-relevo",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-relevo",
+      "nome": "Estruturas e agentes do relevo",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-relevo",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-formas",
+      "nome": "Planaltos, planícies e depressões no Brasil",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-relevo",
+      "requisitos": [
+        {
+          "topico": "geografia-relevo",
+          "motivo": "Distinguir desgaste e acumulação para classificar as formas."
+        }
+      ],
+      "pai": "geografia-relevo"
+    },
+    {
+      "id": "geografia-intemperismo",
+      "nome": "Intemperismo e modelagem do relevo",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-relevo",
+      "requisitos": [],
+      "pai": "geografia-relevo"
+    },
+    {
+      "id": "geografia-litoral",
+      "nome": "Dinâmica costeira e ocupação do litoral",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-relevo",
+      "requisitos": [],
+      "pai": "geografia-relevo"
+    },
+    {
+      "id": "geografia-solos",
+      "nome": "Estrutura e formação dos solos",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-solos",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-degradacao",
+      "nome": "Erosão e conservação dos solos",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-solos",
+      "requisitos": [
+        {
+          "topico": "geografia-solos",
+          "motivo": "Relacionar porosidade e infiltração ao escoamento."
+        }
+      ],
+      "pai": "geografia-solos"
+    },
+    {
+      "id": "geografia-salinizacao",
+      "nome": "Irrigação e salinização",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-solos",
+      "requisitos": [],
+      "pai": "geografia-solos"
+    },
+    {
+      "id": "geografia-atmosfera",
+      "nome": "Atmosfera, tempo e clima",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-atmosfera",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-circulacao",
+      "nome": "Circulação atmosférica e chuvas",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-atmosfera",
+      "requisitos": [
+        {
+          "topico": "geografia-atmosfera",
+          "motivo": "Relacionar diferenças de pressão ao movimento do ar."
+        }
+      ],
+      "pai": "geografia-atmosfera"
+    },
+    {
+      "id": "geografia-climas",
+      "nome": "Classificação climática",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-atmosfera",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-climas-brasil",
+      "nome": "Climas do Brasil",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-atmosfera",
+      "requisitos": [
+        {
+          "topico": "geografia-climas",
+          "motivo": "Distinguir regimes de precipitação nos climogramas regionais."
+        }
+      ],
+      "pai": "geografia-climas"
+    },
+    {
+      "id": "geografia-clima-urbano",
+      "nome": "Ilhas de calor",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-atmosfera",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-bacias",
+      "nome": "Bacias hidrográficas",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-aguas",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-regime",
+      "nome": "Regimes fluviais e águas subterrâneas",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-aguas",
+      "requisitos": [
+        {
+          "topico": "geografia-bacias",
+          "motivo": "Identificar a área que contribui para a vazão medida."
+        }
+      ],
+      "pai": "geografia-bacias"
+    },
+    {
+      "id": "geografia-agua",
+      "nome": "Recursos hídricos e aproveitamento de bacias",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-aguas",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-cheias",
+      "nome": "Drenagem urbana e inundações",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-aguas",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-vegetacao",
+      "nome": "Domínios de vegetação no mundo",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-vegetacao",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-vegetacao-brasil",
+      "nome": "Domínios de vegetação no Brasil",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-vegetacao",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-dominios",
+      "nome": "Domínios morfoclimáticos brasileiros",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-vegetacao",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-recursos",
+      "nome": "Apropriação dos recursos naturais",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-recursos",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-mineracao",
+      "nome": "Exploração mineral e impactos",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-recursos",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-energia",
+      "nome": "Recursos energéticos e impactos",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-recursos",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-matriz",
+      "nome": "Matrizes energética e elétrica do Brasil",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-recursos",
+      "requisitos": [
+        {
+          "topico": "geografia-energia",
+          "motivo": "Reconhecer as fontes agrupadas nas séries de oferta e geração."
+        }
+      ],
+      "pai": "geografia-energia"
+    },
+    {
+      "id": "geografia-seguranca",
+      "nome": "Geopolítica da energia e dos minerais",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-recursos",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-impactos",
+      "nome": "Impactos ambientais das atividades econômicas no Brasil",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-ambiente",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-residuos",
+      "nome": "Resíduos e saneamento",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-ambiente",
+      "requisitos": [],
+      "pai": "geografia-impactos"
+    },
+    {
+      "id": "geografia-aquecimento",
+      "nome": "Efeito estufa e mudança climática",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-ambiente",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-poluicao",
+      "nome": "Chuva ácida e destruição da camada de ozônio",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-ambiente",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-sustentabilidade",
+      "nome": "Origem e evolução da sustentabilidade",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-ambiente",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-governanca",
+      "nome": "Ordem ambiental internacional",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-ambiente",
+      "requisitos": []
+    },
+    {
+      "id": "geografia-conservacao",
+      "nome": "Políticas territoriais de conservação",
+      "disciplina": "geografia",
+      "eixo": "geografia-eixo-ambiente",
+      "requisitos": []
     }
   ],
   "cobertura": [
@@ -15644,6 +16310,1544 @@
         }
       ],
       "justificativa": "Analisar conflitos históricos sobre criação de unidades de conservação, corredores ecológicos e zoneamento ecológico-econômico."
+    },
+    {
+      "id": "enem-2026-geografia-mapas-5-1",
+      "edicao": "enem-2026",
+      "topico": "geografia-mapas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-5-1",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar direção, limites e feições usando a orientação e a legenda de uma carta."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-coordenadas-5-1",
+      "edicao": "enem-2026",
+      "topico": "geografia-coordenadas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-5-1",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Localizar pontos pela grade do mapa e comparar horários pela longitude e pelos fusos civis."
+        }
+      ],
+      "justificativa": "A grade de paralelos e meridianos orienta a leitura dos mapas. Os fusos são uma aplicação da longitude."
+    },
+    {
+      "id": "enem-2026-geografia-escala-5-1",
+      "edicao": "enem-2026",
+      "topico": "geografia-escala",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-5-1",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Estimar distâncias de trajetos no mapa convertendo unidades e comparando escalas."
+        }
+      ],
+      "justificativa": "A relação entre a medida desenhada e a real permite interpretar distâncias no mapa."
+    },
+    {
+      "id": "enem-2026-geografia-tematicos-5-1",
+      "edicao": "enem-2026",
+      "topico": "geografia-tematicos",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-5-1",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Comparar padrões espaciais em mapas de totais e de taxas com diferentes intervalos de classe."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-projecoes-5-1",
+      "edicao": "enem-2026",
+      "topico": "geografia-projecoes",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-5-1",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Comparar áreas e formas em planisférios e reconhecer a propriedade preservada pela projeção."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-tecnologias-5-1",
+      "edicao": "enem-2026",
+      "topico": "geografia-tecnologias",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-5-1",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar sobreposições de coordenadas, redes e usos do solo em sistemas de informação geográfica."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-imagens-5-1",
+      "edicao": "enem-2026",
+      "topico": "geografia-imagens",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-5-1",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Comparar imagens de satélite de duas datas para identificar conversões no uso da terra."
+        }
+      ],
+      "justificativa": "Imagens orbitais são uma fonte de informação para atualizar mapas de cobertura terrestre."
+    },
+    {
+      "id": "enem-2026-geografia-lugar-1-1",
+      "edicao": "enem-2026",
+      "topico": "geografia-lugar",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-1",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h26",
+          "natureza": "interpretativa",
+          "motivo": "Identificar em relatos e imagens como práticas e vínculos afetivos transformam a leitura de uma paisagem."
+        }
+      ],
+      "justificativa": "O sentido atribuído a lugares ajuda a reconhecer bens e práticas valorizados por diferentes grupos."
+    },
+    {
+      "id": "enem-2026-geografia-lugar-4-1",
+      "edicao": "enem-2026",
+      "topico": "geografia-lugar",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-1",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "O uso de rios, florestas e solos deixa marcas na paisagem e na memória de quem a habita."
+    },
+    {
+      "id": "enem-2026-geografia-patrimonio-1-1",
+      "edicao": "enem-2026",
+      "topico": "geografia-patrimonio",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-1",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h5",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer a diversidade cultural em itinerários religiosos, feiras e ofícios vinculados a recursos locais."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-indigenas-1-2",
+      "edicao": "enem-2026",
+      "topico": "geografia-indigenas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-2",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h15",
+          "natureza": "interpretativa",
+          "motivo": "Comparar disputas pela terra na conquista da América e reivindicações territoriais indígenas no Brasil atual."
+        }
+      ],
+      "justificativa": "A conquista alterou o controle de territórios já ocupados."
+    },
+    {
+      "id": "enem-2026-geografia-indigenas-1-3",
+      "edicao": "enem-2026",
+      "topico": "geografia-indigenas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-3",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "A disputa por terra e caminhos é uma dimensão dos conflitos coloniais."
+    },
+    {
+      "id": "enem-2026-geografia-indigenas-1-7",
+      "edicao": "enem-2026",
+      "topico": "geografia-indigenas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-7",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "As práticas territoriais indígenas participam da formação cultural brasileira."
+    },
+    {
+      "id": "enem-2026-geografia-quilombos-1-4",
+      "edicao": "enem-2026",
+      "topico": "geografia-quilombos",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-4",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h10",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como a mobilização de comunidades quilombolas transforma o acesso à terra e a proteção do território."
+        }
+      ],
+      "justificativa": "A organização de espaços de resistência permite estudar a dimensão territorial da escravidão."
+    },
+    {
+      "id": "enem-2026-geografia-quilombos-1-6",
+      "edicao": "enem-2026",
+      "topico": "geografia-quilombos",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-6",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "O uso coletivo da terra integra a história da população negra no Brasil."
+    },
+    {
+      "id": "enem-2026-geografia-quilombos-2-13",
+      "edicao": "enem-2026",
+      "topico": "geografia-quilombos",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-13",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "O reconhecimento territorial é um caso de luta por direitos."
+    },
+    {
+      "id": "enem-2026-geografia-formacao-2-3",
+      "edicao": "enem-2026",
+      "topico": "geografia-formacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-3",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h26",
+          "natureza": "interpretativa",
+          "motivo": "Identificar em cartas de épocas distintas como avanços de fronteira e redes de circulação reorganizaram a ocupação."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-exportacao-3-2",
+      "edicao": "enem-2026",
+      "topico": "geografia-exportacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-2",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Comparar áreas produtoras, portos e caminhos ligados ao açúcar, à mineração, ao café e à borracha amazônica."
+        }
+      ],
+      "justificativa": "As rotas de escoamento permitem comparar as formas de ocupação associadas a diferentes produtos."
+    },
+    {
+      "id": "enem-2026-geografia-regioes-2-3",
+      "edicao": "enem-2026",
+      "topico": "geografia-regioes",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-3",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Comparar divisões do Brasil em mapas regionais conforme critérios naturais, econômicos e administrativos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-desigualdades-2-3",
+      "edicao": "enem-2026",
+      "topico": "geografia-desigualdades",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-3",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar mapas e gráficos de renda e serviços em diferentes escalas regionais e urbanas."
+        }
+      ],
+      "justificativa": "Indicadores regionais ajudam a avaliar as prioridades do planejamento territorial."
+    },
+    {
+      "id": "enem-2026-geografia-desigualdades-2-16",
+      "edicao": "enem-2026",
+      "topico": "geografia-desigualdades",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-16",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "A pobreza urbana também varia entre bairros da mesma região."
+    },
+    {
+      "id": "enem-2026-geografia-politicas-2-3",
+      "edicao": "enem-2026",
+      "topico": "geografia-politicas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-3",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h9",
+          "natureza": "interpretativa",
+          "motivo": "Comparar projetos regionais de integração e seus efeitos sobre centros e periferias do país."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-populacao-2-3",
+      "edicao": "enem-2026",
+      "topico": "geografia-populacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-3",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Ler mapas de densidade e separar crescimento natural de saldo migratório na comparação entre regiões."
+        }
+      ],
+      "justificativa": "A distribuição dos habitantes é um critério para comparar regiões."
+    },
+    {
+      "id": "enem-2026-geografia-populacao-2-7",
+      "edicao": "enem-2026",
+      "topico": "geografia-populacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-7",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "O saldo de chegadas e saídas permite isolar a contribuição das migrações."
+    },
+    {
+      "id": "enem-2026-geografia-transicao-2-16",
+      "edicao": "enem-2026",
+      "topico": "geografia-transicao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-16",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar mudanças na estrutura etária em gráficos regionais e relacioná-las à demanda urbana por serviços."
+        }
+      ],
+      "justificativa": "Mudanças na composição dos habitantes afetam as necessidades de serviços nas cidades."
+    },
+    {
+      "id": "enem-2026-geografia-transicao-2-3",
+      "edicao": "enem-2026",
+      "topico": "geografia-transicao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-3",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "A estrutura por idade é uma dimensão da comparação regional."
+    },
+    {
+      "id": "enem-2026-geografia-migracoes-2-7",
+      "edicao": "enem-2026",
+      "topico": "geografia-migracoes",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-7",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h8",
+          "natureza": "interpretativa",
+          "motivo": "Analisar o papel do Estado na atração e redistribuição de populações no Brasil dos séculos XIX e XX."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-exodo-2-7",
+      "edicao": "enem-2026",
+      "topico": "geografia-exodo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-7",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar a redistribuição dos empregos industriais e rurais aos deslocamentos entre regiões brasileiras."
+        }
+      ],
+      "justificativa": "Mudanças de residência entre campo e cidade exemplificam migrações internas."
+    },
+    {
+      "id": "enem-2026-geografia-exodo-3-6",
+      "edicao": "enem-2026",
+      "topico": "geografia-exodo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-6",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "A expansão e a desconcentração dos empregos ajudam a explicar o destino dos fluxos."
+    },
+    {
+      "id": "enem-2026-geografia-refugio-2-12",
+      "edicao": "enem-2026",
+      "topico": "geografia-refugio",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-12",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h8",
+          "natureza": "interpretativa",
+          "motivo": "Examinar respostas dos Estados a deslocamentos por conflitos e barreiras à integração social."
+        }
+      ],
+      "justificativa": "Os deslocamentos forçados permitem estudar consequências territoriais de conflitos recentes."
+    },
+    {
+      "id": "enem-2026-geografia-refugio-2-13",
+      "edicao": "enem-2026",
+      "topico": "geografia-refugio",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-13",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "O acolhimento oferece um caso para analisar o acesso a direitos."
+    },
+    {
+      "id": "enem-2026-geografia-urbanizacao-3-6",
+      "edicao": "enem-2026",
+      "topico": "geografia-urbanizacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-6",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h19",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer mudanças técnicas na indústria e nos serviços que alteraram a ocupação urbana brasileira."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-cidades-industriais-3-4",
+      "edicao": "enem-2026",
+      "topico": "geografia-cidades-industriais",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-4",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar concentração fabril, eixos de transporte e bairros operários na formação do espaço urbano-industrial europeu."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-cidades-industriais-3-3",
+      "edicao": "enem-2026",
+      "topico": "geografia-cidades-industriais",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-3",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "A reunião de trabalhadores na fábrica criou demandas de moradia e transporte no entorno."
+    },
+    {
+      "id": "enem-2026-geografia-metropoles-2-16",
+      "edicao": "enem-2026",
+      "topico": "geografia-metropoles",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-16",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h19",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer como transportes e técnicas construtivas permitem expansão horizontal e adensamento urbano."
+        }
+      ],
+      "justificativa": "O alcance de serviços e empregos permite distinguir uma metrópole na rede urbana."
+    },
+    {
+      "id": "enem-2026-geografia-metropoles-3-6",
+      "edicao": "enem-2026",
+      "topico": "geografia-metropoles",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-6",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "A expansão da mancha urbana é uma expressão espacial da urbanização brasileira."
+    },
+    {
+      "id": "enem-2026-geografia-redes-2-16",
+      "edicao": "enem-2026",
+      "topico": "geografia-redes",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-16",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar mapas de fluxos de serviços para comparar a influência de centros urbanos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-segregacao-2-16",
+      "edicao": "enem-2026",
+      "topico": "geografia-segregacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-16",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h25",
+          "natureza": "interpretativa",
+          "motivo": "Identificar políticas de inclusão diante das desigualdades de acesso à moradia e aos equipamentos urbanos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-mobilidade-2-16",
+      "edicao": "enem-2026",
+      "topico": "geografia-mobilidade",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-16",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Ler mapas de viagens casa-trabalho para relacionar periferização e acesso ao emprego."
+        }
+      ],
+      "justificativa": "Tempo e custo de deslocamento ajudam a identificar barreiras de acesso entre bairros."
+    },
+    {
+      "id": "enem-2026-geografia-producao-3-1",
+      "edicao": "enem-2026",
+      "topico": "geografia-producao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-1",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Comparar os efeitos espaciais de diferentes formas de organizar a terra e o trabalho, da economia senhorial à industrial."
+        }
+      ],
+      "justificativa": "O controle dos meios de produção orienta a distribuição do trabalho entre campo e cidade."
+    },
+    {
+      "id": "enem-2026-geografia-industria-3-3",
+      "edicao": "enem-2026",
+      "topico": "geografia-industria",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-3",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h17",
+          "natureza": "interpretativa",
+          "motivo": "Explicar como mudanças técnicas alteram o peso da energia, dos insumos e do mercado na localização de fábricas."
+        }
+      ],
+      "justificativa": "As primeiras fábricas permitem estudar a proximidade de fontes de energia e mercados."
+    },
+    {
+      "id": "enem-2026-geografia-industria-3-5",
+      "edicao": "enem-2026",
+      "topico": "geografia-industria",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-5",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Novas técnicas mudam a possibilidade de dispersar unidades produtivas."
+    },
+    {
+      "id": "enem-2026-geografia-modelos-3-5",
+      "edicao": "enem-2026",
+      "topico": "geografia-modelos",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-5",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar registros de organização das linhas de montagem e de suas redes de fornecedores."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-trabalho-3-5",
+      "edicao": "enem-2026",
+      "topico": "geografia-trabalho",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-5",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h20",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar argumentos sobre as mudanças do emprego industrial brasileiro com a automação e a terceirização."
+        }
+      ],
+      "justificativa": "A automação é um exemplo de reorganização técnica das tarefas."
+    },
+    {
+      "id": "enem-2026-geografia-trabalho-3-6",
+      "edicao": "enem-2026",
+      "topico": "geografia-trabalho",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-6",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Mudanças nos vínculos de emprego são uma dimensão das transformações trabalhistas no Brasil."
+    },
+    {
+      "id": "enem-2026-geografia-industria-brasil-3-6",
+      "edicao": "enem-2026",
+      "topico": "geografia-industria-brasil",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-6",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar a formação e a redistribuição de polos produtivos no Brasil às redes urbanas e ao trabalho."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-globalizacao-3-7",
+      "edicao": "enem-2026",
+      "topico": "geografia-globalizacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-7",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h17",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como a comunicação em tempo real permite coordenar unidades produtivas distantes."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-divisao-3-7",
+      "edicao": "enem-2026",
+      "topico": "geografia-divisao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-7",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Localizar etapas de uma cadeia produtiva e comparar onde se concentram comando, trabalho e valor."
+        }
+      ],
+      "justificativa": "A fragmentação das etapas produtivas entre países evidencia a integração por telecomunicações."
+    },
+    {
+      "id": "enem-2026-geografia-exclusao-3-7",
+      "edicao": "enem-2026",
+      "topico": "geografia-exclusao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-7",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h21",
+          "natureza": "interpretativa",
+          "motivo": "Identificar como o acesso desigual às redes de comunicação afeta trabalho e participação social."
+        }
+      ],
+      "justificativa": "A distribuição desigual de conexões permite discutir efeitos sociais da tecnologia."
+    },
+    {
+      "id": "enem-2026-geografia-comercio-3-7",
+      "edicao": "enem-2026",
+      "topico": "geografia-comercio",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-7",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h14",
+          "natureza": "interpretativa",
+          "motivo": "Comparar argumentos de governos e setores produtivos sobre barreiras comerciais e acesso a mercados."
+        }
+      ],
+      "justificativa": "Fluxos de mercadorias são uma dimensão econômica da integração mundial."
+    },
+    {
+      "id": "enem-2026-geografia-comercio-2-12",
+      "edicao": "enem-2026",
+      "topico": "geografia-comercio",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-12",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "As negociações comerciais mostram a atuação de organismos multilaterais."
+    },
+    {
+      "id": "enem-2026-geografia-blocos-2-12",
+      "edicao": "enem-2026",
+      "topico": "geografia-blocos",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-12",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h9",
+          "natureza": "interpretativa",
+          "motivo": "Comparar formas de integração regional pelas regras internas e pela relação com países terceiros."
+        }
+      ],
+      "justificativa": "A coordenação de políticas comerciais exemplifica a reorganização internacional."
+    },
+    {
+      "id": "enem-2026-geografia-blocos-3-7",
+      "edicao": "enem-2026",
+      "topico": "geografia-blocos",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-7",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "A integração de mercados regionais modifica os fluxos da economia global."
+    },
+    {
+      "id": "enem-2026-geografia-logistica-3-7",
+      "edicao": "enem-2026",
+      "topico": "geografia-logistica",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-7",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Comparar rotas entre áreas de produção, cidades e portos considerando tempo, custo e capacidade de carga."
+        }
+      ],
+      "justificativa": "O transporte conecta etapas dispersas de cadeias globais."
+    },
+    {
+      "id": "enem-2026-geografia-logistica-3-11",
+      "edicao": "enem-2026",
+      "topico": "geografia-logistica",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-11",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "O escoamento da safra exemplifica a ligação entre produtores rurais e centros urbanos."
+    },
+    {
+      "id": "enem-2026-geografia-campo-3-8",
+      "edicao": "enem-2026",
+      "topico": "geografia-campo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-8",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h26",
+          "natureza": "interpretativa",
+          "motivo": "Identificar em mapas e fotografias mudanças na ocupação das terras rurais e na distribuição das propriedades."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-tecnicas-3-9",
+      "edicao": "enem-2026",
+      "topico": "geografia-tecnicas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-9",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h19",
+          "natureza": "interpretativa",
+          "motivo": "Comparar como mecanização, irrigação e técnicas tradicionais modificam o uso das terras."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-agro-3-10",
+      "edicao": "enem-2026",
+      "topico": "geografia-agro",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-10",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Analisar canais de financiamento e comercialização da produção familiar e das cadeias agroindustriais."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-lutas-3-10",
+      "edicao": "enem-2026",
+      "topico": "geografia-lutas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-10",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h10",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer formas de organização de trabalhadores assalariados e movimentos de acesso à terra."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-abastecimento-3-11",
+      "edicao": "enem-2026",
+      "topico": "geografia-abastecimento",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-11",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Analisar circuitos de alimentos, serviços e informação que conectam áreas rurais e cidades."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-estado-2-9",
+      "edicao": "enem-2026",
+      "topico": "geografia-estado",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-9",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h7",
+          "natureza": "interpretativa",
+          "motivo": "Identificar como relações de poder se materializam no controle de fronteiras e recursos estratégicos."
+        }
+      ],
+      "justificativa": "O controle de fronteiras ajuda a explicar disputas entre Estados nos séculos XIX e XX."
+    },
+    {
+      "id": "enem-2026-geografia-estado-2-12",
+      "edicao": "enem-2026",
+      "topico": "geografia-estado",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-12",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Conflitos recentes permitem distinguir território reconhecido e controle efetivo."
+    },
+    {
+      "id": "enem-2026-geografia-imperialismo-2-9",
+      "edicao": "enem-2026",
+      "topico": "geografia-imperialismo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-9",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h7",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar o controle de terras e rotas à competição entre potências na África e na Ásia dos séculos XIX e XX."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-guerras-2-9",
+      "edicao": "enem-2026",
+      "topico": "geografia-guerras",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-9",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Comparar mapas políticos de antes e depois das duas guerras mundiais para localizar mudanças de fronteira."
+        }
+      ],
+      "justificativa": "As mudanças de fronteiras são uma dimensão geopolítica das guerras mundiais."
+    },
+    {
+      "id": "enem-2026-geografia-ordem-2-9",
+      "edicao": "enem-2026",
+      "topico": "geografia-ordem",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-9",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h7",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar disputas de influência durante a Guerra Fria e a redistribuição do poder no fim do século XX."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-ordem-2-12",
+      "edicao": "enem-2026",
+      "topico": "geografia-ordem",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-12",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-geografia-conflitos-2-12",
+      "edicao": "enem-2026",
+      "topico": "geografia-conflitos",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-12",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h15",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar disputas por território, identidade e rotas considerando interesses dos diferentes atores."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-organismos-2-12",
+      "edicao": "enem-2026",
+      "topico": "geografia-organismos",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-12",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h9",
+          "natureza": "interpretativa",
+          "motivo": "Comparar escalas de atuação e poder de decisão em organizações internacionais dos séculos XX e XXI."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-terra-4-8",
+      "edicao": "enem-2026",
+      "topico": "geografia-terra",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-8",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-geografia-placas-4-8",
+      "edicao": "enem-2026",
+      "topico": "geografia-placas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-8",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar limites de placas à distribuição cartográfica de sismos, vulcões e cadeias montanhosas."
+        }
+      ],
+      "justificativa": "O movimento dos blocos da litosfera relaciona a estrutura da Terra à dinâmica de sua superfície."
+    },
+    {
+      "id": "enem-2026-geografia-placas-4-9",
+      "edicao": "enem-2026",
+      "topico": "geografia-placas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-9",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "A colisão de placas é um agente interno da formação de montanhas."
+    },
+    {
+      "id": "enem-2026-geografia-rochas-4-9",
+      "edicao": "enem-2026",
+      "topico": "geografia-rochas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-9",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar mapas geológicos para relacionar tipos de rocha, estruturas e ocorrência de recursos minerais."
+        }
+      ],
+      "justificativa": "A resistência de diferentes rochas influencia a evolução do relevo."
+    },
+    {
+      "id": "enem-2026-geografia-rochas-4-3",
+      "edicao": "enem-2026",
+      "topico": "geografia-rochas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-3",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "O contexto geológico condiciona a localização de depósitos minerais."
+    },
+    {
+      "id": "enem-2026-geografia-relevo-4-9",
+      "edicao": "enem-2026",
+      "topico": "geografia-relevo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-9",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar perfis de relevo distinguindo soerguimento, desgaste, transporte e deposição."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-formas-4-9",
+      "edicao": "enem-2026",
+      "topico": "geografia-formas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-9",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Ler mapas e perfis para diferenciar compartimentos do relevo brasileiro por forma e processos."
+        }
+      ],
+      "justificativa": "A comparação de compartimentos aplica os processos de erosão e deposição ao relevo brasileiro."
+    },
+    {
+      "id": "enem-2026-geografia-intemperismo-4-9",
+      "edicao": "enem-2026",
+      "topico": "geografia-intemperismo",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-9",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "A fragmentação e a alteração química das rochas ajudam a explicar a ação dos agentes externos."
+    },
+    {
+      "id": "enem-2026-geografia-litoral-4-9",
+      "edicao": "enem-2026",
+      "topico": "geografia-litoral",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-9",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h27",
+          "natureza": "interpretativa",
+          "motivo": "Analisar o efeito de obras costeiras sobre o transporte de sedimentos e a linha de praia."
+        }
+      ],
+      "justificativa": "A redistribuição de sedimentos pelas ondas e correntes modela a costa."
+    },
+    {
+      "id": "enem-2026-geografia-litoral-4-2",
+      "edicao": "enem-2026",
+      "topico": "geografia-litoral",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-2",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Portos e outras obras no litoral brasileiro podem alterar o balanço de sedimentos."
+    },
+    {
+      "id": "enem-2026-geografia-solos-4-9",
+      "edicao": "enem-2026",
+      "topico": "geografia-solos",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-9",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-geografia-degradacao-4-9",
+      "edicao": "enem-2026",
+      "topico": "geografia-degradacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-9",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h27",
+          "natureza": "interpretativa",
+          "motivo": "Comparar como declive, cobertura e práticas agrícolas afetam a perda de solo e o assoreamento."
+        }
+      ],
+      "justificativa": "A estrutura do solo condiciona a infiltração e o transporte de partículas."
+    },
+    {
+      "id": "enem-2026-geografia-degradacao-4-2",
+      "edicao": "enem-2026",
+      "topico": "geografia-degradacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-2",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "A retirada da vegetação em áreas agrícolas brasileiras pode acelerar a erosão."
+    },
+    {
+      "id": "enem-2026-geografia-salinizacao-3-9",
+      "edicao": "enem-2026",
+      "topico": "geografia-salinizacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-9",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h28",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar técnicas de irrigação e drenagem ao acúmulo de sais em áreas secas."
+        }
+      ],
+      "justificativa": "A irrigação ilustra como a modernização altera as condições de cultivo."
+    },
+    {
+      "id": "enem-2026-geografia-salinizacao-4-2",
+      "edicao": "enem-2026",
+      "topico": "geografia-salinizacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-2",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "O acúmulo de sais é um risco ambiental para perímetros irrigados no Brasil."
+    },
+    {
+      "id": "enem-2026-geografia-atmosfera-4-10",
+      "edicao": "enem-2026",
+      "topico": "geografia-atmosfera",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-10",
+      "tratamento": "explicito",
+      "habilidades": []
+    },
+    {
+      "id": "enem-2026-geografia-circulacao-4-10",
+      "edicao": "enem-2026",
+      "topico": "geografia-circulacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-10",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar cartas de pressão e esquemas de precipitação para explicar a circulação de ar e umidade."
+        }
+      ],
+      "justificativa": "Os movimentos do ar e a formação de chuvas ajudam a explicar regimes climáticos."
+    },
+    {
+      "id": "enem-2026-geografia-climas-4-10",
+      "edicao": "enem-2026",
+      "topico": "geografia-climas",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-10",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Comparar climogramas por distribuição anual de chuvas e temperatura e distinguir tipos climáticos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-climas-brasil-4-11",
+      "edicao": "enem-2026",
+      "topico": "geografia-climas-brasil",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-11",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Explicar contrastes regionais brasileiros com mapas de circulação, relevo e distância ao oceano."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-clima-urbano-4-5",
+      "edicao": "enem-2026",
+      "topico": "geografia-clima-urbano",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-5",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h27",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como materiais urbanos e vegetação alteram a temperatura em bairros distintos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-bacias-4-4",
+      "edicao": "enem-2026",
+      "topico": "geografia-bacias",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-4",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Delimitar uma bacia em mapas de relevo e identificar montante, jusante e rede de drenagem."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-regime-4-4",
+      "edicao": "enem-2026",
+      "topico": "geografia-regime",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-4",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar gráficos de vazão e chuva para explicar a sazonalidade e a contribuição das águas subterrâneas."
+        }
+      ],
+      "justificativa": "A disponibilidade hídrica de uma bacia depende da variação da vazão e da contribuição dos aquíferos."
+    },
+    {
+      "id": "enem-2026-geografia-agua-4-4",
+      "edicao": "enem-2026",
+      "topico": "geografia-agua",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-4",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h29",
+          "natureza": "interpretativa",
+          "motivo": "Comparar usos concorrentes em bacias brasileiras e os efeitos das barragens sobre comunidades e navegação."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-cheias-4-4",
+      "edicao": "enem-2026",
+      "topico": "geografia-cheias",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-4",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h28",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar como obras de drenagem e ocupação das várzeas redistribuem riscos de inundação."
+        }
+      ],
+      "justificativa": "Os rios urbanos permitem discutir a conexão entre a ocupação da bacia e a vazão."
+    },
+    {
+      "id": "enem-2026-geografia-cheias-4-2",
+      "edicao": "enem-2026",
+      "topico": "geografia-cheias",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-2",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "A impermeabilização associada à expansão imobiliária altera a drenagem das cidades brasileiras."
+    },
+    {
+      "id": "enem-2026-geografia-vegetacao-4-12",
+      "edicao": "enem-2026",
+      "topico": "geografia-vegetacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-12",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Comparar mapas de vegetação e clima para explicar padrões de distribuição das formações vegetais mundiais."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-vegetacao-brasil-4-12",
+      "edicao": "enem-2026",
+      "topico": "geografia-vegetacao-brasil",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-12",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Comparar em mapas as fisionomias vegetais dos biomas brasileiros e suas transições."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-dominios-4-12",
+      "edicao": "enem-2026",
+      "topico": "geografia-dominios",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-12",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Cruzar mapas físicos para reconhecer conjuntos de paisagens brasileiras e suas transições."
+        }
+      ],
+      "justificativa": "Os conjuntos de vegetação são um dos critérios dessa regionalização."
+    },
+    {
+      "id": "enem-2026-geografia-dominios-4-11",
+      "edicao": "enem-2026",
+      "topico": "geografia-dominios",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-11",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Os regimes climáticos ajudam a delimitar paisagens brasileiras."
+    },
+    {
+      "id": "enem-2026-geografia-dominios-4-9",
+      "edicao": "enem-2026",
+      "topico": "geografia-dominios",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-9",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "Relevo e solo completam a comparação entre domínios."
+    },
+    {
+      "id": "enem-2026-geografia-recursos-4-1",
+      "edicao": "enem-2026",
+      "topico": "geografia-recursos",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-1",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h29",
+          "natureza": "interpretativa",
+          "motivo": "Comparar como técnicas e demandas sociais mudam o valor de um recurso e a ocupação de uma região no tempo."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-mineracao-4-3",
+      "edicao": "enem-2026",
+      "topico": "geografia-mineracao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-3",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h29",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar a exploração mineral à abertura de vias, à ocupação local e aos impactos sobre a água e o solo."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-energia-4-3",
+      "edicao": "enem-2026",
+      "topico": "geografia-energia",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-3",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h28",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar mudanças no uso da terra e emissões associadas a diferentes tecnologias de produção de energia."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-matriz-4-3",
+      "edicao": "enem-2026",
+      "topico": "geografia-matriz",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-3",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h6",
+          "natureza": "interpretativa",
+          "motivo": "Comparar séries e gráficos brasileiros distinguindo a oferta total de energia da composição da geração elétrica."
+        }
+      ],
+      "justificativa": "A participação das fontes no abastecimento oferece uma medida da dependência de cada recurso."
+    },
+    {
+      "id": "enem-2026-geografia-seguranca-4-3",
+      "edicao": "enem-2026",
+      "topico": "geografia-seguranca",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-3",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h7",
+          "natureza": "interpretativa",
+          "motivo": "Analisar relações de poder associadas à concentração de recursos estratégicos e ao controle de rotas."
+        }
+      ],
+      "justificativa": "A concentração das fontes pode criar dependência de fornecedores externos."
+    },
+    {
+      "id": "enem-2026-geografia-seguranca-2-12",
+      "edicao": "enem-2026",
+      "topico": "geografia-seguranca",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-12",
+      "tratamento": "desdobramento",
+      "habilidades": [],
+      "justificativa": "A negociação de rotas e suprimentos evidencia interesses nas relações internacionais."
+    },
+    {
+      "id": "enem-2026-geografia-impactos-4-2",
+      "edicao": "enem-2026",
+      "topico": "geografia-impactos",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-2",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h27",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar atividades produtivas brasileiras à perda de cobertura vegetal e à exposição desigual à poluição."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-residuos-4-2",
+      "edicao": "enem-2026",
+      "topico": "geografia-residuos",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-2",
+      "tratamento": "desdobramento",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h28",
+          "natureza": "interpretativa",
+          "motivo": "Comparar tecnologias de tratamento e suas consequências para o solo, a água e as populações vizinhas."
+        }
+      ],
+      "justificativa": "A destinação dos resíduos de produção e consumo afeta a qualidade ambiental nas cidades brasileiras."
+    },
+    {
+      "id": "enem-2026-geografia-aquecimento-4-5",
+      "edicao": "enem-2026",
+      "topico": "geografia-aquecimento",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-5",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h30",
+          "natureza": "interpretativa",
+          "motivo": "Comparar impactos regionais do aquecimento e respostas de mitigação e adaptação em diferentes escalas."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-poluicao-4-5",
+      "edicao": "enem-2026",
+      "topico": "geografia-poluicao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-5",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h27",
+          "natureza": "interpretativa",
+          "motivo": "Distinguir mecanismos, áreas de emissão e alcance dos impactos desses dois problemas atmosféricos."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-sustentabilidade-4-7",
+      "edicao": "enem-2026",
+      "topico": "geografia-sustentabilidade",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-7",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h30",
+          "natureza": "interpretativa",
+          "motivo": "Comparar usos do conceito ao longo do tempo e avaliar propostas locais e globais frente à degradação."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-governanca-4-6",
+      "edicao": "enem-2026",
+      "topico": "geografia-governanca",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-6",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h9",
+          "natureza": "interpretativa",
+          "motivo": "Comparar formas de cooperação ambiental, poder de negociação e atribuições de organismos internacionais."
+        }
+      ]
+    },
+    {
+      "id": "enem-2026-geografia-conservacao-4-6",
+      "edicao": "enem-2026",
+      "topico": "geografia-conservacao",
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-6",
+      "tratamento": "explicito",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h30",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar como zoneamento, proteção de áreas e conectividade conciliam conservação e uso de recursos em diferentes escalas."
+        }
+      ]
     }
   ],
   "materiais": [
@@ -56775,6 +58979,86 @@
       "id": "historia-eixo-ambiente",
       "nome": "História ambiental",
       "disciplina": "historia"
+    },
+    {
+      "id": "geografia-eixo-mapas",
+      "nome": "Cartografia e orientação",
+      "disciplina": "geografia"
+    },
+    {
+      "id": "geografia-eixo-territorios",
+      "nome": "Paisagens, identidades e territórios",
+      "disciplina": "geografia"
+    },
+    {
+      "id": "geografia-eixo-brasil",
+      "nome": "Formação e organização do território brasileiro",
+      "disciplina": "geografia"
+    },
+    {
+      "id": "geografia-eixo-populacao",
+      "nome": "População e mobilidade",
+      "disciplina": "geografia"
+    },
+    {
+      "id": "geografia-eixo-urbano",
+      "nome": "Urbanização e redes urbanas",
+      "disciplina": "geografia"
+    },
+    {
+      "id": "geografia-eixo-industria",
+      "nome": "Industrialização e trabalho",
+      "disciplina": "geografia"
+    },
+    {
+      "id": "geografia-eixo-redes",
+      "nome": "Globalização e circulação",
+      "disciplina": "geografia"
+    },
+    {
+      "id": "geografia-eixo-campo",
+      "nome": "Espaço agrário e relações campo-cidade",
+      "disciplina": "geografia"
+    },
+    {
+      "id": "geografia-eixo-geopolitica",
+      "nome": "Geopolítica e ordem mundial",
+      "disciplina": "geografia"
+    },
+    {
+      "id": "geografia-eixo-relevo",
+      "nome": "Estrutura terrestre e relevo",
+      "disciplina": "geografia"
+    },
+    {
+      "id": "geografia-eixo-solos",
+      "nome": "Solos e uso da terra",
+      "disciplina": "geografia"
+    },
+    {
+      "id": "geografia-eixo-atmosfera",
+      "nome": "Climatologia",
+      "disciplina": "geografia"
+    },
+    {
+      "id": "geografia-eixo-aguas",
+      "nome": "Hidrografia e gestão da água",
+      "disciplina": "geografia"
+    },
+    {
+      "id": "geografia-eixo-vegetacao",
+      "nome": "Vegetação e domínios naturais",
+      "disciplina": "geografia"
+    },
+    {
+      "id": "geografia-eixo-recursos",
+      "nome": "Recursos minerais e energia",
+      "disciplina": "geografia"
+    },
+    {
+      "id": "geografia-eixo-ambiente",
+      "nome": "Impactos e políticas ambientais",
+      "disciplina": "geografia"
     }
   ]
 }
