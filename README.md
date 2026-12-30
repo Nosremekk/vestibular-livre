@@ -4,9 +4,11 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 ## Beta v0.1.0-beta.1
 
-O ENEM tem currículos de Matemática, Física, Química, Biologia e História. As cinco disciplinas oferecem prática nos tópicos com questões classificadas. A revisão audiovisual permanece pendente. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
+O ENEM tem currículos de Matemática, Física, Química, Biologia, História e Geografia. As cinco primeiras disciplinas oferecem prática nos tópicos com questões classificadas. A revisão audiovisual permanece pendente. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
 
 ## Estado do projeto
+
+[Geografia do ENEM 2026](research/enem/geografia-2026.md) está disponível em `/enem/geografia/` com 16 eixos, 83 tópicos e progresso local. As 36 unidades vinculadas incluem as cinco que faltavam para cobrir as 48 de Humanas. Consulte o [relatório 13A](docs/reports/13a-geografia.md), o [roteiro de pesquisa](research/enem/13a-topicos.md), o [JSON](research/enem/13a-topicos.json) e o [esquema de candidatas](research/enem/13a-candidatas.schema.json). Aulas e classificação de exercícios de Geografia continuam pendentes.
 
 [História do ENEM 2026](research/enem/historia-2026.md) está disponível em `/enem/historia/` com 19 eixos, 100 tópicos e progresso local. A [auditoria de Humanas](docs/reports/12a-historia.md) identificou 48 unidades compartilháveis, 43 com recorte histórico. A [curadoria](research/enem/12c-materiais.md) indica 183 vídeos em 99 tópicos e uma leitura do Iphan. A [triagem de Humanas](research/enem/12d-questoes.md) indexa 225 itens, com 76 elegíveis em História e cinco [listas referenciais](docs/reports/12e-listas-historia.md). Veja as [limitações da revisão](docs/reports/12cde-historia.md).
 

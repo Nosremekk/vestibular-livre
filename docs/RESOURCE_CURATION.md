@@ -85,3 +85,25 @@ O mesmo vídeo pode ser adequado para um tópico e insuficientemente documentado
 - Registrar no parecer os trechos ou capítulos sustentados pelas fontes, possíveis anacronismos, lacunas e divergências. Se os metadados não permitirem julgar o tratamento de uma controvérsia, reservar para revisão antes de indicar.
 
 Na [curadoria de História](../research/enem/12c-materiais.md), os títulos sustentam a escolha de recortes para estudo. Antes de confirmar suficiência, conferir como a aula utiliza documentos, contextualiza sujeitos e distingue interpretações historiográficas. A fala de uma instituição sobre sua própria trajetória também é uma fonte situada. Registrar a perspectiva e confrontá-la com outras evidências.
+
+## Geografia e dados variáveis
+
+Na [pesquisa de Geografia](../research/enem/13a-topicos.md), registre o trecho que sustenta o objetivo espacial. Identifique autor do mapa, título, fonte, data, área, legenda e escala pertinente. Verifique projeção e unidade quando afetarem a conclusão. Em disputas territoriais, distinga fronteira reconhecida, reivindicação e controle efetivo. Informe o critério da representação e confronte documentos de procedências distintas.
+
+| Uso da informação | Evidência e manutenção |
+| --- | --- |
+| Fundamento conceitual | Verificar definição, mecanismo e limites do modelo. Rever se a metodologia ou a referência curricular mudar. |
+| Exemplo histórico | Datar o acontecimento e usar a malha territorial da época. Conservar a data quando a série for atualizada. |
+| Conjuntura | Registrar a data de corte e a fonte primária. Reconferir antes de publicar, após mudança relevante e a cada edição. Em caso de dúvida, restringir ao contexto datado. |
+| Indicador | Registrar instituição, tabela ou relatório, URL, período de referência, publicação, consulta, unidade, base territorial e denominador. Conferir revisões quando sair a próxima edição da série. Não concatenar séries com critérios incompatíveis. |
+
+Canais oficiais para a verificação futura, sem ingestão automática de dados ou inclusão de materiais nesta etapa:
+
+- [IBGE](https://www.ibge.gov.br/) e [SIDRA](https://sidra.ibge.gov.br/) para população, migrações, regiões, indústria e agropecuária. Conferir o período censitário, amostragem e mudanças de limites.
+- [INPE](https://terrabrasilis.dpi.inpe.br/) para monitoramento ambiental. Distinguir alertas de desmatamento de estimativas anuais consolidadas.
+- [ANA](https://www.gov.br/ana/pt-br) para bacias, disponibilidade e usos da água. Identificar estação, intervalo e unidade das vazões.
+- [EPE](https://www.epe.gov.br/) para o Balanço Energético Nacional. Separar ano de publicação de ano-base e matriz elétrica de energética.
+- [Ipea](https://www.ipea.gov.br/) e [Comex Stat](https://comexstat.mdic.gov.br/) para desigualdades, desenvolvimento regional e comércio. Distinguir valores nominais, reais e volume físico.
+- [ONU](https://data.un.org/) e [Banco Mundial](https://data.worldbank.org/) para comparações internacionais. Conferir definição de país, cobertura e datas. Para geopolítica, consultar os [documentos da ONU](https://docs.un.org/) e datar resoluções e acordos.
+
+Se o conceito continua válido e o dado envelheceu, delimite o exemplo no parecer. Se a conclusão depende de um dado apresentado como atual e já superado, suspenda a indicação até revisão. Registrar a decisão na pesquisa e reaplicar os mesmos critérios aos capítulos reaproveitados.
