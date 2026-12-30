@@ -4,6 +4,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
+from scripts.audit.enem_filosofia import conferir_fila
 from scripts.audit.enem_geografia import fila
 from scripts.audit.questoes_enem import classificar, extrair
 
@@ -31,6 +32,16 @@ class Humanas(unittest.TestCase):
                 extrair(2026, pv, gb, "natureza")
             with self.assertRaises(ValueError):
                 classificar(dict(disciplinas=["fisica"], motivo="Teste"), "humanas")
+
+    def test_recorte_preliminar_de_filosofia(self):
+        raiz = Path(__file__).resolve().parents[1]
+        dados = json.loads((raiz / "data/catalogo.json").read_text())
+        conferir_fila(dados)
+        # Uma chave trocada, mesmo válida para outro item, deve invalidar a fila.
+        chave = next(g for g in dados["gabaritos"] if g["questao"] == "enem-2022-regular-dia1-azul-47")
+        chave["resposta"] = "A" if chave["resposta"] != "A" else "B"
+        with self.assertRaisesRegex(ValueError, chave["questao"]):
+            conferir_fila(dados)
 
     def test_inventario_humanas(self):
         raiz = Path(__file__).resolve().parents[1]
