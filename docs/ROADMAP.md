@@ -87,4 +87,8 @@ A [consolidação](reports/13cde-geografia.md) incorpora a pesquisa externa com 
 
 ## 14A — Currículo de Filosofia
 
-A [auditoria](reports/14a-filosofia.md) organiza 53 tópicos em 11 eixos. Dos 53, 27 são complementos do projeto. A [triagem preliminar](../research/enem/14a-questoes.json) separa 47 itens para análise futura sem alterar a prática. A próxima etapa é a pesquisa externa de aulas pelo [roteiro 14A](../research/enem/14a-topicos.md), seguindo os [critérios filosóficos](RESOURCE_CURATION.md#filosofia-e-leitura-de-argumentos).
+A [auditoria](reports/14a-filosofia.md) organiza 53 tópicos em 11 eixos. Dos 53, 27 são complementos do projeto. A [triagem preliminar](../research/enem/14a-questoes.json) separa 47 itens antes da classificação. A pesquisa externa seguiu o [roteiro 14A](../research/enem/14a-topicos.md) e os [critérios filosóficos](RESOURCE_CURATION.md#filosofia-e-leitura-de-argumentos).
+
+## 14B a 14E — Curadoria, questões e listas de Filosofia
+
+A [consolidação](reports/14cde-filosofia.md) oferece materiais nos 53 tópicos, 39 questões com secundários e quatro listas. Revisar os 13 tópicos sem aula principal, as 27 candidatas pendentes e os limites dos oito itens sem vínculo. A reprodução dos vídeos e a revisão conceitual integral seguem em aberto.

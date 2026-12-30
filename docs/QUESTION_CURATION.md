@@ -98,3 +98,7 @@ Na [triagem de Humanas](../research/enem/12d-questoes.md), registrar por ID o co
 O parâmetro opcional `--pareceres` aceita por ID `disciplinas` e `motivo`. Usar os rótulos de triagem `historia`, `geografia`, `filosofia` e `sociologia`, sem criar currículos. Exigir justificativa para cada disciplina indispensável. Sem evidência, deixar o item pendente. Conservar um único ID, documento e gabarito por item, com pareceres locais de espera curricular ou ambiguidade. Na classificação futura, preservar os vínculos anteriores, deduplicar por ID e manter pendências e anulações fora da prática correspondente.
 
 A [revisão geográfica](../research/enem/13d-distribuicao.md) distingue o uso de um mapa como suporte do domínio de leitura espacial pedido na resposta. Registrar o primeiro tema local mesmo quando a classificação anterior tem precedência no catálogo. Ao conferir o banco, comparar os pareceres por ID com o recorte inicial, sem recalcular retroativamente o estado daquela fila.
+
+### Leitura de argumentos em Filosofia
+
+Identifique a distinção ou inferência necessária para escolher a alternativa e confronte-a com o escopo do tópico. O nome do autor e o contexto histórico isolados são insuficientes. Nos [pareceres 14D](../research/enem/14d-distribuicao.md), o recorte filosófico pode entrar como secundário sem reescrever a justificativa de História. Preserve no inventário os limites de tradução e as simplificações das alternativas, mesmo quando a chave oficial é inequívoca.

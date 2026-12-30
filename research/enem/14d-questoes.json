@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "enem-2022-regular-dia1-azul-47",
+    "ano": 2022,
+    "numero": 47,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-47-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-47",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-linguagem",
+    "secundarios": [],
+    "justificativa": "A inteligibilidade recíproca permite construir sentido no uso público da palavra e constituir vínculos sociais.",
+    "ambiguidade": "A relação é com uso e sentido partilhado em Arendt. Não atribuir a ela a teoria de Wittgenstein.",
+    "principalNoCatalogo": "filosofia-linguagem",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-57",
+    "ano": 2022,
+    "numero": 57,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-57-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-57",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-poder",
+    "secundarios": [],
+    "justificativa": "O contraste entre exclusão e distribuição vigiada dos corpos permite reconhecer a disciplina como forma de controle.",
+    "ambiguidade": "A organização social é o contexto compartilhado. A chave exige identificar o mecanismo de poder.",
+    "principalNoCatalogo": "filosofia-poder",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-71",
+    "ano": 2022,
+    "numero": 71,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-71-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-71",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-estado",
+    "secundarios": [
+      "filosofia-democracia"
+    ],
+    "justificativa": "Eliminar eleições retira uma garantia contra o arbítrio. É preciso aplicar a limitação legal da autoridade ao mecanismo de representação.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "filosofia-estado",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-80",
+    "ano": 2022,
+    "numero": 80,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-80-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-80",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "filosofia",
+      "historia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-socrates",
+    "secundarios": [],
+    "justificativa": "A importância da palavra na deliberação pública explica a demanda por ensino sofístico da retórica.",
+    "ambiguidade": "Mantém a cidadania antiga em História. Em Filosofia interessa a finalidade da formação discursiva.",
+    "principalNoCatalogo": "historia-cidadania-antiga",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-84",
+    "ano": 2022,
+    "numero": 84,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-84-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-84",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-arte",
+    "secundarios": [],
+    "justificativa": "A aproximação entre percepção, pintura e cinema atribui à imagem uma função cognitiva, além da reprodução visual.",
+    "ambiguidade": "O recorte é a relação entre representação e conhecimento. Não se trata de empirismo moderno nem de atribuir os textos a Aristóteles.",
+    "principalNoCatalogo": "filosofia-arte",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-86",
+    "ano": 2022,
+    "numero": 86,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-86-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-86",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-principios",
+    "secundarios": [],
+    "justificativa": "O problema da origem e das mudanças do cosmos é reconhecido na composição e separação dos elementos em Empédocles.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "filosofia-principios",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-88",
+    "ano": 2022,
+    "numero": 88,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-88-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-88",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-helenismo",
+    "secundarios": [],
+    "justificativa": "A atitude de Basso diante da morte ilustra o governo estoico das paixões, sem exigir insensibilidade.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "filosofia-helenismo",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-52",
+    "ano": 2023,
+    "numero": 52,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-52-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-52",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-liberdade",
+    "secundarios": [],
+    "justificativa": "A negação de uma determinação absoluta torna possível responder pela ação e participar da transformação social.",
+    "ambiguidade": "A educação é o contexto da argumentação de Freire sobre responsabilidade.",
+    "principalNoCatalogo": "filosofia-liberdade",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-54",
+    "ano": 2023,
+    "numero": 54,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-54-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-54",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-duvida",
+    "secundarios": [],
+    "justificativa": "A explicação incorporada da raiva contrasta com a distinção cartesiana entre pensamento e extensão.",
+    "ambiguidade": "O ponto de contato é o dualismo mente-corpo, não uma questão sobre as etapas da dúvida.",
+    "principalNoCatalogo": "filosofia-duvida",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-55",
+    "ano": 2023,
+    "numero": 55,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-55-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-55",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-industria",
+    "secundarios": [],
+    "justificativa": "O lazer reproduz a organização do trabalho porque os bens culturais obedecem ao mesmo processo produtivo.",
+    "ambiguidade": "O uso social do tempo é o contexto. O nexo exigido é a crítica à produção industrial da cultura.",
+    "principalNoCatalogo": "filosofia-industria",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-57",
+    "ano": 2023,
+    "numero": 57,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-57-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-57",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-liberdade",
+    "secundarios": [],
+    "justificativa": "A legitimidade de recusar perdão pressupõe escolha livre de quem o concede. O pedido não constitui uma obrigação de perdoar.",
+    "ambiguidade": "Trata de autonomia interpessoal em Ricoeur, sem exigir a teoria kantiana.",
+    "principalNoCatalogo": "filosofia-liberdade",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-69",
+    "ano": 2023,
+    "numero": 69,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-69-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-69",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "sociologia",
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-direitos",
+    "secundarios": [],
+    "justificativa": "A perseguição das magistradas exige reconhecer a negação da dignidade protegida pelos direitos humanos.",
+    "ambiguidade": "O gênero situa a desigualdade. O objeto da resposta é a violação normativa.",
+    "principalNoCatalogo": "filosofia-direitos",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-79",
+    "ano": 2023,
+    "numero": 79,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-79-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-79",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-existencia",
+    "secundarios": [],
+    "justificativa": "Fechar antecipadamente as possibilidades de ação contraria a capacidade sartreana de ultrapassar a situação dada.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "filosofia-existencia",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-81",
+    "ano": 2023,
+    "numero": 81,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-81-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-81",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "pendente",
+    "principal": null,
+    "secundarios": [],
+    "justificativa": "A repartição social de ilegalismos determina tratamentos judiciais diferenciados.",
+    "ambiguidade": "Vigilância e exame disciplinar não explicam por si a gestão seletiva das ilegalidades. O autor comum não basta.",
+    "principalNoCatalogo": null,
+    "elegivelComSecundarios": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-88",
+    "ano": 2023,
+    "numero": 88,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-88-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-88",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-moral",
+    "secundarios": [],
+    "justificativa": "O dumping aplica ao comércio o critério de condenação da busca de vantagem que abandona normas de convivência.",
+    "ambiguidade": "O reconhecimento da prática comercial é necessário, mas não basta sem avaliar a regra usada.",
+    "principalNoCatalogo": "filosofia-moral",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-90",
+    "ano": 2023,
+    "numero": 90,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-90-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-90",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-socrates",
+    "secundarios": [],
+    "justificativa": "O emprego instrumental de fórmulas para obter adesão aproxima o narrador da persuasão sofística.",
+    "ambiguidade": "O enunciado recorta uma técnica, sem caracterizar toda a sofística.",
+    "principalNoCatalogo": "filosofia-socrates",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-54",
+    "ano": 2024,
+    "numero": 54,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-54-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-54",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "pendente",
+    "principal": null,
+    "secundarios": [],
+    "justificativa": "A identidade social leva o ouvinte a diminuir indevidamente a credibilidade de quem testemunha.",
+    "ambiguidade": "Injustiça testemunhal em Fricker é mais específica que crença justificada ou pensamento negro brasileiro.",
+    "principalNoCatalogo": null,
+    "elegivelComSecundarios": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-55",
+    "ano": 2024,
+    "numero": 55,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-55-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-55",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-duvida",
+    "secundarios": [],
+    "justificativa": "A possibilidade de a alma deixar o corpo requer reconhecer a oposição entre realidades corporal e mental.",
+    "ambiguidade": "Analogia com a distinção mente-corpo do tópico. O trecho não autoriza atribuir a tese a Descartes.",
+    "principalNoCatalogo": "filosofia-duvida",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-58",
+    "ano": 2024,
+    "numero": 58,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-58-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-58",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-virtudes",
+    "secundarios": [],
+    "justificativa": "A conexão entre felicidade e exercício reiterado de disposições virtuosas aponta para o aperfeiçoamento da conduta.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "filosofia-virtudes",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-61",
+    "ano": 2024,
+    "numero": 61,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-61-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-61",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-existencia",
+    "secundarios": [],
+    "justificativa": "A experiência em primeira pessoa de um futuro interrompido permite distinguir finitude de simples insatisfação.",
+    "ambiguidade": "É leitura de um limite da existência situada. Não há exigência de uma doutrina específica sobre a morte.",
+    "principalNoCatalogo": "filosofia-existencia",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-62",
+    "ano": 2024,
+    "numero": 62,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-62-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-62",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "pendente",
+    "principal": null,
+    "secundarios": [],
+    "justificativa": "Os textos divergem quanto à relação entre significado dos enunciados e conhecimento dos fatos.",
+    "ambiguidade": "A oposição entre Quine e o critério empirista de significação excede os jogos de linguagem e o empirismo de Locke e Hume.",
+    "principalNoCatalogo": null,
+    "elegivelComSecundarios": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-69",
+    "ano": 2024,
+    "numero": 69,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-69-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-69",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "historia",
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-revolucoes",
+    "secundarios": [],
+    "justificativa": "A crítica da educação feminina interroga a distância entre igualdade proclamada e participação efetiva das mulheres.",
+    "ambiguidade": "Mantém o enquadramento histórico. Wollstonecraft permite discutir a exclusão sem confundir seu texto com o de Gouges.",
+    "principalNoCatalogo": "historia-genero",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-72",
+    "ano": 2024,
+    "numero": 72,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-72-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-72",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "pendente",
+    "principal": null,
+    "secundarios": [],
+    "justificativa": "A assimetria de vulnerabilidade fundamenta obrigações de proteção e valorização na relação com outra pessoa.",
+    "ambiguidade": "Ética do cuidado não se reduz à distribuição de tecnologia em saúde nem à ética das virtudes.",
+    "principalNoCatalogo": null,
+    "elegivelComSecundarios": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-76",
+    "ano": 2024,
+    "numero": 76,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-76-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-76",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "pendente",
+    "principal": null,
+    "secundarios": [],
+    "justificativa": "Conexões múltiplas e não hierárquicas permitem reconhecer a pluralidade de interações.",
+    "ambiguidade": "Rizoma é um conceito específico. A metáfora de rede não torna o item uma questão de esfera pública digital.",
+    "principalNoCatalogo": null,
+    "elegivelComSecundarios": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-78",
+    "ano": 2024,
+    "numero": 78,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-78-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-78",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-dever",
+    "secundarios": [],
+    "justificativa": "A generalização de uma regra de conduta orienta a identificação do imperativo categórico entre as opções.",
+    "ambiguidade": "A aproximação proposta pela prova não estabelece identidade irrestrita entre regra de ouro e universalização kantiana.",
+    "principalNoCatalogo": "filosofia-dever",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-82",
+    "ano": 2024,
+    "numero": 82,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-82-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-82",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-logica",
+    "secundarios": [
+      "filosofia-experiencia"
+    ],
+    "justificativa": "A repetição de casos particulares sustenta uma conclusão geral falível. A expectativa formada pelo hábito evidencia o limite dessa inferência.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "filosofia-logica",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-87",
+    "ano": 2024,
+    "numero": 87,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-87-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-87",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-democracia",
+    "secundarios": [
+      "filosofia-estado"
+    ],
+    "justificativa": "Localizar a titularidade do poder na coletividade permite reconhecer a soberania popular e distingui-la da extensão da autoridade.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "filosofia-democracia",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-48",
+    "ano": 2025,
+    "numero": 48,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-48-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-48",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-socrates",
+    "secundarios": [],
+    "justificativa": "A oposição entre eloquência persuasiva e reflexão permite reconhecer a analogia com a crítica platônica à retórica sofística.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "filosofia-socrates",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-50",
+    "ano": 2025,
+    "numero": 50,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-50-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-50",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-estado",
+    "secundarios": [],
+    "justificativa": "Distinguir validade jurídica e legitimidade permite reconhecer a desobediência civil como ação justa possível.",
+    "ambiguidade": "Não se infere que toda recusa de uma norma seja justa.",
+    "principalNoCatalogo": "filosofia-estado",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-55",
+    "ano": 2025,
+    "numero": 55,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-55-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-55",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-poder",
+    "secundarios": [],
+    "justificativa": "A convergência de técnicas dispersas em vários espaços caracteriza a capilaridade do controle disciplinar.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "filosofia-poder",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-60",
+    "ano": 2025,
+    "numero": 60,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-60-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-60",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-moral",
+    "secundarios": [],
+    "justificativa": "O argumento associa a busca de lucro à responsabilidade diante dos demais, distinguindo interesse econômico de critério ético.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "filosofia-moral",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-61",
+    "ano": 2025,
+    "numero": 61,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-61-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-61",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-aristoteles",
+    "secundarios": [],
+    "justificativa": "A classificação exige combinar quantos governam e a orientação ao bem comum.",
+    "ambiguidade": "Preservar E do gabarito. A nomenclatura clássica simplificada do item não reproduz a distinção aristotélica estrita entre politeia e democracia.",
+    "principalNoCatalogo": "filosofia-aristoteles",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-62",
+    "ano": 2025,
+    "numero": 62,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-62-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-62",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "estado": "pendente",
+    "principal": null,
+    "secundarios": [],
+    "justificativa": "O diagnóstico de insatisfação dá lugar à imaginação de alternativas de organização coletiva.",
+    "ambiguidade": "Não há recorte de utopia e imaginação política. Crítica social genérica não autoriza vincular o texto a Marx.",
+    "principalNoCatalogo": null,
+    "elegivelComSecundarios": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-65",
+    "ano": 2025,
+    "numero": 65,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-65-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-65",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-moral",
+    "secundarios": [],
+    "justificativa": "Reconhecer o bem alheio como motivo da ação distingue a avaliação altruísta de outras orientações morais.",
+    "ambiguidade": "Não se exige cálculo de utilidade ou uma teoria geral do altruísmo.",
+    "principalNoCatalogo": "filosofia-moral",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-66",
+    "ano": 2025,
+    "numero": 66,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-66-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-66",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "estado": "pendente",
+    "principal": null,
+    "secundarios": [],
+    "justificativa": "A integração pelo consumo e pela satisfação das necessidades enfraquece a capacidade de oposição.",
+    "ambiguidade": "A unidimensionalidade de Marcuse não equivale a indústria cultural ou organização técnica do trabalho.",
+    "principalNoCatalogo": null,
+    "elegivelComSecundarios": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-72",
+    "ano": 2025,
+    "numero": 72,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-72-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-72",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-principios",
+    "secundarios": [],
+    "justificativa": "As oposições nos fragmentos de Heráclito expressam pares em tensão no cosmos.",
+    "ambiguidade": "Conservar D. A referência a dicotomias não implica dois mundos independentes nem uma dialética moderna.",
+    "principalNoCatalogo": "filosofia-principios",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-76",
+    "ano": 2025,
+    "numero": 76,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-76-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-76",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-direitos",
+    "secundarios": [],
+    "justificativa": "A variação histórica do catálogo de direitos fundamenta a leitura das garantias como convenções coletivas.",
+    "ambiguidade": "Reconhecimento variável não resolve por si a questão da validade universal.",
+    "principalNoCatalogo": "filosofia-direitos",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-79",
+    "ano": 2025,
+    "numero": 79,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-79-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-79",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-utilidade",
+    "secundarios": [],
+    "justificativa": "A pena é um meio avaliado pelos efeitos sobre a felicidade social. O critério é consequencial e não mera obediência à regra.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "filosofia-utilidade",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-82",
+    "ano": 2025,
+    "numero": 82,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-82-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-82",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-platao",
+    "secundarios": [],
+    "justificativa": "O ordenamento da cidade pelo bem comum requer qualidades morais de quem exerce o poder, vinculando governo e ética.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "filosofia-platao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-48",
+    "ano": 2026,
+    "numero": 48,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        20,
+        21
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-48-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-48",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-principios",
+    "secundarios": [],
+    "justificativa": "A investigação da natureza fornece o termo comum entre os viajantes do texto de apoio e os primeiros filósofos gregos.",
+    "ambiguidade": "Ler também a página 20. A comparação não equipara o método moderno às cosmologias antigas.",
+    "principalNoCatalogo": "filosofia-principios",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-51",
+    "ano": 2026,
+    "numero": 51,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-51-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-51",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-contrato",
+    "secundarios": [
+      "filosofia-estado"
+    ],
+    "justificativa": "As diferentes condições de submissão e consentimento exigem identificar o fundamento da autoridade soberana.",
+    "ambiguidade": "A conclusão comum sobre legitimidade não torna idênticos os modelos de pacto.",
+    "principalNoCatalogo": "filosofia-contrato",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-54",
+    "ano": 2026,
+    "numero": 54,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-54-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-54",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-moral",
+    "secundarios": [],
+    "justificativa": "A ridicularização funciona como juízo público de reprovação da conduta do governante.",
+    "ambiguidade": "A sátira é veículo da avaliação ética. Não se exige uma teoria do belo.",
+    "principalNoCatalogo": "filosofia-moral",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-59",
+    "ano": 2026,
+    "numero": 59,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-59-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-59",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-helenismo",
+    "secundarios": [],
+    "justificativa": "A preparação para a perda converte a reflexão em orientação prática para a vida, característica da terapia helenística.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "filosofia-helenismo",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-69",
+    "ano": 2026,
+    "numero": 69,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-69-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-69",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "historia",
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-totalitarismo",
+    "secundarios": [
+      "filosofia-liberdade"
+    ],
+    "justificativa": "O testemunho exige reconhecer a responsabilidade do perpetrador pela própria ação como condição de reconstrução moral.",
+    "ambiguidade": "História preserva o testemunho do nazismo. A posição de Améry não é tratada como aplicação literal de Arendt.",
+    "principalNoCatalogo": "historia-memoria",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-71",
+    "ano": 2026,
+    "numero": 71,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-71-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-71",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-liberdade",
+    "secundarios": [],
+    "justificativa": "A possibilidade de agir de modos distintos sustenta a atribuição de responsabilidade nos dilemas apresentados.",
+    "ambiguidade": "O exemplo genético não exige classificar o item por bioética nem por Biologia.",
+    "principalNoCatalogo": "filosofia-liberdade",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-77",
+    "ano": 2026,
+    "numero": 77,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-77-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-77",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "filosofia-liberdade",
+    "secundarios": [
+      "filosofia-virtudes"
+    ],
+    "justificativa": "A possibilidade de agir ou abster-se fundamenta a imputação da escolha voluntária no exercício da virtude em Aristóteles.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "filosofia-liberdade",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-85",
+    "ano": 2026,
+    "numero": 85,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-85-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-85",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "filosofia",
+      "geografia"
+    ],
+    "estado": "pendente",
+    "principal": null,
+    "secundarios": [],
+    "justificativa": "A crítica à moradia padronizada depende da oposição entre organização racional e experiência íntima da casa.",
+    "ambiguidade": "A poética do habitar em Bachelard extrapola a descrição geral da existência. Preservar também a pendência em Geografia.",
+    "principalNoCatalogo": null,
+    "elegivelComSecundarios": false
+  }
+]

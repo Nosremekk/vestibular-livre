@@ -2,7 +2,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
   gap: var(--respiro);
-  margin-block: var(--xxl);
+  margin-block: var(--xl) var(--xxl);
 }
 #montagem :is(aside, form) { border-top: var(--regua); }
 #montagem h2 { padding-block: var(--lg); }
@@ -76,7 +76,7 @@
 #respostas p { margin-top: var(--md); }
 .impressao { display: none; }
 @media screen and (max-width: 54rem) {
-  #montagem .colunas { grid-template-columns: minmax(0, 1fr); margin-top: var(--xl); }
+  #montagem .colunas { grid-template-columns: minmax(0, 1fr); }
 }
 @media screen and (max-width: 36rem) {
   #montagem :is(.ajustes, .opcoes) { grid-template-columns: minmax(0, 1fr); }
@@ -86,8 +86,8 @@
   #questoes div:last-child { grid-column: 2; text-align: left; margin-top: var(--sm); }
 }
 @media screen and (max-width: 24rem) {
-  #montagem .colunas { margin-top: var(--md); }
-  #montagem .par { grid-template-columns: minmax(0, 1fr); gap: var(--xs); margin-bottom: var(--sm); }
+  #montagem .colunas { margin-top: var(--xs); }
+  #montagem .par { grid-template-columns: minmax(0, 1fr); gap: 0; margin-bottom: 0; }
   #montagem .par fieldset:first-child legend {
     float: left;
     display: flex;
@@ -100,8 +100,8 @@
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
   }
   #montagem details summary { padding-block: var(--sm); }
-  #montagem .topo h2 { padding-block: var(--md); }
-  #montagem .gerar { padding-top: var(--sm); }
+  #montagem .topo h2 { padding-block: var(--xs); }
+  #montagem .gerar { padding-top: 0; }
   #montagem li { gap: var(--sm); }
   #montagem a[download] svg { display: none; }
 }

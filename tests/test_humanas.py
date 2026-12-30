@@ -57,6 +57,11 @@ class Humanas(unittest.TestCase):
         self.assertEqual(len(fila_geo), 80)
         self.assertEqual(set(geografia), {q["id"] for q in fila(dados)})
         self.assertEqual(sum(q["elegivelComSecundarios"] for q in fila_geo), 78)
+        fila_filo = json.loads((raiz / "research/enem/14d-questoes.json").read_text())
+        filosofia = {q["id"]: q for q in fila_filo}
+        self.assertEqual(len(fila_filo), 47)
+        self.assertEqual(set(filosofia), {q["id"] for q in json.loads((raiz / "research/enem/14a-questoes.json").read_text())})
+        self.assertEqual(sum(q["elegivelComSecundarios"] for q in fila_filo), 39)
         colunas = {
             2022: "DEABEEDAEBAAECBECBABCDDAAADBCEDAEACDBBCDCBECA",
             2023: "CDAEECABAACEAADECBDAABCDCABADCDEABAABCDDEBADB",
@@ -88,8 +93,23 @@ class Humanas(unittest.TestCase):
                 temas = [c["principal"], *c["secundarios"]] if c["estado"] == "classificada" else []
                 for tema in temas:
                     self.assertIn(disciplinas[tema], triagem["disciplinas"])
-                    self.assertIn(disciplinas[tema], ("historia", "geografia"))
+                    self.assertIn(disciplinas[tema], ("historia", "geografia", "filosofia"))
                     self.assertTrue(tema.startswith(disciplinas[tema] + "-"))
+                filo = filosofia.get(id_)
+                if filo:
+                    self.assertEqual(filo["disciplinas"], triagem["disciplinas"])
+                    self.assertEqual(filo["fonte"], item["fonte"])
+                    self.assertEqual(filo["gabarito"], chaves[id_])
+                    self.assertEqual(filo["estado"], c["estado"])
+                    self.assertEqual(filo["principalNoCatalogo"], c.get("principal"))
+                    self.assertEqual(filo["elegivelComSecundarios"], bool(filo["principal"]))
+                    vinculos = [filo["principal"], *filo["secundarios"]] if filo["principal"] else []
+                    self.assertEqual([t for t in temas if disciplinas[t] == "filosofia"], vinculos)
+                    self.assertTrue(filo["justificativa"])
+                    if not vinculos:
+                        self.assertTrue(filo["ambiguidade"])
+                    elif "historia" not in triagem["disciplinas"]:
+                        self.assertIn(filo["justificativa"], c["justificativa"])
                 if geo:
                     self.assertEqual(geo["disciplinas"], triagem["disciplinas"])
                     self.assertEqual(geo["fonte"], item["fonte"])
@@ -107,8 +127,8 @@ class Humanas(unittest.TestCase):
                     self.assertIn("historia", triagem["disciplinas"])
                     self.assertEqual(disciplinas[c["principal"]], "historia")
                 elif temas:
-                    self.assertTrue(geo)
-                    self.assertEqual(disciplinas[c["principal"]], "geografia")
+                    self.assertTrue(geo or filo)
+                    self.assertEqual(disciplinas[c["principal"]], "geografia" if geo else "filosofia")
                     self.assertEqual(parecer["revisao"], "aguardando-curriculo")
                 elif "historia" in triagem["disciplinas"]:
                     self.assertEqual(parecer["revisao"], "ambigua")

@@ -61,7 +61,7 @@ test('cada parecer reconcilia a candidata, todos os vínculos e uma única publi
       publicacao: 'documentada-externamente', reproducao: 'pendente',
     })
     const originais = aula.associacoes.filter(a =>
-      !a.topico.startsWith('geografia-') && a.topico !== 'historia-cidade-industrial')
+      !a.topico.startsWith('geografia-') && !a.topico.startsWith('filosofia-') && a.topico !== 'historia-cidade-industrial')
     assert.deepEqual(originais, aceitas.map(a => ({
       topico: a.topico, prioridade: 'prioridade' in a ? a.prioridade : undefined, justificativa: a.motivo,
     })))

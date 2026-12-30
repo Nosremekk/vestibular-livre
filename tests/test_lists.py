@@ -127,19 +127,20 @@ class TestListas(unittest.TestCase):
 
     def test_sorteio_completo(self):
         lista, = selecionar({"ordem": "aleatoria"})
-        self.assertEqual(len({q["id"] for q in lista["questoes"]}), 577)
+        self.assertEqual(len({q["id"] for q in lista["questoes"]}), 613)
         self.assertGreater(self.conferir(lista, "comentado"), 2)
 
     def test_lista_mista_sem_repetir_vinculos_interdisciplinares(self):
         lista, = selecionar({
-            "disciplinas": ["matematica", "fisica", "quimica", "biologia", "historia", "geografia"],
+            "disciplinas": ["matematica", "fisica", "quimica", "biologia", "historia", "geografia", "filosofia"],
             "topicos": ["areas", "fisica-gases", "quimica-rendimento", "quimica-energia-nuclear",
                         "quimica-redox", "biologia-respiracao", "biologia-digestao", "historia-fontes", "historia-memoria",
-                        "historia-borracha", "geografia-politicas", "geografia-escala"],
+                        "historia-cidadania-antiga", "filosofia-socrates", "historia-borracha", "geografia-politicas", "geografia-escala"],
             "secundarios": True,
         })
         ids = [item["id"] for item in lista["questoes"]]
         self.assertEqual(len(ids), len(set(ids)))
+        self.assertEqual(ids.count("enem-2022-regular-dia1-azul-80"), 1)
         self.assertEqual(ids.count("enem-2022-regular-dia1-azul-50"), 1)
         self.assertIn("enem-2022-regular-dia1-azul-78", ids)
         self.assertEqual(ids.count("enem-2026-regular-dia1-azul-49"), 1)

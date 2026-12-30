@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
+import { filtrar } from '../src/lib/listas.ts'
 import roteiro from '../research/enem/14a-topicos.json' with { type: 'json' }
 import fila from '../research/enem/14a-questoes.json' with { type: 'json' }
 import { coberturaDocumental } from '../src/lib/catalogo.ts'
@@ -53,11 +54,22 @@ test('o roteiro 14A reproduz navegação, contexto, evidências e possibilidades
   }
 })
 
-test('fila preliminar mantém os itens de História sem abrir prática de Filosofia', () => {
+test('preserva a fila preliminar e deduplica o recorte de Filosofia com História', () => {
   const banco = montarBanco(catalogo)
-  const ativos = new Set(banco.questoes.map(q => q.id))
+  const consultar = (disciplinas: string[], secundarios = true) =>
+    filtrar(banco, { disciplinas, secundarios }).map(q => q.id)
+  const ativos = new Set(consultar(banco.disciplinas.map(d => d.id).filter(id => id !== 'filosofia')))
   assert.equal(ativos.size, 577)
-  assert.ok(!banco.disciplinas.some(d => d.id === 'filosofia'))
+  const principais = consultar(['filosofia'], false)
+  const todos = consultar(['filosofia'])
+  assert.equal(principais.length, 36)
+  assert.equal(todos.length, 39)
+  assert.ok(todos.every(id => fila.some(q => q.id === id)))
+  assert.equal(todos.filter(id => ativos.has(id)).length, 3)
+  assert.deepEqual(new Set([...ativos, ...todos]), new Set(banco.questoes.map(q => q.id)))
+  const combinados = consultar(['historia', 'filosofia'])
+  assert.equal(combinados.length, 112)
+  assert.deepEqual(new Set(combinados), new Set([...consultar(['historia']), ...todos]))
   assert.equal(new Set(fila.map(q => q.id)).size, 47)
   assert.equal(fila.filter(q => q.disciplinas.length === 1).length, 37)
   assert.equal(fila.filter(q => ativos.has(q.id)).length, 3)
