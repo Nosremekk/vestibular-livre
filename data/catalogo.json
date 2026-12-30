@@ -64063,6 +64063,62 @@
         "enem-2026-regular-dia1-azul-53",
         "enem-2026-regular-dia1-azul-74"
       ]
+    },
+    {
+      "id": "filosofia-antiga",
+      "nome": "Filosofia antiga e vida pública",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-86",
+        "enem-2025-regular-dia1-azul-72",
+        "enem-2026-regular-dia1-azul-48",
+        "enem-2023-regular-dia1-azul-90",
+        "enem-2025-regular-dia1-azul-48",
+        "enem-2025-regular-dia1-azul-82",
+        "enem-2025-regular-dia1-azul-61",
+        "enem-2022-regular-dia1-azul-88"
+      ]
+    },
+    {
+      "id": "filosofia-experiencia",
+      "nome": "Conhecimento, linguagem e experiência",
+      "questoes": [
+        "enem-2024-regular-dia1-azul-82",
+        "enem-2023-regular-dia1-azul-54",
+        "enem-2024-regular-dia1-azul-55",
+        "enem-2022-regular-dia1-azul-84",
+        "enem-2022-regular-dia1-azul-47",
+        "enem-2023-regular-dia1-azul-55",
+        "enem-2023-regular-dia1-azul-79",
+        "enem-2024-regular-dia1-azul-61"
+      ]
+    },
+    {
+      "id": "filosofia-etica",
+      "nome": "Ética, liberdade e responsabilidade",
+      "questoes": [
+        "enem-2024-regular-dia1-azul-58",
+        "enem-2026-regular-dia1-azul-77",
+        "enem-2026-regular-dia1-azul-71",
+        "enem-2023-regular-dia1-azul-52",
+        "enem-2023-regular-dia1-azul-57",
+        "enem-2024-regular-dia1-azul-78",
+        "enem-2025-regular-dia1-azul-79",
+        "enem-2025-regular-dia1-azul-65"
+      ]
+    },
+    {
+      "id": "filosofia-politica",
+      "nome": "Legitimidade, direitos e poder",
+      "questoes": [
+        "enem-2026-regular-dia1-azul-51",
+        "enem-2024-regular-dia1-azul-87",
+        "enem-2022-regular-dia1-azul-71",
+        "enem-2025-regular-dia1-azul-50",
+        "enem-2025-regular-dia1-azul-76",
+        "enem-2023-regular-dia1-azul-69",
+        "enem-2022-regular-dia1-azul-57",
+        "enem-2025-regular-dia1-azul-55"
+      ]
     }
   ],
   "revisoesMateriais": [
