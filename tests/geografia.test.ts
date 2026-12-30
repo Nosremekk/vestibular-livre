@@ -3,6 +3,7 @@ import test from 'node:test'
 import roteiro from '../research/enem/13a-topicos.json' with { type: 'json' }
 import { coberturaDocumental } from '../src/lib/catalogo.ts'
 import { catalogo, exames } from '../src/lib/navegacao.ts'
+import { filtrar } from '../src/lib/listas.ts'
 import { montarBanco } from '../src/lib/pratica.ts'
 
 const disciplina = exames.find(e => e.id === 'enem')!.disciplinas.find(d => d.id === 'geografia')!
@@ -45,10 +46,21 @@ test('o roteiro de Geografia segue a navegação, os pré-requisitos e as evidê
   }
 })
 
-test('a fila de Geografia não amplia a prática nem cadastra materiais', () => {
+test('Geografia acrescenta 68 itens e compartilha dez com História sem duplicar a prática', () => {
   const banco = montarBanco(catalogo)
-  assert.equal(banco.disciplinas.some(d => d.id === 'geografia'), false)
-  assert.equal(banco.questoes.length, 509)
-  assert.equal(new Set(banco.questoes.map(q => q.id)).size, 509)
-  assert.ok(!catalogo.materiais.some(m => m.associacoes.some(a => a.topico.startsWith('geografia-'))))
+  const anteriores = banco.disciplinas.map(d => d.id).filter(id => id !== 'geografia')
+  assert.equal(filtrar(banco, { disciplinas: anteriores }).length, 509)
+  const consultar = (disciplinas: string[], secundarios = true) =>
+    filtrar(banco, { disciplinas, secundarios }).map(q => q.id)
+  const principais = consultar(['geografia'], false)
+  const geo = consultar(['geografia'])
+  const hist = consultar(['historia'])
+  assert.equal(principais.length, 68)
+  assert.equal(geo.length, 78)
+  assert.equal(geo.filter(id => hist.includes(id)).length, 10)
+  assert.equal(consultar(['historia', 'geografia']).length, 144)
+  assert.deepEqual(new Set(consultar(['historia', 'geografia'])), new Set([...hist, ...geo]))
+  for (const id of ['enem-2025-regular-dia1-azul-54', 'enem-2026-regular-dia1-azul-85']) {
+    assert.ok(!banco.questoes.some(q => q.id === id))
+  }
 })

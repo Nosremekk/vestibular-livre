@@ -60137,6 +60137,76 @@
         "enem-2024-regular-dia1-azul-56",
         "enem-2026-regular-dia1-azul-79"
       ]
+    },
+    {
+      "id": "geografia-mapas",
+      "nome": "Mapas, imagens e geotecnologias",
+      "questoes": [
+        "enem-2026-regular-dia1-azul-90",
+        "enem-2022-regular-dia1-azul-78",
+        "enem-2022-regular-dia1-azul-82",
+        "enem-2022-regular-dia1-azul-74",
+        "enem-2025-regular-dia1-azul-47",
+        "enem-2024-regular-dia1-azul-86",
+        "enem-2025-regular-dia1-azul-84",
+        "enem-2022-regular-dia1-azul-68"
+      ]
+    },
+    {
+      "id": "geografia-fisica",
+      "nome": "Relevo, clima, solos e águas",
+      "questoes": [
+        "enem-2023-regular-dia1-azul-53",
+        "enem-2024-regular-dia1-azul-46",
+        "enem-2025-regular-dia1-azul-70",
+        "enem-2022-regular-dia1-azul-64",
+        "enem-2022-regular-dia1-azul-55",
+        "enem-2024-regular-dia1-azul-68",
+        "enem-2024-regular-dia1-azul-53",
+        "enem-2026-regular-dia1-azul-70"
+      ]
+    },
+    {
+      "id": "geografia-populacao",
+      "nome": "População, cidades e território",
+      "questoes": [
+        "enem-2023-regular-dia1-azul-76",
+        "enem-2022-regular-dia1-azul-87",
+        "enem-2024-regular-dia1-azul-79",
+        "enem-2022-regular-dia1-azul-72",
+        "enem-2025-regular-dia1-azul-68",
+        "enem-2023-regular-dia1-azul-68",
+        "enem-2024-regular-dia1-azul-48",
+        "enem-2024-regular-dia1-azul-88"
+      ]
+    },
+    {
+      "id": "geografia-economia",
+      "nome": "Produção, comércio e geopolítica",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-51",
+        "enem-2024-regular-dia1-azul-70",
+        "enem-2025-regular-dia1-azul-63",
+        "enem-2022-regular-dia1-azul-62",
+        "enem-2023-regular-dia1-azul-85",
+        "enem-2025-regular-dia1-azul-46",
+        "enem-2024-regular-dia1-azul-89",
+        "enem-2026-regular-dia1-azul-64"
+      ]
+    },
+    {
+      "id": "geografia-ambiente",
+      "nome": "Recursos naturais, energia e ambiente",
+      "questoes": [
+        "enem-2023-regular-dia1-azul-67",
+        "enem-2026-regular-dia1-azul-57",
+        "enem-2023-regular-dia1-azul-89",
+        "enem-2025-regular-dia1-azul-59",
+        "enem-2025-regular-dia1-azul-86",
+        "enem-2025-regular-dia1-azul-77",
+        "enem-2026-regular-dia1-azul-53",
+        "enem-2026-regular-dia1-azul-74"
+      ]
     }
   ],
   "revisoesMateriais": [
