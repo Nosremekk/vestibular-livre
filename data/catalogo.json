@@ -49427,8 +49427,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar leitura do clima e paisagem da Caatinga. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-lugar",
+        "secundarios": [],
+        "justificativa": "Relacionar leitura do clima e paisagem da Caatinga. O conhecimento sertanejo associa sinais de chuva à experiência da paisagem semiárida.",
+        "ambiguidade": "Trata-se de leitura cultural do meio, sem validar o prognóstico como método meteorológico."
       }
     },
     {
@@ -49469,8 +49472,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Inferir o efeito da impermeabilização sobre o ciclo da água. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-cheias",
+        "secundarios": [],
+        "justificativa": "Inferir o efeito da impermeabilização sobre o ciclo da água. As setas mostram a redistribuição de água entre infiltração e escoamento com a ocupação do solo."
       }
     },
     {
@@ -49485,7 +49490,9 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "historia-borracha",
-        "secundarios": [],
+        "secundarios": [
+          "geografia-politicas"
+        ],
         "justificativa": "Confrontar a integração ferroviária na Amazônia da borracha com o custo humano das obras."
       }
     },
@@ -49499,8 +49506,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Localizar a produção em redes econômicas dispersas. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-globalizacao",
+        "secundarios": [],
+        "justificativa": "Localizar a produção em redes econômicas dispersas. A coordenação informacional permite separar espacialmente as etapas de uma cadeia produtiva."
       }
     },
     {
@@ -49513,8 +49522,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar abastecimento urbano à produção rural. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-abastecimento",
+        "secundarios": [],
+        "justificativa": "Relacionar abastecimento urbano à produção rural. A demanda da cidade depende da destinação produtiva do espaço rural."
       }
     },
     {
@@ -49563,8 +49574,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Associar salinização e drenagem na agricultura irrigada. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-salinizacao",
+        "secundarios": [],
+        "justificativa": "Associar salinização e drenagem na agricultura irrigada. A água de irrigação sem saída favorece o acúmulo de sais no solo."
       }
     },
     {
@@ -49607,7 +49620,9 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "historia-patrimonio",
-        "secundarios": [],
+        "secundarios": [
+          "geografia-patrimonio"
+        ],
         "justificativa": "Comparar a construção de lugares de devoção e práticas populares de religiosidade no Brasil."
       }
     },
@@ -49621,8 +49636,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar a função da compra pública na agricultura familiar. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-agro",
+        "secundarios": [],
+        "justificativa": "Identificar a função da compra pública na agricultura familiar. A aquisição institucional reduz a incerteza de escoamento da produção familiar."
       }
     },
     {
@@ -49663,8 +49680,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer o regime tarifário do bloco econômico. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-blocos",
+        "secundarios": [
+          "geografia-comercio"
+        ],
+        "justificativa": "Reconhecer o regime tarifário do bloco econômico. A tarifa externa comum restringe alterações unilaterais nas condições de entrada de mercadorias."
       }
     },
     {
@@ -49696,8 +49717,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar vulcanismo e formação de solos. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-solos",
+        "secundarios": [
+          "geografia-rochas"
+        ],
+        "justificativa": "Relacionar vulcanismo e formação de solos. Relaciona o material de origem vulcânica ao desenvolvimento de solos férteis."
       }
     },
     {
@@ -49754,8 +49779,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Inferir uma estratégia econômica da distribuição espacial de interesses estratégicos. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-estado",
+        "secundarios": [
+          "geografia-tematicos"
+        ],
+        "justificativa": "Inferir uma estratégia econômica da distribuição espacial de interesses estratégicos. O confronto entre o mapa dos recursos e as áreas de interesse revela a dimensão econômica da projeção de poder."
       }
     },
     {
@@ -49768,8 +49797,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer o uso geopolítico da identidade linguística. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-conflitos",
+        "secundarios": [
+          "geografia-estado"
+        ],
+        "justificativa": "Reconhecer o uso geopolítico da identidade linguística. O argumento linguístico legitima, no discurso do governante, a alteração de uma fronteira.",
+        "ambiguidade": "Distinguir a justificativa de 2014 do reconhecimento jurídico da anexação."
       }
     },
     {
@@ -49810,8 +49844,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar deslocamento cotidiano casa-trabalho. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-mobilidade",
+        "secundarios": [],
+        "justificativa": "Identificar deslocamento cotidiano casa-trabalho. A separação entre moradia e emprego gera viagens recorrentes sem transferência de residência."
       }
     },
     {
@@ -49842,8 +49878,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar a incidência solar em função da cobertura de nuvens. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-atmosfera",
+        "secundarios": [
+          "geografia-tematicos"
+        ],
+        "justificativa": "Interpretar a incidência solar em função da cobertura de nuvens. A legenda regional de radiação exige explicar como as nuvens reduzem a energia que chega à superfície."
       }
     },
     {
@@ -49859,7 +49899,9 @@
         "estado": "classificada",
         "principal": "historia-patrimonio",
         "secundarios": [
-          "historia-indigenas"
+          "historia-indigenas",
+          "geografia-lugar",
+          "geografia-patrimonio"
         ],
         "justificativa": "Ler a memória coletiva dos Kambeba na relação cultural com o rio."
       }
@@ -49874,8 +49916,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Analisar o trabalho na produção do espaço do açude. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-producao",
+        "secundarios": [],
+        "justificativa": "Analisar o trabalho na produção do espaço do açude. O trabalho coletivo materializado no açude transforma a paisagem sertaneja.",
+        "ambiguidade": "O foco é a produção do espaço e não o cálculo da capacidade hídrica."
       }
     },
     {
@@ -49904,8 +49949,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Calcular a escala de representação do trajeto. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-escala",
+        "secundarios": [],
+        "justificativa": "Calcular a escala de representação do trajeto. A razão entre a medida no mapa e a distância a Perth exige unidades comuns."
       }
     },
     {
@@ -49968,8 +50015,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Associar distribuição de rochas e potencial mineral. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-rochas",
+        "secundarios": [
+          "geografia-tematicos"
+        ],
+        "justificativa": "Associar distribuição de rochas e potencial mineral. A legenda de rochas ígneas orienta a inferência sobre a ocorrência de minérios metálicos."
       }
     },
     {
@@ -50041,8 +50092,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar o mecanismo migratório da concentração urbana. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-exodo",
+        "secundarios": [
+          "geografia-urbanizacao"
+        ],
+        "justificativa": "Identificar o mecanismo migratório da concentração urbana. O deslocamento do campo para a cidade explica a concentração demográfica urbana."
       }
     },
     {
@@ -50088,7 +50143,8 @@
         "estado": "classificada",
         "principal": "historia-patrimonio",
         "secundarios": [
-          "historia-natureza"
+          "historia-natureza",
+          "geografia-patrimonio"
         ],
         "justificativa": "Interpretar a transmissão do ofício das paneleiras em relação aos recursos locais."
       }
@@ -50103,8 +50159,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar o sertão como lugar vivido e afetivo. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-lugar",
+        "secundarios": [],
+        "justificativa": "Interpretar o sertão como lugar vivido e afetivo. Os percursos lembrados vinculam a experiência familiar à construção afetiva do sertão."
       }
     },
     {
@@ -50133,8 +50191,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Explicar o impacto da expansão produtiva nos territórios camponeses. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-campo",
+        "secundarios": [],
+        "justificativa": "Explicar o impacto da expansão produtiva nos territórios camponeses. A expansão da produção restringe o espaço de reprodução social das famílias camponesas."
       }
     },
     {
@@ -50147,8 +50207,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar política populacional e soberania territorial chinesa. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-estado",
+        "secundarios": [],
+        "justificativa": "Relacionar política populacional e soberania territorial chinesa. O incentivo à migração interna funciona como instrumento de controle de uma região fronteiriça estratégica."
       }
     },
     {
@@ -50182,7 +50244,8 @@
         "estado": "classificada",
         "principal": "historia-imperialismo",
         "secundarios": [
-          "historia-primeira-guerra"
+          "historia-primeira-guerra",
+          "geografia-estado"
         ],
         "justificativa": "Confrontar compromissos britânicos de 1917 com os conflitos territoriais na Palestina."
       }
@@ -50211,8 +50274,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Explicar orogênese por colisão de placas. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-placas",
+        "secundarios": [
+          "geografia-relevo"
+        ],
+        "justificativa": "Explicar orogênese por colisão de placas. A convergência continental explica o soerguimento ainda ativo do Himalaia."
       }
     },
     {
@@ -50373,8 +50440,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer o padrão de exploração ambiental denunciado. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-recursos",
+        "secundarios": [],
+        "justificativa": "Reconhecer o padrão de exploração ambiental denunciado. A perda de biodiversidade e de recursos locais evidencia exploração predatória em escala global.",
+        "ambiguidade": "A menção à COP não exige conhecer acordos internacionais."
       }
     },
     {
@@ -50415,8 +50485,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Analisar conservação associada ao manejo do cacau. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-tecnicas",
+        "secundarios": [
+          "geografia-sustentabilidade"
+        ],
+        "justificativa": "Analisar conservação associada ao manejo do cacau. O cultivo sob cobertura nativa concilia produção e conservação melhor que a substituição integral da mata."
       }
     },
     {
@@ -50429,8 +50503,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar efeitos do adensamento urbano no espaço vivido. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-segregacao",
+        "secundarios": [],
+        "justificativa": "Interpretar efeitos do adensamento urbano no espaço vivido. A exposição da moradia precária às marés e aos resíduos revela a desigualdade no uso do espaço urbano.",
+        "ambiguidade": "O texto descreve a transformação local sem demonstrar um mecanismo específico de expulsão."
       }
     },
     {
@@ -50475,8 +50552,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar a apropriação de terras públicas na fronteira econômica. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-campo",
+        "secundarios": [],
+        "justificativa": "Identificar a apropriação de terras públicas na fronteira econômica. A incorporação privada de terras públicas explica a disputa na fronteira agrária."
       }
     },
     {
@@ -50549,8 +50628,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar queda da fecundidade e trabalho feminino. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-transicao",
+        "secundarios": [],
+        "justificativa": "Relacionar queda da fecundidade e trabalho feminino. A série de fecundidade exige relacionar a mudança demográfica à inserção feminina no trabalho.",
+        "ambiguidade": "O gráfico sozinho não demonstra causalidade exclusiva."
       }
     },
     {
@@ -50579,8 +50661,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar uso de terrenos urbanos disponíveis para cultivo. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-abastecimento",
+        "secundarios": [],
+        "justificativa": "Identificar uso de terrenos urbanos disponíveis para cultivo. A aproximação entre cultivo e consumo transforma terrenos ociosos em espaços de produção alimentar.",
+        "ambiguidade": "O circuito se realiza dentro da cidade."
       }
     },
     {
@@ -50655,8 +50740,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Analisar degradação das propriedades do solo. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-degradacao",
+        "secundarios": [],
+        "justificativa": "Analisar degradação das propriedades do solo. A remoção da cobertura e o uso inadequado degradam a capacidade produtiva do solo."
       }
     },
     {
@@ -50685,8 +50772,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Comparar posições setoriais sobre barreiras de comércio. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-comercio",
+        "secundarios": [
+          "geografia-blocos"
+        ],
+        "justificativa": "Comparar posições setoriais sobre barreiras de comércio. Os interesses setoriais distintos explicam a defesa de restrições sanitárias ou de abertura no acordo comercial."
       }
     },
     {
@@ -50745,8 +50836,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar mitigação climática e emissões. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-aquecimento",
+        "secundarios": [
+          "geografia-tematicos"
+        ],
+        "justificativa": "Relacionar mitigação climática e emissões. Os cenários de temperatura e chuva pedem uma medida de mitigação que limite o aquecimento.",
+        "ambiguidade": "São simulações, não observações do tempo presente."
       }
     },
     {
@@ -50773,8 +50869,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Explicar o risco sísmico pela proximidade das placas em subducção. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-placas",
+        "secundarios": [],
+        "justificativa": "Explicar o risco sísmico pela proximidade das placas em subducção. A posição relativa às margens convergentes explica diferenças de exposição sísmica."
       }
     },
     {
@@ -50801,8 +50899,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar a ruptura de vínculos com o lugar após desastre ambiental. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-lugar",
+        "secundarios": [],
+        "justificativa": "Identificar a ruptura de vínculos com o lugar após desastre ambiental. O deslocamento imposto pelos rejeitos rompe vínculos com a moradia e a comunidade."
       }
     },
     {
@@ -50877,8 +50977,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Comparar escoamento e declividade do terreno. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-cheias",
+        "secundarios": [
+          "geografia-relevo"
+        ],
+        "justificativa": "Comparar escoamento e declividade do terreno. A inclinação condiciona a rapidez do escoamento e a duração da inundação representada nas curvas."
       }
     },
     {
@@ -50979,8 +51083,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer a dimensão local da gestão coletiva do território. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-conservacao",
+        "secundarios": [],
+        "justificativa": "Reconhecer a dimensão local da gestão coletiva do território. A reserva extrativista articula uso da floresta e decisão coletiva local sobre o território."
       }
     },
     {
@@ -51081,8 +51187,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar conectividade e valorização produtiva local. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-globalizacao",
+        "secundarios": [],
+        "justificativa": "Relacionar conectividade e valorização produtiva local. A conexão digital insere produtores locais em circuitos de financiamento e comercialização mais amplos."
       }
     },
     {
@@ -51095,8 +51203,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar a relação entre cobertura vegetal, umidade e convecção. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-circulacao",
+        "secundarios": [],
+        "justificativa": "Interpretar a relação entre cobertura vegetal, umidade e convecção. Menor aporte de vapor pela floresta afeta a formação de chuvas por convecção."
       }
     },
     {
@@ -51127,8 +51237,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar a função de infraestruturas nos fluxos territoriais. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-logistica",
+        "secundarios": [],
+        "justificativa": "Identificar a função de infraestruturas nos fluxos territoriais. O funcionamento combinado de vias, terminais e armazéns acelera a circulação."
       }
     },
     {
@@ -51141,8 +51253,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Distinguir atores da pressão internacional por compromissos climáticos. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-governanca",
+        "secundarios": [],
+        "justificativa": "Distinguir atores da pressão internacional por compromissos climáticos. A cobrança por compromissos climáticos envolve articulação entre instâncias internacionais e sociedade civil."
       }
     },
     {
@@ -51263,8 +51377,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar barreiras sociais e econômicas à integração de refugiados. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-refugio",
+        "secundarios": [],
+        "justificativa": "Identificar barreiras sociais e econômicas à integração de refugiados. A inserção no país de destino exige superar obstáculos econômicos e sociais além da entrada legal."
       }
     },
     {
@@ -51294,7 +51410,8 @@
         "estado": "classificada",
         "principal": "historia-constituicao",
         "secundarios": [
-          "historia-afro-brasil"
+          "historia-afro-brasil",
+          "geografia-quilombos"
         ],
         "justificativa": "Situar o reconhecimento territorial de comunidades quilombolas na ordem constitucional de 1988."
       }
@@ -51325,7 +51442,10 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "historia-mapas",
-        "secundarios": [],
+        "secundarios": [
+          "geografia-estado",
+          "geografia-mapas"
+        ],
         "justificativa": "Ler a produção histórica de mapas como instrumento de legitimação do domínio territorial."
       }
     },
@@ -51373,8 +51493,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer a transformação antrópica por comparação de imagens orbitais. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-imagens",
+        "secundarios": [],
+        "justificativa": "Reconhecer a transformação antrópica por comparação de imagens orbitais. Comparar a costa de Dubai nas duas datas permite identificar intervenções que artificializaram a paisagem."
       }
     },
     {
@@ -51401,8 +51523,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar espaços verdes urbanos e mitigação de calor. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-clima-urbano",
+        "secundarios": [],
+        "justificativa": "Relacionar espaços verdes urbanos e mitigação de calor. Sombra e evapotranspiração em áreas verdes atenuam o aquecimento local."
       }
     },
     {
@@ -51415,8 +51539,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Analisar desigualdade de poder na composição do Conselho de Segurança. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-organismos",
+        "secundarios": [],
+        "justificativa": "Analisar desigualdade de poder na composição do Conselho de Segurança. A distribuição desigual de prerrogativas no Conselho de Segurança evidencia assimetria entre membros."
       }
     },
     {
@@ -51443,8 +51569,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar a mudança do topônimo como negociação para integração regional. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-blocos",
+        "secundarios": [],
+        "justificativa": "Interpretar a mudança do topônimo como negociação para integração regional. A solução de uma disputa pelo nome do país remove obstáculo político à aproximação com a União Europeia.",
+        "ambiguidade": "O acordo não equivale à adesão efetiva."
       }
     },
     {
@@ -51457,8 +51586,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Explicar dispersão de emissões por circulação atmosférica. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-circulacao",
+        "secundarios": [
+          "geografia-tematicos"
+        ],
+        "justificativa": "Explicar dispersão de emissões por circulação atmosférica. A extensão da pluma para além dos focos de queimada depende do transporte atmosférico."
       }
     },
     {
@@ -51563,7 +51696,7 @@
       },
       "classificacao": {
         "estado": "pendente",
-        "justificativa": "Analisar seletividade social da saída das cidades. Aguarda currículo da disciplina indicada na triagem."
+        "justificativa": "Analisar seletividade social da saída das cidades. O argumento distingue mudança de residência e uso seletivo de segunda moradia por renda. O recorte de êxodo rural e retorno não explica essa seletividade residencial. Rever mobilidade residencial."
       }
     },
     {
@@ -51590,8 +51723,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Prever o custo logístico da redução de navegabilidade. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-logistica",
+        "secundarios": [],
+        "justificativa": "Prever o custo logístico da redução de navegabilidade. A redução da navegabilidade encarece o transporte de cargas pela hidrovia."
       }
     },
     {
@@ -51604,8 +51739,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar experiências afetivas e identificação com o lugar. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-lugar",
+        "secundarios": [],
+        "justificativa": "Relacionar experiências afetivas e identificação com o lugar. As trajetórias dos personagens são organizadas pela memória afetiva dos espaços vividos."
       }
     },
     {
@@ -51636,8 +51773,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar paisagens estratégicas à disponibilidade hídrica para energia. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-impactos",
+        "secundarios": [
+          "geografia-circulacao"
+        ],
+        "justificativa": "Relacionar paisagens estratégicas à disponibilidade hídrica para energia. A redução da umidade fornecida pela floresta compromete chuvas e disponibilidade de água para geração."
       }
     },
     {
@@ -51692,8 +51833,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar indicadores da expansão agroindustrial. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-agro",
+        "secundarios": [],
+        "justificativa": "Interpretar indicadores da expansão agroindustrial. Os volumes produzidos e exportados indicam a integração da agricultura ao capital industrial."
       }
     },
     {
@@ -51765,8 +51908,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer verticalização na paisagem urbana. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-metropoles",
+        "secundarios": [],
+        "justificativa": "Reconhecer verticalização na paisagem urbana. A concentração de edifícios altos evidencia adensamento vertical da paisagem urbana."
       }
     },
     {
@@ -51795,8 +51940,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar dissolução química do substrato. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-intemperismo",
+        "secundarios": [],
+        "justificativa": "Identificar dissolução química do substrato. A dissolução do substrato pela água explica a formação das cavidades."
       }
     },
     {
@@ -51873,8 +52020,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar mudança técnica agrícola e perda de polinizadores. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-tecnicas",
+        "secundarios": [],
+        "justificativa": "Relacionar mudança técnica agrícola e perda de polinizadores. A alteração do manejo e dos habitats agrícolas reduz a variedade de polinizadores."
       }
     },
     {
@@ -51901,8 +52050,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Confrontar eletrificação dos veículos e matriz energética. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-recursos",
+        "secundarios": [],
+        "justificativa": "Confrontar eletrificação dos veículos e matriz energética. A substituição tecnológica transfere a demanda por petróleo para outros insumos minerais finitos.",
+        "ambiguidade": "A discussão recai sobre materiais dos veículos, sem exigir a composição da geração elétrica."
       }
     },
     {
@@ -51943,8 +52095,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Examinar os efeitos da canalização na sustentabilidade urbana. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-cheias",
+        "secundarios": [],
+        "justificativa": "Examinar os efeitos da canalização na sustentabilidade urbana. A canalização contraria a integração dos cursos de água ao planejamento ambiental urbano."
       }
     },
     {
@@ -52001,8 +52155,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar a função da pesquisa aplicada na prevenção de danos ambientais. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-imagens",
+        "secundarios": [
+          "geografia-tecnologias"
+        ],
+        "justificativa": "Interpretar a função da pesquisa aplicada na prevenção de danos ambientais. A pesquisa combina observação orbital dos focos e modelagem espacial do risco de propagação.",
+        "ambiguidade": "O item avalia a aplicação da pesquisa, sem exigir processamento de imagens."
       }
     },
     {
@@ -52033,8 +52192,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Examinar diversificação da matriz elétrica. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-matriz",
+        "secundarios": [],
+        "justificativa": "Examinar diversificação da matriz elétrica. A diversificação da geração diminui a dependência do aproveitamento hidrelétrico."
       }
     },
     {
@@ -52112,8 +52273,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar a condição bioclimática favorável à diversidade das coleções. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-vegetacao",
+        "secundarios": [],
+        "justificativa": "Identificar a condição bioclimática favorável à diversidade das coleções. A concentração de espécies em zonas tropicais ajuda a entender a diversidade das coleções.",
+        "ambiguidade": "O processo histórico de coleta é contexto do texto comum."
       }
     },
     {
@@ -52228,8 +52392,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Contrastar os impactos do descarte de tecnologia e o discurso de sustentabilidade. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-sustentabilidade",
+        "secundarios": [
+          "geografia-residuos"
+        ],
+        "justificativa": "Contrastar os impactos do descarte de tecnologia e o discurso de sustentabilidade. O descarte ao final da vida útil exige confrontar o benefício energético com o passivo material."
       }
     },
     {
@@ -52258,7 +52426,9 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "historia-territorios-indigenas",
-        "secundarios": [],
+        "secundarios": [
+          "geografia-indigenas"
+        ],
         "justificativa": "Interpretar a defesa da demarcação de Raposa Serra do Sol pela relação ancestral com a terra."
       }
     },
@@ -52272,8 +52442,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar transformação dos recursos e acumulação privada. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-recursos",
+        "secundarios": [],
+        "justificativa": "Relacionar transformação dos recursos e acumulação privada. A lógica de acumulação converte elementos naturais em meios de produção para a obtenção de lucro."
       }
     },
     {
@@ -52286,8 +52458,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar efeitos da gestão tradicional sobre a biodiversidade. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-conservacao",
+        "secundarios": [],
+        "justificativa": "Identificar efeitos da gestão tradicional sobre a biodiversidade. O contraste espacial do desmatamento dentro e fora dos territórios evidencia o papel da gestão tradicional."
       }
     },
     {
@@ -52395,8 +52569,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Explicar o desvio de uma rota marítima por negociação geopolítica. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-conflitos",
+        "secundarios": [
+          "geografia-seguranca"
+        ],
+        "justificativa": "Explicar o desvio de uma rota marítima por negociação geopolítica. A passagem do petroleiro por um estreito estratégico depende de negociação entre atores com interesses distintos.",
+        "ambiguidade": "Interpretar o episódio datado do caderno sem generalizar a rota."
       }
     },
     {
@@ -52493,8 +52672,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Explicar intensificação de processos costeiros pela intervenção humana. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-litoral",
+        "secundarios": [],
+        "justificativa": "Explicar intensificação de processos costeiros pela intervenção humana. Intervenções na bacia alteram o aporte de sedimentos ao delta e acentuam a erosão da costa."
       }
     },
     {
@@ -52521,8 +52702,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Inferir a relação entre técnicas tradicionais e meio natural. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-recursos",
+        "secundarios": [],
+        "justificativa": "Inferir a relação entre técnicas tradicionais e meio natural. Instrumentos adaptados às espécies mostram como o saber local orienta o aproveitamento dos recursos pesqueiros."
       }
     },
     {
@@ -52551,8 +52734,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Associar disposição de resíduos às técnicas de contenção de poluentes. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-residuos",
+        "secundarios": [],
+        "justificativa": "Associar disposição de resíduos às técnicas de contenção de poluentes. A contenção de contaminantes diferencia a destinação sanitária adequada de outras formas de descarte."
       }
     },
     {
@@ -52579,8 +52764,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar organização social e transformação da estrutura agrária. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-lutas",
+        "secundarios": [],
+        "justificativa": "Relacionar organização social e transformação da estrutura agrária. A formação promovida por organizações do campo sustenta a mobilização em torno do acesso à terra."
       }
     },
     {
@@ -52641,8 +52828,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar políticas de financiamento para a agricultura familiar. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-agro",
+        "secundarios": [],
+        "justificativa": "Identificar políticas de financiamento para a agricultura familiar. O crédito permite financiar a atividade de pequenos produtores e enfrentar a vulnerabilidade descrita."
       }
     },
     {
@@ -52658,7 +52847,8 @@
         "estado": "classificada",
         "principal": "historia-revoltas",
         "secundarios": [
-          "historia-terra"
+          "historia-terra",
+          "geografia-formacao"
         ],
         "justificativa": "Relacionar ferrovia e perda de condições de vida no conflito do Contestado."
       }
@@ -52689,8 +52879,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar o papel das comunicações na integração campo-cidade. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-abastecimento",
+        "secundarios": [
+          "geografia-globalizacao"
+        ],
+        "justificativa": "Identificar o papel das comunicações na integração campo-cidade. A comunicação a distância diversifica conexões de informação e serviços entre áreas rurais e urbanas."
       }
     },
     {
@@ -52722,7 +52916,7 @@
       },
       "classificacao": {
         "estado": "pendente",
-        "justificativa": "Interpretar a racionalização da experiência de morar na cidade. Aguarda currículo da disciplina indicada na triagem."
+        "justificativa": "Interpretar a racionalização da experiência de morar na cidade. O argumento trata da racionalização do habitar e da experiência subjetiva na cidade. A referência aos andares não basta para classificar expansão metropolitana. Rever o limite entre lugar e experiência filosófica da moradia."
       }
     },
     {
@@ -52735,8 +52929,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar a distribuição de recursos estratégicos e autonomia geopolítica. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-seguranca",
+        "secundarios": [],
+        "justificativa": "Relacionar a distribuição de recursos estratégicos e autonomia geopolítica. O domínio da cadeia de terras-raras altera a dependência estratégica de países emergentes."
       }
     },
     {
@@ -52765,8 +52961,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar a proteção contra o acúmulo de sais no solo. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-salinizacao",
+        "secundarios": [],
+        "justificativa": "Identificar a proteção contra o acúmulo de sais no solo. O manejo da água evita a concentração de sais no perfil do solo."
       }
     },
     {
@@ -52781,7 +52979,10 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "historia-patrimonio",
-        "secundarios": [],
+        "secundarios": [
+          "geografia-patrimonio",
+          "geografia-lugar"
+        ],
         "justificativa": "Interpretar a continuidade cultural da feira de Campina Grande diante da padronização urbana."
       }
     },
@@ -52795,8 +52996,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer a padronização de símbolos em redes cartográficas. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "geografia-mapas",
+        "secundarios": [],
+        "justificativa": "Reconhecer a padronização de símbolos em redes cartográficas. Os símbolos comuns de estações e linhas permitem interpretar esquemas de redes distintas.",
+        "ambiguidade": "A convenção gráfica é o foco, sem pressupor escala métrica dos diagramas."
       }
     }
   ],

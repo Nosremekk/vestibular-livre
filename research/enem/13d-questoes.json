@@ -1,0 +1,2542 @@
+[
+  {
+    "id": "enem-2022-regular-dia1-azul-46",
+    "ano": 2022,
+    "numero": 46,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-46-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-46",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-lugar",
+    "secundarios": [],
+    "justificativa": "O conhecimento sertanejo associa sinais de chuva à experiência da paisagem semiárida.",
+    "ambiguidade": "Trata-se de leitura cultural do meio, sem validar o prognóstico como método meteorológico.",
+    "principalNoCatalogo": "geografia-lugar",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-49",
+    "ano": 2022,
+    "numero": 49,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-49-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-49",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-cheias",
+    "secundarios": [],
+    "justificativa": "As setas mostram a redistribuição de água entre infiltração e escoamento com a ocupação do solo.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-cheias",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-50",
+    "ano": 2022,
+    "numero": 50,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-50-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-50",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "historia",
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-politicas",
+    "secundarios": [],
+    "justificativa": "A ferrovia integra uma região produtora ao custo de condições precárias de trabalho.",
+    "ambiguidade": "A crítica social à obra permanece central em História.",
+    "principalNoCatalogo": "historia-borracha",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-51",
+    "ano": 2022,
+    "numero": 51,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-51-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-51",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-globalizacao",
+    "secundarios": [],
+    "justificativa": "A coordenação informacional permite separar espacialmente as etapas de uma cadeia produtiva.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-globalizacao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-52",
+    "ano": 2022,
+    "numero": 52,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-52-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-52",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-abastecimento",
+    "secundarios": [],
+    "justificativa": "A demanda da cidade depende da destinação produtiva do espaço rural.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-abastecimento",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-55",
+    "ano": 2022,
+    "numero": 55,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-55-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-55",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-salinizacao",
+    "secundarios": [],
+    "justificativa": "A água de irrigação sem saída favorece o acúmulo de sais no solo.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-salinizacao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-58",
+    "ano": 2022,
+    "numero": 58,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-58-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-58",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "historia",
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-patrimonio",
+    "secundarios": [],
+    "justificativa": "As práticas de devoção atribuem sentidos a lugares e itinerários religiosos.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "historia-patrimonio",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-59",
+    "ano": 2022,
+    "numero": 59,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-59-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-59",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-agro",
+    "secundarios": [],
+    "justificativa": "A aquisição institucional reduz a incerteza de escoamento da produção familiar.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-agro",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-62",
+    "ano": 2022,
+    "numero": 62,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-62-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-62",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-blocos",
+    "secundarios": [
+      "geografia-comercio"
+    ],
+    "justificativa": "A tarifa externa comum restringe alterações unilaterais nas condições de entrada de mercadorias.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-blocos",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-64",
+    "ano": 2022,
+    "numero": 64,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-64-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-64",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-solos",
+    "secundarios": [
+      "geografia-rochas"
+    ],
+    "justificativa": "Relaciona o material de origem vulcânica ao desenvolvimento de solos férteis.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-solos",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-68",
+    "ano": 2022,
+    "numero": 68,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-68-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-68",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-estado",
+    "secundarios": [
+      "geografia-tematicos"
+    ],
+    "justificativa": "O confronto entre o mapa dos recursos e as áreas de interesse revela a dimensão econômica da projeção de poder.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-estado",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-69",
+    "ano": 2022,
+    "numero": 69,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-69-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-69",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-conflitos",
+    "secundarios": [
+      "geografia-estado"
+    ],
+    "justificativa": "O argumento linguístico legitima, no discurso do governante, a alteração de uma fronteira.",
+    "ambiguidade": "Distinguir a justificativa de 2014 do reconhecimento jurídico da anexação.",
+    "principalNoCatalogo": "geografia-conflitos",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-72",
+    "ano": 2022,
+    "numero": 72,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-72-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-72",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-mobilidade",
+    "secundarios": [],
+    "justificativa": "A separação entre moradia e emprego gera viagens recorrentes sem transferência de residência.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-mobilidade",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-74",
+    "ano": 2022,
+    "numero": 74,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-74-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-74",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-atmosfera",
+    "secundarios": [
+      "geografia-tematicos"
+    ],
+    "justificativa": "A legenda regional de radiação exige explicar como as nuvens reduzem a energia que chega à superfície.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-atmosfera",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-75",
+    "ano": 2022,
+    "numero": 75,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-75-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-75",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "historia",
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-lugar",
+    "secundarios": [
+      "geografia-patrimonio"
+    ],
+    "justificativa": "O rio organiza a experiência coletiva e ganha significado afetivo para o povo Kambeba.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "historia-patrimonio",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-76",
+    "ano": 2022,
+    "numero": 76,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-76-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-76",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-producao",
+    "secundarios": [],
+    "justificativa": "O trabalho coletivo materializado no açude transforma a paisagem sertaneja.",
+    "ambiguidade": "O foco é a produção do espaço e não o cálculo da capacidade hídrica.",
+    "principalNoCatalogo": "geografia-producao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-78",
+    "ano": 2022,
+    "numero": 78,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-78-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-78",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-escala",
+    "secundarios": [],
+    "justificativa": "A razão entre a medida no mapa e a distância a Perth exige unidades comuns.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-escala",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-82",
+    "ano": 2022,
+    "numero": 82,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-82-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-82",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-rochas",
+    "secundarios": [
+      "geografia-tematicos"
+    ],
+    "justificativa": "A legenda de rochas ígneas orienta a inferência sobre a ocorrência de minérios metálicos.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-rochas",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-87",
+    "ano": 2022,
+    "numero": 87,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-87-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-87",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-exodo",
+    "secundarios": [
+      "geografia-urbanizacao"
+    ],
+    "justificativa": "O deslocamento do campo para a cidade explica a concentração demográfica urbana.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-exodo",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-90",
+    "ano": 2022,
+    "numero": 90,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-90-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-90",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "historia",
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-patrimonio",
+    "secundarios": [],
+    "justificativa": "O uso de argila e de vegetação local sustenta a continuidade do ofício e do modo de vida.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "historia-patrimonio",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-46",
+    "ano": 2023,
+    "numero": 46,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        20
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-46-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-46",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-lugar",
+    "secundarios": [],
+    "justificativa": "Os percursos lembrados vinculam a experiência familiar à construção afetiva do sertão.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-lugar",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-48",
+    "ano": 2023,
+    "numero": 48,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        20
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-48-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-48",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-campo",
+    "secundarios": [],
+    "justificativa": "A expansão da produção restringe o espaço de reprodução social das famílias camponesas.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-campo",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-49",
+    "ano": 2023,
+    "numero": 49,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        20
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-49-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-49",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-estado",
+    "secundarios": [],
+    "justificativa": "O incentivo à migração interna funciona como instrumento de controle de uma região fronteiriça estratégica.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-estado",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-51",
+    "ano": 2023,
+    "numero": 51,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-51-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-51",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "historia",
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-estado",
+    "secundarios": [],
+    "justificativa": "A incompatibilidade entre reivindicações territoriais impede a mediação prometida na Palestina.",
+    "ambiguidade": "A declaração de 1917 antecede o recorte de conflitos pós-Guerra Fria.",
+    "principalNoCatalogo": "historia-imperialismo",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-53",
+    "ano": 2023,
+    "numero": 53,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-53-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-53",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-placas",
+    "secundarios": [
+      "geografia-relevo"
+    ],
+    "justificativa": "A convergência continental explica o soerguimento ainda ativo do Himalaia.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-placas",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-64",
+    "ano": 2023,
+    "numero": 64,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-64-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-64",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-recursos",
+    "secundarios": [],
+    "justificativa": "A perda de biodiversidade e de recursos locais evidencia exploração predatória em escala global.",
+    "ambiguidade": "A menção à COP não exige conhecer acordos internacionais.",
+    "principalNoCatalogo": "geografia-recursos",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-67",
+    "ano": 2023,
+    "numero": 67,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-67-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-67",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-tecnicas",
+    "secundarios": [
+      "geografia-sustentabilidade"
+    ],
+    "justificativa": "O cultivo sob cobertura nativa concilia produção e conservação melhor que a substituição integral da mata.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-tecnicas",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-68",
+    "ano": 2023,
+    "numero": 68,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-68-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-68",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-segregacao",
+    "secundarios": [],
+    "justificativa": "A exposição da moradia precária às marés e aos resíduos revela a desigualdade no uso do espaço urbano.",
+    "ambiguidade": "O texto descreve a transformação local sem demonstrar um mecanismo específico de expulsão.",
+    "principalNoCatalogo": "geografia-segregacao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-71",
+    "ano": 2023,
+    "numero": 71,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-71-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-71",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-campo",
+    "secundarios": [],
+    "justificativa": "A incorporação privada de terras públicas explica a disputa na fronteira agrária.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-campo",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-76",
+    "ano": 2023,
+    "numero": 76,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-76-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-76",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-transicao",
+    "secundarios": [],
+    "justificativa": "A série de fecundidade exige relacionar a mudança demográfica à inserção feminina no trabalho.",
+    "ambiguidade": "O gráfico sozinho não demonstra causalidade exclusiva.",
+    "principalNoCatalogo": "geografia-transicao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-78",
+    "ano": 2023,
+    "numero": 78,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-78-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-78",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-abastecimento",
+    "secundarios": [],
+    "justificativa": "A aproximação entre cultivo e consumo transforma terrenos ociosos em espaços de produção alimentar.",
+    "ambiguidade": "O circuito se realiza dentro da cidade.",
+    "principalNoCatalogo": "geografia-abastecimento",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-83",
+    "ano": 2023,
+    "numero": 83,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-83-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-83",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-degradacao",
+    "secundarios": [],
+    "justificativa": "A remoção da cobertura e o uso inadequado degradam a capacidade produtiva do solo.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-degradacao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-85",
+    "ano": 2023,
+    "numero": 85,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-85-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-85",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-comercio",
+    "secundarios": [
+      "geografia-blocos"
+    ],
+    "justificativa": "Os interesses setoriais distintos explicam a defesa de restrições sanitárias ou de abertura no acordo comercial.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-comercio",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-89",
+    "ano": 2023,
+    "numero": 89,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-89-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-89",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-aquecimento",
+    "secundarios": [
+      "geografia-tematicos"
+    ],
+    "justificativa": "Os cenários de temperatura e chuva pedem uma medida de mitigação que limite o aquecimento.",
+    "ambiguidade": "São simulações, não observações do tempo presente.",
+    "principalNoCatalogo": "geografia-aquecimento",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-46",
+    "ano": 2024,
+    "numero": 46,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        20
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-46-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-46",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-placas",
+    "secundarios": [],
+    "justificativa": "A posição relativa às margens convergentes explica diferenças de exposição sísmica.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-placas",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-48",
+    "ano": 2024,
+    "numero": 48,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        20
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-48-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-48",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-lugar",
+    "secundarios": [],
+    "justificativa": "O deslocamento imposto pelos rejeitos rompe vínculos com a moradia e a comunidade.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-lugar",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-53",
+    "ano": 2024,
+    "numero": 53,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-53-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-53",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-cheias",
+    "secundarios": [
+      "geografia-relevo"
+    ],
+    "justificativa": "A inclinação condiciona a rapidez do escoamento e a duração da inundação representada nas curvas.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-cheias",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-60",
+    "ano": 2024,
+    "numero": 60,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-60-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-60",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-conservacao",
+    "secundarios": [],
+    "justificativa": "A reserva extrativista articula uso da floresta e decisão coletiva local sobre o território.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-conservacao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-67",
+    "ano": 2024,
+    "numero": 67,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-67-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-67",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-globalizacao",
+    "secundarios": [],
+    "justificativa": "A conexão digital insere produtores locais em circuitos de financiamento e comercialização mais amplos.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-globalizacao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-68",
+    "ano": 2024,
+    "numero": 68,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-68-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-68",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-circulacao",
+    "secundarios": [],
+    "justificativa": "Menor aporte de vapor pela floresta afeta a formação de chuvas por convecção.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-circulacao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-70",
+    "ano": 2024,
+    "numero": 70,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-70-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-70",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-logistica",
+    "secundarios": [],
+    "justificativa": "O funcionamento combinado de vias, terminais e armazéns acelera a circulação.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-logistica",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-71",
+    "ano": 2024,
+    "numero": 71,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-71-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-71",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-governanca",
+    "secundarios": [],
+    "justificativa": "A cobrança por compromissos climáticos envolve articulação entre instâncias internacionais e sociedade civil.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-governanca",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-79",
+    "ano": 2024,
+    "numero": 79,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-79-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-79",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-refugio",
+    "secundarios": [],
+    "justificativa": "A inserção no país de destino exige superar obstáculos econômicos e sociais além da entrada legal.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-refugio",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-81",
+    "ano": 2024,
+    "numero": 81,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-81-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-81",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "historia",
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-quilombos",
+    "secundarios": [],
+    "justificativa": "O reconhecimento constitucional vincula os direitos de comunidades quilombolas a seus territórios.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "historia-constituicao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-83",
+    "ano": 2024,
+    "numero": 83,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-83-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-83",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "geografia",
+      "historia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-estado",
+    "secundarios": [
+      "geografia-mapas"
+    ],
+    "justificativa": "A seleção do que representar no mapa legitima pretensões territoriais de grupos dominantes.",
+    "ambiguidade": "A leitura é política, sem cálculo de escala.",
+    "principalNoCatalogo": "historia-mapas",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-86",
+    "ano": 2024,
+    "numero": 86,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-86-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-86",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-imagens",
+    "secundarios": [],
+    "justificativa": "Comparar a costa de Dubai nas duas datas permite identificar intervenções que artificializaram a paisagem.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-imagens",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-88",
+    "ano": 2024,
+    "numero": 88,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-88-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-88",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-clima-urbano",
+    "secundarios": [],
+    "justificativa": "Sombra e evapotranspiração em áreas verdes atenuam o aquecimento local.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-clima-urbano",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-89",
+    "ano": 2024,
+    "numero": 89,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-89-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-89",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-organismos",
+    "secundarios": [],
+    "justificativa": "A distribuição desigual de prerrogativas no Conselho de Segurança evidencia assimetria entre membros.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-organismos",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-46",
+    "ano": 2025,
+    "numero": 46,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-46-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-46",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-blocos",
+    "secundarios": [],
+    "justificativa": "A solução de uma disputa pelo nome do país remove obstáculo político à aproximação com a União Europeia.",
+    "ambiguidade": "O acordo não equivale à adesão efetiva.",
+    "principalNoCatalogo": "geografia-blocos",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-47",
+    "ano": 2025,
+    "numero": 47,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-47-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-47",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-circulacao",
+    "secundarios": [
+      "geografia-tematicos"
+    ],
+    "justificativa": "A extensão da pluma para além dos focos de queimada depende do transporte atmosférico.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-circulacao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-54",
+    "ano": 2025,
+    "numero": 54,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-54-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-54",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "pendente",
+    "principal": null,
+    "secundarios": [],
+    "justificativa": "O argumento distingue mudança de residência e uso seletivo de segunda moradia por renda.",
+    "ambiguidade": "O recorte de êxodo rural e retorno não explica essa seletividade residencial. Rever mobilidade residencial.",
+    "principalNoCatalogo": null,
+    "elegivelComSecundarios": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-56",
+    "ano": 2025,
+    "numero": 56,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-56-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-56",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-logistica",
+    "secundarios": [],
+    "justificativa": "A redução da navegabilidade encarece o transporte de cargas pela hidrovia.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-logistica",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-57",
+    "ano": 2025,
+    "numero": 57,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-57-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-57",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-lugar",
+    "secundarios": [],
+    "justificativa": "As trajetórias dos personagens são organizadas pela memória afetiva dos espaços vividos.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-lugar",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-59",
+    "ano": 2025,
+    "numero": 59,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-59-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-59",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-impactos",
+    "secundarios": [
+      "geografia-circulacao"
+    ],
+    "justificativa": "A redução da umidade fornecida pela floresta compromete chuvas e disponibilidade de água para geração.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-impactos",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-63",
+    "ano": 2025,
+    "numero": 63,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-63-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-63",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-agro",
+    "secundarios": [],
+    "justificativa": "Os volumes produzidos e exportados indicam a integração da agricultura ao capital industrial.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-agro",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-68",
+    "ano": 2025,
+    "numero": 68,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-68-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-68",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-metropoles",
+    "secundarios": [],
+    "justificativa": "A concentração de edifícios altos evidencia adensamento vertical da paisagem urbana.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-metropoles",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-70",
+    "ano": 2025,
+    "numero": 70,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-70-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-70",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-intemperismo",
+    "secundarios": [],
+    "justificativa": "A dissolução do substrato pela água explica a formação das cavidades.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-intemperismo",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-75",
+    "ano": 2025,
+    "numero": 75,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-75-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-75",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-tecnicas",
+    "secundarios": [],
+    "justificativa": "A alteração do manejo e dos habitats agrícolas reduz a variedade de polinizadores.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-tecnicas",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-77",
+    "ano": 2025,
+    "numero": 77,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-77-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-77",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-recursos",
+    "secundarios": [],
+    "justificativa": "A substituição tecnológica transfere a demanda por petróleo para outros insumos minerais finitos.",
+    "ambiguidade": "A discussão recai sobre materiais dos veículos, sem exigir a composição da geração elétrica.",
+    "principalNoCatalogo": "geografia-recursos",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-80",
+    "ano": 2025,
+    "numero": 80,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-80-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-80",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-cheias",
+    "secundarios": [],
+    "justificativa": "A canalização contraria a integração dos cursos de água ao planejamento ambiental urbano.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-cheias",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-84",
+    "ano": 2025,
+    "numero": 84,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-84-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-84",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-imagens",
+    "secundarios": [
+      "geografia-tecnologias"
+    ],
+    "justificativa": "A pesquisa combina observação orbital dos focos e modelagem espacial do risco de propagação.",
+    "ambiguidade": "O item avalia a aplicação da pesquisa, sem exigir processamento de imagens.",
+    "principalNoCatalogo": "geografia-imagens",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-86",
+    "ano": 2025,
+    "numero": 86,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-86-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-86",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-matriz",
+    "secundarios": [],
+    "justificativa": "A diversificação da geração diminui a dependência do aproveitamento hidrelétrico.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-matriz",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-46",
+    "ano": 2026,
+    "numero": 46,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        20,
+        21
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-46-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-46",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-vegetacao",
+    "secundarios": [],
+    "justificativa": "A concentração de espécies em zonas tropicais ajuda a entender a diversidade das coleções.",
+    "ambiguidade": "O processo histórico de coleta é contexto do texto comum.",
+    "principalNoCatalogo": "geografia-vegetacao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-53",
+    "ano": 2026,
+    "numero": 53,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-53-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-53",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-sustentabilidade",
+    "secundarios": [
+      "geografia-residuos"
+    ],
+    "justificativa": "O descarte ao final da vida útil exige confrontar o benefício energético com o passivo material.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-sustentabilidade",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-55",
+    "ano": 2026,
+    "numero": 55,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-55-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-55",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "historia",
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-indigenas",
+    "secundarios": [],
+    "justificativa": "A ocupação ancestral fundamenta a reivindicação de demarcação territorial.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "historia-territorios-indigenas",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-56",
+    "ano": 2026,
+    "numero": 56,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-56-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-56",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-recursos",
+    "secundarios": [],
+    "justificativa": "A lógica de acumulação converte elementos naturais em meios de produção para a obtenção de lucro.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-recursos",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-57",
+    "ano": 2026,
+    "numero": 57,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-57-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-57",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-conservacao",
+    "secundarios": [],
+    "justificativa": "O contraste espacial do desmatamento dentro e fora dos territórios evidencia o papel da gestão tradicional.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-conservacao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-64",
+    "ano": 2026,
+    "numero": 64,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-64-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-64",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-conflitos",
+    "secundarios": [
+      "geografia-seguranca"
+    ],
+    "justificativa": "A passagem do petroleiro por um estreito estratégico depende de negociação entre atores com interesses distintos.",
+    "ambiguidade": "Interpretar o episódio datado do caderno sem generalizar a rota.",
+    "principalNoCatalogo": "geografia-conflitos",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-70",
+    "ano": 2026,
+    "numero": 70,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-70-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-70",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-litoral",
+    "secundarios": [],
+    "justificativa": "Intervenções na bacia alteram o aporte de sedimentos ao delta e acentuam a erosão da costa.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-litoral",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-72",
+    "ano": 2026,
+    "numero": 72,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-72-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-72",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-recursos",
+    "secundarios": [],
+    "justificativa": "Instrumentos adaptados às espécies mostram como o saber local orienta o aproveitamento dos recursos pesqueiros.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-recursos",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-74",
+    "ano": 2026,
+    "numero": 74,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-74-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-74",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-residuos",
+    "secundarios": [],
+    "justificativa": "A contenção de contaminantes diferencia a destinação sanitária adequada de outras formas de descarte.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-residuos",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-76",
+    "ano": 2026,
+    "numero": 76,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-76-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-76",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-lutas",
+    "secundarios": [],
+    "justificativa": "A formação promovida por organizações do campo sustenta a mobilização em torno do acesso à terra.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-lutas",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-80",
+    "ano": 2026,
+    "numero": 80,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-80-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-80",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-agro",
+    "secundarios": [],
+    "justificativa": "O crédito permite financiar a atividade de pequenos produtores e enfrentar a vulnerabilidade descrita.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-agro",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-81",
+    "ano": 2026,
+    "numero": 81,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-81-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-81",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "historia",
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-formacao",
+    "secundarios": [],
+    "justificativa": "A implantação da ferrovia reorganiza a ocupação territorial em detrimento das comunidades locais.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "historia-revoltas",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-83",
+    "ano": 2026,
+    "numero": 83,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-83-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-83",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-abastecimento",
+    "secundarios": [
+      "geografia-globalizacao"
+    ],
+    "justificativa": "A comunicação a distância diversifica conexões de informação e serviços entre áreas rurais e urbanas.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-abastecimento",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-85",
+    "ano": 2026,
+    "numero": 85,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-85-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-85",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "filosofia",
+      "geografia"
+    ],
+    "estado": "pendente",
+    "principal": null,
+    "secundarios": [],
+    "justificativa": "O argumento trata da racionalização do habitar e da experiência subjetiva na cidade.",
+    "ambiguidade": "A referência aos andares não basta para classificar expansão metropolitana. Rever o limite entre lugar e experiência filosófica da moradia.",
+    "principalNoCatalogo": null,
+    "elegivelComSecundarios": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-86",
+    "ano": 2026,
+    "numero": 86,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-86-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-86",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-seguranca",
+    "secundarios": [],
+    "justificativa": "O domínio da cadeia de terras-raras altera a dependência estratégica de países emergentes.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-seguranca",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-88",
+    "ano": 2026,
+    "numero": 88,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-88-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-88",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-salinizacao",
+    "secundarios": [],
+    "justificativa": "O manejo da água evita a concentração de sais no perfil do solo.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-salinizacao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-89",
+    "ano": 2026,
+    "numero": 89,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-89-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-89",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "geografia",
+      "historia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-patrimonio",
+    "secundarios": [
+      "geografia-lugar"
+    ],
+    "justificativa": "Usos e ritmos da feira mantêm referências coletivas diante da padronização dos espaços de comércio.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "historia-patrimonio",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-90",
+    "ano": 2026,
+    "numero": 90,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-90-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-90",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "geografia"
+    ],
+    "estado": "classificada",
+    "principal": "geografia-mapas",
+    "secundarios": [],
+    "justificativa": "Os símbolos comuns de estações e linhas permitem interpretar esquemas de redes distintas.",
+    "ambiguidade": "A convenção gráfica é o foco, sem pressupor escala métrica dos diagramas.",
+    "principalNoCatalogo": "geografia-mapas",
+    "elegivelComSecundarios": true
+  }
+]
