@@ -141,3 +141,11 @@ A [fila de questões](../research/enem/13a-questoes.json) é um retrato da triag
 As [decisões de curadoria](../research/enem/13c-decisoes.json) correspondem à pesquisa pelo `youtubeId`. A lista `associacoes` mantém a ordem da proposta. O campo `adicionais` separa vínculos editoriais documentados fora dela. A decisão por publicação é positiva se pelo menos um vínculo foi aceito, inclusive em outro recorte. O ID original fica em `material` ou nulo se não selecionado.
 
 Nos [pareceres 13D](../research/enem/13d-questoes.json), `principal` designa o primeiro tema de Geografia e `principalNoCatalogo` o principal global. Quando este é de História, os temas geográficos entram em `secundarios` no catálogo. `elegivelComSecundarios` indica a disponibilidade no filtro ampliado de Geografia. O parecer é um registro de pesquisa. Só o catálogo alimenta o gerador.
+
+## Pesquisa de Filosofia
+
+O [roteiro 14A](../research/enem/14a-topicos.json) conserva a estrutura do roteiro de Geografia. Os tópicos de programa trazem os objetos, a justificativa de cada desdobramento e as habilidades interpretativas. Um tópico de origem `complementar` tem `objetos` vazio e registra em `complemento` a justificativa e a fonte de contexto. O campo `reutilizacao` referencia materiais já cadastrados por ID, com nome e motivo para revisão.
+
+O [esquema de retorno](../research/enem/14a-candidatas.schema.json) reserva o prefixo `filosofia-`. Conferir a existência dos tópicos e a correspondência de `youtubeId` com a URL, evitando repetir o mesmo vídeo. Usar `null` para autoria nominal ou instituição desconhecida e uma lista vazia de capítulos na ausência de marcadores documentados. Cada início é medido em segundos na associação.
+
+A [fila 14A](../research/enem/14a-questoes.json) é um retrato anterior à classificação de Filosofia. `fonte` e `fonteGabarito` localizam prova e chave no catálogo. `estadoNoCatalogo` e `revisaoFilosofia` são independentes. `relacaoPossivel` e `ambiguidade` orientam a análise posterior e não alimentam os filtros.

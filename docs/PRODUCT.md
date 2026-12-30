@@ -4,7 +4,7 @@ O Vestibular Livre organiza conteúdos para estudantes brasileiros que se prepar
 
 ## Experiência disponível
 
-Ao selecionar o ENEM, o estudante encontra Matemática, Física, Química, Biologia, História e Geografia, consulta seu progresso e abre os eixos para escolher um tópico. A caixa de seleção registra a conclusão individual. O nome abre a página correspondente. Pré-requisitos são sugestões e nunca bloqueiam o acesso. Concluir o tópico superior mantém as marcações dos filhos e vice-versa.
+Ao selecionar o ENEM, o estudante encontra Matemática, Física, Química, Biologia, História, Geografia e Filosofia, consulta seu progresso e abre os eixos para escolher um tópico. A caixa de seleção registra a conclusão individual. O nome abre a página correspondente. Pré-requisitos são sugestões e nunca bloqueiam o acesso. Concluir o tópico superior mantém as marcações dos filhos e vice-versa.
 
 A página de tópico reúne os vínculos de estudo, os itens vizinhos e a fonte curricular recolhida. Quando há videoaulas, a lista mostra título, autoria e link para a publicação original em nova aba. As leituras aparecem em seção própria. Abrir uma aula não altera o progresso. Em **Exercícios**, quando há questões disponíveis, o estudante pode iniciar uma lista com as questões associadas ao tópico, inclusive como secundário. FUVEST, UNESP e UNICAMP informam que os currículos estão em preparação.
 

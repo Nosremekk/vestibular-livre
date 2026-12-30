@@ -1,0 +1,2215 @@
+[
+  {
+    "id": "filosofia-perguntas",
+    "nome": "Problemas e conceitos filosóficos",
+    "eixo": {
+      "id": "filosofia-eixo-investigacao",
+      "nome": "Investigação e argumentação"
+    },
+    "requisitos": [],
+    "escopo": "Transformar uma opinião em pergunta e explicitar quais razões sustentam a resposta.",
+    "conceitos": [
+      "problema",
+      "definição",
+      "tese"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Preparação para reconstruir a posição de um texto.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Problemas e conceitos filosóficos Filosofia ENEM",
+      "problema definição tese filosofia ensino médio"
+    ],
+    "ambiguidades": "Uma questão aberta admite argumentos melhores e piores.",
+    "interdisciplinaridade": [
+      "Matemática e futura Literatura — Comparar provas, exemplos e modos de persuadir em textos distintos."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-mito",
+    "nome": "Mito, razão e explicação",
+    "eixo": {
+      "id": "filosofia-eixo-investigacao",
+      "nome": "Investigação e argumentação"
+    },
+    "requisitos": [],
+    "escopo": "Comparar uma narrativa de origem com uma explicação por princípios, situando as duas em suas culturas.",
+    "conceitos": [
+      "narrativa",
+      "cosmologia",
+      "logos"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Contrastar formas de explicar fenômenos ajuda a interpretar fontes culturais.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Mito, razão e explicação Filosofia ENEM",
+      "narrativa cosmologia logos filosofia ensino médio"
+    ],
+    "ambiguidades": "Evitar a ideia de uma substituição universal e súbita do mito pela razão.",
+    "interdisciplinaridade": [
+      "Matemática e futura Literatura — Comparar provas, exemplos e modos de persuadir em textos distintos."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-argumentos",
+    "nome": "Argumentos, premissas e conclusões",
+    "eixo": {
+      "id": "filosofia-eixo-investigacao",
+      "nome": "Investigação e argumentação"
+    },
+    "requisitos": [],
+    "escopo": "Reconstruir uma conclusão, localizar razões implícitas e formular uma objeção pertinente.",
+    "conceitos": [
+      "justificação",
+      "inferência",
+      "objeção"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "A estrutura do argumento torna verificável a leitura de teses.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Argumentos, premissas e conclusões Filosofia ENEM",
+      "justificação inferência objeção filosofia ensino médio"
+    ],
+    "ambiguidades": "Uma opinião pode constituir a conclusão de um argumento.",
+    "interdisciplinaridade": [
+      "Matemática e futura Literatura — Comparar provas, exemplos e modos de persuadir em textos distintos."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-logica",
+    "nome": "Validade, dedução e indução",
+    "eixo": {
+      "id": "filosofia-eixo-investigacao",
+      "nome": "Investigação e argumentação"
+    },
+    "requisitos": [
+      "filosofia-argumentos"
+    ],
+    "escopo": "Testar uma inferência dedutiva com um contraexemplo e estimar a força de uma generalização.",
+    "conceitos": [
+      "validade",
+      "verdade",
+      "indução",
+      "contraexemplo"
+    ],
+    "objetos": [],
+    "pai": "filosofia-argumentos",
+    "complemento": {
+      "justificativa": "Lógica elementar para avaliar inferências em textos e exemplos.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Validade, dedução e indução Filosofia ENEM",
+      "validade verdade indução contraexemplo filosofia ensino médio"
+    ],
+    "ambiguidades": "Premissas verdadeiras não garantem validade. Indução admite graus de apoio.",
+    "interdisciplinaridade": [
+      "Matemática e futura Literatura — Comparar provas, exemplos e modos de persuadir em textos distintos."
+    ],
+    "reutilizacao": [
+      {
+        "material": "obmep-v506",
+        "motivo": "Ilustrar a diferença entre probabilidade condicional e implicação lógica.",
+        "nome": "Probabilidade Condicional"
+      }
+    ],
+    "possibilidade": "Conferir se o trecho reconstrói o argumento ou serve apenas de contexto."
+  },
+  {
+    "id": "filosofia-linguagem",
+    "nome": "Linguagem, sentido e uso",
+    "eixo": {
+      "id": "filosofia-eixo-investigacao",
+      "nome": "Investigação e argumentação"
+    },
+    "requisitos": [
+      "filosofia-argumentos"
+    ],
+    "escopo": "Comparar usos de uma mesma expressão e localizar mudanças de sentido ao longo de um argumento.",
+    "conceitos": [
+      "ambiguidade",
+      "contexto",
+      "jogos de linguagem",
+      "Wittgenstein"
+    ],
+    "objetos": [],
+    "pai": "filosofia-argumentos",
+    "complemento": {
+      "justificativa": "A análise de usos ajuda a desfazer equívocos em debates.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Linguagem, sentido e uso Filosofia ENEM",
+      "ambiguidade contexto jogos de linguagem Wittgenstein filosofia ensino médio"
+    ],
+    "ambiguidades": "Uso social das palavras difere de intenção individual.",
+    "interdisciplinaridade": [
+      "Matemática e futura Literatura — Comparar provas, exemplos e modos de persuadir em textos distintos."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-principios",
+    "nome": "Natureza, ser e mudança",
+    "eixo": {
+      "id": "filosofia-eixo-antiguidade",
+      "nome": "Filosofia antiga e vida pública"
+    },
+    "requisitos": [],
+    "escopo": "Contrapor explicações da mudança e da permanência em fragmentos de pensadores gregos.",
+    "conceitos": [
+      "arché",
+      "Heráclito",
+      "Parmênides",
+      "devir"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Introdução à metafísica pelo problema da mudança.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Natureza, ser e mudança Filosofia ENEM",
+      "arché Heráclito Parmênides devir filosofia ensino médio"
+    ],
+    "ambiguidades": "As fontes são fragmentárias. Evitar atribuir uma cosmologia uniforme aos pré-socráticos.",
+    "interdisciplinaridade": [
+      "História — Situar os debates sobre verdade e vida boa na pólis e no mundo helenístico."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-polis",
+    "nome": "Cidadania e democracia na Antiguidade",
+    "eixo": {
+      "id": "filosofia-eixo-antiguidade",
+      "nome": "Filosofia antiga e vida pública"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar participação nas decisões da pólis ateniense às condições de acesso à cidadania.",
+    "conceitos": [
+      "pólis",
+      "assembleia",
+      "isonomia",
+      "exclusão"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-1",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h24",
+        "natureza": "interpretativa",
+        "motivo": "Relacionar participação nas decisões da pólis ateniense às condições de acesso à cidadania."
+      }
+    ],
+    "buscas": [
+      "Cidadania e democracia na Antiguidade Filosofia ENEM",
+      "pólis assembleia isonomia exclusão filosofia ensino médio"
+    ],
+    "ambiguidades": "A experiência ateniense não esgota a diversidade política antiga.",
+    "interdisciplinaridade": [
+      "História — Situar os debates sobre verdade e vida boa na pólis e no mundo helenístico."
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-5042443036575a78497559",
+        "motivo": "Situar a composição da assembleia antes de discutir igualdade.",
+        "nome": "Democracia e cidadania em Atenas"
+      }
+    ],
+    "possibilidade": "Conferir se o trecho reconstrói o argumento ou serve apenas de contexto."
+  },
+  {
+    "id": "filosofia-socrates",
+    "nome": "Sócrates, os sofistas e a persuasão",
+    "eixo": {
+      "id": "filosofia-eixo-antiguidade",
+      "nome": "Filosofia antiga e vida pública"
+    },
+    "requisitos": [
+      "filosofia-polis"
+    ],
+    "escopo": "Contrastar educação para a assembleia e exame das opiniões como formas de participar da democracia ateniense.",
+    "conceitos": [
+      "retórica",
+      "diálogo",
+      "refutação",
+      "virtude cívica"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-1",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1",
+        "tratamento": "desdobramento",
+        "justificativa": "O debate sobre formação do cidadão ilumina o papel da palavra na democracia antiga."
+      }
+    ],
+    "pai": "filosofia-polis",
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h24",
+        "natureza": "interpretativa",
+        "motivo": "Contrastar educação para a assembleia e exame das opiniões como formas de participar da democracia ateniense."
+      }
+    ],
+    "buscas": [
+      "Sócrates, os sofistas e a persuasão Filosofia ENEM",
+      "retórica diálogo refutação virtude cívica filosofia ensino médio"
+    ],
+    "ambiguidades": "Distinguir o interlocutor dos diálogos do Sócrates histórico e as posições de diferentes sofistas.",
+    "interdisciplinaridade": [
+      "História — Situar os debates sobre verdade e vida boa na pólis e no mundo helenístico."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-platao",
+    "nome": "Platão, educação e justiça",
+    "eixo": {
+      "id": "filosofia-eixo-antiguidade",
+      "nome": "Filosofia antiga e vida pública"
+    },
+    "requisitos": [],
+    "escopo": "Reconstruir o argumento que liga educação, justiça e governo na República, em diálogo com a democracia antiga.",
+    "conceitos": [
+      "opinião",
+      "conhecimento",
+      "alegoria da caverna",
+      "justiça"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-1",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1",
+        "tratamento": "desdobramento",
+        "justificativa": "A crítica platônica permite interrogar quem deveria governar e por quê."
+      }
+    ],
+    "pai": "filosofia-polis",
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h23",
+        "natureza": "interpretativa",
+        "motivo": "Reconstruir o argumento que liga educação, justiça e governo na República, em diálogo com a democracia antiga."
+      }
+    ],
+    "buscas": [
+      "Platão, educação e justiça Filosofia ENEM",
+      "opinião conhecimento alegoria da caverna justiça filosofia ensino médio"
+    ],
+    "ambiguidades": "A alegoria tem dimensões epistêmicas e políticas. Evitar identificá-la apenas com ilusão sensorial.",
+    "interdisciplinaridade": [
+      "História — Situar os debates sobre verdade e vida boa na pólis e no mundo helenístico."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-aristoteles",
+    "nome": "Aristóteles e a comunidade política",
+    "eixo": {
+      "id": "filosofia-eixo-antiguidade",
+      "nome": "Filosofia antiga e vida pública"
+    },
+    "requisitos": [],
+    "escopo": "Examinar quem participa das funções deliberativas e como o fim da comunidade altera o julgamento dos regimes.",
+    "conceitos": [
+      "animal político",
+      "deliberação",
+      "bem comum"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-1",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1",
+        "tratamento": "desdobramento",
+        "justificativa": "A definição de cidadão na Política permite comparar formas de participação na pólis."
+      }
+    ],
+    "pai": "filosofia-polis",
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h24",
+        "natureza": "interpretativa",
+        "motivo": "Examinar quem participa das funções deliberativas e como o fim da comunidade altera o julgamento dos regimes."
+      }
+    ],
+    "buscas": [
+      "Aristóteles e a comunidade política Filosofia ENEM",
+      "animal político deliberação bem comum filosofia ensino médio"
+    ],
+    "ambiguidades": "Distinguir as classificações antigas dos sentidos atuais de democracia.",
+    "interdisciplinaridade": [
+      "História — Situar os debates sobre verdade e vida boa na pólis e no mundo helenístico."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-formas",
+    "nome": "Formas, substância e causalidade",
+    "eixo": {
+      "id": "filosofia-eixo-antiguidade",
+      "nome": "Filosofia antiga e vida pública"
+    },
+    "requisitos": [],
+    "escopo": "Comparar o papel das formas no conhecimento e explicar mudanças com as noções aristotélicas de potência e ato.",
+    "conceitos": [
+      "Platão",
+      "Aristóteles",
+      "matéria",
+      "forma",
+      "potência",
+      "ato"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Contraste metafísico para ler explicações antigas sobre a natureza.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Formas, substância e causalidade Filosofia ENEM",
+      "Platão Aristóteles matéria forma potência ato filosofia ensino médio"
+    ],
+    "ambiguidades": "As quatro causas não equivalem a quatro eventos sucessivos.",
+    "interdisciplinaridade": [
+      "História — Situar os debates sobre verdade e vida boa na pólis e no mundo helenístico."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-helenismo",
+    "nome": "Escolas helenísticas e tranquilidade",
+    "eixo": {
+      "id": "filosofia-eixo-antiguidade",
+      "nome": "Filosofia antiga e vida pública"
+    },
+    "requisitos": [],
+    "escopo": "Comparar o governo dos desejos, o juízo sobre o que depende de nós e a suspensão do assentimento.",
+    "conceitos": [
+      "Epicuro",
+      "estoicismo",
+      "ceticismo",
+      "suspensão do juízo"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Comparar argumentos práticos sobre sofrimento e serenidade.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Escolas helenísticas e tranquilidade Filosofia ENEM",
+      "Epicuro estoicismo ceticismo suspensão do juízo filosofia ensino médio"
+    ],
+    "ambiguidades": "Prazer não equivale a excesso. A suspensão cética difere de negar toda verdade.",
+    "interdisciplinaridade": [
+      "História — Situar os debates sobre verdade e vida boa na pólis e no mundo helenístico."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-agostinho",
+    "nome": "Agostinho, interioridade e vontade",
+    "eixo": {
+      "id": "filosofia-eixo-medieval",
+      "nome": "Razão e fé no pensamento medieval"
+    },
+    "requisitos": [],
+    "escopo": "Examinar como verdade interior, vontade e privação do bem intervêm nas respostas de Agostinho ao mal.",
+    "conceitos": [
+      "patrística",
+      "iluminação",
+      "livre-arbítrio",
+      "mal"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Exemplo de argumentação sobre responsabilidade na passagem da Antiguidade à Idade Média.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Agostinho, interioridade e vontade Filosofia ENEM",
+      "patrística iluminação livre-arbítrio mal filosofia ensino médio"
+    ],
+    "ambiguidades": "A relação entre graça e liberdade varia entre obras e períodos.",
+    "interdisciplinaridade": [
+      "História — Distinguir contextos cristãos, judaicos e islâmicos e a circulação de traduções."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-razao-fe",
+    "nome": "Razão, revelação e demonstração",
+    "eixo": {
+      "id": "filosofia-eixo-medieval",
+      "nome": "Razão e fé no pensamento medieval"
+    },
+    "requisitos": [],
+    "escopo": "Comparar interpretações do texto revelado e o alcance conferido à demonstração racional nas três tradições.",
+    "conceitos": [
+      "Averróis",
+      "Maimônides",
+      "Tomás de Aquino",
+      "escolástica"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Leitura comparada de argumentos sobre as fontes do saber.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Razão, revelação e demonstração Filosofia ENEM",
+      "Averróis Maimônides Tomás de Aquino escolástica filosofia ensino médio"
+    ],
+    "ambiguidades": "Evitar reduzir os autores árabes e judeus a transmissores ou atribuir dupla verdade sem discutir fontes.",
+    "interdisciplinaridade": [
+      "História — Distinguir contextos cristãos, judaicos e islâmicos e a circulação de traduções."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-duvida",
+    "nome": "Dúvida metódica e certeza",
+    "eixo": {
+      "id": "filosofia-eixo-modernidade",
+      "nome": "Conhecimento na modernidade"
+    },
+    "requisitos": [],
+    "escopo": "Reconstruir as etapas da dúvida e discutir o que a certeza do pensamento permite concluir sobre mente e corpo.",
+    "conceitos": [
+      "Descartes",
+      "racionalismo",
+      "cogito",
+      "dualismo"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Caso de justificação de uma crença diante de objeções céticas.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Dúvida metódica e certeza Filosofia ENEM",
+      "Descartes racionalismo cogito dualismo filosofia ensino médio"
+    ],
+    "ambiguidades": "O cogito não garante por si só a existência do mundo exterior.",
+    "interdisciplinaridade": [
+      "Física e Química — Confrontar fundamentos do saber com o uso de modelos e experimentos."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-experiencia",
+    "nome": "Experiência, ideias e causalidade",
+    "eixo": {
+      "id": "filosofia-eixo-modernidade",
+      "nome": "Conhecimento na modernidade"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir origem das ideias e fundamento das expectativas causais ao comparar Locke e Hume.",
+    "conceitos": [
+      "Locke",
+      "Hume",
+      "empirismo",
+      "hábito",
+      "indução"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "A análise do hábito esclarece os limites de generalizações empíricas.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Experiência, ideias e causalidade Filosofia ENEM",
+      "Locke Hume empirismo hábito indução filosofia ensino médio"
+    ],
+    "ambiguidades": "Questionar a necessidade inferida difere de negar regularidades observadas.",
+    "interdisciplinaridade": [
+      "Física e Química — Confrontar fundamentos do saber com o uso de modelos e experimentos."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-critica",
+    "nome": "Kant e os limites do conhecimento",
+    "eixo": {
+      "id": "filosofia-eixo-modernidade",
+      "nome": "Conhecimento na modernidade"
+    },
+    "requisitos": [
+      "filosofia-experiencia"
+    ],
+    "escopo": "Identificar a contribuição de intuições e conceitos na constituição de um objeto da experiência.",
+    "conceitos": [
+      "sensibilidade",
+      "entendimento",
+      "a priori",
+      "fenômeno"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Uma terceira posição permite avaliar o contraste entre experiência e razão.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Kant e os limites do conhecimento Filosofia ENEM",
+      "sensibilidade entendimento a priori fenômeno filosofia ensino médio"
+    ],
+    "ambiguidades": "A priori indica independência de justificação empírica, não uma data anterior à experiência.",
+    "interdisciplinaridade": [
+      "Física e Química — Confrontar fundamentos do saber com o uso de modelos e experimentos."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-iluminismo",
+    "nome": "Iluminismo e uso público da razão",
+    "eixo": {
+      "id": "filosofia-eixo-modernidade",
+      "nome": "Conhecimento na modernidade"
+    },
+    "requisitos": [],
+    "escopo": "Confrontar textos iluministas sobre liberdade de crítica e os públicos excluídos do debate letrado.",
+    "conceitos": [
+      "esclarecimento",
+      "Kant",
+      "autonomia",
+      "esfera pública"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-8",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Movimentos culturais no mundo ocidental e seus impactos na vida política e social",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 8",
+        "tratamento": "desdobramento",
+        "justificativa": "O debate sobre circulação pública das ideias exemplifica efeitos políticos de um movimento cultural."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h4",
+        "natureza": "interpretativa",
+        "motivo": "Confrontar textos iluministas sobre liberdade de crítica e os públicos excluídos do debate letrado."
+      }
+    ],
+    "buscas": [
+      "Iluminismo e uso público da razão Filosofia ENEM",
+      "esclarecimento Kant autonomia esfera pública filosofia ensino médio"
+    ],
+    "ambiguidades": "As Luzes foram plurais e não implicaram automaticamente igualdade política.",
+    "interdisciplinaridade": [
+      "Física e Química — Confrontar fundamentos do saber com o uso de modelos e experimentos."
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-314943685577624b734f67",
+        "motivo": "Identificar o público das Luzes e conferir se o uso público da razão é explicado.",
+        "nome": "Iluminismo em resumo"
+      }
+    ],
+    "possibilidade": "Conferir se o trecho reconstrói o argumento ou serve apenas de contexto."
+  },
+  {
+    "id": "filosofia-dialetica",
+    "nome": "Dialética, trabalho e alienação",
+    "eixo": {
+      "id": "filosofia-eixo-contemporanea",
+      "nome": "Sujeito e crítica contemporânea"
+    },
+    "requisitos": [],
+    "escopo": "Contrastar a formação da consciência no trabalho com a crítica da alienação no modo de produção capitalista a partir de textos dos dois autores.",
+    "conceitos": [
+      "Hegel",
+      "Marx",
+      "reconhecimento",
+      "materialismo histórico"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-1",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Diferentes formas de organização da produção: escravismo antigo, feudalismo, capitalismo, socialismo e suas diferentes experiências",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 1",
+        "tratamento": "desdobramento",
+        "justificativa": "Formas de produção permitem investigar como o trabalho medeia relações sociais e a formação do sujeito."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h14",
+        "natureza": "interpretativa",
+        "motivo": "Contrastar a formação da consciência no trabalho com a crítica da alienação no modo de produção capitalista a partir de textos dos dois autores."
+      }
+    ],
+    "buscas": [
+      "Dialética, trabalho e alienação Filosofia ENEM",
+      "Hegel Marx reconhecimento materialismo histórico filosofia ensino médio"
+    ],
+    "ambiguidades": "A relação senhor e servo não é uma descrição direta da fábrica. Evitar a fórmula mecânica de três etapas.",
+    "interdisciplinaridade": [
+      "História e futura Sociologia — Examinar as categorias mobilizadas para interpretar trabalho, valores e instituições."
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-565567417a4b4468626245",
+        "motivo": "Ilustrar o trabalho fabril sem tomar o contexto por análise da alienação.",
+        "nome": "Revolução Industrial"
+      }
+    ],
+    "possibilidade": "Conferir se o trecho reconstrói o argumento ou serve apenas de contexto."
+  },
+  {
+    "id": "filosofia-genealogia",
+    "nome": "Nietzsche e a genealogia dos valores",
+    "eixo": {
+      "id": "filosofia-eixo-contemporanea",
+      "nome": "Sujeito e crítica contemporânea"
+    },
+    "requisitos": [],
+    "escopo": "Identificar a inversão de uma avaliação moral e examinar a pergunta pelo valor dos próprios valores.",
+    "conceitos": [
+      "moral",
+      "ressentimento",
+      "perspectiva",
+      "genealogia"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Alternativa de leitura crítica às fundamentações universais da moral.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Nietzsche e a genealogia dos valores Filosofia ENEM",
+      "moral ressentimento perspectiva genealogia filosofia ensino médio"
+    ],
+    "ambiguidades": "Reconstituir a gênese de um valor não basta para refutá-lo.",
+    "interdisciplinaridade": [
+      "História e futura Sociologia — Examinar as categorias mobilizadas para interpretar trabalho, valores e instituições."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-existencia",
+    "nome": "Fenomenologia e existência",
+    "eixo": {
+      "id": "filosofia-eixo-contemporanea",
+      "nome": "Sujeito e crítica contemporânea"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir descrição da experiência e interpretação da liberdade nas condições concretas da existência.",
+    "conceitos": [
+      "intencionalidade",
+      "Husserl",
+      "Sartre",
+      "Beauvoir",
+      "situação"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Vocabulário para discutir a experiência em primeira pessoa e a ação.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Fenomenologia e existência Filosofia ENEM",
+      "intencionalidade Husserl Sartre Beauvoir situação filosofia ensino médio"
+    ],
+    "ambiguidades": "Intencionalidade não equivale a propósito consciente. Liberdade situada não elimina restrições.",
+    "interdisciplinaridade": [
+      "História e futura Sociologia — Examinar as categorias mobilizadas para interpretar trabalho, valores e instituições."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-poder",
+    "nome": "Disciplina, vigilância e normalização",
+    "eixo": {
+      "id": "filosofia-eixo-contemporanea",
+      "nome": "Sujeito e crítica contemporânea"
+    },
+    "requisitos": [],
+    "escopo": "Reconstruir como observar, classificar e comparar comportamentos pode produzir normas em instituições.",
+    "conceitos": [
+      "Foucault",
+      "dispositivo",
+      "exame",
+      "poder disciplinar"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Contraponto à identificação de todo poder com o comando soberano.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Disciplina, vigilância e normalização Filosofia ENEM",
+      "Foucault dispositivo exame poder disciplinar filosofia ensino médio"
+    ],
+    "ambiguidades": "O poder disciplinar não se esgota em repressão estatal ou vigilância digital.",
+    "interdisciplinaridade": [
+      "História e futura Sociologia — Examinar as categorias mobilizadas para interpretar trabalho, valores e instituições."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-moral",
+    "nome": "Ética, moral e juízos de valor",
+    "eixo": {
+      "id": "filosofia-eixo-etica",
+      "nome": "Ética e deliberação"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir descrição de costume, avaliação e princípio que justifica uma decisão coletiva.",
+    "conceitos": [
+      "norma",
+      "valor",
+      "fato",
+      "dever"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Base para avaliar os valores que orientam a vida política.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Ética, moral e juízos de valor Filosofia ENEM",
+      "norma valor fato dever filosofia ensino médio"
+    ],
+    "ambiguidades": "O uso de ética e moral varia entre autores. Identificar a convenção do texto.",
+    "interdisciplinaridade": [
+      "Biologia — Separar descrição de efeitos e razões para decidir em dilemas de cuidado."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-virtudes",
+    "nome": "Virtudes, hábito e prudência",
+    "eixo": {
+      "id": "filosofia-eixo-etica",
+      "nome": "Ética e deliberação"
+    },
+    "requisitos": [],
+    "escopo": "Analisar a formação do caráter e a escolha da medida relativa à situação em um exemplo de ação.",
+    "conceitos": [
+      "Aristóteles",
+      "eudaimonia",
+      "justa medida",
+      "prudência"
+    ],
+    "objetos": [],
+    "pai": "filosofia-moral",
+    "complemento": {
+      "justificativa": "Estudar uma justificação ética centrada no caráter.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Virtudes, hábito e prudência Filosofia ENEM",
+      "Aristóteles eudaimonia justa medida prudência filosofia ensino médio"
+    ],
+    "ambiguidades": "O meio-termo não é uma média aritmética nem se aplica a toda ação.",
+    "interdisciplinaridade": [
+      "Biologia — Separar descrição de efeitos e razões para decidir em dilemas de cuidado."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-dever",
+    "nome": "Dever e autonomia moral",
+    "eixo": {
+      "id": "filosofia-eixo-etica",
+      "nome": "Ética e deliberação"
+    },
+    "requisitos": [],
+    "escopo": "Testar a universalização de uma máxima e examinar o respeito à humanidade como fim.",
+    "conceitos": [
+      "Kant",
+      "máxima",
+      "imperativo categórico",
+      "dignidade"
+    ],
+    "objetos": [],
+    "pai": "filosofia-moral",
+    "complemento": {
+      "justificativa": "A universalização oferece um critério para avaliar razões de agir.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Dever e autonomia moral Filosofia ENEM",
+      "Kant máxima imperativo categórico dignidade filosofia ensino médio"
+    ],
+    "ambiguidades": "Agir conforme o dever não implica agir por dever.",
+    "interdisciplinaridade": [
+      "Biologia — Separar descrição de efeitos e razões para decidir em dilemas de cuidado."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-utilidade",
+    "nome": "Utilitarismo e consequências",
+    "eixo": {
+      "id": "filosofia-eixo-etica",
+      "nome": "Ética e deliberação"
+    },
+    "requisitos": [],
+    "escopo": "Comparar alternativas de ação pelo conjunto dos afetados e discutir objeções sobre direitos de minorias.",
+    "conceitos": [
+      "Bentham",
+      "Mill",
+      "imparcialidade",
+      "bem-estar"
+    ],
+    "objetos": [],
+    "pai": "filosofia-moral",
+    "complemento": {
+      "justificativa": "Contraste entre justificação pelas consequências e pelo dever.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Utilitarismo e consequências Filosofia ENEM",
+      "Bentham Mill imparcialidade bem-estar filosofia ensino médio"
+    ],
+    "ambiguidades": "Distinguir versões do princípio de utilidade e diferenças qualitativas entre prazeres.",
+    "interdisciplinaridade": [
+      "Biologia — Separar descrição de efeitos e razões para decidir em dilemas de cuidado."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-liberdade",
+    "nome": "Liberdade e responsabilidade",
+    "eixo": {
+      "id": "filosofia-eixo-etica",
+      "nome": "Ética e deliberação"
+    },
+    "requisitos": [],
+    "escopo": "Comparar liberdade como ausência de coerção e como compreensão das causas da ação em casos de responsabilidade.",
+    "conceitos": [
+      "Spinoza",
+      "necessidade",
+      "autodeterminação",
+      "imputação"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Exercício sobre pressupostos da atribuição de responsabilidade.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Liberdade e responsabilidade Filosofia ENEM",
+      "Spinoza necessidade autodeterminação imputação filosofia ensino médio"
+    ],
+    "ambiguidades": "Determinismo e fatalismo são teses distintas.",
+    "interdisciplinaridade": [
+      "Biologia — Separar descrição de efeitos e razões para decidir em dilemas de cuidado."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-bioetica",
+    "nome": "Bioética e decisões coletivas",
+    "eixo": {
+      "id": "filosofia-eixo-etica",
+      "nome": "Ética e deliberação"
+    },
+    "requisitos": [
+      "filosofia-moral"
+    ],
+    "escopo": "Ponderar consentimento, riscos e justiça no acesso a tecnologias de saúde em dilemas públicos.",
+    "conceitos": [
+      "consentimento",
+      "vulnerabilidade",
+      "autonomia",
+      "justiça distributiva"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Aplicação dos critérios de justificação moral a decisões sobre ciência e saúde.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Bioética e decisões coletivas Filosofia ENEM",
+      "consentimento vulnerabilidade autonomia justiça distributiva filosofia ensino médio"
+    ],
+    "ambiguidades": "Separar avaliação ética de eficácia clínica e orientação médica individual.",
+    "interdisciplinaridade": [
+      "Biologia — Separar descrição de efeitos e razões para decidir em dilemas de cuidado."
+    ],
+    "reutilizacao": [
+      {
+        "material": "biologia-video-6739506d61766c71315330",
+        "motivo": "Verificar o contraste entre critérios normativos do debate.",
+        "nome": "Debate sobre bioética, parte 1"
+      }
+    ],
+    "possibilidade": "Conferir se o trecho reconstrói o argumento ou serve apenas de contexto."
+  },
+  {
+    "id": "filosofia-ambiental",
+    "nome": "Ética ambiental e gerações futuras",
+    "eixo": {
+      "id": "filosofia-eixo-etica",
+      "nome": "Ética e deliberação"
+    },
+    "requisitos": [],
+    "escopo": "Avaliar deveres entre gerações ao comparar políticas locais de conservação e seus efeitos globais duradouros.",
+    "conceitos": [
+      "sustentabilidade",
+      "antropocentrismo",
+      "valor intrínseco",
+      "responsabilidade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-7",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Origem e evolução do conceito de sustentabilidade",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 7",
+        "tratamento": "desdobramento",
+        "justificativa": "A evolução do conceito de sustentabilidade abre a questão de quais interesses preservar."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h30",
+        "natureza": "interpretativa",
+        "motivo": "Avaliar deveres entre gerações ao comparar políticas locais de conservação e seus efeitos globais duradouros."
+      }
+    ],
+    "buscas": [
+      "Ética ambiental e gerações futuras Filosofia ENEM",
+      "sustentabilidade antropocentrismo valor intrínseco responsabilidade filosofia ensino médio"
+    ],
+    "ambiguidades": "A sustentabilidade admite leituras distintas sobre substituição de recursos e valor da vida.",
+    "interdisciplinaridade": [
+      "Biologia — Separar descrição de efeitos e razões para decidir em dilemas de cuidado."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-estado",
+    "nome": "Estado moderno e direitos do cidadão",
+    "eixo": {
+      "id": "filosofia-eixo-politica",
+      "nome": "Estado, democracia e legitimidade"
+    },
+    "requisitos": [],
+    "escopo": "Examinar como proteger direitos ou garantir segurança pode justificar e limitar a autoridade estatal moderna.",
+    "conceitos": [
+      "soberania",
+      "autoridade",
+      "legitimidade",
+      "direitos"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-1",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h23",
+        "natureza": "interpretativa",
+        "motivo": "Examinar como proteger direitos ou garantir segurança pode justificar e limitar a autoridade estatal moderna."
+      }
+    ],
+    "buscas": [
+      "Estado moderno e direitos do cidadão Filosofia ENEM",
+      "soberania autoridade legitimidade direitos filosofia ensino médio"
+    ],
+    "ambiguidades": "Distinguir a existência de poder de sua legitimidade.",
+    "interdisciplinaridade": [
+      "História e Geografia — Distinguir formação territorial e histórica do Estado de razões para obedecer."
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-45506266786b6f48513977",
+        "motivo": "Situar a centralização do poder antes da questão da legitimidade.",
+        "nome": "Formação do Estado moderno"
+      },
+      {
+        "material": "geografia-video-46646e5a7134705a363959",
+        "motivo": "Separar alcance territorial e justificação da soberania.",
+        "nome": "Fronteiras e territórios nacionais"
+      }
+    ],
+    "possibilidade": "Conferir se o trecho reconstrói o argumento ou serve apenas de contexto."
+  },
+  {
+    "id": "filosofia-maquiavel",
+    "nome": "Maquiavel e a ação política",
+    "eixo": {
+      "id": "filosofia-eixo-politica",
+      "nome": "Estado, democracia e legitimidade"
+    },
+    "requisitos": [],
+    "escopo": "Confrontar juízos de virtude privada e critérios de êxito público na preservação da ordem política.",
+    "conceitos": [
+      "virtù",
+      "fortuna",
+      "necessidade",
+      "república"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-1",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1",
+        "tratamento": "desdobramento",
+        "justificativa": "A relação entre moral e governo problematiza a autoridade na formação do Estado moderno."
+      }
+    ],
+    "pai": "filosofia-estado",
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h23",
+        "natureza": "interpretativa",
+        "motivo": "Confrontar juízos de virtude privada e critérios de êxito público na preservação da ordem política."
+      }
+    ],
+    "buscas": [
+      "Maquiavel e a ação política Filosofia ENEM",
+      "virtù fortuna necessidade república filosofia ensino médio"
+    ],
+    "ambiguidades": "Evitar atribuir ao autor frases apócrifas ou limitar sua obra ao principado.",
+    "interdisciplinaridade": [
+      "História e Geografia — Distinguir formação territorial e histórica do Estado de razões para obedecer."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-contrato",
+    "nome": "Contrato social e soberania",
+    "eixo": {
+      "id": "filosofia-eixo-politica",
+      "nome": "Estado, democracia e legitimidade"
+    },
+    "requisitos": [
+      "filosofia-estado"
+    ],
+    "escopo": "Comparar segurança, proteção de direitos e liberdade política como razões para o pacto e limites à soberania.",
+    "conceitos": [
+      "Hobbes",
+      "Locke",
+      "Rousseau",
+      "consentimento",
+      "vontade geral"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-1",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1",
+        "tratamento": "desdobramento",
+        "justificativa": "Três justificações da autoridade do Estado e dos direitos dos cidadãos modernos."
+      }
+    ],
+    "pai": "filosofia-estado",
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h23",
+        "natureza": "interpretativa",
+        "motivo": "Comparar segurança, proteção de direitos e liberdade política como razões para o pacto e limites à soberania."
+      }
+    ],
+    "buscas": [
+      "Contrato social e soberania Filosofia ENEM",
+      "Hobbes Locke Rousseau consentimento vontade geral filosofia ensino médio"
+    ],
+    "ambiguidades": "Estado de natureza é ferramenta teórica. Vontade geral não equivale à soma das preferências.",
+    "interdisciplinaridade": [
+      "História e Geografia — Distinguir formação territorial e histórica do Estado de razões para obedecer."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-democracia",
+    "nome": "Democracia direta e representativa",
+    "eixo": {
+      "id": "filosofia-eixo-politica",
+      "nome": "Estado, democracia e legitimidade"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar exercício da cidadania e diferentes formas de decisão democrática, comparando assembleia e representação.",
+    "conceitos": [
+      "representação",
+      "deliberação",
+      "participação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-1",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h24",
+        "natureza": "interpretativa",
+        "motivo": "Relacionar exercício da cidadania e diferentes formas de decisão democrática, comparando assembleia e representação."
+      }
+    ],
+    "buscas": [
+      "Democracia direta e representativa Filosofia ENEM",
+      "representação deliberação participação filosofia ensino médio"
+    ],
+    "ambiguidades": "Eleição, participação e deliberação são dimensões diferentes.",
+    "interdisciplinaridade": [
+      "História e Geografia — Distinguir formação territorial e histórica do Estado de razões para obedecer."
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-7073305f4b476d49776d6b",
+        "motivo": "Verificar como a aula contrasta os critérios de participação.",
+        "nome": "Tipos de democracia"
+      }
+    ],
+    "possibilidade": "Conferir se o trecho reconstrói o argumento ou serve apenas de contexto."
+  },
+  {
+    "id": "filosofia-liberalismo",
+    "nome": "Pensamento liberal e seus críticos",
+    "eixo": {
+      "id": "filosofia-eixo-politica",
+      "nome": "Estado, democracia e legitimidade"
+    },
+    "requisitos": [],
+    "escopo": "Confrontar textos liberais e socialistas dos séculos XIX e XX sobre liberdade e propriedade no capitalismo.",
+    "conceitos": [
+      "liberalismo",
+      "socialismo",
+      "liberdade",
+      "propriedade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-6",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "O desenvolvimento do pensamento liberal na sociedade capitalista e seus críticos nos séculos XIX e XX",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 6",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h14",
+        "natureza": "interpretativa",
+        "motivo": "Confrontar textos liberais e socialistas dos séculos XIX e XX sobre liberdade e propriedade no capitalismo."
+      }
+    ],
+    "buscas": [
+      "Pensamento liberal e seus críticos Filosofia ENEM",
+      "liberalismo socialismo liberdade propriedade filosofia ensino médio"
+    ],
+    "ambiguidades": "Distinguir defesa das liberdades civis e defesa do livre mercado.",
+    "interdisciplinaridade": [
+      "História e Geografia — Distinguir formação territorial e histórica do Estado de razões para obedecer."
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-2d4a43744c556a634e6d55",
+        "motivo": "Verificar se há argumentos de críticos além da contextualização.",
+        "nome": "Liberalismo no século XIX"
+      }
+    ],
+    "possibilidade": "Conferir se o trecho reconstrói o argumento ou serve apenas de contexto."
+  },
+  {
+    "id": "filosofia-totalitarismo",
+    "nome": "Dominação totalitária e responsabilidade",
+    "eixo": {
+      "id": "filosofia-eixo-politica",
+      "nome": "Estado, democracia e legitimidade"
+    },
+    "requisitos": [],
+    "escopo": "Examinar como terror e destruição da pluralidade afetam a responsabilidade política em regimes totalitários.",
+    "conceitos": [
+      "Arendt",
+      "ideologia",
+      "terror",
+      "juízo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-10",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Os sistemas totalitários na Europa do século XX: nazi-fascista, franquismo, salazarismo e stalinismo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 10",
+        "tratamento": "desdobramento",
+        "justificativa": "O estudo dos regimes europeus permite investigar condições éticas para o julgamento político."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h23",
+        "natureza": "interpretativa",
+        "motivo": "Examinar como terror e destruição da pluralidade afetam a responsabilidade política em regimes totalitários."
+      }
+    ],
+    "buscas": [
+      "Dominação totalitária e responsabilidade Filosofia ENEM",
+      "Arendt ideologia terror juízo filosofia ensino médio"
+    ],
+    "ambiguidades": "As tipologias historiográficas e o conceito de Arendt têm extensões diferentes. Não equiparar todos os regimes.",
+    "interdisciplinaridade": [
+      "História e Geografia — Distinguir formação territorial e histórica do Estado de razões para obedecer."
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-59384e5159484f38313651",
+        "motivo": "Situar o nazifascismo antes de confrontar definições de dominação.",
+        "nome": "Nazismo e fascismo no ensino médio"
+      }
+    ],
+    "possibilidade": "Conferir se o trecho reconstrói o argumento ou serve apenas de contexto."
+  },
+  {
+    "id": "filosofia-direitos",
+    "nome": "Lutas por direitos civis, políticos e sociais",
+    "eixo": {
+      "id": "filosofia-eixo-justica",
+      "nome": "Justiça e direitos"
+    },
+    "requisitos": [],
+    "escopo": "Analisar mudanças legais conquistadas por movimentos sociais e o alcance dos direitos humanos reivindicados.",
+    "conceitos": [
+      "direitos humanos",
+      "cidadania",
+      "universalidade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-13",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 13",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h22",
+        "natureza": "interpretativa",
+        "motivo": "Analisar mudanças legais conquistadas por movimentos sociais e o alcance dos direitos humanos reivindicados."
+      }
+    ],
+    "buscas": [
+      "Lutas por direitos civis, políticos e sociais Filosofia ENEM",
+      "direitos humanos cidadania universalidade filosofia ensino médio"
+    ],
+    "ambiguidades": "Distinguir a pretensão universal de um direito de seu reconhecimento efetivo.",
+    "interdisciplinaridade": [
+      "História e futura Sociologia — Distinguir história das lutas sociais, efeitos das políticas e justificação normativa."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-revolucoes",
+    "nome": "Universalismo e exclusão nas revoluções",
+    "eixo": {
+      "id": "filosofia-eixo-justica",
+      "nome": "Justiça e direitos"
+    },
+    "requisitos": [],
+    "escopo": "Avaliar o conflito entre universalidade proclamada e restrição da cidadania às mulheres em declarações revolucionárias.",
+    "conceitos": [
+      "Revolução Francesa",
+      "Olympe de Gouges",
+      "igualdade",
+      "gênero"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-2",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Revoluções sociais e políticas na Europa Moderna",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 2",
+        "tratamento": "desdobramento",
+        "justificativa": "Declarações em disputa na Revolução Francesa permitem testar o alcance da igualdade."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h15",
+        "natureza": "interpretativa",
+        "motivo": "Avaliar o conflito entre universalidade proclamada e restrição da cidadania às mulheres em declarações revolucionárias."
+      }
+    ],
+    "buscas": [
+      "Universalismo e exclusão nas revoluções Filosofia ENEM",
+      "Revolução Francesa Olympe de Gouges igualdade gênero filosofia ensino médio"
+    ],
+    "ambiguidades": "Situar a crítica em seus termos históricos, sem projetar o sufrágio atual.",
+    "interdisciplinaridade": [
+      "História e futura Sociologia — Distinguir história das lutas sociais, efeitos das políticas e justificação normativa."
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-7070496e534c666b52576f",
+        "motivo": "Situar as declarações e buscar à parte a crítica de Gouges.",
+        "nome": "Revolução Francesa"
+      }
+    ],
+    "possibilidade": "Conferir se o trecho reconstrói o argumento ou serve apenas de contexto."
+  },
+  {
+    "id": "filosofia-distribuicao",
+    "nome": "Justiça distributiva e direitos sociais",
+    "eixo": {
+      "id": "filosofia-eixo-justica",
+      "nome": "Justiça e direitos"
+    },
+    "requisitos": [],
+    "escopo": "Examinar o papel de instituições de justiça na garantia de direitos sociais constitucionais brasileiros à luz de critérios distributivos.",
+    "conceitos": [
+      "Rawls",
+      "equidade",
+      "igualdade de oportunidades",
+      "mínimo social"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-14",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Direitos sociais nas constituições brasileiras",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 14",
+        "tratamento": "desdobramento",
+        "justificativa": "A efetivação constitucional de direitos sociais suscita escolhas sobre deveres e recursos."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h12",
+        "natureza": "interpretativa",
+        "motivo": "Examinar o papel de instituições de justiça na garantia de direitos sociais constitucionais brasileiros à luz de critérios distributivos."
+      }
+    ],
+    "buscas": [
+      "Justiça distributiva e direitos sociais Filosofia ENEM",
+      "Rawls equidade igualdade de oportunidades mínimo social filosofia ensino médio"
+    ],
+    "ambiguidades": "A teoria de Rawls é lente de leitura, sem presunção de autoria ou influência constitucional.",
+    "interdisciplinaridade": [
+      "História e futura Sociologia — Distinguir história das lutas sociais, efeitos das políticas e justificação normativa."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-acoes",
+    "nome": "Ações afirmativas e igualdade",
+    "eixo": {
+      "id": "filosofia-eixo-justica",
+      "nome": "Justiça e direitos"
+    },
+    "requisitos": [],
+    "escopo": "Identificar mecanismos de inclusão em políticas afirmativas e comparar razões reparatórias e distributivas.",
+    "conceitos": [
+      "reparação",
+      "igualdade formal",
+      "equidade",
+      "reconhecimento"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-15",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Políticas afirmativas",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 15",
+        "tratamento": "desdobramento",
+        "justificativa": "As razões para tratar condições desiguais de forma diferente são o recorte filosófico da política afirmativa."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h25",
+        "natureza": "interpretativa",
+        "motivo": "Identificar mecanismos de inclusão em políticas afirmativas e comparar razões reparatórias e distributivas."
+      }
+    ],
+    "buscas": [
+      "Ações afirmativas e igualdade Filosofia ENEM",
+      "reparação igualdade formal equidade reconhecimento filosofia ensino médio"
+    ],
+    "ambiguidades": "Distinguir fundamento moral e avaliação empírica dos efeitos da política.",
+    "interdisciplinaridade": [
+      "História e futura Sociologia — Distinguir história das lutas sociais, efeitos das políticas e justificação normativa."
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-5564634b5668755f696c6b",
+        "motivo": "Contextualizar o desenho de uma política concreta.",
+        "nome": "Racismo estrutural e ações afirmativas"
+      }
+    ],
+    "possibilidade": "Conferir se o trecho reconstrói o argumento ou serve apenas de contexto."
+  },
+  {
+    "id": "filosofia-resistencia",
+    "nome": "Escravidão, liberdade e resistência",
+    "eixo": {
+      "id": "filosofia-eixo-justica",
+      "nome": "Justiça e direitos"
+    },
+    "requisitos": [],
+    "escopo": "Avaliar em fontes americanas o conflito entre justificações da escravidão e reivindicações indígenas e africanas de liberdade.",
+    "conceitos": [
+      "dominação",
+      "liberdade",
+      "resistência",
+      "agência"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-4",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A escravidão e formas de resistência indígena e africana na América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 4",
+        "tratamento": "desdobramento",
+        "justificativa": "Confrontar razões de quem legitimou ou contestou a dominação escravista."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h15",
+        "natureza": "interpretativa",
+        "motivo": "Avaliar em fontes americanas o conflito entre justificações da escravidão e reivindicações indígenas e africanas de liberdade."
+      }
+    ],
+    "buscas": [
+      "Escravidão, liberdade e resistência Filosofia ENEM",
+      "dominação liberdade resistência agência filosofia ensino médio"
+    ],
+    "ambiguidades": "Não reduzir resistências diversas a uma teoria homogênea de emancipação.",
+    "interdisciplinaridade": [
+      "História e futura Sociologia — Distinguir história das lutas sociais, efeitos das políticas e justificação normativa."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-verdade",
+    "nome": "Verdade, crença e justificação",
+    "eixo": {
+      "id": "filosofia-eixo-ciencia",
+      "nome": "Epistemologia, ciência e técnica"
+    },
+    "requisitos": [],
+    "escopo": "Testar se uma crença verdadeira por acaso constitui conhecimento e comparar critérios de justificação.",
+    "conceitos": [
+      "evidência",
+      "conhecimento",
+      "erro",
+      "ceticismo"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Base para distinguir acerto, demonstração e confiabilidade.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Verdade, crença e justificação Filosofia ENEM",
+      "evidência conhecimento erro ceticismo filosofia ensino médio"
+    ],
+    "ambiguidades": "A definição tripartida é objeto de debate, não solução consensual.",
+    "interdisciplinaridade": [
+      "Física, Química e Matemática — Tratar modelos e inferências como casos para discutir critérios de prova."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-metodo",
+    "nome": "Ciência, hipótese e teste",
+    "eixo": {
+      "id": "filosofia-eixo-ciencia",
+      "nome": "Epistemologia, ciência e técnica"
+    },
+    "requisitos": [],
+    "escopo": "Contrastar a generalização de regularidades, a previsão positiva e a crítica de hipóteses por testes possíveis.",
+    "conceitos": [
+      "indução",
+      "positivismo",
+      "Popper",
+      "falseabilidade"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Comparar argumentos sobre como demarcar e testar explicações científicas.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Ciência, hipótese e teste Filosofia ENEM",
+      "indução positivismo Popper falseabilidade filosofia ensino médio"
+    ],
+    "ambiguidades": "Uma hipótese falseável não é uma hipótese já refutada. Uma medição isolada exige exame das condições.",
+    "interdisciplinaridade": [
+      "Física, Química e Matemática — Tratar modelos e inferências como casos para discutir critérios de prova."
+    ],
+    "reutilizacao": [
+      {
+        "material": "biologia-video-30306a467079626f4e574d",
+        "motivo": "Usar como exemplo de teste sem pressupor um método único.",
+        "nome": "Etapas do método científico"
+      },
+      {
+        "material": "fisica-pinguim-newton",
+        "motivo": "Distinguir previsão mecânica e teste experimental.",
+        "nome": "Leis de Newton"
+      }
+    ],
+    "possibilidade": "Conferir se o trecho reconstrói o argumento ou serve apenas de contexto."
+  },
+  {
+    "id": "filosofia-paradigmas",
+    "nome": "Paradigmas e mudança científica",
+    "eixo": {
+      "id": "filosofia-eixo-ciencia",
+      "nome": "Epistemologia, ciência e técnica"
+    },
+    "requisitos": [
+      "filosofia-metodo"
+    ],
+    "escopo": "Comparar duas explicações de um fenômeno e investigar quando uma anomalia pode motivar revisão do quadro de problemas.",
+    "conceitos": [
+      "Kuhn",
+      "ciência normal",
+      "anomalia",
+      "revolução científica"
+    ],
+    "objetos": [],
+    "pai": "filosofia-metodo",
+    "complemento": {
+      "justificativa": "A história de modelos científicos ajuda a discutir critérios de comparação.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Paradigmas e mudança científica Filosofia ENEM",
+      "Kuhn ciência normal anomalia revolução científica filosofia ensino médio"
+    ],
+    "ambiguidades": "Uma anomalia não implica crise imediata nem equivalência de todas as teorias.",
+    "interdisciplinaridade": [
+      "Física, Química e Matemática — Tratar modelos e inferências como casos para discutir critérios de prova."
+    ],
+    "reutilizacao": [
+      {
+        "material": "quimica-video-4652744d4d4a75554d4759",
+        "motivo": "Conferir a relação entre evidências e modelos sem chamar toda mudança de revolução.",
+        "nome": "Evolução dos modelos atômicos"
+      }
+    ],
+    "possibilidade": "Conferir se o trecho reconstrói o argumento ou serve apenas de contexto."
+  },
+  {
+    "id": "filosofia-tecnica",
+    "nome": "Técnica e autonomia no trabalho",
+    "eixo": {
+      "id": "filosofia-eixo-ciencia",
+      "nome": "Epistemologia, ciência e técnica"
+    },
+    "requisitos": [],
+    "escopo": "Selecionar argumentos sobre ganhos de eficiência e perda de autonomia nas transformações técnicas do trabalho industrial.",
+    "conceitos": [
+      "racionalização",
+      "automação",
+      "controle do tempo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-5",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Transformações na estrutura produtiva no século XX: o fordismo, o toyotismo, as novas técnicas de produção e seus impactos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 5",
+        "tratamento": "desdobramento",
+        "justificativa": "Os efeitos das novas técnicas na produção permitem discutir quem decide sobre o trabalho."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h20",
+        "natureza": "interpretativa",
+        "motivo": "Selecionar argumentos sobre ganhos de eficiência e perda de autonomia nas transformações técnicas do trabalho industrial."
+      }
+    ],
+    "buscas": [
+      "Técnica e autonomia no trabalho Filosofia ENEM",
+      "racionalização automação controle do tempo filosofia ensino médio"
+    ],
+    "ambiguidades": "Distinguir divisão técnica de tarefas e avaliação normativa do controle sobre trabalhadores.",
+    "interdisciplinaridade": [
+      "Física, Química e Matemática — Tratar modelos e inferências como casos para discutir critérios de prova."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-redes",
+    "nome": "Comunicação global e esfera pública",
+    "eixo": {
+      "id": "filosofia-eixo-ciencia",
+      "nome": "Epistemologia, ciência e técnica"
+    },
+    "requisitos": [],
+    "escopo": "Identificar como meios digitais alteram a circulação de razões, o acesso à palavra e a exposição da vida privada.",
+    "conceitos": [
+      "esfera pública",
+      "mediação",
+      "privacidade",
+      "globalização"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-7",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 7",
+        "tratamento": "desdobramento",
+        "justificativa": "O impacto político das telecomunicações permite investigar condições para o debate público."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h21",
+        "natureza": "interpretativa",
+        "motivo": "Identificar como meios digitais alteram a circulação de razões, o acesso à palavra e a exposição da vida privada."
+      }
+    ],
+    "buscas": [
+      "Comunicação global e esfera pública Filosofia ENEM",
+      "esfera pública mediação privacidade globalização filosofia ensino médio"
+    ],
+    "ambiguidades": "Alcance de mensagens não mede qualidade deliberativa.",
+    "interdisciplinaridade": [
+      "Física, Química e Matemática — Tratar modelos e inferências como casos para discutir critérios de prova."
+    ],
+    "reutilizacao": [
+      {
+        "material": "geografia-video-55305372706a42394c6677",
+        "motivo": "Buscar um exemplo de rede global de comunicação.",
+        "nome": "Globalização no ENEM"
+      }
+    ],
+    "possibilidade": "Conferir se o trecho reconstrói o argumento ou serve apenas de contexto."
+  },
+  {
+    "id": "filosofia-arte",
+    "nome": "Arte, imitação e experiência estética",
+    "eixo": {
+      "id": "filosofia-eixo-estetica",
+      "nome": "Estética e cultura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar objeções de Platão à imitação e o papel do reconhecimento e das emoções na Poética de Aristóteles.",
+    "conceitos": [
+      "mímesis",
+      "representação",
+      "poética",
+      "catarse"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Conceitos para comparar explicações filosóficas das manifestações artísticas.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Arte, imitação e experiência estética Filosofia ENEM",
+      "mímesis representação poética catarse filosofia ensino médio"
+    ],
+    "ambiguidades": "As interpretações da catarse são disputadas. Não tratar mímesis como mera cópia.",
+    "interdisciplinaridade": [
+      "História e futura Literatura — Confrontar juízos sobre obras com condições históricas de circulação e recepção."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-gosto",
+    "nome": "Belo e juízo de gosto",
+    "eixo": {
+      "id": "filosofia-eixo-estetica",
+      "nome": "Estética e cultura"
+    },
+    "requisitos": [],
+    "escopo": "Reconstruir como se pode pedir concordância sobre o belo sem deduzi-lo de uma regra ou de uma preferência privada.",
+    "conceitos": [
+      "Kant",
+      "desinteresse",
+      "juízo estético",
+      "universalidade"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Exercício de justificação de juízos em contraste com prova lógica e agrado pessoal.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Belo e juízo de gosto Filosofia ENEM",
+      "Kant desinteresse juízo estético universalidade filosofia ensino médio"
+    ],
+    "ambiguidades": "Desinteresse estético não significa apatia.",
+    "interdisciplinaridade": [
+      "História e futura Literatura — Confrontar juízos sobre obras com condições históricas de circulação e recepção."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-patrimonio",
+    "nome": "Patrimônio, memória e valor cultural",
+    "eixo": {
+      "id": "filosofia-eixo-estetica",
+      "nome": "Estética e cultura"
+    },
+    "requisitos": [],
+    "escopo": "Analisar como critérios de preservação de práticas e bens no Brasil participam da formação da memória coletiva.",
+    "conceitos": [
+      "memória coletiva",
+      "patrimônio",
+      "seleção",
+      "esquecimento"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-1",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Cultura Material e imaterial; patrimônio e diversidade cultural no Brasil",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 1",
+        "tratamento": "desdobramento",
+        "justificativa": "Decisões de preservação permitem questionar quem define o que merece ser lembrado."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h2",
+        "natureza": "interpretativa",
+        "motivo": "Analisar como critérios de preservação de práticas e bens no Brasil participam da formação da memória coletiva."
+      }
+    ],
+    "buscas": [
+      "Patrimônio, memória e valor cultural Filosofia ENEM",
+      "memória coletiva patrimônio seleção esquecimento filosofia ensino médio"
+    ],
+    "ambiguidades": "Não identificar automaticamente valor cultural com valor de mercado ou chancela estatal.",
+    "interdisciplinaridade": [
+      "História e futura Literatura — Confrontar juízos sobre obras com condições históricas de circulação e recepção."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-industria",
+    "nome": "Indústria cultural e crítica social",
+    "eixo": {
+      "id": "filosofia-eixo-estetica",
+      "nome": "Estética e cultura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar a crítica à mercantilização da cultura e leituras que enfatizam a atividade do público em diferentes fontes.",
+    "conceitos": [
+      "Escola de Frankfurt",
+      "Adorno",
+      "Horkheimer",
+      "padronização"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-8",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Movimentos culturais no mundo ocidental e seus impactos na vida política e social",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 8",
+        "tratamento": "desdobramento",
+        "justificativa": "A transformação da produção cultural ocidental permite discutir efeitos na autonomia do público."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h4",
+        "natureza": "interpretativa",
+        "motivo": "Comparar a crítica à mercantilização da cultura e leituras que enfatizam a atividade do público em diferentes fontes."
+      }
+    ],
+    "buscas": [
+      "Indústria cultural e crítica social Filosofia ENEM",
+      "Escola de Frankfurt Adorno Horkheimer padronização filosofia ensino médio"
+    ],
+    "ambiguidades": "Distinguir indústria cultural de cultura popular e considerar a diversidade da teoria crítica.",
+    "interdisciplinaridade": [
+      "História e futura Literatura — Confrontar juízos sobre obras com condições históricas de circulação e recepção."
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-5875426b74436370693834",
+        "motivo": "Distinguir consumo de massa e padronização da produção.",
+        "nome": "Cultura popular e cultura de massa"
+      }
+    ],
+    "possibilidade": "Conferir se o trecho reconstrói o argumento ou serve apenas de contexto."
+  },
+  {
+    "id": "filosofia-africanas",
+    "nome": "Filosofias africanas e pessoa",
+    "eixo": {
+      "id": "filosofia-eixo-pluralidade",
+      "nome": "Tradições filosóficas e perspectivas brasileiras"
+    },
+    "requisitos": [],
+    "escopo": "Comparar interpretações de pessoa e comunidade em fontes africanas situadas e discutir quem pode formular uma tradição.",
+    "conceitos": [
+      "comunidade",
+      "ubuntu",
+      "oralidade",
+      "autoria"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-5",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "História cultural dos povos africanos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 5",
+        "tratamento": "desdobramento",
+        "justificativa": "As disputas sobre pessoa e tradição oferecem um recorte da história cultural de povos africanos."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h4",
+        "natureza": "interpretativa",
+        "motivo": "Comparar interpretações de pessoa e comunidade em fontes africanas situadas e discutir quem pode formular uma tradição."
+      }
+    ],
+    "buscas": [
+      "Filosofias africanas e pessoa Filosofia ENEM",
+      "comunidade ubuntu oralidade autoria filosofia ensino médio"
+    ],
+    "ambiguidades": "Ubuntu pertence a contextos específicos da África austral. Não representa um continente.",
+    "interdisciplinaridade": [
+      "História, Geografia e futura Literatura — Situar autores e fontes em seus contextos sem tomar um pensador como porta-voz de um povo."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-brasileiro",
+    "nome": "Pensamento negro brasileiro e reconhecimento",
+    "eixo": {
+      "id": "filosofia-eixo-pluralidade",
+      "nome": "Tradições filosóficas e perspectivas brasileiras"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar argumentos sobre voz, raça e autoridade intelectual em textos brasileiros situados nas lutas do movimento negro.",
+    "conceitos": [
+      "Lélia Gonzalez",
+      "Sueli Carneiro",
+      "racismo",
+      "produção de saber"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-6",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A luta dos negros no Brasil e o negro na formação da sociedade brasileira",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 6",
+        "tratamento": "desdobramento",
+        "justificativa": "Os textos interrogam a exclusão na própria narrativa da formação social brasileira."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h1",
+        "natureza": "interpretativa",
+        "motivo": "Interpretar argumentos sobre voz, raça e autoridade intelectual em textos brasileiros situados nas lutas do movimento negro."
+      }
+    ],
+    "buscas": [
+      "Pensamento negro brasileiro e reconhecimento Filosofia ENEM",
+      "Lélia Gonzalez Sueli Carneiro racismo produção de saber filosofia ensino médio"
+    ],
+    "ambiguidades": "Distinguir a amefricanidade em Gonzalez e o debate sobre epistemicídio em Carneiro.",
+    "interdisciplinaridade": [
+      "História, Geografia e futura Literatura — Situar autores e fontes em seus contextos sem tomar um pensador como porta-voz de um povo."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  },
+  {
+    "id": "filosofia-indigenas",
+    "nome": "Pensamento indígena e relações com a terra",
+    "eixo": {
+      "id": "filosofia-eixo-pluralidade",
+      "nome": "Tradições filosóficas e perspectivas brasileiras"
+    },
+    "requisitos": [],
+    "escopo": "Comparar em fontes identificadas as críticas à separação entre humanidade e natureza na formação brasileira.",
+    "conceitos": [
+      "Ailton Krenak",
+      "Davi Kopenawa",
+      "território",
+      "alteridade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-7",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "História dos povos indígenas e a formação sócio-cultural brasileira",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 7",
+        "tratamento": "desdobramento",
+        "justificativa": "Perspectivas indígenas sobre território interrogam pressupostos culturais da formação brasileira."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h4",
+        "natureza": "interpretativa",
+        "motivo": "Comparar em fontes identificadas as críticas à separação entre humanidade e natureza na formação brasileira."
+      }
+    ],
+    "buscas": [
+      "Pensamento indígena e relações com a terra Filosofia ENEM",
+      "Ailton Krenak Davi Kopenawa território alteridade filosofia ensino médio"
+    ],
+    "ambiguidades": "Respeitar diferenças entre povos, registrar mediação, coautoria e tradução das obras.",
+    "interdisciplinaridade": [
+      "História, Geografia e futura Literatura — Situar autores e fontes em seus contextos sem tomar um pensador como porta-voz de um povo."
+    ],
+    "reutilizacao": [
+      {
+        "material": "geografia-video-394a4f5a4b336a5a7a3041",
+        "motivo": "Localizar disputas territoriais e buscar fontes dos próprios autores.",
+        "nome": "Povos indígenas, territórios e direitos"
+      }
+    ],
+    "possibilidade": "Conferir se o trecho reconstrói o argumento ou serve apenas de contexto."
+  },
+  {
+    "id": "filosofia-natureza",
+    "nome": "Natureza, propriedade e uso comum",
+    "eixo": {
+      "id": "filosofia-eixo-pluralidade",
+      "nome": "Tradições filosóficas e perspectivas brasileiras"
+    },
+    "requisitos": [],
+    "escopo": "Analisar justificações do uso privado e comum de recursos em sociedades e períodos distintos e seus efeitos no meio físico.",
+    "conceitos": [
+      "apropriação",
+      "bens comuns",
+      "propriedade",
+      "limites"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-1",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Relação homem-natureza, a apropriação dos recursos naturais pelas sociedades ao longo do tempo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 1",
+        "tratamento": "desdobramento",
+        "justificativa": "A apropriação de recursos pode ser examinada pelos argumentos que legitimam acesso e restrição."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h27",
+        "natureza": "interpretativa",
+        "motivo": "Analisar justificações do uso privado e comum de recursos em sociedades e períodos distintos e seus efeitos no meio físico."
+      }
+    ],
+    "buscas": [
+      "Natureza, propriedade e uso comum Filosofia ENEM",
+      "apropriação bens comuns propriedade limites filosofia ensino médio"
+    ],
+    "ambiguidades": "Evitar projetar categorias jurídicas modernas sobre todas as formas de uso coletivo.",
+    "interdisciplinaridade": [
+      "História, Geografia e futura Literatura — Situar autores e fontes em seus contextos sem tomar um pensador como porta-voz de um povo."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem material individual identificado nesta rodada."
+  }
+]
