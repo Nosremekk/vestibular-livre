@@ -29079,6 +29079,11 @@
           "topico": "quimica-tratamento",
           "prioridade": "complementar",
           "justificativa": "Situa o esgoto na discussão da qualidade da água."
+        },
+        {
+          "topico": "geografia-residuos",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta o efeito do despejo de esgoto na qualidade das águas."
         }
       ],
       "plataforma": "YouTube"
@@ -29106,6 +29111,11 @@
           "topico": "quimica-combustao",
           "prioridade": "complementar",
           "justificativa": "Relaciona impactos atmosféricos ao estudo das emissões."
+        },
+        {
+          "topico": "geografia-poluicao",
+          "prioridade": "complementar",
+          "justificativa": "Retoma chuva ácida como um dos problemas atmosféricos. A identificação não inclui perda de ozônio."
         }
       ],
       "plataforma": "YouTube"
@@ -33176,6 +33186,11 @@
           "topico": "biologia-desmatamento",
           "prioridade": "complementar",
           "justificativa": "Acrescenta a discussão das causas e consequências das queimadas."
+        },
+        {
+          "topico": "geografia-impactos",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona queimadas e perda de cobertura dos biomas ao uso da terra."
         }
       ]
     },
@@ -36008,6 +36023,16 @@
           "topico": "historia-industrial",
           "prioridade": "alternativa",
           "justificativa": "A revisão para vestibulares permite retomar a passagem à produção industrial."
+        },
+        {
+          "topico": "geografia-cidades-industriais",
+          "prioridade": "complementar",
+          "justificativa": "Cercamentos e crescimento urbano permitem discutir concentração de mão de obra nas fábricas."
+        },
+        {
+          "topico": "historia-cidade-industrial",
+          "prioridade": "complementar",
+          "justificativa": "Os cercamentos e a urbanização acelerada contextualizam o deslocamento para o trabalho fabril."
         }
       ]
     },
@@ -36272,6 +36297,11 @@
           "topico": "historia-partilha",
           "prioridade": "complementar",
           "justificativa": "A aula escolar sobre resistência acrescenta a atuação africana à perspectiva diplomática."
+        },
+        {
+          "topico": "geografia-imperialismo",
+          "prioridade": "complementar",
+          "justificativa": "Recupera a ação das populações africanas diante da ocupação colonial."
         }
       ]
     },
@@ -37548,6 +37578,11 @@
           "topico": "historia-migracoes",
           "prioridade": "principal",
           "justificativa": "O panorama nacional situa os fluxos populacionais no território brasileiro."
+        },
+        {
+          "topico": "geografia-migracoes",
+          "prioridade": "principal",
+          "justificativa": "O enfoque brasileiro permite situar deslocamentos entre regiões do país."
         }
       ]
     },
@@ -37592,6 +37627,11 @@
           "topico": "historia-integracao",
           "prioridade": "complementar",
           "justificativa": "A regionalização fornece categorias para examinar o reordenamento territorial."
+        },
+        {
+          "topico": "geografia-regioes",
+          "prioridade": "alternativa",
+          "justificativa": "Macrorregiões e Quatro Brasis permitem comparar duas divisões do território."
         }
       ]
     },
@@ -37636,6 +37676,11 @@
           "topico": "historia-industrializacao",
           "prioridade": "principal",
           "justificativa": "A industrialização nacional é o processo central para discutir as mudanças urbanas."
+        },
+        {
+          "topico": "geografia-industria-brasil",
+          "prioridade": "principal",
+          "justificativa": "A visão de processo permite interpretar a transformação industrial do país."
         }
       ]
     },
@@ -37663,6 +37708,21 @@
           "topico": "historia-segregacao",
           "prioridade": "complementar",
           "justificativa": "O panorama urbano contextualiza a formação das redes de cidades, sem evidência específica de análise da segregação."
+        },
+        {
+          "topico": "geografia-urbanizacao",
+          "prioridade": "complementar",
+          "justificativa": "Os conceitos de metrópole e hierarquia ajudam a interpretar a urbanização brasileira."
+        },
+        {
+          "topico": "geografia-metropoles",
+          "prioridade": "principal",
+          "justificativa": "A descrição distingue metrópole, região metropolitana e megalópole."
+        },
+        {
+          "topico": "geografia-redes",
+          "prioridade": "complementar",
+          "justificativa": "A descrição identifica rede urbana e hierarquia de cidades."
         }
       ]
     },
@@ -37729,6 +37789,11 @@
           "topico": "historia-terra",
           "prioridade": "complementar",
           "justificativa": "A distribuição da terra situa os interesses em disputa nos conflitos rurais."
+        },
+        {
+          "topico": "geografia-campo",
+          "prioridade": "principal",
+          "justificativa": "A estrutura fundiária delimita a distribuição das propriedades."
         }
       ]
     },
@@ -37751,6 +37816,11 @@
           "topico": "historia-campo",
           "prioridade": "principal",
           "justificativa": "A comparação dos sistemas agrícolas introduz a organização produtiva no campo."
+        },
+        {
+          "topico": "geografia-tecnicas",
+          "prioridade": "principal",
+          "justificativa": "Comparar sistemas agrícolas permite distinguir modos de uso da terra."
         }
       ]
     },
@@ -37795,6 +37865,11 @@
           "topico": "historia-campo",
           "prioridade": "complementar",
           "justificativa": "A relação rural-urbana permite investigar a integração de mercados."
+        },
+        {
+          "topico": "geografia-abastecimento",
+          "prioridade": "principal",
+          "justificativa": "O vínculo entre as duas áreas é o núcleo da aula já usada em História."
         }
       ]
     },
@@ -37817,6 +37892,11 @@
           "topico": "historia-fabrica",
           "prioridade": "principal",
           "justificativa": "O título identifica os três modelos a comparar na organização do trabalho."
+        },
+        {
+          "topico": "geografia-modelos",
+          "prioridade": "principal",
+          "justificativa": "A comparação das formas de organizar a produção coincide com o núcleo do tópico."
         }
       ]
     },
@@ -37861,6 +37941,11 @@
           "topico": "historia-globalizacao",
           "prioridade": "principal",
           "justificativa": "A introdução à globalização situa a reorganização internacional da economia."
+        },
+        {
+          "topico": "geografia-globalizacao",
+          "prioridade": "principal",
+          "justificativa": "O panorama da integração econômica dá contexto à organização de redes."
         }
       ]
     },
@@ -37883,6 +37968,11 @@
           "topico": "historia-globalizacao",
           "prioridade": "complementar",
           "justificativa": "A divisão internacional do trabalho ajuda a discutir a dimensão produtiva do processo."
+        },
+        {
+          "topico": "geografia-divisao",
+          "prioridade": "principal",
+          "justificativa": "O desenvolvimento do capitalismo contextualiza a divisão do trabalho entre países."
         }
       ]
     },
@@ -37971,6 +38061,11 @@
           "topico": "historia-natureza",
           "prioridade": "complementar",
           "justificativa": "A apropriação social dos recursos fornece a chave conceitual para a comparação histórica."
+        },
+        {
+          "topico": "geografia-recursos",
+          "prioridade": "principal",
+          "justificativa": "O título explicita diferenças entre sociedades na transformação da natureza."
         }
       ]
     },
@@ -38015,6 +38110,11 @@
           "topico": "historia-aguas",
           "prioridade": "complementar",
           "justificativa": "A Amazônia oferece um caso de transformação das bacias por obras de energia."
+        },
+        {
+          "topico": "geografia-agua",
+          "prioridade": "complementar",
+          "justificativa": "O caso de barragens na Amazônia situa a geração elétrica em uma bacia concreta."
         }
       ]
     },
@@ -38103,6 +38203,11 @@
           "topico": "historia-conservacao",
           "prioridade": "complementar",
           "justificativa": "O panorama das políticas brasileiras situa os instrumentos de proteção territorial."
+        },
+        {
+          "topico": "geografia-conservacao",
+          "prioridade": "complementar",
+          "justificativa": "O panorama nacional amplia a discussão para as políticas públicas."
         }
       ]
     },
@@ -38150,6 +38255,3564 @@
           "topico": "historia-memoria",
           "prioridade": "complementar",
           "justificativa": "Relaciona transmissão entre gerações e recriação de práticas coletivas à continuidade da identidade."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-772d554a6b68594e423445",
+      "nome": "Elementos e tipos de mapas",
+      "autor": "Geobrasil",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=w-UJkhYNB4E",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-mapas",
+          "prioridade": "principal",
+          "justificativa": "Os elementos da carta dão uma entrada para interpretar sua simbologia."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-744644694d5f6757675130",
+      "nome": "Cálculo de fusos no Brasil e no mundo",
+      "autor": "Prof Silvester Geografia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=tFDiM_gWgQ0",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-coordenadas",
+          "prioridade": "complementar",
+          "justificativa": "A prática de cálculo aplica a longitude à hora civil dentro e fora do Brasil."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4b7066783369525a423973",
+      "nome": "Coordenadas e fusos horários",
+      "autor": "Maurício Martins — Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Kpfx3iRZB9s",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-coordenadas",
+          "prioridade": "principal",
+          "justificativa": "A introdução articula o sistema de localização e a divisão em fusos."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-5372416a684f7963775559",
+      "nome": "Cálculo de escalas cartográficas",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=SrAjhOycwUY",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-escala",
+          "prioridade": "principal",
+          "justificativa": "O cálculo é a operação central para obter distâncias no terreno."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6c6533367674495a572d77",
+      "nome": "Escalas no ENEM",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=le36vtIZW-w",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-escala",
+          "prioridade": "alternativa",
+          "justificativa": "A revisão aproxima o conceito do contexto da prova."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-38594a6d4a55686130356b",
+      "nome": "Escala e legenda",
+      "autor": "Prof Silvester Geografia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=8YJmJUha05k",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-escala",
+          "prioridade": "complementar",
+          "justificativa": "A ligação com a legenda ajuda a localizar a escala na carta."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-42533057776c566f5a7151",
+      "nome": "Mapas temáticos do Brasil",
+      "autor": "centrodemidias",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=BS0WwlVoZqQ",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-tematicos",
+          "prioridade": "principal",
+          "justificativa": "O recorte brasileiro situa a leitura de fenômenos espacializados."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4f734a537a475134695034",
+      "nome": "Questões de mapas temáticos e isolinhas",
+      "autor": "Prof Silvester Geografia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=OsJSzGQ4iP4",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-tematicos",
+          "prioridade": "resolucao",
+          "justificativa": "As isolinhas oferecem um tipo específico de representação para praticar."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6278483454777663644d59",
+      "nome": "Projeções cartográficas",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=bxH4TwvcdMY",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-projecoes",
+          "prioridade": "principal",
+          "justificativa": "A apresentação geral situa a passagem da superfície curva ao plano."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4a3778594b6c7a71303067",
+      "nome": "Questões de projeções de Mercator e Peters",
+      "autor": "Prof Silvester Geografia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=J7xYKlzq00g",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-projecoes",
+          "prioridade": "resolucao",
+          "justificativa": "A comparação entre Mercator e Peters permite exercitar a leitura de distorções."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6d4176715a775f54545851",
+      "nome": "Geotecnologias e suas aplicações",
+      "autor": "IESDE",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=mAvqZw_TTXQ",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-tecnologias",
+          "prioridade": "principal",
+          "justificativa": "Conceitos e usos introduzem a finalidade das ferramentas."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-30704a6b305965494a6141",
+      "nome": "GPS, satélites e mapas digitais",
+      "autor": "Top Aulas",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=0pJk0YeIJaA",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-tecnologias",
+          "prioridade": "complementar",
+          "justificativa": "O recorte escolar distingue posicionamento e mapas digitais."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-37467132667854754b4f45",
+      "nome": "Sensoriamento remoto e SIG",
+      "autor": "Oficina da Mente",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=7Fq2fxTuKOE",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-tecnologias",
+          "prioridade": "complementar",
+          "justificativa": "A introdução ao SIG ajuda a separar análise espacial de aquisição de imagens."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6471527879536546717249",
+      "nome": "Sensoriamento remoto com Landsat e CBERS",
+      "autor": "Jean Azevedo — Prof. JeanGrafia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=dqRxySeFqrI",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-imagens",
+          "prioridade": "principal",
+          "justificativa": "Os exemplos Landsat e CBERS situam as plataformas de observação."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-56786a77735a4b554c7055",
+      "nome": "Técnicas de sensoriamento remoto",
+      "autor": "1a série EM - CMSP",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=VxjwsZKULpU",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-imagens",
+          "prioridade": "alternativa",
+          "justificativa": "A aula de ensino médio oferece outra entrada pelas técnicas de aquisição."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-50667a4567535f6d4b6645",
+      "nome": "Lugar, território e paisagem",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=PfzEgS_mKfE",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-lugar",
+          "prioridade": "principal",
+          "justificativa": "O contraste entre categorias evita confundir paisagem com lugar vivido."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-75576132574c4f76656151",
+      "nome": "Espaço geográfico e categorias de análise",
+      "autor": "Prof Silvester Geografia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=uWa2WLOveaQ",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-lugar",
+          "prioridade": "alternativa",
+          "justificativa": "O espaço geográfico oferece uma segunda chave de comparação dos conceitos."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4d65736550434f6a713345",
+      "nome": "Patrimônio material e imaterial",
+      "autor": "profalexcabral",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=MesePCOjq3E",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-patrimonio",
+          "prioridade": "principal",
+          "justificativa": "A distinção entre bens e práticas sustenta o reconhecimento do patrimônio."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-78626952707a7165475a77",
+      "nome": "Patrimônios imateriais",
+      "autor": "Iphan",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=xbiRpzqeGZw",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-patrimonio",
+          "prioridade": "complementar",
+          "justificativa": "O Iphan oferece o recorte específico das práticas culturais imateriais."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-657572463039664f724441",
+      "nome": "Demarcação de terras indígenas",
+      "autor": "TV Unesp",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=eurF09fOrDA",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-indigenas",
+          "prioridade": "complementar",
+          "justificativa": "A demarcação situa o problema do reconhecimento jurídico."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-394a4f5a4b336a5a7a3041",
+      "nome": "Povos indígenas, territórios e direitos",
+      "autor": "7o ano EF - CMSP",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=9JOZK3jZz0A",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-indigenas",
+          "prioridade": "principal",
+          "justificativa": "A aula escolar introduz a dimensão territorial dos direitos indígenas."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6d4b43496965474d4f7330",
+      "nome": "Territórios quilombolas e indígenas no Rio de Janeiro",
+      "autor": "MultiRio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=mKCIieGMOs0",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-quilombos",
+          "prioridade": "principal",
+          "justificativa": "O exemplo fluminense permite situar comunidades em um território concreto."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-636a30514e797676526130",
+      "nome": "Territórios quilombolas no ENEM 2019",
+      "autor": "Aulalivre - Enem e vestibulares",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=cj0QNyvvRa0",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-quilombos",
+          "prioridade": "resolucao",
+          "justificativa": "A resolução aplica a noção de território quilombola a uma questão de 2019."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-7668504d7356716f6a314d",
+      "nome": "Formação territorial do Brasil",
+      "autor": "Prof Silvester Geografia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=vhPMsVqoj1M",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-formacao",
+          "prioridade": "principal",
+          "justificativa": "O foco territorial orienta a leitura da ocupação do Brasil."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-757951434e3351505a7541",
+      "nome": "Formação territorial brasileira para o ensino fundamental",
+      "autor": "MultiRio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=uyQCN3QPZuA",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-formacao",
+          "prioridade": "complementar",
+          "justificativa": "A apresentação escolar oferece uma retomada em nível introdutório."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4241564a4352626e415730",
+      "nome": "Formação do espaço geográfico brasileiro",
+      "autor": "Cláudio Hansen — Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=BAVJCRbnAW0",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-exportacao",
+          "prioridade": "complementar",
+          "justificativa": "A formação espacial oferece contexto para a ocupação por atividades produtivas."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4e4b4e7052685f67797530",
+      "nome": "Ciclos econômicos e expansão territorial",
+      "autor": "Sergio Ricardo - Geografia com CALMA e ELEGÂNCIA!",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=NKNpRh_gyu0",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-exportacao",
+          "prioridade": "principal",
+          "justificativa": "Os ciclos econômicos ligam expansão do território e produção para exportação."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-5935794d43483777644941",
+      "nome": "Regionalizações brasileiras",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Y5yMCH7wdIA",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-regioes",
+          "prioridade": "principal",
+          "justificativa": "O plural das regionalizações permite discutir critérios de divisão."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4f7a735949487476432d49",
+      "nome": "Exercícios sobre regiões brasileiras",
+      "autor": "Prof Silvester Geografia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=OzsYIHtvC-I",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-regioes",
+          "prioridade": "resolucao",
+          "justificativa": "Os exercícios permitem aplicar os critérios a recortes brasileiros."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-504663376a77625f356841",
+      "nome": "Desigualdade regional no Brasil",
+      "autor": "Rodrigo Rodrigues — Geobrasil",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=PFc7jwb_5hA",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-desigualdades",
+          "prioridade": "principal",
+          "justificativa": "O contraste regional brasileiro é a escala central do tópico."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6b49723761426679507830",
+      "nome": "Políticas de reordenamento territorial",
+      "autor": "Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=kIr7aBfyPx0",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-politicas",
+          "prioridade": "principal",
+          "justificativa": "O título indica diretamente a intervenção do Estado na organização territorial."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-304b3374374b666f375259",
+      "nome": "Introdução à demografia",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=0K3t7Kfo7RY",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-populacao",
+          "prioridade": "principal",
+          "justificativa": "O panorama demográfico é a base para ler mudanças populacionais."
+        },
+        {
+          "topico": "geografia-transicao",
+          "prioridade": "complementar",
+          "justificativa": "Situar a transição no conjunto dos conceitos demográficos."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-7051625661366d4f386b49",
+      "nome": "Demografia e transição demográfica",
+      "autor": "Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=pQbVa6mO8kI",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-populacao",
+          "prioridade": "alternativa",
+          "justificativa": "A transição fornece contexto para comparar ritmos de crescimento."
+        },
+        {
+          "topico": "geografia-transicao",
+          "prioridade": "principal",
+          "justificativa": "O recorte identifica a passagem entre regimes demográficos."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-5366495a594169767a486f",
+      "nome": "Movimentos populacionais brasileiros",
+      "autor": "Maurício Martins — Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=SfIZYAivzHo",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-migracoes",
+          "prioridade": "alternativa",
+          "justificativa": "A seleção de movimentos populacionais oferece outro percurso pelo caso nacional."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-68744359535931315a6b30",
+      "nome": "Fatores de atração e repulsão migratória",
+      "autor": "Cláudio Hansen — Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=htCYSY11Zk0",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-refugio",
+          "prioridade": "complementar",
+          "justificativa": "Os fatores de migração ajudam a distinguir motivações de deslocamento."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-575879346c757466703673",
+      "nome": "Desigualdades e políticas migratórias",
+      "autor": "FGV",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=WXy4lutfp6s",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-refugio",
+          "prioridade": "complementar",
+          "justificativa": "A abordagem política acrescenta barreiras sociais ao estudo dos fluxos."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6a393539365943367a6a6f",
+      "nome": "Urbanização brasileira",
+      "autor": "Jean Azevedo — Prof. JeanGrafia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=j9596YC6zjo",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-urbanizacao",
+          "prioridade": "principal",
+          "justificativa": "O recorte nacional evita generalizar padrões de urbanização de outros países."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-646c62753654675566346b",
+      "nome": "Urbanização no ENEM",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=dlbu6TgUf4k",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-urbanizacao",
+          "prioridade": "alternativa",
+          "justificativa": "A revisão orienta o estudo da urbanização pelo formato do ENEM."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4431573450727254596b30",
+      "nome": "Conurbação, metrópole e megalópole",
+      "autor": "geo ilustrada",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=D1W4PrrTYk0",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-metropoles",
+          "prioridade": "complementar",
+          "justificativa": "A comparação com conurbação situa a continuidade física da mancha urbana."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-59713735444d75725a6a38",
+      "nome": "Indústria, migração e trabalho assalariado",
+      "autor": "Canal Futura",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Yq75DMurZj8",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-cidades-industriais",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona deslocamento rural e concentração de investimentos produtivos."
+        },
+        {
+          "topico": "historia-cidade-industrial",
+          "prioridade": "complementar",
+          "justificativa": "Conecta deslocamento rural, assalariamento e pobreza em centros industriais."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6a796634342d716f347034",
+      "nome": "Revolução Industrial no século XIX",
+      "autor": "Canal História e Imagens",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=jyf44-qo4p4",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "capitulos",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-cidades-industriais",
+          "prioridade": "complementar",
+          "justificativa": "O capítulo de urbanização permite situar a difusão das fábricas no século XIX.",
+          "capitulos": [
+            {
+              "nome": "Urbanização e o surgimento dos movimentos operários",
+              "inicioSegundos": 157
+            }
+          ]
+        },
+        {
+          "topico": "historia-cidade-industrial",
+          "prioridade": "complementar",
+          "justificativa": "O capítulo relaciona a transformação das cidades à organização dos trabalhadores.",
+          "capitulos": [
+            {
+              "nome": "Urbanização e o surgimento dos movimentos operários",
+              "inicioSegundos": 157
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-467766542d524971767549",
+      "nome": "Hierarquia e rede urbana",
+      "autor": "Prof Silvester Geografia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=FwfT-RIqvuI",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-redes",
+          "prioridade": "principal",
+          "justificativa": "O foco conjunto permite distinguir conexões e níveis de influência."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-38455450344f38516d3459",
+      "nome": "Redes urbanas brasileiras",
+      "autor": "Cláudio Hansen — Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=8ETP4O8Qm4Y",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-redes",
+          "prioridade": "alternativa",
+          "justificativa": "A rede brasileira oferece uma aplicação nacional dos conceitos."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6773784e30434e78494f6b",
+      "nome": "Segregação socioespacial",
+      "autor": "Departamento de Geografia (UEL)",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=gsxN0CNxIOk",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-segregacao",
+          "prioridade": "principal",
+          "justificativa": "A exposição da UEL delimita o conceito de segregação socioespacial."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-65444c765938322d516941",
+      "nome": "Problemas sociais urbanos",
+      "autor": "Me Salva! ENEM",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=eDLvY82-QiA",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-segregacao",
+          "prioridade": "complementar",
+          "justificativa": "A revisão amplia o contexto para outras desigualdades na cidade."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-5948622d51713779436241",
+      "nome": "Mobilidade urbana no ENEM",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=YHb-Qq7yCbA",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-mobilidade",
+          "prioridade": "principal",
+          "justificativa": "A revisão para o exame introduz o problema dos deslocamentos urbanos."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-584d50455543612d6c6463",
+      "nome": "Migração pendular",
+      "autor": "Canal Futura",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=XMPEUCa-ldc",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-mobilidade",
+          "prioridade": "complementar",
+          "justificativa": "O caso de migrantes pendulares distingue trajetos cotidianos de mudanças de residência."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-52544673656941535f416f",
+      "nome": "Sociedade, economia e trabalho",
+      "autor": "centrodemidias",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=RTFseiAS_Ao",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-producao",
+          "prioridade": "complementar",
+          "justificativa": "O panorama social e econômico contextualiza a organização do trabalho."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-2d2d6a6e4731426e635741",
+      "nome": "Indústria brasileira por região",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=--jnG1BncWA",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-industria",
+          "prioridade": "complementar",
+          "justificativa": "A distribuição regional brasileira oferece um caso de localização industrial."
+        },
+        {
+          "topico": "geografia-industria-brasil",
+          "prioridade": "complementar",
+          "justificativa": "A análise regional complementa o processo nacional pela localização dos polos."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4934494a6455447a525845",
+      "nome": "Desconcentração industrial",
+      "autor": "Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=I4IJdUDzRXE",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-industria",
+          "prioridade": "principal",
+          "justificativa": "A redistribuição espacial das fábricas é o problema central da aula."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-39646b59764a7137657a38",
+      "nome": "Terceira Revolução Industrial",
+      "autor": "Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=9dkYvJq7ez8",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-trabalho",
+          "prioridade": "complementar",
+          "justificativa": "A revolução técnico-científica contextualiza mudanças nos processos produtivos."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-55305372706a42394c6677",
+      "nome": "Globalização no ENEM",
+      "autor": "Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=U0SrpjB9Lfw",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-globalizacao",
+          "prioridade": "alternativa",
+          "justificativa": "A segunda abordagem situa o tema no exame."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-532d6c62795737512d4d4d",
+      "nome": "Divisão internacional do trabalho e revoluções industriais",
+      "autor": "Prof. Bruno Barros - Tudo Sobre Geografia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=S-lbyW7Q-MM",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-divisao",
+          "prioridade": "complementar",
+          "justificativa": "As revoluções industriais oferecem um recorte temporal para a especialização."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6c48746162384e73644573",
+      "nome": "Redes de comunicação e informação",
+      "autor": "Canal Futura",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=lHtab8NsdEs",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-exclusao",
+          "prioridade": "principal",
+          "justificativa": "As redes de comunicação fornecem a base para examinar a conectividade."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-7962544f4e704f47303630",
+      "nome": "Desigualdade no acesso à internet",
+      "autor": "Tribunal de Contas da União",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ybTONpOG060",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-exclusao",
+          "prioridade": "complementar",
+          "justificativa": "O TCU aborda especificamente a desigualdade no acesso à internet."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-5f71307834727535776b55",
+      "nome": "Comércio mundial",
+      "autor": "Thiago Feitosa — Proenem - Enem 2027",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=_q0x4ru5wkU",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-comercio",
+          "prioridade": "principal",
+          "justificativa": "O comércio mundial situa a circulação internacional de mercadorias."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-794c576f434844524b6638",
+      "nome": "Organização Mundial do Comércio em perspectiva histórica",
+      "autor": "Canal Futura",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=yLWoCHDRKf8",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-comercio",
+          "prioridade": "complementar",
+          "justificativa": "A trajetória da OMC contextualiza a regulação das trocas."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-3748425564737148365973",
+      "nome": "Balança comercial e protecionismo",
+      "autor": "Diego Júlio Conrado",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=7HBUdsqH6Ys",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-comercio",
+          "prioridade": "complementar",
+          "justificativa": "Protecionismo e balança comercial ligam restrições e resultados das trocas."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-434a6678335867546a7877",
+      "nome": "Tipos de blocos econômicos",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=CJfx3XgTjxw",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-blocos",
+          "prioridade": "principal",
+          "justificativa": "O foco nos tipos de bloco permite comparar graus de integração."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-7446476c78585a53547159",
+      "nome": "Blocos econômicos em mapa mental",
+      "autor": "Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=tFGlxXZSTqY",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-blocos",
+          "prioridade": "alternativa",
+          "justificativa": "O mapa mental oferece uma organização visual para revisão conceitual."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-456336335531366d50734d",
+      "nome": "Matriz de transportes do Brasil",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Ec63U16mPsM",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-logistica",
+          "prioridade": "principal",
+          "justificativa": "A composição do transporte brasileiro permite discutir escolha de modais."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4752317978465032632d77",
+      "nome": "Redes de transporte",
+      "autor": "Cláudio Hansen — Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=GR1yxFP2c-w",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-logistica",
+          "prioridade": "complementar",
+          "justificativa": "A abordagem em rede complementa a comparação dos modais."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-36624c2d654c3143714d77",
+      "nome": "Formação do espaço agrário brasileiro",
+      "autor": "Maurício Martins — Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=6bL-eL1CqMw",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-campo",
+          "prioridade": "alternativa",
+          "justificativa": "A formação do campo brasileiro contextualiza mudanças na ocupação."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-44334a6356383974363555",
+      "nome": "Sistemas agrícolas e biotecnologia",
+      "autor": "Chicão — Proenem - Enem 2027",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=D3JcV89t65U",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-tecnicas",
+          "prioridade": "complementar",
+          "justificativa": "A biotecnologia exemplifica mudanças técnicas recentes."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-33303074676b654354596f",
+      "nome": "Modernização agrícola no Brasil",
+      "autor": "Hexag Educacional",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=300tgkeCTYo",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-tecnicas",
+          "prioridade": "complementar",
+          "justificativa": "O exemplo nacional focaliza a modernização das práticas agrícolas."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-317431334b6a4a71642d59",
+      "nome": "Agronegócio e agricultura familiar no Brasil",
+      "autor": "Jean Azevedo — Prof. JeanGrafia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=1t13KjJqd-Y",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-agro",
+          "prioridade": "principal",
+          "justificativa": "O contraste entre gestão familiar e agronegócio está diretamente anunciado."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-63765f7157495247686841",
+      "nome": "Reforma agrária e MST",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=cv_qWIRGhhA",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-lutas",
+          "prioridade": "principal",
+          "justificativa": "A relação entre reforma agrária e MST situa a organização da luta por terra."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-76636f6262724458547559",
+      "nome": "Organizações e movimentos do campo",
+      "autor": "Quadro Livre",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=vcobbrDXTuY",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-lutas",
+          "prioridade": "complementar",
+          "justificativa": "O contraste entre Ligas, sindicatos e movimentos amplia o repertório de agentes."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-467077676c47684b4e3363",
+      "nome": "País, Estado e nação",
+      "autor": "Top Aulas",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=FpwglGhKN3c",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-estado",
+          "prioridade": "principal",
+          "justificativa": "Distinguir as categorias políticas prepara a análise do poder territorial."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-46646e5a7134705a363959",
+      "nome": "Fronteiras e territórios nacionais",
+      "autor": "Canal Futura",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=FdnZq4pZ69Y",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-estado",
+          "prioridade": "complementar",
+          "justificativa": "O enfoque em fronteiras aplica essas categorias à delimitação territorial."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-66773333534e544f676767",
+      "nome": "Imperialismo na África e na Ásia",
+      "autor": "Pergunta pro Heitor",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=fw33SNTOggg",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-imperialismo",
+          "prioridade": "complementar",
+          "justificativa": "O recorte regional abrange os dois continentes destacados na matriz."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-7a344d70554b52364f5730",
+      "nome": "O imperialismo no século XIX",
+      "autor": "Nota Máxima",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=z4MpUKR6OW0",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-imperialismo",
+          "prioridade": "alternativa",
+          "justificativa": "A comparação continental contextualiza a expansão imperial no século XIX."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-586d6151474a4e6c46566f",
+      "nome": "Guerras mundiais e organização do espaço",
+      "autor": "centrodemidias",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=XmaQGJNlFVo",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-guerras",
+          "prioridade": "principal",
+          "justificativa": "O enfoque geopolítico liga guerras mundiais a mudanças espaciais."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4e34764538396d6e565241",
+      "nome": "O entreguerras de 1919 a 1939",
+      "autor": "Mais Geo",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=N4vE89mnVRA",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-guerras",
+          "prioridade": "complementar",
+          "justificativa": "O intervalo entre os conflitos fornece uma referência temporal para comparar fronteiras."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4f38704647383533642d6b",
+      "nome": "Guerra Fria e nova ordem mundial",
+      "autor": "Portal do Enem",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=O8pFG853d-k",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-ordem",
+          "prioridade": "principal",
+          "justificativa": "A passagem entre bipolaridade e nova ordem é o objetivo central."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-654a304e6b7a6a49765334",
+      "nome": "Ordem bipolar na Guerra Fria",
+      "autor": "Jean Azevedo — Prof. JeanGrafia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=eJ0NkzjIvS4",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-ordem",
+          "prioridade": "complementar",
+          "justificativa": "O aprofundamento destaca a configuração bipolar."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-46376f5a61634a656d5977",
+      "nome": "Transição do poder global",
+      "autor": "Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=F7oZacJemYw",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-ordem",
+          "prioridade": "complementar",
+          "justificativa": "A transição no exercício do poder complementa a periodização."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4473695a6a706748523977",
+      "nome": "Tensões étnicas e territoriais",
+      "autor": "Aula Paraná",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=DsiZjpgHR9w",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-conflitos",
+          "prioridade": "complementar",
+          "justificativa": "A síntese escolar distingue tensões étnicas e territoriais."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6f595145496e7667415f34",
+      "nome": "Tensões territoriais após o fim da União Soviética",
+      "autor": "BBC News Brasil",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=oYQEInvgA_4",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-conflitos",
+          "prioridade": "complementar",
+          "justificativa": "O legado da dissolução soviética oferece um caso histórico delimitado."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6364614d71697a54547051",
+      "nome": "Organismos multilaterais após a Segunda Guerra",
+      "autor": "Prof. Jessica Fontes",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=cdaMqizTTpQ",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-organismos",
+          "prioridade": "principal",
+          "justificativa": "O conjunto de organismos permite iniciar uma comparação institucional."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-5436396e3339627a44656f",
+      "nome": "ONU e organismos internacionais",
+      "autor": "Jean Azevedo — Prof. JeanGrafia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=T69n39bzDeo",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-organismos",
+          "prioridade": "complementar",
+          "justificativa": "A ONU fornece um caso concreto de articulação entre Estados."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-5f694633375a4277614f63",
+      "nome": "Estrutura da Terra",
+      "autor": "Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=_iF37ZBwaOc",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-terra",
+          "prioridade": "principal",
+          "justificativa": "A revisão para o exame situa a organização interna do planeta."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-50325f54706b6254535549",
+      "nome": "Camadas internas da Terra",
+      "autor": "Prof Silvester Geografia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=P2_TpkbTSUI",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-terra",
+          "prioridade": "alternativa",
+          "justificativa": "A abordagem geológica retoma a identificação das camadas."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-786b66366650434d313530",
+      "nome": "Estrutura geológica e tectônica de placas",
+      "autor": "Kultivi",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=xkf6fPCM150",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-placas",
+          "prioridade": "principal",
+          "justificativa": "A articulação entre geologia e tectônica sustenta o estudo dos limites de placas."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-3457683039614d78324745",
+      "nome": "Tectônica de placas",
+      "autor": "Canal USP",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=4Wh09aMx2GE",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-placas",
+          "prioridade": "complementar",
+          "justificativa": "O recorte universitário serve para aprofundar a teoria após a introdução."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-72326e505f53394d696c63",
+      "nome": "Agentes internos do relevo",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=r2nP_S9Milc",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-relevo",
+          "prioridade": "complementar",
+          "justificativa": "O foco interno situa a criação de grandes estruturas."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4a546d612d3766752d6541",
+      "nome": "Tipos de rochas",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=JTma-7fu-eA",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-rochas",
+          "prioridade": "complementar",
+          "justificativa": "A tipologia das rochas fornece a base da leitura geológica."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-546c6c78446b574368556f",
+      "nome": "Estrutura geológica do Brasil",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=TllxDkWChUo",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-rochas",
+          "prioridade": "principal",
+          "justificativa": "O recorte brasileiro situa as estruturas no território."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-56775642657149574b716b",
+      "nome": "Tipos de rochas e ciclo das rochas",
+      "autor": "Prof Silvester Geografia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=VwVBeqIWKqk",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-rochas",
+          "prioridade": "alternativa",
+          "justificativa": "O ciclo ajuda a relacionar origem e transformação das rochas."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-5447366e64557479685738",
+      "nome": "Tipos, formas e estrutura do relevo",
+      "autor": "Prof Silvester Geografia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=TG6ndUtyhW8",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-relevo",
+          "prioridade": "principal",
+          "justificativa": "A exposição geral organiza a identificação das formas."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4c69563736484d73453049",
+      "nome": "Agentes externos do relevo",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=LiV76HMsE0I",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-relevo",
+          "prioridade": "complementar",
+          "justificativa": "O foco externo completa o estudo dos agentes modeladores."
+        },
+        {
+          "topico": "geografia-intemperismo",
+          "prioridade": "complementar",
+          "justificativa": "O conjunto dos agentes externos contextualiza o desgaste."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-45336c4f787836655f4438",
+      "nome": "Relevo brasileiro",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=E3lOxx6e_D8",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-formas",
+          "prioridade": "principal",
+          "justificativa": "A escala brasileira enquadra a comparação de compartimentos do relevo."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-57583044413442475a6245",
+      "nome": "Intemperismo e erosão",
+      "autor": "Prof. Alan Ribeiro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=WX0DA4BGZbE",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-intemperismo",
+          "prioridade": "principal",
+          "justificativa": "O título distingue intemperismo e erosão para comparar alteração e remoção."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4a41634d76316a6d56556b",
+      "nome": "Introdução à erosão costeira",
+      "autor": "Geo Costeira",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=JAcMv1jmVUk",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-litoral",
+          "prioridade": "principal",
+          "justificativa": "O módulo inicial delimita o processo de erosão costeira."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-646264764a4f6c55314f77",
+      "nome": "Dinâmica do litoral fluminense",
+      "autor": "Geo Costeira",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=dbdvJOlU1Ow",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-litoral",
+          "prioridade": "complementar",
+          "justificativa": "O litoral fluminense exemplifica processos em escala regional."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4d775470783530396c3651",
+      "nome": "Introdução à pedologia",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=MwTpx509l6Q",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-solos",
+          "prioridade": "alternativa",
+          "justificativa": "A visão geral da pedologia amplia o estudo do perfil."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-5866654a625a6579335f77",
+      "nome": "Formação e horizontes dos solos",
+      "autor": "Leandro Almeida — Proenem - Enem 2027",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=XfeJbZey3_w",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-solos",
+          "prioridade": "principal",
+          "justificativa": "A identificação explícita de horizontes relaciona formação e estrutura."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-596a554c76316878785a51",
+      "nome": "Solos, intemperismo e erosão",
+      "autor": "Prof Silvester Geografia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=YjULv1hxxZQ",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-solos",
+          "prioridade": "complementar",
+          "justificativa": "O enfoque no intemperismo situa a alteração do material de origem."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-485365414473504469424d",
+      "nome": "Erosão e conservação dos solos",
+      "autor": "PET Geografia UFGD",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=HSeADsPDiBM",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-degradacao",
+          "prioridade": "principal",
+          "justificativa": "O recorte da UFGD liga desgaste a práticas de conservação."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-5465364c5f394933387351",
+      "nome": "Solos salinos e limitações agrícolas",
+      "autor": "Soil Science Research - Federal University of São Carlos",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Te6L_9I38sQ",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-salinizacao",
+          "prioridade": "complementar",
+          "justificativa": "A caracterização de solos salinos contextualiza a limitação agrícola."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6c784e5552633679394763",
+      "nome": "Efeitos das águas salinas sobre o solo e as plantas",
+      "autor": "Salomão Medeiros",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=lxNURc6y9Gc",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-salinizacao",
+          "prioridade": "complementar",
+          "justificativa": "O caso da água salobra ajuda a discutir acúmulo de sais no cultivo."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-416c535f4171464435766b",
+      "nome": "Tempo, clima e fatores climáticos",
+      "autor": "Maurício Martins — Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=AlS_AqFD5vk",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-atmosfera",
+          "prioridade": "principal",
+          "justificativa": "O contraste de tempo e clima introduz os fatores de variação."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-784e4a705555795253546b",
+      "nome": "Atmosfera, clima e tempo",
+      "autor": "Professor Giedrer de Moraes",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=xNJpUUyRSTk",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-atmosfera",
+          "prioridade": "alternativa",
+          "justificativa": "A abordagem pela atmosfera situa os dois conceitos no meio físico."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-5a4b714e49545436615541",
+      "nome": "Circulação atmosférica e tipos de chuva",
+      "autor": "Maurício Martins — Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ZKqNITT6aUA",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-circulacao",
+          "prioridade": "principal",
+          "justificativa": "A articulação de circulação e tipos de chuva sustenta o estudo da umidade."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-706f2d3053636d47375855",
+      "nome": "Circulação geral e tempestades",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=po-0ScmG7XU",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-circulacao",
+          "prioridade": "complementar",
+          "justificativa": "As tempestades exemplificam movimentos atmosféricos em escalas diferentes."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-30683676597550474b5849",
+      "nome": "Circulação atmosférica e precipitação",
+      "autor": "Hexag Educacional",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=0h6vYuPGKXI",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-circulacao",
+          "prioridade": "alternativa",
+          "justificativa": "A segunda exposição relaciona circulação e precipitação."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-47686a6c3055755242796f",
+      "nome": "Classificação de Köppen-Geiger",
+      "autor": "Geografia Irada Com Prof. Marcelo",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Ghjl0UuRByo",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-climas",
+          "prioridade": "principal",
+          "justificativa": "O critério de Köppen-Geiger oferece uma referência identificável de classificação."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-7730362d4c506d55347045",
+      "nome": "Climas e climogramas do Brasil",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=w06-LPmU4pE",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-climas-brasil",
+          "prioridade": "principal",
+          "justificativa": "O uso anunciado de climogramas permite comparar regimes brasileiros."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-68627a41764e544a6f6634",
+      "nome": "Tipos climáticos brasileiros",
+      "autor": "Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=hbzAvNTJof4",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-climas-brasil",
+          "prioridade": "alternativa",
+          "justificativa": "O recorte por tipos fornece outra entrada pelas características regionais."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4f70764f632d6b69334267",
+      "nome": "Ilhas de calor",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=OpvOc-ki3Bg",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-clima-urbano",
+          "prioridade": "principal",
+          "justificativa": "O fenômeno é o foco exclusivo da explicação."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-5871727966663132623238",
+      "nome": "Ilhas de calor na cidade",
+      "autor": "Hexag Educacional",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Xqryff12b28",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-clima-urbano",
+          "prioridade": "alternativa",
+          "justificativa": "Uma segunda explicação escolar permite retomar o mecanismo urbano."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6a32627450415145664134",
+      "nome": "Bacias brasileiras",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=j2btPAQEfA4",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-bacias",
+          "prioridade": "complementar",
+          "justificativa": "O caso brasileiro permite situar a rede hidrográfica."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6b614877675543494b4649",
+      "nome": "Introdução à hidrografia",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=kaHwgUCIKFI",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-bacias",
+          "prioridade": "alternativa",
+          "justificativa": "O panorama de hidrografia oferece contexto para a leitura dos rios."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-5a4b7a76715553584f7749",
+      "nome": "Exercícios de rios e bacias",
+      "autor": "Prof Silvester Geografia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ZKzvqUSXOwI",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-bacias",
+          "prioridade": "resolucao",
+          "justificativa": "Os exercícios aplicam conceitos a rios e bacias brasileiras."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6632596a394e5949443977",
+      "nome": "Planos de recursos hídricos e enquadramento",
+      "autor": "anagovbr",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=f2Yj9NYID9w",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-agua",
+          "prioridade": "complementar",
+          "justificativa": "Planos e enquadramento mostram instrumentos de gestão da demanda."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-674c386d45374371704a49",
+      "nome": "Papel dos comitês de bacia",
+      "autor": "anagovbr",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=gL8mE7CqpJI",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-agua",
+          "prioridade": "complementar",
+          "justificativa": "O comitê de bacia introduz a negociação entre usuários."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6248303870476235302d6b",
+      "nome": "Lei das Águas",
+      "autor": "anagovbr",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=bH08pGb50-k",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-agua",
+          "prioridade": "complementar",
+          "justificativa": "O marco legal contextualiza a gestão de usos múltiplos."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6e6b3237745572336f4663",
+      "nome": "Enchente, inundação e alagamento na cidade",
+      "autor": "Terra Negra",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=nk27tUr3oFc",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-cheias",
+          "prioridade": "complementar",
+          "justificativa": "A distinção entre três fenômenos prepara a interpretação do risco."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-30764a334e59706172456f",
+      "nome": "Hidrologia urbana e inundações",
+      "autor": "INCT ETEs Sustentáveis",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=0vJ3NYparEo",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-cheias",
+          "prioridade": "principal",
+          "justificativa": "O enfoque hidrológico liga a drenagem urbana às inundações."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-544c533051305a487a5f4d",
+      "nome": "Vegetação e biomas mundiais",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=TLS0Q0ZHz_M",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-vegetacao",
+          "prioridade": "principal",
+          "justificativa": "A visão mundial permite comparar grandes formações vegetais."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-71435a5f39434e6e61664d",
+      "nome": "Domínios vegetais no mundo",
+      "autor": "Escolha Educação",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=qCZ_9CNnafM",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-vegetacao",
+          "prioridade": "alternativa",
+          "justificativa": "A segunda exposição organiza as formações por domínios."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-5f3155617974444c4d476b",
+      "nome": "Vegetação e biomas do Brasil",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=_1UaytDLMGk",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-vegetacao-brasil",
+          "prioridade": "principal",
+          "justificativa": "O recorte brasileiro relaciona formações vegetais e biomas."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-5a47793758544d6e324351",
+      "nome": "Domínios morfoclimáticos brasileiros",
+      "autor": "Maurício Martins — Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ZGy7XTMn2CQ",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-dominios",
+          "prioridade": "principal",
+          "justificativa": "O foco nas características de cada domínio sustenta a regionalização física."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-2d38566963757679727238",
+      "nome": "Domínios morfoclimáticos para o ensino médio",
+      "autor": "Geo Ziza",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=-8Vicuvyrr8",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-dominios",
+          "prioridade": "alternativa",
+          "justificativa": "A revisão escolar oferece outra apresentação da classificação brasileira."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-5f4c4c756b4a35576d4145",
+      "nome": "Recursos naturais e desenvolvimento sustentável",
+      "autor": "Canal Futura",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=_LLukJ5WmAE",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-recursos",
+          "prioridade": "complementar",
+          "justificativa": "O desenvolvimento sustentável situa limites de apropriação."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4c42504f45756361677a6b",
+      "nome": "Minerais metálicos no Brasil",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=LBPOEucagzk",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-mineracao",
+          "prioridade": "complementar",
+          "justificativa": "Os minerais metálicos ilustram um subconjunto dos recursos explorados."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-567071645161575a454563",
+      "nome": "Recursos minerais do Brasil",
+      "autor": "MundoEdu ENEM",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=VpqdQaWZEEc",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-mineracao",
+          "prioridade": "principal",
+          "justificativa": "A abordagem nacional introduz a distribuição de recursos minerais."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-7268597445703671496e6b",
+      "nome": "Fontes e matrizes de energia",
+      "autor": "Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=rhYtEp6qInk",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-energia",
+          "prioridade": "principal",
+          "justificativa": "A distinção entre fontes e matrizes prepara a comparação dos usos."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-7a55494a51416d67585838",
+      "nome": "Matriz energética mundial",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=zUIJQAmgXX8",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-energia",
+          "prioridade": "complementar",
+          "justificativa": "O panorama mundial permite mudar a escala de análise para comparar fontes."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-3646466a68394f304b5863",
+      "nome": "Matriz energética do Brasil",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=6FFjh9O0KXc",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-matriz",
+          "prioridade": "complementar",
+          "justificativa": "O enfoque na energia total cobre um dos dois denominadores."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-5972626448455f46685734",
+      "nome": "Composição da matriz elétrica brasileira",
+      "autor": "CEPEL",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=YrbdHE_FhW4",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-matriz",
+          "prioridade": "complementar",
+          "justificativa": "A composição elétrica é o recorte técnico específico do Cepel."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-5f7561365563504d564730",
+      "nome": "Matrizes energética e elétrica no Brasil e no mundo",
+      "autor": "Prof Silvester Geografia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=_ua6UcPMVG0",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-matriz",
+          "prioridade": "principal",
+          "justificativa": "A comparação anunciada reúne as duas matrizes em escala brasileira e mundial."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6a777a646d3851764c3851",
+      "nome": "Geopolítica do petróleo",
+      "autor": "Prof. Vareta Geo Raiz",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=jwzdm8QvL8Q",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-seguranca",
+          "prioridade": "complementar",
+          "justificativa": "O petróleo traz um caso de disputas pelo controle de suprimentos."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-584b703142455736785345",
+      "nome": "Combustíveis fósseis no Brasil",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=XKp1BEW6xSE",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-seguranca",
+          "prioridade": "complementar",
+          "justificativa": "A produção fóssil no Brasil oferece contexto para dependência externa."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-7162655749625658626345",
+      "nome": "Atividade humana e impactos ambientais",
+      "autor": "MundoEdu ENEM",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=qbeWIbVXbcE",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-impactos",
+          "prioridade": "principal",
+          "justificativa": "O enfoque nas atividades humanas liga transformação e dano ambiental."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4d69567355484d38316173",
+      "nome": "Atividades econômicas e impactos ambientais",
+      "autor": "Mariana Batista Moraes",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=MiVsUHM81as",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-impactos",
+          "prioridade": "alternativa",
+          "justificativa": "A segunda exposição delimita a atividade econômica como pressão."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-495034734e7035694f7638",
+      "nome": "Resíduos sólidos",
+      "autor": "Rodrigo Rodrigues — Geobrasil",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=IP4sNp5iOv8",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-residuos",
+          "prioridade": "principal",
+          "justificativa": "O recorte explícito dos resíduos sólidos permite iniciar pelo destino do lixo."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-3761763642746637756d67",
+      "nome": "Problemas ambientais urbanos",
+      "autor": "Professor Ricardo Marcílio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=7av6Btf7umg",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-residuos",
+          "prioridade": "complementar",
+          "justificativa": "Problemas urbanos situam os resíduos no contexto da cidade."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-593875434646734c663159",
+      "nome": "Causas e consequências do efeito estufa",
+      "autor": "Minuto Geografia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Y8uCFFsLf1Y",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-aquecimento",
+          "prioridade": "complementar",
+          "justificativa": "A abordagem causal introduz o efeito estufa antes do estudo das respostas climáticas."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4272506f335f737a425038",
+      "nome": "Desenvolvimento sustentável",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=BrPo3_szBP8",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-sustentabilidade",
+          "prioridade": "principal",
+          "justificativa": "O desenvolvimento sustentável introduz o conceito em sua formulação econômica e ambiental."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6b573273354a616a623059",
+      "nome": "Marcos históricos da questão ambiental",
+      "autor": "Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=kW2s5Jajb0Y",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-sustentabilidade",
+          "prioridade": "complementar",
+          "justificativa": "O recorte histórico permite acompanhar mudanças de sentido."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4e37756748716742454473",
+      "nome": "A conferência de 1992 no Rio de Janeiro",
+      "autor": "Rede TVT",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=N7ugHqgBEDs",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-sustentabilidade",
+          "prioridade": "complementar",
+          "justificativa": "A conferência do Rio é um marco para situar o debate internacional."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-4e7264724d4b6849745563",
+      "nome": "Geopolítica ambiental e conferências até 2022",
+      "autor": "Prof Silvester Geografia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=NrdrMKhItUc",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-governanca",
+          "prioridade": "principal",
+          "justificativa": "O recorte de conferências ambientais documenta a negociação internacional até a edição indicada."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-735839346e4b73454b7773",
+      "nome": "Unidades de conservação",
+      "autor": "Rodrigo Rodrigues — Geobrasil",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=sX94nKsEKws",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-conservacao",
+          "prioridade": "principal",
+          "justificativa": "As unidades são um instrumento concreto de proteção territorial."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-46743338676b59674e4234",
+      "nome": "Conservação e conflitos fundiários",
+      "autor": "Quadro Livre",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Ft38gkYgNB4",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-conservacao",
+          "prioridade": "complementar",
+          "justificativa": "Os conflitos fundiários mostram tensões entre proteção e ocupação."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6f33734e53672d4362664d",
+      "nome": "Automação e mundo do trabalho",
+      "autor": "TV Senado",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=o3sNSg-CbfM",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-trabalho",
+          "prioridade": "complementar",
+          "justificativa": "A abordagem do Senado explicita o vínculo entre automação e trabalho."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-52656b754f754a46304951",
+      "nome": "Questão do ENEM 2022 sobre solos salinos",
+      "autor": "Passei! - ENEM E VESTIBULARES",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=RekuOuJF0IQ",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-salinizacao",
+          "prioridade": "resolucao",
+          "justificativa": "A questão de 2022 traz o problema concreto dos solos salinos."
+        }
+      ]
+    },
+    {
+      "id": "geografia-video-6b6e684363657872314277",
+      "nome": "Elementos e tipos de bacias hidrográficas",
+      "autor": "Canal Futura",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=knhCcexr1Bw",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-bacias",
+          "prioridade": "principal",
+          "justificativa": "O foco em elementos e tipos de bacia no ensino médio sustenta a introdução à rede de drenagem."
+        }
+      ]
+    },
+    {
+      "id": "leitura-geografia-mapas",
+      "nome": "Convenções cartográficas",
+      "autor": "IBGE",
+      "tipo": "artigo",
+      "endereco": "https://atlasescolar.ibge.gov.br/cartografia/21737-convencoes-cartograficas.html",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "trecho",
+        "publicacao": "confirmada"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-mapas",
+          "prioridade": "complementar",
+          "justificativa": "Apresenta os símbolos utilizados para representar elementos das cartas."
+        }
+      ]
+    },
+    {
+      "id": "leitura-geografia-tematicos",
+      "nome": "Mapeamento temático",
+      "autor": "IBGE",
+      "tipo": "artigo",
+      "endereco": "https://atlasescolar.ibge.gov.br/cartografia/21738-mapeamento-tematico.html",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "trecho",
+        "publicacao": "confirmada"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-tematicos",
+          "prioridade": "complementar",
+          "justificativa": "Exemplifica a representação espacial de fenômenos físicos e sociais."
+        }
+      ]
+    },
+    {
+      "id": "leitura-geografia-imagens",
+      "nome": "Sensoriamento remoto",
+      "autor": "IBGE",
+      "tipo": "artigo",
+      "endereco": "https://atlasescolar.ibge.gov.br/cartografia/21735-sensoriamento-remoto.html",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "trecho",
+        "publicacao": "confirmada"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-imagens",
+          "prioridade": "complementar",
+          "justificativa": "Explica aquisição e interpretação de imagens da superfície terrestre."
+        }
+      ]
+    },
+    {
+      "id": "leitura-geografia-quilombos",
+      "nome": "Quilombolas no Censo 2022",
+      "autor": "IBGE",
+      "tipo": "artigo",
+      "endereco": "https://educa.ibge.gov.br/jovens/conheca-o-brasil/populacao/22327-quilombolas.html",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "trecho",
+        "publicacao": "confirmada"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-quilombos",
+          "prioridade": "complementar",
+          "justificativa": "Distingue distribuição da população e residência em territórios reconhecidos."
+        }
+      ]
+    },
+    {
+      "id": "leitura-geografia-transicao",
+      "nome": "Pirâmide etária nos censos de 2010 e 2022",
+      "autor": "IBGE",
+      "tipo": "artigo",
+      "endereco": "https://educa.ibge.gov.br/jovens/conheca-o-brasil/populacao/18318-piramide-etaria.html",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "trecho",
+        "publicacao": "confirmada"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-transicao",
+          "prioridade": "complementar",
+          "justificativa": "Compara idade e sexo em duas estruturas populacionais brasileiras."
+        }
+      ]
+    },
+    {
+      "id": "leitura-geografia-exodo",
+      "nome": "Êxodo rural no Brasil em perspectiva histórica (1999)",
+      "autor": "Ipea",
+      "tipo": "artigo",
+      "endereco": "https://repositorio.ipea.gov.br/handle/11058/2651",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "trecho",
+        "publicacao": "confirmada"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-exodo",
+          "prioridade": "complementar",
+          "justificativa": "O resumo compara a saída rural por região na segunda metade do século XX. Não mede o retorno atual."
+        }
+      ]
+    },
+    {
+      "id": "leitura-geografia-refugio",
+      "nome": "Refugiados",
+      "autor": "ACNUR",
+      "tipo": "artigo",
+      "endereco": "https://www.acnur.org/br/sobre-o-acnur/quem-ajudamos/refugiados",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "trecho",
+        "publicacao": "confirmada"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-refugio",
+          "prioridade": "complementar",
+          "justificativa": "Delimita as condições de proteção ligadas à perseguição fora do país de origem."
+        }
+      ]
+    },
+    {
+      "id": "leitura-geografia-blocos",
+      "nome": "O que é o Mercosul?",
+      "autor": "Mercosul",
+      "tipo": "artigo",
+      "endereco": "https://www.mercosur.int/pt-br/quem-somos/em-poucas-palavras/",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "trecho",
+        "publicacao": "confirmada"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-blocos",
+          "prioridade": "complementar",
+          "justificativa": "Apresenta os objetivos e a trajetória do bloco como caso de integração regional."
+        }
+      ]
+    },
+    {
+      "id": "leitura-geografia-regime",
+      "nome": "Quantidade de água — Conjuntura 2025",
+      "autor": "ANA",
+      "tipo": "artigo",
+      "endereco": "https://conjuntura2025.ana.gov.br/quantidade-de-agua.html",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "trecho",
+        "publicacao": "confirmada"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-regime",
+          "prioridade": "complementar",
+          "justificativa": "Relaciona precipitação, escoamento e recarga de aquíferos à manutenção da vazão."
+        }
+      ]
+    },
+    {
+      "id": "leitura-geografia-agua",
+      "nome": "Usos da água — Conjuntura 2025",
+      "autor": "ANA",
+      "tipo": "artigo",
+      "endereco": "https://conjuntura2025.ana.gov.br/usos-da-agua.html",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "trecho",
+        "publicacao": "confirmada"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-agua",
+          "prioridade": "complementar",
+          "justificativa": "Compara demandas por irrigação, abastecimento e usos produtivos."
+        }
+      ]
+    },
+    {
+      "id": "leitura-geografia-matriz",
+      "nome": "Matriz energética e elétrica",
+      "autor": "EPE",
+      "tipo": "artigo",
+      "endereco": "https://www.epe.gov.br/pt/abcdenergia/matriz-energetica-e-eletrica",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "trecho",
+        "publicacao": "confirmada"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-matriz",
+          "prioridade": "complementar",
+          "justificativa": "Compara oferta de energia e geração de eletricidade. Gráficos brasileiros de 2025 e mundiais de 2024."
+        }
+      ]
+    },
+    {
+      "id": "leitura-geografia-residuos",
+      "nome": "Características dos domicílios no Censo 2022",
+      "autor": "IBGE",
+      "tipo": "artigo",
+      "endereco": "https://educa.ibge.gov.br/jovens/conheca-o-brasil/populacao/22064-caracteristicas-dos-domicilios-censo-2022.html",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "trecho",
+        "publicacao": "confirmada"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-residuos",
+          "prioridade": "complementar",
+          "justificativa": "Diferencia coleta de lixo, abastecimento e esgotamento sanitário."
+        }
+      ]
+    },
+    {
+      "id": "leitura-geografia-aquecimento",
+      "nome": "Água e clima — Conjuntura 2025",
+      "autor": "ANA",
+      "tipo": "artigo",
+      "endereco": "https://conjuntura2025.ana.gov.br/agua-e-clima.html",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "trecho",
+        "publicacao": "confirmada"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "geografia-aquecimento",
+          "prioridade": "complementar",
+          "justificativa": "Situa riscos hídricos e adaptação climática em regiões brasileiras."
         }
       ]
     }
@@ -58512,6 +62175,416 @@
       "id": "historia-conservacao",
       "suficiencia": "parcial",
       "justificativa": "A audiência é fonte para análise. Falta discutir corredores e zoneamento."
+    },
+    {
+      "id": "historia-cidade-industrial",
+      "suficiencia": "parcial",
+      "justificativa": "A urbanização e o trabalho fabril estão documentados. Faltam moradia operária, saneamento e leitura de fontes locais."
+    },
+    {
+      "id": "geografia-mapas",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar orientação, limites políticos e leitura da legenda em mapa físico."
+    },
+    {
+      "id": "geografia-coordenadas",
+      "suficiencia": "prevista",
+      "justificativa": "A introdução conjunta e o cálculo aplicado articulam localização e hora. Verificar o tratamento das fronteiras legais."
+    },
+    {
+      "id": "geografia-escala",
+      "suficiencia": "prevista",
+      "justificativa": "Combina cálculo, contexto da prova e leitura da legenda. Conferir conversão gráfica e redimensionamento."
+    },
+    {
+      "id": "geografia-tematicos",
+      "suficiencia": "parcial",
+      "justificativa": "Falta comprovar a comparação de taxas, totais e intervalos de classe."
+    },
+    {
+      "id": "geografia-projecoes",
+      "suficiencia": "prevista",
+      "justificativa": "A introdução e o contraste de projeções em exercícios favorecem a comparação de formas e áreas."
+    },
+    {
+      "id": "geografia-tecnologias",
+      "suficiencia": "parcial",
+      "justificativa": "As introduções escolares distinguem instrumentos. Falta verificar sobreposição de camadas em um SIG."
+    },
+    {
+      "id": "geografia-imagens",
+      "suficiencia": "parcial",
+      "justificativa": "Falta comparação temporal de imagens com controle de resolução e sazonalidade."
+    },
+    {
+      "id": "geografia-lugar",
+      "suficiencia": "parcial",
+      "justificativa": "As categorias estão nomeadas. Confirmar leitura de memória e pertencimento em fontes concretas."
+    },
+    {
+      "id": "geografia-patrimonio",
+      "suficiencia": "parcial",
+      "justificativa": "Relacionar os bens a lugares, práticas e recursos das comunidades."
+    },
+    {
+      "id": "geografia-indigenas",
+      "suficiencia": "parcial",
+      "justificativa": "A base escolar e a demarcação precisam de contraponto sobre a conquista e a ocupação ancestral."
+    },
+    {
+      "id": "geografia-quilombos",
+      "suficiencia": "parcial",
+      "justificativa": "O caso regional e a questão não garantem a discussão da mobilização pelo reconhecimento territorial."
+    },
+    {
+      "id": "geografia-formacao",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir mapas de épocas diferentes e o papel do avanço das fronteiras."
+    },
+    {
+      "id": "geografia-exportacao",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confirmar as quatro economias e os vínculos entre produção, caminhos e portos."
+    },
+    {
+      "id": "geografia-regioes",
+      "suficiencia": "prevista",
+      "justificativa": "A comparação de regionalizações nomeadas e os exercícios favorecem a distinção dos critérios de divisão."
+    },
+    {
+      "id": "geografia-desigualdades",
+      "suficiencia": "parcial",
+      "justificativa": "Falta comparar indicadores regionais com diferenças internas às cidades."
+    },
+    {
+      "id": "geografia-politicas",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar exemplos de integração regional e distribuição dos benefícios entre centros e periferias."
+    },
+    {
+      "id": "geografia-populacao",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam evidências de mapas de densidade e decomposição do crescimento em saldos."
+    },
+    {
+      "id": "geografia-transicao",
+      "suficiencia": "parcial",
+      "justificativa": "Falta relacionar a mudança da estrutura etária à demanda por serviços urbanos."
+    },
+    {
+      "id": "geografia-migracoes",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir políticas estatais dos séculos XIX e XX, imigração e emigração."
+    },
+    {
+      "id": "geografia-refugio",
+      "suficiencia": "parcial",
+      "justificativa": "Distinguir refúgio e migração econômica em fonte jurídica e analisar integração."
+    },
+    {
+      "id": "geografia-urbanizacao",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir efeitos específicos das técnicas industriais e dos serviços na ocupação brasileira."
+    },
+    {
+      "id": "geografia-metropoles",
+      "suficiencia": "parcial",
+      "justificativa": "Falta evidência de verticalização, transporte e expansão periférica."
+    },
+    {
+      "id": "geografia-cidades-industriais",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam mapas de ferrovias e bairros operários que permitam analisar a localização industrial."
+    },
+    {
+      "id": "geografia-redes",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar interpretação cartográfica de centralidade por fluxos de serviços."
+    },
+    {
+      "id": "geografia-segregacao",
+      "suficiencia": "parcial",
+      "justificativa": "A explicação conceitual não garante comparação de políticas habitacionais e acessibilidade."
+    },
+    {
+      "id": "geografia-mobilidade",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar fluxos casa-trabalho em mapas e a relação com o custo do transporte."
+    },
+    {
+      "id": "geografia-producao",
+      "suficiencia": "parcial",
+      "justificativa": "A contextualização do trabalho não cobre a comparação de propriedade e planejamento em diferentes formas de produção."
+    },
+    {
+      "id": "geografia-industria",
+      "suficiencia": "parcial",
+      "justificativa": "Falta explicitar como técnicas mudam o peso econômico de insumos e transportes."
+    },
+    {
+      "id": "geografia-modelos",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar a comparação de estoques e redes de fornecedores."
+    },
+    {
+      "id": "geografia-trabalho",
+      "suficiencia": "parcial",
+      "justificativa": "Confrontar argumentos sobre qualificação, emprego e terceirização no Brasil."
+    },
+    {
+      "id": "geografia-industria-brasil",
+      "suficiencia": "prevista",
+      "justificativa": "Processo nacional e análise regional permitem estudar formação e distribuição dos polos. Datar indicadores industriais."
+    },
+    {
+      "id": "geografia-globalizacao",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar exemplos de comando produtivo em rede e telecomunicações."
+    },
+    {
+      "id": "geografia-divisao",
+      "suficiencia": "parcial",
+      "justificativa": "Falta localizar as etapas de uma cadeia e o valor retido em cada lugar."
+    },
+    {
+      "id": "geografia-exclusao",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir impactos sobre participação e trabalho e a diferença entre cobertura e uso."
+    },
+    {
+      "id": "geografia-comercio",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confronto explícito de interesses setoriais e tarifas datadas."
+    },
+    {
+      "id": "geografia-blocos",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir livre comércio, união aduaneira e exceções em tratados vigentes."
+    },
+    {
+      "id": "geografia-logistica",
+      "suficiencia": "parcial",
+      "justificativa": "Falta comparar custo, tempo e capacidade de trajetos intermodais específicos."
+    },
+    {
+      "id": "geografia-campo",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir comparação de mapas de uso e tamanho das propriedades."
+    },
+    {
+      "id": "geografia-tecnicas",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar impactos de irrigação e mecanização frente ao manejo tradicional."
+    },
+    {
+      "id": "geografia-agro",
+      "suficiencia": "parcial",
+      "justificativa": "Comparação explícita dos dois recortes, mas financiamento e comercialização precisam de exemplos."
+    },
+    {
+      "id": "geografia-lutas",
+      "suficiencia": "parcial",
+      "justificativa": "Falta conferir as relações de assalariamento e suas organizações."
+    },
+    {
+      "id": "geografia-abastecimento",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar circuitos de abastecimento e serviços nos dois sentidos."
+    },
+    {
+      "id": "geografia-estado",
+      "suficiencia": "parcial",
+      "justificativa": "Falta demonstrar como o controle de recursos se relaciona com soberania."
+    },
+    {
+      "id": "geografia-imperialismo",
+      "suficiencia": "parcial",
+      "justificativa": "Comparar interesses locais e controle de rotas em mapas históricos datados."
+    },
+    {
+      "id": "geografia-guerras",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir mapas políticos antes e depois de cada guerra."
+    },
+    {
+      "id": "geografia-ordem",
+      "suficiencia": "prevista",
+      "justificativa": "A sequência cobre bipolaridade e transição. Tratar modelos posteriores como interpretações datadas."
+    },
+    {
+      "id": "geografia-conflitos",
+      "suficiencia": "parcial",
+      "justificativa": "O exemplo pós-soviético pede contextualização temporal e perspectivas dos atores locais."
+    },
+    {
+      "id": "geografia-organismos",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir regras de representação, veto e diferença de mandato entre organismos."
+    },
+    {
+      "id": "geografia-terra",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confirmar a distinção entre critérios químicos e mecânicos."
+    },
+    {
+      "id": "geografia-placas",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir distribuição de vulcões e abalos em mapas de limites de placas."
+    },
+    {
+      "id": "geografia-rochas",
+      "suficiencia": "parcial",
+      "justificativa": "Relacionar mapas de bacias e escudos às ocorrências minerais."
+    },
+    {
+      "id": "geografia-relevo",
+      "suficiencia": "prevista",
+      "justificativa": "A organização por formas e os dois conjuntos de agentes permitem contrastar criação e desgaste do relevo."
+    },
+    {
+      "id": "geografia-formas",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar distinção por processos de acumulação e desgaste em perfis brasileiros."
+    },
+    {
+      "id": "geografia-intemperismo",
+      "suficiencia": "parcial",
+      "justificativa": "Falta evidência de dissolução e formas cársticas."
+    },
+    {
+      "id": "geografia-litoral",
+      "suficiencia": "parcial",
+      "justificativa": "Exigir um caso de intervenção que mude o transporte de sedimentos."
+    },
+    {
+      "id": "geografia-solos",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar relações entre textura, porosidade e materiais de origem em um perfil."
+    },
+    {
+      "id": "geografia-degradacao",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir efeitos do declive, vegetação e manejo no escoamento e no assoreamento."
+    },
+    {
+      "id": "geografia-salinizacao",
+      "suficiencia": "prevista",
+      "justificativa": "O caso agrícola e o exercício sobre sais permitem examinar o problema de drenagem. Verificar a acessibilidade da terminologia."
+    },
+    {
+      "id": "geografia-atmosfera",
+      "suficiencia": "parcial",
+      "justificativa": "Falta relacionar insolação, nebulosidade e temperatura em um exemplo."
+    },
+    {
+      "id": "geografia-circulacao",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir cartas de pressão, relevo e mecanismos frontais."
+    },
+    {
+      "id": "geografia-climas",
+      "suficiencia": "parcial",
+      "justificativa": "Falta distinguir tipos por comparação de climogramas."
+    },
+    {
+      "id": "geografia-climas-brasil",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir massas de ar, altitude e distância do oceano na leitura regional."
+    },
+    {
+      "id": "geografia-clima-urbano",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar albedo, vegetação e diferenças de temperatura entre bairros."
+    },
+    {
+      "id": "geografia-bacias",
+      "suficiencia": "parcial",
+      "justificativa": "Falta conferir delimitação por divisores e interpretação do sentido de escoamento."
+    },
+    {
+      "id": "geografia-agua",
+      "suficiencia": "parcial",
+      "justificativa": "A gestão institucional precisa de um caso de disputa entre navegação, geração e irrigação."
+    },
+    {
+      "id": "geografia-cheias",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar os efeitos da canalização a jusante e da ocupação de várzeas."
+    },
+    {
+      "id": "geografia-vegetacao",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confirmar comparação de mapas de clima e cobertura vegetal."
+    },
+    {
+      "id": "geografia-vegetacao-brasil",
+      "suficiencia": "parcial",
+      "justificativa": "Comparar fisionomias dos seis biomas e faixas de transição."
+    },
+    {
+      "id": "geografia-dominios",
+      "suficiencia": "parcial",
+      "justificativa": "Falta evidência de cruzamento de mapas de solo, relevo, clima e vegetação."
+    },
+    {
+      "id": "geografia-recursos",
+      "suficiencia": "parcial",
+      "justificativa": "Confrontar períodos e técnicas que alteram o valor de um recurso."
+    },
+    {
+      "id": "geografia-mineracao",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam efeitos da exploração sobre águas, solos e redes locais."
+    },
+    {
+      "id": "geografia-energia",
+      "suficiencia": "parcial",
+      "justificativa": "A distribuição das fontes não demonstra comparação do uso da terra e das emissões."
+    },
+    {
+      "id": "geografia-matriz",
+      "suficiencia": "prevista",
+      "justificativa": "As duas composições são tratadas separadamente e em conjunto. Atualizar as participações com o BEN e conferir denominadores."
+    },
+    {
+      "id": "geografia-seguranca",
+      "suficiencia": "parcial",
+      "justificativa": "Falta comparar dependência externa, rotas e minerais estratégicos além do petróleo."
+    },
+    {
+      "id": "geografia-impactos",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir exemplos brasileiros documentados e a distribuição desigual dos danos."
+    },
+    {
+      "id": "geografia-residuos",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar comparação de tecnologias de disposição, acesso à coleta e contaminação."
+    },
+    {
+      "id": "geografia-aquecimento",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam estratégias de mitigação e adaptação em escalas diferentes."
+    },
+    {
+      "id": "geografia-poluicao",
+      "suficiencia": "parcial",
+      "justificativa": "A aula apoia a chuva ácida. Falta tratamento específico do ozônio estratosférico."
+    },
+    {
+      "id": "geografia-sustentabilidade",
+      "suficiencia": "parcial",
+      "justificativa": "Relacionar a evolução do conceito à avaliação de resultados concretos."
+    },
+    {
+      "id": "geografia-governanca",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir atribuições, adesões e compromissos em fontes datadas."
+    },
+    {
+      "id": "geografia-conservacao",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar corredores, zoneamento ecológico-econômico e direitos das comunidades."
     }
   ],
   "eixos": [
