@@ -53,7 +53,9 @@ def conferir_fila(dados):
         esperado = dict(ano=int(id_.split("-")[1]), numero=item["numero"], fonte=item["fonte"],
                         gabarito=chave["id"], fonteGabarito=chave["fonte"], situacao=chave["situacao"],
                         resposta=chave.get("resposta"), disciplinas=ficha["disciplinas"],
-                        motivoTriagem=ficha["motivo"], estadoNoCatalogo=item["classificacao"]["estado"],
+                        motivoTriagem=ficha["motivo"],
+                        # A fila 14A conserva o estado anterior ao parecer de Filosofia.
+                        estadoNoCatalogo="classificada" if ficha["revisao"] == "classificada" else "pendente",
                         revisaoFilosofia="pendente")
         if any(q[k] != v for k, v in esperado.items()) or not q["relacaoPossivel"] or not q["ambiguidade"]:
             raise ValueError(f"Rever parecer ou referência de {id_}")

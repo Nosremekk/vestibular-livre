@@ -53191,8 +53191,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar a função política da linguagem na convivência. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-linguagem",
+        "secundarios": [],
+        "justificativa": "Interpretar a função política da linguagem na convivência. A inteligibilidade recíproca permite construir sentido no uso público da palavra e constituir vínculos sociais.",
+        "ambiguidade": "A relação é com uso e sentido partilhado em Arendt. Não atribuir a ela a teoria de Wittgenstein."
       }
     },
     {
@@ -53351,8 +53354,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer a disciplina dos corpos como mecanismo de poder. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-poder",
+        "secundarios": [],
+        "justificativa": "Reconhecer a disciplina dos corpos como mecanismo de poder. O contraste entre exclusão e distribuição vigiada dos corpos permite reconhecer a disciplina como forma de controle.",
+        "ambiguidade": "A organização social é o contexto compartilhado. A chave exige identificar o mecanismo de poder."
       }
     },
     {
@@ -53577,8 +53583,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aplicar um princípio de legitimidade política a eleições. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-estado",
+        "secundarios": [
+          "filosofia-democracia"
+        ],
+        "justificativa": "Aplicar um princípio de legitimidade política a eleições. Eliminar eleições retira uma garantia contra o arbítrio. É preciso aplicar a limitação legal da autoridade ao mecanismo de representação."
       }
     },
     {
@@ -53730,7 +53740,9 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "historia-cidadania-antiga",
-        "secundarios": [],
+        "secundarios": [
+          "filosofia-socrates"
+        ],
         "justificativa": "Vincular o ensino sofista da retórica à participação pública na pólis."
       }
     },
@@ -53794,8 +53806,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Comparar concepções da sensibilidade como fonte de saber. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-arte",
+        "secundarios": [],
+        "justificativa": "Comparar concepções da sensibilidade como fonte de saber. A aproximação entre percepção, pintura e cinema atribui à imagem uma função cognitiva, além da reprodução visual.",
+        "ambiguidade": "O recorte é a relação entre representação e conhecimento. Não se trata de empirismo moderno nem de atribuir os textos a Aristóteles."
       }
     },
     {
@@ -53825,8 +53840,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Distinguir uma explicação filosófica da origem do cosmos. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-principios",
+        "secundarios": [],
+        "justificativa": "Distinguir uma explicação filosófica da origem do cosmos. O problema da origem e das mudanças do cosmos é reconhecido na composição e separação dos elementos em Empédocles."
       }
     },
     {
@@ -53857,8 +53874,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer o domínio estoico das paixões. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-helenismo",
+        "secundarios": [],
+        "justificativa": "Reconhecer o domínio estoico das paixões. A atitude de Basso diante da morte ilustra o governo estoico das paixões, sem exigir insensibilidade."
       }
     },
     {
@@ -54007,8 +54026,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Extrair uma consequência política da ética pedagógica. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-liberdade",
+        "secundarios": [],
+        "justificativa": "Extrair uma consequência política da ética pedagógica. A negação de uma determinação absoluta torna possível responder pela ação e participar da transformação social.",
+        "ambiguidade": "A educação é o contexto da argumentação de Freire sobre responsabilidade."
       }
     },
     {
@@ -54039,8 +54061,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Contrapor concepções da relação mente-corpo. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-duvida",
+        "secundarios": [],
+        "justificativa": "Contrapor concepções da relação mente-corpo. A explicação incorporada da raiva contrasta com a distinção cartesiana entre pensamento e extensão.",
+        "ambiguidade": "O ponto de contato é o dualismo mente-corpo, não uma questão sobre as etapas da dúvida."
       }
     },
     {
@@ -54053,8 +54078,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar o lazer segundo a crítica à indústria cultural. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-industria",
+        "secundarios": [],
+        "justificativa": "Interpretar o lazer segundo a crítica à indústria cultural. O lazer reproduz a organização do trabalho porque os bens culturais obedecem ao mesmo processo produtivo.",
+        "ambiguidade": "O uso social do tempo é o contexto. O nexo exigido é a crítica à produção industrial da cultura."
       }
     },
     {
@@ -54081,8 +54109,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar autonomia e perdão nas relações éticas. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-liberdade",
+        "secundarios": [],
+        "justificativa": "Relacionar autonomia e perdão nas relações éticas. A legitimidade de recusar perdão pressupõe escolha livre de quem o concede. O pedido não constitui uma obrigação de perdoar.",
+        "ambiguidade": "Trata de autonomia interpessoal em Ricoeur, sem exigir a teoria kantiana."
       }
     },
     {
@@ -54267,8 +54298,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar violação de dignidade na perseguição às magistradas. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-direitos",
+        "secundarios": [],
+        "justificativa": "Identificar violação de dignidade na perseguição às magistradas. A perseguição das magistradas exige reconhecer a negação da dignidade protegida pelos direitos humanos.",
+        "ambiguidade": "O gênero situa a desigualdade. O objeto da resposta é a violação normativa."
       }
     },
     {
@@ -54425,8 +54459,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Aplicar a noção existencialista de transcendência. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-existencia",
+        "secundarios": [],
+        "justificativa": "Aplicar a noção existencialista de transcendência. Fechar antecipadamente as possibilidades de ação contraria a capacidade sartreana de ultrapassar a situação dada."
       }
     },
     {
@@ -54569,8 +54605,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Avaliar práticas comerciais segundo critérios morais de competição. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-moral",
+        "secundarios": [],
+        "justificativa": "Avaliar práticas comerciais segundo critérios morais de competição. O dumping aplica ao comércio o critério de condenação da busca de vantagem que abandona normas de convivência.",
+        "ambiguidade": "O reconhecimento da prática comercial é necessário, mas não basta sem avaliar a regra usada."
       }
     },
     {
@@ -54602,8 +54641,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer a persuasão como objetivo do discurso sofístico. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-socrates",
+        "secundarios": [],
+        "justificativa": "Reconhecer a persuasão como objetivo do discurso sofístico. O emprego instrumental de fórmulas para obter adesão aproxima o narrador da persuasão sofística.",
+        "ambiguidade": "O enunciado recorta uma técnica, sem caracterizar toda a sofística."
       }
     },
     {
@@ -54756,8 +54798,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer dualismo na separação entre alma e corpo. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-duvida",
+        "secundarios": [],
+        "justificativa": "Reconhecer dualismo na separação entre alma e corpo. A possibilidade de a alma deixar o corpo requer reconhecer a oposição entre realidades corporal e mental.",
+        "ambiguidade": "Analogia com a distinção mente-corpo do tópico. O trecho não autoriza atribuir a tese a Descartes."
       }
     },
     {
@@ -54802,8 +54847,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar a aquisição da virtude na ética aristotélica. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-virtudes",
+        "secundarios": [],
+        "justificativa": "Interpretar a aquisição da virtude na ética aristotélica. A conexão entre felicidade e exercício reiterado de disposições virtuosas aponta para o aperfeiçoamento da conduta."
       }
     },
     {
@@ -54846,8 +54893,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar o problema existencial da finitude. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-existencia",
+        "secundarios": [],
+        "justificativa": "Identificar o problema existencial da finitude. A experiência em primeira pessoa de um futuro interrompido permite distinguir finitude de simples insatisfação.",
+        "ambiguidade": "É leitura de um limite da existência situada. Não há exigência de uma doutrina específica sobre a morte."
       }
     },
     {
@@ -54969,7 +55019,8 @@
         "estado": "classificada",
         "principal": "historia-genero",
         "secundarios": [
-          "historia-iluminismo"
+          "historia-iluminismo",
+          "filosofia-revolucoes"
         ],
         "justificativa": "Contextualizar a reivindicação do papel social das mulheres no debate setecentista sobre direitos."
       }
@@ -55110,8 +55161,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Vincular a regra moral à exigência de universalização. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-dever",
+        "secundarios": [],
+        "justificativa": "Vincular a regra moral à exigência de universalização. A generalização de uma regra de conduta orienta a identificação do imperativo categórico entre as opções.",
+        "ambiguidade": "A aproximação proposta pela prova não estabelece identidade irrestrita entre regra de ouro e universalização kantiana."
       }
     },
     {
@@ -55173,8 +55227,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar a passagem indutiva de casos a generalizações. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-logica",
+        "secundarios": [
+          "filosofia-experiencia"
+        ],
+        "justificativa": "Identificar a passagem indutiva de casos a generalizações. A repetição de casos particulares sustenta uma conclusão geral falível. A expectativa formada pelo hábito evidencia o limite dessa inferência."
       }
     },
     {
@@ -55256,8 +55314,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Deduzir o fundamento popular da autoridade democrática. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-democracia",
+        "secundarios": [
+          "filosofia-estado"
+        ],
+        "justificativa": "Deduzir o fundamento popular da autoridade democrática. Localizar a titularidade do poder na coletividade permite reconhecer a soberania popular e distingui-la da extensão da autoridade."
       }
     },
     {
@@ -55351,8 +55413,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer a crítica filosófica à retórica persuasiva. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-socrates",
+        "secundarios": [],
+        "justificativa": "Reconhecer a crítica filosófica à retórica persuasiva. A oposição entre eloquência persuasiva e reflexão permite reconhecer a analogia com a crítica platônica à retórica sofística."
       }
     },
     {
@@ -55379,8 +55443,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Distinguir legalidade e justiça na desobediência civil. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-estado",
+        "secundarios": [],
+        "justificativa": "Distinguir legalidade e justiça na desobediência civil. Distinguir validade jurídica e legitimidade permite reconhecer a desobediência civil como ação justa possível.",
+        "ambiguidade": "Não se infere que toda recusa de uma norma seja justa."
       }
     },
     {
@@ -55456,8 +55523,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar a dispersão das técnicas disciplinares. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-poder",
+        "secundarios": [],
+        "justificativa": "Identificar a dispersão das técnicas disciplinares. A convergência de técnicas dispersas em vários espaços caracteriza a capilaridade do controle disciplinar."
       }
     },
     {
@@ -55538,8 +55607,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Articular ética e interesse econômico. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-moral",
+        "secundarios": [],
+        "justificativa": "Articular ética e interesse econômico. O argumento associa a busca de lucro à responsabilidade diante dos demais, distinguindo interesse econômico de critério ético."
       }
     },
     {
@@ -55552,8 +55623,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Distinguir regimes clássicos segundo a titularidade do poder. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-aristoteles",
+        "secundarios": [],
+        "justificativa": "Distinguir regimes clássicos segundo a titularidade do poder. A classificação exige combinar quantos governam e a orientação ao bem comum.",
+        "ambiguidade": "Preservar E do gabarito. A nomenclatura clássica simplificada do item não reproduz a distinção aristotélica estrita entre politeia e democracia."
       }
     },
     {
@@ -55613,8 +55687,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar a motivação altruísta na reflexão ética. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-moral",
+        "secundarios": [],
+        "justificativa": "Identificar a motivação altruísta na reflexão ética. Reconhecer o bem alheio como motivo da ação distingue a avaliação altruísta de outras orientações morais.",
+        "ambiguidade": "Não se exige cálculo de utilidade ou uma teoria geral do altruísmo."
       }
     },
     {
@@ -55719,8 +55796,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Distinguir o papel dos opostos no pensamento de Heráclito. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-principios",
+        "secundarios": [],
+        "justificativa": "Distinguir o papel dos opostos no pensamento de Heráclito. As oposições nos fragmentos de Heráclito expressam pares em tensão no cosmos.",
+        "ambiguidade": "Conservar D. A referência a dicotomias não implica dois mundos independentes nem uma dialética moderna."
       }
     },
     {
@@ -55783,8 +55863,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar o caráter convencional da fundamentação dos direitos. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-direitos",
+        "secundarios": [],
+        "justificativa": "Interpretar o caráter convencional da fundamentação dos direitos. A variação histórica do catálogo de direitos fundamenta a leitura das garantias como convenções coletivas.",
+        "ambiguidade": "Reconhecimento variável não resolve por si a questão da validade universal."
       }
     },
     {
@@ -55828,8 +55911,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar a relação instrumental entre pena e felicidade. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-utilidade",
+        "secundarios": [],
+        "justificativa": "Identificar a relação instrumental entre pena e felicidade. A pena é um meio avaliado pelos efeitos sobre a felicidade social. O critério é consequencial e não mera obediência à regra."
       }
     },
     {
@@ -55872,8 +55957,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar virtude e governo na cidade platônica. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-platao",
+        "secundarios": [],
+        "justificativa": "Relacionar virtude e governo na cidade platônica. O ordenamento da cidade pelo bem comum requer qualidades morais de quem exerce o poder, vinculando governo e ética."
       }
     },
     {
@@ -56057,8 +56144,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar a investigação pré-socrática da natureza. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-principios",
+        "secundarios": [],
+        "justificativa": "Identificar a investigação pré-socrática da natureza. A investigação da natureza fornece o termo comum entre os viajantes do texto de apoio e os primeiros filósofos gregos.",
+        "ambiguidade": "Ler também a página 20. A comparação não equipara o método moderno às cosmologias antigas."
       }
     },
     {
@@ -56107,8 +56197,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Comparar justificações contratualistas da soberania. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-contrato",
+        "secundarios": [
+          "filosofia-estado"
+        ],
+        "justificativa": "Comparar justificações contratualistas da soberania. As diferentes condições de submissão e consentimento exigem identificar o fundamento da autoridade soberana.",
+        "ambiguidade": "A conclusão comum sobre legitimidade não torna idênticos os modelos de pacto."
       }
     },
     {
@@ -56157,8 +56252,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Inferir a função ética da sátira na censura a autoridades. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-moral",
+        "secundarios": [],
+        "justificativa": "Inferir a função ética da sátira na censura a autoridades. A ridicularização funciona como juízo público de reprovação da conduta do governante.",
+        "ambiguidade": "A sátira é veículo da avaliação ética. Não se exige uma teoria do belo."
       }
     },
     {
@@ -56240,8 +56338,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer a orientação prática da ética helenística. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-helenismo",
+        "secundarios": [],
+        "justificativa": "Reconhecer a orientação prática da ética helenística. A preparação para a perda converte a reflexão em orientação prática para a vida, característica da terapia helenística."
       }
     },
     {
@@ -56403,7 +56503,9 @@
         "estado": "classificada",
         "principal": "historia-memoria",
         "secundarios": [
-          "historia-holocausto"
+          "historia-holocausto",
+          "filosofia-totalitarismo",
+          "filosofia-liberdade"
         ],
         "justificativa": "Interpretar o testemunho de perseguição nazista como elaboração da culpa e da responsabilidade moral.",
         "ambiguidade": "Cruza ética e memória da violência, sem cobrar a cronologia da guerra."
@@ -56435,8 +56537,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer a liberdade pressuposta pelo conflito moral. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-liberdade",
+        "secundarios": [],
+        "justificativa": "Reconhecer a liberdade pressuposta pelo conflito moral. A possibilidade de agir de modos distintos sustenta a atribuição de responsabilidade nos dilemas apresentados.",
+        "ambiguidade": "O exemplo genético não exige classificar o item por bioética nem por Biologia."
       }
     },
     {
@@ -56527,8 +56632,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar escolha voluntária e responsabilidade em Aristóteles. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "filosofia-liberdade",
+        "secundarios": [
+          "filosofia-virtudes"
+        ],
+        "justificativa": "Relacionar escolha voluntária e responsabilidade em Aristóteles. A possibilidade de agir ou abster-se fundamenta a imputação da escolha voluntária no exercício da virtude em Aristóteles."
       }
     },
     {
