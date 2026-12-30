@@ -76,6 +76,11 @@
       "id": "geografia",
       "nome": "Geografia",
       "area": "ciencias-humanas"
+    },
+    {
+      "id": "filosofia",
+      "nome": "Filosofia",
+      "area": "ciencias-humanas"
     }
   ],
   "documentos": [
@@ -9794,6 +9799,423 @@
       "disciplina": "geografia",
       "eixo": "geografia-eixo-ambiente",
       "requisitos": []
+    },
+    {
+      "id": "filosofia-perguntas",
+      "nome": "Problemas e conceitos filosóficos",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-investigacao",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-mito",
+      "nome": "Mito, razão e explicação",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-investigacao",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-argumentos",
+      "nome": "Argumentos, premissas e conclusões",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-investigacao",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-logica",
+      "nome": "Validade, dedução e indução",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-investigacao",
+      "requisitos": [
+        {
+          "topico": "filosofia-argumentos",
+          "motivo": "Identificar premissas e conclusão antes de testar a validade."
+        }
+      ],
+      "pai": "filosofia-argumentos"
+    },
+    {
+      "id": "filosofia-linguagem",
+      "nome": "Linguagem, sentido e uso",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-investigacao",
+      "requisitos": [
+        {
+          "topico": "filosofia-argumentos",
+          "motivo": "Localizar os termos repetidos nas premissas e na conclusão."
+        }
+      ],
+      "pai": "filosofia-argumentos"
+    },
+    {
+      "id": "filosofia-principios",
+      "nome": "Natureza, ser e mudança",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-antiguidade",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-polis",
+      "nome": "Cidadania e democracia na Antiguidade",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-antiguidade",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-socrates",
+      "nome": "Sócrates, os sofistas e a persuasão",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-antiguidade",
+      "requisitos": [
+        {
+          "topico": "filosofia-polis",
+          "motivo": "Entender o papel da assembleia na formação do cidadão."
+        }
+      ],
+      "pai": "filosofia-polis"
+    },
+    {
+      "id": "filosofia-platao",
+      "nome": "Platão, educação e justiça",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-antiguidade",
+      "requisitos": [],
+      "pai": "filosofia-polis"
+    },
+    {
+      "id": "filosofia-aristoteles",
+      "nome": "Aristóteles e a comunidade política",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-antiguidade",
+      "requisitos": [],
+      "pai": "filosofia-polis"
+    },
+    {
+      "id": "filosofia-formas",
+      "nome": "Formas, substância e causalidade",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-antiguidade",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-helenismo",
+      "nome": "Escolas helenísticas e tranquilidade",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-antiguidade",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-agostinho",
+      "nome": "Agostinho, interioridade e vontade",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-medieval",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-razao-fe",
+      "nome": "Razão, revelação e demonstração",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-medieval",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-duvida",
+      "nome": "Dúvida metódica e certeza",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-modernidade",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-experiencia",
+      "nome": "Experiência, ideias e causalidade",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-modernidade",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-critica",
+      "nome": "Kant e os limites do conhecimento",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-modernidade",
+      "requisitos": [
+        {
+          "topico": "filosofia-experiencia",
+          "motivo": "Reconhecer o problema da necessidade causal que motiva a investigação crítica."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-iluminismo",
+      "nome": "Iluminismo e uso público da razão",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-modernidade",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-dialetica",
+      "nome": "Dialética, trabalho e alienação",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-contemporanea",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-genealogia",
+      "nome": "Nietzsche e a genealogia dos valores",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-contemporanea",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-existencia",
+      "nome": "Fenomenologia e existência",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-contemporanea",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-poder",
+      "nome": "Disciplina, vigilância e normalização",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-contemporanea",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-moral",
+      "nome": "Ética, moral e juízos de valor",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-etica",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-virtudes",
+      "nome": "Virtudes, hábito e prudência",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-etica",
+      "requisitos": [],
+      "pai": "filosofia-moral"
+    },
+    {
+      "id": "filosofia-dever",
+      "nome": "Dever e autonomia moral",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-etica",
+      "requisitos": [],
+      "pai": "filosofia-moral"
+    },
+    {
+      "id": "filosofia-utilidade",
+      "nome": "Utilitarismo e consequências",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-etica",
+      "requisitos": [],
+      "pai": "filosofia-moral"
+    },
+    {
+      "id": "filosofia-liberdade",
+      "nome": "Liberdade e responsabilidade",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-etica",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-bioetica",
+      "nome": "Bioética e decisões coletivas",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-etica",
+      "requisitos": [
+        {
+          "topico": "filosofia-moral",
+          "motivo": "Distinguir constatação empírica e juízo de valor em um dilema."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-ambiental",
+      "nome": "Ética ambiental e gerações futuras",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-etica",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-estado",
+      "nome": "Estado moderno e direitos do cidadão",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-politica",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-maquiavel",
+      "nome": "Maquiavel e a ação política",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-politica",
+      "requisitos": [],
+      "pai": "filosofia-estado"
+    },
+    {
+      "id": "filosofia-contrato",
+      "nome": "Contrato social e soberania",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-politica",
+      "requisitos": [
+        {
+          "topico": "filosofia-estado",
+          "motivo": "Distinguir soberania e legitimidade para comparar as justificações do pacto."
+        }
+      ],
+      "pai": "filosofia-estado"
+    },
+    {
+      "id": "filosofia-democracia",
+      "nome": "Democracia direta e representativa",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-politica",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-liberalismo",
+      "nome": "Pensamento liberal e seus críticos",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-politica",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-totalitarismo",
+      "nome": "Dominação totalitária e responsabilidade",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-politica",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-direitos",
+      "nome": "Lutas por direitos civis, políticos e sociais",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-justica",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-revolucoes",
+      "nome": "Universalismo e exclusão nas revoluções",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-justica",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-distribuicao",
+      "nome": "Justiça distributiva e direitos sociais",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-justica",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-acoes",
+      "nome": "Ações afirmativas e igualdade",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-justica",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-resistencia",
+      "nome": "Escravidão, liberdade e resistência",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-justica",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-verdade",
+      "nome": "Verdade, crença e justificação",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-ciencia",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-metodo",
+      "nome": "Ciência, hipótese e teste",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-ciencia",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-paradigmas",
+      "nome": "Paradigmas e mudança científica",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-ciencia",
+      "requisitos": [
+        {
+          "topico": "filosofia-metodo",
+          "motivo": "Distinguir hipótese e resultado de teste para analisar uma anomalia."
+        }
+      ],
+      "pai": "filosofia-metodo"
+    },
+    {
+      "id": "filosofia-tecnica",
+      "nome": "Técnica e autonomia no trabalho",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-ciencia",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-redes",
+      "nome": "Comunicação global e esfera pública",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-ciencia",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-arte",
+      "nome": "Arte, imitação e experiência estética",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-estetica",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-gosto",
+      "nome": "Belo e juízo de gosto",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-estetica",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-patrimonio",
+      "nome": "Patrimônio, memória e valor cultural",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-estetica",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-industria",
+      "nome": "Indústria cultural e crítica social",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-estetica",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-africanas",
+      "nome": "Filosofias africanas e pessoa",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-pluralidade",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-brasileiro",
+      "nome": "Pensamento negro brasileiro e reconhecimento",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-pluralidade",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-indigenas",
+      "nome": "Pensamento indígena e relações com a terra",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-pluralidade",
+      "requisitos": []
+    },
+    {
+      "id": "filosofia-natureza",
+      "nome": "Natureza, propriedade e uso comum",
+      "disciplina": "filosofia",
+      "eixo": "filosofia-eixo-pluralidade",
+      "requisitos": []
     }
   ],
   "cobertura": [
@@ -17848,6 +18270,741 @@
           "motivo": "Avaliar como zoneamento, proteção de áreas e conectividade conciliam conservação e uso de recursos em diferentes escalas."
         }
       ]
+    },
+    {
+      "id": "enem-2026-filosofia-perguntas",
+      "edicao": "enem-2026",
+      "topico": "filosofia-perguntas",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Preparação para reconstruir a posição de um texto.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-mito",
+      "edicao": "enem-2026",
+      "topico": "filosofia-mito",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Contrastar formas de explicar fenômenos ajuda a interpretar fontes culturais.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-argumentos",
+      "edicao": "enem-2026",
+      "topico": "filosofia-argumentos",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "A estrutura do argumento torna verificável a leitura de teses.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-logica",
+      "edicao": "enem-2026",
+      "topico": "filosofia-logica",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Lógica elementar para avaliar inferências em textos e exemplos.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-linguagem",
+      "edicao": "enem-2026",
+      "topico": "filosofia-linguagem",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "A análise de usos ajuda a desfazer equívocos em debates.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-principios",
+      "edicao": "enem-2026",
+      "topico": "filosofia-principios",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Introdução à metafísica pelo problema da mudança.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-polis",
+      "edicao": "enem-2026",
+      "topico": "filosofia-polis",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h24",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar participação nas decisões da pólis ateniense às condições de acesso à cidadania."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-1",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-filosofia-socrates",
+      "edicao": "enem-2026",
+      "topico": "filosofia-socrates",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h24",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar educação para a assembleia e exame das opiniões como formas de participar da democracia ateniense."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-1",
+      "tratamento": "desdobramento",
+      "justificativa": "O debate sobre formação do cidadão ilumina o papel da palavra na democracia antiga."
+    },
+    {
+      "id": "enem-2026-filosofia-platao",
+      "edicao": "enem-2026",
+      "topico": "filosofia-platao",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h23",
+          "natureza": "interpretativa",
+          "motivo": "Reconstruir o argumento que liga educação, justiça e governo na República, em diálogo com a democracia antiga."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-1",
+      "tratamento": "desdobramento",
+      "justificativa": "A crítica platônica permite interrogar quem deveria governar e por quê."
+    },
+    {
+      "id": "enem-2026-filosofia-aristoteles",
+      "edicao": "enem-2026",
+      "topico": "filosofia-aristoteles",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h24",
+          "natureza": "interpretativa",
+          "motivo": "Examinar quem participa das funções deliberativas e como o fim da comunidade altera o julgamento dos regimes."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-1",
+      "tratamento": "desdobramento",
+      "justificativa": "A definição de cidadão na Política permite comparar formas de participação na pólis."
+    },
+    {
+      "id": "enem-2026-filosofia-formas",
+      "edicao": "enem-2026",
+      "topico": "filosofia-formas",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Contraste metafísico para ler explicações antigas sobre a natureza.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-helenismo",
+      "edicao": "enem-2026",
+      "topico": "filosofia-helenismo",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Comparar argumentos práticos sobre sofrimento e serenidade.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-agostinho",
+      "edicao": "enem-2026",
+      "topico": "filosofia-agostinho",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Exemplo de argumentação sobre responsabilidade na passagem da Antiguidade à Idade Média.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-razao-fe",
+      "edicao": "enem-2026",
+      "topico": "filosofia-razao-fe",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Leitura comparada de argumentos sobre as fontes do saber.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-duvida",
+      "edicao": "enem-2026",
+      "topico": "filosofia-duvida",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Caso de justificação de uma crença diante de objeções céticas.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-experiencia",
+      "edicao": "enem-2026",
+      "topico": "filosofia-experiencia",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "A análise do hábito esclarece os limites de generalizações empíricas.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-critica",
+      "edicao": "enem-2026",
+      "topico": "filosofia-critica",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Uma terceira posição permite avaliar o contraste entre experiência e razão.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-iluminismo",
+      "edicao": "enem-2026",
+      "topico": "filosofia-iluminismo",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h4",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar textos iluministas sobre liberdade de crítica e os públicos excluídos do debate letrado."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-8",
+      "tratamento": "desdobramento",
+      "justificativa": "O debate sobre circulação pública das ideias exemplifica efeitos políticos de um movimento cultural."
+    },
+    {
+      "id": "enem-2026-filosofia-dialetica",
+      "edicao": "enem-2026",
+      "topico": "filosofia-dialetica",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h14",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar a formação da consciência no trabalho com a crítica da alienação no modo de produção capitalista a partir de textos dos dois autores."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Formas de produção permitem investigar como o trabalho medeia relações sociais e a formação do sujeito."
+    },
+    {
+      "id": "enem-2026-filosofia-genealogia",
+      "edicao": "enem-2026",
+      "topico": "filosofia-genealogia",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Alternativa de leitura crítica às fundamentações universais da moral.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-existencia",
+      "edicao": "enem-2026",
+      "topico": "filosofia-existencia",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Vocabulário para discutir a experiência em primeira pessoa e a ação.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-poder",
+      "edicao": "enem-2026",
+      "topico": "filosofia-poder",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Contraponto à identificação de todo poder com o comando soberano.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-moral",
+      "edicao": "enem-2026",
+      "topico": "filosofia-moral",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Base para avaliar os valores que orientam a vida política.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-virtudes",
+      "edicao": "enem-2026",
+      "topico": "filosofia-virtudes",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Estudar uma justificação ética centrada no caráter.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-dever",
+      "edicao": "enem-2026",
+      "topico": "filosofia-dever",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "A universalização oferece um critério para avaliar razões de agir.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-utilidade",
+      "edicao": "enem-2026",
+      "topico": "filosofia-utilidade",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Contraste entre justificação pelas consequências e pelo dever.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-liberdade",
+      "edicao": "enem-2026",
+      "topico": "filosofia-liberdade",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Exercício sobre pressupostos da atribuição de responsabilidade.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-bioetica",
+      "edicao": "enem-2026",
+      "topico": "filosofia-bioetica",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Aplicação dos critérios de justificação moral a decisões sobre ciência e saúde.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-ambiental",
+      "edicao": "enem-2026",
+      "topico": "filosofia-ambiental",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h30",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar deveres entre gerações ao comparar políticas locais de conservação e seus efeitos globais duradouros."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-7",
+      "tratamento": "desdobramento",
+      "justificativa": "A evolução do conceito de sustentabilidade abre a questão de quais interesses preservar."
+    },
+    {
+      "id": "enem-2026-filosofia-estado",
+      "edicao": "enem-2026",
+      "topico": "filosofia-estado",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h23",
+          "natureza": "interpretativa",
+          "motivo": "Examinar como proteger direitos ou garantir segurança pode justificar e limitar a autoridade estatal moderna."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-1",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-filosofia-maquiavel",
+      "edicao": "enem-2026",
+      "topico": "filosofia-maquiavel",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h23",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar juízos de virtude privada e critérios de êxito público na preservação da ordem política."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-1",
+      "tratamento": "desdobramento",
+      "justificativa": "A relação entre moral e governo problematiza a autoridade na formação do Estado moderno."
+    },
+    {
+      "id": "enem-2026-filosofia-contrato",
+      "edicao": "enem-2026",
+      "topico": "filosofia-contrato",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h23",
+          "natureza": "interpretativa",
+          "motivo": "Comparar segurança, proteção de direitos e liberdade política como razões para o pacto e limites à soberania."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Três justificações da autoridade do Estado e dos direitos dos cidadãos modernos."
+    },
+    {
+      "id": "enem-2026-filosofia-democracia",
+      "edicao": "enem-2026",
+      "topico": "filosofia-democracia",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h24",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar exercício da cidadania e diferentes formas de decisão democrática, comparando assembleia e representação."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-1",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-filosofia-liberalismo",
+      "edicao": "enem-2026",
+      "topico": "filosofia-liberalismo",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h14",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar textos liberais e socialistas dos séculos XIX e XX sobre liberdade e propriedade no capitalismo."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-6",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-filosofia-totalitarismo",
+      "edicao": "enem-2026",
+      "topico": "filosofia-totalitarismo",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h23",
+          "natureza": "interpretativa",
+          "motivo": "Examinar como terror e destruição da pluralidade afetam a responsabilidade política em regimes totalitários."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-10",
+      "tratamento": "desdobramento",
+      "justificativa": "O estudo dos regimes europeus permite investigar condições éticas para o julgamento político."
+    },
+    {
+      "id": "enem-2026-filosofia-direitos",
+      "edicao": "enem-2026",
+      "topico": "filosofia-direitos",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h22",
+          "natureza": "interpretativa",
+          "motivo": "Analisar mudanças legais conquistadas por movimentos sociais e o alcance dos direitos humanos reivindicados."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-13",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-filosofia-revolucoes",
+      "edicao": "enem-2026",
+      "topico": "filosofia-revolucoes",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h15",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar o conflito entre universalidade proclamada e restrição da cidadania às mulheres em declarações revolucionárias."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-2",
+      "tratamento": "desdobramento",
+      "justificativa": "Declarações em disputa na Revolução Francesa permitem testar o alcance da igualdade."
+    },
+    {
+      "id": "enem-2026-filosofia-distribuicao",
+      "edicao": "enem-2026",
+      "topico": "filosofia-distribuicao",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h12",
+          "natureza": "interpretativa",
+          "motivo": "Examinar o papel de instituições de justiça na garantia de direitos sociais constitucionais brasileiros à luz de critérios distributivos."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-14",
+      "tratamento": "desdobramento",
+      "justificativa": "A efetivação constitucional de direitos sociais suscita escolhas sobre deveres e recursos."
+    },
+    {
+      "id": "enem-2026-filosofia-acoes",
+      "edicao": "enem-2026",
+      "topico": "filosofia-acoes",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h25",
+          "natureza": "interpretativa",
+          "motivo": "Identificar mecanismos de inclusão em políticas afirmativas e comparar razões reparatórias e distributivas."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-15",
+      "tratamento": "desdobramento",
+      "justificativa": "As razões para tratar condições desiguais de forma diferente são o recorte filosófico da política afirmativa."
+    },
+    {
+      "id": "enem-2026-filosofia-resistencia",
+      "edicao": "enem-2026",
+      "topico": "filosofia-resistencia",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h15",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar em fontes americanas o conflito entre justificações da escravidão e reivindicações indígenas e africanas de liberdade."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-4",
+      "tratamento": "desdobramento",
+      "justificativa": "Confrontar razões de quem legitimou ou contestou a dominação escravista."
+    },
+    {
+      "id": "enem-2026-filosofia-verdade",
+      "edicao": "enem-2026",
+      "topico": "filosofia-verdade",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Base para distinguir acerto, demonstração e confiabilidade.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-metodo",
+      "edicao": "enem-2026",
+      "topico": "filosofia-metodo",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Comparar argumentos sobre como demarcar e testar explicações científicas.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-paradigmas",
+      "edicao": "enem-2026",
+      "topico": "filosofia-paradigmas",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "A história de modelos científicos ajuda a discutir critérios de comparação.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-tecnica",
+      "edicao": "enem-2026",
+      "topico": "filosofia-tecnica",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h20",
+          "natureza": "interpretativa",
+          "motivo": "Selecionar argumentos sobre ganhos de eficiência e perda de autonomia nas transformações técnicas do trabalho industrial."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-5",
+      "tratamento": "desdobramento",
+      "justificativa": "Os efeitos das novas técnicas na produção permitem discutir quem decide sobre o trabalho."
+    },
+    {
+      "id": "enem-2026-filosofia-redes",
+      "edicao": "enem-2026",
+      "topico": "filosofia-redes",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h21",
+          "natureza": "interpretativa",
+          "motivo": "Identificar como meios digitais alteram a circulação de razões, o acesso à palavra e a exposição da vida privada."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-7",
+      "tratamento": "desdobramento",
+      "justificativa": "O impacto político das telecomunicações permite investigar condições para o debate público."
+    },
+    {
+      "id": "enem-2026-filosofia-arte",
+      "edicao": "enem-2026",
+      "topico": "filosofia-arte",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Conceitos para comparar explicações filosóficas das manifestações artísticas.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-gosto",
+      "edicao": "enem-2026",
+      "topico": "filosofia-gosto",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Exercício de justificação de juízos em contraste com prova lógica e agrado pessoal.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-filosofia-patrimonio",
+      "edicao": "enem-2026",
+      "topico": "filosofia-patrimonio",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h2",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como critérios de preservação de práticas e bens no Brasil participam da formação da memória coletiva."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Decisões de preservação permitem questionar quem define o que merece ser lembrado."
+    },
+    {
+      "id": "enem-2026-filosofia-industria",
+      "edicao": "enem-2026",
+      "topico": "filosofia-industria",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h4",
+          "natureza": "interpretativa",
+          "motivo": "Comparar a crítica à mercantilização da cultura e leituras que enfatizam a atividade do público em diferentes fontes."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-8",
+      "tratamento": "desdobramento",
+      "justificativa": "A transformação da produção cultural ocidental permite discutir efeitos na autonomia do público."
+    },
+    {
+      "id": "enem-2026-filosofia-africanas",
+      "edicao": "enem-2026",
+      "topico": "filosofia-africanas",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h4",
+          "natureza": "interpretativa",
+          "motivo": "Comparar interpretações de pessoa e comunidade em fontes africanas situadas e discutir quem pode formular uma tradição."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-5",
+      "tratamento": "desdobramento",
+      "justificativa": "As disputas sobre pessoa e tradição oferecem um recorte da história cultural de povos africanos."
+    },
+    {
+      "id": "enem-2026-filosofia-brasileiro",
+      "edicao": "enem-2026",
+      "topico": "filosofia-brasileiro",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h1",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar argumentos sobre voz, raça e autoridade intelectual em textos brasileiros situados nas lutas do movimento negro."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-6",
+      "tratamento": "desdobramento",
+      "justificativa": "Os textos interrogam a exclusão na própria narrativa da formação social brasileira."
+    },
+    {
+      "id": "enem-2026-filosofia-indigenas",
+      "edicao": "enem-2026",
+      "topico": "filosofia-indigenas",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h4",
+          "natureza": "interpretativa",
+          "motivo": "Comparar em fontes identificadas as críticas à separação entre humanidade e natureza na formação brasileira."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-7",
+      "tratamento": "desdobramento",
+      "justificativa": "Perspectivas indígenas sobre território interrogam pressupostos culturais da formação brasileira."
+    },
+    {
+      "id": "enem-2026-filosofia-natureza",
+      "edicao": "enem-2026",
+      "topico": "filosofia-natureza",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h27",
+          "natureza": "interpretativa",
+          "motivo": "Analisar justificações do uso privado e comum de recursos em sociedades e períodos distintos e seus efeitos no meio físico."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-1",
+      "tratamento": "desdobramento",
+      "justificativa": "A apropriação de recursos pode ser examinada pelos argumentos que legitimam acesso e restrição."
     }
   ],
   "materiais": [
@@ -63406,6 +64563,61 @@
       "id": "geografia-eixo-ambiente",
       "nome": "Impactos e políticas ambientais",
       "disciplina": "geografia"
+    },
+    {
+      "id": "filosofia-eixo-investigacao",
+      "nome": "Investigação e argumentação",
+      "disciplina": "filosofia"
+    },
+    {
+      "id": "filosofia-eixo-antiguidade",
+      "nome": "Filosofia antiga e vida pública",
+      "disciplina": "filosofia"
+    },
+    {
+      "id": "filosofia-eixo-medieval",
+      "nome": "Razão e fé no pensamento medieval",
+      "disciplina": "filosofia"
+    },
+    {
+      "id": "filosofia-eixo-modernidade",
+      "nome": "Conhecimento na modernidade",
+      "disciplina": "filosofia"
+    },
+    {
+      "id": "filosofia-eixo-contemporanea",
+      "nome": "Sujeito e crítica contemporânea",
+      "disciplina": "filosofia"
+    },
+    {
+      "id": "filosofia-eixo-etica",
+      "nome": "Ética e deliberação",
+      "disciplina": "filosofia"
+    },
+    {
+      "id": "filosofia-eixo-politica",
+      "nome": "Estado, democracia e legitimidade",
+      "disciplina": "filosofia"
+    },
+    {
+      "id": "filosofia-eixo-justica",
+      "nome": "Justiça e direitos",
+      "disciplina": "filosofia"
+    },
+    {
+      "id": "filosofia-eixo-ciencia",
+      "nome": "Epistemologia, ciência e técnica",
+      "disciplina": "filosofia"
+    },
+    {
+      "id": "filosofia-eixo-estetica",
+      "nome": "Estética e cultura",
+      "disciplina": "filosofia"
+    },
+    {
+      "id": "filosofia-eixo-pluralidade",
+      "nome": "Tradições filosóficas e perspectivas brasileiras",
+      "disciplina": "filosofia"
     }
   ]
 }

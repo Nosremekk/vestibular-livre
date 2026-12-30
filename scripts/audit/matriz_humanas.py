@@ -80,12 +80,20 @@ def markdown(roteiro, nome, slug, etapa):
                        "- Diálogo — " + " · ".join(t["interdisciplinaridade"]),
                        "- Reuso possível — " + t["possibilidade"]])
         for uso in t["reutilizacao"]:
-            linhas.append(f"- Material a verificar — {uso['material']}. {uso['motivo']}")
+            titulo = uso["nome"] + " · " if "nome" in uso else ""
+            linhas.append(f"- Material a verificar — {titulo}{uso['material']}. {uso['motivo']}")
         if t["ambiguidades"]:
             linhas.append("- Atenção — " + t["ambiguidades"])
         for o in t["objetos"]:
             tipo = "explícito" if o["tratamento"] == "explicito" else "desdobramento editorial"
             linhas.append(f"- {o['id']} ({tipo}) — {o['localizador']}. {o['nome']}.")
+            if o.get("justificativa"):
+                linhas.append("- Recorte — " + o["justificativa"])
+        if "complemento" in t:
+            extra = t["complemento"]
+            linhas.append(f"- Complemento do projeto — {extra['justificativa']} {extra['fonte']['localizador']}.")
+        for h in t.get("habilidades", []):
+            linhas.append(f"- Associação interpretativa — {h['id']}. {h['motivo']}")
         linhas.append("")
     return "\n".join(linhas)
 

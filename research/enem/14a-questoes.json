@@ -1,0 +1,1235 @@
+[
+  {
+    "id": "enem-2022-regular-dia1-azul-47",
+    "ano": 2022,
+    "numero": 47,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-47-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Interpretar a função política da linguagem na convivência.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Linguagem e deliberação sobre o justo",
+    "ambiguidade": "Distinguir argumento sobre comunidade política de descrição sociológica da convivência."
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-57",
+    "ano": 2022,
+    "numero": 57,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-57-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Reconhecer a disciplina dos corpos como mecanismo de poder.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Disciplina e produção de condutas",
+    "ambiguidade": "Verificar se basta reconhecer uma instituição ou se é preciso entender um mecanismo de poder."
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-71",
+    "ano": 2022,
+    "numero": 71,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-71-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Aplicar um princípio de legitimidade política a eleições.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Consentimento e autoridade nas eleições",
+    "ambiguidade": "Não confundir origem legítima e mera regularidade do processo eleitoral."
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-80",
+    "ano": 2022,
+    "numero": 80,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-80-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "C",
+    "disciplinas": [
+      "filosofia",
+      "historia"
+    ],
+    "motivoTriagem": "Vincular o ensino sofista da retórica à participação pública na pólis.",
+    "estadoNoCatalogo": "classificada",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Sofistas e educação para a deliberação",
+    "ambiguidade": "Separar o papel histórico da assembleia do critério de persuasão."
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-84",
+    "ano": 2022,
+    "numero": 84,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-84-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "C",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Comparar concepções da sensibilidade como fonte de saber.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Experiência e fonte do conhecimento",
+    "ambiguidade": "Comparar a função dos sentidos em cada tese antes de aplicar rótulos de escola."
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-86",
+    "ano": 2022,
+    "numero": 86,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-86-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "C",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Distinguir uma explicação filosófica da origem do cosmos.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Princípio explicativo da natureza",
+    "ambiguidade": "Não tomar a presença de uma narrativa cosmológica como prova de ruptura completa com o mito."
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-88",
+    "ano": 2022,
+    "numero": 88,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-88-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Reconhecer o domínio estoico das paixões.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Juízo e domínio das paixões",
+    "ambiguidade": "Distinguir governo das avaliações e ausência de sentimentos."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-52",
+    "ano": 2023,
+    "numero": 52,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-52-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Extrair uma consequência política da ética pedagógica.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Formação ética e autonomia política",
+    "ambiguidade": "Conferir se a conclusão exige teoria da educação ou princípio de ação coletiva."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-54",
+    "ano": 2023,
+    "numero": 54,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-54-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Contrapor concepções da relação mente-corpo.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Mente, corpo e identidade",
+    "ambiguidade": "Distinguir dualismo de uma simples comparação de funções."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-55",
+    "ano": 2023,
+    "numero": 55,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-55-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Interpretar o lazer segundo a crítica à indústria cultural.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Mercantilização do lazer",
+    "ambiguidade": "Separar o diagnóstico social do argumento sobre autonomia do público."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-57",
+    "ano": 2023,
+    "numero": 57,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-57-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Relacionar autonomia e perdão nas relações éticas.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Autonomia diante da ofensa",
+    "ambiguidade": "Examinar o sentido de perdão sem pressupor reconciliação ou obrigação moral."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-69",
+    "ano": 2023,
+    "numero": 69,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-69-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "sociologia",
+      "filosofia"
+    ],
+    "motivoTriagem": "Identificar violação de dignidade na perseguição às magistradas.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Dignidade e exclusão de mulheres da vida pública",
+    "ambiguidade": "Verificar se a análise é normativa ou se basta identificar desigualdade de gênero."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-79",
+    "ano": 2023,
+    "numero": 79,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-79-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Aplicar a noção existencialista de transcendência.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Projeto e transcendência na existência",
+    "ambiguidade": "Não assumir significado religioso de transcendência."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-81",
+    "ano": 2023,
+    "numero": 81,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-81-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Identificar a gestão diferencial das ilegalidades em Foucault.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Gestão dos ilegalismos e exercício do poder",
+    "ambiguidade": "Conferir se o recorte disciplinar explica a seletividade penal ou se há lacuna."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-88",
+    "ano": 2023,
+    "numero": 88,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-88-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Avaliar práticas comerciais segundo critérios morais de competição.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Justificação de normas de concorrência",
+    "ambiguidade": "Distinguir juízo ético de regra econômica ou proibição jurídica."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-90",
+    "ano": 2023,
+    "numero": 90,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-90-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Reconhecer a persuasão como objetivo do discurso sofístico.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Retórica e convencimento",
+    "ambiguidade": "Examinar o fim do discurso sem inferir falsidade da tese."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-54",
+    "ano": 2024,
+    "numero": 54,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-54-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Identificar injustiça no reconhecimento de sujeitos como produtores de saber.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Autoridade para conhecer e injustiça epistêmica",
+    "ambiguidade": "Distinguir credibilidade desigual e mero desacordo sobre evidências."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-55",
+    "ano": 2024,
+    "numero": 55,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-55-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Reconhecer dualismo na separação entre alma e corpo.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Alma, corpo e substância",
+    "ambiguidade": "Evitar projetar dualismo cartesiano em toda oposição entre alma e corpo."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-58",
+    "ano": 2024,
+    "numero": 58,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-58-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Interpretar a aquisição da virtude na ética aristotélica.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Hábito e formação do caráter",
+    "ambiguidade": "Distinguir aquisição de disposições e decisão em um caso singular."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-61",
+    "ano": 2024,
+    "numero": 61,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-61-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Identificar o problema existencial da finitude.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Finitude e sentido da existência",
+    "ambiguidade": "Conferir se a leitura exige uma teoria específica da morte além da liberdade situada."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-62",
+    "ano": 2024,
+    "numero": 62,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-62-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Comparar a função da linguagem em teorias do conhecimento.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Linguagem e possibilidade de conhecer",
+    "ambiguidade": "Comparar a função cognitiva da linguagem sem pressupor a mesma tradição nos dois textos."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-69",
+    "ano": 2024,
+    "numero": 69,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-69-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "C",
+    "disciplinas": [
+      "historia",
+      "filosofia"
+    ],
+    "motivoTriagem": "Contextualizar a reivindicação do papel social das mulheres no debate setecentista sobre direitos.",
+    "estadoNoCatalogo": "classificada",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Universalidade dos direitos e exclusão política",
+    "ambiguidade": "Distinguir localização histórica da reivindicação e crítica de uma contradição normativa."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-72",
+    "ano": 2024,
+    "numero": 72,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-72-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Identificar o princípio ético do cuidado nas relações interpessoais.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Ética do cuidado e reconhecimento do outro",
+    "ambiguidade": "Verificar se exige uma abordagem própria do cuidado, sem reduzir a bioética ou virtude."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-76",
+    "ano": 2024,
+    "numero": 76,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-76-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Identificar multiplicidade de conexões como traço do rizoma.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Multiplicidade e organização do pensamento",
+    "ambiguidade": "Rizoma pode exigir vocabulário específico sem equivalente no recorte atual."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-78",
+    "ano": 2024,
+    "numero": 78,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-78-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Vincular a regra moral à exigência de universalização.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Universalização da máxima",
+    "ambiguidade": "Não tomar aceitação majoritária por validade universal."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-82",
+    "ano": 2024,
+    "numero": 82,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-82-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "C",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Identificar a passagem indutiva de casos a generalizações.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Justificação indutiva",
+    "ambiguidade": "Verificar se o núcleo é reconhecer a inferência ou discutir seus limites epistêmicos."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-87",
+    "ano": 2024,
+    "numero": 87,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-87-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Deduzir o fundamento popular da autoridade democrática.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Povo e legitimidade do poder",
+    "ambiguidade": "Distinguir titularidade da soberania e modo de representação."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-48",
+    "ano": 2025,
+    "numero": 48,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-48-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Reconhecer a crítica filosófica à retórica persuasiva.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Crítica da persuasão",
+    "ambiguidade": "Examinar a diferença entre persuadir e justificar sem homogeneizar a sofística."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-50",
+    "ano": 2025,
+    "numero": 50,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-50-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Distinguir legalidade e justiça na desobediência civil.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Resistência a uma lei injusta",
+    "ambiguidade": "Conferir o fundamento da desobediência civil sem equipará-la a toda resistência."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-55",
+    "ano": 2025,
+    "numero": 55,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-55-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Identificar a dispersão das técnicas disciplinares.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Poder disciplinar fora da instituição fechada",
+    "ambiguidade": "Distinguir disseminação de práticas e simples centralização do poder."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-60",
+    "ano": 2025,
+    "numero": 60,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-60-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Articular ética e interesse econômico.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Critérios morais da ação econômica",
+    "ambiguidade": "Não deduzir uma escola ética do simples apelo ao interesse."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-61",
+    "ano": 2025,
+    "numero": 61,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-61-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Distinguir regimes clássicos segundo a titularidade do poder.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Quem governa e em benefício de quem",
+    "ambiguidade": "Verificar se a chave é número de governantes ou finalidade do regime."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-62",
+    "ano": 2025,
+    "numero": 62,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-62-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Identificar na utopia uma crítica das possibilidades sociais.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Utopia e crítica da sociedade",
+    "ambiguidade": "Separar imaginação normativa e explicação de processos sociais."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-65",
+    "ano": 2025,
+    "numero": 65,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-65-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "C",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Identificar a motivação altruísta na reflexão ética.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Altruísmo e motivo da ação",
+    "ambiguidade": "Distinguir intenção altruísta e cálculo das consequências."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-66",
+    "ano": 2025,
+    "numero": 66,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-66-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Reconhecer o diagnóstico de integração unidimensional na sociedade industrial.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Crítica da integração industrial",
+    "ambiguidade": "Verificar a especificidade da unidimensionalidade sem reduzi-la à cultura de massa."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-72",
+    "ano": 2025,
+    "numero": 72,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-72-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Distinguir o papel dos opostos no pensamento de Heráclito.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Oposição, unidade e devir",
+    "ambiguidade": "Evitar retroprojetar a dialética moderna em Heráclito."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-76",
+    "ano": 2025,
+    "numero": 76,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-76-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "C",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Interpretar o caráter convencional da fundamentação dos direitos.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Convenção e fundamento de direitos",
+    "ambiguidade": "Distinguir origem convencional e ausência de justificação."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-79",
+    "ano": 2025,
+    "numero": 79,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-79-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Identificar a relação instrumental entre pena e felicidade.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Utilidade social da pena",
+    "ambiguidade": "Avaliar se a razão apresentada é preventiva ou retributiva."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-82",
+    "ano": 2025,
+    "numero": 82,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-82-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Relacionar virtude e governo na cidade platônica.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Virtude e legitimidade do governante",
+    "ambiguidade": "Distinguir justiça na cidade e excelência de um indivíduo."
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-48",
+    "ano": 2026,
+    "numero": 48,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        20,
+        21
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-48-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "C",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Identificar a investigação pré-socrática da natureza.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Natureza e busca de princípios",
+    "ambiguidade": "Evitar atribuir a todos os primeiros pensadores a mesma resposta."
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-51",
+    "ano": 2026,
+    "numero": 51,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-51-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Comparar justificações contratualistas da soberania.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Pacto e justificação da soberania",
+    "ambiguidade": "Comparar as funções do consentimento antes de identificar os autores."
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-54",
+    "ano": 2026,
+    "numero": 54,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-54-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Inferir a função ética da sátira na censura a autoridades.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Sátira como crítica moral do poder",
+    "ambiguidade": "Pode exigir análise de recurso literário em vez de teoria estética."
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-59",
+    "ano": 2026,
+    "numero": 59,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-59-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "C",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Reconhecer a orientação prática da ética helenística.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Filosofia como prática de vida",
+    "ambiguidade": "Distinguir fim comum e meios particulares de cada escola."
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-69",
+    "ano": 2026,
+    "numero": 69,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-69-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "historia",
+      "filosofia"
+    ],
+    "motivoTriagem": "Interpretar o testemunho de perseguição nazista como elaboração da culpa e da responsabilidade moral.",
+    "estadoNoCatalogo": "classificada",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Culpa, testemunho e responsabilidade",
+    "ambiguidade": "O contexto da perseguição nazista não basta para atribuir uma teoria da culpa."
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-71",
+    "ano": 2026,
+    "numero": 71,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-71-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Reconhecer a liberdade pressuposta pelo conflito moral.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Conflito moral e possibilidade de escolha",
+    "ambiguidade": "Distinguir liberdade pressuposta e prova de liberdade metafísica."
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-77",
+    "ano": 2026,
+    "numero": 77,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-77-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "filosofia"
+    ],
+    "motivoTriagem": "Relacionar escolha voluntária e responsabilidade em Aristóteles.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Voluntariedade e imputação",
+    "ambiguidade": "Separar intenção, ignorância e coerção antes de avaliar responsabilidade."
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-85",
+    "ano": 2026,
+    "numero": 85,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-85-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "filosofia",
+      "geografia"
+    ],
+    "motivoTriagem": "Interpretar a racionalização da experiência de morar na cidade.",
+    "estadoNoCatalogo": "pendente",
+    "revisaoFilosofia": "pendente",
+    "relacaoPossivel": "Racionalização do habitar e experiência urbana",
+    "ambiguidade": "Distinguir organização do espaço e crítica filosófica da racionalização. A triagem espacial ficou pendente."
+  }
+]
