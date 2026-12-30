@@ -112,9 +112,11 @@ A [avaliação 13C](../research/enem/13c-materiais.md) registra o que foi possí
 
 ## Filosofia e leitura de argumentos
 
-Para cada associação da [pesquisa 14B](../research/enem/14a-topicos.md), indique a passagem, descrição ou capítulo que sustenta o escopo. Registre o problema, uma tese e as razões apresentadas. Se apenas o título estiver disponível, mantenha a dúvida sobre profundidade. A identificação da publicação não comprova reprodução, gratuidade atual nem revisão integral.
+Para cada associação da [pesquisa 14B](../research/enem/14b-candidatas-filosofia.json), indique a passagem, descrição ou capítulo que sustenta o escopo. Registre o problema, uma tese e as razões apresentadas. Se apenas o título estiver disponível, mantenha a dúvida sobre profundidade. A identificação da publicação não comprova reprodução, gratuidade atual nem revisão integral.
 
 - Situar a obra, o período e o interlocutor. Registrar edição, tradução e página ou divisão da obra quando houver citação. Distinguir paráfrase, citação, personagem e autor. Não apresentar uma frase sem fonte como prova de uma posição.
 - Verificar se a aula distingue opinião, premissas, conclusão e objeções. Expor uma teoria não equivale a aderir a ela. Avaliar a fidelidade da exposição pelo argumento reconstruído, independentemente da preferência do apresentador.
 - Identificar leituras concorrentes e o que as fontes sustentam. Explicitar disputas relevantes, como a função da catarse, sem conferir igual peso a leituras sem evidência. Evitar a uniformização de tradições culturais e conceitos anacrônicos.
 - Recusar simplificações que alterem uma tese, como reduzir estoicismo a ausência de sentimentos ou falseabilidade a falsidade. Restringir uma associação a um capítulo documentado quando o restante da aula não atender ao objetivo. Registrar dúvidas antes de propor uma aula principal.
+
+Os [pareceres 14C](../research/enem/14c-materiais.md) separam o papel didático da aula da suficiência do conjunto. Ao reavaliar uma publicação indexada, verificar o argumento na fala ou na transcrição, registrar a fonte e eventuais marcas temporais e rever a prioridade. A indicação externa de um objetivo de busca não prova que o vídeo o desenvolve.

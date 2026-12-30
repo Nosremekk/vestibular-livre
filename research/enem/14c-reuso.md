@@ -34,3 +34,7 @@ zdNuzFRIL0A | historia-video-7a644e757a4652494c3041 | aprovada | Contextualiza m
 UdcKVhu_ilk | historia-video-5564634b5668755f696c6b | aprovada | Fornece o contexto brasileiro para avaliar instrumentos de inclusão.
 sjc3rOj_Z9A | historia-video-736a6333724f6a5f5a3941 | rejeitada | O tráfico atlântico isolado não cobre o confronto de argumentos sobre resistência na América.
 GcwVREEWkn8 | historia-video-47637756524545576b6e38 | rejeitada | O panorama de diversidade duplica o recorte introdutório sem critério adicional demonstrado.
+
+As 18 hipóteses da 14A e as sete coincidências da 14B têm duas seleções em comum (assembleia ateniense e ações afirmativas). Seis usos da primeira tabela e quatro da segunda resultam em oito publicações distintas. Todas entram como complementos. Os vínculos anteriores continuam ativos, inclusive nos três casos recusados aqui.
+
+O cruzamento considerou o ID em URLs diretas, alternativas e referências documentadas nas pesquisas anteriores. O ID `bmr1Txq1fj4` aparece na pesquisa de História sem publicação no catálogo. A hipótese foi rejeitada também aqui. Não se identificou outro vídeo publicado em duplicidade pelos endereços disponíveis. Redirecionamentos e incorporações externas sem ID documentado ainda podem ocultar equivalências.

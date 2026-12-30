@@ -54,7 +54,7 @@ O [complemento 10C.1](../research/enem/10c1-fontes.json) preserva a decisão ant
 
 ## Materiais
 
-Os artigos são leituras independentes. Registre a publicação original e o método de leitura, sem estado de reprodução. Somente vídeos e playlists entram no parecer de suficiência audiovisual.
+Artigos e PDFs externos são leituras independentes. Registre a publicação original e o método de leitura, sem estado de reprodução. Somente vídeos e playlists entram no parecer de suficiência audiovisual.
 
 Cada registro tem `id`, `nome` da publicação, `tipo`, `autor` (pessoa, canal ou instituição), `endereco`, `direitos`, bloco de `verificacao` e `associacoes`. Informe `fonte` quando houver documento oficial. O endereço admite HTTP(S) ou caminho relativo de PDF sob o acervo. Para `videoaula` e `playlist`, exija `plataforma` e link HTTPS para a publicação. Endereços são únicos, sem credenciais. Fragmentos que identificam aulas diferentes no mesmo módulo são significativos. A apresentação em nova aba é definida pela interface. Mantenha a autoria de cada registro mesmo quando a página agrupar autores iguais.
 
@@ -149,3 +149,5 @@ O [roteiro 14A](../research/enem/14a-topicos.json) conserva a estrutura do rotei
 O [esquema de retorno](../research/enem/14a-candidatas.schema.json) reserva o prefixo `filosofia-`. Conferir a existência dos tópicos e a correspondência de `youtubeId` com a URL, evitando repetir o mesmo vídeo. Usar `null` para autoria nominal ou instituição desconhecida e uma lista vazia de capítulos na ausência de marcadores documentados. Cada início é medido em segundos na associação.
 
 A [fila 14A](../research/enem/14a-questoes.json) é um retrato anterior à classificação de Filosofia. `fonte` e `fonteGabarito` localizam prova e chave no catálogo. `estadoNoCatalogo` e `revisaoFilosofia` são independentes. `relacaoPossivel` e `ambiguidade` orientam a análise posterior e não alimentam os filtros.
+
+Nos [pareceres 14D](../research/enem/14d-questoes.json) vale a mesma distinção entre tema local e global da 13D. A pendência de um recorte não apaga temas das demais disciplinas. Em [14C](../research/enem/14c-decisoes.json), `coincidencia` identifica um registro preexistente mesmo se rejeitado para o novo recorte. Só uma decisão aprovada preenche `material`.

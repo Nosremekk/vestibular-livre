@@ -4,11 +4,11 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 ## Beta v0.1.0-beta.1
 
-O ENEM tem currículos de Matemática, Física, Química, Biologia, História, Geografia e Filosofia. As seis primeiras oferecem prática nos tópicos com questões classificadas. A revisão audiovisual permanece pendente. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
+O ENEM tem currículos de Matemática, Física, Química, Biologia, História, Geografia e Filosofia. As sete oferecem prática nos tópicos com questões classificadas. A revisão audiovisual permanece pendente. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
 
 ## Estado do projeto
 
-[Filosofia do ENEM 2026](research/enem/filosofia-2026.md) está disponível em `/enem/filosofia/` com 53 tópicos em 11 eixos e progresso local. A [Etapa 14A](docs/reports/14a-filosofia.md) prepara a pesquisa externa com [roteiro](research/enem/14a-topicos.md), [JSON](research/enem/14a-topicos.json) e [esquema de candidatas](research/enem/14a-candidatas.schema.json). Aulas e questões da disciplina aguardam revisão.
+[Filosofia do ENEM 2026](research/enem/filosofia-2026.md) está disponível em `/enem/filosofia/` com 53 tópicos em 11 eixos e progresso local. A [consolidação de Filosofia](docs/reports/14cde-filosofia.md) reúne 118 vídeos, seis leituras e quatro listas referenciais. Há 36 questões principais e três compartilhadas com História. Os [pareceres por tópico](research/enem/14c-materiais.md) distinguem as sugestões de início das lacunas de conteúdo.
 
 [Geografia do ENEM 2026](research/enem/geografia-2026.md) está disponível em `/enem/geografia/` com 16 eixos, 83 tópicos e progresso local. As 36 unidades vinculadas incluem as cinco que faltavam para cobrir as 48 de Humanas. Consulte o [relatório 13A](docs/reports/13a-geografia.md), o [roteiro de pesquisa](research/enem/13a-topicos.md), o [JSON](research/enem/13a-topicos.json) e o [esquema de candidatas](research/enem/13a-candidatas.schema.json). A [consolidação](docs/reports/13cde-geografia.md) reúne [166 vídeos e 13 leituras](research/enem/13c-materiais.md). Há 68 [questões com tema principal](research/enem/13d-distribuicao.md), mais dez compartilhadas com História ao incluir secundários, e [cinco listas referenciais](docs/reports/13e-listas-geografia.md).
 
@@ -26,7 +26,7 @@ A [auditoria de Matemática do ENEM 2026](research/enem/2026.md) mapeou as 33 un
 
 O [índice de questões de Matemática](research/enem/questoes.md) localiza 225 itens das provas regulares do ENEM de 2022 a 2026. Há 224 classificações editoriais e uma pendência. Os gabaritos registram quatro anulações. São 220 questões elegíveis de Matemática.
 
-A [triagem de Natureza](research/enem/09c-distribuicao.md) abrange 225 itens das mesmas provas. Há 75 elegíveis com tema principal de Física, 67 de [Química](research/enem/10d-questoes.md) e 71 de [Biologia](docs/reports/11d-questoes-biologia.md). Em **Mais filtros**, marque **Incluir tópicos secundários** para incluir também questões com outro tema principal. Das 675 questões catalogadas, **Listas** oferece 577 questões únicas para prática e 27 PDFs referenciais de oito questões. Os links abrem os cadernos oficiais na página indicada. Consulte a [metodologia](docs/QUESTION_CURATION.md).
+A [triagem de Natureza](research/enem/09c-distribuicao.md) abrange 225 itens das mesmas provas. Há 75 elegíveis com tema principal de Física, 67 de [Química](research/enem/10d-questoes.md) e 71 de [Biologia](docs/reports/11d-questoes-biologia.md). Em **Mais filtros**, marque **Incluir tópicos secundários** para incluir também questões com outro tema principal. Das 675 questões catalogadas, **Listas** oferece 613 questões únicas para prática e 31 PDFs referenciais de oito questões. Os links abrem os cadernos oficiais na página indicada. Consulte a [metodologia](docs/QUESTION_CURATION.md).
 
 A [curadoria de videoaulas de Matemática](docs/reports/08d-curadoria-matematica.md) reúne 181 publicações para os 61 tópicos. Há 59 tópicos com indicação principal e dois apenas com complemento. Pelas descrições institucionais, a suficiência é prevista em 54 tópicos e parcial em sete. A reprodução e a revisão integral das aulas ainda estão pendentes.
 
