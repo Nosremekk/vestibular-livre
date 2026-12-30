@@ -107,3 +107,5 @@ Canais oficiais para a verificação futura, sem ingestão automática de dados 
 - [ONU](https://data.un.org/) e [Banco Mundial](https://data.worldbank.org/) para comparações internacionais. Conferir definição de país, cobertura e datas. Para geopolítica, consultar os [documentos da ONU](https://docs.un.org/) e datar resoluções e acordos.
 
 Se o conceito continua válido e o dado envelheceu, delimite o exemplo no parecer. Se a conclusão depende de um dado apresentado como atual e já superado, suspenda a indicação até revisão. Registrar a decisão na pesquisa e reaplicar os mesmos critérios aos capítulos reaproveitados.
+
+A [avaliação 13C](../research/enem/13c-materiais.md) registra o que foi possível inferir sobre cada conjunto e o que precisa de conferência. Um vídeo pode ser aproveitado em outro recorte sem alterar a proposta original. Documente o vínculo adicional e preserve o ID da publicação, como no [caso da cidade industrial](../research/enem/13c-reuso.md). Uma leitura sem vídeo não recebe parecer de suficiência audiovisual.
