@@ -79,4 +79,8 @@ A [curadoria parcial](reports/11c-curadoria-biologia.md) avaliou 12 possibilidad
 
 ## 13A — Currículo de Geografia
 
-[A auditoria](reports/13a-geografia.md) organizou 83 tópicos em 16 eixos. História e Geografia compartilham 31 unidades e juntas mapeiam as 48 unidades de Humanas. Os [80 itens da triagem](../research/enem/13a-questoes.json) aguardam classificação em Geografia. A próxima pesquisa externa usará o [roteiro 13A](../research/enem/13a-topicos.md) e os [critérios de atualização](RESOURCE_CURATION.md#geografia-e-dados-variáveis).
+[A auditoria](reports/13a-geografia.md) organizou 83 tópicos em 16 eixos. História e Geografia compartilham 31 unidades e juntas mapeiam as 48 unidades de Humanas. A [fila original de 80 itens](../research/enem/13a-questoes.json) registra a situação anterior à revisão. A pesquisa externa tomou como referência o [roteiro 13A](../research/enem/13a-topicos.md) e os [critérios de atualização](RESOURCE_CURATION.md#geografia-e-dados-variáveis).
+
+## 13B a 13E — Curadoria, questões e listas de Geografia
+
+A [consolidação](reports/13cde-geografia.md) incorpora a pesquisa externa com 81 tópicos com vídeo, dois com leitura apenas e cinco novas listas. Das 80 questões revistas, 78 têm vínculo geográfico, incluindo dez compartilhadas com História. Permanecem duas pendências de classificação, 22 candidatas em análise e a conferência audiovisual. Revisar indicadores datados antes de atualizar exemplos. A cidade industrial em História recebeu três complementos e mantém suficiência parcial.

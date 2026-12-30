@@ -40,7 +40,13 @@ test('cada parecer reconcilia a candidata, todos os vínculos e uma única publi
     assert.ok(d.associacoes.every(a => a.motivo.trim() && ['aprovada', 'pendente', 'rejeitada'].includes(a.decisao)))
     const aceitas = d.associacoes.filter(a => a.decisao === 'aprovada')
     const aulas = catalogo.materiais.filter(m => m.endereco === v.urlOficial)
-    assert.equal(aulas.length, aceitas.length ? 1 : 0)
+    // A pesquisa 13B trouxe outro recorte ou evidência para três IDs fora da seleção 12C.
+    const retomada = ['gsxN0CNxIOk', 'j2btPAQEfA4', 'jyf44-qo4p4'].includes(v.youtubeId)
+    assert.equal(aulas.length, aceitas.length || retomada ? 1 : 0)
+    if (retomada) {
+      assert.equal(aceitas.length, 0)
+      assert.ok(aulas[0].id.startsWith('geografia-video-'))
+    }
     if (!aceitas.length) {
       assert.equal(d.material, null)
       assert.equal(d.decisao, d.associacoes[0].decisao)
@@ -54,7 +60,9 @@ test('cada parecer reconcilia a candidata, todos os vínculos e uma única publi
       data: v.dataPesquisa, metodo: 'referencia-externa',
       publicacao: 'documentada-externamente', reproducao: 'pendente',
     })
-    assert.deepEqual(aula.associacoes, aceitas.map(a => ({
+    const originais = aula.associacoes.filter(a =>
+      !a.topico.startsWith('geografia-') && a.topico !== 'historia-cidade-industrial')
+    assert.deepEqual(originais, aceitas.map(a => ({
       topico: a.topico, prioridade: 'prioridade' in a ? a.prioridade : undefined, justificativa: a.motivo,
     })))
   }
@@ -68,10 +76,10 @@ test('separa presença, prioridade e suficiência em História', () => {
     const itens = materiaisDoTopico(catalogo, id)
     const videos = itens.filter(m => m.tipo === 'videoaula')
     const parecer = catalogo.revisoesMateriais.find(r => r.id === id)
-    if (!videos.length) {
-      assert.equal(id, 'historia-cidade-industrial')
-      assert.equal(parecer, undefined)
-      continue
+    assert.ok(videos.length)
+    if (id === 'historia-cidade-industrial') {
+      assert.equal(videos.length, 3)
+      assert.equal(parecer?.suficiencia, 'parcial')
     }
     comVideo.push(id)
     assert.ok(parecer && ['prevista', 'parcial'].includes(parecer.suficiencia))
@@ -80,7 +88,7 @@ test('separa presença, prioridade e suficiência em História', () => {
     assert.ok(aulas.length <= 1)
     if (aulas.length) principais.push(id)
   }
-  assert.equal(comVideo.length, 99)
+  assert.equal(comVideo.length, 100)
   assert.equal(principais.length, 70)
   assert.equal(previstos.length, 3)
 })

@@ -1,0 +1,3261 @@
+[
+  {
+    "youtubeId": "w-UJkhYNB4E",
+    "material": "geografia-video-772d554a6b68594e423445",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-mapas",
+        "decisao": "aprovada",
+        "motivo": "Os elementos da carta dão uma entrada para interpretar sua simbologia.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "Avci8BH2KAc",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-mapas",
+        "decisao": "rejeitada",
+        "motivo": "Repete tipos e elementos sem indicar aplicação adicional."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "tFDiM_gWgQ0",
+    "material": "geografia-video-744644694d5f6757675130",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-coordenadas",
+        "decisao": "aprovada",
+        "motivo": "A prática de cálculo aplica a longitude à hora civil dentro e fora do Brasil.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "Kpfx3iRZB9s",
+    "material": "geografia-video-4b7066783369525a423973",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-coordenadas",
+        "decisao": "aprovada",
+        "motivo": "A introdução articula o sistema de localização e a divisão em fusos.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "IuyVNLQsN08",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-coordenadas",
+        "decisao": "rejeitada",
+        "motivo": "Mesma combinação, sem aplicação distinta documentada."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "SrAjhOycwUY",
+    "material": "geografia-video-5372416a684f7963775559",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-escala",
+        "decisao": "aprovada",
+        "motivo": "O cálculo é a operação central para obter distâncias no terreno.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "le36vtIZW-w",
+    "material": "geografia-video-6c6533367674495a572d77",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-escala",
+        "decisao": "aprovada",
+        "motivo": "A revisão aproxima o conceito do contexto da prova.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "8YJmJUha05k",
+    "material": "geografia-video-38594a6d4a55686130356b",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-escala",
+        "decisao": "aprovada",
+        "motivo": "A ligação com a legenda ajuda a localizar a escala na carta.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "BS0WwlVoZqQ",
+    "material": "geografia-video-42533057776c566f5a7151",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-tematicos",
+        "decisao": "aprovada",
+        "motivo": "O recorte brasileiro situa a leitura de fenômenos espacializados.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "OsJSzGQ4iP4",
+    "material": "geografia-video-4f734a537a475134695034",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-tematicos",
+        "decisao": "aprovada",
+        "motivo": "As isolinhas oferecem um tipo específico de representação para praticar.",
+        "prioridade": "resolucao"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "bxH4TwvcdMY",
+    "material": "geografia-video-6278483454777663644d59",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-projecoes",
+        "decisao": "aprovada",
+        "motivo": "A apresentação geral situa a passagem da superfície curva ao plano.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "IAoxeHXo1IU",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-projecoes",
+        "decisao": "rejeitada",
+        "motivo": "Resumo repete a introdução sem detalhar propriedades."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "J7xYKlzq00g",
+    "material": "geografia-video-4a3778594b6c7a71303067",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-projecoes",
+        "decisao": "aprovada",
+        "motivo": "A comparação entre Mercator e Peters permite exercitar a leitura de distorções.",
+        "prioridade": "resolucao"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "mAvqZw_TTXQ",
+    "material": "geografia-video-6d4176715a775f54545851",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-tecnologias",
+        "decisao": "aprovada",
+        "motivo": "Conceitos e usos introduzem a finalidade das ferramentas.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "0pJk0YeIJaA",
+    "material": "geografia-video-30704a6b305965494a6141",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-tecnologias",
+        "decisao": "aprovada",
+        "motivo": "O recorte escolar distingue posicionamento e mapas digitais.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "7Fq2fxTuKOE",
+    "material": "geografia-video-37467132667854754b4f45",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-tecnologias",
+        "decisao": "aprovada",
+        "motivo": "A introdução ao SIG ajuda a separar análise espacial de aquisição de imagens.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "dqRxySeFqrI",
+    "material": "geografia-video-6471527879536546717249",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-imagens",
+        "decisao": "aprovada",
+        "motivo": "Os exemplos Landsat e CBERS situam as plataformas de observação.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "eq4aLMffP9g",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-imagens",
+        "decisao": "pendente",
+        "motivo": "Aula universitária sem nível de entrada ou exemplo documentado."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "VxjwsZKULpU",
+    "material": "geografia-video-56786a77735a4b554c7055",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-imagens",
+        "decisao": "aprovada",
+        "motivo": "A aula de ensino médio oferece outra entrada pelas técnicas de aquisição.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "PfzEgS_mKfE",
+    "material": "geografia-video-50667a4567535f6d4b6645",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-lugar",
+        "decisao": "aprovada",
+        "motivo": "O contraste entre categorias evita confundir paisagem com lugar vivido.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "uWa2WLOveaQ",
+    "material": "geografia-video-75576132574c4f76656151",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-lugar",
+        "decisao": "aprovada",
+        "motivo": "O espaço geográfico oferece uma segunda chave de comparação dos conceitos.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "MesePCOjq3E",
+    "material": "geografia-video-4d65736550434f6a713345",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-patrimonio",
+        "decisao": "aprovada",
+        "motivo": "A distinção entre bens e práticas sustenta o reconhecimento do patrimônio.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "xbiRpzqeGZw",
+    "material": "geografia-video-78626952707a7165475a77",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-patrimonio",
+        "decisao": "aprovada",
+        "motivo": "O Iphan oferece o recorte específico das práticas culturais imateriais.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "Mt4i4IfVzCw",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-patrimonio",
+        "decisao": "rejeitada",
+        "motivo": "Distinção introdutória já contemplada e sem recorte local adicional."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "eurF09fOrDA",
+    "material": "geografia-video-657572463039664f724441",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-indigenas",
+        "decisao": "aprovada",
+        "motivo": "A demarcação situa o problema do reconhecimento jurídico.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "zE2dpu8G_UM",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-indigenas",
+        "decisao": "pendente",
+        "motivo": "Reportagem sem data de referência da situação territorial descrita."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "9JOZK3jZz0A",
+    "material": "geografia-video-394a4f5a4b336a5a7a3041",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-indigenas",
+        "decisao": "aprovada",
+        "motivo": "A aula escolar introduz a dimensão territorial dos direitos indígenas.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "mKCIieGMOs0",
+    "material": "geografia-video-6d4b43496965474d4f7330",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-quilombos",
+        "decisao": "aprovada",
+        "motivo": "O exemplo fluminense permite situar comunidades em um território concreto.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "iHb8yaldkMU",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-quilombos",
+        "decisao": "pendente",
+        "motivo": "A abordagem histórica não especifica o vínculo coletivo com a terra."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "cj0QNyvvRa0",
+    "material": "geografia-video-636a30514e797676526130",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-quilombos",
+        "decisao": "aprovada",
+        "motivo": "A resolução aplica a noção de território quilombola a uma questão de 2019.",
+        "prioridade": "resolucao"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "vhPMsVqoj1M",
+    "material": "geografia-video-7668504d7356716f6a314d",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-formacao",
+        "decisao": "aprovada",
+        "motivo": "O foco territorial orienta a leitura da ocupação do Brasil.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "uyQCN3QPZuA",
+    "material": "geografia-video-757951434e3351505a7541",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-formacao",
+        "decisao": "aprovada",
+        "motivo": "A apresentação escolar oferece uma retomada em nível introdutório.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "BAVJCRbnAW0",
+    "material": "geografia-video-4241564a4352626e415730",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-exportacao",
+        "decisao": "aprovada",
+        "motivo": "A formação espacial oferece contexto para a ocupação por atividades produtivas.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "NKNpRh_gyu0",
+    "material": "geografia-video-4e4b4e7052685f67797530",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-exportacao",
+        "decisao": "aprovada",
+        "motivo": "Os ciclos econômicos ligam expansão do território e produção para exportação.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "Y5yMCH7wdIA",
+    "material": "geografia-video-5935794d43483777644941",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-regioes",
+        "decisao": "aprovada",
+        "motivo": "O plural das regionalizações permite discutir critérios de divisão.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "03SotQXWZ3s",
+    "material": "historia-video-3033536f745158575a3373",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-regioes",
+        "decisao": "aprovada",
+        "motivo": "Macrorregiões e Quatro Brasis permitem comparar duas divisões do território.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "OzsYIHtvC-I",
+    "material": "geografia-video-4f7a735949487476432d49",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-regioes",
+        "decisao": "aprovada",
+        "motivo": "Os exercícios permitem aplicar os critérios a recortes brasileiros.",
+        "prioridade": "resolucao"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "PFc7jwb_5hA",
+    "material": "geografia-video-504663376a77625f356841",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-desigualdades",
+        "decisao": "aprovada",
+        "motivo": "O contraste regional brasileiro é a escala central do tópico.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "eJEBPpix4l4",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-desigualdades",
+        "decisao": "rejeitada",
+        "motivo": "Repete o recorte nacional sem distinguir indicadores ou escalas."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "kIr7aBfyPx0",
+    "material": "geografia-video-6b49723761426679507830",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-politicas",
+        "decisao": "aprovada",
+        "motivo": "O título indica diretamente a intervenção do Estado na organização territorial.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "0K3t7Kfo7RY",
+    "material": "geografia-video-304b3374374b666f375259",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-populacao",
+        "decisao": "aprovada",
+        "motivo": "O panorama demográfico é a base para ler mudanças populacionais.",
+        "prioridade": "principal"
+      },
+      {
+        "topico": "geografia-transicao",
+        "decisao": "aprovada",
+        "motivo": "Situar a transição no conjunto dos conceitos demográficos.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "pQbVa6mO8kI",
+    "material": "geografia-video-7051625661366d4f386b49",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-populacao",
+        "decisao": "aprovada",
+        "motivo": "A transição fornece contexto para comparar ritmos de crescimento.",
+        "prioridade": "alternativa"
+      },
+      {
+        "topico": "geografia-transicao",
+        "decisao": "aprovada",
+        "motivo": "O recorte identifica a passagem entre regimes demográficos.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "jQi60dgl5BE",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-transicao",
+        "decisao": "rejeitada",
+        "motivo": "Não há indicação de leitura de pirâmides que diferencie a revisão da introdução."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "8eX1EkICOf8",
+    "material": "historia-video-38655831456b49434f6638",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-migracoes",
+        "decisao": "aprovada",
+        "motivo": "O enfoque brasileiro permite situar deslocamentos entre regiões do país.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "SfIZYAivzHo",
+    "material": "geografia-video-5366495a594169767a486f",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-migracoes",
+        "decisao": "aprovada",
+        "motivo": "A seleção de movimentos populacionais oferece outro percurso pelo caso nacional.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "uoTYVEYdmO4",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-migracoes",
+        "decisao": "pendente",
+        "motivo": "Parte inicial sem delimitação dos movimentos históricos examinados."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "_qBByDn41Nw",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-exodo",
+        "decisao": "pendente",
+        "motivo": "Movimentos em geral não identificam êxodo ou retorno."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "y2Uc5AEsT_w",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-exodo",
+        "decisao": "pendente",
+        "motivo": "A descrição não explicita as duas trajetórias nem redistribuição de empregos."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "htCYSY11Zk0",
+    "material": "geografia-video-68744359535931315a6b30",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-refugio",
+        "decisao": "aprovada",
+        "motivo": "Os fatores de migração ajudam a distinguir motivações de deslocamento.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "2fi0fhTzZOQ",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-refugio",
+        "decisao": "pendente",
+        "motivo": "O recorte regional não permite identificar tratamento do refúgio."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "WXy4lutfp6s",
+    "material": "geografia-video-575879346c757466703673",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-refugio",
+        "decisao": "aprovada",
+        "motivo": "A abordagem política acrescenta barreiras sociais ao estudo dos fluxos.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "j9596YC6zjo",
+    "material": "geografia-video-6a393539365943367a6a6f",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-urbanizacao",
+        "decisao": "aprovada",
+        "motivo": "O recorte nacional evita generalizar padrões de urbanização de outros países.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "jPZyKuMrAj4",
+    "material": "historia-video-6a505a794b754d72416a34",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-urbanizacao",
+        "decisao": "aprovada",
+        "motivo": "Os conceitos de metrópole e hierarquia ajudam a interpretar a urbanização brasileira.",
+        "prioridade": "complementar"
+      },
+      {
+        "topico": "geografia-metropoles",
+        "decisao": "aprovada",
+        "motivo": "A descrição distingue metrópole, região metropolitana e megalópole.",
+        "prioridade": "principal"
+      },
+      {
+        "topico": "geografia-redes",
+        "decisao": "aprovada",
+        "motivo": "A descrição identifica rede urbana e hierarquia de cidades.",
+        "prioridade": "complementar"
+      },
+      {
+        "topico": "geografia-segregacao",
+        "decisao": "rejeitada",
+        "motivo": "A enumeração da descrição sustenta redes e metrópoles, sem segregação explícita."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "dlbu6TgUf4k",
+    "material": "geografia-video-646c62753654675566346b",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-urbanizacao",
+        "decisao": "aprovada",
+        "motivo": "A revisão orienta o estudo da urbanização pelo formato do ENEM.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "D1W4PrrTYk0",
+    "material": "geografia-video-4431573450727254596b30",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-metropoles",
+        "decisao": "aprovada",
+        "motivo": "A comparação com conurbação situa a continuidade física da mancha urbana.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "Y1S7_OD9Viw",
+    "material": "historia-video-593153375f4f4439566977",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-cidades-industriais",
+        "decisao": "aprovada",
+        "motivo": "Cercamentos e crescimento urbano permitem discutir concentração de mão de obra nas fábricas.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": [
+      {
+        "topico": "historia-cidade-industrial",
+        "prioridade": "complementar",
+        "decisao": "aprovada",
+        "motivo": "Os cercamentos e a urbanização acelerada contextualizam o deslocamento para o trabalho fabril."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Yq75DMurZj8",
+    "material": "geografia-video-59713735444d75725a6a38",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-cidades-industriais",
+        "decisao": "aprovada",
+        "motivo": "Relaciona deslocamento rural e concentração de investimentos produtivos.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": [
+      {
+        "topico": "historia-cidade-industrial",
+        "prioridade": "complementar",
+        "decisao": "aprovada",
+        "motivo": "Conecta deslocamento rural, assalariamento e pobreza em centros industriais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "jyf44-qo4p4",
+    "material": "geografia-video-6a796634342d716f347034",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-cidades-industriais",
+        "decisao": "aprovada",
+        "motivo": "O capítulo de urbanização permite situar a difusão das fábricas no século XIX.",
+        "prioridade": "complementar",
+        "capitulos": [
+          {
+            "nome": "Urbanização e o surgimento dos movimentos operários",
+            "inicioSegundos": 157
+          }
+        ]
+      }
+    ],
+    "adicionais": [
+      {
+        "topico": "historia-cidade-industrial",
+        "prioridade": "complementar",
+        "decisao": "aprovada",
+        "motivo": "O capítulo relaciona a transformação das cidades à organização dos trabalhadores.",
+        "capitulos": [
+          {
+            "nome": "Urbanização e o surgimento dos movimentos operários",
+            "inicioSegundos": 157
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "youtubeId": "FwfT-RIqvuI",
+    "material": "geografia-video-467766542d524971767549",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-redes",
+        "decisao": "aprovada",
+        "motivo": "O foco conjunto permite distinguir conexões e níveis de influência.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "8ETP4O8Qm4Y",
+    "material": "geografia-video-38455450344f38516d3459",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-redes",
+        "decisao": "aprovada",
+        "motivo": "A rede brasileira oferece uma aplicação nacional dos conceitos.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "gsxN0CNxIOk",
+    "material": "geografia-video-6773784e30434e78494f6b",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-segregacao",
+        "decisao": "aprovada",
+        "motivo": "A exposição da UEL delimita o conceito de segregação socioespacial.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "eDLvY82-QiA",
+    "material": "geografia-video-65444c765938322d516941",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-segregacao",
+        "decisao": "aprovada",
+        "motivo": "A revisão amplia o contexto para outras desigualdades na cidade.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "YHb-Qq7yCbA",
+    "material": "geografia-video-5948622d51713779436241",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-mobilidade",
+        "decisao": "aprovada",
+        "motivo": "A revisão para o exame introduz o problema dos deslocamentos urbanos.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "XMPEUCa-ldc",
+    "material": "geografia-video-584d50455543612d6c6463",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-mobilidade",
+        "decisao": "aprovada",
+        "motivo": "O caso de migrantes pendulares distingue trajetos cotidianos de mudanças de residência.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "-52DwqVgzO0",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-mobilidade",
+        "decisao": "rejeitada",
+        "motivo": "Sem evidência adicional de mapas de viagens ou estudos de tempo."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "RTFseiAS_Ao",
+    "material": "geografia-video-52544673656941535f416f",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-producao",
+        "decisao": "aprovada",
+        "motivo": "O panorama social e econômico contextualiza a organização do trabalho.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "e_4ZrxHXqvI",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-producao",
+        "decisao": "rejeitada",
+        "motivo": "Industrialização brasileira é um caso isolado e já tem tópico próprio."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "--jnG1BncWA",
+    "material": "geografia-video-2d2d6a6e4731426e635741",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-industria",
+        "decisao": "aprovada",
+        "motivo": "A distribuição regional brasileira oferece um caso de localização industrial.",
+        "prioridade": "complementar"
+      },
+      {
+        "topico": "geografia-industria-brasil",
+        "decisao": "aprovada",
+        "motivo": "A análise regional complementa o processo nacional pela localização dos polos.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "I4IJdUDzRXE",
+    "material": "geografia-video-4934494a6455447a525845",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-industria",
+        "decisao": "aprovada",
+        "motivo": "A redistribuição espacial das fábricas é o problema central da aula.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "mWQBlllyfAM",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-modelos",
+        "decisao": "pendente",
+        "motivo": "Canal de tutoriais sem confirmação da procedência da publicação didática."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "ErerfC2F9Lg",
+    "material": "historia-video-4572657266433246394c67",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-modelos",
+        "decisao": "aprovada",
+        "motivo": "A comparação das formas de organizar a produção coincide com o núcleo do tópico.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "rQ53ukSudFw",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-modelos",
+        "decisao": "pendente",
+        "motivo": "A industrialização em geral não documenta a comparação dos sistemas."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "9dkYvJq7ez8",
+    "material": "geografia-video-39646b59764a7137657a38",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-trabalho",
+        "decisao": "aprovada",
+        "motivo": "A revolução técnico-científica contextualiza mudanças nos processos produtivos.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "hxA8QMopsQY",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-trabalho",
+        "decisao": "rejeitada",
+        "motivo": "Implementação de sistemas prioriza engenharia em vez das relações de emprego."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "1uhOslgdbsI",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-trabalho",
+        "decisao": "pendente",
+        "motivo": "Sem evidência de automação e terceirização no recorte anunciado."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "YsvIm5oLplU",
+    "material": "historia-video-597376496d356f4c706c55",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-industria-brasil",
+        "decisao": "aprovada",
+        "motivo": "A visão de processo permite interpretar a transformação industrial do país.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "aQqieQsf0VA",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-industria-brasil",
+        "decisao": "rejeitada",
+        "motivo": "A introdução escolar duplica o histórico já tratado sem detalhar os polos."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "QGvwWyP1S4o",
+    "material": "historia-video-514776775779503153346f",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-globalizacao",
+        "decisao": "aprovada",
+        "motivo": "O panorama da integração econômica dá contexto à organização de redes.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "U0SrpjB9Lfw",
+    "material": "geografia-video-55305372706a42394c6677",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-globalizacao",
+        "decisao": "aprovada",
+        "motivo": "A segunda abordagem situa o tema no exame.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "2L0icB50qYM",
+    "material": "historia-video-324c30696342353071594d",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-divisao",
+        "decisao": "aprovada",
+        "motivo": "O desenvolvimento do capitalismo contextualiza a divisão do trabalho entre países.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "EmXY35V3IHs",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-divisao",
+        "decisao": "rejeitada",
+        "motivo": "A definição introdutória se sobrepõe à aula principal."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "S-lbyW7Q-MM",
+    "material": "geografia-video-532d6c62795737512d4d4d",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-divisao",
+        "decisao": "aprovada",
+        "motivo": "As revoluções industriais oferecem um recorte temporal para a especialização.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "lHtab8NsdEs",
+    "material": "geografia-video-6c48746162384e73644573",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-exclusao",
+        "decisao": "aprovada",
+        "motivo": "As redes de comunicação fornecem a base para examinar a conectividade.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "ybTONpOG060",
+    "material": "geografia-video-7962544f4e704f47303630",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-exclusao",
+        "decisao": "aprovada",
+        "motivo": "O TCU aborda especificamente a desigualdade no acesso à internet.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "YcByRNOo6BU",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-exclusao",
+        "decisao": "pendente",
+        "motivo": "A exclusão mencionada pode ser econômica sem referência ao acesso digital."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "_q0x4ru5wkU",
+    "material": "geografia-video-5f71307834727535776b55",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-comercio",
+        "decisao": "aprovada",
+        "motivo": "O comércio mundial situa a circulação internacional de mercadorias.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "yLWoCHDRKf8",
+    "material": "geografia-video-794c576f434844524b6638",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-comercio",
+        "decisao": "aprovada",
+        "motivo": "A trajetória da OMC contextualiza a regulação das trocas.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "7HBUdsqH6Ys",
+    "material": "geografia-video-3748425564737148365973",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-comercio",
+        "decisao": "aprovada",
+        "motivo": "Protecionismo e balança comercial ligam restrições e resultados das trocas.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "CJfx3XgTjxw",
+    "material": "geografia-video-434a6678335867546a7877",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-blocos",
+        "decisao": "aprovada",
+        "motivo": "O foco nos tipos de bloco permite comparar graus de integração.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "tFGlxXZSTqY",
+    "material": "geografia-video-7446476c78585a53547159",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-blocos",
+        "decisao": "aprovada",
+        "motivo": "O mapa mental oferece uma organização visual para revisão conceitual.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "rwfca3Ib9NU",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-blocos",
+        "decisao": "rejeitada",
+        "motivo": "Contextualização geral já contemplada sem comparação tarifária adicional."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "Ec63U16mPsM",
+    "material": "geografia-video-456336335531366d50734d",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-logistica",
+        "decisao": "aprovada",
+        "motivo": "A composição do transporte brasileiro permite discutir escolha de modais.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "GR1yxFP2c-w",
+    "material": "geografia-video-4752317978465032632d77",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-logistica",
+        "decisao": "aprovada",
+        "motivo": "A abordagem em rede complementa a comparação dos modais.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "FF2JE-fkU2o",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-logistica",
+        "decisao": "rejeitada",
+        "motivo": "O título genérico não distingue aplicações adicionais de logística."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "L7J8Ke8_gjs",
+    "material": "historia-video-4c374a384b65385f676a73",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-campo",
+        "decisao": "aprovada",
+        "motivo": "A estrutura fundiária delimita a distribuição das propriedades.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "6bL-eL1CqMw",
+    "material": "geografia-video-36624c2d654c3143714d77",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-campo",
+        "decisao": "aprovada",
+        "motivo": "A formação do campo brasileiro contextualiza mudanças na ocupação.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "wgeuN96vOgE",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-campo",
+        "decisao": "rejeitada",
+        "motivo": "Revisão ampla sem recorte adicional de ocupação ou uso da terra."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "bsybqtxDjyk",
+    "material": "historia-video-62737962717478446a796b",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-tecnicas",
+        "decisao": "aprovada",
+        "motivo": "Comparar sistemas agrícolas permite distinguir modos de uso da terra.",
+        "prioridade": "principal"
+      },
+      {
+        "topico": "geografia-agro",
+        "decisao": "pendente",
+        "motivo": "Sistemas agrícolas não comprovam a comparação das formas de gestão."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "D3JcV89t65U",
+    "material": "geografia-video-44334a6356383974363555",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-tecnicas",
+        "decisao": "aprovada",
+        "motivo": "A biotecnologia exemplifica mudanças técnicas recentes.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "300tgkeCTYo",
+    "material": "geografia-video-33303074676b654354596f",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-tecnicas",
+        "decisao": "aprovada",
+        "motivo": "O exemplo nacional focaliza a modernização das práticas agrícolas.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "1t13KjJqd-Y",
+    "material": "geografia-video-317431334b6a4a71642d59",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-agro",
+        "decisao": "aprovada",
+        "motivo": "O contraste entre gestão familiar e agronegócio está diretamente anunciado.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "Q4mb_7IgoGU",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-agro",
+        "decisao": "rejeitada",
+        "motivo": "Introdução ao espaço agrário sem ganho identificado para gestão familiar."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "cv_qWIRGhhA",
+    "material": "geografia-video-63765f7157495247686841",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-lutas",
+        "decisao": "aprovada",
+        "motivo": "A relação entre reforma agrária e MST situa a organização da luta por terra.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "vcobbrDXTuY",
+    "material": "geografia-video-76636f6262724458547559",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-lutas",
+        "decisao": "aprovada",
+        "motivo": "O contraste entre Ligas, sindicatos e movimentos amplia o repertório de agentes.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "bXDar6NS_Xk",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-lutas",
+        "decisao": "rejeitada",
+        "motivo": "Revisão geral de conflitos sem diferenciação documentada dos agentes."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "tl7R7awLMWA",
+    "material": "historia-video-746c37523761774c4d5741",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-abastecimento",
+        "decisao": "aprovada",
+        "motivo": "O vínculo entre as duas áreas é o núcleo da aula já usada em História.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "S8GCKXv6GFA",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-abastecimento",
+        "decisao": "rejeitada",
+        "motivo": "A relação rural-urbano já está contemplada e não há exemplo adicional identificado."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "FpwglGhKN3c",
+    "material": "geografia-video-467077676c47684b4e3363",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-estado",
+        "decisao": "aprovada",
+        "motivo": "Distinguir as categorias políticas prepara a análise do poder territorial.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "FdnZq4pZ69Y",
+    "material": "geografia-video-46646e5a7134705a363959",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-estado",
+        "decisao": "aprovada",
+        "motivo": "O enfoque em fronteiras aplica essas categorias à delimitação territorial.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "fw33SNTOggg",
+    "material": "geografia-video-66773333534e544f676767",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-imperialismo",
+        "decisao": "aprovada",
+        "motivo": "O recorte regional abrange os dois continentes destacados na matriz.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "z4MpUKR6OW0",
+    "material": "geografia-video-7a344d70554b52364f5730",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-imperialismo",
+        "decisao": "aprovada",
+        "motivo": "A comparação continental contextualiza a expansão imperial no século XIX.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "5K1TTY76Gdk",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-imperialismo",
+        "decisao": "rejeitada",
+        "motivo": "Síntese muito breve sem indicação de rotas, territórios ou resistências."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "XmaQGJNlFVo",
+    "material": "geografia-video-586d6151474a4e6c46566f",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-guerras",
+        "decisao": "aprovada",
+        "motivo": "O enfoque geopolítico liga guerras mundiais a mudanças espaciais.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "N4vE89mnVRA",
+    "material": "geografia-video-4e34764538396d6e565241",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-guerras",
+        "decisao": "aprovada",
+        "motivo": "O intervalo entre os conflitos fornece uma referência temporal para comparar fronteiras.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "O8pFG853d-k",
+    "material": "geografia-video-4f38704647383533642d6b",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-ordem",
+        "decisao": "aprovada",
+        "motivo": "A passagem entre bipolaridade e nova ordem é o objetivo central.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "eJ0NkzjIvS4",
+    "material": "geografia-video-654a304e6b7a6a49765334",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-ordem",
+        "decisao": "aprovada",
+        "motivo": "O aprofundamento destaca a configuração bipolar.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "F7oZacJemYw",
+    "material": "geografia-video-46376f5a61634a656d5977",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-ordem",
+        "decisao": "aprovada",
+        "motivo": "A transição no exercício do poder complementa a periodização.",
+        "prioridade": "complementar"
+      },
+      {
+        "topico": "geografia-conflitos",
+        "decisao": "pendente",
+        "motivo": "Transição de poder não documenta conflito político-cultural específico."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "DsiZjpgHR9w",
+    "material": "geografia-video-4473695a6a706748523977",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-conflitos",
+        "decisao": "aprovada",
+        "motivo": "A síntese escolar distingue tensões étnicas e territoriais.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "oYQEInvgA_4",
+    "material": "geografia-video-6f595145496e7667415f34",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-conflitos",
+        "decisao": "aprovada",
+        "motivo": "O legado da dissolução soviética oferece um caso histórico delimitado.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "cdaMqizTTpQ",
+    "material": "geografia-video-6364614d71697a54547051",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-organismos",
+        "decisao": "aprovada",
+        "motivo": "O conjunto de organismos permite iniciar uma comparação institucional.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "T69n39bzDeo",
+    "material": "geografia-video-5436396e3339627a44656f",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-organismos",
+        "decisao": "aprovada",
+        "motivo": "A ONU fornece um caso concreto de articulação entre Estados.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "PNtNrsOcYz0",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-organismos",
+        "decisao": "rejeitada",
+        "motivo": "O aniversário da ONU repete o caso e não amplia a comparação institucional."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "_iF37ZBwaOc",
+    "material": "geografia-video-5f694633375a4277614f63",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-terra",
+        "decisao": "aprovada",
+        "motivo": "A revisão para o exame situa a organização interna do planeta.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "P2_TpkbTSUI",
+    "material": "geografia-video-50325f54706b6254535549",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-terra",
+        "decisao": "aprovada",
+        "motivo": "A abordagem geológica retoma a identificação das camadas.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "xkf6fPCM150",
+    "material": "geografia-video-786b66366650434d313530",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-placas",
+        "decisao": "aprovada",
+        "motivo": "A articulação entre geologia e tectônica sustenta o estudo dos limites de placas.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "4Wh09aMx2GE",
+    "material": "geografia-video-3457683039614d78324745",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-placas",
+        "decisao": "aprovada",
+        "motivo": "O recorte universitário serve para aprofundar a teoria após a introdução.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "r2nP_S9Milc",
+    "material": "geografia-video-72326e505f53394d696c63",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-placas",
+        "decisao": "rejeitada",
+        "motivo": "Agentes internos em geral já contemplados no tópico de relevo."
+      },
+      {
+        "topico": "geografia-relevo",
+        "decisao": "aprovada",
+        "motivo": "O foco interno situa a criação de grandes estruturas.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "JTma-7fu-eA",
+    "material": "geografia-video-4a546d612d3766752d6541",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-rochas",
+        "decisao": "aprovada",
+        "motivo": "A tipologia das rochas fornece a base da leitura geológica.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "TllxDkWChUo",
+    "material": "geografia-video-546c6c78446b574368556f",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-rochas",
+        "decisao": "aprovada",
+        "motivo": "O recorte brasileiro situa as estruturas no território.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "VwVBeqIWKqk",
+    "material": "geografia-video-56775642657149574b716b",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-rochas",
+        "decisao": "aprovada",
+        "motivo": "O ciclo ajuda a relacionar origem e transformação das rochas.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "TG6ndUtyhW8",
+    "material": "geografia-video-5447366e64557479685738",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-relevo",
+        "decisao": "aprovada",
+        "motivo": "A exposição geral organiza a identificação das formas.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "LiV76HMsE0I",
+    "material": "geografia-video-4c69563736484d73453049",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-relevo",
+        "decisao": "aprovada",
+        "motivo": "O foco externo completa o estudo dos agentes modeladores.",
+        "prioridade": "complementar"
+      },
+      {
+        "topico": "geografia-intemperismo",
+        "decisao": "aprovada",
+        "motivo": "O conjunto dos agentes externos contextualiza o desgaste.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "E3lOxx6e_D8",
+    "material": "geografia-video-45336c4f787836655f4438",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-formas",
+        "decisao": "aprovada",
+        "motivo": "A escala brasileira enquadra a comparação de compartimentos do relevo.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "sjCIL367Xf8",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-formas",
+        "decisao": "rejeitada",
+        "motivo": "O panorama das formas repete a aula nacional sem indicar perfis para comparação."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "WX0DA4BGZbE",
+    "material": "geografia-video-57583044413442475a6245",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-intemperismo",
+        "decisao": "aprovada",
+        "motivo": "O título distingue intemperismo e erosão para comparar alteração e remoção.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "eYWu5n_plP0",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-intemperismo",
+        "decisao": "rejeitada",
+        "motivo": "A síntese de erosão não documenta alteração química ou dissolução."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "JAcMv1jmVUk",
+    "material": "geografia-video-4a41634d76316a6d56556b",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-litoral",
+        "decisao": "aprovada",
+        "motivo": "O módulo inicial delimita o processo de erosão costeira.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "dbdvJOlU1Ow",
+    "material": "geografia-video-646264764a4f6c55314f77",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-litoral",
+        "decisao": "aprovada",
+        "motivo": "O litoral fluminense exemplifica processos em escala regional.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "B-1O0JwdOh0",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-litoral",
+        "decisao": "pendente",
+        "motivo": "Verificar a fundamentação das propostas de contenção e os efeitos em trechos vizinhos."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "MwTpx509l6Q",
+    "material": "geografia-video-4d775470783530396c3651",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-solos",
+        "decisao": "aprovada",
+        "motivo": "A visão geral da pedologia amplia o estudo do perfil.",
+        "prioridade": "alternativa"
+      },
+      {
+        "topico": "geografia-degradacao",
+        "decisao": "rejeitada",
+        "motivo": "A introdução à pedologia já ocorre no tópico superior."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "XfeJbZey3_w",
+    "material": "geografia-video-5866654a625a6579335f77",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-solos",
+        "decisao": "aprovada",
+        "motivo": "A identificação explícita de horizontes relaciona formação e estrutura.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "YjULv1hxxZQ",
+    "material": "geografia-video-596a554c76316878785a51",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-solos",
+        "decisao": "aprovada",
+        "motivo": "O enfoque no intemperismo situa a alteração do material de origem.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "HSeADsPDiBM",
+    "material": "geografia-video-485365414473504469424d",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-degradacao",
+        "decisao": "aprovada",
+        "motivo": "O recorte da UFGD liga desgaste a práticas de conservação.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "_ZaGTevws64",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-degradacao",
+        "decisao": "rejeitada",
+        "motivo": "Mesmo recorte de erosão e conservação sem outro método identificado."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "Te6L_9I38sQ",
+    "material": "geografia-video-5465364c5f394933387351",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-salinizacao",
+        "decisao": "aprovada",
+        "motivo": "A caracterização de solos salinos contextualiza a limitação agrícola.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "lxNURc6y9Gc",
+    "material": "geografia-video-6c784e5552633679394763",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-salinizacao",
+        "decisao": "aprovada",
+        "motivo": "O caso da água salobra ajuda a discutir acúmulo de sais no cultivo.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "tgmJ6I23ICM",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-salinizacao",
+        "decisao": "pendente",
+        "motivo": "A descrição técnica de pedogênese não comprova adequação ao ensino médio."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "AlS_AqFD5vk",
+    "material": "geografia-video-416c535f4171464435766b",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-atmosfera",
+        "decisao": "aprovada",
+        "motivo": "O contraste de tempo e clima introduz os fatores de variação.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "xNJpUUyRSTk",
+    "material": "geografia-video-784e4a705555795253546b",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-atmosfera",
+        "decisao": "aprovada",
+        "motivo": "A abordagem pela atmosfera situa os dois conceitos no meio físico.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "ZKqNITT6aUA",
+    "material": "geografia-video-5a4b714e49545436615541",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-circulacao",
+        "decisao": "aprovada",
+        "motivo": "A articulação de circulação e tipos de chuva sustenta o estudo da umidade.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "po-0ScmG7XU",
+    "material": "geografia-video-706f2d3053636d47375855",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-circulacao",
+        "decisao": "aprovada",
+        "motivo": "As tempestades exemplificam movimentos atmosféricos em escalas diferentes.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "0h6vYuPGKXI",
+    "material": "geografia-video-30683676597550474b5849",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-circulacao",
+        "decisao": "aprovada",
+        "motivo": "A segunda exposição relaciona circulação e precipitação.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "Ghjl0UuRByo",
+    "material": "geografia-video-47686a6c3055755242796f",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-climas",
+        "decisao": "aprovada",
+        "motivo": "O critério de Köppen-Geiger oferece uma referência identificável de classificação.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "C1_TGUyD5jo",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-climas",
+        "decisao": "pendente",
+        "motivo": "Conferir a edição da regionalização indicada por 2007 e o uso de séries climatológicas."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "w06-LPmU4pE",
+    "material": "geografia-video-7730362d4c506d55347045",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-climas-brasil",
+        "decisao": "aprovada",
+        "motivo": "O uso anunciado de climogramas permite comparar regimes brasileiros.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "hbzAvNTJof4",
+    "material": "geografia-video-68627a41764e544a6f6634",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-climas-brasil",
+        "decisao": "aprovada",
+        "motivo": "O recorte por tipos fornece outra entrada pelas características regionais.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "bvz0UigZ_1c",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-climas-brasil",
+        "decisao": "rejeitada",
+        "motivo": "Panorama nacional já representado e sem recurso gráfico adicional documentado."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "OpvOc-ki3Bg",
+    "material": "geografia-video-4f70764f632d6b69334267",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-clima-urbano",
+        "decisao": "aprovada",
+        "motivo": "O fenômeno é o foco exclusivo da explicação.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "Xqryff12b28",
+    "material": "geografia-video-5871727966663132623238",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-clima-urbano",
+        "decisao": "aprovada",
+        "motivo": "Uma segunda explicação escolar permite retomar o mecanismo urbano.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "tzj7rYTRqmg",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-clima-urbano",
+        "decisao": "rejeitada",
+        "motivo": "Terceira exposição do fenômeno sem outro exemplo espacial identificado."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "j2btPAQEfA4",
+    "material": "geografia-video-6a32627450415145664134",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-bacias",
+        "decisao": "aprovada",
+        "motivo": "O caso brasileiro permite situar a rede hidrográfica.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "kaHwgUCIKFI",
+    "material": "geografia-video-6b614877675543494b4649",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-bacias",
+        "decisao": "aprovada",
+        "motivo": "O panorama de hidrografia oferece contexto para a leitura dos rios.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "ZKzvqUSXOwI",
+    "material": "geografia-video-5a4b7a76715553584f7749",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-bacias",
+        "decisao": "aprovada",
+        "motivo": "Os exercícios aplicam conceitos a rios e bacias brasileiras.",
+        "prioridade": "resolucao"
+      },
+      {
+        "topico": "geografia-regime",
+        "decisao": "pendente",
+        "motivo": "A indicação de rios e bacias não explicita exercícios de vazão."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "Cuq-6nXtiSE",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-regime",
+        "decisao": "pendente",
+        "motivo": "Falta evidência de regime fluvial e águas subterrâneas."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "0TByaTEMhDU",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-regime",
+        "decisao": "pendente",
+        "motivo": "Elementos de hidrografia sem trecho sobre sazonalidade ou aquíferos."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "f2Yj9NYID9w",
+    "material": "geografia-video-6632596a394e5949443977",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-agua",
+        "decisao": "aprovada",
+        "motivo": "Planos e enquadramento mostram instrumentos de gestão da demanda.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "gL8mE7CqpJI",
+    "material": "geografia-video-674c386d45374371704a49",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-agua",
+        "decisao": "aprovada",
+        "motivo": "O comitê de bacia introduz a negociação entre usuários.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "bH08pGb50-k",
+    "material": "geografia-video-6248303870476235302d6b",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-agua",
+        "decisao": "aprovada",
+        "motivo": "O marco legal contextualiza a gestão de usos múltiplos.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "D0uZ-E_yWK8",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-cheias",
+        "decisao": "rejeitada",
+        "motivo": "As distinções terminológicas repetem o recurso com contexto urbano."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "nk27tUr3oFc",
+    "material": "geografia-video-6e6b3237745572336f4663",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-cheias",
+        "decisao": "aprovada",
+        "motivo": "A distinção entre três fenômenos prepara a interpretação do risco.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "0vJ3NYparEo",
+    "material": "geografia-video-30764a334e59706172456f",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-cheias",
+        "decisao": "aprovada",
+        "motivo": "O enfoque hidrológico liga a drenagem urbana às inundações.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "TLS0Q0ZHz_M",
+    "material": "geografia-video-544c533051305a487a5f4d",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-vegetacao",
+        "decisao": "aprovada",
+        "motivo": "A visão mundial permite comparar grandes formações vegetais.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "qCZ_9CNnafM",
+    "material": "geografia-video-71435a5f39434e6e61664d",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-vegetacao",
+        "decisao": "aprovada",
+        "motivo": "A segunda exposição organiza as formações por domínios.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "ZlB6MZmpKls",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-vegetacao",
+        "decisao": "pendente",
+        "motivo": "Checar se distingue domínio, bioma e formação em vez de equipará-los."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "_1UaytDLMGk",
+    "material": "geografia-video-5f3155617974444c4d476b",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-vegetacao-brasil",
+        "decisao": "aprovada",
+        "motivo": "O recorte brasileiro relaciona formações vegetais e biomas.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "kH1dHLVKb78",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-vegetacao-brasil",
+        "decisao": "pendente",
+        "motivo": "O título mistura vegetação e domínios morfológicos sem esclarecer limites de cada divisão."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "ZGy7XTMn2CQ",
+    "material": "geografia-video-5a47793758544d6e324351",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-dominios",
+        "decisao": "aprovada",
+        "motivo": "O foco nas características de cada domínio sustenta a regionalização física.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "-8Vicuvyrr8",
+    "material": "geografia-video-2d38566963757679727238",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-dominios",
+        "decisao": "aprovada",
+        "motivo": "A revisão escolar oferece outra apresentação da classificação brasileira.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "_LLukJ5WmAE",
+    "material": "geografia-video-5f4c4c756b4a35576d4145",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-recursos",
+        "decisao": "aprovada",
+        "motivo": "O desenvolvimento sustentável situa limites de apropriação.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "HX13IX_4290",
+    "material": "historia-video-4858313349585f34323930",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-recursos",
+        "decisao": "aprovada",
+        "motivo": "O título explicita diferenças entre sociedades na transformação da natureza.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "LBPOEucagzk",
+    "material": "geografia-video-4c42504f45756361677a6b",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-mineracao",
+        "decisao": "aprovada",
+        "motivo": "Os minerais metálicos ilustram um subconjunto dos recursos explorados.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "VpqdQaWZEEc",
+    "material": "geografia-video-567071645161575a454563",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-mineracao",
+        "decisao": "aprovada",
+        "motivo": "A abordagem nacional introduz a distribuição de recursos minerais.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "hiQU1mNSmbY",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-mineracao",
+        "decisao": "rejeitada",
+        "motivo": "Panorama introdutório repetido sem referência a rejeitos ou vias de escoamento."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "rhYtEp6qInk",
+    "material": "geografia-video-7268597445703671496e6b",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-energia",
+        "decisao": "aprovada",
+        "motivo": "A distinção entre fontes e matrizes prepara a comparação dos usos.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "zUIJQAmgXX8",
+    "material": "geografia-video-7a55494a51416d67585838",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-energia",
+        "decisao": "aprovada",
+        "motivo": "O panorama mundial permite mudar a escala de análise para comparar fontes.",
+        "prioridade": "complementar"
+      },
+      {
+        "topico": "geografia-seguranca",
+        "decisao": "pendente",
+        "motivo": "A distribuição mundial não demonstra poder sobre rotas."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "6FFjh9O0KXc",
+    "material": "geografia-video-3646466a68394f304b5863",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-energia",
+        "decisao": "rejeitada",
+        "motivo": "O caso brasileiro já integra o subtópico de matrizes."
+      },
+      {
+        "topico": "geografia-matriz",
+        "decisao": "aprovada",
+        "motivo": "O enfoque na energia total cobre um dos dois denominadores.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "YrbdHE_FhW4",
+    "material": "geografia-video-5972626448455f46685734",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-matriz",
+        "decisao": "aprovada",
+        "motivo": "A composição elétrica é o recorte técnico específico do Cepel.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "_ua6UcPMVG0",
+    "material": "geografia-video-5f7561365563504d564730",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-matriz",
+        "decisao": "aprovada",
+        "motivo": "A comparação anunciada reúne as duas matrizes em escala brasileira e mundial.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "jwzdm8QvL8Q",
+    "material": "geografia-video-6a777a646d3851764c3851",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-seguranca",
+        "decisao": "aprovada",
+        "motivo": "O petróleo traz um caso de disputas pelo controle de suprimentos.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "XKp1BEW6xSE",
+    "material": "geografia-video-584b703142455736785345",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-seguranca",
+        "decisao": "aprovada",
+        "motivo": "A produção fóssil no Brasil oferece contexto para dependência externa.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "qbeWIbVXbcE",
+    "material": "geografia-video-7162655749625658626345",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-impactos",
+        "decisao": "aprovada",
+        "motivo": "O enfoque nas atividades humanas liga transformação e dano ambiental.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "MiVsUHM81as",
+    "material": "geografia-video-4d69567355484d38316173",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-impactos",
+        "decisao": "aprovada",
+        "motivo": "A segunda exposição delimita a atividade econômica como pressão.",
+        "prioridade": "alternativa"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "0DluWgiZT6M",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-impactos",
+        "decisao": "pendente",
+        "motivo": "A menção ao ENEM 2021 não permite confirmar qual caso brasileiro é discutido."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "IP4sNp5iOv8",
+    "material": "geografia-video-495034734e7035694f7638",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-residuos",
+        "decisao": "aprovada",
+        "motivo": "O recorte explícito dos resíduos sólidos permite iniciar pelo destino do lixo.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "VpvYVv-lL5Y",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-residuos",
+        "decisao": "pendente",
+        "motivo": "Conferir independência da apresentação corporativa e alcance territorial."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "7av6Btf7umg",
+    "material": "geografia-video-3761763642746637756d67",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-residuos",
+        "decisao": "aprovada",
+        "motivo": "Problemas urbanos situam os resíduos no contexto da cidade.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "gMHC4eJIGy8",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-aquecimento",
+        "decisao": "pendente",
+        "motivo": "O título reúne aquecimento e ozônio. Confirmar a separação dos mecanismos antes de indicar."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "Y8uCFFsLf1Y",
+    "material": "geografia-video-593875434646734c663159",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-aquecimento",
+        "decisao": "aprovada",
+        "motivo": "A abordagem causal introduz o efeito estufa antes do estudo das respostas climáticas.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "B9vpbIbsg9A",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "geografia-poluicao",
+        "decisao": "pendente",
+        "motivo": "Química ambiental genérica sem identificação dos dois mecanismos específicos."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "BrPo3_szBP8",
+    "material": "geografia-video-4272506f335f737a425038",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-sustentabilidade",
+        "decisao": "aprovada",
+        "motivo": "O desenvolvimento sustentável introduz o conceito em sua formulação econômica e ambiental.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "kW2s5Jajb0Y",
+    "material": "geografia-video-6b573273354a616a623059",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-sustentabilidade",
+        "decisao": "aprovada",
+        "motivo": "O recorte histórico permite acompanhar mudanças de sentido.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "N7ugHqgBEDs",
+    "material": "geografia-video-4e37756748716742454473",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-sustentabilidade",
+        "decisao": "aprovada",
+        "motivo": "A conferência do Rio é um marco para situar o debate internacional.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "NrdrMKhItUc",
+    "material": "geografia-video-4e7264724d4b6849745563",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-governanca",
+        "decisao": "aprovada",
+        "motivo": "O recorte de conferências ambientais documenta a negociação internacional até a edição indicada.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "SY9gf4MK7MU",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-governanca",
+        "decisao": "rejeitada",
+        "motivo": "Nova ordem mundial genérica não documenta a negociação ambiental."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "sX94nKsEKws",
+    "material": "geografia-video-735839346e4b73454b7773",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-conservacao",
+        "decisao": "aprovada",
+        "motivo": "As unidades são um instrumento concreto de proteção territorial.",
+        "prioridade": "principal"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "WRhtWXWnYSQ",
+    "material": "historia-video-575268745758576e595351",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-conservacao",
+        "decisao": "aprovada",
+        "motivo": "O panorama nacional amplia a discussão para as políticas públicas.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "Ft38gkYgNB4",
+    "material": "geografia-video-46743338676b59674e4234",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-conservacao",
+        "decisao": "aprovada",
+        "motivo": "Os conflitos fundiários mostram tensões entre proteção e ocupação.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "YHHxoxAHg8g",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-trabalho",
+        "decisao": "rejeitada",
+        "motivo": "A revisão de revoluções repete a contextualização já selecionada."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "o3sNSg-CbfM",
+    "material": "geografia-video-6f33734e53672d4362664d",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-trabalho",
+        "decisao": "aprovada",
+        "motivo": "A abordagem do Senado explicita o vínculo entre automação e trabalho.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "RekuOuJF0IQ",
+    "material": "geografia-video-52656b754f754a46304951",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-salinizacao",
+        "decisao": "aprovada",
+        "motivo": "A questão de 2022 traz o problema concreto dos solos salinos.",
+        "prioridade": "resolucao"
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "knhCcexr1Bw",
+    "material": "geografia-video-6b6e684363657872314277",
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-regime",
+        "decisao": "rejeitada",
+        "motivo": "A tipologia de bacias pertence ao tópico superior. Avaliar o vínculo editorial separado."
+      }
+    ],
+    "adicionais": [
+      {
+        "topico": "geografia-bacias",
+        "prioridade": "principal",
+        "decisao": "aprovada",
+        "motivo": "O foco em elementos e tipos de bacia no ensino médio sustenta a introdução à rede de drenagem."
+      }
+    ]
+  },
+  {
+    "youtubeId": "vIslXXU6Lt4",
+    "material": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "geografia-poluicao",
+        "decisao": "rejeitada",
+        "motivo": "A revisão de chuva ácida repete o conteúdo já localizado no acervo."
+      }
+    ],
+    "adicionais": []
+  },
+  {
+    "youtubeId": "gtFvNc_duhI",
+    "material": "quimica-video-677446764e635f64756849",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "geografia-poluicao",
+        "decisao": "aprovada",
+        "motivo": "Retoma chuva ácida como um dos problemas atmosféricos. A identificação não inclui perda de ozônio.",
+        "prioridade": "complementar"
+      }
+    ],
+    "adicionais": []
+  }
+]

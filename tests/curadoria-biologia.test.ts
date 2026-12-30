@@ -54,7 +54,9 @@ test('cada parecer reconcilia a candidata, todos os vínculos e uma única publi
       data: v.dataPesquisa, metodo: 'referencia-externa',
       publicacao: 'documentada-externamente', reproducao: 'pendente',
     })
-    assert.deepEqual(aula.associacoes, aceitas.map(a => ({
+    const adicionais = aula.associacoes.filter(a => a.topico.startsWith('geografia-'))
+    assert.deepEqual(adicionais.map(a => a.topico), v.youtubeId === 'l0GxnBXQfiI' ? ['geografia-impactos'] : [])
+    assert.deepEqual(aula.associacoes.filter(a => !adicionais.includes(a)), aceitas.map(a => ({
       topico: a.topico, prioridade: 'prioridade' in a ? a.prioridade : undefined, justificativa: a.motivo,
     })))
   }

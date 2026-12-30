@@ -40,7 +40,8 @@ def fila(dados):
             recorte.append(dict(id=id_, ano=ano, numero=item["numero"], fonte=item["fonte"],
                                 gabarito=chave["id"], situacao=chave["situacao"],
                                 disciplinas=ficha["disciplinas"], motivoTriagem=ficha["motivo"],
-                                estadoNoCatalogo=item["classificacao"]["estado"],
+                                # Estado histórico da 12D, anterior aos vínculos de Geografia.
+                                estadoNoCatalogo="classificada" if ficha["revisao"] == "classificada" else "pendente",
                                 revisaoGeografia="pendente"))
     if revisados != itens.keys() or len(revisados) != 225 or len(recorte) != 80:
         raise ValueError("Conferir os 225 pareceres de Humanas e o recorte preliminar")
