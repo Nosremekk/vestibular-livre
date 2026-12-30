@@ -50,3 +50,5 @@ Execute `npm run verify`, confira a quantidade de registros e revise o diff. A v
 ## 6. Recortes de uma área compartilhada
 
 Reexaminar todas as unidades da área, inclusive as já mapeadas. Registrar os motivos das exclusões e distinguir recorte de disciplina, interseção e união por ID. Em [Geografia](../research/enem/geografia-2026.md), 36 unidades de 48 têm recorte geográfico. As cinco sem vínculo histórico entram nesse conjunto. A união com História é 48, pois 31 unidades são comuns. A cobertura da área não mede a suficiência dos materiais ou a conclusão das outras disciplinas.
+
+A [auditoria de Filosofia](../research/enem/filosofia-2026.md) exemplifica o uso de complementos. Quando o eixo cognitivo apenas justifica uma finalidade geral de aprendizagem, indicar seu localizador de contexto e registrar uma recomendação editorial. Não transformar o eixo em objeto nem contar esses tópicos no numerador documental. Quando houver um problema diretamente ligado ao anexo, indicar o objeto e justificar o recorte. A menção a um autor nos termos de pesquisa não constitui prescrição do Inep.

@@ -84,3 +84,7 @@ A [curadoria parcial](reports/11c-curadoria-biologia.md) avaliou 12 possibilidad
 ## 13B a 13E — Curadoria, questões e listas de Geografia
 
 A [consolidação](reports/13cde-geografia.md) incorpora a pesquisa externa com 81 tópicos com vídeo, dois com leitura apenas e cinco novas listas. Das 80 questões revistas, 78 têm vínculo geográfico, incluindo dez compartilhadas com História. Permanecem duas pendências de classificação, 22 candidatas em análise e a conferência audiovisual. Revisar indicadores datados antes de atualizar exemplos. A cidade industrial em História recebeu três complementos e mantém suficiência parcial.
+
+## 14A — Currículo de Filosofia
+
+A [auditoria](reports/14a-filosofia.md) organiza 53 tópicos em 11 eixos. Dos 53, 27 são complementos do projeto. A [triagem preliminar](../research/enem/14a-questoes.json) separa 47 itens para análise futura sem alterar a prática. A próxima etapa é a pesquisa externa de aulas pelo [roteiro 14A](../research/enem/14a-topicos.md), seguindo os [critérios filosóficos](RESOURCE_CURATION.md#filosofia-e-leitura-de-argumentos).
