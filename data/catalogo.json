@@ -32446,6 +32446,11 @@
           "topico": "biologia-bioetica",
           "prioridade": "complementar",
           "justificativa": "Abertura do debate da UFRGS como introdução à reflexão ética."
+        },
+        {
+          "topico": "filosofia-bioetica",
+          "prioridade": "complementar",
+          "justificativa": "Um debate de Biologia permite distinguir os fatos científicos dos juízos normativos. Conferir critérios de consentimento."
         }
       ]
     },
@@ -35503,6 +35508,11 @@
           "topico": "historia-cidadania-antiga",
           "prioridade": "principal",
           "justificativa": "A relação entre cidadania e democracia delimita a comparação das instituições antigas."
+        },
+        {
+          "topico": "filosofia-polis",
+          "prioridade": "complementar",
+          "justificativa": "O curso preparatório situa a participação no mundo antigo."
         }
       ]
     },
@@ -35591,6 +35601,11 @@
           "topico": "historia-atenas",
           "prioridade": "principal",
           "justificativa": "O recorte ateniense associa diretamente cidadania e governo popular."
+        },
+        {
+          "topico": "filosofia-polis",
+          "prioridade": "complementar",
+          "justificativa": "Delimita a pólis para discutir quem podia participar."
         }
       ]
     },
@@ -36119,6 +36134,11 @@
           "topico": "historia-iluminismo",
           "prioridade": "principal",
           "justificativa": "A síntese introduz o movimento intelectual antes do confronto entre autores."
+        },
+        {
+          "topico": "filosofia-iluminismo",
+          "prioridade": "complementar",
+          "justificativa": "O panorama das Luzes contextualiza o ensaio de Kant sem substituir a discussão do uso público da razão."
         }
       ]
     },
@@ -36581,6 +36601,11 @@
           "topico": "historia-francesa",
           "prioridade": "principal",
           "justificativa": "O panorama francês introduz o confronto entre projetos revolucionários."
+        },
+        {
+          "topico": "filosofia-revolucoes",
+          "prioridade": "complementar",
+          "justificativa": "Situa a Declaração de 1789 antes de confrontar sua pretensão de universalidade com Gouges."
         }
       ]
     },
@@ -36850,6 +36875,11 @@
           "topico": "historia-direitos",
           "prioridade": "principal",
           "justificativa": "A diferenciação entre direitos civis, políticos e sociais fornece categorias para comparar conquistas no Brasil."
+        },
+        {
+          "topico": "filosofia-direitos",
+          "prioridade": "complementar",
+          "justificativa": "Contextualiza mudanças históricas nas três famílias de direitos."
         }
       ]
     },
@@ -38713,6 +38743,11 @@
           "topico": "historia-movimento-negro",
           "prioridade": "complementar",
           "justificativa": "O vínculo com ações afirmativas oferece um caso de resposta institucional às desigualdades."
+        },
+        {
+          "topico": "filosofia-acoes",
+          "prioridade": "complementar",
+          "justificativa": "Fornece o contexto brasileiro para avaliar instrumentos de inclusão."
         }
       ]
     },
@@ -39874,6 +39909,11 @@
           "topico": "geografia-indigenas",
           "prioridade": "principal",
           "justificativa": "A aula escolar introduz a dimensão territorial dos direitos indígenas."
+        },
+        {
+          "topico": "filosofia-indigenas",
+          "prioridade": "complementar",
+          "justificativa": "O caso territorial situa disputas sobre a terra. A perspectiva autoral exige consultar os próprios pensadores."
         }
       ]
     },
@@ -42970,6 +43010,2556 @@
           "topico": "geografia-aquecimento",
           "prioridade": "complementar",
           "justificativa": "Situa riscos hídricos e adaptação climática em regiões brasileiras."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4e435149545a3054517677",
+      "nome": "Reflexão filosófica",
+      "autor": "This is Not Philosophy",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=NCQITZ0TQvw",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-perguntas",
+          "prioridade": "complementar",
+          "justificativa": "Situa a atividade reflexiva que antecede o exame de uma tese."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4363346e5f494934765f55",
+      "nome": "O que são problemas filosóficos?",
+      "autor": "Filósofo Edgar Smaniotto",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Cc4n_II4v_U",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-perguntas",
+          "prioridade": "principal",
+          "justificativa": "Abre pelo reconhecimento do tipo de pergunta, em vez de uma cronologia de autores."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-377a6d686f6e5f65517a6f",
+      "nome": "Mito e logos",
+      "autor": "Ernani Silva — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=7zmhon_eQzo",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-mito",
+          "prioridade": "principal",
+          "justificativa": "Apresenta a transição debatida no ensino médio."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-786857526f6d75776a6130",
+      "nome": "Validade e verdade nos argumentos",
+      "autor": "Academia Filosófica | Prof. Guilherme Fonseca",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=xhWRomuwja0",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-argumentos",
+          "prioridade": "complementar",
+          "justificativa": "O contraste entre validade e verdade ajuda a examinar razões e conclusão."
+        },
+        {
+          "topico": "filosofia-logica",
+          "prioridade": "complementar",
+          "justificativa": "Separa avaliação da inferência e verdade das proposições."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-41696d324b7a3851763567",
+      "nome": "Dedução e indução",
+      "autor": "Ernani Silva — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Aim2Kz8Qv5g",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-logica",
+          "prioridade": "principal",
+          "justificativa": "Contrasta as duas formas de inferência pedidas."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-33436e7a724979415a396b",
+      "nome": "Dedução, indução e abdução",
+      "autor": "BOTE FÉ NA MATEMÁTICA",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=3CnzrIyAZ9k",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-logica",
+          "prioridade": "alternativa",
+          "justificativa": "O terceiro tipo oferece um contraste para reconhecer generalizações."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-54637a6767615638583241",
+      "nome": "Wittgenstein e jogos de linguagem",
+      "autor": "Marcio Krauss — Professor Krauss",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=TczggaV8X2A",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-linguagem",
+          "prioridade": "principal",
+          "justificativa": "Introduz a noção que permite investigar sentido pelo uso."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-646b4e6654425674526d30",
+      "nome": "Parmênides e Heráclito",
+      "autor": "Escolha Educação",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=dkNfTBVtRm0",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-principios",
+          "prioridade": "principal",
+          "justificativa": "Confronta as duas posições sobre ser e mudança."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-5449497a72736278373445",
+      "nome": "Os pré-socráticos",
+      "autor": "Parabólica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=TIIzrsbx74E",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-principios",
+          "prioridade": "complementar",
+          "justificativa": "Situa o debate entre as explicações de princípios naturais."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-547a65764b334270413341",
+      "nome": "Sócrates e os sofistas",
+      "autor": "Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=TzevK3BpA3A",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-socrates",
+          "prioridade": "principal",
+          "justificativa": "Permite confrontar os projetos de formação pelo discurso."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4a6f69756b487438416851",
+      "nome": "Sofistas e retórica",
+      "autor": "Ernani Silva — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=JoiukHt8AhQ",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-socrates",
+          "prioridade": "complementar",
+          "justificativa": "Especifica a aprendizagem da persuasão."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-695859686a78666d705f55",
+      "nome": "Ironia e maiêutica",
+      "autor": "Instituto Sócrates",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=iXYhjxfmp_U",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-socrates",
+          "prioridade": "complementar",
+          "justificativa": "Distingue momentos da investigação por diálogo."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-7a6f765a6d6f394a554238",
+      "nome": "Platão e o rei-filósofo",
+      "autor": "Filosofia Sem Rodeios - Prof. Bruno Rodrigues",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=zovZmo9JUB8",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-platao",
+          "prioridade": "principal",
+          "justificativa": "Aborda a relação entre competência para governar e conhecimento."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-654b3173547171724e446b",
+      "nome": "A caverna de Platão",
+      "autor": "MundoEdu ENEM",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=eK1sTqqrNDk",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-platao",
+          "prioridade": "complementar",
+          "justificativa": "Oferece a alegoria como apoio para discutir a formação do governante."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4a2d77735a776553317145",
+      "nome": "Aristóteles e o animal político",
+      "autor": "Ernani Silva — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=J-wsZweS1qE",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-aristoteles",
+          "prioridade": "principal",
+          "justificativa": "Introduz a vida comum como problema político."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-6e48704d65314d332d4238",
+      "nome": "Política e bem comum em Aristóteles",
+      "autor": "Saber em Foco",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=nHpMe1M3-B8",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-aristoteles",
+          "prioridade": "complementar",
+          "justificativa": "A finalidade da comunidade amplia a discussão da natureza política."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-427946673869632d617045",
+      "nome": "Metafísica de Aristóteles",
+      "autor": "Professor Colombo",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ByFg8ic-apE",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-formas",
+          "prioridade": "complementar",
+          "justificativa": "Localiza o problema da substância no estudo aristotélico."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-50774d6e42787859673749",
+      "nome": "Ato e potência",
+      "autor": "Philosophical Reflections Portal",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=PwMnBxxYg7I",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-formas",
+          "prioridade": "complementar",
+          "justificativa": "Recorta a distinção necessária para explicar a mudança."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-69616a514a6b42564e4245",
+      "nome": "Filosofia helenística no ENEM",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=iajQJkBVNBE",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-helenismo",
+          "prioridade": "alternativa",
+          "justificativa": "Revisão de prova como segunda abordagem do período."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-47414d6f4b496d35504b59",
+      "nome": "Helenismo e escolas filosóficas",
+      "autor": "Ernani Silva — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=GAMoKIm5PKY",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-helenismo",
+          "prioridade": "principal",
+          "justificativa": "O foco nas escolas orienta a comparação de modos de vida."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4e704e3652754832527951",
+      "nome": "Estoicismo de Zenão a Sêneca",
+      "autor": "Parabólica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=NpN6RuH2RyQ",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-helenismo",
+          "prioridade": "complementar",
+          "justificativa": "Aprofunda uma escola e sua variação histórica."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-7a5238427476485771636b",
+      "nome": "Agostinho e a ética cristã",
+      "autor": "Filosofia Sem Rodeios - Prof. Bruno Rodrigues",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=zR8BtvHWqck",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-agostinho",
+          "prioridade": "complementar",
+          "justificativa": "Contextualiza o problema da vontade na tradição cristã."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4e594b556e697978516a73",
+      "nome": "O livre-arbítrio em Agostinho",
+      "autor": "Para Aprender Direito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=NYKUniyxQjs",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-agostinho",
+          "prioridade": "complementar",
+          "justificativa": "Isola a questão da imputação do mal."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-546f6458725633766f7855",
+      "nome": "Razão e fé em Filosofia",
+      "autor": "Ernani Silva — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=TodXrV3voxU",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-razao-fe",
+          "prioridade": "principal",
+          "justificativa": "Introduz o problema das fontes do saber para o ENEM."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-68765f3174666630565f67",
+      "nome": "Averróis e a interpretação de Aristóteles",
+      "autor": "Aprendendo a filosofar",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=hv_1tff0V_g",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-razao-fe",
+          "prioridade": "complementar",
+          "justificativa": "Abre espaço para a tradição islâmica na discussão medieval."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4d68734554754771413030",
+      "nome": "Descartes no ENEM",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=MhsETuGqA00",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-duvida",
+          "prioridade": "alternativa",
+          "justificativa": "Situa a dúvida entre os problemas cartesianos de prova."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-354359797737387a707549",
+      "nome": "A dúvida metódica em Descartes",
+      "autor": "Prof. Moisés",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=5CYyw78zpuI",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-duvida",
+          "prioridade": "principal",
+          "justificativa": "Aborda diretamente o procedimento que testa a certeza."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-667836566178616d364149",
+      "nome": "Descartes e o problema do solipsismo",
+      "autor": "Parabólica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=fx6Vaxam6AI",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-duvida",
+          "prioridade": "complementar",
+          "justificativa": "Expõe o problema de passar da certeza de si ao mundo."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-624e7944325066594b6f51",
+      "nome": "Empirismos de Locke, Bacon e Hume",
+      "autor": "Parabólica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=bNyD2PfYKoQ",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-experiencia",
+          "prioridade": "principal",
+          "justificativa": "A comparação inclui os dois autores do recorte."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-5263356e5352384631786b",
+      "nome": "Hume e a crítica à causalidade",
+      "autor": "Sublime Filosofia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Rc5nSR8F1xk",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-experiencia",
+          "prioridade": "resolucao",
+          "justificativa": "A questão comentada aplica o problema da conexão causal."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4767594b4738417669506f",
+      "nome": "Kant e a teoria do conhecimento",
+      "autor": "Ernani Silva — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=GgYKG8AviPo",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-critica",
+          "prioridade": "principal",
+          "justificativa": "Situa a resposta crítica à tensão entre experiência e razão."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-64644578305a4d72696a77",
+      "nome": "Epistemologia de Kant",
+      "autor": "Paulo Victor — Não Perca a Cabeça",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ddEx0ZMrijw",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-critica",
+          "prioridade": "alternativa",
+          "justificativa": "Aula de série dedicada ao problema do conhecimento como alternativa."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-78347956575a4c4d524530",
+      "nome": "Kant e o esclarecimento",
+      "autor": "Professor Jonatas Braga",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=x4yVWZLMRE0",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-iluminismo",
+          "prioridade": "principal",
+          "justificativa": "A leitura centrada no ensaio permite discutir autonomia no debate público."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-476133365f72334e726c6b",
+      "nome": "Senhor e escravo em Hegel",
+      "autor": "Mateus Salvadori",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Ga36_r3Nrlk",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-dialetica",
+          "prioridade": "complementar",
+          "justificativa": "Aprofunda a figura do reconhecimento sem tomá-la por descrição fabril."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-6452686f576a2d6f714167",
+      "nome": "Alienação em Marx",
+      "autor": "Fábio Luís Pereira — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=dRhoWj-oqAg",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-dialetica",
+          "prioridade": "complementar",
+          "justificativa": "Recorta o problema do trabalho alienado no capitalismo."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-476f4e4f6f32376c713330",
+      "nome": "Hegel e a dialética",
+      "autor": "Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=GoNOo27lq30",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-dialetica",
+          "prioridade": "principal",
+          "justificativa": "Introduz o movimento dialético antes da comparação."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-464a37467751734457766b",
+      "nome": "Marx no ENEM",
+      "autor": "Parabólica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=FJ7FwQsDWvk",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-dialetica",
+          "prioridade": "complementar",
+          "justificativa": "Situa a crítica marxiana para ler a questão do trabalho."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-79426c5568415f5736376f",
+      "nome": "Nietzsche e a genealogia da moral",
+      "autor": "Ernani Silva — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=yBlUhA_W67o",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-genealogia",
+          "prioridade": "principal",
+          "justificativa": "Apresenta a investigação da proveniência dos valores."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-365645525f753438446e55",
+      "nome": "Ressentimento em Nietzsche",
+      "autor": "Amauri Ferreira",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=6VER_u48DnU",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-genealogia",
+          "prioridade": "complementar",
+          "justificativa": "Recorta o mecanismo de inversão da avaliação moral."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-676268746567612d66656b",
+      "nome": "Fenomenologia em Husserl e Sartre",
+      "autor": "uspfflch",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=gbhtega-fek",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-existencia",
+          "prioridade": "complementar",
+          "justificativa": "Comparação universitária para aprofundar a passagem entre os autores."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4d44624f6e443873423149",
+      "nome": "O método fenomenológico de Husserl",
+      "autor": "Ernani Silva — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=MDbOnD8sB1I",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-existencia",
+          "prioridade": "principal",
+          "justificativa": "Introdução escolar à descrição da experiência."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4b377a76613670586e7377",
+      "nome": "Beauvoir e a condição feminina",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=K7zva6pXnsw",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-existencia",
+          "prioridade": "complementar",
+          "justificativa": "Oferece um contexto para interrogar liberdade situada."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-7a494c674e317465585363",
+      "nome": "Foucault, corpo e poder",
+      "autor": "Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=zILgN1teXSc",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-poder",
+          "prioridade": "principal",
+          "justificativa": "Situa a produção de condutas pelo poder."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-38354e644e3676596c4f34",
+      "nome": "O panóptico em Foucault",
+      "autor": "Colunas Tortas",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=85NdN6vYlO4",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-poder",
+          "prioridade": "complementar",
+          "justificativa": "A vigilância ganha um exemplo institucional delimitado."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-34526f6e4130424e754430",
+      "nome": "Questão sobre o panóptico — ENEM PPL 2023",
+      "autor": "Passei!",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=4RonA0BNuD0",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-poder",
+          "prioridade": "resolucao",
+          "justificativa": "Aplica a leitura de um dispositivo de vigilância em exercício externo."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4d424f67336641416c3241",
+      "nome": "Introdução à ética filosófica",
+      "autor": "Vitor Lima — This is Not Philosophy",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=MBOg3fAAl2A",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-moral",
+          "prioridade": "principal",
+          "justificativa": "Organiza o problema da justificação da ação."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-6b466f7a767753326a2d4d",
+      "nome": "Juízo de valor, ética e moral",
+      "autor": "Prof. Roberta Melo",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=kFozvwS2j-M",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-moral",
+          "prioridade": "complementar",
+          "justificativa": "Distingue explicitamente os termos necessários à leitura."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-5271444146416f3558436b",
+      "nome": "A ética das virtudes em Aristóteles",
+      "autor": "Anderson — Filosofia Total",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=RqDAFAo5XCk",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-virtudes",
+          "prioridade": "principal",
+          "justificativa": "Introduz a abordagem centrada na formação do caráter."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-786471514b616163645663",
+      "nome": "Ética a Nicômaco",
+      "autor": "Doxa e Episteme",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=xdqQKaacdVc",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-virtudes",
+          "prioridade": "complementar",
+          "justificativa": "Situa o problema na obra, como resumo secundário."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-6f58464a384e6755504f67",
+      "nome": "Ética aristotélica em questão",
+      "autor": "Ernani Silva — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=oXFJ8NgUPOg",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-virtudes",
+          "prioridade": "resolucao",
+          "justificativa": "Propõe aplicar o conceito em exercício."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-79653443426b39356b6b41",
+      "nome": "Kant e o imperativo categórico",
+      "autor": "Paulo Victor — Não Perca a Cabeça",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ye4CBk95kkA",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-dever",
+          "prioridade": "principal",
+          "justificativa": "Introduz a exigência moral incondicional."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-624c37556d335878314659",
+      "nome": "Introdução ao utilitarismo",
+      "autor": "Ernani Silva — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=bL7Um3Xx1FY",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-utilidade",
+          "prioridade": "principal",
+          "justificativa": "Situa o princípio de avaliação pelas consequências."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-467571316a39536753546f",
+      "nome": "Bentham e Stuart Mill",
+      "autor": "Trilhante",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Fuq1j9SgSTo",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-utilidade",
+          "prioridade": "complementar",
+          "justificativa": "Delimita a comparação entre duas versões do princípio."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4570365135594d74465141",
+      "nome": "Bentham e o princípio de utilidade",
+      "autor": "Parabólica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Ep6Q5YMtFQA",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-utilidade",
+          "prioridade": "complementar",
+          "justificativa": "Aprofunda a formulação de Bentham."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-534c556d2d694958615567",
+      "nome": "Desejo e liberdade em Spinoza",
+      "autor": "Fernando Rainho",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=SLUm-iIXaUg",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-liberdade",
+          "prioridade": "complementar",
+          "justificativa": "Recorta a relação entre desejo e ação livre."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-3173576337415743456834",
+      "nome": "Liberdade humana em Spinoza",
+      "autor": "Amauri Ferreira",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=1sWc7AWCEh4",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-liberdade",
+          "prioridade": "principal",
+          "justificativa": "Discute o conceito específico do tópico."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4e61742d574b554e6f7934",
+      "nome": "Spinoza no ENEM",
+      "autor": "Ernani Silva — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Nat-WKUNoy4",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-liberdade",
+          "prioridade": "alternativa",
+          "justificativa": "Situa o autor em uma introdução de ensino médio."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-64586f5968394c31485059",
+      "nome": "Princípios da bioética",
+      "autor": "Sublime Filosofia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=dXoYh9L1HPY",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-bioetica",
+          "prioridade": "principal",
+          "justificativa": "A aula de ensino médio aborda o principialismo como ferramenta de decisão."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-59494e34766d562d585a30",
+      "nome": "Responsabilidade em Hans Jonas",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=YIN4vmV-XZ0",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-ambiental",
+          "prioridade": "principal",
+          "justificativa": "Introduz a responsabilidade como fundamento de deveres futuros."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-45515f6468514f70776830",
+      "nome": "Biocentrismo e antropocentrismo",
+      "autor": "Encontro da Nova Consciência",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=EQ_dhQOpwh0",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-ambiental",
+          "prioridade": "complementar",
+          "justificativa": "Contrasta critérios para considerar o valor da vida."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4543444a6f5f4a48496d4d",
+      "nome": "Introdução à filosofia política",
+      "autor": "Vitor Lima — This is Not Philosophy",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ECDJo_JHImM",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-estado",
+          "prioridade": "principal",
+          "justificativa": "Estabelece o problema da autoridade política."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-354e347164644e43623973",
+      "nome": "Política moderna em Filosofia",
+      "autor": "Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=5N4qddNCb9s",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-estado",
+          "prioridade": "complementar",
+          "justificativa": "Situa o Estado no debate moderno."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-44446c564b685035756459",
+      "nome": "Maquiavel e o poder",
+      "autor": "Ernani Silva — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=DDlVKhP5udY",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-maquiavel",
+          "prioridade": "principal",
+          "justificativa": "Focaliza o critério de ação no exercício do poder."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-72724d65795451575f516b",
+      "nome": "Maquiavel no ENEM",
+      "autor": "Parabólica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=rrMeyTQW_Qk",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-maquiavel",
+          "prioridade": "alternativa",
+          "justificativa": "Oferece uma revisão histórica para situar o autor."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-765677636b416f75374c59",
+      "nome": "Contrato social em Hobbes, Locke e Rousseau",
+      "autor": "Parabólica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=vVwckAou7LY",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-contrato",
+          "prioridade": "principal",
+          "justificativa": "Contrasta os três modelos de pacto."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-73416d556e485645356449",
+      "nome": "As três teorias contratualistas",
+      "autor": "Leandro Vieira — Proenem",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=sAmUnHVE5dI",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-contrato",
+          "prioridade": "alternativa",
+          "justificativa": "Permite outra exposição escolar em torno dos mesmos autores."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-474c67695336746d766177",
+      "nome": "Contrato social e propriedade privada",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=GLgiS6tmvaw",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-contrato",
+          "prioridade": "complementar",
+          "justificativa": "A propriedade delimita um ponto de comparação dos pactos."
+        },
+        {
+          "topico": "filosofia-natureza",
+          "prioridade": "complementar",
+          "justificativa": "Situa um fundamento político da propriedade antes do debate dos recursos."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-6d2d6c35465f766743366f",
+      "nome": "Democracia representativa",
+      "autor": "Escola da Câmara",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=m-l5F_vgC6o",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-democracia",
+          "prioridade": "complementar",
+          "justificativa": "A escola legislativa delimita o mecanismo da representação."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-3258435a65584335344859",
+      "nome": "Tipos de democracia",
+      "autor": "Professora Mariane",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=2XCZeXC54HY",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-democracia",
+          "prioridade": "principal",
+          "justificativa": "A classificação permite iniciar a comparação entre formas de decisão."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-3837642d454b486c32726b",
+      "nome": "Conceitos e pensadores do liberalismo",
+      "autor": "Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=87d-EKHl2rk",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-liberalismo",
+          "prioridade": "principal",
+          "justificativa": "Introdução à tradição a ser confrontada com seus críticos."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-5139437652533168686e63",
+      "nome": "Liberalismo e marxismo",
+      "autor": "Como Pode Cair no Enem",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Q9CvRS1hhnc",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-liberalismo",
+          "prioridade": "complementar",
+          "justificativa": "Explicita o contraste entre tradições políticas."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-7339373248516d56646177",
+      "nome": "Arendt e as origens do totalitarismo",
+      "autor": "LabNAU-USP",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=s972HQmVdaw",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-totalitarismo",
+          "prioridade": "complementar",
+          "justificativa": "Leitura universitária situada na obra sobre a dominação."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-667a6239353466364f5955",
+      "nome": "Totalitarismo e banalidade do mal",
+      "autor": "LabNAU-USP",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=fzb954f6OYU",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-totalitarismo",
+          "prioridade": "complementar",
+          "justificativa": "Continuação sobre responsabilidade, sem equivaler os dois conceitos."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-3056316d31555852302d34",
+      "nome": "Cidadania e direitos",
+      "autor": "Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=0V1m1UXR0-4",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-direitos",
+          "prioridade": "principal",
+          "justificativa": "O curso escolar oferece vocabulário para examinar conquistas."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-69725234613938755f3341",
+      "nome": "Olympe de Gouges",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=irR4a98u_3A",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-revolucoes",
+          "prioridade": "complementar",
+          "justificativa": "Situa a autora da crítica à exclusão política das mulheres."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-6f6f7a4146784d42496545",
+      "nome": "Desigualdade e justiça em Rawls",
+      "autor": "Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=oozAFxMBIeE",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-distribuicao",
+          "prioridade": "principal",
+          "justificativa": "Aproxima o estudante do problema distributivo."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4f4d4453614c634e717a49",
+      "nome": "Posição original e princípios de justiça",
+      "autor": "Mateus Salvadori",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=OMDSaLcNqzI",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-distribuicao",
+          "prioridade": "complementar",
+          "justificativa": "Detalha a construção dos critérios de equidade."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-656d796e787449764d644d",
+      "nome": "Rawls em questão — ENEM PPL 2021",
+      "autor": "Passei!",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=emynxtIvMdM",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-distribuicao",
+          "prioridade": "resolucao",
+          "justificativa": "Revisão da aplicação dos princípios à estrutura básica."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-3654506e3156794d335941",
+      "nome": "Escravidão e resistência indígena e africana",
+      "autor": "Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=6TPn1VyM3YA",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-resistencia",
+          "prioridade": "complementar",
+          "justificativa": "Delimita as duas experiências na América."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-6a6964797a77364e73776f",
+      "nome": "Trabalho indígena e africano",
+      "autor": "Canal USP",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=jidyzw6Nswo",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-resistencia",
+          "prioridade": "complementar",
+          "justificativa": "Aprofundamento universitário sobre relações de dominação nas duas experiências."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-76385a647077306766514d",
+      "nome": "Conhecimento e casos de Gettier",
+      "autor": "Elan Marinho",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=v8Zdpw0gfQM",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-verdade",
+          "prioridade": "principal",
+          "justificativa": "A pergunta sobre crença verdadeira justificada permite testar o papel da sorte."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-58495f584d4c614c526645",
+      "nome": "Indução e falseabilidade em Popper",
+      "autor": "Filosofia UFRB",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=XI_XMLaLRfE",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-metodo",
+          "prioridade": "complementar",
+          "justificativa": "Aprofundamento da relação entre teste e generalização."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4e3043314c6b6158576373",
+      "nome": "Falseabilidade em Popper",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=N0C1LkaXWcs",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-metodo",
+          "prioridade": "principal",
+          "justificativa": "Introduz o critério de demarcação no nível escolar."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4d30685934536141305051",
+      "nome": "Paradigma e resolução de problemas em Kuhn",
+      "autor": "Mateus Salvadori",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=M0hY4SaA0PQ",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-paradigmas",
+          "prioridade": "complementar",
+          "justificativa": "Dá precisão acadêmica ao papel dos problemas exemplares."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4b384e3168754767494438",
+      "nome": "Kuhn e a estrutura das revoluções científicas",
+      "autor": "Partiu Universidade",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=K8N1huGgID8",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-paradigmas",
+          "prioridade": "principal",
+          "justificativa": "Entrada pela mudança científica na obra de referência."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-654835394e34514c4e4941",
+      "nome": "Plataformas e organização do trabalho",
+      "autor": "Instituto de Economia da Unicamp",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=eH59N4QLNIA",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-tecnica",
+          "prioridade": "complementar",
+          "justificativa": "Estudo de caso universitário para discutir o controle do tempo."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-7430593677766d7753526b",
+      "nome": "Trabalho e alienação",
+      "autor": "Teoria e Práxis",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=t0Y6wvmwSRk",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-tecnica",
+          "prioridade": "complementar",
+          "justificativa": "Oferece o conceito para interpretar a perda de autonomia."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4c4a4d7572776348416967",
+      "nome": "Tecnologia e trabalho — ENEM 2021",
+      "autor": "Aulalivre - Enem e vestibulares",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=LJMurwcHAig",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-tecnica",
+          "prioridade": "resolucao",
+          "justificativa": "Exercício externo relacionando técnica e trabalho."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-494d5742356c734935466f",
+      "nome": "Esfera pública",
+      "autor": "Romeu Ivolela | Academia de Filosofia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=IMWB5lsI5Fo",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-redes",
+          "prioridade": "complementar",
+          "justificativa": "Define o espaço de debate para a análise posterior dos meios digitais."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-5254485f6d633954773051",
+      "nome": "Platão e Aristóteles, mímesis e catarse",
+      "autor": "Mateus Salvadori",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=RTH_mc9Tw0Q",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-arte",
+          "prioridade": "complementar",
+          "justificativa": "Comparação acadêmica direta das duas perspectivas."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-5f7a72305177736538664d",
+      "nome": "Mímesis e catarse em Aristóteles",
+      "autor": "Filosofia na Escola",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=_zr0Qwse8fM",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-arte",
+          "prioridade": "complementar",
+          "justificativa": "Delimita a leitura aristotélica das emoções."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-316868534a394435627855",
+      "nome": "Estética em Filosofia",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=1hhSJ9D5bxU",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-arte",
+          "prioridade": "principal",
+          "justificativa": "Introduz o vocabulário antes da comparação especializada."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-3641355f69436c47586c41",
+      "nome": "Belo e sublime em Kant",
+      "autor": "Sublime Filosofia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=6A5_iClGXlA",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-gosto",
+          "prioridade": "principal",
+          "justificativa": "Introduz o belo no ensino médio pelo contraste com o sublime."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-70307144357474506e6851",
+      "nome": "Juízo estético em Kant",
+      "autor": "Filosofares - Bruno Neppo",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=p0qD5ttPnhQ",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-gosto",
+          "prioridade": "complementar",
+          "justificativa": "Dirige a discussão à fundamentação do juízo na terceira Crítica."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-576b66485f496a44486b38",
+      "nome": "Patrimônio, cultura e memória no ENEM",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=WkfH_IjDHk8",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-patrimonio",
+          "prioridade": "principal",
+          "justificativa": "Situa a relação entre conservação e memória."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4a4b3155444d494449676b",
+      "nome": "Patrimônio, memória e direitos",
+      "autor": "SescBrasil",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=JK1UDMIDIgk",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-patrimonio",
+          "prioridade": "complementar",
+          "justificativa": "Amplia a discussão para quem define o que preservar."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4b3664774c53574c387341",
+      "nome": "Indústria cultural e Escola de Frankfurt",
+      "autor": "Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=K6dwLSWL8sA",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-industria",
+          "prioridade": "principal",
+          "justificativa": "Vincula a crítica à mercantilização ao contexto teórico."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-46477a4173533258535367",
+      "nome": "Adorno e a dialética negativa",
+      "autor": "Ernani Silva — Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=FGzAsS2XSSg",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-industria",
+          "prioridade": "complementar",
+          "justificativa": "Aprofundamento para situar o autor além de uma fórmula sobre consumo."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-5f46447a70305f50413563",
+      "nome": "Indústria cultural",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=_FDzp0_PA5c",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-industria",
+          "prioridade": "alternativa",
+          "justificativa": "Segunda entrada pelo conceito de produção cultural."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-396c6739544d6f63525f67",
+      "nome": "Ubuntu e perspectivas da moral",
+      "autor": "Aula Paraná",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=9lg9TMocR_g",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-africanas",
+          "prioridade": "principal",
+          "justificativa": "Introdução escolar à discussão da pessoa em comunidade."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-77306a746a6e5454786134",
+      "nome": "Pessoa e sabedoria yorubá",
+      "autor": "Renato Noguera — Canal do Noguera",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=w0jtjnTTxa4",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-africanas",
+          "prioridade": "complementar",
+          "justificativa": "Abre outra tradição para evitar generalizar ubuntu a toda a África."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-32366b6636497532674f77",
+      "nome": "Afroperspectivismo",
+      "autor": "Renato Noguera — Instituto Conhecimento Liberta",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=26kf6Iu2gOw",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-africanas",
+          "prioridade": "complementar",
+          "justificativa": "Aprofunda a pluralidade de perspectivas e a questão da autoria."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4e70433957385a4f7a4849",
+      "nome": "Feminismos negros com Sueli Carneiro e Bianca Santana",
+      "autor": "República do Amanhã",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=NpC9W8ZOzHI",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-brasileiro",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta a voz de Carneiro ao comentário secundário."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-766c2d55574442554e416f",
+      "nome": "O pensamento de Sueli Carneiro",
+      "autor": "TV Boitempo",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=vl-UWDBUNAo",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-brasileiro",
+          "prioridade": "complementar",
+          "justificativa": "Comentário de Rosane Borges para distinguir exposição e testemunho."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-5846777a35565f615a5641",
+      "nome": "Angela Davis e Lélia Gonzalez",
+      "autor": "TV Boitempo",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=XFwz5V_aZVA",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-brasileiro",
+          "prioridade": "complementar",
+          "justificativa": "A leitura de Raquel Barreto oferece perspectiva comparativa para Gonzalez."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-38624d755545344b443377",
+      "nome": "Krenak, chefe Seattle e Kopenawa",
+      "autor": "SELVAGEM cycle of studies about life",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=8bMuUE4KD3w",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-indigenas",
+          "prioridade": "complementar",
+          "justificativa": "Situa os autores no mesmo debate, exigindo distinguir autoria e mediação."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-746d557a4573797a473377",
+      "nome": "Krenak e a educação indígena",
+      "autor": "Instituto Claro",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=tmUzEsyzG3w",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-indigenas",
+          "prioridade": "complementar",
+          "justificativa": "Acrescenta o contexto da transmissão do conhecimento."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-7468383058706953727967",
+      "nome": "Tomás de Aquino no ENEM",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=th80XpiSryg",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-razao-fe",
+          "prioridade": "complementar",
+          "justificativa": "Oferece referência cristã para o debate escolástico."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-3357705649354b4d765459",
+      "nome": "Introdução ao existencialismo",
+      "autor": "Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=3WpVI5KMvTY",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-existencia",
+          "prioridade": "alternativa",
+          "justificativa": "Permite entrar pela existência antes da terminologia fenomenológica."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-video-4431787756325544504167",
+      "nome": "Gestão de bens comuns com Elinor Ostrom",
+      "autor": "OECD",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=D1xwV2UDPAg",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-natureza",
+          "prioridade": "complementar",
+          "justificativa": "Perspectiva institucional sobre gestão comum, com idioma a verificar."
+        }
+      ]
+    },
+    {
+      "id": "leitura-filosofia-perguntas",
+      "nome": "Problemas da Filosofia",
+      "autor": "Curso Enem Gratuito",
+      "tipo": "artigo",
+      "endereco": "https://cursoenemgratuito.com.br/o-que-a-filosofia-estuda/",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "trecho",
+        "publicacao": "confirmada"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-perguntas",
+          "prioridade": "complementar",
+          "justificativa": "Introdução às perguntas características da disciplina. A página credita Ana Cristina Peron (2020) e atribui textos e exemplos a Ernani Silva."
+        }
+      ]
+    },
+    {
+      "id": "leitura-filosofia-principios",
+      "nome": "O pensamento dos pré-socráticos",
+      "autor": "Curso Enem Gratuito",
+      "tipo": "artigo",
+      "endereco": "https://cursoenemgratuito.com.br/pre-socraticos/",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "trecho",
+        "publicacao": "confirmada"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-principios",
+          "prioridade": "complementar",
+          "justificativa": "O trecho sobre a escola eleática compara estabilidade e movimento. Página de Juliana Evelyn dos Santos (2019), com crédito didático a Ernani Silva."
+        }
+      ]
+    },
+    {
+      "id": "leitura-filosofia-critica",
+      "nome": "Kant e a filosofia transcendental",
+      "autor": "Curso Enem Gratuito",
+      "tipo": "artigo",
+      "endereco": "https://cursoenemgratuito.com.br/kant-criticismo/",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "trecho",
+        "publicacao": "confirmada"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-critica",
+          "prioridade": "complementar",
+          "justificativa": "Introdução ao problema das condições do conhecer. Página de Ana Carolina Prieto (2019), com crédito didático a Ernani Silva. Não substitui a Crítica da razão pura."
+        }
+      ]
+    },
+    {
+      "id": "leitura-filosofia-razao-fe",
+      "nome": "Pensamento islâmico e Maimônides (avançado, em inglês)",
+      "autor": "Sarah Pessin — Stanford Encyclopedia of Philosophy",
+      "tipo": "artigo",
+      "endereco": "https://plato.stanford.edu/entries/maimonides-islamic/index.html",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "trecho",
+        "publicacao": "confirmada"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-razao-fe",
+          "prioridade": "complementar",
+          "justificativa": "Verbete The Influence of Islamic Thought on Maimonides, publicado em 2005 e revisto em 2014. Situa o diálogo com autores islâmicos. Aprofundamento acadêmico opcional."
+        }
+      ]
+    },
+    {
+      "id": "leitura-filosofia-brasileiro",
+      "nome": "Lélia Gonzalez na leitura de Sueli Carneiro (resenha acadêmica)",
+      "autor": "Mireile Silva Martins — Cadernos de Campo",
+      "tipo": "artigo",
+      "endereco": "https://revistas.usp.br/cadernosdecampo/pt_BR/article/view/241952",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "descricao",
+        "publicacao": "confirmada"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-brasileiro",
+          "prioridade": "complementar",
+          "justificativa": "Entre biografia e teoria, v. 35, n. 1 (2026). A ficha e o resumo identificam a resenha de Lélia Gonzalez, um retrato (Zahar, 2024). Leitura secundária, sem atribuir à resenhista as teses de Gonzalez."
+        }
+      ]
+    },
+    {
+      "id": "leitura-filosofia-indigenas",
+      "nome": "A vida é selvagem (PDF)",
+      "autor": "Ailton Krenak — Cadernos Selvagem",
+      "tipo": "pdf",
+      "endereco": "https://selvagemciclo.com.br/wp-content/uploads/2020/12/CADERNO12-AILTON.pdf",
+      "verificacao": {
+        "data": "2026-12-30",
+        "metodo": "trecho",
+        "publicacao": "confirmada"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "filosofia-indigenas",
+          "prioridade": "complementar",
+          "justificativa": "Fonte em primeira pessoa sobre vida e natureza. Dantes Editora, 2020. Conversas com Anna Dantes, transcrição e coedição de Victoria Mouawad. Não representa a fala de Kopenawa."
         }
       ]
     }
@@ -64016,6 +66606,271 @@
       "id": "geografia-conservacao",
       "suficiencia": "parcial",
       "justificativa": "Confirmar corredores, zoneamento ecológico-econômico e direitos das comunidades."
+    },
+    {
+      "id": "filosofia-perguntas",
+      "suficiencia": "parcial",
+      "justificativa": "Falta um exemplo completo de passagem da opinião à tese justificada."
+    },
+    {
+      "id": "filosofia-mito",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar se há comparação de explicações situadas, sem hierarquizar culturas."
+    },
+    {
+      "id": "filosofia-argumentos",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam reconstrução de premissas implícitas e um exercício de objeção."
+    },
+    {
+      "id": "filosofia-logica",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar contraexemplo com premissas verdadeiras e conclusão falsa e graus de apoio indutivo."
+    },
+    {
+      "id": "filosofia-linguagem",
+      "suficiencia": "parcial",
+      "justificativa": "Falta explicitar a mudança de sentido de um termo entre premissas."
+    },
+    {
+      "id": "filosofia-principios",
+      "suficiencia": "prevista",
+      "justificativa": "O contraste nominal dos dois autores, o panorama e a leitura sobre estabilidade e mudança sustentam o recorte. Conferir o uso dos fragmentos."
+    },
+    {
+      "id": "filosofia-polis",
+      "suficiencia": "parcial",
+      "justificativa": "Confirmar composição da assembleia, exclusões e justificação dos limites da igualdade."
+    },
+    {
+      "id": "filosofia-socrates",
+      "suficiencia": "prevista",
+      "justificativa": "A comparação e os dois recortes de técnica permitem contrastar persuasão e exame. Conferir a diversidade dos sofistas."
+    },
+    {
+      "id": "filosofia-platao",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confirmar o retorno à caverna e o vínculo entre educação, justiça e governo."
+    },
+    {
+      "id": "filosofia-aristoteles",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar as funções deliberativas e o critério de julgamento dos regimes."
+    },
+    {
+      "id": "filosofia-formas",
+      "suficiencia": "parcial",
+      "justificativa": "Falta comparação com Platão e distinção entre as quatro causas."
+    },
+    {
+      "id": "filosofia-helenismo",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar prazer epicurista, suspensão cética e juízo estoico em situações comparáveis."
+    },
+    {
+      "id": "filosofia-agostinho",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam iluminação e privação do bem. Rever a relação entre vontade e graça."
+    },
+    {
+      "id": "filosofia-razao-fe",
+      "suficiencia": "parcial",
+      "justificativa": "O apoio acadêmico sobre Maimônides é avançado. Falta comparação acessível das três tradições sobre demonstração e revelação."
+    },
+    {
+      "id": "filosofia-duvida",
+      "suficiencia": "prevista",
+      "justificativa": "A sequência de dúvida e objeção do mundo exterior cobre o problema central. Conferir os passos do cogito e o dualismo."
+    },
+    {
+      "id": "filosofia-experiencia",
+      "suficiencia": "prevista",
+      "justificativa": "A comparação empirista e a aplicação à causalidade cobrem as duas operações previstas. Rever o papel do hábito."
+    },
+    {
+      "id": "filosofia-critica",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir intuição, conceito e o sentido justificativo de a priori. A leitura sobre criticismo serve de apoio."
+    },
+    {
+      "id": "filosofia-iluminismo",
+      "suficiencia": "parcial",
+      "justificativa": "Falta comparação com outra fonte e com os limites de acesso ao público letrado."
+    },
+    {
+      "id": "filosofia-dialetica",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar a passagem à análise materialista e distinguir consciência, trabalho e modo de produção."
+    },
+    {
+      "id": "filosofia-genealogia",
+      "suficiencia": "prevista",
+      "justificativa": "Genealogia e ressentimento sustentam o problema da inversão. Verificar a distinção entre gênese e crítica normativa."
+    },
+    {
+      "id": "filosofia-existencia",
+      "suficiencia": "parcial",
+      "justificativa": "Falta verificar intencionalidade e a ligação entre descrição e liberdade em situação."
+    },
+    {
+      "id": "filosofia-poder",
+      "suficiencia": "prevista",
+      "justificativa": "Corpo, vigilância e aplicação ao dispositivo sustentam o núcleo disciplinar. Rever normalização pelo exame."
+    },
+    {
+      "id": "filosofia-moral",
+      "suficiencia": "prevista",
+      "justificativa": "A combinação permite examinar conceitos e avaliações. Conferir a convenção de cada autor e exemplos de decisão."
+    },
+    {
+      "id": "filosofia-virtudes",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir prudência, hábito e medida relativa à situação sem média mecânica."
+    },
+    {
+      "id": "filosofia-dever",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar teste de uma máxima, humanidade como fim e distinção entre agir por dever e conforme o dever."
+    },
+    {
+      "id": "filosofia-utilidade",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confirmar objeções sobre minorias e comparação explícita das qualidades do prazer."
+    },
+    {
+      "id": "filosofia-liberdade",
+      "suficiencia": "parcial",
+      "justificativa": "Distinguir compreensão da necessidade, fatalismo e liberdade como ausência de coerção."
+    },
+    {
+      "id": "filosofia-bioetica",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar consentimento, vulnerabilidade e distribuição de recursos em caso discutido sem prescrição clínica."
+    },
+    {
+      "id": "filosofia-ambiental",
+      "suficiencia": "parcial",
+      "justificativa": "Falta um caso de conservação que articule escalas e interesses de gerações futuras."
+    },
+    {
+      "id": "filosofia-estado",
+      "suficiencia": "parcial",
+      "justificativa": "Falta contrapor segurança, proteção de direitos e limites à autoridade em um argumento."
+    },
+    {
+      "id": "filosofia-maquiavel",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar virtù, fortuna, necessidade e contraste entre principado e república."
+    },
+    {
+      "id": "filosofia-contrato",
+      "suficiencia": "prevista",
+      "justificativa": "Os três autores e o recorte de propriedade sustentam o confronto dos pactos. Revisar soberania e vontade geral."
+    },
+    {
+      "id": "filosofia-democracia",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar distinção entre eleição, participação e deliberação com exemplos."
+    },
+    {
+      "id": "filosofia-liberalismo",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam textos contrastantes e distinção entre liberdade civil e defesa de mercados."
+    },
+    {
+      "id": "filosofia-totalitarismo",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir nível para iniciantes e distinguir terror, ideologia e responsabilidade pessoal."
+    },
+    {
+      "id": "filosofia-direitos",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar a passagem do reconhecimento legal à justificação universal dos direitos."
+    },
+    {
+      "id": "filosofia-revolucoes",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confronto textual explícito entre os sujeitos de direitos nas declarações."
+    },
+    {
+      "id": "filosofia-distribuicao",
+      "suficiencia": "parcial",
+      "justificativa": "Falta aplicar os critérios a direitos sociais brasileiros sem presumir influência de Rawls na Constituição."
+    },
+    {
+      "id": "filosofia-acoes",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam razões reparatórias e distributivas contrastadas com a igualdade formal."
+    },
+    {
+      "id": "filosofia-resistencia",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam fontes de contestação e análise de justificações da escravidão pelos agentes."
+    },
+    {
+      "id": "filosofia-verdade",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir a reconstrução do contraexemplo e comparação com critérios alternativos."
+    },
+    {
+      "id": "filosofia-metodo",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam o contraste com o positivismo e o papel de condições auxiliares nos testes."
+    },
+    {
+      "id": "filosofia-paradigmas",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar anomalia, crise e comparação de modelos sem pressupor revolução a cada discrepância."
+    },
+    {
+      "id": "filosofia-tecnica",
+      "suficiencia": "parcial",
+      "justificativa": "Falta comparar argumentos sobre eficiência e autonomia no trabalho industrial."
+    },
+    {
+      "id": "filosofia-redes",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam privacidade, acesso à palavra e qualidade das razões em redes globais."
+    },
+    {
+      "id": "filosofia-arte",
+      "suficiencia": "prevista",
+      "justificativa": "O conjunto situa a estética e confronta os autores sobre representação e catarse. Verificar divergências de tradução."
+    },
+    {
+      "id": "filosofia-gosto",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar a pretensão de concordância sem conceito e o sentido de desinteresse."
+    },
+    {
+      "id": "filosofia-patrimonio",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar critérios de seleção e esquecimento em bens e práticas brasileiras."
+    },
+    {
+      "id": "filosofia-industria",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confronto entre padronização e agência do público em fontes distintas."
+    },
+    {
+      "id": "filosofia-africanas",
+      "suficiencia": "parcial",
+      "justificativa": "Verificar contextualização da África austral e comparação de fontes, sem fundir as tradições."
+    },
+    {
+      "id": "filosofia-brasileiro",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confirmar amefricanidade e epistemicídio em textos das autoras e contextualizar seus usos."
+    },
+    {
+      "id": "filosofia-indigenas",
+      "suficiencia": "parcial",
+      "justificativa": "Confrontar com texto de Kopenawa e registrar coautoria e tradução. A leitura de Krenak cobre um dos interlocutores."
+    },
+    {
+      "id": "filosofia-natureza",
+      "suficiencia": "parcial",
+      "justificativa": "Falta comparar justificações do uso privado e comum e consequências físicas em contextos distintos."
     }
   ],
   "eixos": [

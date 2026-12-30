@@ -1,0 +1,2564 @@
+[
+  {
+    "youtubeId": "NCQITZ0TQvw",
+    "material": "filosofia-video-4e435149545a3054517677",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-perguntas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Situa a atividade reflexiva que antecede o exame de uma tese."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Cc4n_II4v_U",
+    "material": "filosofia-video-4363346e5f494934765f55",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-perguntas",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Abre pelo reconhecimento do tipo de pergunta, em vez de uma cronologia de autores."
+      }
+    ]
+  },
+  {
+    "youtubeId": "7zmhon_eQzo",
+    "material": "filosofia-video-377a6d686f6e5f65517a6f",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-mito",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Apresenta a transição debatida no ensino médio."
+      }
+    ]
+  },
+  {
+    "youtubeId": "S0fY-1E5tN0",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-mito",
+        "decisao": "rejeitada",
+        "motivo": "Repete a narrativa de nascimento da filosofia sem exemplo diferenciado."
+      }
+    ]
+  },
+  {
+    "youtubeId": "aTNzq_k4E7A",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-mito",
+        "decisao": "pendente",
+        "motivo": "Conferir se o nascimento do pensamento racional admite racionalidade nas narrativas míticas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "xhWRomuwja0",
+    "material": "filosofia-video-786857526f6d75776a6130",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-argumentos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "O contraste entre validade e verdade ajuda a examinar razões e conclusão."
+      },
+      {
+        "topico": "filosofia-logica",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Separa avaliação da inferência e verdade das proposições."
+      }
+    ]
+  },
+  {
+    "youtubeId": "oQkKH0IYMHY",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-argumentos",
+        "decisao": "pendente",
+        "motivo": "Introdução genérica sem premissas ou objeções identificadas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "iDSQOTOrYxY",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-argumentos",
+        "decisao": "pendente",
+        "motivo": "Confirmar o exercício sugerido pelo título e o nível de linguagem."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Aim2Kz8Qv5g",
+    "material": "filosofia-video-41696d324b7a3851763567",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-logica",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Contrasta as duas formas de inferência pedidas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "3CnzrIyAZ9k",
+    "material": "filosofia-video-33436e7a724979415a396b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-logica",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "O terceiro tipo oferece um contraste para reconhecer generalizações."
+      }
+    ]
+  },
+  {
+    "youtubeId": "TczggaV8X2A",
+    "material": "filosofia-video-54637a6767615638583241",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-linguagem",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz a noção que permite investigar sentido pelo uso."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Vg4BtTwCWJ4",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-linguagem",
+        "decisao": "rejeitada",
+        "motivo": "Mesmo foco em jogos sem situação comunicativa adicional identificada."
+      }
+    ]
+  },
+  {
+    "youtubeId": "JE_DGLtnfoM",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-linguagem",
+        "decisao": "pendente",
+        "motivo": "Verificar procedência didática e existência de aplicação a um argumento."
+      }
+    ]
+  },
+  {
+    "youtubeId": "dkNfTBVtRm0",
+    "material": "filosofia-video-646b4e6654425674526d30",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-principios",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Confronta as duas posições sobre ser e mudança."
+      }
+    ]
+  },
+  {
+    "youtubeId": "TIIzrsbx74E",
+    "material": "filosofia-video-5449497a72736278373445",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-principios",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Situa o debate entre as explicações de princípios naturais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Af142isUX6k",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-principios",
+        "decisao": "rejeitada",
+        "motivo": "Recorte de Parmênides já contemplado no contraste escolhido."
+      }
+    ]
+  },
+  {
+    "youtubeId": "lagrI9vpwz0",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-principios",
+        "decisao": "pendente",
+        "motivo": "Confirmar se há análise de item além do resumo dos dois autores."
+      }
+    ]
+  },
+  {
+    "youtubeId": "JdhF9h2lwNQ",
+    "material": null,
+    "coincidencia": "historia-video-4a6468463968326c774e51",
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-polis",
+        "decisao": "rejeitada",
+        "motivo": "O panorama antigo é mais amplo que a assembleia ateniense."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ZYTmCNxgC5A",
+    "material": "historia-video-5a59546d434e7867433541",
+    "coincidencia": "historia-video-5a59546d434e7867433541",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-polis",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "O curso preparatório situa a participação no mundo antigo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "PBD06WZxIuY",
+    "material": "historia-video-5042443036575a78497559",
+    "coincidencia": "historia-video-5042443036575a78497559",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-polis",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Delimita a pólis para discutir quem podia participar."
+      }
+    ]
+  },
+  {
+    "youtubeId": "TzevK3BpA3A",
+    "material": "filosofia-video-547a65764b334270413341",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-socrates",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Permite confrontar os projetos de formação pelo discurso."
+      }
+    ]
+  },
+  {
+    "youtubeId": "JoiukHt8AhQ",
+    "material": "filosofia-video-4a6f69756b487438416851",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-socrates",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Especifica a aprendizagem da persuasão."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Iz_xfcAoOEo",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-socrates",
+        "decisao": "rejeitada",
+        "motivo": "A revisão breve sobre Sócrates repete o foco sem método adicional documentado."
+      }
+    ]
+  },
+  {
+    "youtubeId": "iXYhjxfmp_U",
+    "material": "filosofia-video-695859686a78666d705f55",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-socrates",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Distingue momentos da investigação por diálogo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "RTzKatSM5HE",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-platao",
+        "decisao": "pendente",
+        "motivo": "Política é uma indicação ampla sem argumento sobre justiça delimitado."
+      }
+    ]
+  },
+  {
+    "youtubeId": "zovZmo9JUB8",
+    "material": "filosofia-video-7a6f765a6d6f394a554238",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-platao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Aborda a relação entre competência para governar e conhecimento."
+      }
+    ]
+  },
+  {
+    "youtubeId": "eK1sTqqrNDk",
+    "material": "filosofia-video-654b3173547171724e446b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-platao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Oferece a alegoria como apoio para discutir a formação do governante."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Vm0r3netlUw",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-platao",
+        "decisao": "rejeitada",
+        "motivo": "O contraste entre sensível e inteligível não documenta a passagem à justiça na cidade."
+      }
+    ]
+  },
+  {
+    "youtubeId": "J-wsZweS1qE",
+    "material": "filosofia-video-4a2d77735a776553317145",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-aristoteles",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz a vida comum como problema político."
+      }
+    ]
+  },
+  {
+    "youtubeId": "nHpMe1M3-B8",
+    "material": "filosofia-video-6e48704d65314d332d4238",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-aristoteles",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "A finalidade da comunidade amplia a discussão da natureza política."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ByFg8ic-apE",
+    "material": "filosofia-video-427946673869632d617045",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-formas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Localiza o problema da substância no estudo aristotélico."
+      }
+    ]
+  },
+  {
+    "youtubeId": "_6LtsYvd8ak",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-formas",
+        "decisao": "rejeitada",
+        "motivo": "Vida e obra têm recorte amplo demais para a causalidade."
+      }
+    ]
+  },
+  {
+    "youtubeId": "PwMnBxxYg7I",
+    "material": "filosofia-video-50774d6e42787859673749",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-formas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorta a distinção necessária para explicar a mudança."
+      }
+    ]
+  },
+  {
+    "youtubeId": "7-gUGg49fkw",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-formas",
+        "decisao": "pendente",
+        "motivo": "Confirmar se o exercício compara formas platônicas e substância ou apenas retoma Parmênides."
+      }
+    ]
+  },
+  {
+    "youtubeId": "iajQJkBVNBE",
+    "material": "filosofia-video-69616a514a6b42564e4245",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-helenismo",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Revisão de prova como segunda abordagem do período."
+      }
+    ]
+  },
+  {
+    "youtubeId": "GAMoKIm5PKY",
+    "material": "filosofia-video-47414d6f4b496d35504b59",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-helenismo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "O foco nas escolas orienta a comparação de modos de vida."
+      }
+    ]
+  },
+  {
+    "youtubeId": "x6I7mPUxGFw",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-helenismo",
+        "decisao": "rejeitada",
+        "motivo": "Terceiro panorama sem diferença de escopo demonstrada."
+      }
+    ]
+  },
+  {
+    "youtubeId": "NpN6RuH2RyQ",
+    "material": "filosofia-video-4e704e3652754832527951",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-helenismo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aprofunda uma escola e sua variação histórica."
+      }
+    ]
+  },
+  {
+    "youtubeId": "zR8BtvHWqck",
+    "material": "filosofia-video-7a5238427476485771636b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-agostinho",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Contextualiza o problema da vontade na tradição cristã."
+      }
+    ]
+  },
+  {
+    "youtubeId": "NYKUniyxQjs",
+    "material": "filosofia-video-4e594b556e697978516a73",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-agostinho",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Isola a questão da imputação do mal."
+      }
+    ]
+  },
+  {
+    "youtubeId": "kitZ9LH2PCY",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-agostinho",
+        "decisao": "pendente",
+        "motivo": "O problema específico da questão do ENEM não está indicado."
+      }
+    ]
+  },
+  {
+    "youtubeId": "TodXrV3voxU",
+    "material": "filosofia-video-546f6458725633766f7855",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-razao-fe",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz o problema das fontes do saber para o ENEM."
+      }
+    ]
+  },
+  {
+    "youtubeId": "hv_1tff0V_g",
+    "material": "filosofia-video-68765f3174666630565f67",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-razao-fe",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Abre espaço para a tradição islâmica na discussão medieval."
+      }
+    ]
+  },
+  {
+    "youtubeId": "xEv1RtHc7V4",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-razao-fe",
+        "decisao": "pendente",
+        "motivo": "Verificar nível e fontes da apresentação de Maimônides."
+      }
+    ]
+  },
+  {
+    "youtubeId": "MhsETuGqA00",
+    "material": "filosofia-video-4d68734554754771413030",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-duvida",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Situa a dúvida entre os problemas cartesianos de prova."
+      }
+    ]
+  },
+  {
+    "youtubeId": "5CYyw78zpuI",
+    "material": "filosofia-video-354359797737387a707549",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-duvida",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Aborda diretamente o procedimento que testa a certeza."
+      }
+    ]
+  },
+  {
+    "youtubeId": "fx6Vaxam6AI",
+    "material": "filosofia-video-667836566178616d364149",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-duvida",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Expõe o problema de passar da certeza de si ao mundo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "bNyD2PfYKoQ",
+    "material": "filosofia-video-624e7944325066594b6f51",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-experiencia",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "A comparação inclui os dois autores do recorte."
+      }
+    ]
+  },
+  {
+    "youtubeId": "LHfoyTUApso",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-experiencia",
+        "decisao": "rejeitada",
+        "motivo": "Outra introdução a Hume sem distinguir uma operação nova."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Rc5nSR8F1xk",
+    "material": "filosofia-video-5263356e5352384631786b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-experiencia",
+        "decisao": "aprovada",
+        "prioridade": "resolucao",
+        "motivo": "A questão comentada aplica o problema da conexão causal."
+      }
+    ]
+  },
+  {
+    "youtubeId": "GgYKG8AviPo",
+    "material": "filosofia-video-4767594b4738417669506f",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-critica",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Situa a resposta crítica à tensão entre experiência e razão."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ddEx0ZMrijw",
+    "material": "filosofia-video-64644578305a4d72696a77",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-critica",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Aula de série dedicada ao problema do conhecimento como alternativa."
+      }
+    ]
+  },
+  {
+    "youtubeId": "gC-8IlAGRYM",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-critica",
+        "decisao": "rejeitada",
+        "motivo": "A revisão geral não delimita o problema epistemológico."
+      }
+    ]
+  },
+  {
+    "youtubeId": "x4yVWZLMRE0",
+    "material": "filosofia-video-78347956575a4c4d524530",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-iluminismo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "A leitura centrada no ensaio permite discutir autonomia no debate público."
+      }
+    ]
+  },
+  {
+    "youtubeId": "vDC3T_eoGEk",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-iluminismo",
+        "decisao": "pendente",
+        "motivo": "Verificar se o trecho do ensaio acompanha uma explicação do uso público da razão."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Ga36_r3Nrlk",
+    "material": "filosofia-video-476133365f72334e726c6b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-dialetica",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aprofunda a figura do reconhecimento sem tomá-la por descrição fabril."
+      }
+    ]
+  },
+  {
+    "youtubeId": "dRhoWj-oqAg",
+    "material": "filosofia-video-6452686f576a2d6f714167",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-dialetica",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorta o problema do trabalho alienado no capitalismo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "GoNOo27lq30",
+    "material": "filosofia-video-476f4e4f6f32376c713330",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-dialetica",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz o movimento dialético antes da comparação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "FJ7FwQsDWvk",
+    "material": "filosofia-video-464a37467751734457766b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-dialetica",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Situa a crítica marxiana para ler a questão do trabalho."
+      }
+    ]
+  },
+  {
+    "youtubeId": "yBlUhA_W67o",
+    "material": "filosofia-video-79426c5568415f5736376f",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-genealogia",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Apresenta a investigação da proveniência dos valores."
+      }
+    ]
+  },
+  {
+    "youtubeId": "5O4IHZ4L-wk",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-genealogia",
+        "decisao": "pendente",
+        "motivo": "Confirmar se a explicação distingue culpa histórica e experiência psicológica."
+      }
+    ]
+  },
+  {
+    "youtubeId": "6VER_u48DnU",
+    "material": "filosofia-video-365645525f753438446e55",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-genealogia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorta o mecanismo de inversão da avaliação moral."
+      }
+    ]
+  },
+  {
+    "youtubeId": "sFvyTn0qj0g",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-genealogia",
+        "decisao": "rejeitada",
+        "motivo": "Afirmação e pessimismo deslocam o foco da gênese de valores."
+      }
+    ]
+  },
+  {
+    "youtubeId": "gbhtega-fek",
+    "material": "filosofia-video-676268746567612d66656b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-existencia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Comparação universitária para aprofundar a passagem entre os autores."
+      }
+    ]
+  },
+  {
+    "youtubeId": "MDbOnD8sB1I",
+    "material": "filosofia-video-4d44624f6e443873423149",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-existencia",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução escolar à descrição da experiência."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Dg8nIMlaXYQ",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-existencia",
+        "decisao": "pendente",
+        "motivo": "Conferir a adequação da terminologia ontológica ao ponto de partida."
+      }
+    ]
+  },
+  {
+    "youtubeId": "K7zva6pXnsw",
+    "material": "filosofia-video-4b377a76613670586e7377",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-existencia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Oferece um contexto para interrogar liberdade situada."
+      }
+    ]
+  },
+  {
+    "youtubeId": "zILgN1teXSc",
+    "material": "filosofia-video-7a494c674e317465585363",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-poder",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Situa a produção de condutas pelo poder."
+      }
+    ]
+  },
+  {
+    "youtubeId": "85NdN6vYlO4",
+    "material": "filosofia-video-38354e644e3676596c4f34",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-poder",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "A vigilância ganha um exemplo institucional delimitado."
+      }
+    ]
+  },
+  {
+    "youtubeId": "4RonA0BNuD0",
+    "material": "filosofia-video-34526f6e4130424e754430",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-poder",
+        "decisao": "aprovada",
+        "prioridade": "resolucao",
+        "motivo": "Aplica a leitura de um dispositivo de vigilância em exercício externo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "MBOg3fAAl2A",
+    "material": "filosofia-video-4d424f67336641416c3241",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-moral",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Organiza o problema da justificação da ação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "07pEiRymoLk",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-moral",
+        "decisao": "rejeitada",
+        "motivo": "Repete a introdução sem delimitar valor e descrição."
+      }
+    ]
+  },
+  {
+    "youtubeId": "kFozvwS2j-M",
+    "material": "filosofia-video-6b466f7a767753326a2d4d",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-moral",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Distingue explicitamente os termos necessários à leitura."
+      }
+    ]
+  },
+  {
+    "youtubeId": "RqDAFAo5XCk",
+    "material": "filosofia-video-5271444146416f3558436b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-virtudes",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz a abordagem centrada na formação do caráter."
+      }
+    ]
+  },
+  {
+    "youtubeId": "xdqQKaacdVc",
+    "material": "filosofia-video-786471514b616163645663",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-virtudes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Situa o problema na obra, como resumo secundário."
+      }
+    ]
+  },
+  {
+    "youtubeId": "oXFJ8NgUPOg",
+    "material": "filosofia-video-6f58464a384e6755504f67",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-virtudes",
+        "decisao": "aprovada",
+        "prioridade": "resolucao",
+        "motivo": "Propõe aplicar o conceito em exercício."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ye4CBk95kkA",
+    "material": "filosofia-video-79653443426b39356b6b41",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-dever",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz a exigência moral incondicional."
+      }
+    ]
+  },
+  {
+    "youtubeId": "XLgmR6EIxSk",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-dever",
+        "decisao": "rejeitada",
+        "motivo": "Repete o imperativo sem aplicação adicional identificada."
+      }
+    ]
+  },
+  {
+    "youtubeId": "bL7Um3Xx1FY",
+    "material": "filosofia-video-624c37556d335878314659",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-utilidade",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Situa o princípio de avaliação pelas consequências."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Fuq1j9SgSTo",
+    "material": "filosofia-video-467571316a39536753546f",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-utilidade",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Delimita a comparação entre duas versões do princípio."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Ep6Q5YMtFQA",
+    "material": "filosofia-video-4570365135594d74465141",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-utilidade",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aprofunda a formulação de Bentham."
+      }
+    ]
+  },
+  {
+    "youtubeId": "pD4tiKByVPQ",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-utilidade",
+        "decisao": "pendente",
+        "motivo": "Conferir procedência e se distingue qualidade e quantidade em Mill."
+      }
+    ]
+  },
+  {
+    "youtubeId": "SLUm-iIXaUg",
+    "material": "filosofia-video-534c556d2d694958615567",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-liberdade",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Recorta a relação entre desejo e ação livre."
+      }
+    ]
+  },
+  {
+    "youtubeId": "1sWc7AWCEh4",
+    "material": "filosofia-video-3173576337415743456834",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-liberdade",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Discute o conceito específico do tópico."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Nat-WKUNoy4",
+    "material": "filosofia-video-4e61742d574b554e6f7934",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-liberdade",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Situa o autor em uma introdução de ensino médio."
+      }
+    ]
+  },
+  {
+    "youtubeId": "dXoYh9L1HPY",
+    "material": "filosofia-video-64586f5968394c31485059",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-bioetica",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "A aula de ensino médio aborda o principialismo como ferramenta de decisão."
+      }
+    ]
+  },
+  {
+    "youtubeId": "_MACo5aQSbA",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-bioetica",
+        "decisao": "pendente",
+        "motivo": "O debate jurídico sobre recusa exige conferir adequação ao nível escolar."
+      }
+    ]
+  },
+  {
+    "youtubeId": "DRlNUwDv7qs",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-bioetica",
+        "decisao": "rejeitada",
+        "motivo": "A administração em enfermagem desloca o foco do dilema público para a prática profissional."
+      }
+    ]
+  },
+  {
+    "youtubeId": "YIN4vmV-XZ0",
+    "material": "filosofia-video-59494e34766d562d585a30",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-ambiental",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz a responsabilidade como fundamento de deveres futuros."
+      }
+    ]
+  },
+  {
+    "youtubeId": "PNCboKlU4to",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-ambiental",
+        "decisao": "rejeitada",
+        "motivo": "Repete o recorte de Jonas sem outro exemplo delimitado."
+      }
+    ]
+  },
+  {
+    "youtubeId": "yhmR6J7ndJ0",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-ambiental",
+        "decisao": "rejeitada",
+        "motivo": "Lançamento de livro sem demonstração de exposição didática."
+      }
+    ]
+  },
+  {
+    "youtubeId": "EQ_dhQOpwh0",
+    "material": "filosofia-video-45515f6468514f70776830",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-ambiental",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Contrasta critérios para considerar o valor da vida."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ECDJo_JHImM",
+    "material": "filosofia-video-4543444a6f5f4a48496d4d",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-estado",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Estabelece o problema da autoridade política."
+      }
+    ]
+  },
+  {
+    "youtubeId": "5N4qddNCb9s",
+    "material": "filosofia-video-354e347164644e43623973",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-estado",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Situa o Estado no debate moderno."
+      }
+    ]
+  },
+  {
+    "youtubeId": "bvEKkoxsmII",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-estado",
+        "decisao": "pendente",
+        "motivo": "Confirmar se o recorte jurídico discute legitimidade além de soberania legal."
+      }
+    ]
+  },
+  {
+    "youtubeId": "DDlVKhP5udY",
+    "material": "filosofia-video-44446c564b685035756459",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-maquiavel",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Focaliza o critério de ação no exercício do poder."
+      }
+    ]
+  },
+  {
+    "youtubeId": "rrMeyTQW_Qk",
+    "material": "filosofia-video-72724d65795451575f516b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-maquiavel",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Oferece uma revisão histórica para situar o autor."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Aoi1Byd3RzA",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-maquiavel",
+        "decisao": "pendente",
+        "motivo": "Treino sem questão ou conceito identificável."
+      }
+    ]
+  },
+  {
+    "youtubeId": "vVwckAou7LY",
+    "material": "filosofia-video-765677636b416f75374c59",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-contrato",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Contrasta os três modelos de pacto."
+      }
+    ]
+  },
+  {
+    "youtubeId": "sAmUnHVE5dI",
+    "material": "filosofia-video-73416d556e485645356449",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-contrato",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Permite outra exposição escolar em torno dos mesmos autores."
+      }
+    ]
+  },
+  {
+    "youtubeId": "GLgiS6tmvaw",
+    "material": "filosofia-video-474c67695336746d766177",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-contrato",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "A propriedade delimita um ponto de comparação dos pactos."
+      },
+      {
+        "topico": "filosofia-natureza",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Situa um fundamento político da propriedade antes do debate dos recursos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "3GZHpnth0fM",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-contrato",
+        "decisao": "rejeitada",
+        "motivo": "Quarta exposição geral sem problema adicional identificado."
+      }
+    ]
+  },
+  {
+    "youtubeId": "m-l5F_vgC6o",
+    "material": "filosofia-video-6d2d6c35465f766743366f",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-democracia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "A escola legislativa delimita o mecanismo da representação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "2XCZeXC54HY",
+    "material": "filosofia-video-3258435a65584335344859",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-democracia",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "A classificação permite iniciar a comparação entre formas de decisão."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Z_1gZ1iQf0c",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-democracia",
+        "decisao": "rejeitada",
+        "motivo": "Sistema diretorial excede o recorte de participação e representação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "87d-EKHl2rk",
+    "material": "filosofia-video-3837642d454b486c32726b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-liberalismo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução à tradição a ser confrontada com seus críticos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Q9CvRS1hhnc",
+    "material": "filosofia-video-5139437652533168686e63",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-liberalismo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Explicita o contraste entre tradições políticas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "a0UVM-7kMuw",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-liberalismo",
+        "decisao": "rejeitada",
+        "motivo": "Locke isolado não cobre as críticas dos séculos XIX e XX."
+      }
+    ]
+  },
+  {
+    "youtubeId": "s972HQmVdaw",
+    "material": "filosofia-video-7339373248516d56646177",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-totalitarismo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Leitura universitária situada na obra sobre a dominação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "fzb954f6OYU",
+    "material": "filosofia-video-667a6239353466364f5955",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-totalitarismo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Continuação sobre responsabilidade, sem equivaler os dois conceitos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "zdNuzFRIL0A",
+    "material": "historia-video-7a644e757a4652494c3041",
+    "coincidencia": "historia-video-7a644e757a4652494c3041",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-direitos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Contextualiza mudanças históricas nas três famílias de direitos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "0V1m1UXR0-4",
+    "material": "filosofia-video-3056316d31555852302d34",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-direitos",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "O curso escolar oferece vocabulário para examinar conquistas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "yMJUWb--YdQ",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-direitos",
+        "decisao": "rejeitada",
+        "motivo": "A tipologia duplica a introdução sem novos casos indicados."
+      }
+    ]
+  },
+  {
+    "youtubeId": "irR4a98u_3A",
+    "material": "filosofia-video-69725234613938755f3341",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-revolucoes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Situa a autora da crítica à exclusão política das mulheres."
+      }
+    ]
+  },
+  {
+    "youtubeId": "EM2f3UhvqzY",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-revolucoes",
+        "decisao": "pendente",
+        "motivo": "Verificar se o lançamento contém leitura comparativa das declarações."
+      }
+    ]
+  },
+  {
+    "youtubeId": "bmr1Txq1fj4",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-revolucoes",
+        "decisao": "rejeitada",
+        "motivo": "Panorama histórico já existente sem foco na contradição normativa."
+      }
+    ]
+  },
+  {
+    "youtubeId": "oozAFxMBIeE",
+    "material": "filosofia-video-6f6f7a4146784d42496545",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-distribuicao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Aproxima o estudante do problema distributivo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "OMDSaLcNqzI",
+    "material": "filosofia-video-4f4d4453614c634e717a49",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-distribuicao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Detalha a construção dos critérios de equidade."
+      }
+    ]
+  },
+  {
+    "youtubeId": "_h1xuCp6TLg",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-distribuicao",
+        "decisao": "rejeitada",
+        "motivo": "Segunda exposição de equidade sem aplicação constitucional indicada."
+      }
+    ]
+  },
+  {
+    "youtubeId": "emynxtIvMdM",
+    "material": "filosofia-video-656d796e787449764d644d",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-distribuicao",
+        "decisao": "aprovada",
+        "prioridade": "resolucao",
+        "motivo": "Revisão da aplicação dos princípios à estrutura básica."
+      }
+    ]
+  },
+  {
+    "youtubeId": "UdcKVhu_ilk",
+    "material": "historia-video-5564634b5668755f696c6b",
+    "coincidencia": "historia-video-5564634b5668755f696c6b",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-acoes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Fornece o contexto brasileiro para avaliar instrumentos de inclusão."
+      }
+    ]
+  },
+  {
+    "youtubeId": "jz73_fqzV2E",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-acoes",
+        "decisao": "pendente",
+        "motivo": "Falta delimitar mecanismo, argumento ou caso adicional."
+      }
+    ]
+  },
+  {
+    "youtubeId": "KI8mTc7mdhI",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-acoes",
+        "decisao": "rejeitada",
+        "motivo": "Equidade em geral não assegura análise de uma ação afirmativa."
+      }
+    ]
+  },
+  {
+    "youtubeId": "6TPn1VyM3YA",
+    "material": "filosofia-video-3654506e3156794d335941",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-resistencia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Delimita as duas experiências na América."
+      }
+    ]
+  },
+  {
+    "youtubeId": "sjc3rOj_Z9A",
+    "material": null,
+    "coincidencia": "historia-video-736a6333724f6a5f5a3941",
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-resistencia",
+        "decisao": "rejeitada",
+        "motivo": "O tráfico atlântico isolado não cobre o confronto de argumentos sobre resistência na América."
+      }
+    ]
+  },
+  {
+    "youtubeId": "jidyzw6Nswo",
+    "material": "filosofia-video-6a6964797a77364e73776f",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-resistencia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aprofundamento universitário sobre relações de dominação nas duas experiências."
+      }
+    ]
+  },
+  {
+    "youtubeId": "vVFWcUj1pDY",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-resistencia",
+        "decisao": "rejeitada",
+        "motivo": "Panorama do tráfico à abolição já representado em História."
+      }
+    ]
+  },
+  {
+    "youtubeId": "v8Zdpw0gfQM",
+    "material": "filosofia-video-76385a647077306766514d",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-verdade",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "A pergunta sobre crença verdadeira justificada permite testar o papel da sorte."
+      }
+    ]
+  },
+  {
+    "youtubeId": "jyy-e0l0gUA",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-verdade",
+        "decisao": "pendente",
+        "motivo": "A epistemologia das virtudes exige conferir o nível e a autoria da exposição."
+      }
+    ]
+  },
+  {
+    "youtubeId": "XI_XMLaLRfE",
+    "material": "filosofia-video-58495f584d4c614c526645",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-metodo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aprofundamento da relação entre teste e generalização."
+      }
+    ]
+  },
+  {
+    "youtubeId": "N0C1LkaXWcs",
+    "material": "filosofia-video-4e3043314c6b6158576373",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-metodo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz o critério de demarcação no nível escolar."
+      }
+    ]
+  },
+  {
+    "youtubeId": "IBnvIvOftSo",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-metodo",
+        "decisao": "rejeitada",
+        "motivo": "Outra introdução acadêmica sobre Popper sem problema adicional delimitado."
+      }
+    ]
+  },
+  {
+    "youtubeId": "f5RTnoc2iS4",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-metodo",
+        "decisao": "pendente",
+        "motivo": "Confirmar se a revisão de Comte aborda o papel da previsão científica."
+      }
+    ]
+  },
+  {
+    "youtubeId": "M0hY4SaA0PQ",
+    "material": "filosofia-video-4d30685934536141305051",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-paradigmas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Dá precisão acadêmica ao papel dos problemas exemplares."
+      }
+    ]
+  },
+  {
+    "youtubeId": "h-VPJ0JQLWc",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-paradigmas",
+        "decisao": "rejeitada",
+        "motivo": "Ciência normal já representada no aprofundamento de paradigma."
+      }
+    ]
+  },
+  {
+    "youtubeId": "K8N1huGgID8",
+    "material": "filosofia-video-4b384e3168754767494438",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-paradigmas",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Entrada pela mudança científica na obra de referência."
+      }
+    ]
+  },
+  {
+    "youtubeId": "eH59N4QLNIA",
+    "material": "filosofia-video-654835394e34514c4e4941",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-tecnica",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Estudo de caso universitário para discutir o controle do tempo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "t0Y6wvmwSRk",
+    "material": "filosofia-video-7430593677766d7753526b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-tecnica",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Oferece o conceito para interpretar a perda de autonomia."
+      }
+    ]
+  },
+  {
+    "youtubeId": "LJMurwcHAig",
+    "material": "filosofia-video-4c4a4d7572776348416967",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-tecnica",
+        "decisao": "aprovada",
+        "prioridade": "resolucao",
+        "motivo": "Exercício externo relacionando técnica e trabalho."
+      }
+    ]
+  },
+  {
+    "youtubeId": "IMWB5lsI5Fo",
+    "material": "filosofia-video-494d5742356c734935466f",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-redes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Define o espaço de debate para a análise posterior dos meios digitais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "AfmlYOkOuIo",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-redes",
+        "decisao": "pendente",
+        "motivo": "Entrevista sem procedência de republicação ou recorte digital demonstrados."
+      }
+    ]
+  },
+  {
+    "youtubeId": "RTH_mc9Tw0Q",
+    "material": "filosofia-video-5254485f6d633954773051",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-arte",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Comparação acadêmica direta das duas perspectivas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "_zr0Qwse8fM",
+    "material": "filosofia-video-5f7a72305177736538664d",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-arte",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Delimita a leitura aristotélica das emoções."
+      }
+    ]
+  },
+  {
+    "youtubeId": "1hhSJ9D5bxU",
+    "material": "filosofia-video-316868534a394435627855",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-arte",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz o vocabulário antes da comparação especializada."
+      }
+    ]
+  },
+  {
+    "youtubeId": "6A5_iClGXlA",
+    "material": "filosofia-video-3641355f69436c47586c41",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-gosto",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduz o belo no ensino médio pelo contraste com o sublime."
+      }
+    ]
+  },
+  {
+    "youtubeId": "p0qD5ttPnhQ",
+    "material": "filosofia-video-70307144357474506e6851",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-gosto",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Dirige a discussão à fundamentação do juízo na terceira Crítica."
+      }
+    ]
+  },
+  {
+    "youtubeId": "WkfH_IjDHk8",
+    "material": "filosofia-video-576b66485f496a44486b38",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-patrimonio",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Situa a relação entre conservação e memória."
+      }
+    ]
+  },
+  {
+    "youtubeId": "GcwVREEWkn8",
+    "material": null,
+    "coincidencia": "historia-video-47637756524545576b6e38",
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-patrimonio",
+        "decisao": "rejeitada",
+        "motivo": "O panorama de diversidade duplica o recorte introdutório sem critério adicional demonstrado."
+      }
+    ]
+  },
+  {
+    "youtubeId": "JK1UDMIDIgk",
+    "material": "filosofia-video-4a4b3155444d494449676b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-patrimonio",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Amplia a discussão para quem define o que preservar."
+      }
+    ]
+  },
+  {
+    "youtubeId": "GYlSTcaqIC0",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-patrimonio",
+        "decisao": "rejeitada",
+        "motivo": "Procedimentos de memória oral não resolvem a questão do valor patrimonial."
+      }
+    ]
+  },
+  {
+    "youtubeId": "K6dwLSWL8sA",
+    "material": "filosofia-video-4b3664774c53574c387341",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-industria",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Vincula a crítica à mercantilização ao contexto teórico."
+      }
+    ]
+  },
+  {
+    "youtubeId": "FGzAsS2XSSg",
+    "material": "filosofia-video-46477a4173533258535367",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-industria",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aprofundamento para situar o autor além de uma fórmula sobre consumo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "RJVEmxBMeQI",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-industria",
+        "decisao": "rejeitada",
+        "motivo": "Resumo geral da escola sem contraste adicional."
+      }
+    ]
+  },
+  {
+    "youtubeId": "_FDzp0_PA5c",
+    "material": "filosofia-video-5f46447a70305f50413563",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-industria",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Segunda entrada pelo conceito de produção cultural."
+      }
+    ]
+  },
+  {
+    "youtubeId": "9lg9TMocR_g",
+    "material": "filosofia-video-396c6739544d6f63525f67",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-africanas",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introdução escolar à discussão da pessoa em comunidade."
+      }
+    ]
+  },
+  {
+    "youtubeId": "w0jtjnTTxa4",
+    "material": "filosofia-video-77306a746a6e5454786134",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-africanas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Abre outra tradição para evitar generalizar ubuntu a toda a África."
+      }
+    ]
+  },
+  {
+    "youtubeId": "26kf6Iu2gOw",
+    "material": "filosofia-video-32366b6636497532674f77",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-africanas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aprofunda a pluralidade de perspectivas e a questão da autoria."
+      }
+    ]
+  },
+  {
+    "youtubeId": "np582BQeBlI",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-africanas",
+        "decisao": "pendente",
+        "motivo": "Conferir a análise de ubuntu e a correspondência ao exercício citado."
+      }
+    ]
+  },
+  {
+    "youtubeId": "NpC9W8ZOzHI",
+    "material": "filosofia-video-4e70433957385a4f7a4849",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-brasileiro",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Acrescenta a voz de Carneiro ao comentário secundário."
+      }
+    ]
+  },
+  {
+    "youtubeId": "DW1kZ9yzkI8",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-brasileiro",
+        "decisao": "pendente",
+        "motivo": "Verificar obra e fontes mobilizadas na exposição sobre Gonzalez."
+      }
+    ]
+  },
+  {
+    "youtubeId": "vl-UWDBUNAo",
+    "material": "filosofia-video-766c2d55574442554e416f",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-brasileiro",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Comentário de Rosane Borges para distinguir exposição e testemunho."
+      }
+    ]
+  },
+  {
+    "youtubeId": "XFwz5V_aZVA",
+    "material": "filosofia-video-5846777a35565f615a5641",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-brasileiro",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "A leitura de Raquel Barreto oferece perspectiva comparativa para Gonzalez."
+      }
+    ]
+  },
+  {
+    "youtubeId": "WzsAGSjVCsQ",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-indigenas",
+        "decisao": "pendente",
+        "motivo": "O título não delimita autores ou argumento sobre terra e humanidade."
+      }
+    ]
+  },
+  {
+    "youtubeId": "8bMuUE4KD3w",
+    "material": "filosofia-video-38624d755545344b443377",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-indigenas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Situa os autores no mesmo debate, exigindo distinguir autoria e mediação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "tmUzEsyzG3w",
+    "material": "filosofia-video-746d557a4573797a473377",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-indigenas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Acrescenta o contexto da transmissão do conhecimento."
+      }
+    ]
+  },
+  {
+    "youtubeId": "6z1laon9Eec",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-natureza",
+        "decisao": "pendente",
+        "motivo": "Confirmar a presença de argumentos sobre apropriação e uso da terra."
+      }
+    ]
+  },
+  {
+    "youtubeId": "HpBuAFDS8v8",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-natureza",
+        "decisao": "pendente",
+        "motivo": "Verificar idioma, autoria e adequação da exposição sobre bens comuns."
+      }
+    ]
+  },
+  {
+    "youtubeId": "-C6Hjz3g0tw",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-perguntas",
+        "decisao": "rejeitada",
+        "motivo": "A origem histórica não ensina por si a construir uma pergunta."
+      }
+    ]
+  },
+  {
+    "youtubeId": "th80XpiSryg",
+    "material": "filosofia-video-7468383058706953727967",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-razao-fe",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Oferece referência cristã para o debate escolástico."
+      }
+    ]
+  },
+  {
+    "youtubeId": "OwQzLl_vKpY",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-iluminismo",
+        "decisao": "rejeitada",
+        "motivo": "Segunda leitura do ensaio sem contraponto documental identificável."
+      }
+    ]
+  },
+  {
+    "youtubeId": "3WpVI5KMvTY",
+    "material": "filosofia-video-3357705649354b4d765459",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-existencia",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Permite entrar pela existência antes da terminologia fenomenológica."
+      }
+    ]
+  },
+  {
+    "youtubeId": "_cK7SDed6Pk",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "filosofia-liberdade",
+        "decisao": "pendente",
+        "motivo": "Conferir idioma, tradução de esforço e alcance do comentário."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ASaGB7qwrLw",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "filosofia-indigenas",
+        "decisao": "rejeitada",
+        "motivo": "A cobertura da abertura de um ciclo não demonstra exposição dos argumentos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "D1xwV2UDPAg",
+    "material": "filosofia-video-4431787756325544504167",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "filosofia-natureza",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Perspectiva institucional sobre gestão comum, com idioma a verificar."
+      }
+    ]
+  }
+]

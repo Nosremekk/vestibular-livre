@@ -24,8 +24,8 @@ const pratica = { vestibulares: [exame.id], topicos: [topico.id] }
 const total = filtrar(banco, { ...pratica, secundarios: true }).length
 const parametros = new URLSearchParams({ vestibular: exame.id, topico: topico.id })
 const recursos = materiaisDoTopico(catalogo, topico.id)
-const leituras = recursos.filter(m => m.tipo === 'artigo')
-const materiais = recursos.filter(m => m.tipo !== 'artigo')
+const leituras = recursos.filter(m => m.tipo === 'artigo' || (m.tipo === 'pdf' && /^https?:/i.test(m.endereco)))
+const materiais = recursos.filter(m => !leituras.includes(m))
 const autorComum = materiais.length > 1 && materiais.every(m => m.autor === materiais[0].autor)
   ? materiais[0].autor : undefined
 const rotulos = {

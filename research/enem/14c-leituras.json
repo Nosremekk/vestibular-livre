@@ -1,0 +1,107 @@
+[
+  {
+    "topico": "filosofia-perguntas",
+    "autorOuPortal": "Curso Enem Gratuito",
+    "nome": "Problemas da Filosofia",
+    "url": "https://cursoenemgratuito.com.br/o-que-a-filosofia-estuda/",
+    "data": "2026-12-30",
+    "decisao": "selecionada",
+    "motivo": "Introdução às perguntas características da disciplina. A página credita Ana Cristina Peron (2020) e atribui textos e exemplos a Ernani Silva.",
+    "material": "leitura-filosofia-perguntas"
+  },
+  {
+    "topico": "filosofia-principios",
+    "autorOuPortal": "Curso Enem Gratuito",
+    "nome": "O pensamento dos pré-socráticos",
+    "url": "https://cursoenemgratuito.com.br/pre-socraticos/",
+    "data": "2026-12-30",
+    "decisao": "selecionada",
+    "motivo": "O trecho sobre a escola eleática compara estabilidade e movimento. Página de Juliana Evelyn dos Santos (2019), com crédito didático a Ernani Silva.",
+    "material": "leitura-filosofia-principios"
+  },
+  {
+    "topico": "filosofia-critica",
+    "autorOuPortal": "Curso Enem Gratuito",
+    "nome": "Kant e a filosofia transcendental",
+    "url": "https://cursoenemgratuito.com.br/kant-criticismo/",
+    "data": "2026-12-30",
+    "decisao": "selecionada",
+    "motivo": "Introdução ao problema das condições do conhecer. Página de Ana Carolina Prieto (2019), com crédito didático a Ernani Silva. Não substitui a Crítica da razão pura.",
+    "material": "leitura-filosofia-critica"
+  },
+  {
+    "topico": "filosofia-moral",
+    "autorOuPortal": "Curso Enem Gratuito",
+    "nome": "Ética, liberdade e valores",
+    "url": "https://cursoenemgratuito.com.br/o-que-e-etica/",
+    "data": "2026-12-30",
+    "decisao": "reserva",
+    "motivo": "Ana Carolina Prieto (2019), com crédito didático a Ernani Silva. A distinção proposta é uma convenção. A dupla de aulas já apresenta o vocabulário."
+  },
+  {
+    "topico": "filosofia-formas",
+    "autorOuPortal": "Curso Enem Gratuito",
+    "nome": "Metafísica na Antiguidade e na Modernidade",
+    "url": "https://cursoenemgratuito.com.br/metafisica/",
+    "data": "2026-12-30",
+    "decisao": "reserva",
+    "motivo": "Ana Carolina Prieto (2019), com crédito didático a Ernani Silva. Panorama amplo sem contraste suficientemente preciso entre ato, potência e forma."
+  },
+  {
+    "topico": "filosofia-revolucoes",
+    "autorOuPortal": "Currículo Paulista",
+    "nome": "Material didático, p. 77",
+    "url": "https://efape.educacao.sp.gov.br/curriculopaulista/wp-content/uploads/downloads/2a%20se%CC%81rie%203o%20BIM_alterado.pdf#page=77",
+    "data": "2026-12-30",
+    "decisao": "pendente",
+    "motivo": "HTTP 502. Conferir edição, tradução e a presença das declarações antes de indicar."
+  },
+  {
+    "topico": "filosofia-razao-fe",
+    "autorOuPortal": "Sarah Pessin — Stanford Encyclopedia of Philosophy",
+    "nome": "Pensamento islâmico e Maimônides (avançado, em inglês)",
+    "url": "https://plato.stanford.edu/entries/maimonides-islamic/index.html",
+    "data": "2026-12-30",
+    "decisao": "selecionada",
+    "motivo": "Verbete The Influence of Islamic Thought on Maimonides, publicado em 2005 e revisto em 2014. Situa o diálogo com autores islâmicos. Aprofundamento acadêmico opcional.",
+    "material": "leitura-filosofia-razao-fe"
+  },
+  {
+    "topico": "filosofia-brasileiro",
+    "autorOuPortal": "Saúde e Sociedade",
+    "nome": "Entrevista com Sueli Carneiro",
+    "url": "https://revistas.usp.br/sausoc/pt_BR/article/view/250990",
+    "data": "2026-12-30",
+    "decisao": "pendente",
+    "motivo": "HTTP 502. Entrevista indicada pela pesquisa externa, sem confirmação do texto ou dos créditos nesta consulta."
+  },
+  {
+    "topico": "filosofia-brasileiro",
+    "autorOuPortal": "Mireile Silva Martins — Cadernos de Campo",
+    "nome": "Lélia Gonzalez na leitura de Sueli Carneiro (resenha acadêmica)",
+    "url": "https://revistas.usp.br/cadernosdecampo/pt_BR/article/view/241952",
+    "data": "2026-12-30",
+    "decisao": "selecionada",
+    "motivo": "Entre biografia e teoria, v. 35, n. 1 (2026). A ficha e o resumo identificam a resenha de Lélia Gonzalez, um retrato (Zahar, 2024). Leitura secundária, sem atribuir à resenhista as teses de Gonzalez.",
+    "material": "leitura-filosofia-brasileiro"
+  },
+  {
+    "topico": "filosofia-africanas",
+    "autorOuPortal": "eduCAPES",
+    "nome": "Pensamento filosófico africano, p. 125",
+    "url": "https://educapes.capes.gov.br/bitstream/capes/917517/2/MARIADIAS2024PRODEDUC%20%281%29.pdf#page=125",
+    "data": "2026-12-30",
+    "decisao": "pendente",
+    "motivo": "HTTP 503. Verificar a seção e a autoria antes de recomendar."
+  },
+  {
+    "topico": "filosofia-indigenas",
+    "autorOuPortal": "Ailton Krenak — Cadernos Selvagem",
+    "nome": "A vida é selvagem (PDF)",
+    "url": "https://selvagemciclo.com.br/wp-content/uploads/2020/12/CADERNO12-AILTON.pdf",
+    "data": "2026-12-30",
+    "decisao": "selecionada",
+    "motivo": "Fonte em primeira pessoa sobre vida e natureza. Dantes Editora, 2020. Conversas com Anna Dantes, transcrição e coedição de Victoria Mouawad. Não representa a fala de Kopenawa.",
+    "material": "leitura-filosofia-indigenas"
+  }
+]
