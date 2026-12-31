@@ -1,0 +1,3434 @@
+[
+  {
+    "youtubeId": "oQ10Zbf2GBU",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-interacao",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Emissor, Receptor, Referente. Conferir se permite identificar quem fala, a quem, por qual canal e com que finalidade.",
+        "capitulos": [
+          {
+            "nome": "Emissor",
+            "inicioSegundos": 62
+          },
+          {
+            "nome": "Receptor",
+            "inicioSegundos": 101
+          },
+          {
+            "nome": "Referente",
+            "inicioSegundos": 321
+          }
+        ],
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6f5131305a626632474255"
+  },
+  {
+    "youtubeId": "__yBEldSx18",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-interacao",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em Português | Os elementos da comunicação. Conferir se permite identificar quem fala, a quem, por qual canal e com que finalidade.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-5f5f7942456c6453783138"
+  },
+  {
+    "youtubeId": "Z-iNsm1xwwM",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-interacao",
+        "prioridade": "alternativa",
+        "justificativa": "Já há introdução e alternativa da FGV.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "yO2NlqMVOwA",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-signos",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Linguagem verbal, Linguagem não verbal, Linguagem mista. Conferir se permite explicar como palavra, imagem e gesto se completam ou divergem.",
+        "capitulos": [
+          {
+            "nome": "Linguagem verbal",
+            "inicioSegundos": 75
+          },
+          {
+            "nome": "Linguagem não verbal",
+            "inicioSegundos": 171
+          },
+          {
+            "nome": "Linguagem mista",
+            "inicioSegundos": 328
+          }
+        ],
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-794f324e6c714d564f7741"
+  },
+  {
+    "youtubeId": "Gb_D0fRBXSY",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-signos",
+        "prioridade": "alternativa",
+        "justificativa": "Repete o contraste verbal e não verbal sem explicitar linguagem mista.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "2ffelWMrKGs",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-signos",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em ENEM 2017, questões comentadas sobre linguagem verbal e não verbal. Conferir se permite explicar como palavra, imagem e gesto se completam ou divergem.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-326666656c574d724b4773"
+  },
+  {
+    "youtubeId": "JUKlpFDRZZg",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-funcoes",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Funções da Linguagem: Aula Completa. Conferir se permite justificar a função predominante pelas marcas da mensagem.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4a554b6c704644525a5a67"
+  },
+  {
+    "youtubeId": "S2dtzN2ldiI",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-funcoes",
+        "prioridade": "alternativa",
+        "justificativa": "A revisão das seis funções repete a introdução.",
+        "capitulos": [
+          {
+            "nome": "Função referencial",
+            "inicioSegundos": 64
+          },
+          {
+            "nome": "Função emotiva",
+            "inicioSegundos": 133
+          },
+          {
+            "nome": "Função conativa",
+            "inicioSegundos": 202
+          },
+          {
+            "nome": "Função fática",
+            "inicioSegundos": 284
+          },
+          {
+            "nome": "Função poética",
+            "inicioSegundos": 415
+          }
+        ],
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "xHVSZP37W6k",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-funcoes",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Exercícios de Funções da Linguagem [Prof Noslen]. Conferir se permite justificar a função predominante pelas marcas da mensagem.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-784856535a50333757366b"
+  },
+  {
+    "youtubeId": "97HnRw7riVU",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-funcoes",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Funções da Linguagem + resolução de questões | Canal Inteligente. Conferir se permite justificar a função predominante pelas marcas da mensagem.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-3937486e52773772695655"
+  },
+  {
+    "youtubeId": "hspjjYeFQvs",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-localizacao",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Descritor 1: a habilidade de localizar informações explícitas no texto. Conferir se permite recuperar dados com suas restrições de tempo e alcance.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6873706a6a596546517673"
+  },
+  {
+    "youtubeId": "1CQJz_ZLeJM",
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "portugues-localizacao",
+        "prioridade": "alternativa",
+        "justificativa": "Título localizado e foco em avaliação externa sem confirmação de nível.",
+        "decisao": "pendente"
+      }
+    ]
+  },
+  {
+    "youtubeId": "fLnwf8YPUrE",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-localizacao",
+        "prioridade": "complementar",
+        "justificativa": "A revisão geral não delimita localização de informação.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "wdFrnEkV9V0",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-tema",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Como resumir a ideia principal em uma frase, Como anotar as ideias secundárias corretamente. Conferir se permite resumir em uma frase o que o texto afirma sobre o tema.",
+        "capitulos": [
+          {
+            "nome": "Como resumir a ideia principal em uma frase",
+            "inicioSegundos": 32
+          },
+          {
+            "nome": "Como anotar as ideias secundárias corretamente",
+            "inicioSegundos": 353
+          }
+        ],
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-776446726e456b56395630"
+  },
+  {
+    "youtubeId": "LN-l6KY5eZk",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-tema",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Língua Portuguesa | Como identificar o tema de um texto |  9° ano |  Profª Gislane Tessarolo. Conferir se permite resumir em uma frase o que o texto afirma sobre o tema.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4c4e2d6c364b5935655a6b"
+  },
+  {
+    "youtubeId": "AiOpVoblBYQ",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-tema",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em Como Achar a Ideia Central de um Texto (Passo a Passo). Conferir se permite resumir em uma frase o que o texto afirma sobre o tema.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-41694f70566f626c425951"
+  },
+  {
+    "youtubeId": "92ftCUKTzHQ",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-inferencias",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Língua Portuguesa no Enem: Inferência. Conferir se permite combinar duas pistas para justificar uma conclusão implícita.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-3932667443554b547a4851"
+  },
+  {
+    "youtubeId": "bsq0agrlSCs",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-inferencias",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em Português | Inferência de Informações Implícitas no Texto. Conferir se permite combinar duas pistas para justificar uma conclusão implícita.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-627371306167726c534373"
+  },
+  {
+    "youtubeId": "fdsnOO0vPw4",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-inferencias",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em AULA 25 – Inferências | Exercícios 1. Conferir se permite combinar duas pistas para justificar uma conclusão implícita.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6664736e4f4f3076507734"
+  },
+  {
+    "youtubeId": "IRe1duamo0M",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-pressupostos",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Pressupostos e Subentendidos [Prof. Noslen]. Conferir se permite negar uma frase e verificar que informação permanece pressuposta.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-495265316475616d6f304d"
+  },
+  {
+    "youtubeId": "9kD3T9g6Hbg",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-pressupostos",
+        "prioridade": "alternativa",
+        "justificativa": "Repete a dupla de conceitos sem outra aplicação documentada.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "m8t0GAuzUoY",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-fato",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Língua Portuguesa - Aula 21 - Distinção de fato e opinião. Conferir se permite separar o acontecimento relatado da avaliação de quem o relata.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6d3874304741757a556f59"
+  },
+  {
+    "youtubeId": "qN4rHKVnVEc",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-fato",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em Do fato à opinião: uma questão de leitura! | Rioeduca na TV – Língua Portuguesa - 9º Ano. Conferir se permite separar o acontecimento relatado da avaliação de quem o relata.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-714e3472484b566e564563"
+  },
+  {
+    "youtubeId": "UG56gP94QFI",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-fato",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em AULA 16 – Fato X Opinião | Exercícios 1. Conferir se permite separar o acontecimento relatado da avaliação de quem o relata.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-5547353667503934514649"
+  },
+  {
+    "youtubeId": "Vp4J3Ta0448",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-comparacao",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em SAEB - Língua portuguesa - 9º ano - Aula 06 - D20 - (RELAÇÃO ENTRE TEXTOS). Conferir se permite confrontar recortes, omissões e posições sobre um mesmo tema.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-5670344a33546130343438"
+  },
+  {
+    "youtubeId": "4vl_YpPc2eQ",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-comparacao",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Enem 2023 | Exercícios de Comparação de Textos - [Professor Noslen]. Conferir se permite confrontar recortes, omissões e posições sobre um mesmo tema.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-34766c5f59705063326551"
+  },
+  {
+    "youtubeId": "Ji7gt_YEQdI",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-critica",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Erro 1: extrapolar os limites do texto, Erro 2: diminuir as informações do texto. Conferir se permite testar cada conclusão contra as evidências e os limites do texto.",
+        "capitulos": [
+          {
+            "nome": "Erro 1: extrapolar os limites do texto",
+            "inicioSegundos": 15
+          },
+          {
+            "nome": "Erro 2: diminuir as informações do texto",
+            "inicioSegundos": 46
+          }
+        ],
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4a693767745f5945516449"
+  },
+  {
+    "youtubeId": "B_wl2-R26ZQ",
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "portugues-critica",
+        "prioridade": "complementar",
+        "justificativa": "Confirmar se a técnica inclui análise de evidência.",
+        "decisao": "pendente"
+      }
+    ]
+  },
+  {
+    "youtubeId": "wCrRch6fAIY",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-critica",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em O que são os distratores do ENEM? Veja através da resolução de uma questão. Conferir se permite testar cada conclusão contra as evidências e os limites do texto.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-7743725263683666414959"
+  },
+  {
+    "youtubeId": "Yj0cJ3D9WUg",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-generos",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Tipo descritivo, Tipo narrativo, Questões comentadas: identificando o expositivo, Questão comentada: texto descritivo, Questões comentadas: texto narrativo, Questão comentada: texto injuntivo, Tipo x gênero na prática, Questão comentada: crônica. Conferir se permite distinguir função social do gênero e sequência dominante.",
+        "capitulos": [
+          {
+            "nome": "Tipo descritivo",
+            "inicioSegundos": 39
+          },
+          {
+            "nome": "Tipo narrativo",
+            "inicioSegundos": 208
+          },
+          {
+            "nome": "Questões comentadas: identificando o expositivo",
+            "inicioSegundos": 845
+          },
+          {
+            "nome": "Questão comentada: texto descritivo",
+            "inicioSegundos": 1480
+          },
+          {
+            "nome": "Questões comentadas: texto narrativo",
+            "inicioSegundos": 1702
+          },
+          {
+            "nome": "Questão comentada: texto injuntivo",
+            "inicioSegundos": 2191
+          },
+          {
+            "nome": "Tipo x gênero na prática",
+            "inicioSegundos": 2332
+          },
+          {
+            "nome": "Questão comentada: crônica",
+            "inicioSegundos": 2822
+          }
+        ],
+        "decisao": "selecionada"
+      },
+      {
+        "topico": "portugues-narracao",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Questão comentada: texto descritivo, Questões comentadas: texto narrativo. Conferir se permite separar avanço da ação e caracterização do cenário.",
+        "capitulos": [
+          {
+            "nome": "Questão comentada: texto descritivo",
+            "inicioSegundos": 1480
+          },
+          {
+            "nome": "Questões comentadas: texto narrativo",
+            "inicioSegundos": 1702
+          }
+        ],
+        "decisao": "selecionada"
+      },
+      {
+        "topico": "portugues-exposicao",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Questões comentadas: identificando o expositivo. Conferir se permite reconstruir a passagem de uma definição a um exemplo.",
+        "capitulos": [
+          {
+            "nome": "Questões comentadas: identificando o expositivo",
+            "inicioSegundos": 845
+          }
+        ],
+        "decisao": "selecionada"
+      },
+      {
+        "topico": "portugues-injuncao",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Questão comentada: texto injuntivo. Conferir se permite comparar como manual, receita e regulamento orientam condutas.",
+        "capitulos": [
+          {
+            "nome": "Questão comentada: texto injuntivo",
+            "inicioSegundos": 2191
+          }
+        ],
+        "decisao": "selecionada"
+      },
+      {
+        "topico": "portugues-memoria",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Questão comentada: crônica. Conferir se permite comparar a construção da memória no relato pessoal e na narrativa cotidiana.",
+        "capitulos": [
+          {
+            "nome": "Questão comentada: crônica",
+            "inicioSegundos": 2822
+          }
+        ],
+        "decisao": "selecionada"
+      },
+      {
+        "topico": "portugues-quadrinhos",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Tipo x gênero na prática. Conferir se permite cruzar sequência visual, gestos e falas para inferir crítica.",
+        "capitulos": [
+          {
+            "nome": "Tipo x gênero na prática",
+            "inicioSegundos": 2332
+          }
+        ],
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-596a30634a334439575567"
+  },
+  {
+    "youtubeId": "CChmOEkhRDY",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-generos",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em Gêneros Textuais no Enem [Prof. Noslen] #noenemcomnoslen #professornoslen #enem #exercício. Conferir se permite distinguir função social do gênero e sequência dominante.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4343686d4f456b68524459"
+  },
+  {
+    "youtubeId": "PEOKP3J2vfM",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-generos",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Enem | Exercises on Textual Genres - [Professor Noslen] #professornoslen #enem. Conferir se permite distinguir função social do gênero e sequência dominante.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-50454f4b50334a3276664d"
+  },
+  {
+    "youtubeId": "VAKSZEf6tsg",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-narracao",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em TIPOS DE TEXTO: TEXTO NARRATIVO, DESCRITIVO E DISSERTATIVO | AULA 1. Conferir se permite separar avanço da ação e caracterização do cenário.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-56414b535a456636747367"
+  },
+  {
+    "youtubeId": "iudz7fglmxA",
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "portugues-narracao",
+        "prioridade": "complementar",
+        "justificativa": "Conferir se as dicas tratam da leitura ou apenas da escrita.",
+        "decisao": "pendente"
+      }
+    ]
+  },
+  {
+    "youtubeId": "U7HtBbIa-7c",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-exposicao",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Tipologias Textuais: Exposição - Brasil Escola. Conferir se permite reconstruir a passagem de uma definição a um exemplo.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-55374874426249612d3763"
+  },
+  {
+    "youtubeId": "-vT-wKWfU-4",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-exposicao",
+        "prioridade": "alternativa",
+        "justificativa": "Repete a introdução expositiva.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "B_5MHc9SKNc",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-injuncao",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em TEXTO INJUNTIVO X PRESCRITIVO. Conferir se permite comparar como manual, receita e regulamento orientam condutas.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-425f354d486339534b4e63"
+  },
+  {
+    "youtubeId": "DoUYfJ0z8mo",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-injuncao",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em Injunção e Prescrição | É COISA DO ENEM #1. Conferir se permite comparar como manual, receita e regulamento orientam condutas.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-446f5559664a307a386d6f"
+  },
+  {
+    "youtubeId": "fwBRVMLERDs",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-injuncao",
+        "prioridade": "complementar",
+        "justificativa": "A comparação com prescrição é mais precisa.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "4ro9xVbP87c",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-jornalismo",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em A diferença entre notícia e reportagem. Conferir se permite comparar seleção de fontes e enquadramento do acontecimento.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-34726f3978566250383763"
+  },
+  {
+    "youtubeId": "P4lj8RfLIxA",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-jornalismo",
+        "prioridade": "alternativa",
+        "justificativa": "Repete a distinção já representada.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "fJwuiJXS9oQ",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-jornalismo",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em ENEM | Português - Dica 5 - RESOLUÇÃO DE QUESTÃO: notícia | TuboAulas. Conferir se permite comparar seleção de fontes e enquadramento do acontecimento.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-664a7775694a5853396f51"
+  },
+  {
+    "youtubeId": "9KwFhRbeZW8",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-opiniao",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Artigo de opinião e editorial. Conferir se permite reconhecer a voz institucional, a posição assinada e a avaliação de obra.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-394b7746685262655a5738"
+  },
+  {
+    "youtubeId": "CHRKp93Mgbg",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-opiniao",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Gênero Textual: Resenha Crítica - Prof. Tayane Macedo. Conferir se permite reconhecer a voz institucional, a posição assinada e a avaliação de obra.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4348524b7039334d676267"
+  },
+  {
+    "youtubeId": "bHFnbPPeEkg",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-opiniao",
+        "prioridade": "complementar",
+        "justificativa": "Prioriza produzir artigo em vez de reconhecer vozes.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "veMjcZvUtX4",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-participacao",
+        "prioridade": "complementar",
+        "justificativa": "A página original de carta aberta tem evidência mais direta.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "Q2Qv05y8JZk",
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "portugues-participacao",
+        "prioridade": "complementar",
+        "justificativa": "Confirmar autonomia em relação à prova da UEMG.",
+        "decisao": "pendente"
+      }
+    ]
+  },
+  {
+    "youtubeId": "i0UysGeKDmg",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-participacao",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em ABAIXO-ASSINADO Como fazer? Para que serve?. Conferir se permite comparar pedidos e destinatários em cartas abertas, manifestos e abaixo-assinados.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-693055797347654b446d67"
+  },
+  {
+    "youtubeId": "IxEWdRSwrRk",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-participacao",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Enem 2023 - Língua Portuguesa - Carta aberta à população brasileira. Conferir se permite comparar pedidos e destinatários em cartas abertas, manifestos e abaixo-assinados.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-497845576452537772526b"
+  },
+  {
+    "youtubeId": "bfdRaNQwa4k",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-participacao",
+        "prioridade": "complementar",
+        "justificativa": "Produção reivindicatória desloca o foco da leitura.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "4NynGf-hqPA",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-ciencia",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em GÊNERO TEXTUAL: ARTIGO DE DIVULGAÇÃO CIENTÍFICA | Aula 01. Conferir se permite analisar a adaptação de um artigo para leitores não especializados.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-344e796e47662d68715041"
+  },
+  {
+    "youtubeId": "x_YAQVa27PY",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-ciencia",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em L.E.I.A. | Língua Port. | O artigo de divulgação científica | 8° ano | 4° Bim. | Prof.ª Gislane T. Conferir se permite analisar a adaptação de um artigo para leitores não especializados.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-785f594151566132375059"
+  },
+  {
+    "youtubeId": "kRLb-cOABY4",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-ciencia",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Língua Portuguesa | Verbetes de enciclopédias | 4º ano | 4º Bimestre | Prof.ª Jessika Falleiros. Conferir se permite analisar a adaptação de um artigo para leitores não especializados.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6b524c622d634f41425934"
+  },
+  {
+    "youtubeId": "_QvqPO26bTg",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-ciencia",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em RESPONDENDO QUESTÕES #2 | Artigo de divulgação científica. Conferir se permite analisar a adaptação de um artigo para leitores não especializados.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-5f517671504f3236625467"
+  },
+  {
+    "youtubeId": "P4BKk95MaoM",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-memoria",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Língua Portuguesa - 6º, 7º, 8º e 9º Ano - Biografia e Autobiografia. Conferir se permite comparar a construção da memória no relato pessoal e na narrativa cotidiana.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-5034424b6b39354d616f4d"
+  },
+  {
+    "youtubeId": "Z-ki5rOBaQI",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-memoria",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em O relato:  uma crônica de jornal. Conferir se permite comparar a construção da memória no relato pessoal e na narrativa cotidiana.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-5a2d6b6935724f42615149"
+  },
+  {
+    "youtubeId": "rsHTB-bhp8Q",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-memoria",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Enem 2016 - Linguagens | Questão 128 (Caderno Rosa). Conferir se permite comparar a construção da memória no relato pessoal e na narrativa cotidiana.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-72734854422d6268703851"
+  },
+  {
+    "youtubeId": "_2GmiPRAZBs",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-memoria",
+        "prioridade": "complementar",
+        "justificativa": "O contraste entre relato e diário é mais informativo.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "WrHDbJ8M42Y",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-referencia",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Coesão referencial, Relação anafórica, Relação catafórica, Relação dêitica, Questões de provas. Conferir se permite localizar antecedentes e antecipações em cadeias pronominais.",
+        "capitulos": [
+          {
+            "nome": "Coesão referencial",
+            "inicioSegundos": 220
+          },
+          {
+            "nome": "Relação anafórica",
+            "inicioSegundos": 323
+          },
+          {
+            "nome": "Relação catafórica",
+            "inicioSegundos": 482
+          },
+          {
+            "nome": "Relação dêitica",
+            "inicioSegundos": 583
+          },
+          {
+            "nome": "Questões de provas",
+            "inicioSegundos": 763
+          }
+        ],
+        "decisao": "selecionada"
+      },
+      {
+        "topico": "portugues-deixis",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Relação dêitica. Conferir se permite reconstituir quem diz aqui e agora ao mudar a situação de fala.",
+        "capitulos": [
+          {
+            "nome": "Relação dêitica",
+            "inicioSegundos": 583
+          }
+        ],
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-57724844624a384d343259"
+  },
+  {
+    "youtubeId": "f1vCAm294i8",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-referencia",
+        "prioridade": "alternativa",
+        "justificativa": "A principal já articula os dois mecanismos e inclui dêixis.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "j0SlwgqJnDg",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-referencia",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Coesão Textual - Pronomes | Missão ENEM #15. Conferir se permite localizar antecedentes e antecipações em cadeias pronominais.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6a30536c7767714a6e4467"
+  },
+  {
+    "youtubeId": "AJeCPWYOWcM",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-lexical",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Coesão Lexical - Sinônimos, Antônimos, Hiperônimos e Hipônimos. Conferir se permite reconstruir uma cadeia de nomes e substituições.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-414a65435057594f57634d"
+  },
+  {
+    "youtubeId": "HgA1k94mpDA",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-lexical",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em Substituição lexical, Elipse. Conferir se permite reconstruir uma cadeia de nomes e substituições.",
+        "capitulos": [
+          {
+            "nome": "Substituição lexical",
+            "inicioSegundos": 92
+          },
+          {
+            "nome": "Elipse",
+            "inicioSegundos": 521
+          }
+        ],
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-486741316b39346d704441"
+  },
+  {
+    "youtubeId": "OaON5wujVkQ",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-lexical",
+        "prioridade": "complementar",
+        "justificativa": "O par lexical já aparece na aula de referência.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "AKn23xPgGw8",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-conectores",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Português: Valor Semântico de Conectivos - ENEM. Conferir se permite substituir conectores e testar se a relação de sentido se mantém.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-414b6e3233785067477738"
+  },
+  {
+    "youtubeId": "7UcizQ8YsNA",
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "portugues-conectores",
+        "prioridade": "complementar",
+        "justificativa": "Verificar contexto perdido no corte.",
+        "capitulos": [
+          {
+            "nome": "Conjunções mais utilizadas",
+            "inicioSegundos": 74
+          }
+        ],
+        "decisao": "pendente"
+      }
+    ]
+  },
+  {
+    "youtubeId": "cu_ylZewlBs",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-conectores",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Questão 65: Valor semântico das conjunções. Conferir se permite substituir conectores e testar se a relação de sentido se mantém.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-63755f796c5a65776c4273"
+  },
+  {
+    "youtubeId": "AC_Mg0hOwCA",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-progressao",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Língua Portuguesa - Aula 05 - Textualização. Progressão temática. Conferir se permite mapear o que cada parágrafo retoma e acrescenta.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-41435f4d6730684f774341"
+  },
+  {
+    "youtubeId": "bG_qJVqxq-A",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-progressao",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em Paragrafação e Progressão discursiva ou temática. Conferir se permite mapear o que cada parágrafo retoma e acrescenta.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-62475f714a567178712d41"
+  },
+  {
+    "youtubeId": "mCMXXh91Ebg",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-progressao",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em RESOLVENDO QUESTÃO DE PROGRESSÃO TEMÁTICA | LINGUAGENS ENEM - Prof. Gabriel Torres. Conferir se permite mapear o que cada parágrafo retoma e acrescenta.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6d434d5858683931456267"
+  },
+  {
+    "youtubeId": "qyGqAtbbEaU",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-coerencia",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Coesão e Coerência textual: aula, exemplos e exercícios. Conferir se permite testar pertinência e compatibilidade das proposições no universo do texto.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-7179477141746262456155"
+  },
+  {
+    "youtubeId": "14otgSqgjcU",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-coerencia",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em FRAGMENTOS DE LINGUAGEM | Metarregras de Coerência. Conferir se permite testar pertinência e compatibilidade das proposições no universo do texto.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-31346f74675371676a6355"
+  },
+  {
+    "youtubeId": "fWllAv6pj70",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-coerencia",
+        "prioridade": "alternativa",
+        "justificativa": "Terceira visão geral sem nova operação identificada.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "ujuLR31WhEM",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-sentido",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em 🟣 CONOTAÇÃO e DENOTAÇÃO | Aula de Português da Prof. Letícia | Português do Zero. Conferir se permite comparar valores afetivos de palavras próximas em uma manchete.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-756a754c5233315768454d"
+  },
+  {
+    "youtubeId": "JgyYsINwZZs",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-sentido",
+        "prioridade": "alternativa",
+        "justificativa": "Mesmo contraste sem novo contexto de aplicação.",
+        "capitulos": [
+          {
+            "nome": "Denotação: o sentido próprio",
+            "inicioSegundos": 72
+          }
+        ],
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "SUJWPl5exLU",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-sentido",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Campo Lexical e Campo Semântico: as relações de sentido entre as palavras. Conferir se permite comparar valores afetivos de palavras próximas em uma manchete.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-53554a57506c3565784c55"
+  },
+  {
+    "youtubeId": "xhBvdWiYZKk",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-ambiguidade",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em POLISSEMIA, AMBIGUIDADE E DUPLO SENTIDO. Conferir se permite demonstrar duas leituras possíveis e localizar o gatilho lexical.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-78684276645769595a4b6b"
+  },
+  {
+    "youtubeId": "IDWJiuo4wkc",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-ambiguidade",
+        "prioridade": "alternativa",
+        "justificativa": "Repete a oposição já presente no conjunto.",
+        "capitulos": [
+          {
+            "nome": "questão sobre ambiguidade 2",
+            "inicioSegundos": 805
+          }
+        ],
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "OpIRjdQjo1U",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-ambiguidade",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Homônimos e Parônimos - Brasil Escola. Conferir se permite demonstrar duas leituras possíveis e localizar o gatilho lexical.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4f7049526a64516a6f3155"
+  },
+  {
+    "youtubeId": "I9wbXwN7s5c",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-ambiguidade",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Enem 2003: polissemia. Conferir se permite demonstrar duas leituras possíveis e localizar o gatilho lexical.",
+        "decisao": "selecionada"
+      },
+      {
+        "topico": "portugues-quadrinhos",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Enem 2003: polissemia. Conferir se permite cruzar sequência visual, gestos e falas para inferir crítica.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4939776258774e37733563"
+  },
+  {
+    "youtubeId": "6KBV7pFlTNs",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-ambiguidade",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em ENEM 2025 Questão 31 Resolvida | Literatura: Tecnologias da Informação e da Comunicação. Conferir se permite demonstrar duas leituras possíveis e localizar o gatilho lexical.",
+        "decisao": "selecionada"
+      },
+      {
+        "topico": "portugues-impacto",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em ENEM 2025 Questão 31 Resolvida | Literatura: Tecnologias da Informação e da Comunicação. Conferir se permite relacionar mudanças no meio de comunicação a novas práticas sociais.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-364b42563770466c544e73"
+  },
+  {
+    "youtubeId": "5WYXuC7rtZ0",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-ironia",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Humor e ironia no texto | Língua Portuguesa | Encontro 10 -  10.11. Conferir se permite identificar a tensão entre o sentido literal e a posição sugerida.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-3557595875433772745a30"
+  },
+  {
+    "youtubeId": "dDkBM-6tZmE",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-ironia",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em Efeitos de humor e ironia | Rioeduca na TV – Língua Portuguesa - 7º Ano. Conferir se permite identificar a tensão entre o sentido literal e a posição sugerida.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-64446b424d2d36745a6d45"
+  },
+  {
+    "youtubeId": "JTBdNLtjxyY",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-ironia",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Enem 2016 Reaplicação/ Enem 2016 PPL - Autoria Linguagem - Questão 108 | Linguagens, prova amarela. Conferir se permite identificar a tensão entre o sentido literal e a posição sugerida.",
+        "decisao": "selecionada"
+      },
+      {
+        "topico": "portugues-registro",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Enem 2016 Reaplicação/ Enem 2016 PPL - Autoria Linguagem - Questão 108 | Linguagens, prova amarela. Conferir se permite reformular uma mensagem para interlocutores e meios distintos.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4a5442644e4c746a787959"
+  },
+  {
+    "youtubeId": "JcrJKGWfe6E",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-deixis",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Deíticos pessoais, temporais e espaciais | Dicas de português. Conferir se permite reconstituir quem diz aqui e agora ao mudar a situação de fala.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4a63724a4b475766653645"
+  },
+  {
+    "youtubeId": "Kkg4tfBKQjQ",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-deixis",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Dêiticos: pronomes demonstrativos. Conferir se permite reconstituir quem diz aqui e agora ao mudar a situação de fala.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4b6b67347466424b516a51"
+  },
+  {
+    "youtubeId": "xEUgaW8nU3Q",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-atos",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Semântica e pragmática - Atos de fala. Conferir se permite inferir se uma pergunta funciona como pedido ou crítica.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-784555676157386e553351"
+  },
+  {
+    "youtubeId": "3wfLwnnFgZk",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-atos",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em 07 - Pragmática - atos de fala, implicaduras e máximas. Conferir se permite inferir se uma pergunta funciona como pedido ou crítica.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-3377664c776e6e46675a6b"
+  },
+  {
+    "youtubeId": "bJfnoUwKH2Y",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-atos",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em atos de fala. Conferir se permite inferir se uma pergunta funciona como pedido ou crítica.",
+        "capitulos": [
+          {
+            "nome": "atos de fala",
+            "inicioSegundos": 948
+          }
+        ],
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-624a666e6f55774b483259"
+  },
+  {
+    "youtubeId": "xfjSzZf6JA4",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-imagens",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em FIGURAS DE LINGUAGEM PARA O ENEM | QUER QUE DESENHE?. Conferir se permite relacionar imagens de época ao contexto social de um poema.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-78666a537a5a66364a4134"
+  },
+  {
+    "youtubeId": "VaEnniNW0kQ",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-imagens",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Figuras de Linguagem - Metonímia [Professor Noslen] #professornoslen #metonímia. Conferir se permite relacionar imagens de época ao contexto social de um poema.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-5661456e6e694e57306b51"
+  },
+  {
+    "youtubeId": "F-REL7pIW7U",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-imagens",
+        "prioridade": "complementar",
+        "justificativa": "Fragmento curto sobre recurso já coberto.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "vAlNVnmI26M",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-imagens",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em FIGURAS DE LINGUAGEM - METÁFORA NO ENEM. Conferir se permite relacionar imagens de época ao contexto social de um poema.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-76416c4e566e6d4932364d"
+  },
+  {
+    "youtubeId": "RPkl9n104yw",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-contraste",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Aula 8 - Figuras de Pensamento | Interpretação de Texto. Conferir se permite explicar o efeito de oposição ou atenuação numa passagem.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-52506b6c396e3130347977"
+  },
+  {
+    "youtubeId": "52de_UqXZqs",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-contraste",
+        "prioridade": "alternativa",
+        "justificativa": "Segunda exposição geral sem aplicação distinta.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "WX1a64w8Dpk",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-repeticao",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Aula 7 - Figuras de Construção (sintaxe) | Interpretação de texto. Conferir se permite comparar versões com e sem repetição de estruturas.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-575831613634773844706b"
+  },
+  {
+    "youtubeId": "a_aYxgtmUKQ",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-repeticao",
+        "prioridade": "alternativa",
+        "justificativa": "A sequência já tem teoria e prática.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "0U4V0B0tiU0",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-repeticao",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Figuras de sintaxe - exercícios; - Português. Conferir se permite comparar versões com e sem repetição de estruturas.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-3055345630423074695530"
+  },
+  {
+    "youtubeId": "UAXdzLKMM8k",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-som",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em FIGURAS DE LINGUAGEM | AULA 1 | FIGURAS DE SOM. Conferir se permite ler em voz alta e relacionar recorrências sonoras ao efeito do verso.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-554158647a4c4b4d4d386b"
+  },
+  {
+    "youtubeId": "mNjR85-4QII",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-som",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em O que é Aliteração? - Extensivo Português | Descomplica. Conferir se permite ler em voz alta e relacionar recorrências sonoras ao efeito do verso.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6d4e6a5238352d34514949"
+  },
+  {
+    "youtubeId": "2QHCvHNOx3I",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-som",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Métrica, Ritmo e Rima. ProfªElaine Oliveira. Conferir se permite ler em voz alta e relacionar recorrências sonoras ao efeito do verso.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-3251484376484e4f783349"
+  },
+  {
+    "youtubeId": "OiB49ndIYoE",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-intertexto",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em O que é INTERTEXTUALIDADE [paráfrase, paródia, etc.]. Conferir se permite comparar uma obra e sua retomada em outra linguagem.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4f694234396e6449596f45"
+  },
+  {
+    "youtubeId": "_Ny_MTz2qGM",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-intertexto",
+        "prioridade": "alternativa",
+        "justificativa": "O par de procedimentos já orienta a principal.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "41GJVK4QFTY",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-intertexto",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Resolução de uma questão de intertextualidade do ENEM. Conferir se permite comparar uma obra e sua retomada em outra linguagem.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-3431474a564b3451465459"
+  },
+  {
+    "youtubeId": "AgVcTjuP3d0",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-tese",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Estabelecer relação entre a tese e os argumentos oferecidos para sustentá-la - descritor 8 do SAEB. Conferir se permite reconstruir a passagem das razões à posição defendida.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-41675663546a7550336430"
+  },
+  {
+    "youtubeId": "MTN22VCTwQw",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-tese",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Identificar a tese de um texto | Língua Portuguesa | Encontro 8 - 02.10. Conferir se permite reconstruir a passagem das razões à posição defendida.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4d544e3232564354775177"
+  },
+  {
+    "youtubeId": "aD0mkfL1jqE",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-evidencia",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Tipos de argumento | Rioeduca na TV – Língua Portuguesa - 9º Ano. Conferir se permite avaliar a pertinência de exemplos, dados e fontes para sustentar a tese.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6144306d6b664c316a7145"
+  },
+  {
+    "youtubeId": "87_nbcz1qQ8",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-evidencia",
+        "prioridade": "alternativa",
+        "justificativa": "Enfoque na produção para redação.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "DA7V30X2mkg",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-evidencia",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em FALÁCIAS - APELO À IGNORÂNCIA, RACIOCÍNIO CIRCULAR. Conferir se permite avaliar a pertinência de exemplos, dados e fontes para sustentar a tese.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-44413756333058326d6b67"
+  },
+  {
+    "youtubeId": "MaWcEz9279o",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-evidencia",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Enem 2019 | Português: estretégia argumentativa | Questão 8 (branco). Conferir se permite avaliar a pertinência de exemplos, dados e fontes para sustentar a tese.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4d615763457a393237396f"
+  },
+  {
+    "youtubeId": "mpOt2RcDx60",
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "portugues-evidencia",
+        "prioridade": "resolucao",
+        "justificativa": "Conferir a prova regional e a estratégia demonstrada.",
+        "decisao": "pendente"
+      }
+    ]
+  },
+  {
+    "youtubeId": "EXRlEIye0j4",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-refutacao",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em 2ª Série - Língua Portuguesa - Aula 25 - Contra-Argumentação. Conferir se permite distinguir a objeção citada da resposta do autor.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4558526c45497965306a34"
+  },
+  {
+    "youtubeId": "9sGhE_cPXJk",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-refutacao",
+        "prioridade": "complementar",
+        "justificativa": "Ênfase em desempenho no debate.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "EMKVprFPERQ",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-persuasao",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em H24 ENEM: Reconhecer no texto estratégias argumentati… | Decodificando a Competência 7 de Linguagens. Conferir se permite relacionar medo, sedução ou intimidação ao público visado.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-454d4b5670724650455251"
+  },
+  {
+    "youtubeId": "w-twgX70LxI",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-persuasao",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em Estratégias argumentativas - LINGUAGENS ENEM - C7H24. Conferir se permite relacionar medo, sedução ou intimidação ao público visado.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-772d7477675837304c7849"
+  },
+  {
+    "youtubeId": "xIU-for2dyE",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-persuasao",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Questões do ENEM com PROPAGANDA. Conferir se permite relacionar medo, sedução ou intimidação ao público visado.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-7849552d666f7232647945"
+  },
+  {
+    "youtubeId": "z4bdKku0ous",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-operadores",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Operadores argumentativos. Conferir se permite comparar a orientação de até, apenas e mesmo em conclusões.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-7a3462644b6b75306f7573"
+  },
+  {
+    "youtubeId": "5qoxyXLnmnc",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-operadores",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em O QUE SÃO OS OPERADORES ARGUMENTATIVOS? | REDAÇÃO ENEM. Conferir se permite comparar a orientação de até, apenas e mesmo em conclusões.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-35716f7879584c6e6d6e63"
+  },
+  {
+    "youtubeId": "NK4DZCGLmpI",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-modalizacao",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Modalização do discurso. Conferir se permite graduar certeza, possibilidade e obrigação em versões da mesma afirmação.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4e4b34445a43474c6d7049"
+  },
+  {
+    "youtubeId": "_jOUIHgvlog",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-modalizacao",
+        "prioridade": "alternativa",
+        "justificativa": "Aplicação prioritária à escrita da redação.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "uxT0SlfZf74",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-modalizacao",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Argumentação: os modalizadores. Conferir se permite graduar certeza, possibilidade e obrigação em versões da mesma afirmação.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-75785430536c665a663734"
+  },
+  {
+    "youtubeId": "aIx0KKUOFdU",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-vozes",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em DISCURSO DIRETO, INDIRETO E INDIRETO LIVRE. Conferir se permite localizar a voz da personagem e a do narrador em trechos de ficção.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-614978304b4b554f466455"
+  },
+  {
+    "youtubeId": "MVwH-bXyShI",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-vozes",
+        "prioridade": "alternativa",
+        "justificativa": "Terceira exposição das formas de relato.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "rIgGWJhTdwk",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-vozes",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Tipos de Discurso | É COISA DO ENEM #5. Conferir se permite localizar a voz da personagem e a do narrador em trechos de ficção.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-72496747574a685464776b"
+  },
+  {
+    "youtubeId": "6fBOVygtNoU",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-variacao",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Variação linguística social, Variação linguística de estilo. Conferir se permite identificar marcas de tempo, região e grupos de falantes.",
+        "capitulos": [
+          {
+            "nome": "Variação linguística social",
+            "inicioSegundos": 453
+          },
+          {
+            "nome": "Variação linguística de estilo",
+            "inicioSegundos": 618
+          }
+        ],
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-3666424f567967744e6f55"
+  },
+  {
+    "youtubeId": "i_sqn4_XVGg",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-variacao",
+        "prioridade": "alternativa",
+        "justificativa": "A sequência anterior já contém aula e treino.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "dffRZNrhQ7w",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-variacao",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Exercícios de Variação Linguística [Prof Noslen]. Conferir se permite identificar marcas de tempo, região e grupos de falantes.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-646666525a4e7268513777"
+  },
+  {
+    "youtubeId": "Y3-119iNlM8",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-registro",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Português | Adequação e formalidade da linguagem. Conferir se permite reformular uma mensagem para interlocutores e meios distintos.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-59332d313139694e6c4d38"
+  },
+  {
+    "youtubeId": "9zZI2oNZvv4",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-registro",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em Linguagem Formal x Linguagem Informal [Prof. Noslen]. Conferir se permite reformular uma mensagem para interlocutores e meios distintos.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-397a5a49326f4e5a767634"
+  },
+  {
+    "youtubeId": "djPf-P1FMmQ",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-norma",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em NORMA PADRÃO E NORMA CULTA - HÁ DIFERENÇA? - Prof. João Batista I Live #176. Conferir se permite comparar prescrição, escrita monitorada e usos cultos reais.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-646a50662d5031464d6d51"
+  },
+  {
+    "youtubeId": "R3ZLQ297NII",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-norma",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Norma culta: quem é essa senhora? - não sou burro #2 😨. Conferir se permite comparar prescrição, escrita monitorada e usos cultos reais.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-52335a4c513239374e4949"
+  },
+  {
+    "youtubeId": "7AIbbw0U7G0",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-norma",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em ENEM 2022 I Norma-padrão I Questão 29. Conferir se permite comparar prescrição, escrita monitorada e usos cultos reais.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-3741496262773055374730"
+  },
+  {
+    "youtubeId": "mzDKwlVM9g4",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-preconceito",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em O que é Preconceito Linguístico? - Extensivo Português | Descomplica. Conferir se permite analisar como julgamentos sobre fala atingem grupos sociais.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6d7a444b776c564d396734"
+  },
+  {
+    "youtubeId": "EbBJ_XUW1Dc",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-preconceito",
+        "prioridade": "alternativa",
+        "justificativa": "Repete a introdução ao preconceito.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "1Eu7jl0PdxM",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-patrimonio",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Documentário - As línguas indígenas na formação do Português Brasileiro. Conferir se permite relacionar memória coletiva e contato com línguas indígenas e africanas.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-314575376a6c305064784d"
+  },
+  {
+    "youtubeId": "6AiGa6doizU",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-patrimonio",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em As influências das línguas Bantu no Português do Brasil  | À Flor da Terra - Mangueira 2025. Conferir se permite relacionar memória coletiva e contato com línguas indígenas e africanas.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-364169476136646f697a55"
+  },
+  {
+    "youtubeId": "1cLke7zqNcw",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-patrimonio",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Aula 2: Línguas africanas. Conferir se permite relacionar memória coletiva e contato com línguas indígenas e africanas.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-31634c6b65377a714e6377"
+  },
+  {
+    "youtubeId": "WvEmU0k--O8",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-patrimonio",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Questão 9 ENEM 2021 1ª aplicação: Esse texto tem importância singular como patrimônio linguístico. Conferir se permite relacionar memória coletiva e contato com línguas indígenas e africanas.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-5776456d55306b2d2d4f38"
+  },
+  {
+    "youtubeId": "T44vI8NaJTM",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-formacao",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Formação de palavras por composição. Conferir se permite interpretar neologismos e empréstimos em diferentes grupos.",
+        "capitulos": [
+          {
+            "nome": "Formação de palavras por composição",
+            "inicioSegundos": 287
+          }
+        ],
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-5434347649384e614a544d"
+  },
+  {
+    "youtubeId": "Gjv44CgF68Y",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-formacao",
+        "prioridade": "alternativa",
+        "justificativa": "Outra aula de formação, sem vantagem sobre a aplicação lexical.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "4Urtz4CWxQE",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-formacao",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Português - 1ª Série - Neologismos e Estrangeirismos. Conferir se permite interpretar neologismos e empréstimos em diferentes grupos.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-345572747a344357785145"
+  },
+  {
+    "youtubeId": "J2fQVLMIkAo",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-nomes",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Classes Gramaticais 1: substantivo, adjetivo, verbo, artigo, pronome. Conferir se permite comparar efeitos de substantivos, adjetivos, artigos e numerais sobre a referência.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4a326651564c4d496b416f"
+  },
+  {
+    "youtubeId": "GM0XRcaW00c",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-nomes",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em Classe de Palavras - Toda Matéria. Conferir se permite comparar efeitos de substantivos, adjetivos, artigos e numerais sobre a referência.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-474d305852636157303063"
+  },
+  {
+    "youtubeId": "DZ-GuC7OXms",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-verbos",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Verbo (tempos e modos). Conferir se permite reconstruir duração e sequência de eventos a partir das formas verbais.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-445a2d477543374f586d73"
+  },
+  {
+    "youtubeId": "Uc4FP4caBCM",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-verbos",
+        "prioridade": "alternativa",
+        "justificativa": "Mesma revisão de tempos e modos.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "mCYMw0q1GzM",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-verbos",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em MORFOLOGIA BÁSICA (AULA 45) - ASPECTO VERBAL. Conferir se permite reconstruir duração e sequência de eventos a partir das formas verbais.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6d43594d77307131477a4d"
+  },
+  {
+    "youtubeId": "MZ3MyY_fwxU",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-verbos",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Tempos e modos verbais | Vamos treinar?. Conferir se permite reconstruir duração e sequência de eventos a partir das formas verbais.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4d5a334d79595f66777855"
+  },
+  {
+    "youtubeId": "P_NdUmwRLNs",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-modificadores",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Classificação dos advérbios, Variação de grau nos advérbios. Conferir se permite localizar marcas de avaliação e intensidade na fala.",
+        "capitulos": [
+          {
+            "nome": "Classificação dos advérbios",
+            "inicioSegundos": 142
+          },
+          {
+            "nome": "Variação de grau nos advérbios",
+            "inicioSegundos": 466
+          }
+        ],
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-505f4e64556d77524c4e73"
+  },
+  {
+    "youtubeId": "WhE97IJd6ww",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-modificadores",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Aprenda o que é interjeição e locução interjetiva. Conferir se permite localizar marcas de avaliação e intensidade na fala.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-5768453937494a64367777"
+  },
+  {
+    "youtubeId": "7Nx278kkuYE",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-modificadores",
+        "prioridade": "alternativa",
+        "justificativa": "Outro recorte de concurso com menor abrangência.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "bF_hC9PB9j4",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-oracao",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Frase, Oração, Período, Sujeito e Predicado. Conferir se permite delimitar predicações e identificar de quem se fala.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-62465f6843395042396a34"
+  },
+  {
+    "youtubeId": "REeIgsxjYtM",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-oracao",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Frase, oração e período – Língua Portuguesa – 8º ano – Ensino Fundamental. Conferir se permite delimitar predicações e identificar de quem se fala.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-524565496773786a59744d"
+  },
+  {
+    "youtubeId": "9rqyPJEq5zo",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-oracao",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em ORAÇÃO SEM SUJEITO - SITUAÇÕES EM QUE ELE ACONTECE! APLIQUE O PASSO A PASSO! ANÁLISE SINTÁTICA. Conferir se permite delimitar predicações e identificar de quem se fala.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-39727179504a4571357a6f"
+  },
+  {
+    "youtubeId": "vQI5jHEwCCI",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-termos",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em COMPLEMENTO NOMINAL X ADJUNTO ADNOMINAL. Conferir se permite comparar o papel de termos exigidos e informações acrescentadas.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-765149356a484577434349"
+  },
+  {
+    "youtubeId": "q3CE9uDx_yE",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-termos",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Sintaxe: transitividade verbal – Língua Portuguesa – 7º ano – Ensino Fundamental. Conferir se permite comparar o papel de termos exigidos e informações acrescentadas.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-71334345397544785f7945"
+  },
+  {
+    "youtubeId": "jLdoRg6A1_s",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-termos",
+        "prioridade": "complementar",
+        "justificativa": "Predicação parcialmente retomada pela aula de transitividade.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "5daAO055NZU",
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "portugues-termos",
+        "prioridade": "principal",
+        "justificativa": "Confirmar se o panorama de oitavo ano diferencia função de posição.",
+        "decisao": "pendente"
+      }
+    ]
+  },
+  {
+    "youtubeId": "pyhPu_pkvrM",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-vozes-verbais",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Vozes Verbais: ativa, passiva, reflexiva; voz neutra. Conferir se permite comparar versões ativa e passiva de uma notícia.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-70796850755f706b76724d"
+  },
+  {
+    "youtubeId": "vrmIo5Nx4aI",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-vozes-verbais",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Aprenda o que é agente da passiva. Conferir se permite comparar versões ativa e passiva de uma notícia.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-76726d496f354e78346149"
+  },
+  {
+    "youtubeId": "ZIPBFU8JMtU",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-vozes-verbais",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Como Identificar Vozes Verbais? - Exercício de Português | Falando em Português. Conferir se permite comparar versões ativa e passiva de uma notícia.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-5a4950424655384a4d7455"
+  },
+  {
+    "youtubeId": "y3F1DJrxwtg",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-periodo",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em O Período Composto: Coordenação - Extensivo Português | Descomplica. Conferir se permite explicitar relações entre orações de um período composto.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-79334631444a7278777467"
+  },
+  {
+    "youtubeId": "R2Bk6CS2dp0",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-periodo",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em O Período Composto: Subordinação Substantiva 1  - Extensivo Português | Descomplica. Conferir se permite explicitar relações entre orações de um período composto.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-5232426b36435332647030"
+  },
+  {
+    "youtubeId": "i1dOGMRBujw",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-periodo",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em ORAÇÕES SUBORDINADAS ADVERBIAIS REDUZIDAS -AULA 2. Conferir se permite explicitar relações entre orações de um período composto.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6931644f474d5242756a77"
+  },
+  {
+    "youtubeId": "QBmeh_m26eQ",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-periodo",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em 🟣 ORAÇÕES COORDENADAS OU SUBORDINADAS? ENTENDA AS DIFERENÇAS! | Português do Zero. Conferir se permite explicitar relações entre orações de um período composto.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-51426d65685f6d32366551"
+  },
+  {
+    "youtubeId": "wJHoEIiUexA",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-relativas",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Orações Subordinadas Adjetivas: restritiva/ explicativa. Conferir se permite comparar a extensão do antecedente com e sem vírgulas.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-774a486f45496955657841"
+  },
+  {
+    "youtubeId": "HQcPjCQ72bo",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-relativas",
+        "prioridade": "alternativa",
+        "justificativa": "A anterior já explicita o contraste restritiva e explicativa.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "2-247rf-qTM",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-relativas",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em VÍRGULA – QUESTÃO POLÊMICA! Oração Restritiva e Explicativa | Prof. Letícia Góes. Conferir se permite comparar a extensão do antecedente com e sem vírgulas.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-322d32343772662d71544d"
+  },
+  {
+    "youtubeId": "V3IfIBHl6-Y",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-ordem",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em A ambiguidade é sempre um problema?. Conferir se permite reordenar constituintes e comparar as interpretações resultantes.",
+        "capitulos": [
+          {
+            "nome": "A ambiguidade é sempre um problema?",
+            "inicioSegundos": 161
+          }
+        ],
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-563349664942486c362d59"
+  },
+  {
+    "youtubeId": "8rpLHSkIHDg",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-ordem",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em Paralelismo sintático e semântico. Conferir se permite reordenar constituintes e comparar as interpretações resultantes.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-3872704c48536b49484467"
+  },
+  {
+    "youtubeId": "0flT_BRrrEk",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-ordem",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Resolvendo a ambiguidade - exercício 01 -  Enem. Conferir se permite reordenar constituintes e comparar as interpretações resultantes.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-30666c545f42527272456b"
+  },
+  {
+    "youtubeId": "q6Yt5Ot_Mag",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-ordem",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Ordem direta e indireta das frases. Conferir se permite reordenar constituintes e comparar as interpretações resultantes.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-71365974354f745f4d6167"
+  },
+  {
+    "youtubeId": "C8JPK8vBfa0",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-concordancia",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Você ainda erra CONCORDÂNCIA VERBAL e NOMINAL? Veja isto antes da prova. Conferir se permite reconhecer o núcleo que orienta a flexão em escrita formal.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-43384a504b387642666130"
+  },
+  {
+    "youtubeId": "Ssb7v6KIYt8",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-concordancia",
+        "prioridade": "complementar",
+        "justificativa": "Priorizar prática de concordância nominal já disponível.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "4ZJnTqTk4_Y",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-concordancia",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Concordância Verbal - Aula 01 [Prof Noslen]. Conferir se permite reconhecer o núcleo que orienta a flexão em escrita formal.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-345a4a6e5471546b345f59"
+  },
+  {
+    "youtubeId": "fEDsLRi6fKk",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-concordancia",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Exercícios - Concordância Nominal [Prof Noslen]. Conferir se permite reconhecer o núcleo que orienta a flexão em escrita formal.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-664544734c526936664b6b"
+  },
+  {
+    "youtubeId": "Mrf0gZVvc-w",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-regencia",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Quando usar crase?. Conferir se permite justificar escolhas de preposição e ocorrência de artigo em contexto.",
+        "capitulos": [
+          {
+            "nome": "Quando usar crase?",
+            "inicioSegundos": 363
+          }
+        ],
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4d726630675a5676632d77"
+  },
+  {
+    "youtubeId": "21R2-Q4nBdI",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-regencia",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em REGÊNCIA VERBAL E NOMINAL | PORTUGUÊS | DESCOMPLICA. Conferir se permite justificar escolhas de preposição e ocorrência de artigo em contexto.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-323152322d51346e426449"
+  },
+  {
+    "youtubeId": "kpzcFU_zNqE",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-regencia",
+        "prioridade": "complementar",
+        "justificativa": "A revisão conjunta já inclui regência nominal.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "YY8CqGBc9B8",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-regencia",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Crase Exercises [Prof. Noslen]. Conferir se permite justificar escolhas de preposição e ocorrência de artigo em contexto.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-5959384371474263394238"
+  },
+  {
+    "youtubeId": "zgNfk9msC5w",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-colocacao",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Regras que determinam a ênclise. Conferir se permite comparar posição dos pronomes na escrita formal e na fala brasileira.",
+        "capitulos": [
+          {
+            "nome": "Regras que determinam a ênclise",
+            "inicioSegundos": 370
+          }
+        ],
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-7a674e666b396d73433577"
+  },
+  {
+    "youtubeId": "6zsVwix7Uh0",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-colocacao",
+        "prioridade": "alternativa",
+        "justificativa": "Foco normativo para concurso sem ganho contextual claro.",
+        "capitulos": [
+          {
+            "nome": "Questão 1",
+            "inicioSegundos": 732
+          },
+          {
+            "nome": "Questão 2",
+            "inicioSegundos": 950
+          }
+        ],
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "abCWrCX6Rrc",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-colocacao",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Colocação Pronominal: Questão Comentada. Conferir se permite comparar posição dos pronomes na escrita formal e na fala brasileira.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6162435772435836527263"
+  },
+  {
+    "youtubeId": "K9PRjM8POy0",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-pontuacao",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Aula 40 - Pontuação: vírgula, ponto e vírgula, dois pontos, travessão - Português para Concursos. Conferir se permite testar como vírgula, dois-pontos, ponto e vírgula e travessão delimitam blocos.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4b3950526a4d38504f7930"
+  },
+  {
+    "youtubeId": "-87lGGfX7dQ",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-pontuacao",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Uso da vírgula em aposto, vocativo e adjunto adverbial - Gramática - Aula 06. Conferir se permite testar como vírgula, dois-pontos, ponto e vírgula e travessão delimitam blocos.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-2d38376c47476658376451"
+  },
+  {
+    "youtubeId": "InUNmgSmuHE",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-pontuacao",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em PONTUAÇÃO E EFEITOS DE SENTIDO | PORTUGUÊS | 3ª Série. Conferir se permite testar como vírgula, dois-pontos, ponto e vírgula e travessão delimitam blocos.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-496e554e6d67536d754845"
+  },
+  {
+    "youtubeId": "lE2bBJO1xeI",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-marcas",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Uso dos parênteses, Uso do travessão. Conferir se permite interpretar distanciamento e comentário em citações.",
+        "capitulos": [
+          {
+            "nome": "Uso dos parênteses",
+            "inicioSegundos": 184
+          },
+          {
+            "nome": "Uso do travessão",
+            "inicioSegundos": 343
+          }
+        ],
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6c453262424a4f31786549"
+  },
+  {
+    "youtubeId": "HwMYC5pFJGo",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-marcas",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em Pontuação - Aspas, travessão e parênteses [Prof Noslen]. Conferir se permite interpretar distanciamento e comentário em citações.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-48774d59433570464a476f"
+  },
+  {
+    "youtubeId": "ay0vPHMjYnw",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-marcas",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Reticências. Conferir se permite interpretar distanciamento e comentário em citações.",
+        "capitulos": [
+          {
+            "nome": "Reticências",
+            "inicioSegundos": 42
+          }
+        ],
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6179307650484d6a596e77"
+  },
+  {
+    "youtubeId": "y33PwYLkHXU",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-ortografia",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Acentuação das proparoxítonas, Caso especial: acentuação do hiato. Conferir se permite consultar convenções de escrita ao revisar enunciados formais.",
+        "capitulos": [
+          {
+            "nome": "Acentuação das proparoxítonas",
+            "inicioSegundos": 288
+          },
+          {
+            "nome": "Caso especial: acentuação do hiato",
+            "inicioSegundos": 318
+          }
+        ],
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-7933335077594c6b485855"
+  },
+  {
+    "youtubeId": "1Yj9_4hON6A",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-ortografia",
+        "prioridade": "alternativa",
+        "justificativa": "Outra síntese das regras de acentuação.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "UaYz46MpI3M",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-ortografia",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em 🟣 HÍFEN – Como usar? Saiba as regras! || Português do Zero. Conferir se permite consultar convenções de escrita ao revisar enunciados formais.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-5561597a34364d7049334d"
+  },
+  {
+    "youtubeId": "PQkgW3i1Hgw",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-visual",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em 1ª Série | Língua Portuguesa | Aula 45 - Leitura de Imagens. Conferir se permite analisar como cor, ângulo e composição orientam o olhar numa fotografia.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-50516b6757336931486777"
+  },
+  {
+    "youtubeId": "BnozUVyyNvI",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-visual",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em ENQUADRAMENTOS: Tipos de Planos e de Ângulos (TÉCNICAS DE FILMAGEM). Conferir se permite analisar como cor, ângulo e composição orientam o olhar numa fotografia.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-426e6f7a555679794e7649"
+  },
+  {
+    "youtubeId": "K3_XSHh_YIU",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-visual",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em ENEM 2018 | Photogram | Question 14 (Yellow Booklet). Conferir se permite analisar como cor, ângulo e composição orientam o olhar numa fotografia.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4b335f585348685f594955"
+  },
+  {
+    "youtubeId": "U3fuCJxTTC0",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-quadrinhos",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Tirinha, cartum e charge. Conferir se permite cruzar sequência visual, gestos e falas para inferir crítica.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-55336675434a7854544330"
+  },
+  {
+    "youtubeId": "doaGNbaFFNg",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-quadrinhos",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em Charge, Cartum e Tirinha | EnemTube. Conferir se permite cruzar sequência visual, gestos e falas para inferir crítica.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-646f61474e626146464e67"
+  },
+  {
+    "youtubeId": "KhN7ejlIA-4",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-infografico",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Língua Portuguesa | Infográficos | Leitura e Interpretação | 7° ano | 4° Bim. | Prof.ª Gislane T. Conferir se permite confrontar título, legenda, escala e dados do gráfico.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4b684e37656a6c49412d34"
+  },
+  {
+    "youtubeId": "cB5ud19i9n0",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-infografico",
+        "prioridade": "alternativa",
+        "justificativa": "Revisão de sexto ano redundante com a leitura de infográfico.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "26DlQB99vvQ",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-infografico",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em ENEM 2017 - Questão 21 de Linguagens (Caderno Amarelo). Conferir se permite confrontar título, legenda, escala e dados do gráfico.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-3236446c51423939767651"
+  },
+  {
+    "youtubeId": "geX6fiX-Q1A",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-campanha",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Videoaula de Português - Gênero: Anúncio Publicitário e Slogan. Conferir se permite explicar a mudança de conduta pretendida pela combinação de texto e imagem.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-676558366669582d513141"
+  },
+  {
+    "youtubeId": "Xiw0xmp-BAU",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-campanha",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em 1ª Série | Língua Portuguesa | Aula 01 - Anúncio Publicitário: Frase, oração e período. Conferir se permite explicar a mudança de conduta pretendida pela combinação de texto e imagem.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-58697730786d702d424155"
+  },
+  {
+    "youtubeId": "cuYkfGKKAPM",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-campanha",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Enem 2010: funções da linguagem (campanha publicitária). Conferir se permite explicar a mudança de conduta pretendida pela combinação de texto e imagem.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6375596b66474b4b41504d"
+  },
+  {
+    "youtubeId": "9u829dVKx0Y",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-hipertexto",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Língua Portuguesa - Hipertexto e Hiperlink. Conferir se permite comparar percursos de leitura construídos por links.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-397538323964564b783059"
+  },
+  {
+    "youtubeId": "62gBGwEp16w",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-hipertexto",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em Hipertexto: o que é e como aparece nas provas? | Português | Concursos | ENEM | Vestibular | Redação. Conferir se permite comparar percursos de leitura construídos por links.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-3632674247774570313677"
+  },
+  {
+    "youtubeId": "YnAnlsGszwk",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-hipertexto",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em ENEM  -  Questões sobre o hipertexto. Conferir se permite comparar percursos de leitura construídos por links.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-596e416e6c7347737a776b"
+  },
+  {
+    "youtubeId": "dQxyop53B-8",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-suporte",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em L.E.I.A. | Língua Portuguesa | O gênero Cyberpoemas | ciberpoema 9° ano | 3° bim | Profª. Gislane T. Conferir se permite investigar como circulação em tela altera a leitura de microcontos.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-645178796f703533422d38"
+  },
+  {
+    "youtubeId": "KuF5k0o8JQo",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-suporte",
+        "prioridade": "complementar",
+        "justificativa": "Definição de microconto não demonstra efeito do suporte digital.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "6YKY4IfIVtc",
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "portugues-suporte",
+        "prioridade": "principal",
+        "justificativa": "Verificar se a formação para docentes é acessível ao aluno.",
+        "decisao": "pendente"
+      }
+    ]
+  },
+  {
+    "youtubeId": "Otu65MwlamY",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-redes",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Memes na aula de hoje: a linguagem verbal e não verbal por trás dos memes. Conferir se permite identificar mudanças de público quando uma mensagem é compartilhada.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-4f747536354d776c616d59"
+  },
+  {
+    "youtubeId": "67y1cvay-Ow",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-redes",
+        "prioridade": "complementar",
+        "justificativa": "Outro exemplo de meme sem ampliar a análise do destinatário.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "4APNABAuUUg",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-redes",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em Enem 2019 | Português: Comportamento nas redes sociais | Questão 35 (branco). Conferir se permite identificar mudanças de público quando uma mensagem é compartilhada.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-3441504e41424175555567"
+  },
+  {
+    "youtubeId": "2FAsWC_sDKU",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-digital",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em 📲💻Gêneros DIGITAIS ou Gêneros VIRTUAIS ou Gêneros da INTERNET📌: O QUE SÃO e como ANALISAR🔎?. Conferir se permite relacionar abreviações, imagens e marcas de resposta ao meio.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-3246417357435f73444b55"
+  },
+  {
+    "youtubeId": "rgnxhqA0pqE",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-digital",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Conhecendo as linguagens da internet e das redes sociais. Conferir se permite relacionar abreviações, imagens e marcas de resposta ao meio.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-72676e7868714130707145"
+  },
+  {
+    "youtubeId": "IjwebZ71KtU",
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "portugues-digital",
+        "prioridade": "alternativa",
+        "justificativa": "Confirmar o enfoque na interpretação do suporte.",
+        "decisao": "pendente"
+      }
+    ]
+  },
+  {
+    "youtubeId": "xeC_tZxEXqY",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-fontes",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Quiz da veracidade. Conferir se permite comparar fonte, data, autoria e indícios de publicidade em postagens.",
+        "capitulos": [
+          {
+            "nome": "Quiz da veracidade.",
+            "inicioSegundos": 2553
+          }
+        ],
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-7865435f745a7845587159"
+  },
+  {
+    "youtubeId": "jBOfpPJS-94",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-fontes",
+        "prioridade": "alternativa",
+        "justificativa": "Comparar a explicação com foco em É fake news? Pratique o VAR: Verifique Antes de Repassar. Conferir se permite comparar fonte, data, autoria e indícios de publicidade em postagens.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6a424f6670504a532d3934"
+  },
+  {
+    "youtubeId": "vLWUqHvqN9c",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-fontes",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em O compartilhamento de fake news…. Conferir se permite comparar fonte, data, autoria e indícios de publicidade em postagens.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-764c5755714876714e3963"
+  },
+  {
+    "youtubeId": "bhpgRvcbORk",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-acesso",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Exclusão digital: o que fazer para ampliar o acesso dos brasileiros à Internet?. Conferir se permite comparar redes de difusão e barreiras de participação.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-62687067527663624f526b"
+  },
+  {
+    "youtubeId": "wye9HRYhHyc",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-acesso",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Matutando pela Ciência// Ep. 40 //Inclusão Digital no mundo contemporâneo e o acesso ao conhecimento. Conferir se permite comparar redes de difusão e barreiras de participação.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-7779653948525968487963"
+  },
+  {
+    "youtubeId": "ybTONpOG060",
+    "decisao": "reutilizada",
+    "associacoes": [
+      {
+        "topico": "portugues-acesso",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Desigualdade marca acesso à internet. Conferir se permite comparar redes de difusão e barreiras de participação.",
+        "decisao": "reutilizada"
+      }
+    ],
+    "material": "geografia-video-7962544f4e704f47303630"
+  },
+  {
+    "youtubeId": "tT_wF6gzhAU",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-acesso",
+        "prioridade": "resolucao",
+        "justificativa": "Examinar a justificativa da resposta com foco em [CORREÇÃO DO ENEM] Questão 27 - Enem 2021 (2ª aplicação) - Prova azul ▷ Inclusão digital. Conferir se permite comparar redes de difusão e barreiras de participação.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-74545f774636677a684155"
+  },
+  {
+    "youtubeId": "xnredDFDXXo",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-impacto",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Tecnologias da Informação e Seus Impactos - Português | Descomplicando o Enem - 2ª temporada. Conferir se permite relacionar mudanças no meio de comunicação a novas práticas sociais.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-786e72656444464458586f"
+  },
+  {
+    "youtubeId": "_PXj7AOj0aM",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-impacto",
+        "prioridade": "complementar",
+        "justificativa": "Trecho de revisão de meios já tratados.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "70gwHHL-anQ",
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "portugues-impacto",
+        "prioridade": "resolucao",
+        "justificativa": "Confirmar questão e alternativa explicada no título localizado.",
+        "decisao": "pendente"
+      }
+    ]
+  },
+  {
+    "youtubeId": "iQdLUT4TwVU",
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "portugues-turnos",
+        "prioridade": "principal",
+        "justificativa": "Verificar a procedência do canal e exemplos efetivos de troca de turno.",
+        "decisao": "pendente"
+      }
+    ]
+  },
+  {
+    "youtubeId": "ctVNixTBt18",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-turnos",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Conversação espontânea. Eixo: Oralidade - Aulas não presenciais. Conferir se permite analisar como perguntas, interrupções e respostas organizam entrevistas.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6374564e69785442743138"
+  },
+  {
+    "youtubeId": "qCqz_IlFNTI",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-prosodia",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em \"Mim ajuda, professora??\" - O texto e as marcas de oralidade. Conferir se permite comparar efeitos de pausas e pronúncia na passagem ao escrito.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-7143717a5f496c464e5449"
+  },
+  {
+    "youtubeId": "-hjT5GIQtBY",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-prosodia",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em DA FALA PARA A ESCRITA  (Marcuschi)  AULA 1 - ORALIDADE E LETRAMENTO. Conferir se permite comparar efeitos de pausas e pronúncia na passagem ao escrito.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-2d686a5435474951744259"
+  },
+  {
+    "youtubeId": "zGykRbRNimw",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-prosodia",
+        "prioridade": "complementar",
+        "justificativa": "Transcrição fonética especializada excede a tarefa de leitura.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "tQl_Zs7nPr4",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-prosodia",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em ÊNFASE, ENTONAÇÃO E PAUSA NA FALA - Com Paula Moraes. Conferir se permite comparar efeitos de pausas e pronúncia na passagem ao escrito.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-74516c5f5a73376e507234"
+  },
+  {
+    "youtubeId": "2OYJn2f0e50",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-debate",
+        "prioridade": "principal",
+        "justificativa": "Iniciar a leitura com foco em Gêneros orais – Língua Portuguesa – 9º ano – Ensino Fundamental. Conferir se permite comparar a defesa de posições em gêneros orais públicos.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-324f594a6e326630653530"
+  },
+  {
+    "youtubeId": "oSPlTgdkG70",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-debate",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em 8 Séries - Gênero \"Debate regrado\" (Aula 01). Conferir se permite comparar a defesa de posições em gêneros orais públicos.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6f53506c5467646b473730"
+  },
+  {
+    "youtubeId": "jvvJi72PJdE",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-debate",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Língua Portuguesa e Tecnologia – Gêneros Textuais e Podcast - 11/2015. Conferir se permite comparar a defesa de posições em gêneros orais públicos.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6a76764a693732504a6445"
+  },
+  {
+    "youtubeId": "gZXgx4eisKY",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-debate",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Palestra, exposição oral e seminário - Redação - Ensino Médio. Conferir se permite comparar a defesa de posições em gêneros orais públicos.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-675a586778346569734b59"
+  },
+  {
+    "youtubeId": "2SLxfgwGbQ0",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-patrimonio",
+        "prioridade": "complementar",
+        "justificativa": "Origem geral não demonstra o contato entre línguas no Brasil.",
+        "decisao": "rejeitada"
+      }
+    ]
+  },
+  {
+    "youtubeId": "Rb0lII4FFao",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-participacao",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Finalidade da carta aberta. Conferir se permite comparar pedidos e destinatários em cartas abertas, manifestos e abaixo-assinados.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-5262306c4949344646616f"
+  },
+  {
+    "youtubeId": "q3IcIE-fMc4",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-referencia",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Substituição e economia textual. Conferir se permite localizar antecedentes e antecipações em cadeias pronominais.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-7133496349452d664d6334"
+  },
+  {
+    "youtubeId": "ul7zZEbfYvw",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-jornalismo",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Textos jornalísticos no ENEM. Conferir se permite comparar seleção de fontes e enquadramento do acontecimento.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-756c377a5a456266597677"
+  },
+  {
+    "youtubeId": "kZxi_d-YbNQ",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-participacao",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Características do manifesto. Conferir se permite comparar pedidos e destinatários em cartas abertas, manifestos e abaixo-assinados.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-6b5a78695f642d59624e51"
+  },
+  {
+    "youtubeId": "bE-O49IJSpk",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-ordem",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Paralelismo e coesão. Conferir se permite reordenar constituintes e comparar as interpretações resultantes.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-62452d4f3439494a53706b"
+  },
+  {
+    "youtubeId": "Zm4c21WUYCs",
+    "decisao": "selecionada",
+    "associacoes": [
+      {
+        "topico": "portugues-memoria",
+        "prioridade": "complementar",
+        "justificativa": "Aprofundar o recorte com foco em Relato pessoal e diário. Conferir se permite comparar a construção da memória no relato pessoal e na narrativa cotidiana.",
+        "decisao": "selecionada"
+      }
+    ],
+    "material": "portugues-video-5a6d346332315755594373"
+  },
+  {
+    "youtubeId": "s70_FbSGgeY",
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "portugues-ordem",
+        "prioridade": "complementar",
+        "justificativa": "Sem distinção entre ambiguidade expressiva e vício.",
+        "decisao": "rejeitada"
+      }
+    ]
+  }
+]

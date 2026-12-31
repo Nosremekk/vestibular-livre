@@ -1,0 +1,107 @@
+{
+  "Interação e linguagem": {
+    "total": 3,
+    "principal": 3,
+    "resolucao": 2,
+    "prevista": 3,
+    "parcial": 0
+  },
+  "Leitura e interpretação": {
+    "total": 7,
+    "principal": 5,
+    "resolucao": 4,
+    "prevista": 5,
+    "parcial": 2
+  },
+  "Sequências e gêneros textuais": {
+    "total": 4,
+    "principal": 4,
+    "resolucao": 4,
+    "prevista": 3,
+    "parcial": 1
+  },
+  "Gêneros de circulação social": {
+    "total": 5,
+    "principal": 3,
+    "resolucao": 4,
+    "prevista": 2,
+    "parcial": 3
+  },
+  "Coesão e coerência": {
+    "total": 5,
+    "principal": 5,
+    "resolucao": 2,
+    "prevista": 5,
+    "parcial": 0
+  },
+  "Sentidos em contexto": {
+    "total": 5,
+    "principal": 5,
+    "resolucao": 2,
+    "prevista": 4,
+    "parcial": 1
+  },
+  "Expressividade e diálogo entre textos": {
+    "total": 5,
+    "principal": 5,
+    "resolucao": 2,
+    "prevista": 1,
+    "parcial": 4
+  },
+  "Argumentação e discurso": {
+    "total": 7,
+    "principal": 7,
+    "resolucao": 2,
+    "prevista": 4,
+    "parcial": 3
+  },
+  "Variação e patrimônio linguístico": {
+    "total": 5,
+    "principal": 4,
+    "resolucao": 4,
+    "prevista": 3,
+    "parcial": 2
+  },
+  "Palavras em uso": {
+    "total": 4,
+    "principal": 4,
+    "resolucao": 1,
+    "prevista": 2,
+    "parcial": 2
+  },
+  "Sintaxe e organização textual": {
+    "total": 6,
+    "principal": 4,
+    "resolucao": 3,
+    "prevista": 2,
+    "parcial": 4
+  },
+  "Convenções e efeitos da escrita": {
+    "total": 6,
+    "principal": 6,
+    "resolucao": 3,
+    "prevista": 1,
+    "parcial": 5
+  },
+  "Leitura multimodal": {
+    "total": 4,
+    "principal": 4,
+    "resolucao": 4,
+    "prevista": 1,
+    "parcial": 3
+  },
+  "Comunicação digital": {
+    "total": 7,
+    "principal": 5,
+    "resolucao": 5,
+    "prevista": 2,
+    "parcial": 5
+  },
+  "Oralidade e escuta": {
+    "total": 3,
+    "principal": 2,
+    "resolucao": 0,
+    "prevista": 0,
+    "parcial": 3
+  }
+}
