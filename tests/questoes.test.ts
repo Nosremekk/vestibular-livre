@@ -90,14 +90,14 @@ test('as provas históricas não alteram a edição curricular nem as aulas', ()
   const matematica = new Set(enem.topicos.filter(t => t.disciplina === 'matematica').map(t => t.id))
   assert.equal(catalogo.materiais.filter(m => m.associacoes.some(a => matematica.has(a.topico))).length, 181)
   assert.equal(catalogo.revisoesMateriais.filter(r => matematica.has(r.id)).length, 61)
-  const anteriores = catalogo.cobertura.filter(c => !c.topico.startsWith('filosofia-'))
+  const anteriores = catalogo.cobertura.filter(c => !/^(filosofia|sociologia)-/.test(c.topico))
   assert.equal(anteriores.length, 683)
   assert.ok(anteriores.every(c => c.origem === 'programa' && c.edicao === 'enem-2026'))
   for (const c of catalogo.cobertura) {
     assert.equal(c.edicao, 'enem-2026')
     assert.notEqual(c.origem, 'prova')
     if (c.origem === 'complementar') {
-      assert.ok(c.topico.startsWith('filosofia-'))
+      assert.match(c.topico, /^(filosofia|sociologia)-/)
       assert.equal(c.fonte?.documento, 'enem-2026-matriz')
       assert.ok(c.fonte?.localizador?.startsWith('PDF p. 1, eixo cognitivo '))
     }
