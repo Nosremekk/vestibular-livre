@@ -102,3 +102,7 @@ A [revisão geográfica](../research/enem/13d-distribuicao.md) distingue o uso d
 ### Leitura de argumentos em Filosofia
 
 Identifique a distinção ou inferência necessária para escolher a alternativa e confronte-a com o escopo do tópico. O nome do autor e o contexto histórico isolados são insuficientes. Nos [pareceres 14D](../research/enem/14d-distribuicao.md), o recorte filosófico pode entrar como secundário sem reescrever a justificativa de História. Preserve no inventário os limites de tradução e as simplificações das alternativas, mesmo quando a chave oficial é inequívoca.
+
+### Triagem de Sociologia
+
+Usar a [fila 15A](../research/enem/15a-questoes.json) e os [casos de fronteira](../research/enem/sociologia-2026.md#banco-de-humanas). Reconstituir a operação necessária para justificar a alternativa oficial. Procurar mecanismos de socialização, ação coletiva, regulação ou distribuição de recursos. Distinguir uma relação social exigida pela resposta de uma simples menção a grupos ou instituições. Preservar vínculos válidos das outras disciplinas e contar a união por ID.
