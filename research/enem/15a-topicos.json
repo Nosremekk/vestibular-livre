@@ -1,0 +1,2745 @@
+[
+  {
+    "id": "sociologia-surgimento",
+    "nome": "Surgimento da Sociologia e positivismo",
+    "eixo": {
+      "id": "sociologia-eixo-metodos",
+      "nome": "Investigação sociológica"
+    },
+    "requisitos": [],
+    "escopo": "Situar a busca por regularidades sociais diante das revoluções e da industrialização.",
+    "conceitos": [
+      "industrialização",
+      "ordem",
+      "progresso",
+      "Comte"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Contextualiza o projeto de explicar transformações coletivas sem prescrever uma escola.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Surgimento da Sociologia e positivismo ENEM",
+      "industrialização ordem progresso Comte sociologia ensino médio"
+    ],
+    "ambiguidades": "Evitar narrar uma origem única ou identificar ciência social com positivismo.",
+    "interdisciplinaridade": [
+      "História — Contextualizar as revoluções industriais e políticas antes de explicar como se constitui um problema social."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-imaginacao",
+    "nome": "Imaginação sociológica e senso comum",
+    "eixo": {
+      "id": "sociologia-eixo-metodos",
+      "nome": "Investigação sociológica"
+    },
+    "requisitos": [],
+    "escopo": "Reformular o desemprego individual como questão sobre trajetórias e oportunidades coletivas.",
+    "conceitos": [
+      "biografia",
+      "estrutura",
+      "estranhamento",
+      "Mills"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Ajuda a formular problemas sociais investigáveis.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Imaginação sociológica e senso comum Sociologia ENEM",
+      "Wright Mills imaginação sociológica problemas públicos desemprego"
+    ],
+    "ambiguidades": "Um relato pessoal pode orientar uma hipótese sem demonstrar sua generalidade.",
+    "interdisciplinaridade": [
+      "História — Contextualizar as revoluções industriais e políticas antes de explicar como se constitui um problema social."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-pesquisa",
+    "nome": "Métodos de pesquisa social",
+    "eixo": {
+      "id": "sociologia-eixo-metodos",
+      "nome": "Investigação sociológica"
+    },
+    "requisitos": [],
+    "escopo": "Escolher fontes para investigar práticas e comparar o que as pessoas dizem e fazem.",
+    "conceitos": [
+      "observação",
+      "entrevista",
+      "questionário",
+      "amostra"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Explicita como são produzidos os dados interpretados nas questões.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo III — Enfrentar situações-problema (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Métodos de pesquisa social Sociologia ENEM",
+      "observação entrevista questionário amostra sociologia ensino médio"
+    ],
+    "ambiguidades": "Relatos dependem da situação de entrevista. Preservar consentimento e anonimato.",
+    "interdisciplinaridade": [
+      "Matemática — Distinguir leitura de uma distribuição e explicação das diferenças entre grupos."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-indicadores",
+    "nome": "Leitura de indicadores sociais",
+    "eixo": {
+      "id": "sociologia-eixo-metodos",
+      "nome": "Investigação sociológica"
+    },
+    "requisitos": [
+      "sociologia-pesquisa"
+    ],
+    "escopo": "Verificar a base de uma taxa e comparar distribuições de escolaridade por grupo e ano.",
+    "conceitos": [
+      "população de referência",
+      "proporção",
+      "mediana",
+      "série histórica"
+    ],
+    "objetos": [],
+    "pai": "sociologia-pesquisa",
+    "complemento": {
+      "justificativa": "Exercita interpretação de informações sem atribuir uma técnica específica ao edital.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo III — Enfrentar situações-problema (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Leitura de indicadores sociais Sociologia ENEM",
+      "população de referência proporção mediana série histórica sociologia ensino médio"
+    ],
+    "ambiguidades": "Uma média nacional pode ocultar diferenças internas e mudanças no universo.",
+    "interdisciplinaridade": [
+      "Matemática — Distinguir leitura de uma distribuição e explicação das diferenças entre grupos."
+    ],
+    "reutilizacao": [
+      {
+        "material": "dge-ler-e-interpretar-graficos-e-tabelas-medidas-de-localizacao-media-moda-e-percentis",
+        "nome": "Ler e interpretar gráficos e tabelas; Medidas de localização: Média, moda e percentis",
+        "motivo": "Revisar leitura de gráficos e tabelas antes de discutir as categorias das pesquisas sociais."
+      },
+      {
+        "material": "obmep-v1245",
+        "nome": "Mediana e Moda",
+        "motivo": "Comparar medidas de posição sem inferir mecanismos de desigualdade do cálculo."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-causa",
+    "nome": "Correlação e explicação causal",
+    "eixo": {
+      "id": "sociologia-eixo-metodos",
+      "nome": "Investigação sociológica"
+    },
+    "requisitos": [
+      "sociologia-indicadores"
+    ],
+    "escopo": "Comparar hipóteses rivais para uma associação entre escolaridade e renda.",
+    "conceitos": [
+      "associação",
+      "seleção",
+      "variável de confusão"
+    ],
+    "objetos": [],
+    "pai": "sociologia-pesquisa",
+    "complemento": {
+      "justificativa": "Ajuda a testar os limites de conclusões extraídas de indicadores.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo III — Enfrentar situações-problema (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Correlação e explicação causal Sociologia ENEM",
+      "associação seleção variável de confusão sociologia ensino médio"
+    ],
+    "ambiguidades": "A relação entre médias de bairros pode não valer para indivíduos.",
+    "interdisciplinaridade": [
+      "Matemática — Distinguir leitura de uma distribuição e explicação das diferenças entre grupos."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-fato",
+    "nome": "Fato social e coerção em Durkheim",
+    "eixo": {
+      "id": "sociologia-eixo-classicos",
+      "nome": "Teorias clássicas da vida social"
+    },
+    "requisitos": [],
+    "escopo": "Identificar regras coletivas a partir de reações ao seu descumprimento.",
+    "conceitos": [
+      "exterioridade",
+      "generalidade",
+      "sanção"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Fornece um critério para estudar regularidades e regras.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Fato social e coerção em Durkheim Sociologia ENEM",
+      "exterioridade generalidade sanção sociologia ensino médio"
+    ],
+    "ambiguidades": "Frequência isolada não define um fato social e a coerção pode ser difusa.",
+    "interdisciplinaridade": [
+      "História — Situar as transformações europeias e comparar os mecanismos propostos para explicá-las."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-solidariedade",
+    "nome": "Divisão do trabalho, solidariedade e anomia",
+    "eixo": {
+      "id": "sociologia-eixo-classicos",
+      "nome": "Teorias clássicas da vida social"
+    },
+    "requisitos": [
+      "sociologia-fato"
+    ],
+    "escopo": "Comparar coesão por semelhança e interdependência e analisar falhas de regulação.",
+    "conceitos": [
+      "Durkheim",
+      "solidariedade mecânica",
+      "solidariedade orgânica",
+      "regulação"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Distingue integração de regulação ao interpretar mudanças do trabalho.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Divisão do trabalho, solidariedade e anomia Sociologia ENEM",
+      "Durkheim solidariedade mecânica solidariedade orgânica regulação sociologia ensino médio"
+    ],
+    "ambiguidades": "Anomia envolve insuficiência de regulação das relações e expectativas. Pode haver leis formais.",
+    "interdisciplinaridade": [
+      "História — Situar as transformações europeias e comparar os mecanismos propostos para explicá-las."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-liberalismo",
+    "nome": "Liberalismo e crítica social do capitalismo",
+    "eixo": {
+      "id": "sociologia-eixo-classicos",
+      "nome": "Teorias clássicas da vida social"
+    },
+    "requisitos": [],
+    "escopo": "Comparar análises liberais e críticas das instituições do capitalismo nos séculos XIX e XX, com atenção ao contrato de trabalho.",
+    "conceitos": [
+      "liberdade contratual",
+      "propriedade",
+      "desigualdade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-6",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "O desenvolvimento do pensamento liberal na sociedade capitalista e seus críticos nos séculos XIX e XX",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 6",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h14",
+        "natureza": "interpretativa",
+        "motivo": "Comparar análises liberais e críticas das instituições do capitalismo nos séculos XIX e XX, com atenção ao contrato de trabalho."
+      }
+    ],
+    "buscas": [
+      "Liberalismo e crítica social do capitalismo Sociologia ENEM",
+      "liberdade contratual propriedade desigualdade sociologia ensino médio"
+    ],
+    "ambiguidades": "Distinguir liberdade jurídica de capacidade de negociação e evitar tratar cada tradição como homogênea.",
+    "interdisciplinaridade": [
+      "História — Situar as transformações europeias e comparar os mecanismos propostos para explicá-las."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-classes",
+    "nome": "Classes e conflito em Marx",
+    "eixo": {
+      "id": "sociologia-eixo-classicos",
+      "nome": "Teorias clássicas da vida social"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar controle dos meios de produção, trabalho assalariado e apropriação do excedente na sociedade industrial.",
+    "conceitos": [
+      "propriedade",
+      "força de trabalho",
+      "mais-valia"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-1",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Diferentes formas de organização da produção: escravismo antigo, feudalismo, capitalismo, socialismo e suas diferentes experiências",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 1",
+        "tratamento": "desdobramento",
+        "justificativa": "O capitalismo consta na unidade. A leitura das relações de classe é editorial."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h18",
+        "natureza": "interpretativa",
+        "motivo": "Relacionar controle dos meios de produção, trabalho assalariado e apropriação do excedente na sociedade industrial."
+      }
+    ],
+    "buscas": [
+      "Classes e conflito em Marx Sociologia ENEM",
+      "propriedade força de trabalho mais-valia sociologia ensino médio"
+    ],
+    "ambiguidades": "Posição nas relações de produção não se deduz da faixa de renda.",
+    "interdisciplinaridade": [
+      "História — Situar as transformações europeias e comparar os mecanismos propostos para explicá-las."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-alienacao",
+    "nome": "Trabalho e alienação",
+    "eixo": {
+      "id": "sociologia-eixo-classicos",
+      "nome": "Teorias clássicas da vida social"
+    },
+    "requisitos": [
+      "sociologia-classes"
+    ],
+    "escopo": "Identificar em relatos da fábrica a separação entre o trabalhador, o produto e o controle da atividade.",
+    "conceitos": [
+      "Marx",
+      "produto",
+      "atividade",
+      "controle fabril"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-3",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Revolução Industrial: criação do sistema de fábrica na Europa e transformações no processo de produção",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 3",
+        "tratamento": "desdobramento",
+        "justificativa": "As mudanças do processo fabril permitem estudar a perda de controle como interpretação."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h16",
+        "natureza": "interpretativa",
+        "motivo": "Identificar em relatos da fábrica a separação entre o trabalhador, o produto e o controle da atividade."
+      }
+    ],
+    "buscas": [
+      "Trabalho e alienação Sociologia ENEM",
+      "Marx produto atividade controle fabril sociologia ensino médio"
+    ],
+    "ambiguidades": "Distinguir alienação, exploração econômica e insatisfação subjetiva.",
+    "interdisciplinaridade": [
+      "História — Situar as transformações europeias e comparar os mecanismos propostos para explicá-las."
+    ],
+    "reutilizacao": [
+      {
+        "material": "filosofia-video-6452686f576a2d6f714167",
+        "nome": "Alienação em Marx",
+        "motivo": "Retomar o conceito em Marx e exigir um exemplo de organização concreta do trabalho."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-acao",
+    "nome": "Ação social e tipos ideais em Weber",
+    "eixo": {
+      "id": "sociologia-eixo-classicos",
+      "nome": "Teorias clássicas da vida social"
+    },
+    "requisitos": [],
+    "escopo": "Comparar motivos tradicionais, afetivos e racionais numa mesma prática.",
+    "conceitos": [
+      "sentido",
+      "orientação ao outro",
+      "compreensão",
+      "tipo ideal"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Permite comparar explicações centradas no sentido da ação.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Ação social e tipos ideais em Weber Sociologia ENEM",
+      "sentido orientação ao outro compreensão tipo ideal sociologia ensino médio"
+    ],
+    "ambiguidades": "Tipos ideais são construções analíticas. Motivações podem coexistir e não têm hierarquia moral.",
+    "interdisciplinaridade": [
+      "História — Situar as transformações europeias e comparar os mecanismos propostos para explicá-las."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-dominacao",
+    "nome": "Dominação e legitimidade em Weber",
+    "eixo": {
+      "id": "sociologia-eixo-classicos",
+      "nome": "Teorias clássicas da vida social"
+    },
+    "requisitos": [
+      "sociologia-acao"
+    ],
+    "escopo": "Comparar as razões pelas quais pessoas reconhecem a autoridade de um comando.",
+    "conceitos": [
+      "obediência",
+      "tradição",
+      "carisma",
+      "legalidade"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Organiza uma interpretação sociológica das relações de autoridade.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Dominação e legitimidade em Weber Sociologia ENEM",
+      "obediência tradição carisma legalidade sociologia ensino médio"
+    ],
+    "ambiguidades": "A crença na legitimidade difere da justificação moral e da mera força.",
+    "interdisciplinaridade": [
+      "História — Situar as transformações europeias e comparar os mecanismos propostos para explicá-las."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-burocracia",
+    "nome": "Racionalização e burocracia",
+    "eixo": {
+      "id": "sociologia-eixo-classicos",
+      "nome": "Teorias clássicas da vida social"
+    },
+    "requisitos": [
+      "sociologia-dominacao"
+    ],
+    "escopo": "Examinar relações entre cálculo, rotinas administrativas, hierarquia e previsibilidade.",
+    "conceitos": [
+      "Weber",
+      "impessoalidade",
+      "cargo",
+      "competência"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Oferece critérios de comparação institucional.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Racionalização e burocracia Sociologia ENEM",
+      "Weber impessoalidade cargo competência sociologia ensino médio"
+    ],
+    "ambiguidades": "Racionalização excede a burocracia. Impessoalidade formal não assegura igualdade de resultados.",
+    "interdisciplinaridade": [
+      "História — Situar as transformações europeias e comparar os mecanismos propostos para explicá-las."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-instituicoes",
+    "nome": "Indivíduo, grupos e instituições",
+    "eixo": {
+      "id": "sociologia-eixo-instituicoes",
+      "nome": "Socialização e instituições"
+    },
+    "requisitos": [],
+    "escopo": "Analisar como padrões de interação duráveis orientam expectativas e admitem negociação.",
+    "conceitos": [
+      "normas",
+      "papéis sociais",
+      "família",
+      "escola"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Introduz as relações entre agência e estrutura.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Indivíduo, grupos e instituições Sociologia ENEM",
+      "normas papéis sociais família escola sociologia ensino médio"
+    ],
+    "ambiguidades": "Uma instituição não se reduz ao prédio ou à organização que a mantém.",
+    "interdisciplinaridade": [
+      "Filosofia — Distinguir como se aprende uma norma da pergunta sobre sua validade moral."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-socializacao",
+    "nome": "Socialização e trajetórias",
+    "eixo": {
+      "id": "sociologia-eixo-instituicoes",
+      "nome": "Socialização e instituições"
+    },
+    "requisitos": [],
+    "escopo": "Comparar a aprendizagem de papéis na família, na escola e no trabalho.",
+    "conceitos": [
+      "socialização primária",
+      "socialização secundária",
+      "pares"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Ajuda a explicar a transmissão e a revisão de disposições.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Socialização e trajetórias Sociologia ENEM",
+      "socialização primária socialização secundária pares sociologia ensino médio"
+    ],
+    "ambiguidades": "Evitar tratar o indivíduo como receptor passivo ou impor um modelo único de família.",
+    "interdisciplinaridade": [
+      "Filosofia — Distinguir como se aprende uma norma da pergunta sobre sua validade moral."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-interacao",
+    "nome": "Interação, estigma e reconhecimento",
+    "eixo": {
+      "id": "sociologia-eixo-instituicoes",
+      "nome": "Socialização e instituições"
+    },
+    "requisitos": [],
+    "escopo": "Analisar como expectativas de um grupo afetam a identidade atribuída nas interações.",
+    "conceitos": [
+      "Goffman",
+      "apresentação de si",
+      "estigma"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Oferece uma escala de análise para experiências de exclusão.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Interação, estigma e reconhecimento Sociologia ENEM",
+      "Erving Goffman estigma interação social Sociologia ensino médio"
+    ],
+    "ambiguidades": "O estigma depende da relação social e da situação, não de uma essência individual.",
+    "interdisciplinaridade": [
+      "Filosofia — Distinguir como se aprende uma norma da pergunta sobre sua validade moral."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-controle",
+    "nome": "Controle social, disciplina e desvio",
+    "eixo": {
+      "id": "sociologia-eixo-instituicoes",
+      "nome": "Socialização e instituições"
+    },
+    "requisitos": [],
+    "escopo": "Contrastar imposição de regras, classificação de desvios e produção de condutas em instituições.",
+    "conceitos": [
+      "sanções formais e informais",
+      "vigilância",
+      "normalização",
+      "Foucault"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Permite observar mecanismos de conformidade além da punição legal.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Controle social, disciplina e desvio Sociologia ENEM",
+      "sanções formais e informais vigilância normalização Foucault sociologia ensino médio"
+    ],
+    "ambiguidades": "Distinguir disciplina institucional e controle democrático sobre governos.",
+    "interdisciplinaridade": [
+      "Filosofia — Distinguir como se aprende uma norma da pergunta sobre sua validade moral."
+    ],
+    "reutilizacao": [
+      {
+        "material": "filosofia-video-7a494c674e317465585363",
+        "nome": "Foucault, corpo e poder",
+        "motivo": "Situar a disciplina dos corpos e conferir quais instituições são analisadas."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-cultura",
+    "nome": "Cultura e diversidade cultural",
+    "eixo": {
+      "id": "sociologia-eixo-cultura",
+      "nome": "Cultura, identidade e comunicação"
+    },
+    "requisitos": [],
+    "escopo": "Identificar manifestações de diversidade em repertórios e práticas de grupos brasileiros.",
+    "conceitos": [
+      "símbolos",
+      "valores",
+      "identidade",
+      "pertencimento"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-1",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Cultura Material e imaterial; patrimônio e diversidade cultural no Brasil",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h5",
+        "natureza": "interpretativa",
+        "motivo": "Identificar manifestações de diversidade em repertórios e práticas de grupos brasileiros."
+      }
+    ],
+    "buscas": [
+      "Cultura e diversidade cultural Sociologia ENEM",
+      "antropologia diversidade cultural no Brasil pertencimento e identidade ENEM"
+    ],
+    "ambiguidades": "Cultura excede escolaridade e erudição. Há diferenças dentro de cada grupo.",
+    "interdisciplinaridade": [
+      "História — Investigar quem atribui valor às práticas culturais e como elas mudam entre grupos e gerações."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-relativismo",
+    "nome": "Etnocentrismo e relativismo cultural",
+    "eixo": {
+      "id": "sociologia-eixo-cultura",
+      "nome": "Cultura, identidade e comunicação"
+    },
+    "requisitos": [
+      "sociologia-cultura"
+    ],
+    "escopo": "Comparar descrições da mesma prática cultural segundo critérios internos e externos ao grupo.",
+    "conceitos": [
+      "alteridade",
+      "contexto",
+      "hierarquização"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-1",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Cultura Material e imaterial; patrimônio e diversidade cultural no Brasil",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 1",
+        "tratamento": "desdobramento",
+        "justificativa": "Proporciona um método de análise da diversidade."
+      }
+    ],
+    "pai": "sociologia-cultura",
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h4",
+        "natureza": "interpretativa",
+        "motivo": "Comparar descrições da mesma prática cultural segundo critérios internos e externos ao grupo."
+      }
+    ],
+    "buscas": [
+      "Etnocentrismo e relativismo cultural Sociologia ENEM",
+      "alteridade contexto hierarquização sociologia ensino médio"
+    ],
+    "ambiguidades": "Suspender o julgamento para compreender não implica aprovação moral.",
+    "interdisciplinaridade": [
+      "História — Investigar quem atribui valor às práticas culturais e como elas mudam entre grupos e gerações."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-patrimonio",
+    "nome": "Cultura material e imaterial e patrimônio",
+    "eixo": {
+      "id": "sociologia-eixo-cultura",
+      "nome": "Cultura, identidade e comunicação"
+    },
+    "requisitos": [],
+    "escopo": "Analisar como grupos disputam o reconhecimento de objetos, saberes e celebrações no Brasil.",
+    "conceitos": [
+      "memória coletiva",
+      "registro",
+      "salvaguarda"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-1",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Cultura Material e imaterial; patrimônio e diversidade cultural no Brasil",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h2",
+        "natureza": "interpretativa",
+        "motivo": "Analisar como grupos disputam o reconhecimento de objetos, saberes e celebrações no Brasil."
+      }
+    ],
+    "buscas": [
+      "Cultura material e imaterial e patrimônio Sociologia ENEM",
+      "memória coletiva registro salvaguarda sociologia ensino médio"
+    ],
+    "ambiguidades": "Uma prática imaterial pode depender de suportes materiais.",
+    "interdisciplinaridade": [
+      "História — Investigar quem atribui valor às práticas culturais e como elas mudam entre grupos e gerações."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-religiao",
+    "nome": "Religião, rituais e pertencimento",
+    "eixo": {
+      "id": "sociologia-eixo-cultura",
+      "nome": "Cultura, identidade e comunicação"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar transformações de práticas religiosas brasileiras aos encontros e conflitos entre grupos.",
+    "conceitos": [
+      "ritual",
+      "pluralismo religioso",
+      "sincretismo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-1",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Cultura Material e imaterial; patrimônio e diversidade cultural no Brasil",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 1",
+        "tratamento": "desdobramento",
+        "justificativa": "A religião é um recorte entre as manifestações da diversidade."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h3",
+        "natureza": "interpretativa",
+        "motivo": "Relacionar transformações de práticas religiosas brasileiras aos encontros e conflitos entre grupos."
+      }
+    ],
+    "buscas": [
+      "Religião, rituais e pertencimento Sociologia ENEM",
+      "ritual pluralismo religioso sincretismo sociologia ensino médio"
+    ],
+    "ambiguidades": "A troca cultural também ocorre sob coerção. Evitar presumir uma fusão harmoniosa.",
+    "interdisciplinaridade": [
+      "História — Investigar quem atribui valor às práticas culturais e como elas mudam entre grupos e gerações."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-representacoes",
+    "nome": "Ideologia e representações sociais",
+    "eixo": {
+      "id": "sociologia-eixo-cultura",
+      "nome": "Cultura, identidade e comunicação"
+    },
+    "requisitos": [],
+    "escopo": "Comparar discursos que tornam uma hierarquia aparentemente natural e identificar seus pressupostos.",
+    "conceitos": [
+      "naturalização",
+      "representação",
+      "legitimação"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Apoia a análise crítica de categorias e argumentos cotidianos.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Ideologia e representações sociais Sociologia ENEM",
+      "naturalização representação legitimação sociologia ensino médio"
+    ],
+    "ambiguidades": "Diferenciar usos de ideologia. Uma representação compartilhada não é necessariamente falsa.",
+    "interdisciplinaridade": [
+      "História — Investigar quem atribui valor às práticas culturais e como elas mudam entre grupos e gerações."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-industria-cultural",
+    "nome": "Cultura popular e indústria cultural",
+    "eixo": {
+      "id": "sociologia-eixo-cultura",
+      "nome": "Cultura, identidade e comunicação"
+    },
+    "requisitos": [],
+    "escopo": "Identificar como meios de comunicação organizam a produção, circulação e recepção de bens simbólicos.",
+    "conceitos": [
+      "Escola de Frankfurt",
+      "padronização",
+      "cultura de massa"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-8",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "Movimentos culturais no mundo ocidental e seus impactos na vida política e social",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 8",
+        "tratamento": "desdobramento",
+        "justificativa": "A teoria crítica é uma lente para interpretar impactos sociais de transformações culturais."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h21",
+        "natureza": "interpretativa",
+        "motivo": "Identificar como meios de comunicação organizam a produção, circulação e recepção de bens simbólicos."
+      }
+    ],
+    "buscas": [
+      "Cultura popular e indústria cultural Sociologia ENEM",
+      "Escola de Frankfurt padronização cultura de massa sociologia ensino médio"
+    ],
+    "ambiguidades": "Uma obra popular pode circular industrialmente. A recepção comporta apropriações diferentes.",
+    "interdisciplinaridade": [
+      "História — Investigar quem atribui valor às práticas culturais e como elas mudam entre grupos e gerações.",
+      "Filosofia — Distinguir a crítica de Adorno e Horkheimer da descrição empírica das audiências."
+    ],
+    "reutilizacao": [
+      {
+        "material": "filosofia-video-4b3664774c53574c387341",
+        "nome": "Indústria cultural e Escola de Frankfurt",
+        "motivo": "Recuperar a hipótese da padronização e confrontá-la com pesquisas de recepção."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-redes",
+    "nome": "Redes digitais e sociabilidade",
+    "eixo": {
+      "id": "sociologia-eixo-cultura",
+      "nome": "Cultura, identidade e comunicação"
+    },
+    "requisitos": [],
+    "escopo": "Analisar como telecomunicações alteram vínculos de ajuda, participação e acesso ao ensino.",
+    "conceitos": [
+      "comunicação",
+      "reciprocidade",
+      "exclusão digital"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-7",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 7",
+        "tratamento": "desdobramento",
+        "justificativa": "Trata de consequências sociais das telecomunicações por exemplos contemporâneos."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h21",
+        "natureza": "interpretativa",
+        "motivo": "Analisar como telecomunicações alteram vínculos de ajuda, participação e acesso ao ensino."
+      }
+    ],
+    "buscas": [
+      "Redes digitais e sociabilidade Sociologia ENEM",
+      "comunicação reciprocidade exclusão digital sociologia ensino médio"
+    ],
+    "ambiguidades": "Conectividade e qualidade de participação precisam de medidas distintas.",
+    "interdisciplinaridade": [
+      "História — Investigar quem atribui valor às práticas culturais e como elas mudam entre grupos e gerações."
+    ],
+    "reutilizacao": [
+      {
+        "material": "geografia-video-7962544f4e704f47303630",
+        "nome": "Desigualdade no acesso à internet",
+        "motivo": "Situar a distribuição do acesso antes de analisar relações mediadas por redes."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-modos",
+    "nome": "Formas de organização da produção",
+    "eixo": {
+      "id": "sociologia-eixo-trabalho",
+      "nome": "Trabalho e transformações produtivas"
+    },
+    "requisitos": [],
+    "escopo": "Comparar formas de controle do trabalho e circulação da riqueza em distintas sociedades e regiões.",
+    "conceitos": [
+      "escravismo antigo",
+      "feudalismo",
+      "capitalismo",
+      "socialismo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-1",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Diferentes formas de organização da produção: escravismo antigo, feudalismo, capitalismo, socialismo e suas diferentes experiências",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h18",
+        "natureza": "interpretativa",
+        "motivo": "Comparar formas de controle do trabalho e circulação da riqueza em distintas sociedades e regiões."
+      }
+    ],
+    "buscas": [
+      "Formas de organização da produção Sociologia ENEM",
+      "escravismo antigo feudalismo capitalismo socialismo sociologia ensino médio"
+    ],
+    "ambiguidades": "Evitar uma sequência universal de estágios ou uniformizar experiências socialistas.",
+    "interdisciplinaridade": [
+      "Geografia — Relacionar a localização da produção à divisão do trabalho e às condições de contratação."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-fabrica",
+    "nome": "Industrialização e sistema fabril",
+    "eixo": {
+      "id": "sociologia-eixo-trabalho",
+      "nome": "Trabalho e transformações produtivas"
+    },
+    "requisitos": [],
+    "escopo": "Identificar em registros europeus como máquinas e horários alteraram a organização do trabalho.",
+    "conceitos": [
+      "Revolução Industrial",
+      "fábrica",
+      "tempo de trabalho"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-3",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Revolução Industrial: criação do sistema de fábrica na Europa e transformações no processo de produção",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 3",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h16",
+        "natureza": "interpretativa",
+        "motivo": "Identificar em registros europeus como máquinas e horários alteraram a organização do trabalho."
+      }
+    ],
+    "buscas": [
+      "Industrialização e sistema fabril Sociologia ENEM",
+      "Revolução Industrial fábrica tempo de trabalho sociologia ensino médio"
+    ],
+    "ambiguidades": "O trabalho artesanal não desapareceu de uma só vez.",
+    "interdisciplinaridade": [
+      "Geografia — Relacionar a localização da produção à divisão do trabalho e às condições de contratação."
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-565567417a4b4468626245",
+        "nome": "Revolução Industrial",
+        "motivo": "Contextualizar a fábrica e verificar se há evidências sobre o cotidiano operário."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-modelos",
+    "nome": "Fordismo e toyotismo",
+    "eixo": {
+      "id": "sociologia-eixo-trabalho",
+      "nome": "Trabalho e transformações produtivas"
+    },
+    "requisitos": [],
+    "escopo": "Reconhecer organização das tarefas, estoques e formas de controle em sistemas industriais do século XX.",
+    "conceitos": [
+      "produção em série",
+      "flexibilização",
+      "taylorismo"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-5",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Transformações na estrutura produtiva no século XX: o fordismo, o toyotismo, as novas técnicas de produção e seus impactos",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 5",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h16",
+        "natureza": "interpretativa",
+        "motivo": "Reconhecer organização das tarefas, estoques e formas de controle em sistemas industriais do século XX."
+      }
+    ],
+    "buscas": [
+      "Fordismo e toyotismo Sociologia ENEM",
+      "produção em série flexibilização taylorismo sociologia ensino médio"
+    ],
+    "ambiguidades": "Taylorismo é uma chave comparativa. Os sistemas podem coexistir.",
+    "interdisciplinaridade": [
+      "Geografia — Relacionar a localização da produção à divisão do trabalho e às condições de contratação."
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-4572657266433246394c67",
+        "nome": "Taylorismo, fordismo e toyotismo",
+        "motivo": "Comparar a divisão das tarefas e conferir se distingue produção seriada de gestão do tempo."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-emprego",
+    "nome": "Emprego, informalidade e precarização",
+    "eixo": {
+      "id": "sociologia-eixo-trabalho",
+      "nome": "Trabalho e transformações produtivas"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar a urbanização brasileira e mudanças nos setores de produção às formas de inserção no trabalho.",
+    "conceitos": [
+      "ocupação",
+      "desocupação",
+      "proteção social"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-6",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A industrialização brasileira, a urbanização e as transformações sociais e trabalhistas",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 6",
+        "tratamento": "desdobramento",
+        "justificativa": "Explora transformações trabalhistas brasileiras com categorias de análise contemporâneas."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h18",
+        "natureza": "interpretativa",
+        "motivo": "Relacionar a urbanização brasileira e mudanças nos setores de produção às formas de inserção no trabalho."
+      }
+    ],
+    "buscas": [
+      "Emprego, informalidade e precarização Sociologia ENEM",
+      "ocupação desocupação proteção social sociologia ensino médio"
+    ],
+    "ambiguidades": "Desocupação, informalidade e precariedade são dimensões distintas.",
+    "interdisciplinaridade": [
+      "Geografia — Relacionar a localização da produção à divisão do trabalho e às condições de contratação."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-automacao",
+    "nome": "Automação e plataformas digitais",
+    "eixo": {
+      "id": "sociologia-eixo-trabalho",
+      "nome": "Trabalho e transformações produtivas"
+    },
+    "requisitos": [],
+    "escopo": "Confrontar argumentos sobre substituição de tarefas, novas ocupações e controle da atividade por plataformas.",
+    "conceitos": [
+      "gestão algorítmica",
+      "autonomia",
+      "trabalho invisível"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-7",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 7",
+        "tratamento": "desdobramento",
+        "justificativa": "As plataformas exemplificam efeitos econômicos e sociais das redes."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h20",
+        "natureza": "interpretativa",
+        "motivo": "Confrontar argumentos sobre substituição de tarefas, novas ocupações e controle da atividade por plataformas."
+      }
+    ],
+    "buscas": [
+      "Automação e plataformas digitais Sociologia ENEM",
+      "gestão algorítmica autonomia trabalho invisível sociologia ensino médio"
+    ],
+    "ambiguidades": "Automação de uma tarefa não prova desaparecimento da profissão.",
+    "interdisciplinaridade": [
+      "Geografia — Relacionar a localização da produção à divisão do trabalho e às condições de contratação."
+    ],
+    "reutilizacao": [
+      {
+        "material": "geografia-video-6f33734e53672d4362664d",
+        "nome": "Automação e mundo do trabalho",
+        "motivo": "Observar mudanças técnicas antes de investigar vínculos e ocupações."
+      },
+      {
+        "material": "filosofia-video-654835394e34514c4e4941",
+        "nome": "Plataformas e organização do trabalho",
+        "motivo": "Conferir a distinção entre autonomia declarada e controle algorítmico."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-globalizacao",
+    "nome": "Globalização e cadeias de trabalho",
+    "eixo": {
+      "id": "sociologia-eixo-trabalho",
+      "nome": "Trabalho e transformações produtivas"
+    },
+    "requisitos": [],
+    "escopo": "Explicar como telecomunicações permitem distribuir etapas produtivas e coordenar fornecedores em vários países.",
+    "conceitos": [
+      "terceirização",
+      "cadeias produtivas",
+      "divisão internacional do trabalho"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-7",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 7",
+        "tratamento": "desdobramento",
+        "justificativa": "Recorta a reorganização do trabalho em redes transnacionais."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h17",
+        "natureza": "interpretativa",
+        "motivo": "Explicar como telecomunicações permitem distribuir etapas produtivas e coordenar fornecedores em vários países."
+      }
+    ],
+    "buscas": [
+      "Globalização e cadeias de trabalho Sociologia ENEM",
+      "terceirização cadeias produtivas divisão internacional do trabalho sociologia ensino médio"
+    ],
+    "ambiguidades": "Distinguir a distribuição territorial das etapas e a distribuição do poder de decisão.",
+    "interdisciplinaridade": [
+      "Geografia — Relacionar a localização da produção à divisão do trabalho e às condições de contratação."
+    ],
+    "reutilizacao": [
+      {
+        "material": "geografia-video-55305372706a42394c6677",
+        "nome": "Globalização no ENEM",
+        "motivo": "Situar as redes transnacionais e buscar evidência sobre condições de contratação."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-estratificacao",
+    "nome": "Estratificação e mobilidade social",
+    "eixo": {
+      "id": "sociologia-eixo-desigualdades",
+      "nome": "Estratificação e desigualdades"
+    },
+    "requisitos": [],
+    "escopo": "Comparar critérios de posição social e possibilidades de mudança entre gerações.",
+    "conceitos": [
+      "classes",
+      "estamentos",
+      "castas",
+      "mobilidade intergeracional"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Permite analisar hierarquias para além da renda corrente.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Estratificação e mobilidade social Sociologia ENEM",
+      "classes estamentos castas mobilidade intergeracional sociologia ensino médio"
+    ],
+    "ambiguidades": "Renda, prestígio e poder podem divergir. Evitar tomar tipos de estratificação como retratos homogêneos.",
+    "interdisciplinaridade": [
+      "Matemática — Comparar distribuições e taxas entre grupos antes de propor mecanismos explicativos."
+    ],
+    "reutilizacao": [
+      {
+        "material": "filosofia-video-6f6f7a4146784d42496545",
+        "nome": "Desigualdade e justiça em Rawls",
+        "motivo": "Contrastar avaliação normativa em Rawls e descrição empírica da mobilidade."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-capitais",
+    "nome": "Capitais e reprodução das desigualdades",
+    "eixo": {
+      "id": "sociologia-eixo-desigualdades",
+      "nome": "Estratificação e desigualdades"
+    },
+    "requisitos": [
+      "sociologia-estratificacao"
+    ],
+    "escopo": "Analisar como recursos familiares, redes e credenciais se convertem em vantagens escolares.",
+    "conceitos": [
+      "Bourdieu",
+      "capital econômico",
+      "capital cultural",
+      "capital social"
+    ],
+    "objetos": [],
+    "pai": "sociologia-estratificacao",
+    "complemento": {
+      "justificativa": "Explica mecanismos de transmissão das posições sociais.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Capitais e reprodução das desigualdades Sociologia ENEM",
+      "Pierre Bourdieu reprodução social capital cultural escola ensino médio"
+    ],
+    "ambiguidades": "Distinguir tendência de destino individual e capital cultural de cultura em geral.",
+    "interdisciplinaridade": [
+      "Matemática — Comparar distribuições e taxas entre grupos antes de propor mecanismos explicativos."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-pobreza",
+    "nome": "Pobreza e segregação urbana",
+    "eixo": {
+      "id": "sociologia-eixo-desigualdades",
+      "nome": "Estratificação e desigualdades"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar concentração de recursos às diferenças de moradia, transporte e acesso a serviços entre bairros.",
+    "conceitos": [
+      "pobreza",
+      "segregação espacial",
+      "serviços urbanos"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-16",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Vida urbana: redes e hierarquia nas cidades, pobreza e segregação espacial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 16",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h18",
+        "natureza": "interpretativa",
+        "motivo": "Relacionar concentração de recursos às diferenças de moradia, transporte e acesso a serviços entre bairros."
+      }
+    ],
+    "buscas": [
+      "Pobreza e segregação urbana Sociologia ENEM",
+      "pobreza segregação espacial serviços urbanos sociologia ensino médio"
+    ],
+    "ambiguidades": "Linhas de pobreza variam por método e data. Bairro e classe não são equivalentes.",
+    "interdisciplinaridade": [
+      "Matemática — Comparar distribuições e taxas entre grupos antes de propor mecanismos explicativos."
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-45683577736b5563457067",
+        "nome": "Segregação socioespacial e urbanização",
+        "motivo": "Comparar a distribuição espacial da pobreza com os mecanismos de segregação."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-genero",
+    "nome": "Gênero, trabalho e cuidado",
+    "eixo": {
+      "id": "sociologia-eixo-desigualdades",
+      "nome": "Estratificação e desigualdades"
+    },
+    "requisitos": [],
+    "escopo": "Analisar a distribuição das atividades pagas e não pagas na transformação do trabalho urbano no Brasil.",
+    "conceitos": [
+      "divisão sexual do trabalho",
+      "dupla jornada",
+      "cuidado não remunerado"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-6",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A industrialização brasileira, a urbanização e as transformações sociais e trabalhistas",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 6",
+        "tratamento": "desdobramento",
+        "justificativa": "Examina uma dimensão das transformações sociais e trabalhistas."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h18",
+        "natureza": "interpretativa",
+        "motivo": "Analisar a distribuição das atividades pagas e não pagas na transformação do trabalho urbano no Brasil."
+      }
+    ],
+    "buscas": [
+      "Gênero, trabalho e cuidado Sociologia ENEM",
+      "divisão sexual do trabalho dupla jornada cuidado não remunerado sociologia ensino médio"
+    ],
+    "ambiguidades": "Separar diferenças de participação, horas e rendimentos. O cuidado também existe como emprego.",
+    "interdisciplinaridade": [
+      "Matemática — Comparar distribuições e taxas entre grupos antes de propor mecanismos explicativos."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-violencia",
+    "nome": "Violência de gênero e proteção social",
+    "eixo": {
+      "id": "sociologia-eixo-desigualdades",
+      "nome": "Estratificação e desigualdades"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar reivindicações dos movimentos de mulheres à criação de instituições e instrumentos de proteção.",
+    "conceitos": [
+      "violência patrimonial",
+      "violência de gênero",
+      "rede de proteção"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-13",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 13",
+        "tratamento": "desdobramento",
+        "justificativa": "Direitos humanos e civis permitem examinar conquistas específicas."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h22",
+        "natureza": "interpretativa",
+        "motivo": "Relacionar reivindicações dos movimentos de mulheres à criação de instituições e instrumentos de proteção."
+      }
+    ],
+    "buscas": [
+      "Violência de gênero e proteção social Sociologia ENEM",
+      "violência patrimonial violência de gênero rede de proteção sociologia ensino médio"
+    ],
+    "ambiguidades": "Distinguir ocorrência e notificação. Categorias jurídicas dependem do período.",
+    "interdisciplinaridade": [
+      "Matemática — Comparar distribuições e taxas entre grupos antes de propor mecanismos explicativos."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-interseccoes",
+    "nome": "Desigualdades de raça, gênero e classe",
+    "eixo": {
+      "id": "sociologia-eixo-desigualdades",
+      "nome": "Estratificação e desigualdades"
+    },
+    "requisitos": [
+      "sociologia-indicadores"
+    ],
+    "escopo": "Comparar oportunidades entre grupos examinando como barreiras se combinam em situações concretas.",
+    "conceitos": [
+      "interseccionalidade",
+      "discriminação",
+      "indicadores desagregados"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Permite construir interpretações de indicadores sem homogeneizar grupos.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo III — Enfrentar situações-problema (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Desigualdades de raça, gênero e classe Sociologia ENEM",
+      "interseccionalidade discriminação indicadores desagregados sociologia ensino médio"
+    ],
+    "ambiguidades": "Cruzamento de categorias não prova o mecanismo causal nem uma soma fixa de desvantagens.",
+    "interdisciplinaridade": [
+      "Matemática — Comparar distribuições e taxas entre grupos antes de propor mecanismos explicativos.",
+      "Biologia — Distinguir diversidade genética e categorias sociais de cor ou raça."
+    ],
+    "reutilizacao": [
+      {
+        "material": "leitura-geografia-quilombos",
+        "nome": "Quilombolas no Censo 2022",
+        "motivo": "Conferir como se delimita uma população no Censo 2022 antes de cruzar variáveis."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-formacao",
+    "nome": "Interpretações da formação brasileira",
+    "eixo": {
+      "id": "sociologia-eixo-brasil",
+      "nome": "Formação social brasileira e relações raciais"
+    },
+    "requisitos": [],
+    "escopo": "Comparar explicações sobre família patriarcal, personalismo e formação do povo brasileiro em trechos contextualizados.",
+    "conceitos": [
+      "Gilberto Freyre",
+      "Sérgio Buarque de Holanda",
+      "Darcy Ribeiro"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "As obras oferecem hipóteses em disputa e não constam como leituras obrigatórias.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Interpretações da formação brasileira Sociologia ENEM",
+      "Gilberto Freyre Sérgio Buarque de Holanda Darcy Ribeiro sociologia ensino médio"
+    ],
+    "ambiguidades": "Cordialidade não significa gentileza. Mestiçagem não comprova harmonia. Contrastar diagnósticos e silêncios.",
+    "interdisciplinaridade": [
+      "História — Relacionar processos históricos às instituições e disputas de interpretação do presente."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-escravidao",
+    "nome": "Escravidão e formas de resistência",
+    "eixo": {
+      "id": "sociologia-eixo-brasil",
+      "nome": "Formação social brasileira e relações raciais"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir registros de resistência e organização coletiva diante da escravidão nas Américas.",
+    "conceitos": [
+      "coerção",
+      "quilombos",
+      "resistência indígena e africana"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-4",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A escravidão e formas de resistência indígena e africana na América",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 4",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h11",
+        "natureza": "interpretativa",
+        "motivo": "Distinguir registros de resistência e organização coletiva diante da escravidão nas Américas."
+      }
+    ],
+    "buscas": [
+      "Escravidão e formas de resistência Sociologia ENEM",
+      "coerção quilombos resistência indígena e africana sociologia ensino médio"
+    ],
+    "ambiguidades": "Evitar igualar diferentes regimes de cativeiro ou reduzir resistência à fuga.",
+    "interdisciplinaridade": [
+      "História — Relacionar processos históricos às instituições e disputas de interpretação do presente."
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-56546b356a4f4f4f6f4d49",
+        "nome": "Resistência à escravidão no Brasil",
+        "motivo": "Contextualizar as estratégias de resistência e examinar a organização coletiva."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-pos-abolicao",
+    "nome": "Pós-abolição e desigualdades raciais",
+    "eixo": {
+      "id": "sociologia-eixo-brasil",
+      "nome": "Formação social brasileira e relações raciais"
+    },
+    "requisitos": [],
+    "escopo": "Examinar os conflitos em torno da inclusão da população negra no trabalho livre e a reprodução de barreiras institucionais.",
+    "conceitos": [
+      "Florestan Fernandes",
+      "mercado de trabalho",
+      "racismo estrutural"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-6",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A luta dos negros no Brasil e o negro na formação da sociedade brasileira",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 6",
+        "tratamento": "desdobramento",
+        "justificativa": "Vincula a formação da sociedade brasileira a disputas posteriores à emancipação."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h15",
+        "natureza": "interpretativa",
+        "motivo": "Examinar os conflitos em torno da inclusão da população negra no trabalho livre e a reprodução de barreiras institucionais."
+      }
+    ],
+    "buscas": [
+      "Pós-abolição e desigualdades raciais Sociologia ENEM",
+      "Florestan Fernandes mercado de trabalho racismo estrutural sociologia ensino médio"
+    ],
+    "ambiguidades": "Não atribuir a autores clássicos todas as formulações atuais de racismo estrutural.",
+    "interdisciplinaridade": [
+      "História — Relacionar processos históricos às instituições e disputas de interpretação do presente.",
+      "Biologia — Distinguir diversidade genética e categorias sociais de cor ou raça."
+    ],
+    "reutilizacao": [
+      {
+        "material": "biologia-video-52794a7961615f6d55626b",
+        "nome": "Introdução à genética de populações",
+        "motivo": "Delimitar variação genética e impedir a naturalização de classificações raciais. O mecanismo de discriminação requer fontes sociais."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-movimento-negro",
+    "nome": "Movimento negro e participação social",
+    "eixo": {
+      "id": "sociologia-eixo-brasil",
+      "nome": "Formação social brasileira e relações raciais"
+    },
+    "requisitos": [],
+    "escopo": "Analisar como organizações negras disputam representação e transformam instituições brasileiras.",
+    "conceitos": [
+      "associativismo",
+      "antirracismo",
+      "movimento negro"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-6",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A luta dos negros no Brasil e o negro na formação da sociedade brasileira",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 6",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h13",
+        "natureza": "interpretativa",
+        "motivo": "Analisar como organizações negras disputam representação e transformam instituições brasileiras."
+      }
+    ],
+    "buscas": [
+      "Movimento negro e participação social Sociologia ENEM",
+      "associativismo antirracismo movimento negro sociologia ensino médio"
+    ],
+    "ambiguidades": "As organizações têm projetos diversos e trajetórias regionais próprias.",
+    "interdisciplinaridade": [
+      "História — Relacionar processos históricos às instituições e disputas de interpretação do presente."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-intelectuais",
+    "nome": "Pensamento de mulheres negras no Brasil",
+    "eixo": {
+      "id": "sociologia-eixo-brasil",
+      "nome": "Formação social brasileira e relações raciais"
+    },
+    "requisitos": [],
+    "escopo": "Comparar análises sobre racismo e sexismo nas instituições culturais e educacionais brasileiras.",
+    "conceitos": [
+      "Lélia Gonzalez",
+      "Sueli Carneiro",
+      "amefricanidade",
+      "epistemicídio"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-6",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "A luta dos negros no Brasil e o negro na formação da sociedade brasileira",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 6",
+        "tratamento": "desdobramento",
+        "justificativa": "O protagonismo negro no debate sobre a sociedade brasileira orienta a escolha editorial das autoras."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h14",
+        "natureza": "interpretativa",
+        "motivo": "Comparar análises sobre racismo e sexismo nas instituições culturais e educacionais brasileiras."
+      }
+    ],
+    "buscas": [
+      "Pensamento de mulheres negras no Brasil Sociologia ENEM",
+      "Lélia Gonzalez Sueli Carneiro amefricanidade epistemicídio educação"
+    ],
+    "ambiguidades": "Distinguir o uso dos conceitos por cada autora e o contexto de circulação das obras.",
+    "interdisciplinaridade": [
+      "História — Relacionar processos históricos às instituições e disputas de interpretação do presente."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-indigenas",
+    "nome": "Povos indígenas e sociedade brasileira",
+    "eixo": {
+      "id": "sociologia-eixo-brasil",
+      "nome": "Formação social brasileira e relações raciais"
+    },
+    "requisitos": [],
+    "escopo": "Identificar em documentos de autoria indígena práticas e formas de organização que participam da formação brasileira.",
+    "conceitos": [
+      "pluralidade étnica",
+      "organização coletiva",
+      "autodeterminação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-1-7",
+        "grupo": "Diversidade cultural, conflitos e vida em sociedade",
+        "nome": "História dos povos indígenas e a formação sócio-cultural brasileira",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 1, frase 7",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h11",
+        "natureza": "interpretativa",
+        "motivo": "Identificar em documentos de autoria indígena práticas e formas de organização que participam da formação brasileira."
+      }
+    ],
+    "buscas": [
+      "Povos indígenas e sociedade brasileira Sociologia ENEM",
+      "pluralidade étnica organização coletiva autodeterminação sociologia ensino médio"
+    ],
+    "ambiguidades": "Distinguir povos, tempos e reivindicações. Evitar restringir a presença indígena ao passado.",
+    "interdisciplinaridade": [
+      "História — Relacionar processos históricos às instituições e disputas de interpretação do presente."
+    ],
+    "reutilizacao": [
+      {
+        "material": "geografia-video-394a4f5a4b336a5a7a3041",
+        "nome": "Povos indígenas, territórios e direitos",
+        "motivo": "Situar disputas de terra e complementar com fontes de autoria indígena."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-estado",
+    "nome": "Estado, poder e sociedade",
+    "eixo": {
+      "id": "sociologia-eixo-estado",
+      "nome": "Estado, poder e cidadania"
+    },
+    "requisitos": [],
+    "escopo": "Comparar explicações da relação entre instituições do Estado moderno e organização dos cidadãos.",
+    "conceitos": [
+      "autoridade",
+      "coerção",
+      "Estado moderno",
+      "sociedade civil"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-1",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1",
+        "tratamento": "desdobramento",
+        "justificativa": "A formação de direitos no Estado moderno permite observar como o poder se organiza."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h14",
+        "natureza": "interpretativa",
+        "motivo": "Comparar explicações da relação entre instituições do Estado moderno e organização dos cidadãos."
+      }
+    ],
+    "buscas": [
+      "Estado, poder e sociedade Sociologia ENEM",
+      "autoridade coerção Estado moderno sociedade civil sociologia ensino médio"
+    ],
+    "ambiguidades": "Distinguir Estado, governo, nação e administração pública.",
+    "interdisciplinaridade": [
+      "Filosofia — Distinguir o funcionamento social de instituições dos argumentos que as justificam."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-patrimonialismo",
+    "nome": "Patrimonialismo e administração pública",
+    "eixo": {
+      "id": "sociologia-eixo-estado",
+      "nome": "Estado, poder e cidadania"
+    },
+    "requisitos": [
+      "sociologia-dominacao"
+    ],
+    "escopo": "Distinguir administração ligada à casa do governante e separação entre cargo e patrimônio pessoal.",
+    "conceitos": [
+      "dominação tradicional",
+      "apropriação privada",
+      "impessoalidade"
+    ],
+    "objetos": [],
+    "complemento": {
+      "justificativa": "Oferece uma hipótese comparativa sobre as fronteiras do público e do privado.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    "habilidades": [],
+    "buscas": [
+      "Patrimonialismo e administração pública Sociologia ENEM",
+      "dominação tradicional apropriação privada impessoalidade sociologia ensino médio"
+    ],
+    "ambiguidades": "Diferenciar o tipo weberiano de suas adaptações brasileiras e do uso genérico de corrupção.",
+    "interdisciplinaridade": [
+      "Filosofia — Distinguir o funcionamento social de instituições dos argumentos que as justificam."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-democracia",
+    "nome": "Democracia e participação política",
+    "eixo": {
+      "id": "sociologia-eixo-estado",
+      "nome": "Estado, poder e cidadania"
+    },
+    "requisitos": [],
+    "escopo": "Comparar quem delibera e quem fica excluído nas formas antigas e modernas de cidadania.",
+    "conceitos": [
+      "democracia direta",
+      "representação",
+      "participação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-1",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Cidadania e democracia na Antiguidade; Estado e direitos do cidadão a partir da Idade Moderna; democracia direta, indireta e representativa",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h24",
+        "natureza": "interpretativa",
+        "motivo": "Comparar quem delibera e quem fica excluído nas formas antigas e modernas de cidadania."
+      }
+    ],
+    "buscas": [
+      "Democracia e participação política Sociologia ENEM",
+      "democracia direta representação participação sociologia ensino médio"
+    ],
+    "ambiguidades": "Participação e representação podem coexistir. Igualdade jurídica não garante igual influência.",
+    "interdisciplinaridade": [
+      "Filosofia — Distinguir o funcionamento social de instituições dos argumentos que as justificam."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-direitos",
+    "nome": "Conquista de direitos e cidadania",
+    "eixo": {
+      "id": "sociologia-eixo-estado",
+      "nome": "Estado, poder e cidadania"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar lutas coletivas a mudanças legais e à ampliação de direitos de grupos excluídos.",
+    "conceitos": [
+      "direitos civis",
+      "políticos",
+      "sociais",
+      "direitos humanos"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-13",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 13",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h22",
+        "natureza": "interpretativa",
+        "motivo": "Relacionar lutas coletivas a mudanças legais e à ampliação de direitos de grupos excluídos."
+      }
+    ],
+    "buscas": [
+      "Conquista de direitos e cidadania Sociologia ENEM",
+      "direitos civis políticos sociais direitos humanos sociologia ensino médio"
+    ],
+    "ambiguidades": "As dimensões dos direitos não seguem ordem histórica universal.",
+    "interdisciplinaridade": [
+      "Filosofia — Distinguir o funcionamento social de instituições dos argumentos que as justificam."
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-7a644e757a4652494c3041",
+        "nome": "Conquista dos direitos civis, sociais e políticos",
+        "motivo": "Situar processos de conquista e verificar participação de grupos específicos."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-constituicoes",
+    "nome": "Direitos sociais nas constituições do Brasil",
+    "eixo": {
+      "id": "sociologia-eixo-estado",
+      "nome": "Estado, poder e cidadania"
+    },
+    "requisitos": [],
+    "escopo": "Comparar o alcance de direitos sociais em textos constitucionais e sua relação com a participação democrática.",
+    "conceitos": [
+      "cidadania social",
+      "proteção constitucional",
+      "acesso"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-14",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Direitos sociais nas constituições brasileiras",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 14",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h24",
+        "natureza": "interpretativa",
+        "motivo": "Comparar o alcance de direitos sociais em textos constitucionais e sua relação com a participação democrática."
+      }
+    ],
+    "buscas": [
+      "Direitos sociais nas constituições do Brasil Sociologia ENEM",
+      "cidadania social proteção constitucional acesso sociologia ensino médio"
+    ],
+    "ambiguidades": "A previsão jurídica pode conviver com acesso desigual e restrição política.",
+    "interdisciplinaridade": [
+      "Filosofia — Distinguir o funcionamento social de instituições dos argumentos que as justificam."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-politicas",
+    "nome": "Políticas públicas e inclusão",
+    "eixo": {
+      "id": "sociologia-eixo-estado",
+      "nome": "Estado, poder e cidadania"
+    },
+    "requisitos": [],
+    "escopo": "Identificar estratégias de inclusão e instâncias de acompanhamento social na efetivação de direitos.",
+    "conceitos": [
+      "universalização",
+      "focalização",
+      "controle democrático"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-13",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 13",
+        "tratamento": "desdobramento",
+        "justificativa": "Traduz direitos sociais em mecanismos institucionais de atendimento."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h25",
+        "natureza": "interpretativa",
+        "motivo": "Identificar estratégias de inclusão e instâncias de acompanhamento social na efetivação de direitos."
+      }
+    ],
+    "buscas": [
+      "Políticas públicas e inclusão Sociologia ENEM",
+      "políticas sociais universais focalizadas participação popular conselhos ENEM"
+    ],
+    "ambiguidades": "Distinguir acesso formal, uso do serviço e resultado alcançado.",
+    "interdisciplinaridade": [
+      "Filosofia — Distinguir o funcionamento social de instituições dos argumentos que as justificam."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-afirmativas",
+    "nome": "Políticas afirmativas",
+    "eixo": {
+      "id": "sociologia-eixo-estado",
+      "nome": "Estado, poder e cidadania"
+    },
+    "requisitos": [
+      "sociologia-politicas"
+    ],
+    "escopo": "Distinguir estratégias de ingresso, permanência e conclusão na redução de barreiras educacionais.",
+    "conceitos": [
+      "igualdade material",
+      "cotas",
+      "permanência"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-15",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Políticas afirmativas",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 15",
+        "tratamento": "explicito"
+      }
+    ],
+    "pai": "sociologia-politicas",
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h25",
+        "natureza": "interpretativa",
+        "motivo": "Distinguir estratégias de ingresso, permanência e conclusão na redução de barreiras educacionais."
+      }
+    ],
+    "buscas": [
+      "Políticas afirmativas Sociologia ENEM",
+      "igualdade material cotas permanência sociologia ensino médio"
+    ],
+    "ambiguidades": "Examinar o desenho e as evidências de cada política, sem inferir eficácia da intenção.",
+    "interdisciplinaridade": [
+      "Filosofia — Distinguir o funcionamento social de instituições dos argumentos que as justificam."
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-5564634b5668755f696c6b",
+        "nome": "Racismo estrutural e ações afirmativas",
+        "motivo": "Relacionar barreiras institucionais com modalidades de inclusão."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-justica",
+    "nome": "Justiça e acesso a direitos",
+    "eixo": {
+      "id": "sociologia-eixo-estado",
+      "nome": "Estado, poder e cidadania"
+    },
+    "requisitos": [],
+    "escopo": "Analisar como decisões e barreiras de acesso à justiça afetam o exercício dos direitos civis.",
+    "conceitos": [
+      "instituições de justiça",
+      "acesso",
+      "tratamento desigual"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-13",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 13",
+        "tratamento": "desdobramento",
+        "justificativa": "Recorta a atuação da justiça na efetivação dos direitos."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h12",
+        "natureza": "interpretativa",
+        "motivo": "Analisar como decisões e barreiras de acesso à justiça afetam o exercício dos direitos civis."
+      }
+    ],
+    "buscas": [
+      "Justiça e acesso a direitos Sociologia ENEM",
+      "instituições de justiça acesso tratamento desigual sociologia ensino médio"
+    ],
+    "ambiguidades": "Separar funcionamento institucional de avaliação normativa sobre a decisão justa.",
+    "interdisciplinaridade": [
+      "Filosofia — Distinguir o funcionamento social de instituições dos argumentos que as justificam."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-movimentos",
+    "nome": "Organização dos movimentos sociais",
+    "eixo": {
+      "id": "sociologia-eixo-coletivos",
+      "nome": "Movimentos sociais e ação coletiva"
+    },
+    "requisitos": [],
+    "escopo": "Comparar a organização de movimentos que transformam demandas dispersas em reivindicações de direitos.",
+    "conceitos": [
+      "identidade coletiva",
+      "mobilização",
+      "repertório de ação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-13",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 13",
+        "tratamento": "desdobramento",
+        "justificativa": "Interpreta a ação coletiva na conquista de direitos."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h10",
+        "natureza": "interpretativa",
+        "motivo": "Comparar a organização de movimentos que transformam demandas dispersas em reivindicações de direitos."
+      }
+    ],
+    "buscas": [
+      "Organização dos movimentos sociais Sociologia ENEM",
+      "identidade coletiva mobilização repertório de ação sociologia ensino médio"
+    ],
+    "ambiguidades": "Uma manifestação pode ocorrer sem formar um movimento duradouro.",
+    "interdisciplinaridade": [
+      "História — Comparar recursos de mobilização e resultados das disputas em contextos distintos."
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-6e75353035427679777355",
+        "nome": "Movimentos sociais",
+        "motivo": "Conferir recursos organizativos e repertórios de mobilização nos casos históricos."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-operarios",
+    "nome": "Organização operária e direitos trabalhistas",
+    "eixo": {
+      "id": "sociologia-eixo-coletivos",
+      "nome": "Movimentos sociais e ação coletiva"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar formas de organização de trabalhadores às mudanças da proteção trabalhista na industrialização brasileira.",
+    "conceitos": [
+      "greve",
+      "sindicato",
+      "negociação coletiva"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-6",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A industrialização brasileira, a urbanização e as transformações sociais e trabalhistas",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 6",
+        "tratamento": "desdobramento",
+        "justificativa": "Investiga participação de trabalhadores nas transformações trabalhistas."
+      }
+    ],
+    "pai": "sociologia-movimentos",
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h22",
+        "natureza": "interpretativa",
+        "motivo": "Relacionar formas de organização de trabalhadores às mudanças da proteção trabalhista na industrialização brasileira."
+      }
+    ],
+    "buscas": [
+      "Organização operária e direitos trabalhistas Sociologia ENEM",
+      "greve sindicato negociação coletiva sociologia ensino médio"
+    ],
+    "ambiguidades": "Não atribuir conquistas exclusivamente a concessões estatais.",
+    "interdisciplinaridade": [
+      "História — Comparar recursos de mobilização e resultados das disputas em contextos distintos.",
+      "História — Usar a formação da cidade industrial para investigar associações de trabalhadores."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-mulheres",
+    "nome": "Movimentos de mulheres e cidadania",
+    "eixo": {
+      "id": "sociologia-eixo-coletivos",
+      "nome": "Movimentos sociais e ação coletiva"
+    },
+    "requisitos": [],
+    "escopo": "Analisar como movimentos disputam participação eleitoral e reconhecimento público em diferentes períodos.",
+    "conceitos": [
+      "sufrágio",
+      "feminismos",
+      "representação"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-13",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A luta pela conquista de direitos pelos cidadãos: direitos civis, humanos, políticos e sociais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 2, frase 13",
+        "tratamento": "desdobramento",
+        "justificativa": "Distingue uma trajetória de luta por direitos políticos."
+      }
+    ],
+    "pai": "sociologia-movimentos",
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h13",
+        "natureza": "interpretativa",
+        "motivo": "Analisar como movimentos disputam participação eleitoral e reconhecimento público em diferentes períodos."
+      }
+    ],
+    "buscas": [
+      "Movimentos de mulheres e cidadania Sociologia ENEM",
+      "sufrágio feminismos representação sociologia ensino médio"
+    ],
+    "ambiguidades": "Mulheres não formam um bloco homogêneo de interesses.",
+    "interdisciplinaridade": [
+      "História — Comparar recursos de mobilização e resultados das disputas em contextos distintos."
+    ],
+    "reutilizacao": [
+      {
+        "material": "historia-video-75554b5553527868303859",
+        "nome": "Direitos das mulheres",
+        "motivo": "Contextualizar diferentes reivindicações antes de comparar alianças e conflitos."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-revolucoes",
+    "nome": "Grupos sociais e revoluções do século XX",
+    "eixo": {
+      "id": "sociologia-eixo-coletivos",
+      "nome": "Movimentos sociais e ação coletiva"
+    },
+    "requisitos": [],
+    "escopo": "Comparar a participação de coletivos nas revoluções Bolchevique, Chinesa e Cubana.",
+    "conceitos": [
+      "camponeses",
+      "operários",
+      "coalizões revolucionárias"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-8",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "A atuação dos grupos sociais e os grandes processos revolucionários do século XX: Revolução Bolchevique, Revolução Chinesa, Revolução Cubana",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 8",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h13",
+        "natureza": "interpretativa",
+        "motivo": "Comparar a participação de coletivos nas revoluções Bolchevique, Chinesa e Cubana."
+      }
+    ],
+    "buscas": [
+      "Grupos sociais e revoluções do século XX Sociologia ENEM",
+      "camponeses operários coalizões revolucionárias sociologia ensino médio"
+    ],
+    "ambiguidades": "A composição das alianças muda no curso do conflito. Evitar um único modelo revolucionário.",
+    "interdisciplinaridade": [
+      "História — Comparar recursos de mobilização e resultados das disputas em contextos distintos."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-nacao",
+    "nome": "Grupos sociais e conflitos no Brasil imperial",
+    "eixo": {
+      "id": "sociologia-eixo-coletivos",
+      "nome": "Movimentos sociais e ação coletiva"
+    },
+    "requisitos": [],
+    "escopo": "Avaliar disputas entre grupos pelo pertencimento à nação e pela distribuição do poder no Império.",
+    "conceitos": [
+      "construção nacional",
+      "interesses",
+      "conflitos regionais"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-5",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Grupos sociais em conflito no Brasil imperial e a construção da nação",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 5",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h15",
+        "natureza": "interpretativa",
+        "motivo": "Avaliar disputas entre grupos pelo pertencimento à nação e pela distribuição do poder no Império."
+      }
+    ],
+    "buscas": [
+      "Grupos sociais e conflitos no Brasil imperial Sociologia ENEM",
+      "construção nacional interesses conflitos regionais sociologia ensino médio"
+    ],
+    "ambiguidades": "Evitar aplicar noções atuais de cidadania integral aos sujeitos do século XIX.",
+    "interdisciplinaridade": [
+      "História — Comparar recursos de mobilização e resultados das disputas em contextos distintos."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-migracoes",
+    "nome": "Migração e políticas de integração",
+    "eixo": {
+      "id": "sociologia-eixo-territorios",
+      "nome": "Migrações, campo e vida urbana"
+    },
+    "requisitos": [],
+    "escopo": "Analisar como políticas brasileiras dos séculos XIX e XX condicionaram os fluxos e a integração dos migrantes.",
+    "conceitos": [
+      "imigração",
+      "emigração",
+      "redes migratórias"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-2-7",
+        "grupo": "Formas de organização social, movimentos sociais, pensamento político e ação do Estado",
+        "nome": "Políticas de colonização, migração, imigração e emigração no Brasil nos séculos XIX e XX",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 22, Anexo, 4 Ciências Humanas, grupo 2, frase 7",
+        "tratamento": "desdobramento",
+        "justificativa": "Focaliza a relação entre políticas migratórias e integração social."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h8",
+        "natureza": "interpretativa",
+        "motivo": "Analisar como políticas brasileiras dos séculos XIX e XX condicionaram os fluxos e a integração dos migrantes."
+      }
+    ],
+    "buscas": [
+      "Migração e políticas de integração Sociologia ENEM",
+      "imigração emigração redes migratórias sociologia ensino médio"
+    ],
+    "ambiguidades": "Distinguir nacionalidade, residência e refúgio. Comparações atuais precisam de outro marco temporal.",
+    "interdisciplinaridade": [
+      "Geografia — Distinguir padrões de ocupação do espaço dos vínculos e conflitos entre os grupos que o produzem."
+    ],
+    "reutilizacao": [
+      {
+        "material": "geografia-video-575879346c757466703673",
+        "nome": "Desigualdades e políticas migratórias",
+        "motivo": "Distinguir os efeitos das políticas públicas das causas dos fluxos."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-urbana",
+    "nome": "Sociabilidade na cidade industrial",
+    "eixo": {
+      "id": "sociologia-eixo-territorios",
+      "nome": "Migrações, campo e vida urbana"
+    },
+    "requisitos": [],
+    "escopo": "Identificar em registros de bairros industriais novas formas de convivência e organização comunitária.",
+    "conceitos": [
+      "bairro operário",
+      "vizinhança",
+      "associações"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-4",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Formação do espaço urbano-industrial",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 4",
+        "tratamento": "desdobramento",
+        "justificativa": "O espaço urbano-industrial é observado pelas relações entre moradores."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h11",
+        "natureza": "interpretativa",
+        "motivo": "Identificar em registros de bairros industriais novas formas de convivência e organização comunitária."
+      }
+    ],
+    "buscas": [
+      "Sociabilidade na cidade industrial Sociologia ENEM",
+      "bairro operário vizinhança associações sociologia ensino médio"
+    ],
+    "ambiguidades": "Não deduzir coesão de proximidade residencial.",
+    "interdisciplinaridade": [
+      "Geografia — Distinguir padrões de ocupação do espaço dos vínculos e conflitos entre os grupos que o produzem.",
+      "História — Usar a formação da cidade industrial para investigar associações de trabalhadores."
+    ],
+    "reutilizacao": [
+      {
+        "material": "geografia-video-6a393539365943367a6a6f",
+        "nome": "Urbanização brasileira",
+        "motivo": "Situar a formação das cidades sem inferir vínculos de vizinhança apenas pelo crescimento urbano."
+      }
+    ],
+    "possibilidade": "Conferir o mecanismo social abordado e os limites indicados abaixo."
+  },
+  {
+    "id": "sociologia-rural",
+    "nome": "Modernização e trabalho rural",
+    "eixo": {
+      "id": "sociologia-eixo-territorios",
+      "nome": "Migrações, campo e vida urbana"
+    },
+    "requisitos": [],
+    "escopo": "Reconhecer efeitos de novas técnicas sobre uso da terra e condições de trabalho no campo.",
+    "conceitos": [
+      "mecanização",
+      "estrutura fundiária",
+      "ocupação rural"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-9",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "Modernização da agricultura e estruturas agrárias tradicionais",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 9",
+        "tratamento": "desdobramento",
+        "justificativa": "Recorta mudanças sociais ligadas à modernização agrária."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h19",
+        "natureza": "interpretativa",
+        "motivo": "Reconhecer efeitos de novas técnicas sobre uso da terra e condições de trabalho no campo."
+      }
+    ],
+    "buscas": [
+      "Modernização e trabalho rural Sociologia ENEM",
+      "mecanização estrutura fundiária ocupação rural sociologia ensino médio"
+    ],
+    "ambiguidades": "Evitar uma oposição rígida entre agricultura familiar e inovação tecnológica.",
+    "interdisciplinaridade": [
+      "Geografia — Distinguir padrões de ocupação do espaço dos vínculos e conflitos entre os grupos que o produzem."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-terra",
+    "nome": "Organização social e lutas no campo",
+    "eixo": {
+      "id": "sociologia-eixo-territorios",
+      "nome": "Migrações, campo e vida urbana"
+    },
+    "requisitos": [],
+    "escopo": "Reconhecer interesses e estratégias de movimentos que disputam terra e condições de trabalho.",
+    "conceitos": [
+      "agricultura familiar",
+      "assalariamento",
+      "agronegócio",
+      "reforma agrária"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-10",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "O agronegócio, a agricultura familiar, os assalariados do campo e as lutas sociais no campo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 10",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h10",
+        "natureza": "interpretativa",
+        "motivo": "Reconhecer interesses e estratégias de movimentos que disputam terra e condições de trabalho."
+      }
+    ],
+    "buscas": [
+      "Organização social e lutas no campo Sociologia ENEM",
+      "agricultura familiar assalariamento agronegócio reforma agrária sociologia ensino médio"
+    ],
+    "ambiguidades": "Distinguir propriedade, posse, uso e relação de emprego.",
+    "interdisciplinaridade": [
+      "Geografia — Distinguir padrões de ocupação do espaço dos vínculos e conflitos entre os grupos que o produzem."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-campo-cidade",
+    "nome": "Redes sociais entre campo e cidade",
+    "eixo": {
+      "id": "sociologia-eixo-territorios",
+      "nome": "Migrações, campo e vida urbana"
+    },
+    "requisitos": [],
+    "escopo": "Analisar como circuitos de produção e abastecimento conectam domicílios e ocupações rurais e urbanas.",
+    "conceitos": [
+      "pluriatividade",
+      "abastecimento",
+      "mobilidade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-3-11",
+        "grupo": "Características e transformações das estruturas produtivas",
+        "nome": "A relação campo-cidade",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 3, frase 11",
+        "tratamento": "desdobramento",
+        "justificativa": "Recorta os circuitos de trabalho e sustento na relação campo-cidade."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h18",
+        "natureza": "interpretativa",
+        "motivo": "Analisar como circuitos de produção e abastecimento conectam domicílios e ocupações rurais e urbanas."
+      }
+    ],
+    "buscas": [
+      "Redes sociais entre campo e cidade Sociologia ENEM",
+      "pluriatividade abastecimento mobilidade sociologia ensino médio"
+    ],
+    "ambiguidades": "Local de residência e setor de atividade podem divergir.",
+    "interdisciplinaridade": [
+      "Geografia — Distinguir padrões de ocupação do espaço dos vínculos e conflitos entre os grupos que o produzem."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-recursos",
+    "nome": "Sociedade e apropriação da natureza",
+    "eixo": {
+      "id": "sociologia-eixo-ambiente",
+      "nome": "Consumo, ambiente e ação pública"
+    },
+    "requisitos": [],
+    "escopo": "Comparar formas históricas de acesso e controle dos recursos e seus efeitos sobre o meio.",
+    "conceitos": [
+      "recursos naturais",
+      "uso coletivo",
+      "propriedade"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-1",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Relação homem-natureza, a apropriação dos recursos naturais pelas sociedades ao longo do tempo",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 1",
+        "tratamento": "explicito"
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h27",
+        "natureza": "interpretativa",
+        "motivo": "Comparar formas históricas de acesso e controle dos recursos e seus efeitos sobre o meio."
+      }
+    ],
+    "buscas": [
+      "Sociedade e apropriação da natureza Sociologia ENEM",
+      "sociologia ambiental apropriação da natureza recursos de uso comum"
+    ],
+    "ambiguidades": "Evitar tratar a sociedade como agente único com interesses idênticos.",
+    "interdisciplinaridade": [
+      "Geografia e Biologia — Confrontar mecanismos físicos de degradação com a distribuição social dos custos e das decisões."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-riscos",
+    "nome": "Desigualdade e impactos ambientais",
+    "eixo": {
+      "id": "sociologia-eixo-ambiente",
+      "nome": "Consumo, ambiente e ação pública"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar tecnologias produtivas e impactos ambientais no Brasil à distribuição desigual de danos.",
+    "conceitos": [
+      "justiça ambiental",
+      "exposição",
+      "risco"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-2",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Impacto ambiental das atividades econômicas no Brasil",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 23, Anexo, 4 Ciências Humanas, grupo 4, frase 2",
+        "tratamento": "desdobramento",
+        "justificativa": "Explora a dimensão distributiva dos impactos econômicos sobre o ambiente."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h28",
+        "natureza": "interpretativa",
+        "motivo": "Relacionar tecnologias produtivas e impactos ambientais no Brasil à distribuição desigual de danos."
+      }
+    ],
+    "buscas": [
+      "Desigualdade e impactos ambientais Sociologia ENEM",
+      "justiça ambiental exposição risco sociologia ensino médio"
+    ],
+    "ambiguidades": "Exposição, vulnerabilidade e dano observado exigem evidências distintas.",
+    "interdisciplinaridade": [
+      "Geografia e Biologia — Confrontar mecanismos físicos de degradação com a distribuição social dos custos e das decisões."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-conservacao",
+    "nome": "Conflitos sociais e políticas ambientais",
+    "eixo": {
+      "id": "sociologia-eixo-ambiente",
+      "nome": "Consumo, ambiente e ação pública"
+    },
+    "requisitos": [],
+    "escopo": "Avaliar conflitos entre conservação, uso de recursos e participação de populações locais na definição de regras.",
+    "conceitos": [
+      "áreas protegidas",
+      "participação",
+      "conflito socioambiental"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-6",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "A nova ordem ambiental internacional; políticas territoriais ambientais; uso e conservação dos recursos naturais, unidades de conservação, corredores ecológicos, zoneamento ecológico e econômico",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF pp. 23–24, Anexo, 4 Ciências Humanas, grupo 4, frase 6",
+        "tratamento": "desdobramento",
+        "justificativa": "O foco é a disputa pela regulação do uso dos recursos."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h15",
+        "natureza": "interpretativa",
+        "motivo": "Avaliar conflitos entre conservação, uso de recursos e participação de populações locais na definição de regras."
+      }
+    ],
+    "buscas": [
+      "Conflitos sociais e políticas ambientais Sociologia ENEM",
+      "áreas protegidas participação conflito socioambiental sociologia ensino médio"
+    ],
+    "ambiguidades": "Distinguir proteção integral e uso sustentável antes de generalizar restrições.",
+    "interdisciplinaridade": [
+      "Geografia e Biologia — Confrontar mecanismos físicos de degradação com a distribuição social dos custos e das decisões."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  },
+  {
+    "id": "sociologia-consumo",
+    "nome": "Consumo e sustentabilidade",
+    "eixo": {
+      "id": "sociologia-eixo-ambiente",
+      "nome": "Consumo, ambiente e ação pública"
+    },
+    "requisitos": [],
+    "escopo": "Comparar concepções de sustentabilidade e avaliar efeitos de padrões de consumo em diferentes escalas.",
+    "conceitos": [
+      "consumo",
+      "estilos de vida",
+      "responsabilidade coletiva"
+    ],
+    "objetos": [
+      {
+        "id": "enem-2026-ch-4-7",
+        "grupo": "Os domínios naturais e a relação do ser humano com o ambiente",
+        "nome": "Origem e evolução do conceito de sustentabilidade",
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 4, frase 7",
+        "tratamento": "desdobramento",
+        "justificativa": "Relaciona mudanças do conceito de sustentabilidade a escolhas coletivas."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "enem-2026-ch-h30",
+        "natureza": "interpretativa",
+        "motivo": "Comparar concepções de sustentabilidade e avaliar efeitos de padrões de consumo em diferentes escalas."
+      }
+    ],
+    "buscas": [
+      "Consumo e sustentabilidade Sociologia ENEM",
+      "consumo estilos de vida responsabilidade coletiva sociologia ensino médio"
+    ],
+    "ambiguidades": "Distinguir responsabilidade do consumidor, das empresas e das políticas públicas.",
+    "interdisciplinaridade": [
+      "Geografia e Biologia — Confrontar mecanismos físicos de degradação com a distribuição social dos custos e das decisões."
+    ],
+    "reutilizacao": [],
+    "possibilidade": "Sem registro específico proposto. Usar o diálogo entre disciplinas como critério de busca."
+  }
+]

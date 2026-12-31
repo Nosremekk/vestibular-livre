@@ -4,9 +4,11 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 ## Beta v0.1.0-beta.1
 
-O ENEM tem currículos de Matemática, Física, Química, Biologia, História, Geografia e Filosofia. As sete oferecem prática nos tópicos com questões classificadas. A revisão audiovisual permanece pendente. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
+O ENEM tem currículos de Matemática, Física, Química, Biologia, História, Geografia, Filosofia e Sociologia. As sete primeiras oferecem prática nos tópicos com questões classificadas. A revisão audiovisual permanece pendente. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
 
 ## Estado do projeto
+
+[Sociologia do ENEM 2026](research/enem/sociologia-2026.md) está em `/enem/sociologia/` com 64 tópicos em 11 eixos e progresso local. A [auditoria 15A](docs/reports/15a-sociologia.md) prepara a pesquisa de aulas e a leitura de [59 questões](research/enem/15a-questoes.json). Ainda não há materiais ou prática na disciplina. Para a pesquisa externa, use o [roteiro](research/enem/15a-topicos.md), o [JSON](research/enem/15a-topicos.json) e o [esquema de retorno](research/enem/15a-candidatas.schema.json).
 
 [Filosofia do ENEM 2026](research/enem/filosofia-2026.md) está disponível em `/enem/filosofia/` com 53 tópicos em 11 eixos e progresso local. A [consolidação de Filosofia](docs/reports/14cde-filosofia.md) reúne 118 vídeos, seis leituras e quatro listas referenciais. Há 36 questões principais e três compartilhadas com História. Os [pareceres por tópico](research/enem/14c-materiais.md) distinguem as sugestões de início das lacunas de conteúdo.
 

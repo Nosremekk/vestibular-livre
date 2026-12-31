@@ -151,3 +151,9 @@ O [esquema de retorno](../research/enem/14a-candidatas.schema.json) reserva o pr
 A [fila 14A](../research/enem/14a-questoes.json) é um retrato anterior à classificação de Filosofia. `fonte` e `fonteGabarito` localizam prova e chave no catálogo. `estadoNoCatalogo` e `revisaoFilosofia` são independentes. `relacaoPossivel` e `ambiguidade` orientam a análise posterior e não alimentam os filtros.
 
 Nos [pareceres 14D](../research/enem/14d-questoes.json) vale a mesma distinção entre tema local e global da 13D. A pendência de um recorte não apaga temas das demais disciplinas. Em [14C](../research/enem/14c-decisoes.json), `coincidencia` identifica um registro preexistente mesmo se rejeitado para o novo recorte. Só uma decisão aprovada preenche `material`.
+
+## Pesquisa de Sociologia
+
+O [roteiro 15A](../research/enem/15a-topicos.json) mantém o formato da 14A. O [esquema](../research/enem/15a-candidatas.schema.json) aceita várias associações por vídeo. Validar cada ID `sociologia-*` contra o roteiro e conferir a unicidade do ID do YouTube e sua correspondência com a URL, além da validação estrutural. Registrar capítulos documentados por associação em segundos ou usar uma lista vazia. Professor e instituição desconhecidos admitem `null`.
+
+Na [fila 15A](../research/enem/15a-questoes.json), `elegivelGlobal` descreve a prática anterior à classificação de Sociologia. O campo `pareceresAnteriores` conserva a decisão por disciplina. O valor pendente de `revisaoSociologia` não altera a resposta oficial nem os tópicos já classificados. A fila é um retrato de pesquisa, fora do build.

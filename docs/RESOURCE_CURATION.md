@@ -120,3 +120,11 @@ Para cada associação da [pesquisa 14B](../research/enem/14b-candidatas-filosof
 - Recusar simplificações que alterem uma tese, como reduzir estoicismo a ausência de sentimentos ou falseabilidade a falsidade. Restringir uma associação a um capítulo documentado quando o restante da aula não atender ao objetivo. Registrar dúvidas antes de propor uma aula principal.
 
 Os [pareceres 14C](../research/enem/14c-materiais.md) separam o papel didático da aula da suficiência do conjunto. Ao reavaliar uma publicação indexada, verificar o argumento na fala ou na transcrição, registrar a fonte e eventuais marcas temporais e rever a prioridade. A indicação externa de um objetivo de busca não prova que o vídeo o desenvolve.
+
+## Sociologia e evidência empírica
+
+Para cada hipótese do [roteiro 15A](../research/enem/15a-topicos.md), identificar o argumento, o contexto e o que sustentaria ou limitaria a explicação. Separar descrição, interpretação teórica e juízo de valor. Avaliar a fidelidade às fontes independentemente da posição política atribuída ao docente. Comparar leituras divergentes pela qualidade das evidências e explicitar o que permanece em disputa.
+
+Conferir se a aula distingue regulação insuficiente de ausência de leis em Durkheim, posição nas relações de produção de faixa de renda em Marx e tipo ideal de modelo moral em Weber. Identificar os desenvolvimentos posteriores de cada tradição. Tratar cultura como repertório aprendido e compartilhado, sem hierarquizar grupos por escolaridade. Na formação brasileira, situar autores, fontes, críticas e experiências dos sujeitos históricos, sobretudo ao discutir racismo e exclusão.
+
+Para afirmações quantitativas, seguir a [política de indicadores](../research/enem/sociologia-2026.md#indicadores-e-atualização). Comparar dimensões de desigualdade além da renda e exigir um mecanismo e exame de alternativas antes de aceitar uma afirmação causal.

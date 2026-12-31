@@ -1,0 +1,1874 @@
+[
+  {
+    "id": "enem-2022-regular-dia1-azul-47",
+    "ano": 2022,
+    "numero": 47,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-47-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Interpretar a função política da linguagem na convivência.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "filosofia": "classificada"
+    },
+    "principalAnterior": "filosofia-linguagem",
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Coordenação da ação pela linguagem",
+    "ambiguidade": "Separar constituição de vínculos e argumento filosófico sobre a vida pública."
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-48",
+    "ano": 2022,
+    "numero": 48,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-48-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Reconhecer discriminação estrutural no episódio cotidiano.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Discriminação nas rotinas institucionais",
+    "ambiguidade": "Distinguir intenção pessoal, efeito discriminatório e mecanismo estrutural."
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-53",
+    "ano": 2022,
+    "numero": 53,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-53-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Examinar a mudança das práticas de leitura e escrita das mulheres na sociedade imperial.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "historia": "classificada"
+    },
+    "principalAnterior": "historia-genero",
+    "secundariosAnteriores": [
+      "historia-segundo-reinado"
+    ],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Letramento, gênero e acesso a espaços públicos",
+    "ambiguidade": "O recorte do Império pode ser indispensável à leitura da mudança."
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-56",
+    "ano": 2022,
+    "numero": 56,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-56-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Interpretar exclusão no acesso ao ensino remoto.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Barreiras digitais e reprodução de oportunidades",
+    "ambiguidade": "A existência de conexão não mede as condições de acompanhamento escolar."
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-57",
+    "ano": 2022,
+    "numero": 57,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-57-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Reconhecer a disciplina dos corpos como mecanismo de poder.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "filosofia": "classificada"
+    },
+    "principalAnterior": "filosofia-poder",
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Regulação dos corpos por instituições",
+    "ambiguidade": "Conferir se o item exige uma prática social específica além da categoria foucaultiana."
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-60",
+    "ano": 2022,
+    "numero": 60,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-60-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Analisar reciprocidade mediada por tecnologias digitais.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Trocas e reciprocidade em redes",
+    "ambiguidade": "Distinguir vínculo entre participantes de mero uso de aplicativo."
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-61",
+    "ano": 2022,
+    "numero": 61,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-61-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Relacionar automação à substituição de trabalho humano.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Tecnologia e recomposição das ocupações",
+    "ambiguidade": "A substituição de tarefas não permite medir o saldo de empregos."
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-65",
+    "ano": 2022,
+    "numero": 65,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-65-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Identificar o extremo da violência de gênero.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Violência de gênero e relações de poder",
+    "ambiguidade": "Conferir a categoria jurídica no contexto do item e evitar generalizar todo homicídio."
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-66",
+    "ano": 2022,
+    "numero": 66,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-66-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "C",
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Comparar discursos sobre educação feminina e igualdade no Senado imperial.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "historia": "classificada"
+    },
+    "principalAnterior": "historia-genero",
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Hierarquias de gênero e legitimação de papéis educacionais",
+    "ambiguidade": "Distinguir o argumento no debate parlamentar de seu efeito nas matrículas."
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-67",
+    "ano": 2022,
+    "numero": 67,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-67-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Interpretar a mobilização por moradia como reivindicação de direito.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Ação coletiva pelo direito à moradia",
+    "ambiguidade": "Verificar se a organização da reivindicação é mais decisiva que a localização urbana."
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-70",
+    "ano": 2022,
+    "numero": 70,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-70-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Cruzar indicadores de desigualdade por raça e gênero.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Cruzamento de desigualdades raciais e de gênero",
+    "ambiguidade": "Checar bases de comparação dos grupos antes de inferir causa."
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-73",
+    "ano": 2022,
+    "numero": 73,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-73-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Explicar o calendário de mobilização operária como construção de identidade do movimento.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "historia": "classificada"
+    },
+    "principalAnterior": "historia-socialismo",
+    "secundariosAnteriores": [
+      "historia-memoria"
+    ],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Identificação coletiva por rituais operários",
+    "ambiguidade": "Distinguir memória do grupo de cronologia do evento."
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-83",
+    "ano": 2022,
+    "numero": 83,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": "enem-2022-regular-dia1-azul-83-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Reconhecer a ausência de vínculo jurídico de nacionalidade.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Nacionalidade como vínculo de pertencimento institucional",
+    "ambiguidade": "Apatridia não é sinônimo de migração ou refúgio. Pode exigir recorte jurídico específico."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-47",
+    "ano": 2023,
+    "numero": 47,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        20
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-47-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Relacionar mudanças oitocentistas nos costumes femininos à expansão do letramento.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "historia": "classificada"
+    },
+    "principalAnterior": "historia-genero",
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Escolarização e papéis femininos",
+    "ambiguidade": "Não projetar um avanço uniforme a partir de costumes de determinado grupo."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-55",
+    "ano": 2023,
+    "numero": 55,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-55-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Interpretar o lazer segundo a crítica à indústria cultural.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "filosofia": "classificada"
+    },
+    "principalAnterior": "filosofia-industria",
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Padronização do lazer e organização do consumo",
+    "ambiguidade": "Conferir se a resposta exige mecanismo social ou apenas a tese dos autores."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-56",
+    "ano": 2023,
+    "numero": 56,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-56-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "C",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Distinguir participação nas decisões de outras formas de poder.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Decisão compartilhada e participação",
+    "ambiguidade": "Distinguir deliberação de simples adesão ou consulta."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-58",
+    "ano": 2023,
+    "numero": 58,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-58-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Perceber a transformação de uma tradição religiosa pela incorporação de elementos novos.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "historia": "classificada"
+    },
+    "principalAnterior": "historia-patrimonio",
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Mudanças nas práticas religiosas e transmissão cultural",
+    "ambiguidade": "Incorporação de novidades pode coexistir com continuidade ritual."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-59",
+    "ano": 2023,
+    "numero": 59,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-59-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "sociologia",
+      "historia"
+    ],
+    "motivoTriagem": "Interpretar a etiqueta moderna como construção histórica de distinção social.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {
+      "historia": "ambigua"
+    },
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Etiqueta e produção de distinções sociais",
+    "ambiguidade": "A reserva de História demanda examinar a hierarquia de status sem impor uma teoria do gosto."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-60",
+    "ano": 2023,
+    "numero": 60,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-60-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Identificar controle econômico como violência patrimonial.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Dependência econômica e controle de recursos",
+    "ambiguidade": "Verificar se a chave depende da modalidade específica de violência, além do conceito de poder."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-61",
+    "ano": 2023,
+    "numero": 61,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-61-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Reconhecer trabalho invisibilizado em serviços automatizados.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Trabalho oculto em serviços automatizados",
+    "ambiguidade": "Não pressupor que toda atividade transferida seja um emprego remunerado."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-65",
+    "ano": 2023,
+    "numero": 65,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-65-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Identificar a demanda de reconhecimento profissional das mulheres.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Reconhecimento e desigualdade ocupacional de gênero",
+    "ambiguidade": "Distinguir valorização profissional de mera presença das mulheres no setor."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-66",
+    "ano": 2023,
+    "numero": 66,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-66-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Comparar testemunhos da persistência da pobreza.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Persistência de privações entre gerações",
+    "ambiguidade": "Relatos permitem comparar experiências, não estimar incidência populacional."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-69",
+    "ano": 2023,
+    "numero": 69,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-69-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "sociologia",
+      "filosofia"
+    ],
+    "motivoTriagem": "Identificar violação de dignidade na perseguição às magistradas.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "filosofia": "classificada"
+    },
+    "principalAnterior": "filosofia-direitos",
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Restrições de gênero ao exercício de funções públicas",
+    "ambiguidade": "Não inferir barreira estrutural apenas da linguagem normativa de dignidade."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-72",
+    "ano": 2023,
+    "numero": 72,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-72-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Comparar percepções sociais sobre o turismo espacial.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Posição social e avaliação de prioridades coletivas",
+    "ambiguidade": "Checar se a diferença de perspectivas exige explicação por classe."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-75",
+    "ano": 2023,
+    "numero": 75,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-75-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "C",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Identificar mudança na percepção social do racismo no futebol.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Racismo, reconhecimento e denúncia em instituições esportivas",
+    "ambiguidade": "Maior visibilidade de denúncias não mede isoladamente a frequência dos episódios."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-76",
+    "ano": 2023,
+    "numero": 76,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-76-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Relacionar queda da fecundidade e trabalho feminino.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "geografia": "classificada"
+    },
+    "principalAnterior": "geografia-transicao",
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Participação no trabalho e arranjos familiares",
+    "ambiguidade": "Não converter associação demográfica em causa única da fecundidade."
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-84",
+    "ano": 2023,
+    "numero": 84,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": "enem-2023-regular-dia1-azul-84-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Explicar a ampliação da sociabilidade feminina a partir dos anos 1930.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "historia": "classificada"
+    },
+    "principalAnterior": "historia-genero",
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Redes de sociabilidade feminina e espaço público",
+    "ambiguidade": "Distinguir o acesso de certos grupos da universalização da participação."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-47",
+    "ano": 2024,
+    "numero": 47,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        20
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-47-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Interpretar a analogia militar como legitimação da hierarquia profissional.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Discursos de autoridade e hierarquia nas ocupações",
+    "ambiguidade": "Metáfora militar não classifica por si uma forma weberiana de dominação."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-51",
+    "ano": 2024,
+    "numero": 51,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-51-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Reconhecer o conflito de classe na recepção histórica de uma dança popular.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {
+      "historia": "ambigua"
+    },
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Fronteiras de classe na recepção de práticas culturais",
+    "ambiguidade": "Rever a exclusão histórica sem converter automaticamente gosto e distinção em capital cultural."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-52",
+    "ano": 2024,
+    "numero": 52,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-52-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Reconhecer a diversidade interna reivindicada pelo movimento antirracista.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Pluralidade de posições e organização antirracista",
+    "ambiguidade": "Evitar pressupor uma agenda única entre todos os participantes."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-56",
+    "ano": 2024,
+    "numero": 56,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-56-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Relacionar a transmissão ritual afro-brasileira à continuidade da memória da comunidade.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "historia": "classificada"
+    },
+    "principalAnterior": "historia-memoria",
+    "secundariosAnteriores": [
+      "historia-afro-brasil"
+    ],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Ritual e reprodução da memória coletiva",
+    "ambiguidade": "Separar o mecanismo de transmissão do reconhecimento jurídico do patrimônio."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-57",
+    "ano": 2024,
+    "numero": 57,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-57-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Relacionar apropriação do espaço público e participação democrática.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Uso coletivo do espaço como participação",
+    "ambiguidade": "Verificar se apropriação política do espaço é indispensável ao comando."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-60",
+    "ano": 2024,
+    "numero": 60,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-60-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Reconhecer a dimensão local da gestão coletiva do território.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "geografia": "classificada"
+    },
+    "principalAnterior": "geografia-conservacao",
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Organização comunitária e decisão sobre recursos",
+    "ambiguidade": "Escala territorial de gestão não basta para provar autogestão."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-63",
+    "ano": 2024,
+    "numero": 63,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-63-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Interpretar o mecanismo de controle social apresentado.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Sanções e conformidade a padrões coletivos",
+    "ambiguidade": "Distinguir regulação de condutas e fiscalização cidadã de governos."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-65",
+    "ano": 2024,
+    "numero": 65,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-65-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Relacionar transformação das identidades e reivindicação de minorias.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Pertencimento, reconhecimento e ação de minorias",
+    "ambiguidade": "A categoria minoria pode referir-se a relações de poder sem critério numérico."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-66",
+    "ano": 2024,
+    "numero": 66,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-66-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "C",
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Situar a mudança no debate sobre planejamento familiar após a difusão da contracepção.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "historia": "classificada"
+    },
+    "principalAnterior": "historia-genero",
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Planejamento familiar e mudança de papéis sociais",
+    "ambiguidade": "Não atribuir mudança de costumes apenas à difusão de uma tecnologia."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-71",
+    "ano": 2024,
+    "numero": 71,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-71-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Distinguir atores da pressão internacional por compromissos climáticos.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "geografia": "classificada"
+    },
+    "principalAnterior": "geografia-governanca",
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Mobilização transnacional e pressão ambiental",
+    "ambiguidade": "Distinguir participação civil do poder formal de firmar acordos."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-79",
+    "ano": 2024,
+    "numero": 79,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-79-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Identificar barreiras sociais e econômicas à integração de refugiados.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "geografia": "classificada"
+    },
+    "principalAnterior": "geografia-refugio",
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Redes de integração e exclusão de refugiados",
+    "ambiguidade": "Separar estatuto jurídico, inserção ocupacional e discriminação."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-80",
+    "ano": 2024,
+    "numero": 80,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-80-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Interpretar a apropriação de costumes pela recepção de novelas.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Apropriação de padrões culturais pela audiência",
+    "ambiguidade": "Distinguir circulação de costumes de recepção necessariamente passiva."
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-90",
+    "ano": 2024,
+    "numero": 90,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": "enem-2024-regular-dia1-azul-90-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "C",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Reconhecer alienação na organização capitalista do trabalho.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Relação do trabalhador com a atividade e seu produto",
+    "ambiguidade": "Separar alienação de baixos salários e cansaço."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-51",
+    "ano": 2025,
+    "numero": 51,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-51-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Interpretar a brevidade das relações afetivas na rotina social.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Duração dos vínculos e mudanças na intimidade",
+    "ambiguidade": "A brevidade descrita não autoriza atribuir o texto a Bauman."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-53",
+    "ano": 2025,
+    "numero": 53,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-53-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Contrastar os sentidos religiosos da dança no cristianismo antigo e atual.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "historia": "classificada"
+    },
+    "principalAnterior": "historia-tempo",
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Regulação coletiva e sentido religioso das práticas corporais",
+    "ambiguidade": "Distinguir comparação entre épocas e regra social de um grupo particular."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-62",
+    "ano": 2025,
+    "numero": 62,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-62-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Identificar na utopia uma crítica das possibilidades sociais.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {
+      "filosofia": "pendente"
+    },
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Crítica da ordem social por alternativas imaginadas",
+    "ambiguidade": "Utopia permanece em revisão filosófica. Examinar necessidade de categoria específica antes de relacionar a ideologia."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-66",
+    "ano": 2025,
+    "numero": 66,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-66-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Reconhecer o diagnóstico de integração unidimensional na sociedade industrial.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {
+      "filosofia": "pendente"
+    },
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Consumo e integração na sociedade industrial",
+    "ambiguidade": "Verificar o alcance da unidimensionalidade em Marcuse. A reserva filosófica impede equivalência automática com indústria cultural."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-67",
+    "ano": 2025,
+    "numero": 67,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-67-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Interpretar a função redistributiva da justiça.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Instituições de justiça e distribuição de recursos",
+    "ambiguidade": "A questão pode depender de um critério normativo sem analisar práticas institucionais."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-74",
+    "ano": 2025,
+    "numero": 74,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-74-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Interpretar a invisibilização de cultos afro-brasileiros por barreiras de representação e intolerância.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "historia": "classificada"
+    },
+    "principalAnterior": "historia-afro-brasil",
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Intolerância e invisibilidade religiosa",
+    "ambiguidade": "Distinguir bloqueios à representação de simples desconhecimento da tradição."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-81",
+    "ano": 2025,
+    "numero": 81,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-81-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Vincular proteção contra violência a uma instituição especializada.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Especialização institucional e proteção de direitos",
+    "ambiguidade": "Checar se a identificação do serviço exige análise social da política."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-85",
+    "ano": 2025,
+    "numero": 85,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-85-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Confrontar avaliações históricas da difusão do cinema em fontes da imprensa brasileira.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "historia": "classificada"
+    },
+    "principalAnterior": "historia-midia",
+    "secundariosAnteriores": [
+      "historia-fontes"
+    ],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Recepção pública de tecnologias culturais",
+    "ambiguidade": "Confrontar a posição de cada veículo com o contexto, sem tomá-la pela reação de toda a sociedade."
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-88",
+    "ano": 2025,
+    "numero": 88,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": "enem-2025-regular-dia1-azul-88-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "C",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Reconhecer a diversidade de conhecimentos protegidos pela declaração indígena.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Proteção coletiva de conhecimentos indígenas",
+    "ambiguidade": "Distinguir autoria coletiva e homogeneização de povos e saberes."
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-50",
+    "ano": 2026,
+    "numero": 50,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        20,
+        21
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-50-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Identificar pressupostos etnocêntricos na organização histórica das coleções científicas.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "historia": "classificada"
+    },
+    "principalAnterior": "historia-fontes",
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Classificação de culturas e poder das instituições científicas",
+    "ambiguidade": "Incluir a página de apoio e distinguir a historicidade da coleção da crítica ao etnocentrismo."
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-52",
+    "ano": 2026,
+    "numero": 52,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-52-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Relacionar organização operária e ampliação histórica de direitos sociais.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "historia": "classificada"
+    },
+    "principalAnterior": "historia-socialismo",
+    "secundariosAnteriores": [
+      "historia-direitos"
+    ],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Organização operária e regulação das relações de trabalho",
+    "ambiguidade": "Separar reivindicação coletiva e concessão legal em cada momento."
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-56",
+    "ano": 2026,
+    "numero": 56,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-56-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "E",
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Relacionar transformação dos recursos e acumulação privada.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "geografia": "classificada"
+    },
+    "principalAnterior": "geografia-recursos",
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Apropriação de recursos e relações de propriedade",
+    "ambiguidade": "Não presumir que identificar acumulação exija a teoria marxiana completa."
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-60",
+    "ano": 2026,
+    "numero": 60,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-60-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Contrastar representações da participação pública e doméstica das mulheres na imprensa de 1915.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "historia": "classificada"
+    },
+    "principalAnterior": "historia-genero",
+    "secundariosAnteriores": [
+      "historia-midia"
+    ],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Representações de gênero e divisão entre público e privado",
+    "ambiguidade": "Contrastar prescrições da imprensa com práticas efetivamente documentadas."
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-61",
+    "ano": 2026,
+    "numero": 61,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-61-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "A",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Interpretar o sentido de autonomia coletiva atribuído à tecnologia.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Tecnologia e capacidade de decisão coletiva",
+    "ambiguidade": "Acesso a equipamentos não demonstra autonomia sobre o seu uso."
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-63",
+    "ano": 2026,
+    "numero": 63,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-63-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Relacionar reconhecimento identitário e inclusão social dos ciganos.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Reconhecimento público e inclusão de comunidades ciganas",
+    "ambiguidade": "Respeitar a diversidade interna e distinguir inclusão de assimilação."
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-67",
+    "ano": 2026,
+    "numero": 67,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-67-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Distinguir políticas de ingresso e de permanência universitária.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Políticas afirmativas e permanência universitária",
+    "ambiguidade": "Separar abertura de vagas e condições materiais para continuidade dos estudos."
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-75",
+    "ano": 2026,
+    "numero": 75,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-75-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "D",
+    "disciplinas": [
+      "sociologia"
+    ],
+    "motivoTriagem": "Reconhecer a apropriação privada do interesse público pelo patrimonialismo.",
+    "estadoNoCatalogo": "pendente",
+    "elegivelGlobal": false,
+    "pareceresAnteriores": {},
+    "principalAnterior": null,
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Apropriação privada da administração",
+    "ambiguidade": "Checar o uso histórico de patrimonialismo sem equipará-lo a qualquer ilegalidade."
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-76",
+    "ano": 2026,
+    "numero": 76,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-76-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "B",
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Relacionar organização social e transformação da estrutura agrária.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "geografia": "classificada"
+    },
+    "principalAnterior": "geografia-lutas",
+    "secundariosAnteriores": [],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Movimentos rurais e mudanças na distribuição da terra",
+    "ambiguidade": "Distinguir resultados fundiários e mecanismos de organização coletiva."
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-84",
+    "ano": 2026,
+    "numero": 84,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": "enem-2026-regular-dia1-azul-84-gabarito",
+    "fonteGabarito": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "situacao": "valida",
+    "resposta": "C",
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "motivoTriagem": "Identificar a continuidade da reivindicação feminina de participação política em momentos distintos.",
+    "estadoNoCatalogo": "classificada",
+    "elegivelGlobal": true,
+    "pareceresAnteriores": {
+      "historia": "classificada"
+    },
+    "principalAnterior": "historia-genero",
+    "secundariosAnteriores": [
+      "historia-direitos"
+    ],
+    "revisaoSociologia": "pendente",
+    "relacaoPossivel": "Continuidade e mudança nas lutas por participação das mulheres",
+    "ambiguidade": "Comparar objetivos de cada período antes de afirmar identidade de estratégias."
+  }
+]

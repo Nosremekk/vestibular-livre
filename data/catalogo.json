@@ -81,6 +81,11 @@
       "id": "filosofia",
       "nome": "Filosofia",
       "area": "ciencias-humanas"
+    },
+    {
+      "id": "sociologia",
+      "nome": "Sociologia",
+      "area": "ciencias-humanas"
     }
   ],
   "documentos": [
@@ -10216,6 +10221,516 @@
       "disciplina": "filosofia",
       "eixo": "filosofia-eixo-pluralidade",
       "requisitos": []
+    },
+    {
+      "id": "sociologia-surgimento",
+      "nome": "Surgimento da Sociologia e positivismo",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-metodos",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-imaginacao",
+      "nome": "Imaginação sociológica e senso comum",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-metodos",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-pesquisa",
+      "nome": "Métodos de pesquisa social",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-metodos",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-indicadores",
+      "nome": "Leitura de indicadores sociais",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-metodos",
+      "requisitos": [
+        {
+          "topico": "sociologia-pesquisa",
+          "motivo": "Identificar a população e a amostra antes de interpretar a taxa."
+        }
+      ],
+      "pai": "sociologia-pesquisa"
+    },
+    {
+      "id": "sociologia-causa",
+      "nome": "Correlação e explicação causal",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-metodos",
+      "requisitos": [
+        {
+          "topico": "sociologia-indicadores",
+          "motivo": "Identificar a unidade de análise antes de testar explicações rivais."
+        }
+      ],
+      "pai": "sociologia-pesquisa"
+    },
+    {
+      "id": "sociologia-fato",
+      "nome": "Fato social e coerção em Durkheim",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-classicos",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-solidariedade",
+      "nome": "Divisão do trabalho, solidariedade e anomia",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-classicos",
+      "requisitos": [
+        {
+          "topico": "sociologia-fato",
+          "motivo": "Reconhecer a força das normas coletivas antes de interpretar falhas de regulação."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-liberalismo",
+      "nome": "Liberalismo e crítica social do capitalismo",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-classicos",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-classes",
+      "nome": "Classes e conflito em Marx",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-classicos",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-alienacao",
+      "nome": "Trabalho e alienação",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-classicos",
+      "requisitos": [
+        {
+          "topico": "sociologia-classes",
+          "motivo": "Localizar quem controla o processo produtivo antes de investigar a relação com o produto."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-acao",
+      "nome": "Ação social e tipos ideais em Weber",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-classicos",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-dominacao",
+      "nome": "Dominação e legitimidade em Weber",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-classicos",
+      "requisitos": [
+        {
+          "topico": "sociologia-acao",
+          "motivo": "Reconstruir o sentido atribuído à obediência antes de comparar formas de legitimidade."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-burocracia",
+      "nome": "Racionalização e burocracia",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-classicos",
+      "requisitos": [
+        {
+          "topico": "sociologia-dominacao",
+          "motivo": "Caracterizar a autoridade legal antes de examinar a administração por cargos."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-instituicoes",
+      "nome": "Indivíduo, grupos e instituições",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-instituicoes",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-socializacao",
+      "nome": "Socialização e trajetórias",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-instituicoes",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-interacao",
+      "nome": "Interação, estigma e reconhecimento",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-instituicoes",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-controle",
+      "nome": "Controle social, disciplina e desvio",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-instituicoes",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-cultura",
+      "nome": "Cultura e diversidade cultural",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-cultura",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-relativismo",
+      "nome": "Etnocentrismo e relativismo cultural",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-cultura",
+      "requisitos": [
+        {
+          "topico": "sociologia-cultura",
+          "motivo": "Distinguir repertório aprendido e traço natural antes de comparar critérios de julgamento."
+        }
+      ],
+      "pai": "sociologia-cultura"
+    },
+    {
+      "id": "sociologia-patrimonio",
+      "nome": "Cultura material e imaterial e patrimônio",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-cultura",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-religiao",
+      "nome": "Religião, rituais e pertencimento",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-cultura",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-representacoes",
+      "nome": "Ideologia e representações sociais",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-cultura",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-industria-cultural",
+      "nome": "Cultura popular e indústria cultural",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-cultura",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-redes",
+      "nome": "Redes digitais e sociabilidade",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-cultura",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-modos",
+      "nome": "Formas de organização da produção",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-trabalho",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-fabrica",
+      "nome": "Industrialização e sistema fabril",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-trabalho",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-modelos",
+      "nome": "Fordismo e toyotismo",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-trabalho",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-emprego",
+      "nome": "Emprego, informalidade e precarização",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-trabalho",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-automacao",
+      "nome": "Automação e plataformas digitais",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-trabalho",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-globalizacao",
+      "nome": "Globalização e cadeias de trabalho",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-trabalho",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-estratificacao",
+      "nome": "Estratificação e mobilidade social",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-desigualdades",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-capitais",
+      "nome": "Capitais e reprodução das desigualdades",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-desigualdades",
+      "requisitos": [
+        {
+          "topico": "sociologia-estratificacao",
+          "motivo": "Reconhecer posições desiguais antes de perguntar por sua transmissão."
+        }
+      ],
+      "pai": "sociologia-estratificacao"
+    },
+    {
+      "id": "sociologia-pobreza",
+      "nome": "Pobreza e segregação urbana",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-desigualdades",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-genero",
+      "nome": "Gênero, trabalho e cuidado",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-desigualdades",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-violencia",
+      "nome": "Violência de gênero e proteção social",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-desigualdades",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-interseccoes",
+      "nome": "Desigualdades de raça, gênero e classe",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-desigualdades",
+      "requisitos": [
+        {
+          "topico": "sociologia-indicadores",
+          "motivo": "Distinguir o denominador de cada grupo antes de cruzar diferenças."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-formacao",
+      "nome": "Interpretações da formação brasileira",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-brasil",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-escravidao",
+      "nome": "Escravidão e formas de resistência",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-brasil",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-pos-abolicao",
+      "nome": "Pós-abolição e desigualdades raciais",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-brasil",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-movimento-negro",
+      "nome": "Movimento negro e participação social",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-brasil",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-intelectuais",
+      "nome": "Pensamento de mulheres negras no Brasil",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-brasil",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-indigenas",
+      "nome": "Povos indígenas e sociedade brasileira",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-brasil",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-estado",
+      "nome": "Estado, poder e sociedade",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-estado",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-patrimonialismo",
+      "nome": "Patrimonialismo e administração pública",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-estado",
+      "requisitos": [
+        {
+          "topico": "sociologia-dominacao",
+          "motivo": "Reconhecer o fundamento da autoridade tradicional antes de examinar a administração patrimonial."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-democracia",
+      "nome": "Democracia e participação política",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-estado",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-direitos",
+      "nome": "Conquista de direitos e cidadania",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-estado",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-constituicoes",
+      "nome": "Direitos sociais nas constituições do Brasil",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-estado",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-politicas",
+      "nome": "Políticas públicas e inclusão",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-estado",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-afirmativas",
+      "nome": "Políticas afirmativas",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-estado",
+      "requisitos": [
+        {
+          "topico": "sociologia-politicas",
+          "motivo": "Delimitar público e finalidade de uma política antes de avaliar critérios de ingresso."
+        }
+      ],
+      "pai": "sociologia-politicas"
+    },
+    {
+      "id": "sociologia-justica",
+      "nome": "Justiça e acesso a direitos",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-estado",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-movimentos",
+      "nome": "Organização dos movimentos sociais",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-coletivos",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-operarios",
+      "nome": "Organização operária e direitos trabalhistas",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-coletivos",
+      "requisitos": [],
+      "pai": "sociologia-movimentos"
+    },
+    {
+      "id": "sociologia-mulheres",
+      "nome": "Movimentos de mulheres e cidadania",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-coletivos",
+      "requisitos": [],
+      "pai": "sociologia-movimentos"
+    },
+    {
+      "id": "sociologia-revolucoes",
+      "nome": "Grupos sociais e revoluções do século XX",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-coletivos",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-nacao",
+      "nome": "Grupos sociais e conflitos no Brasil imperial",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-coletivos",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-migracoes",
+      "nome": "Migração e políticas de integração",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-territorios",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-urbana",
+      "nome": "Sociabilidade na cidade industrial",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-territorios",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-rural",
+      "nome": "Modernização e trabalho rural",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-territorios",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-terra",
+      "nome": "Organização social e lutas no campo",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-territorios",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-campo-cidade",
+      "nome": "Redes sociais entre campo e cidade",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-territorios",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-recursos",
+      "nome": "Sociedade e apropriação da natureza",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-ambiente",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-riscos",
+      "nome": "Desigualdade e impactos ambientais",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-ambiente",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-conservacao",
+      "nome": "Conflitos sociais e políticas ambientais",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-ambiente",
+      "requisitos": []
+    },
+    {
+      "id": "sociologia-consumo",
+      "nome": "Consumo e sustentabilidade",
+      "disciplina": "sociologia",
+      "eixo": "sociologia-eixo-ambiente",
+      "requisitos": []
     }
   ],
   "cobertura": [
@@ -19005,6 +19520,932 @@
       "objeto": "enem-2026-ch-4-1",
       "tratamento": "desdobramento",
       "justificativa": "A apropriação de recursos pode ser examinada pelos argumentos que legitimam acesso e restrição."
+    },
+    {
+      "id": "enem-2026-sociologia-surgimento",
+      "edicao": "enem-2026",
+      "topico": "sociologia-surgimento",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Contextualiza o projeto de explicar transformações coletivas sem prescrever uma escola.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-imaginacao",
+      "edicao": "enem-2026",
+      "topico": "sociologia-imaginacao",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Ajuda a formular problemas sociais investigáveis.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-pesquisa",
+      "edicao": "enem-2026",
+      "topico": "sociologia-pesquisa",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Explicita como são produzidos os dados interpretados nas questões.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo III — Enfrentar situações-problema (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-indicadores",
+      "edicao": "enem-2026",
+      "topico": "sociologia-indicadores",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Exercita interpretação de informações sem atribuir uma técnica específica ao edital.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo III — Enfrentar situações-problema (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-causa",
+      "edicao": "enem-2026",
+      "topico": "sociologia-causa",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Ajuda a testar os limites de conclusões extraídas de indicadores.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo III — Enfrentar situações-problema (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-fato",
+      "edicao": "enem-2026",
+      "topico": "sociologia-fato",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Fornece um critério para estudar regularidades e regras.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-solidariedade",
+      "edicao": "enem-2026",
+      "topico": "sociologia-solidariedade",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Distingue integração de regulação ao interpretar mudanças do trabalho.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-liberalismo",
+      "edicao": "enem-2026",
+      "topico": "sociologia-liberalismo",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h14",
+          "natureza": "interpretativa",
+          "motivo": "Comparar análises liberais e críticas das instituições do capitalismo nos séculos XIX e XX, com atenção ao contrato de trabalho."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-6",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-sociologia-classes",
+      "edicao": "enem-2026",
+      "topico": "sociologia-classes",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar controle dos meios de produção, trabalho assalariado e apropriação do excedente na sociedade industrial."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-1",
+      "tratamento": "desdobramento",
+      "justificativa": "O capitalismo consta na unidade. A leitura das relações de classe é editorial."
+    },
+    {
+      "id": "enem-2026-sociologia-alienacao",
+      "edicao": "enem-2026",
+      "topico": "sociologia-alienacao",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h16",
+          "natureza": "interpretativa",
+          "motivo": "Identificar em relatos da fábrica a separação entre o trabalhador, o produto e o controle da atividade."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-3",
+      "tratamento": "desdobramento",
+      "justificativa": "As mudanças do processo fabril permitem estudar a perda de controle como interpretação."
+    },
+    {
+      "id": "enem-2026-sociologia-acao",
+      "edicao": "enem-2026",
+      "topico": "sociologia-acao",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Permite comparar explicações centradas no sentido da ação.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-dominacao",
+      "edicao": "enem-2026",
+      "topico": "sociologia-dominacao",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Organiza uma interpretação sociológica das relações de autoridade.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-burocracia",
+      "edicao": "enem-2026",
+      "topico": "sociologia-burocracia",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Oferece critérios de comparação institucional.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-instituicoes",
+      "edicao": "enem-2026",
+      "topico": "sociologia-instituicoes",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Introduz as relações entre agência e estrutura.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-socializacao",
+      "edicao": "enem-2026",
+      "topico": "sociologia-socializacao",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Ajuda a explicar a transmissão e a revisão de disposições.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-interacao",
+      "edicao": "enem-2026",
+      "topico": "sociologia-interacao",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Oferece uma escala de análise para experiências de exclusão.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-controle",
+      "edicao": "enem-2026",
+      "topico": "sociologia-controle",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Permite observar mecanismos de conformidade além da punição legal.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-cultura",
+      "edicao": "enem-2026",
+      "topico": "sociologia-cultura",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h5",
+          "natureza": "interpretativa",
+          "motivo": "Identificar manifestações de diversidade em repertórios e práticas de grupos brasileiros."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-1",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-sociologia-relativismo",
+      "edicao": "enem-2026",
+      "topico": "sociologia-relativismo",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h4",
+          "natureza": "interpretativa",
+          "motivo": "Comparar descrições da mesma prática cultural segundo critérios internos e externos ao grupo."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Proporciona um método de análise da diversidade."
+    },
+    {
+      "id": "enem-2026-sociologia-patrimonio",
+      "edicao": "enem-2026",
+      "topico": "sociologia-patrimonio",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h2",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como grupos disputam o reconhecimento de objetos, saberes e celebrações no Brasil."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-1",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-sociologia-religiao",
+      "edicao": "enem-2026",
+      "topico": "sociologia-religiao",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h3",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar transformações de práticas religiosas brasileiras aos encontros e conflitos entre grupos."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-1",
+      "tratamento": "desdobramento",
+      "justificativa": "A religião é um recorte entre as manifestações da diversidade."
+    },
+    {
+      "id": "enem-2026-sociologia-representacoes",
+      "edicao": "enem-2026",
+      "topico": "sociologia-representacoes",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Apoia a análise crítica de categorias e argumentos cotidianos.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo IV — Construir argumentação (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-industria-cultural",
+      "edicao": "enem-2026",
+      "topico": "sociologia-industria-cultural",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h21",
+          "natureza": "interpretativa",
+          "motivo": "Identificar como meios de comunicação organizam a produção, circulação e recepção de bens simbólicos."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-8",
+      "tratamento": "desdobramento",
+      "justificativa": "A teoria crítica é uma lente para interpretar impactos sociais de transformações culturais."
+    },
+    {
+      "id": "enem-2026-sociologia-redes",
+      "edicao": "enem-2026",
+      "topico": "sociologia-redes",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h21",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como telecomunicações alteram vínculos de ajuda, participação e acesso ao ensino."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-7",
+      "tratamento": "desdobramento",
+      "justificativa": "Trata de consequências sociais das telecomunicações por exemplos contemporâneos."
+    },
+    {
+      "id": "enem-2026-sociologia-modos",
+      "edicao": "enem-2026",
+      "topico": "sociologia-modos",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Comparar formas de controle do trabalho e circulação da riqueza em distintas sociedades e regiões."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-1",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-sociologia-fabrica",
+      "edicao": "enem-2026",
+      "topico": "sociologia-fabrica",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h16",
+          "natureza": "interpretativa",
+          "motivo": "Identificar em registros europeus como máquinas e horários alteraram a organização do trabalho."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-3",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-sociologia-modelos",
+      "edicao": "enem-2026",
+      "topico": "sociologia-modelos",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h16",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer organização das tarefas, estoques e formas de controle em sistemas industriais do século XX."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-5",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-sociologia-emprego",
+      "edicao": "enem-2026",
+      "topico": "sociologia-emprego",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar a urbanização brasileira e mudanças nos setores de produção às formas de inserção no trabalho."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-6",
+      "tratamento": "desdobramento",
+      "justificativa": "Explora transformações trabalhistas brasileiras com categorias de análise contemporâneas."
+    },
+    {
+      "id": "enem-2026-sociologia-automacao",
+      "edicao": "enem-2026",
+      "topico": "sociologia-automacao",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h20",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar argumentos sobre substituição de tarefas, novas ocupações e controle da atividade por plataformas."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-7",
+      "tratamento": "desdobramento",
+      "justificativa": "As plataformas exemplificam efeitos econômicos e sociais das redes."
+    },
+    {
+      "id": "enem-2026-sociologia-globalizacao",
+      "edicao": "enem-2026",
+      "topico": "sociologia-globalizacao",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h17",
+          "natureza": "interpretativa",
+          "motivo": "Explicar como telecomunicações permitem distribuir etapas produtivas e coordenar fornecedores em vários países."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-7",
+      "tratamento": "desdobramento",
+      "justificativa": "Recorta a reorganização do trabalho em redes transnacionais."
+    },
+    {
+      "id": "enem-2026-sociologia-estratificacao",
+      "edicao": "enem-2026",
+      "topico": "sociologia-estratificacao",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Permite analisar hierarquias para além da renda corrente.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-capitais",
+      "edicao": "enem-2026",
+      "topico": "sociologia-capitais",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Explica mecanismos de transmissão das posições sociais.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-pobreza",
+      "edicao": "enem-2026",
+      "topico": "sociologia-pobreza",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar concentração de recursos às diferenças de moradia, transporte e acesso a serviços entre bairros."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-16",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-sociologia-genero",
+      "edicao": "enem-2026",
+      "topico": "sociologia-genero",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Analisar a distribuição das atividades pagas e não pagas na transformação do trabalho urbano no Brasil."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-6",
+      "tratamento": "desdobramento",
+      "justificativa": "Examina uma dimensão das transformações sociais e trabalhistas."
+    },
+    {
+      "id": "enem-2026-sociologia-violencia",
+      "edicao": "enem-2026",
+      "topico": "sociologia-violencia",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h22",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar reivindicações dos movimentos de mulheres à criação de instituições e instrumentos de proteção."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-13",
+      "tratamento": "desdobramento",
+      "justificativa": "Direitos humanos e civis permitem examinar conquistas específicas."
+    },
+    {
+      "id": "enem-2026-sociologia-interseccoes",
+      "edicao": "enem-2026",
+      "topico": "sociologia-interseccoes",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Permite construir interpretações de indicadores sem homogeneizar grupos.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo III — Enfrentar situações-problema (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-formacao",
+      "edicao": "enem-2026",
+      "topico": "sociologia-formacao",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "As obras oferecem hipóteses em disputa e não constam como leituras obrigatórias.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-escravidao",
+      "edicao": "enem-2026",
+      "topico": "sociologia-escravidao",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h11",
+          "natureza": "interpretativa",
+          "motivo": "Distinguir registros de resistência e organização coletiva diante da escravidão nas Américas."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-4",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-sociologia-pos-abolicao",
+      "edicao": "enem-2026",
+      "topico": "sociologia-pos-abolicao",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h15",
+          "natureza": "interpretativa",
+          "motivo": "Examinar os conflitos em torno da inclusão da população negra no trabalho livre e a reprodução de barreiras institucionais."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-6",
+      "tratamento": "desdobramento",
+      "justificativa": "Vincula a formação da sociedade brasileira a disputas posteriores à emancipação."
+    },
+    {
+      "id": "enem-2026-sociologia-movimento-negro",
+      "edicao": "enem-2026",
+      "topico": "sociologia-movimento-negro",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h13",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como organizações negras disputam representação e transformam instituições brasileiras."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-6",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-sociologia-intelectuais",
+      "edicao": "enem-2026",
+      "topico": "sociologia-intelectuais",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h14",
+          "natureza": "interpretativa",
+          "motivo": "Comparar análises sobre racismo e sexismo nas instituições culturais e educacionais brasileiras."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-6",
+      "tratamento": "desdobramento",
+      "justificativa": "O protagonismo negro no debate sobre a sociedade brasileira orienta a escolha editorial das autoras."
+    },
+    {
+      "id": "enem-2026-sociologia-indigenas",
+      "edicao": "enem-2026",
+      "topico": "sociologia-indigenas",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h11",
+          "natureza": "interpretativa",
+          "motivo": "Identificar em documentos de autoria indígena práticas e formas de organização que participam da formação brasileira."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-1-7",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-sociologia-estado",
+      "edicao": "enem-2026",
+      "topico": "sociologia-estado",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h14",
+          "natureza": "interpretativa",
+          "motivo": "Comparar explicações da relação entre instituições do Estado moderno e organização dos cidadãos."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-1",
+      "tratamento": "desdobramento",
+      "justificativa": "A formação de direitos no Estado moderno permite observar como o poder se organiza."
+    },
+    {
+      "id": "enem-2026-sociologia-patrimonialismo",
+      "edicao": "enem-2026",
+      "topico": "sociologia-patrimonialismo",
+      "habilidades": [],
+      "origem": "complementar",
+      "justificativa": "Oferece uma hipótese comparativa sobre as fronteiras do público e do privado.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo II — Compreender fenômenos (contexto geral)"
+      }
+    },
+    {
+      "id": "enem-2026-sociologia-democracia",
+      "edicao": "enem-2026",
+      "topico": "sociologia-democracia",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h24",
+          "natureza": "interpretativa",
+          "motivo": "Comparar quem delibera e quem fica excluído nas formas antigas e modernas de cidadania."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-1",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-sociologia-direitos",
+      "edicao": "enem-2026",
+      "topico": "sociologia-direitos",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h22",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar lutas coletivas a mudanças legais e à ampliação de direitos de grupos excluídos."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-13",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-sociologia-constituicoes",
+      "edicao": "enem-2026",
+      "topico": "sociologia-constituicoes",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h24",
+          "natureza": "interpretativa",
+          "motivo": "Comparar o alcance de direitos sociais em textos constitucionais e sua relação com a participação democrática."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-14",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-sociologia-politicas",
+      "edicao": "enem-2026",
+      "topico": "sociologia-politicas",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h25",
+          "natureza": "interpretativa",
+          "motivo": "Identificar estratégias de inclusão e instâncias de acompanhamento social na efetivação de direitos."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-13",
+      "tratamento": "desdobramento",
+      "justificativa": "Traduz direitos sociais em mecanismos institucionais de atendimento."
+    },
+    {
+      "id": "enem-2026-sociologia-afirmativas",
+      "edicao": "enem-2026",
+      "topico": "sociologia-afirmativas",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h25",
+          "natureza": "interpretativa",
+          "motivo": "Distinguir estratégias de ingresso, permanência e conclusão na redução de barreiras educacionais."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-15",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-sociologia-justica",
+      "edicao": "enem-2026",
+      "topico": "sociologia-justica",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h12",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como decisões e barreiras de acesso à justiça afetam o exercício dos direitos civis."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-13",
+      "tratamento": "desdobramento",
+      "justificativa": "Recorta a atuação da justiça na efetivação dos direitos."
+    },
+    {
+      "id": "enem-2026-sociologia-movimentos",
+      "edicao": "enem-2026",
+      "topico": "sociologia-movimentos",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h10",
+          "natureza": "interpretativa",
+          "motivo": "Comparar a organização de movimentos que transformam demandas dispersas em reivindicações de direitos."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-13",
+      "tratamento": "desdobramento",
+      "justificativa": "Interpreta a ação coletiva na conquista de direitos."
+    },
+    {
+      "id": "enem-2026-sociologia-operarios",
+      "edicao": "enem-2026",
+      "topico": "sociologia-operarios",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h22",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar formas de organização de trabalhadores às mudanças da proteção trabalhista na industrialização brasileira."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-6",
+      "tratamento": "desdobramento",
+      "justificativa": "Investiga participação de trabalhadores nas transformações trabalhistas."
+    },
+    {
+      "id": "enem-2026-sociologia-mulheres",
+      "edicao": "enem-2026",
+      "topico": "sociologia-mulheres",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h13",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como movimentos disputam participação eleitoral e reconhecimento público em diferentes períodos."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-13",
+      "tratamento": "desdobramento",
+      "justificativa": "Distingue uma trajetória de luta por direitos políticos."
+    },
+    {
+      "id": "enem-2026-sociologia-revolucoes",
+      "edicao": "enem-2026",
+      "topico": "sociologia-revolucoes",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h13",
+          "natureza": "interpretativa",
+          "motivo": "Comparar a participação de coletivos nas revoluções Bolchevique, Chinesa e Cubana."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-8",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-sociologia-nacao",
+      "edicao": "enem-2026",
+      "topico": "sociologia-nacao",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h15",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar disputas entre grupos pelo pertencimento à nação e pela distribuição do poder no Império."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-5",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-sociologia-migracoes",
+      "edicao": "enem-2026",
+      "topico": "sociologia-migracoes",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h8",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como políticas brasileiras dos séculos XIX e XX condicionaram os fluxos e a integração dos migrantes."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-2-7",
+      "tratamento": "desdobramento",
+      "justificativa": "Focaliza a relação entre políticas migratórias e integração social."
+    },
+    {
+      "id": "enem-2026-sociologia-urbana",
+      "edicao": "enem-2026",
+      "topico": "sociologia-urbana",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h11",
+          "natureza": "interpretativa",
+          "motivo": "Identificar em registros de bairros industriais novas formas de convivência e organização comunitária."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-4",
+      "tratamento": "desdobramento",
+      "justificativa": "O espaço urbano-industrial é observado pelas relações entre moradores."
+    },
+    {
+      "id": "enem-2026-sociologia-rural",
+      "edicao": "enem-2026",
+      "topico": "sociologia-rural",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h19",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer efeitos de novas técnicas sobre uso da terra e condições de trabalho no campo."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-9",
+      "tratamento": "desdobramento",
+      "justificativa": "Recorta mudanças sociais ligadas à modernização agrária."
+    },
+    {
+      "id": "enem-2026-sociologia-terra",
+      "edicao": "enem-2026",
+      "topico": "sociologia-terra",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h10",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer interesses e estratégias de movimentos que disputam terra e condições de trabalho."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-10",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-sociologia-campo-cidade",
+      "edicao": "enem-2026",
+      "topico": "sociologia-campo-cidade",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h18",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como circuitos de produção e abastecimento conectam domicílios e ocupações rurais e urbanas."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-3-11",
+      "tratamento": "desdobramento",
+      "justificativa": "Recorta os circuitos de trabalho e sustento na relação campo-cidade."
+    },
+    {
+      "id": "enem-2026-sociologia-recursos",
+      "edicao": "enem-2026",
+      "topico": "sociologia-recursos",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h27",
+          "natureza": "interpretativa",
+          "motivo": "Comparar formas históricas de acesso e controle dos recursos e seus efeitos sobre o meio."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-1",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-sociologia-riscos",
+      "edicao": "enem-2026",
+      "topico": "sociologia-riscos",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h28",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar tecnologias produtivas e impactos ambientais no Brasil à distribuição desigual de danos."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-2",
+      "tratamento": "desdobramento",
+      "justificativa": "Explora a dimensão distributiva dos impactos econômicos sobre o ambiente."
+    },
+    {
+      "id": "enem-2026-sociologia-conservacao",
+      "edicao": "enem-2026",
+      "topico": "sociologia-conservacao",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h15",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar conflitos entre conservação, uso de recursos e participação de populações locais na definição de regras."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-6",
+      "tratamento": "desdobramento",
+      "justificativa": "O foco é a disputa pela regulação do uso dos recursos."
+    },
+    {
+      "id": "enem-2026-sociologia-consumo",
+      "edicao": "enem-2026",
+      "topico": "sociologia-consumo",
+      "habilidades": [
+        {
+          "id": "enem-2026-ch-h30",
+          "natureza": "interpretativa",
+          "motivo": "Comparar concepções de sustentabilidade e avaliar efeitos de padrões de consumo em diferentes escalas."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-ch-4-7",
+      "tratamento": "desdobramento",
+      "justificativa": "Relaciona mudanças do conceito de sustentabilidade a escolhas coletivas."
     }
   ],
   "materiais": [
@@ -67638,6 +69079,61 @@
       "id": "filosofia-eixo-pluralidade",
       "nome": "Tradições filosóficas e perspectivas brasileiras",
       "disciplina": "filosofia"
+    },
+    {
+      "id": "sociologia-eixo-metodos",
+      "nome": "Investigação sociológica",
+      "disciplina": "sociologia"
+    },
+    {
+      "id": "sociologia-eixo-classicos",
+      "nome": "Teorias clássicas da vida social",
+      "disciplina": "sociologia"
+    },
+    {
+      "id": "sociologia-eixo-instituicoes",
+      "nome": "Socialização e instituições",
+      "disciplina": "sociologia"
+    },
+    {
+      "id": "sociologia-eixo-cultura",
+      "nome": "Cultura, identidade e comunicação",
+      "disciplina": "sociologia"
+    },
+    {
+      "id": "sociologia-eixo-trabalho",
+      "nome": "Trabalho e transformações produtivas",
+      "disciplina": "sociologia"
+    },
+    {
+      "id": "sociologia-eixo-desigualdades",
+      "nome": "Estratificação e desigualdades",
+      "disciplina": "sociologia"
+    },
+    {
+      "id": "sociologia-eixo-brasil",
+      "nome": "Formação social brasileira e relações raciais",
+      "disciplina": "sociologia"
+    },
+    {
+      "id": "sociologia-eixo-estado",
+      "nome": "Estado, poder e cidadania",
+      "disciplina": "sociologia"
+    },
+    {
+      "id": "sociologia-eixo-coletivos",
+      "nome": "Movimentos sociais e ação coletiva",
+      "disciplina": "sociologia"
+    },
+    {
+      "id": "sociologia-eixo-territorios",
+      "nome": "Migrações, campo e vida urbana",
+      "disciplina": "sociologia"
+    },
+    {
+      "id": "sociologia-eixo-ambiente",
+      "nome": "Consumo, ambiente e ação pública",
+      "disciplina": "sociologia"
     }
   ]
 }
