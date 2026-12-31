@@ -37,7 +37,14 @@ test('reconcilia cada decisão com a publicação, o destino e o capítulo efeti
     assert.equal(d.decisao, aceitas.length ? 'aprovada' :
       pareceres.some(a => a.decisao === 'pendente') ? 'pendente' : 'rejeitada')
     const aulas = catalogo.materiais.filter(m => m.endereco === v.urlOficial)
-    assert.equal(aulas.length, aceitas.length ? 1 : 0)
+    // A 13C recusou estas três introduções por redundância no recorte geográfico.
+    const retomada = ['Mt4i4IfVzCw', 'EmXY35V3IHs', 'S8GCKXv6GFA'].includes(v.youtubeId)
+    assert.equal(aulas.length, aceitas.length || retomada ? 1 : 0)
+    if (retomada) {
+      assert.equal(d.decisao, 'rejeitada')
+      assert.ok(aulas[0].id.startsWith('sociologia-video-'))
+      assert.ok(aulas[0].associacoes.every(a => a.topico.startsWith('sociologia-')))
+    }
     if (!aceitas.length) {
       assert.equal(d.material, null)
       continue

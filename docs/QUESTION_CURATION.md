@@ -106,3 +106,5 @@ Identifique a distinção ou inferência necessária para escolher a alternativa
 ### Triagem de Sociologia
 
 Usar a [fila 15A](../research/enem/15a-questoes.json) e os [casos de fronteira](../research/enem/sociologia-2026.md#banco-de-humanas). Reconstituir a operação necessária para justificar a alternativa oficial. Procurar mecanismos de socialização, ação coletiva, regulação ou distribuição de recursos. Distinguir uma relação social exigida pela resposta de uma simples menção a grupos ou instituições. Preservar vínculos válidos das outras disciplinas e contar a união por ID.
+
+Na [revisão 15D](../research/enem/15d-distribuicao.md), os pareceres distinguem uma pendência local da elegibilidade global. Em 2024/66 o planejamento familiar é objeto de debate histórico. Esse contexto por si só não demonstra que o item avalie a divisão do trabalho de cuidado.

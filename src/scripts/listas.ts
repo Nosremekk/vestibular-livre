@@ -87,7 +87,7 @@ function link(texto: string, url: string, nome: string) {
   return a
 }
 
-function exibir(itens: Banco['questoes'], nome: string, modo: string) {
+function exibir(itens: Banco['questoes'], nome: string, modo: string, recorte: Filtros) {
   const questoes = resultado.querySelector('#questoes')!
   const chave = respostas.querySelector('ol')!
   const comentarios = respostas.querySelector('div')!
@@ -97,7 +97,7 @@ function exibir(itens: Banco['questoes'], nome: string, modo: string) {
   resultado.querySelector('#resumo')!.textContent = resumo(banco, itens) + ' · ' + plural(itens.length)
   respostas.hidden = modo === 'sem'
   respostas.open = false
-  apresentar(banco, itens).forEach((q, i) => {
+  apresentar(banco, itens, recorte).forEach((q, i) => {
     const li = criar('li')
     const info = criar('div')
     info.append(criar('strong', q.nome), criar('p', q.assunto))
@@ -135,13 +135,15 @@ form.addEventListener('submit', evento => {
   const itens = ordenar(filtrar(banco, f), f)
   if (!itens.length) return
   controle = gerar
-  exibir(itens, titulo(banco, f), String(new FormData(form).get('gabarito')))
+  exibir(itens, titulo(banco, f), String(new FormData(form).get('gabarito')), f)
 })
 for (const botao of montagem.querySelectorAll<HTMLButtonElement>('[data-lista]')) {
   botao.disabled = false
   botao.addEventListener('click', () => {
     controle = botao
-    exibir(predefinida(banco, botao.dataset.lista!), botao.textContent!, 'simples')
+    const lista = banco.listas.find(l => l.id === botao.dataset.lista)!
+    exibir(predefinida(banco, lista.id), botao.textContent!, 'simples',
+      lista.disciplina ? { disciplinas: [lista.disciplina] } : {})
   })
 }
 document.querySelector('#voltar')!.addEventListener('click', () => {

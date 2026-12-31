@@ -11,12 +11,16 @@ export interface Filtros {
   ordem?: 'cronologica' | 'aleatoria'
 }
 
-export function filtrar(banco: Banco, f: Filtros) {
-  const temas = new Set(banco.topicos.filter(t =>
+function temasDoFiltro(banco: Banco, f: Filtros) {
+  return new Set(banco.topicos.filter(t =>
     (!f.disciplinas || f.disciplinas.includes(t.disciplina)) &&
     (!f.eixos || f.eixos.includes(t.eixo)) &&
     (!f.topicos || f.topicos.includes(t.id))
   ).map(t => t.id))
+}
+
+export function filtrar(banco: Banco, f: Filtros) {
+  const temas = temasDoFiltro(banco, f)
   return banco.questoes.filter(q =>
     (!f.vestibulares || f.vestibulares.includes(q.vestibular)) &&
     (!f.anos || f.anos.includes(q.ano)) &&
@@ -56,14 +60,15 @@ export function titulo(banco: Banco, f: Filtros) {
   return disciplinas.length === 1 ? disciplinas[0].nome : 'Lista de exercícios'
 }
 
-export function apresentar(banco: Banco, itens: Itens) {
+export function apresentar(banco: Banco, itens: Itens, filtros: Filtros = {}) {
+  const recorte = temasDoFiltro(banco, filtros)
   const documentos = new Map(banco.documentos.map(d => [d.id, d]))
   const temas = new Map(banco.topicos.map(t => [t.id, t.nome]))
   return itens.map(q => {
     const doc = documentos.get(q.prova)!
     const { dia, numero, cor } = doc.caderno
     return {
-      id: q.id, nome: q.edicao + ' — Questão ' + q.numero, assunto: temas.get(q.topicos[0])!,
+      id: q.id, nome: q.edicao + ' — Questão ' + q.numero, assunto: temas.get(q.topicos.find(id => recorte.has(id)) ?? q.topicos[0])!,
       caderno: dia + 'º dia · Caderno ' + numero + ' ' + cor,
       paginas: q.paginas, url: doc.url + '#page=' + q.paginas[0], sha256: doc.sha256,
       resposta: q.resposta, comentario: q.comentario,

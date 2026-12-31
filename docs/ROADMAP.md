@@ -95,4 +95,8 @@ A [consolidação](reports/14cde-filosofia.md) oferece materiais nos 53 tópicos
 
 ## 15A — Currículo de Sociologia
 
-A [auditoria](reports/15a-sociologia.md) disponibiliza 64 tópicos e registra os limites das 27 unidades selecionadas. A próxima etapa, 15B, é a pesquisa externa a partir do [roteiro](../research/enem/15a-topicos.md) e do [esquema](../research/enem/15a-candidatas.schema.json). A classificação dos 59 itens, a revisão de possíveis omissões e a preparação de listas permanecem futuras.
+A [auditoria](reports/15a-sociologia.md) disponibiliza 64 tópicos e registra os limites das 27 unidades selecionadas. A pesquisa externa 15B seguiu o [roteiro](../research/enem/15a-topicos.md) e o [esquema](../research/enem/15a-candidatas.schema.json).
+
+## 15B a 15E — Consolidação de Sociologia
+
+A [consolidação](reports/15cde-sociologia.md) reúne 132 vídeos indicados, 52 questões com secundários e cinco listas. Priorizar os 20 tópicos sem aula principal, a revisão audiovisual e a avaliação das sete questões sem vínculo sociológico. Manter os indicadores datados e acompanhar as mudanças metodológicas das pesquisas oficiais.

@@ -100,7 +100,7 @@ Em 10D, `pendenciaQuimica` na ficha anual registra a lacuna específica quando o
 
 ## Listas e comentários
 
-`listas[]` exige `id`, `nome` e `questoes` com um ou mais IDs distintos na ordem de apresentação. Cada questão deve estar classificada e ter gabarito válido. Títulos de assuntos, documentos, números e respostas são resolvidos pelo ID durante a geração. Listas personalizadas não alteram o catálogo.
+`listas[]` exige `id`, `nome` e `questoes` com um ou mais IDs distintos na ordem de apresentação. Cada questão deve estar classificada e ter gabarito válido. Se `disciplina` estiver presente na lista, a disciplina deve existir e cada item deve ter pelo menos um tópico dela, principal ou secundário. A ordem global dos tópicos é preservada. Listas sem esse campo mantêm o assunto principal. Títulos de assuntos, documentos, números e respostas são resolvidos pelo ID durante a geração. Listas personalizadas não alteram o catálogo.
 
 Apenas gabaritos válidos admitem `resolucao`, um objeto opcional com `texto` original e `estado` entre `gerada`, `revisada` e `aprovada`. Somente o último estado permite exibição. O [guia de listas](LIST_GENERATION.md) descreve a revisão e o manifesto de recortes, mantido separadamente.
 
@@ -157,3 +157,5 @@ Nos [pareceres 14D](../research/enem/14d-questoes.json) vale a mesma distinção
 O [roteiro 15A](../research/enem/15a-topicos.json) mantém o formato da 14A. O [esquema](../research/enem/15a-candidatas.schema.json) aceita várias associações por vídeo. Validar cada ID `sociologia-*` contra o roteiro e conferir a unicidade do ID do YouTube e sua correspondência com a URL, além da validação estrutural. Registrar capítulos documentados por associação em segundos ou usar uma lista vazia. Professor e instituição desconhecidos admitem `null`.
 
 Na [fila 15A](../research/enem/15a-questoes.json), `elegivelGlobal` descreve a prática anterior à classificação de Sociologia. O campo `pareceresAnteriores` conserva a decisão por disciplina. O valor pendente de `revisaoSociologia` não altera a resposta oficial nem os tópicos já classificados. A fila é um retrato de pesquisa, fora do build.
+
+Os [pareceres 15D](../research/enem/15d-questoes.json) usam `estado` e `principal` para o recorte local. `principalNoCatalogo` pode continuar em outra disciplina mesmo sem tema de Sociologia aceito. Para confrontar a fila original, o auditor desconsidera apenas os vínculos novos de Sociologia. Os testes da área conferem os vínculos atuais contra as decisões individuais.

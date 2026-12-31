@@ -34,7 +34,7 @@ function porTema(campo: 'topicos' | 'eixos') {
     const itens = ordenar(filtrar(banco, filtros), filtros)
     if (!itens.length) return []
     return [{ id: valor, titulo: titulo(banco, filtros), resumo: resumo(banco, itens),
-      site, questoes: apresentar(banco, itens) }]
+      site, questoes: apresentar(banco, itens, filtros) }]
   })
 }
 
@@ -45,7 +45,7 @@ const saida = f.agrupar ? porTema(f.agrupar) : listas.map(id => {
   if (!itens.length) throw Error('Nenhuma questão corresponde aos filtros')
   return {
     id, titulo: lista?.nome ?? titulo(banco, f), resumo: resumo(banco, itens), site,
-    questoes: apresentar(banco, itens),
+    questoes: apresentar(banco, itens, lista?.disciplina ? { disciplinas: [lista.disciplina] } : f),
   }
 })
 console.log(JSON.stringify(saida))

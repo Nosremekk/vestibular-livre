@@ -62,6 +62,10 @@ class Humanas(unittest.TestCase):
         self.assertEqual(len(fila_filo), 47)
         self.assertEqual(set(filosofia), {q["id"] for q in json.loads((raiz / "research/enem/14a-questoes.json").read_text())})
         self.assertEqual(sum(q["elegivelComSecundarios"] for q in fila_filo), 39)
+        fila_soc = json.loads((raiz / "research/enem/15d-questoes.json").read_text())
+        sociologia = {q["id"]: q for q in fila_soc}
+        self.assertEqual(len(fila_soc), 59)
+        self.assertEqual(set(sociologia), {q["id"] for q in json.loads((raiz / "research/enem/15a-questoes.json").read_text())})
         colunas = {
             2022: "DEABEEDAEBAAECBECBABCDDAAADBCEDAEACDBBCDCBECA",
             2023: "CDAEECABAACEAADECBDAABCDCABADCDEABAABCDDEBADB",
@@ -93,8 +97,24 @@ class Humanas(unittest.TestCase):
                 temas = [c["principal"], *c["secundarios"]] if c["estado"] == "classificada" else []
                 for tema in temas:
                     self.assertIn(disciplinas[tema], triagem["disciplinas"])
-                    self.assertIn(disciplinas[tema], ("historia", "geografia", "filosofia"))
+                    self.assertIn(disciplinas[tema], ("historia", "geografia", "filosofia", "sociologia"))
                     self.assertTrue(tema.startswith(disciplinas[tema] + "-"))
+                socio = sociologia.get(id_)
+                self.assertEqual(bool(socio), "sociologia" in triagem["disciplinas"])
+                if socio:
+                    self.assertEqual(socio["disciplinas"], triagem["disciplinas"])
+                    self.assertEqual(socio["fonte"], item["fonte"])
+                    self.assertEqual(socio["gabarito"], chaves[id_])
+                    self.assertEqual(socio["principalNoCatalogo"], c.get("principal"))
+                    vinculos = [socio["principal"], *socio["secundarios"]] if socio["principal"] else []
+                    self.assertEqual([t for t in temas if disciplinas[t] == "sociologia"], vinculos)
+                    self.assertEqual(socio["elegivelComSecundarios"], bool(vinculos))
+                    self.assertEqual(socio["estado"], "classificada" if vinculos else "pendente")
+                    self.assertTrue(socio["justificativa"])
+                    if not vinculos:
+                        self.assertTrue(socio["ambiguidade"])
+                    elif c["principal"] == socio["principal"]:
+                        self.assertIn(socio["justificativa"], c["justificativa"])
                 filo = filosofia.get(id_)
                 if filo:
                     self.assertEqual(filo["disciplinas"], triagem["disciplinas"])
@@ -127,6 +147,12 @@ class Humanas(unittest.TestCase):
                     self.assertIn("historia", triagem["disciplinas"])
                     self.assertEqual(disciplinas[c["principal"]], "historia")
                 elif temas:
+                    if disciplinas[c["principal"]] == "sociologia":
+                        self.assertEqual(socio["principal"], c["principal"])
+                        self.assertIn(parecer["revisao"], ("aguardando-curriculo", "ambigua"))
+                        if parecer["revisao"] == "ambigua":
+                            self.assertTrue(parecer["ambiguidade"])
+                        continue
                     self.assertTrue(geo or filo)
                     self.assertEqual(disciplinas[c["principal"]], "geografia" if geo else "filosofia")
                     self.assertEqual(parecer["revisao"], "aguardando-curriculo")

@@ -7,11 +7,11 @@ import { apresentar, filtrar, ordenar, predefinida, resumo } from '../src/lib/li
 
 const banco = montarBanco(catalogo)
 
-test('restringe a prática às 613 questões válidas e classificadas', () => {
-  assert.equal(banco.questoes.length, 613)
-  assert.equal(new Set(banco.questoes.map(q => q.id)).size, 613)
+test('restringe a prática às 642 questões válidas e classificadas', () => {
+  assert.equal(banco.questoes.length, 642)
+  assert.equal(new Set(banco.questoes.map(q => q.id)).size, 642)
   assert.deepEqual(banco.vestibulares.map(v => v.id), ['enem'])
-  assert.deepEqual(banco.disciplinas.map(d => d.id), ['matematica', 'fisica', 'quimica', 'biologia', 'historia', 'geografia', 'filosofia'])
+  assert.deepEqual(banco.disciplinas.map(d => d.id), ['matematica', 'fisica', 'quimica', 'biologia', 'historia', 'geografia', 'filosofia', 'sociologia'])
   assert.equal(filtrar(banco, { anos: [] }).length, 0)
   assert.equal(filtrar(banco, { vestibulares: ['unesp'] }).length, 0)
   const excluidas = catalogo.gabaritos.filter(g => g.situacao === 'anulada').map(g => g.questao)
@@ -122,7 +122,14 @@ test('seleção de Natureza combina áreas, eixos, anos e vínculos sem duplica�
   })
   assert.deepEqual(restrito.map(i => i.id), ['enem-2025-regular-dia2-azul-122'])
   const quimica = filtrar(banco, { disciplinas: ['quimica'] })
-  assert.equal(banco.listas.length, 31)
+  assert.equal(banco.listas.length, 36)
+  const sociologia = filtrar(banco, { disciplinas: ['sociologia'], secundarios: true })
+  const novasSoc = banco.listas.filter(l => l.disciplina === 'sociologia')
+  assert.equal(novasSoc.length, 5)
+  const anteriores = new Set(banco.listas.filter(l => !l.disciplina).flatMap(l => l.questoes))
+  assert.equal(anteriores.size > 0, true)
+  assert.equal(new Set(novasSoc.flatMap(l => l.questoes)).size, 40)
+  assert.ok(novasSoc.every(l => l.questoes.every(q => !anteriores.has(q))))
   const filosofia = filtrar(banco, { disciplinas: ['filosofia'] })
   const filo = banco.listas.filter(l => l.id.startsWith('filosofia-'))
   assert.equal(filo.length, 4)
@@ -144,7 +151,8 @@ test('seleção de Natureza combina áreas, eixos, anos e vínculos sem duplica�
   assert.equal(new Set(novas.flatMap(l => l.questoes)).size, 32)
   for (const l of banco.listas) {
     assert.equal(l.questoes.length, 8)
-    const base = l.id.startsWith('filosofia-') ? filosofia
+    const base = l.disciplina === 'sociologia' ? sociologia
+      : l.id.startsWith('filosofia-') ? filosofia
       : l.id.startsWith('geografia-') ? geografia
       : l.id.startsWith('historia-') ? historia
       : l.id.startsWith('biologia-') ? biologia
@@ -166,8 +174,8 @@ test('mantém espalhamento em Física e usa apenas Química para as duas fontes 
 test('combina os dois dias sem repetir vínculos e localiza o texto comum de Humanas', () => {
   const disciplinas = banco.disciplinas.map(d => d.id)
   const total = filtrar(banco, { disciplinas, secundarios: true })
-  assert.equal(total.length, 613)
-  assert.equal(new Set(total.map(q => q.id)).size, 613)
+  assert.equal(total.length, 642)
+  assert.equal(new Set(total.map(q => q.id)).size, 642)
   const historia = filtrar(banco, { disciplinas: ['historia'] })
   assert.equal(historia.length, 76)
   assert.ok(historia.every(q => q.id.includes('-dia1-')))
@@ -176,4 +184,16 @@ test('combina os dois dias sem repetir vínculos e localiza o texto comum de Hum
     topicos: ['historia-fontes', 'historia-memoria'],
   })
   assert.equal(recorte.filter(q => q.id === 'enem-2026-regular-dia1-azul-49').length, 1)
+})
+
+test('o assunto acompanha o recorte sem trocar o principal ou a chave da questão', () => {
+  const item = banco.questoes.find(q => q.id === 'enem-2026-regular-dia1-azul-50')!
+  const [original] = apresentar(banco, [item])
+  const [local] = apresentar(banco, [item], { disciplinas: ['sociologia'] })
+  assert.equal(original.assunto, 'Fontes históricas e historiografia')
+  assert.deepEqual(local, { ...original, assunto: 'Etnocentrismo e relativismo cultural' })
+  assert.deepEqual(apresentar(banco, [item], { topicos: ['sociologia-relativismo'] }), [local])
+  const copia = structuredClone(catalogo)
+  copia.listas.find(l => l.disciplina === 'sociologia')!.disciplina = 'matematica'
+  assert.throws(() => validar(copia), /fora da disciplina/)
 })

@@ -99,7 +99,7 @@ const esquema = z.strictObject({
     fonte: z.strictObject({ documento: id, paginas: z.array(z.int().positive()).min(1) }),
   }),
   gabaritos: gabarito.array(),
-  listas: tabela({ ...nomeado, questoes: id.array().min(1) }),
+  listas: tabela({ ...nomeado, disciplina: id.optional(), questoes: id.array().min(1) }),
 })
 
 export type Catalogo = z.infer<typeof esquema>
@@ -353,11 +353,18 @@ export function validar(entrada: unknown): Catalogo {
     }
   }
   if (dados.gabaritos.length !== dados.questoes.length) throw Error('Questão sem gabarito')
-  const aptas = new Set(questoesDePratica(dados).map(q => q.id))
+  const aptas = new Map(questoesDePratica(dados).map(q => [q.id, q.classificacao]))
   for (const l of dados.listas) {
     conferir('questoes', ...l.questoes)
     exigirUnicos(l.questoes, l.id)
-    if (l.questoes.some(q => !aptas.has(q))) throw Error('Questão indisponível em ' + l.id)
+    if (l.disciplina) conferir('disciplinas', l.disciplina)
+    for (const id of l.questoes) {
+      const c = aptas.get(id)
+      if (c?.estado !== 'classificada') throw Error('Questão indisponível em ' + l.id)
+      if (l.disciplina && ![c.principal, ...c.secundarios].some(t => disciplinaTopico.get(t) === l.disciplina)) {
+        throw Error('Questão fora da disciplina em ' + l.id)
+      }
+    }
   }
   return dados
 }

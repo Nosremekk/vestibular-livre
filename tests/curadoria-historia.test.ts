@@ -42,7 +42,13 @@ test('cada parecer reconcilia a candidata, todos os vínculos e uma única publi
     const aulas = catalogo.materiais.filter(m => m.endereco === v.urlOficial)
     // A pesquisa 13B trouxe outro recorte ou evidência para três IDs fora da seleção 12C.
     const retomada = ['gsxN0CNxIOk', 'j2btPAQEfA4', 'jyf44-qo4p4'].includes(v.youtubeId)
-    assert.equal(aulas.length, aceitas.length || retomada ? 1 : 0)
+    // O caso cubano entra em Sociologia como comparação entre revoluções.
+    const contexto = v.youtubeId === 'kFsnUy_hQFY'
+    assert.equal(aulas.length, aceitas.length || retomada || contexto ? 1 : 0)
+    if (contexto) {
+      assert.equal(d.decisao, 'rejeitada')
+      assert.deepEqual(aulas[0].associacoes.map(a => a.topico), ['sociologia-revolucoes'])
+    }
     if (retomada) {
       assert.equal(aceitas.length, 0)
       assert.ok(aulas[0].id.startsWith('geografia-video-'))
@@ -61,7 +67,7 @@ test('cada parecer reconcilia a candidata, todos os vínculos e uma única publi
       publicacao: 'documentada-externamente', reproducao: 'pendente',
     })
     const originais = aula.associacoes.filter(a =>
-      !a.topico.startsWith('geografia-') && !a.topico.startsWith('filosofia-') && a.topico !== 'historia-cidade-industrial')
+      !a.topico.startsWith('geografia-') && !a.topico.startsWith('filosofia-') && !a.topico.startsWith('sociologia-') && a.topico !== 'historia-cidade-industrial')
     assert.deepEqual(originais, aceitas.map(a => ({
       topico: a.topico, prioridade: 'prioridade' in a ? a.prioridade : undefined, justificativa: a.motivo,
     })))
