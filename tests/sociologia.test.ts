@@ -12,8 +12,8 @@ const disciplina = enem.disciplinas.find(d => d.id === 'sociologia')!
 const vinculos = catalogo.cobertura.filter(c => c.topico.startsWith('sociologia-'))
 
 test('Sociologia compartilha objetos com Humanas sem contar complementos no programa', () => {
-  assert.equal(enem.disciplinas.length, 8)
-  assert.equal(catalogo.objetos.length, 341)
+  assert.equal(enem.disciplinas.length, 9)
+  assert.equal(catalogo.objetos.length, 381)
   assert.deepEqual(coberturaDocumental(catalogo, 'enem-2026-matriz', 'sociologia'),
     { total: 48, mapeados: 27, percentual: 56.25 })
   const anteriores = new Set(catalogo.cobertura.flatMap(c =>

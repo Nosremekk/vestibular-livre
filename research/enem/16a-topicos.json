@@ -1,0 +1,3562 @@
+[
+  {
+    "id": "portugues-interacao",
+    "nome": "Comunicação e interlocutores",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-interacao",
+      "nome": "Interação e linguagem"
+    },
+    "requisitos": [],
+    "ordem": 1,
+    "escopo": "língua, fala, código, referente",
+    "objetivo": "Identificar quem fala, a quem, por qual canal e com que finalidade",
+    "conceitos": [
+      "língua",
+      "fala",
+      "código",
+      "referente"
+    ],
+    "objetos": [
+      "enem-2026-lc-1-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 2"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H23"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "atividades de produção escrita e de leitura de textos gerados nas diferentes esferas sociais - públicas e privadas — Identificar quem fala, a quem, por qual canal e com que finalidade.",
+    "ambiguidades": [
+      "O leitor real pode divergir do público projetado"
+    ],
+    "buscas": [
+      "Comunicação e interlocutores ENEM português",
+      "língua, fala, código, referente interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para comunicação e interlocutores"
+    ]
+  },
+  {
+    "id": "portugues-signos",
+    "nome": "Linguagem verbal e não verbal",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-interacao",
+      "nome": "Interação e linguagem"
+    },
+    "requisitos": [],
+    "ordem": 2,
+    "escopo": "signo, símbolo, multimodalidade",
+    "objetivo": "Explicar como palavra, imagem e gesto se completam ou divergem",
+    "conceitos": [
+      "signo",
+      "símbolo",
+      "multimodalidade"
+    ],
+    "objetos": [
+      "enem-2026-lc-1-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 1"
+    },
+    "competencias": [
+      "C1"
+    ],
+    "habilidades": [
+      "H1"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "modos de organização da composição textual — Explicar como palavra, imagem e gesto se completam ou divergem.",
+    "ambiguidades": [
+      "Uma imagem pode contrariar a legenda"
+    ],
+    "buscas": [
+      "Linguagem verbal e não verbal ENEM português",
+      "signo, símbolo, multimodalidade interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para linguagem verbal e não verbal"
+    ]
+  },
+  {
+    "id": "portugues-funcoes",
+    "nome": "Funções da linguagem",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-interacao",
+      "nome": "Interação e linguagem"
+    },
+    "requisitos": [
+      "portugues-interacao"
+    ],
+    "ordem": 3,
+    "escopo": "referencial, emotiva, conativa, fática, poética, metalinguística",
+    "objetivo": "Justificar a função predominante pelas marcas da mensagem",
+    "conceitos": [
+      "referencial",
+      "emotiva",
+      "conativa",
+      "fática",
+      "poética",
+      "metalinguística"
+    ],
+    "objetos": [
+      "enem-2026-lc-6-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 3"
+    },
+    "competencias": [
+      "C6"
+    ],
+    "habilidades": [
+      "H19"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "papéis sociais e comunicativos dos interlocutores, relação entre usos e propósitos comunicativos, função sociocomunicativa do gênero, aspectos da dimensão espaçotemporal em que se produz o texto — Justificar a função predominante pelas marcas da mensagem.",
+    "ambiguidades": [
+      "Uma função não exclui as demais"
+    ],
+    "buscas": [
+      "Funções da linguagem ENEM português",
+      "referencial, emotiva, conativa, fática, poética, metalinguística interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para funções da linguagem"
+    ]
+  },
+  {
+    "id": "portugues-localizacao",
+    "nome": "Informações explícitas e contexto",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-leitura",
+      "nome": "Leitura e interpretação"
+    },
+    "requisitos": [],
+    "ordem": 4,
+    "escopo": "enunciado, contexto, quantificador",
+    "objetivo": "Recuperar dados com suas restrições de tempo e alcance",
+    "conceitos": [
+      "enunciado",
+      "contexto",
+      "quantificador"
+    ],
+    "objetos": [
+      "enem-2026-lc-5-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 5, segmento 1"
+    },
+    "competencias": [
+      "C6"
+    ],
+    "habilidades": [
+      "H18"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "organização da macroestrutura semântica e a articulação entre idéias e proposições (relações lógicosemânticas) — Recuperar dados com suas restrições de tempo e alcance.",
+    "ambiguidades": [
+      "Uma alternativa pode omitir uma condição"
+    ],
+    "buscas": [
+      "Informações explícitas e contexto ENEM português",
+      "enunciado, contexto, quantificador interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Filosofia — avaliação de inferências"
+    ],
+    "reutilizacao": [
+      "Filosofia — avaliação de inferências como contexto para informações explícitas e contexto"
+    ]
+  },
+  {
+    "id": "portugues-tema",
+    "nome": "Tema e ideia central",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-leitura",
+      "nome": "Leitura e interpretação"
+    },
+    "requisitos": [],
+    "ordem": 5,
+    "escopo": "assunto, ideia secundária, síntese",
+    "objetivo": "Resumir em uma frase o que o texto afirma sobre o tema",
+    "conceitos": [
+      "assunto",
+      "ideia secundária",
+      "síntese"
+    ],
+    "objetos": [
+      "enem-2026-lc-5-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 5, segmento 1"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H22"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "organização da macroestrutura semântica e a articulação entre idéias e proposições (relações lógicosemânticas) — Resumir em uma frase o que o texto afirma sobre o tema.",
+    "ambiguidades": [
+      "Tema não equivale a tese"
+    ],
+    "buscas": [
+      "Tema e ideia central ENEM português",
+      "assunto, ideia secundária, síntese interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Filosofia — avaliação de inferências"
+    ],
+    "reutilizacao": [
+      "Filosofia — avaliação de inferências como contexto para tema e ideia central"
+    ]
+  },
+  {
+    "id": "portugues-inferencias",
+    "nome": "Inferências e pistas textuais",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-leitura",
+      "nome": "Leitura e interpretação"
+    },
+    "requisitos": [
+      "portugues-localizacao"
+    ],
+    "ordem": 6,
+    "escopo": "inferência, conhecimento prévio",
+    "objetivo": "Combinar duas pistas para justificar uma conclusão implícita",
+    "conceitos": [
+      "inferência",
+      "conhecimento prévio"
+    ],
+    "objetos": [
+      "enem-2026-lc-5-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 5, segmento 1"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H23"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "organização da macroestrutura semântica e a articulação entre idéias e proposições (relações lógicosemânticas) — Combinar duas pistas para justificar uma conclusão implícita.",
+    "ambiguidades": [
+      "Conhecimento externo não basta para sustentar a leitura"
+    ],
+    "buscas": [
+      "Inferências e pistas textuais ENEM português",
+      "inferência, conhecimento prévio interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Filosofia — avaliação de inferências"
+    ],
+    "reutilizacao": [
+      "Filosofia — avaliação de inferências como contexto para inferências e pistas textuais"
+    ]
+  },
+  {
+    "id": "portugues-pressupostos",
+    "nome": "Pressupostos e subentendidos",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-leitura",
+      "nome": "Leitura e interpretação"
+    },
+    "requisitos": [
+      "portugues-inferencias"
+    ],
+    "pai": "portugues-inferencias",
+    "ordem": 7,
+    "escopo": "marcador lexical, contexto, implícito",
+    "objetivo": "Negar uma frase e verificar que informação permanece pressuposta",
+    "conceitos": [
+      "marcador lexical",
+      "contexto",
+      "implícito"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H23"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Negar uma frase e verificar que informação permanece pressuposta.",
+    "ambiguidades": [
+      "O subentendido depende mais da situação"
+    ],
+    "buscas": [
+      "Pressupostos e subentendidos ENEM português",
+      "marcador lexical, contexto, implícito interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Filosofia — avaliação de inferências"
+    ],
+    "reutilizacao": [
+      "Filosofia — avaliação de inferências como contexto para pressupostos e subentendidos"
+    ]
+  },
+  {
+    "id": "portugues-fato",
+    "nome": "Fato, avaliação e ponto de vista",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-leitura",
+      "nome": "Leitura e interpretação"
+    },
+    "requisitos": [],
+    "ordem": 8,
+    "escopo": "opinião, fonte, julgamento",
+    "objetivo": "Separar o acontecimento relatado da avaliação de quem o relata",
+    "conceitos": [
+      "opinião",
+      "fonte",
+      "julgamento"
+    ],
+    "objetos": [
+      "enem-2026-lc-6-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 1"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H22"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "formas de apresentação de diferentes pontos de vista — Separar o acontecimento relatado da avaliação de quem o relata.",
+    "ambiguidades": [
+      "Uma afirmação verificável pode ser falsa"
+    ],
+    "buscas": [
+      "Fato, avaliação e ponto de vista ENEM português",
+      "opinião, fonte, julgamento interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Filosofia — avaliação de inferências"
+    ],
+    "reutilizacao": [
+      "Filosofia — avaliação de inferências como contexto para fato, avaliação e ponto de vista"
+    ]
+  },
+  {
+    "id": "portugues-comparacao",
+    "nome": "Comparação de textos",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-leitura",
+      "nome": "Leitura e interpretação"
+    },
+    "requisitos": [],
+    "ordem": 9,
+    "escopo": "convergência, divergência, síntese",
+    "objetivo": "Confrontar recortes, omissões e posições sobre um mesmo tema",
+    "conceitos": [
+      "convergência",
+      "divergência",
+      "síntese"
+    ],
+    "objetos": [
+      "enem-2026-lc-6-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 1"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H22"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "formas de apresentação de diferentes pontos de vista — Confrontar recortes, omissões e posições sobre um mesmo tema.",
+    "ambiguidades": [
+      "Diferença de enfoque não implica contradição"
+    ],
+    "buscas": [
+      "Comparação de textos ENEM português",
+      "convergência, divergência, síntese interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Filosofia — avaliação de inferências"
+    ],
+    "reutilizacao": [
+      "Filosofia — avaliação de inferências como contexto para comparação de textos"
+    ]
+  },
+  {
+    "id": "portugues-critica",
+    "nome": "Leitura crítica e generalizações",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-leitura",
+      "nome": "Leitura e interpretação"
+    },
+    "requisitos": [
+      "portugues-inferencias"
+    ],
+    "ordem": 10,
+    "escopo": "extrapolação, ressalva, contraexemplo",
+    "objetivo": "Testar cada conclusão contra as evidências e os limites do texto",
+    "conceitos": [
+      "extrapolação",
+      "ressalva",
+      "contraexemplo"
+    ],
+    "objetos": [
+      "enem-2026-lc-5-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 5, segmento 1"
+    },
+    "competencias": [
+      "C1"
+    ],
+    "habilidades": [
+      "H3"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "organização da macroestrutura semântica e a articulação entre idéias e proposições (relações lógicosemânticas) — Testar cada conclusão contra as evidências e os limites do texto.",
+    "ambiguidades": [
+      "Um caso não representa necessariamente o conjunto"
+    ],
+    "buscas": [
+      "Leitura crítica e generalizações ENEM português",
+      "extrapolação, ressalva, contraexemplo interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Filosofia — avaliação de inferências"
+    ],
+    "reutilizacao": [
+      "Filosofia — avaliação de inferências como contexto para leitura crítica e generalizações"
+    ]
+  },
+  {
+    "id": "portugues-generos",
+    "nome": "Gêneros e sequências discursivas",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-sequencias",
+      "nome": "Sequências e gêneros textuais"
+    },
+    "requisitos": [],
+    "ordem": 11,
+    "escopo": "tipo, suporte, esfera social",
+    "objetivo": "Distinguir função social do gênero e sequência dominante",
+    "conceitos": [
+      "tipo",
+      "suporte",
+      "esfera social"
+    ],
+    "objetos": [
+      "enem-2026-lc-1-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 1"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H23"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "modos de organização da composição textual — Distinguir função social do gênero e sequência dominante.",
+    "ambiguidades": [
+      "Um gênero pode combinar vários tipos"
+    ],
+    "buscas": [
+      "Gêneros e sequências discursivas ENEM português",
+      "tipo, suporte, esfera social interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para gêneros e sequências discursivas"
+    ]
+  },
+  {
+    "id": "portugues-narracao",
+    "nome": "Narração e descrição",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-sequencias",
+      "nome": "Sequências e gêneros textuais"
+    },
+    "requisitos": [],
+    "ordem": 12,
+    "escopo": "enredo, tempo, descrição",
+    "objetivo": "Separar avanço da ação e caracterização do cenário",
+    "conceitos": [
+      "enredo",
+      "tempo",
+      "descrição"
+    ],
+    "objetos": [
+      "enem-2026-lc-1-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 1"
+    },
+    "competencias": [
+      "C6"
+    ],
+    "habilidades": [
+      "H18"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "modos de organização da composição textual — Separar avanço da ação e caracterização do cenário.",
+    "ambiguidades": [
+      "A ordem do relato pode inverter a dos fatos"
+    ],
+    "buscas": [
+      "Narração e descrição ENEM português",
+      "enredo, tempo, descrição interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para narração e descrição"
+    ]
+  },
+  {
+    "id": "portugues-exposicao",
+    "nome": "Exposição e explicação",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-sequencias",
+      "nome": "Sequências e gêneros textuais"
+    },
+    "requisitos": [],
+    "ordem": 13,
+    "escopo": "conceito, classificação, explicação",
+    "objetivo": "Reconstruir a passagem de uma definição a um exemplo",
+    "conceitos": [
+      "conceito",
+      "classificação",
+      "explicação"
+    ],
+    "objetos": [
+      "enem-2026-lc-1-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 1"
+    },
+    "competencias": [
+      "C6"
+    ],
+    "habilidades": [
+      "H18"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "modos de organização da composição textual — Reconstruir a passagem de uma definição a um exemplo.",
+    "ambiguidades": [
+      "Explicar um fenômeno não implica defendê-lo"
+    ],
+    "buscas": [
+      "Exposição e explicação ENEM português",
+      "conceito, classificação, explicação interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para exposição e explicação"
+    ]
+  },
+  {
+    "id": "portugues-injuncao",
+    "nome": "Instruções e normas",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-sequencias",
+      "nome": "Sequências e gêneros textuais"
+    },
+    "requisitos": [],
+    "ordem": 14,
+    "escopo": "injunção, obrigação, permissão",
+    "objetivo": "Comparar como manual, receita e regulamento orientam condutas",
+    "conceitos": [
+      "injunção",
+      "obrigação",
+      "permissão"
+    ],
+    "objetos": [
+      "enem-2026-lc-1-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 2"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H23"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "atividades de produção escrita e de leitura de textos gerados nas diferentes esferas sociais - públicas e privadas — Comparar como manual, receita e regulamento orientam condutas.",
+    "ambiguidades": [
+      "Uma ordem pode vir no infinitivo"
+    ],
+    "buscas": [
+      "Instruções e normas ENEM português",
+      "injunção, obrigação, permissão interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para instruções e normas"
+    ]
+  },
+  {
+    "id": "portugues-jornalismo",
+    "nome": "Notícia e reportagem",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-generos",
+      "nome": "Gêneros de circulação social"
+    },
+    "requisitos": [
+      "portugues-generos"
+    ],
+    "ordem": 15,
+    "escopo": "manchete, lide, apuração",
+    "objetivo": "Comparar seleção de fontes e enquadramento do acontecimento",
+    "conceitos": [
+      "manchete",
+      "lide",
+      "apuração"
+    ],
+    "objetos": [
+      "enem-2026-lc-1-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 2"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H22"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "atividades de produção escrita e de leitura de textos gerados nas diferentes esferas sociais - públicas e privadas — Comparar seleção de fontes e enquadramento do acontecimento.",
+    "ambiguidades": [
+      "Impessoalidade não elimina seleção"
+    ],
+    "buscas": [
+      "Notícia e reportagem ENEM português",
+      "manchete, lide, apuração interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para notícia e reportagem"
+    ]
+  },
+  {
+    "id": "portugues-opiniao",
+    "nome": "Editorial, artigo e resenha",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-generos",
+      "nome": "Gêneros de circulação social"
+    },
+    "requisitos": [
+      "portugues-fato"
+    ],
+    "ordem": 16,
+    "escopo": "autoria, crítica, argumento",
+    "objetivo": "Reconhecer a voz institucional, a posição assinada e a avaliação de obra",
+    "conceitos": [
+      "autoria",
+      "crítica",
+      "argumento"
+    ],
+    "objetos": [
+      "enem-2026-lc-6-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 1"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H22"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "formas de apresentação de diferentes pontos de vista — Reconhecer a voz institucional, a posição assinada e a avaliação de obra.",
+    "ambiguidades": [
+      "Resenha não é mero resumo"
+    ],
+    "buscas": [
+      "Editorial, artigo e resenha ENEM português",
+      "autoria, crítica, argumento interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para editorial, artigo e resenha"
+    ]
+  },
+  {
+    "id": "portugues-participacao",
+    "nome": "Cartas e manifestações públicas",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-generos",
+      "nome": "Gêneros de circulação social"
+    },
+    "requisitos": [],
+    "ordem": 17,
+    "escopo": "interlocução, reivindicação, adesão",
+    "objetivo": "Comparar pedidos e destinatários em cartas abertas, manifestos e abaixo-assinados",
+    "conceitos": [
+      "interlocução",
+      "reivindicação",
+      "adesão"
+    ],
+    "objetos": [
+      "enem-2026-lc-6-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 3"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H23"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "papéis sociais e comunicativos dos interlocutores, relação entre usos e propósitos comunicativos, função sociocomunicativa do gênero, aspectos da dimensão espaçotemporal em que se produz o texto — Comparar pedidos e destinatários em cartas abertas, manifestos e abaixo-assinados.",
+    "ambiguidades": [
+      "O destinatário nomeado pode não ser o único"
+    ],
+    "buscas": [
+      "Cartas e manifestações públicas ENEM português",
+      "interlocução, reivindicação, adesão interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para cartas e manifestações públicas"
+    ]
+  },
+  {
+    "id": "portugues-ciencia",
+    "nome": "Divulgação científica e verbetes",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-generos",
+      "nome": "Gêneros de circulação social"
+    },
+    "requisitos": [],
+    "ordem": 18,
+    "escopo": "termo técnico, definição, analogia",
+    "objetivo": "Analisar a adaptação de um artigo para leitores não especializados",
+    "conceitos": [
+      "termo técnico",
+      "definição",
+      "analogia"
+    ],
+    "objetos": [
+      "enem-2026-lc-1-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 2"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H23"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "atividades de produção escrita e de leitura de textos gerados nas diferentes esferas sociais - públicas e privadas — Analisar a adaptação de um artigo para leitores não especializados.",
+    "ambiguidades": [
+      "Simplificar não autoriza suprimir incertezas"
+    ],
+    "buscas": [
+      "Divulgação científica e verbetes ENEM português",
+      "termo técnico, definição, analogia interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para divulgação científica e verbetes"
+    ]
+  },
+  {
+    "id": "portugues-memoria",
+    "nome": "Biografia, diário e crônica",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-generos",
+      "nome": "Gêneros de circulação social"
+    },
+    "requisitos": [],
+    "ordem": 19,
+    "escopo": "autobiografia, perspectiva, recorte",
+    "objetivo": "Comparar a construção da memória no relato pessoal e na narrativa cotidiana",
+    "conceitos": [
+      "autobiografia",
+      "perspectiva",
+      "recorte"
+    ],
+    "objetos": [
+      "enem-2026-lc-1-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 2"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H22"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "atividades de produção escrita e de leitura de textos gerados nas diferentes esferas sociais - públicas e privadas — Comparar a construção da memória no relato pessoal e na narrativa cotidiana.",
+    "ambiguidades": [
+      "Narrador não se identifica automaticamente com autor"
+    ],
+    "buscas": [
+      "Biografia, diário e crônica ENEM português",
+      "autobiografia, perspectiva, recorte interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para biografia, diário e crônica"
+    ]
+  },
+  {
+    "id": "portugues-referencia",
+    "nome": "Coesão referencial",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-coesao",
+      "nome": "Coesão e coerência"
+    },
+    "requisitos": [],
+    "ordem": 20,
+    "escopo": "anáfora, catáfora, elipse",
+    "objetivo": "Localizar antecedentes e antecipações em cadeias pronominais",
+    "conceitos": [
+      "anáfora",
+      "catáfora",
+      "elipse"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 2"
+    },
+    "competencias": [
+      "C6"
+    ],
+    "habilidades": [
+      "H18"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "uso dos recursos linguísticos em processo de coesão textual: elementos de articulação das sequências dos textos ou à construção da micro estrutura do texto — Localizar antecedentes e antecipações em cadeias pronominais.",
+    "ambiguidades": [
+      "Dois referentes possíveis podem gerar ambiguidade"
+    ],
+    "buscas": [
+      "Coesão referencial ENEM português",
+      "anáfora, catáfora, elipse interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para coesão referencial"
+    ]
+  },
+  {
+    "id": "portugues-lexical",
+    "nome": "Coesão lexical",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-coesao",
+      "nome": "Coesão e coerência"
+    },
+    "requisitos": [],
+    "ordem": 21,
+    "escopo": "reiteração, sinonímia, hiperônimo, hipônimo",
+    "objetivo": "Reconstruir uma cadeia de nomes e substituições",
+    "conceitos": [
+      "reiteração",
+      "sinonímia",
+      "hiperônimo",
+      "hipônimo"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 2"
+    },
+    "competencias": [
+      "C6"
+    ],
+    "habilidades": [
+      "H18"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em processo de coesão textual: elementos de articulação das sequências dos textos ou à construção da micro estrutura do texto — Reconstruir uma cadeia de nomes e substituições.",
+    "ambiguidades": [
+      "Um termo mais geral pode apagar distinções"
+    ],
+    "buscas": [
+      "Coesão lexical ENEM português",
+      "reiteração, sinonímia, hiperônimo, hipônimo interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para coesão lexical"
+    ]
+  },
+  {
+    "id": "portugues-conectores",
+    "nome": "Coesão sequencial e conectivos",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-coesao",
+      "nome": "Coesão e coerência"
+    },
+    "requisitos": [],
+    "ordem": 22,
+    "escopo": "causa, consequência, concessão, condição",
+    "objetivo": "Substituir conectores e testar se a relação de sentido se mantém",
+    "conceitos": [
+      "causa",
+      "consequência",
+      "concessão",
+      "condição"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 2"
+    },
+    "competencias": [
+      "C6"
+    ],
+    "habilidades": [
+      "H18"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "uso dos recursos linguísticos em processo de coesão textual: elementos de articulação das sequências dos textos ou à construção da micro estrutura do texto — Substituir conectores e testar se a relação de sentido se mantém.",
+    "ambiguidades": [
+      "Sequência temporal não prova causalidade"
+    ],
+    "buscas": [
+      "Coesão sequencial e conectivos ENEM português",
+      "causa, consequência, concessão, condição interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para coesão sequencial e conectivos"
+    ]
+  },
+  {
+    "id": "portugues-progressao",
+    "nome": "Progressão temática",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-coesao",
+      "nome": "Coesão e coerência"
+    },
+    "requisitos": [
+      "portugues-tema"
+    ],
+    "ordem": 23,
+    "escopo": "tema, informação nova, continuidade",
+    "objetivo": "Mapear o que cada parágrafo retoma e acrescenta",
+    "conceitos": [
+      "tema",
+      "informação nova",
+      "continuidade"
+    ],
+    "objetos": [
+      "enem-2026-lc-6-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 2"
+    },
+    "competencias": [
+      "C6"
+    ],
+    "habilidades": [
+      "H18"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "organização e progressão textual — Mapear o que cada parágrafo retoma e acrescenta.",
+    "ambiguidades": [
+      "Repetição pode assegurar continuidade"
+    ],
+    "buscas": [
+      "Progressão temática ENEM português",
+      "tema, informação nova, continuidade interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para progressão temática"
+    ]
+  },
+  {
+    "id": "portugues-coerencia",
+    "nome": "Coerência textual",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-coesao",
+      "nome": "Coesão e coerência"
+    },
+    "requisitos": [
+      "portugues-conectores"
+    ],
+    "ordem": 24,
+    "escopo": "não contradição, coerência interna e externa",
+    "objetivo": "Testar pertinência e compatibilidade das proposições no universo do texto",
+    "conceitos": [
+      "não contradição",
+      "coerência interna e externa"
+    ],
+    "objetos": [
+      "enem-2026-lc-5-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 5, segmento 1"
+    },
+    "competencias": [
+      "C6"
+    ],
+    "habilidades": [
+      "H18"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "organização da macroestrutura semântica e a articulação entre idéias e proposições (relações lógicosemânticas) — Testar pertinência e compatibilidade das proposições no universo do texto.",
+    "ambiguidades": [
+      "Ficção pode estabelecer regras próprias"
+    ],
+    "buscas": [
+      "Coerência textual ENEM português",
+      "não contradição, coerência interna e externa interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para coerência textual"
+    ]
+  },
+  {
+    "id": "portugues-sentido",
+    "nome": "Escolha lexical e conotação",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-sentidos",
+      "nome": "Sentidos em contexto"
+    },
+    "requisitos": [],
+    "ordem": 25,
+    "escopo": "denotação, conotação, antonímia, campo semântico",
+    "objetivo": "Comparar valores afetivos de palavras próximas em uma manchete",
+    "conceitos": [
+      "denotação",
+      "conotação",
+      "antonímia",
+      "campo semântico"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H22"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Comparar valores afetivos de palavras próximas em uma manchete.",
+    "ambiguidades": [
+      "Sinônimos raramente são intercambiáveis em todo contexto"
+    ],
+    "buscas": [
+      "Escolha lexical e conotação ENEM português",
+      "denotação, conotação, antonímia, campo semântico interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para escolha lexical e conotação"
+    ]
+  },
+  {
+    "id": "portugues-ambiguidade",
+    "nome": "Polissemia e duplo sentido",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-sentidos",
+      "nome": "Sentidos em contexto"
+    },
+    "requisitos": [],
+    "ordem": 26,
+    "escopo": "polissemia, homonímia, paronímia",
+    "objetivo": "Demonstrar duas leituras possíveis e localizar o gatilho lexical",
+    "conceitos": [
+      "polissemia",
+      "homonímia",
+      "paronímia"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C1"
+    ],
+    "habilidades": [
+      "H1"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Demonstrar duas leituras possíveis e localizar o gatilho lexical.",
+    "ambiguidades": [
+      "Semelhança sonora não basta para produzir ambiguidade"
+    ],
+    "buscas": [
+      "Polissemia e duplo sentido ENEM português",
+      "polissemia, homonímia, paronímia interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para polissemia e duplo sentido"
+    ]
+  },
+  {
+    "id": "portugues-ironia",
+    "nome": "Ironia e humor",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-sentidos",
+      "nome": "Sentidos em contexto"
+    },
+    "requisitos": [
+      "portugues-inferencias"
+    ],
+    "ordem": 27,
+    "escopo": "ironia, sarcasmo, quebra de expectativa",
+    "objetivo": "Identificar a tensão entre o sentido literal e a posição sugerida",
+    "conceitos": [
+      "ironia",
+      "sarcasmo",
+      "quebra de expectativa"
+    ],
+    "objetos": [
+      "enem-2026-lc-6-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 1"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H22"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "formas de apresentação de diferentes pontos de vista — Identificar a tensão entre o sentido literal e a posição sugerida.",
+    "ambiguidades": [
+      "Nem todo humor é irônico"
+    ],
+    "buscas": [
+      "Ironia e humor ENEM português",
+      "ironia, sarcasmo, quebra de expectativa interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para ironia e humor"
+    ]
+  },
+  {
+    "id": "portugues-deixis",
+    "nome": "Referências pessoais, temporais e espaciais",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-sentidos",
+      "nome": "Sentidos em contexto"
+    },
+    "requisitos": [],
+    "ordem": 28,
+    "escopo": "dêixis, pessoa, tempo, espaço",
+    "objetivo": "Reconstituir quem diz aqui e agora ao mudar a situação de fala",
+    "conceitos": [
+      "dêixis",
+      "pessoa",
+      "tempo",
+      "espaço"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H23"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Reconstituir quem diz aqui e agora ao mudar a situação de fala.",
+    "ambiguidades": [
+      "O centro de referência muda na fala citada"
+    ],
+    "buscas": [
+      "Referências pessoais, temporais e espaciais ENEM português",
+      "dêixis, pessoa, tempo, espaço interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para referências pessoais, temporais e espaciais"
+    ]
+  },
+  {
+    "id": "portugues-atos",
+    "nome": "Atos de fala e implícitos",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-sentidos",
+      "nome": "Sentidos em contexto"
+    },
+    "requisitos": [],
+    "ordem": 29,
+    "escopo": "ato indireto, intenção, polidez",
+    "objetivo": "Inferir se uma pergunta funciona como pedido ou crítica",
+    "conceitos": [
+      "ato indireto",
+      "intenção",
+      "polidez"
+    ],
+    "objetos": [
+      "enem-2026-lc-6-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 3"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H23"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "papéis sociais e comunicativos dos interlocutores, relação entre usos e propósitos comunicativos, função sociocomunicativa do gênero, aspectos da dimensão espaçotemporal em que se produz o texto — Inferir se uma pergunta funciona como pedido ou crítica.",
+    "ambiguidades": [
+      "A forma interrogativa admite várias funções"
+    ],
+    "buscas": [
+      "Atos de fala e implícitos ENEM português",
+      "ato indireto, intenção, polidez interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para atos de fala e implícitos"
+    ]
+  },
+  {
+    "id": "portugues-imagens",
+    "nome": "Imagens e figuras de sentido",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-expressividade",
+      "nome": "Expressividade e diálogo entre textos"
+    },
+    "requisitos": [],
+    "ordem": 30,
+    "escopo": "metáfora, comparação, metonímia, sinestesia, personificação",
+    "objetivo": "Relacionar imagens de época ao contexto social de um poema",
+    "conceitos": [
+      "metáfora",
+      "comparação",
+      "metonímia",
+      "sinestesia",
+      "personificação"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-7"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 7"
+    },
+    "competencias": [
+      "C5"
+    ],
+    "habilidades": [
+      "H15"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "articulações entre os recursos expressivos e estruturais do texto literário e o processo social relacionado ao momento de sua produção — Relacionar imagens de época ao contexto social de um poema.",
+    "ambiguidades": [
+      "A figura não dispensa contexto histórico"
+    ],
+    "buscas": [
+      "Imagens e figuras de sentido ENEM português",
+      "metáfora, comparação, metonímia, sinestesia, personificação interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Literatura — construção estética"
+    ],
+    "reutilizacao": [
+      "Literatura — construção estética como contexto para imagens e figuras de sentido"
+    ]
+  },
+  {
+    "id": "portugues-contraste",
+    "nome": "Contraste e intensidade",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-expressividade",
+      "nome": "Expressividade e diálogo entre textos"
+    },
+    "requisitos": [],
+    "ordem": 31,
+    "escopo": "antítese, paradoxo, hipérbole, eufemismo, gradação",
+    "objetivo": "Explicar o efeito de oposição ou atenuação numa passagem",
+    "conceitos": [
+      "antítese",
+      "paradoxo",
+      "hipérbole",
+      "eufemismo",
+      "gradação"
+    ],
+    "objetos": [
+      "enem-2026-lc-5-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 5, segmento 1"
+    },
+    "competencias": [
+      "C1"
+    ],
+    "habilidades": [
+      "H1"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "organização da macroestrutura semântica e a articulação entre idéias e proposições (relações lógicosemânticas) — Explicar o efeito de oposição ou atenuação numa passagem.",
+    "ambiguidades": [
+      "Paradoxo aparente pode ser interpretável"
+    ],
+    "buscas": [
+      "Contraste e intensidade ENEM português",
+      "antítese, paradoxo, hipérbole, eufemismo, gradação interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Literatura — construção estética"
+    ],
+    "reutilizacao": [
+      "Literatura — construção estética como contexto para contraste e intensidade"
+    ]
+  },
+  {
+    "id": "portugues-repeticao",
+    "nome": "Repetição, inversão e omissão",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-expressividade",
+      "nome": "Expressividade e diálogo entre textos"
+    },
+    "requisitos": [],
+    "ordem": 32,
+    "escopo": "anáfora retórica, zeugma, hipérbato, assíndeto, polissíndeto",
+    "objetivo": "Comparar versões com e sem repetição de estruturas",
+    "conceitos": [
+      "anáfora retórica",
+      "zeugma",
+      "hipérbato",
+      "assíndeto",
+      "polissíndeto"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 2"
+    },
+    "competencias": [
+      "C6"
+    ],
+    "habilidades": [
+      "H18"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em processo de coesão textual: elementos de articulação das sequências dos textos ou à construção da micro estrutura do texto — Comparar versões com e sem repetição de estruturas.",
+    "ambiguidades": [
+      "Anáfora retórica difere de retomada referencial"
+    ],
+    "buscas": [
+      "Repetição, inversão e omissão ENEM português",
+      "anáfora retórica, zeugma, hipérbato, assíndeto, polissíndeto interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Literatura — construção estética"
+    ],
+    "reutilizacao": [
+      "Literatura — construção estética como contexto para repetição, inversão e omissão"
+    ]
+  },
+  {
+    "id": "portugues-som",
+    "nome": "Ritmo e expressividade sonora",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-expressividade",
+      "nome": "Expressividade e diálogo entre textos"
+    },
+    "requisitos": [],
+    "ordem": 33,
+    "escopo": "rima, ritmo, aliteração, assonância, onomatopeia",
+    "objetivo": "Ler em voz alta e relacionar recorrências sonoras ao efeito do verso",
+    "conceitos": [
+      "rima",
+      "ritmo",
+      "aliteração",
+      "assonância",
+      "onomatopeia"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 6"
+    },
+    "competencias": [
+      "C5"
+    ],
+    "habilidades": [
+      "H16"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "associações entre concepções artísticas e procedimentos de construção do texto literário em seus gêneros (épico/narrativo, lírico e dramático) e formas diversas — Ler em voz alta e relacionar recorrências sonoras ao efeito do verso.",
+    "ambiguidades": [
+      "Letra e fonema não coincidem sempre"
+    ],
+    "buscas": [
+      "Ritmo e expressividade sonora ENEM português",
+      "rima, ritmo, aliteração, assonância, onomatopeia interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Literatura — construção estética"
+    ],
+    "reutilizacao": [
+      "Literatura — construção estética como contexto para ritmo e expressividade sonora"
+    ]
+  },
+  {
+    "id": "portugues-intertexto",
+    "nome": "Intertextualidade e releitura",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-expressividade",
+      "nome": "Expressividade e diálogo entre textos"
+    },
+    "requisitos": [],
+    "ordem": 34,
+    "escopo": "alusão, citação, epígrafe, paráfrase, paródia",
+    "objetivo": "Comparar uma obra e sua retomada em outra linguagem",
+    "conceitos": [
+      "alusão",
+      "citação",
+      "epígrafe",
+      "paráfrase",
+      "paródia"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-9"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 9"
+    },
+    "competencias": [
+      "C5"
+    ],
+    "habilidades": [
+      "H16"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "relações entre literatura, outras artes e outros saberes — Comparar uma obra e sua retomada em outra linguagem.",
+    "ambiguidades": [
+      "Semelhança temática não prova alusão"
+    ],
+    "buscas": [
+      "Intertextualidade e releitura ENEM português",
+      "alusão, citação, epígrafe, paráfrase, paródia interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Literatura — construção estética"
+    ],
+    "reutilizacao": [
+      "Literatura — construção estética como contexto para intertextualidade e releitura"
+    ]
+  },
+  {
+    "id": "portugues-tese",
+    "nome": "Tese, argumento e conclusão",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-argumentos",
+      "nome": "Argumentação e discurso"
+    },
+    "requisitos": [],
+    "ordem": 35,
+    "escopo": "premissa, tese, conclusão",
+    "objetivo": "Reconstruir a passagem das razões à posição defendida",
+    "conceitos": [
+      "premissa",
+      "tese",
+      "conclusão"
+    ],
+    "objetos": [
+      "enem-2026-lc-6-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 2"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H24"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "organização e progressão textual — Reconstruir a passagem das razões à posição defendida.",
+    "ambiguidades": [
+      "A tese pode estar implícita"
+    ],
+    "buscas": [
+      "Tese, argumento e conclusão ENEM português",
+      "premissa, tese, conclusão interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Filosofia — justificação"
+    ],
+    "reutilizacao": [
+      "Filosofia — justificação como contexto para tese, argumento e conclusão"
+    ]
+  },
+  {
+    "id": "portugues-evidencia",
+    "nome": "Evidências e estratégias argumentativas",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-argumentos",
+      "nome": "Argumentação e discurso"
+    },
+    "requisitos": [
+      "portugues-tese"
+    ],
+    "pai": "portugues-tese",
+    "ordem": 36,
+    "escopo": "autoridade, analogia, estatística, falácia",
+    "objetivo": "Avaliar a pertinência de exemplos, dados e fontes para sustentar a tese",
+    "conceitos": [
+      "autoridade",
+      "analogia",
+      "estatística",
+      "falácia"
+    ],
+    "objetos": [
+      "enem-2026-lc-6-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 2"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H24"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "organização e progressão textual — Avaliar a pertinência de exemplos, dados e fontes para sustentar a tese.",
+    "ambiguidades": [
+      "Prestígio não garante pertinência"
+    ],
+    "buscas": [
+      "Evidências e estratégias argumentativas ENEM português",
+      "autoridade, analogia, estatística, falácia interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Filosofia — justificação"
+    ],
+    "reutilizacao": [
+      "Filosofia — justificação como contexto para evidências e estratégias argumentativas"
+    ]
+  },
+  {
+    "id": "portugues-refutacao",
+    "nome": "Contra-argumentação e refutação",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-argumentos",
+      "nome": "Argumentação e discurso"
+    },
+    "requisitos": [
+      "portugues-tese"
+    ],
+    "pai": "portugues-tese",
+    "ordem": 37,
+    "escopo": "concessão, objeção, réplica",
+    "objetivo": "Distinguir a objeção citada da resposta do autor",
+    "conceitos": [
+      "concessão",
+      "objeção",
+      "réplica"
+    ],
+    "objetos": [
+      "enem-2026-lc-6-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 1"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H22"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "formas de apresentação de diferentes pontos de vista — Distinguir a objeção citada da resposta do autor.",
+    "ambiguidades": [
+      "Citar não é aderir"
+    ],
+    "buscas": [
+      "Contra-argumentação e refutação ENEM português",
+      "concessão, objeção, réplica interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Filosofia — justificação"
+    ],
+    "reutilizacao": [
+      "Filosofia — justificação como contexto para contra-argumentação e refutação"
+    ]
+  },
+  {
+    "id": "portugues-persuasao",
+    "nome": "Persuasão e apelos emocionais",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-argumentos",
+      "nome": "Argumentação e discurso"
+    },
+    "requisitos": [],
+    "ordem": 38,
+    "escopo": "apelo, convencimento, imagem social",
+    "objetivo": "Relacionar medo, sedução ou intimidação ao público visado",
+    "conceitos": [
+      "apelo",
+      "convencimento",
+      "imagem social"
+    ],
+    "objetos": [
+      "enem-2026-lc-6-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 3"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H24"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "papéis sociais e comunicativos dos interlocutores, relação entre usos e propósitos comunicativos, função sociocomunicativa do gênero, aspectos da dimensão espaçotemporal em que se produz o texto — Relacionar medo, sedução ou intimidação ao público visado.",
+    "ambiguidades": [
+      "Reconhecer estratégia não prova eficácia"
+    ],
+    "buscas": [
+      "Persuasão e apelos emocionais ENEM português",
+      "apelo, convencimento, imagem social interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Filosofia — justificação"
+    ],
+    "reutilizacao": [
+      "Filosofia — justificação como contexto para persuasão e apelos emocionais"
+    ]
+  },
+  {
+    "id": "portugues-operadores",
+    "nome": "Operadores argumentativos",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-argumentos",
+      "nome": "Argumentação e discurso"
+    },
+    "requisitos": [],
+    "ordem": 39,
+    "escopo": "escala, restrição, inclusão",
+    "objetivo": "Comparar a orientação de até, apenas e mesmo em conclusões",
+    "conceitos": [
+      "escala",
+      "restrição",
+      "inclusão"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 2"
+    },
+    "competencias": [
+      "C6"
+    ],
+    "habilidades": [
+      "H18"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em processo de coesão textual: elementos de articulação das sequências dos textos ou à construção da micro estrutura do texto — Comparar a orientação de até, apenas e mesmo em conclusões.",
+    "ambiguidades": [
+      "A mesma palavra pode marcar tempo"
+    ],
+    "buscas": [
+      "Operadores argumentativos ENEM português",
+      "escala, restrição, inclusão interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Filosofia — justificação"
+    ],
+    "reutilizacao": [
+      "Filosofia — justificação como contexto para operadores argumentativos"
+    ]
+  },
+  {
+    "id": "portugues-modalizacao",
+    "nome": "Modalização e posicionamento",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-argumentos",
+      "nome": "Argumentação e discurso"
+    },
+    "requisitos": [],
+    "ordem": 40,
+    "escopo": "modalizador, avaliação, compromisso",
+    "objetivo": "Graduar certeza, possibilidade e obrigação em versões da mesma afirmação",
+    "conceitos": [
+      "modalizador",
+      "avaliação",
+      "compromisso"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H22"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Graduar certeza, possibilidade e obrigação em versões da mesma afirmação.",
+    "ambiguidades": [
+      "Dever pode indicar probabilidade"
+    ],
+    "buscas": [
+      "Modalização e posicionamento ENEM português",
+      "modalizador, avaliação, compromisso interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Filosofia — justificação"
+    ],
+    "reutilizacao": [
+      "Filosofia — justificação como contexto para modalização e posicionamento"
+    ]
+  },
+  {
+    "id": "portugues-vozes",
+    "nome": "Vozes narrativas e discurso relatado",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-argumentos",
+      "nome": "Argumentação e discurso"
+    },
+    "requisitos": [],
+    "ordem": 41,
+    "escopo": "direto, indireto, indireto livre, polifonia",
+    "objetivo": "Localizar a voz da personagem e a do narrador em trechos de ficção",
+    "conceitos": [
+      "direto",
+      "indireto",
+      "indireto livre",
+      "polifonia"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 6"
+    },
+    "competencias": [
+      "C5"
+    ],
+    "habilidades": [
+      "H16"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "associações entre concepções artísticas e procedimentos de construção do texto literário em seus gêneros (épico/narrativo, lírico e dramático) e formas diversas — Localizar a voz da personagem e a do narrador em trechos de ficção.",
+    "ambiguidades": [
+      "A fusão de vozes pode ser intencional"
+    ],
+    "buscas": [
+      "Vozes narrativas e discurso relatado ENEM português",
+      "direto, indireto, indireto livre, polifonia interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Filosofia — justificação"
+    ],
+    "reutilizacao": [
+      "Filosofia — justificação como contexto para vozes narrativas e discurso relatado"
+    ]
+  },
+  {
+    "id": "portugues-variacao",
+    "nome": "Variação regional, histórica e social",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-variacao",
+      "nome": "Variação e patrimônio linguístico"
+    },
+    "requisitos": [],
+    "ordem": 42,
+    "escopo": "léxico, pronúncia, mudança linguística",
+    "objetivo": "Identificar marcas de tempo, região e grupos de falantes",
+    "conceitos": [
+      "léxico",
+      "pronúncia",
+      "mudança linguística"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C8"
+    ],
+    "habilidades": [
+      "H25"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Identificar marcas de tempo, região e grupos de falantes.",
+    "ambiguidades": [
+      "Um traço isolado não identifica a origem do falante"
+    ],
+    "buscas": [
+      "Variação regional, histórica e social ENEM português",
+      "léxico, pronúncia, mudança linguística interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "História — identidade e memória"
+    ],
+    "reutilizacao": [
+      "História — identidade e memória como contexto para variação regional, histórica e social"
+    ]
+  },
+  {
+    "id": "portugues-registro",
+    "nome": "Registro e adequação linguística",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-variacao",
+      "nome": "Variação e patrimônio linguístico"
+    },
+    "requisitos": [],
+    "ordem": 43,
+    "escopo": "formalidade, situação, oralidade",
+    "objetivo": "Reformular uma mensagem para interlocutores e meios distintos",
+    "conceitos": [
+      "formalidade",
+      "situação",
+      "oralidade"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C8"
+    ],
+    "habilidades": [
+      "H26"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Reformular uma mensagem para interlocutores e meios distintos.",
+    "ambiguidades": [
+      "Fala não equivale a informalidade"
+    ],
+    "buscas": [
+      "Registro e adequação linguística ENEM português",
+      "formalidade, situação, oralidade interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "História — identidade e memória"
+    ],
+    "reutilizacao": [
+      "História — identidade e memória como contexto para registro e adequação linguística"
+    ]
+  },
+  {
+    "id": "portugues-norma",
+    "nome": "Norma-padrão e usos cultos",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-variacao",
+      "nome": "Variação e patrimônio linguístico"
+    },
+    "requisitos": [
+      "portugues-registro"
+    ],
+    "ordem": 44,
+    "escopo": "padrão, variedade, convenção",
+    "objetivo": "Comparar prescrição, escrita monitorada e usos cultos reais",
+    "conceitos": [
+      "padrão",
+      "variedade",
+      "convenção"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C8"
+    ],
+    "habilidades": [
+      "H27"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Comparar prescrição, escrita monitorada e usos cultos reais.",
+    "ambiguidades": [
+      "Uso culto também varia"
+    ],
+    "buscas": [
+      "Norma-padrão e usos cultos ENEM português",
+      "padrão, variedade, convenção interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "História — identidade e memória"
+    ],
+    "reutilizacao": [
+      "História — identidade e memória como contexto para norma-padrão e usos cultos"
+    ]
+  },
+  {
+    "id": "portugues-preconceito",
+    "nome": "Preconceito linguístico e identidade",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-variacao",
+      "nome": "Variação e patrimônio linguístico"
+    },
+    "requisitos": [
+      "portugues-variacao"
+    ],
+    "ordem": 45,
+    "escopo": "estigma, prestígio, variedade popular",
+    "objetivo": "Analisar como julgamentos sobre fala atingem grupos sociais",
+    "conceitos": [
+      "estigma",
+      "prestígio",
+      "variedade popular"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C8"
+    ],
+    "habilidades": [
+      "H26"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Analisar como julgamentos sobre fala atingem grupos sociais.",
+    "ambiguidades": [
+      "Adequação não estabelece superioridade entre variedades"
+    ],
+    "buscas": [
+      "Preconceito linguístico e identidade ENEM português",
+      "estigma, prestígio, variedade popular interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "História — identidade e memória"
+    ],
+    "reutilizacao": [
+      "História — identidade e memória como contexto para preconceito linguístico e identidade"
+    ]
+  },
+  {
+    "id": "portugues-patrimonio",
+    "nome": "Português brasileiro e patrimônio linguístico",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-variacao",
+      "nome": "Variação e patrimônio linguístico"
+    },
+    "requisitos": [],
+    "ordem": 46,
+    "escopo": "contato, empréstimo, diversidade linguística",
+    "objetivo": "Relacionar memória coletiva e contato com línguas indígenas e africanas",
+    "conceitos": [
+      "contato",
+      "empréstimo",
+      "diversidade linguística"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C6"
+    ],
+    "habilidades": [
+      "H20"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Relacionar memória coletiva e contato com línguas indígenas e africanas.",
+    "ambiguidades": [
+      "Línguas indígenas atuais não são variedades do português"
+    ],
+    "buscas": [
+      "Português brasileiro e patrimônio linguístico ENEM português",
+      "contato, empréstimo, diversidade linguística interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "História — identidade e memória"
+    ],
+    "reutilizacao": [
+      "História — identidade e memória como contexto para português brasileiro e patrimônio linguístico"
+    ]
+  },
+  {
+    "id": "portugues-formacao",
+    "nome": "Formação de palavras e inovação lexical",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-palavras",
+      "nome": "Palavras em uso"
+    },
+    "requisitos": [],
+    "ordem": 47,
+    "escopo": "derivação, composição, estrangeirismo",
+    "objetivo": "Interpretar neologismos e empréstimos em diferentes grupos",
+    "conceitos": [
+      "derivação",
+      "composição",
+      "estrangeirismo"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C8"
+    ],
+    "habilidades": [
+      "H25"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Interpretar neologismos e empréstimos em diferentes grupos.",
+    "ambiguidades": [
+      "Termo novo não é necessariamente erro"
+    ],
+    "buscas": [
+      "Formação de palavras e inovação lexical ENEM português",
+      "derivação, composição, estrangeirismo interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para formação de palavras e inovação lexical"
+    ]
+  },
+  {
+    "id": "portugues-nomes",
+    "nome": "Classes nominais e determinação",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-palavras",
+      "nome": "Palavras em uso"
+    },
+    "requisitos": [],
+    "ordem": 48,
+    "escopo": "determinação, qualificação, flexão",
+    "objetivo": "Comparar efeitos de substantivos, adjetivos, artigos e numerais sobre a referência",
+    "conceitos": [
+      "determinação",
+      "qualificação",
+      "flexão"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H22"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Comparar efeitos de substantivos, adjetivos, artigos e numerais sobre a referência.",
+    "ambiguidades": [
+      "A classe depende do emprego"
+    ],
+    "buscas": [
+      "Classes nominais e determinação ENEM português",
+      "determinação, qualificação, flexão interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para classes nominais e determinação"
+    ]
+  },
+  {
+    "id": "portugues-verbos",
+    "nome": "Tempos, modos e aspecto verbal",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-palavras",
+      "nome": "Palavras em uso"
+    },
+    "requisitos": [],
+    "ordem": 49,
+    "escopo": "tempo, modo, aspecto, locução",
+    "objetivo": "Reconstruir duração e sequência de eventos a partir das formas verbais",
+    "conceitos": [
+      "tempo",
+      "modo",
+      "aspecto",
+      "locução"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C6"
+    ],
+    "habilidades": [
+      "H18"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Reconstruir duração e sequência de eventos a partir das formas verbais.",
+    "ambiguidades": [
+      "Presente pode narrar fato passado"
+    ],
+    "buscas": [
+      "Tempos, modos e aspecto verbal ENEM português",
+      "tempo, modo, aspecto, locução interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para tempos, modos e aspecto verbal"
+    ]
+  },
+  {
+    "id": "portugues-modificadores",
+    "nome": "Advérbios, interjeições e locuções",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-palavras",
+      "nome": "Palavras em uso"
+    },
+    "requisitos": [],
+    "ordem": 50,
+    "escopo": "escopo, intensidade, atitude",
+    "objetivo": "Localizar marcas de avaliação e intensidade na fala",
+    "conceitos": [
+      "escopo",
+      "intensidade",
+      "atitude"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H22"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Localizar marcas de avaliação e intensidade na fala.",
+    "ambiguidades": [
+      "A posição do advérbio altera o alcance"
+    ],
+    "buscas": [
+      "Advérbios, interjeições e locuções ENEM português",
+      "escopo, intensidade, atitude interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para advérbios, interjeições e locuções"
+    ]
+  },
+  {
+    "id": "portugues-oracao",
+    "nome": "Frase, oração e período",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-sintaxe",
+      "nome": "Sintaxe e organização textual"
+    },
+    "requisitos": [],
+    "ordem": 51,
+    "escopo": "sujeito, predicado, oração sem sujeito",
+    "objetivo": "Delimitar predicações e identificar de quem se fala",
+    "conceitos": [
+      "sujeito",
+      "predicado",
+      "oração sem sujeito"
+    ],
+    "objetos": [
+      "enem-2026-lc-5-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 5, segmento 1"
+    },
+    "competencias": [
+      "C6"
+    ],
+    "habilidades": [
+      "H18"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "organização da macroestrutura semântica e a articulação entre idéias e proposições (relações lógicosemânticas) — Delimitar predicações e identificar de quem se fala.",
+    "ambiguidades": [
+      "Sujeito não é sempre agente"
+    ],
+    "buscas": [
+      "Frase, oração e período ENEM português",
+      "sujeito, predicado, oração sem sujeito interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para frase, oração e período"
+    ]
+  },
+  {
+    "id": "portugues-termos",
+    "nome": "Complementos e modificadores",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-sintaxe",
+      "nome": "Sintaxe e organização textual"
+    },
+    "requisitos": [
+      "portugues-oracao"
+    ],
+    "ordem": 52,
+    "escopo": "transitividade, complemento nominal, adjunto, predicativo",
+    "objetivo": "Comparar o papel de termos exigidos e informações acrescentadas",
+    "conceitos": [
+      "transitividade",
+      "complemento nominal",
+      "adjunto",
+      "predicativo"
+    ],
+    "objetos": [
+      "enem-2026-lc-5-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 5, segmento 1"
+    },
+    "competencias": [
+      "C6"
+    ],
+    "habilidades": [
+      "H18"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "organização da macroestrutura semântica e a articulação entre idéias e proposições (relações lógicosemânticas) — Comparar o papel de termos exigidos e informações acrescentadas.",
+    "ambiguidades": [
+      "Posição não determina função"
+    ],
+    "buscas": [
+      "Complementos e modificadores ENEM português",
+      "transitividade, complemento nominal, adjunto, predicativo interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para complementos e modificadores"
+    ]
+  },
+  {
+    "id": "portugues-vozes-verbais",
+    "nome": "Voz verbal e apagamento do agente",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-sintaxe",
+      "nome": "Sintaxe e organização textual"
+    },
+    "requisitos": [],
+    "ordem": 53,
+    "escopo": "agente da passiva, impessoalidade, foco",
+    "objetivo": "Comparar versões ativa e passiva de uma notícia",
+    "conceitos": [
+      "agente da passiva",
+      "impessoalidade",
+      "foco"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H22"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Comparar versões ativa e passiva de uma notícia.",
+    "ambiguidades": [
+      "Ocultar o agente não implica intenção comprovada"
+    ],
+    "buscas": [
+      "Voz verbal e apagamento do agente ENEM português",
+      "agente da passiva, impessoalidade, foco interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para voz verbal e apagamento do agente"
+    ]
+  },
+  {
+    "id": "portugues-periodo",
+    "nome": "Coordenação e subordinação",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-sintaxe",
+      "nome": "Sintaxe e organização textual"
+    },
+    "requisitos": [
+      "portugues-oracao"
+    ],
+    "ordem": 54,
+    "escopo": "conjunção, oração substantiva, adverbial, reduzida",
+    "objetivo": "Explicitar relações entre orações de um período composto",
+    "conceitos": [
+      "conjunção",
+      "oração substantiva",
+      "adverbial",
+      "reduzida"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 2"
+    },
+    "competencias": [
+      "C6"
+    ],
+    "habilidades": [
+      "H18"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em processo de coesão textual: elementos de articulação das sequências dos textos ou à construção da micro estrutura do texto — Explicitar relações entre orações de um período composto.",
+    "ambiguidades": [
+      "Coordenação pode sugerir consequência"
+    ],
+    "buscas": [
+      "Coordenação e subordinação ENEM português",
+      "conjunção, oração substantiva, adverbial, reduzida interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para coordenação e subordinação"
+    ]
+  },
+  {
+    "id": "portugues-relativas",
+    "nome": "Orações relativas e alcance da referência",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-sintaxe",
+      "nome": "Sintaxe e organização textual"
+    },
+    "requisitos": [
+      "portugues-referencia"
+    ],
+    "pai": "portugues-periodo",
+    "ordem": 55,
+    "escopo": "pronome relativo, restrição, explicação",
+    "objetivo": "Comparar a extensão do antecedente com e sem vírgulas",
+    "conceitos": [
+      "pronome relativo",
+      "restrição",
+      "explicação"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 2"
+    },
+    "competencias": [
+      "C6"
+    ],
+    "habilidades": [
+      "H18"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em processo de coesão textual: elementos de articulação das sequências dos textos ou à construção da micro estrutura do texto — Comparar a extensão do antecedente com e sem vírgulas.",
+    "ambiguidades": [
+      "Uma pausa oral não decide o sentido"
+    ],
+    "buscas": [
+      "Orações relativas e alcance da referência ENEM português",
+      "pronome relativo, restrição, explicação interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para orações relativas e alcance da referência"
+    ]
+  },
+  {
+    "id": "portugues-ordem",
+    "nome": "Ordem, paralelismo e ambiguidade sintática",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-sintaxe",
+      "nome": "Sintaxe e organização textual"
+    },
+    "requisitos": [],
+    "ordem": 56,
+    "escopo": "foco, paralelismo, ligação sintática",
+    "objetivo": "Reordenar constituintes e comparar as interpretações resultantes",
+    "conceitos": [
+      "foco",
+      "paralelismo",
+      "ligação sintática"
+    ],
+    "objetos": [
+      "enem-2026-lc-5-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 5, segmento 1"
+    },
+    "competencias": [
+      "C6"
+    ],
+    "habilidades": [
+      "H18"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "organização da macroestrutura semântica e a articulação entre idéias e proposições (relações lógicosemânticas) — Reordenar constituintes e comparar as interpretações resultantes.",
+    "ambiguidades": [
+      "Uma leitura ambígua pode ser deliberada"
+    ],
+    "buscas": [
+      "Ordem, paralelismo e ambiguidade sintática ENEM português",
+      "foco, paralelismo, ligação sintática interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para ordem, paralelismo e ambiguidade sintática"
+    ]
+  },
+  {
+    "id": "portugues-concordancia",
+    "nome": "Concordância nominal e verbal",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-escrita",
+      "nome": "Convenções e efeitos da escrita"
+    },
+    "requisitos": [],
+    "ordem": 57,
+    "escopo": "concordância, número, gênero",
+    "objetivo": "Reconhecer o núcleo que orienta a flexão em escrita formal",
+    "conceitos": [
+      "concordância",
+      "número",
+      "gênero"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C8"
+    ],
+    "habilidades": [
+      "H27"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Reconhecer o núcleo que orienta a flexão em escrita formal.",
+    "ambiguidades": [
+      "Proximidade não determina o núcleo"
+    ],
+    "buscas": [
+      "Concordância nominal e verbal ENEM português",
+      "concordância, número, gênero interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para concordância nominal e verbal"
+    ]
+  },
+  {
+    "id": "portugues-regencia",
+    "nome": "Regência e crase",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-escrita",
+      "nome": "Convenções e efeitos da escrita"
+    },
+    "requisitos": [
+      "portugues-termos"
+    ],
+    "ordem": 58,
+    "escopo": "regência verbal e nominal, fusão, crase",
+    "objetivo": "Justificar escolhas de preposição e ocorrência de artigo em contexto",
+    "conceitos": [
+      "regência verbal e nominal",
+      "fusão",
+      "crase"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C8"
+    ],
+    "habilidades": [
+      "H27"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Justificar escolhas de preposição e ocorrência de artigo em contexto.",
+    "ambiguidades": [
+      "Acento grave não acompanha qualquer palavra feminina"
+    ],
+    "buscas": [
+      "Regência e crase ENEM português",
+      "regência verbal e nominal, fusão, crase interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para regência e crase"
+    ]
+  },
+  {
+    "id": "portugues-colocacao",
+    "nome": "Colocação pronominal",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-escrita",
+      "nome": "Convenções e efeitos da escrita"
+    },
+    "requisitos": [],
+    "ordem": 59,
+    "escopo": "próclise, ênclise, mesóclise",
+    "objetivo": "Comparar posição dos pronomes na escrita formal e na fala brasileira",
+    "conceitos": [
+      "próclise",
+      "ênclise",
+      "mesóclise"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C8"
+    ],
+    "habilidades": [
+      "H27"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Comparar posição dos pronomes na escrita formal e na fala brasileira.",
+    "ambiguidades": [
+      "Prescrição não descreve todo uso"
+    ],
+    "buscas": [
+      "Colocação pronominal ENEM português",
+      "próclise, ênclise, mesóclise interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para colocação pronominal"
+    ]
+  },
+  {
+    "id": "portugues-pontuacao",
+    "nome": "Pontuação e organização do sentido",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-escrita",
+      "nome": "Convenções e efeitos da escrita"
+    },
+    "requisitos": [],
+    "ordem": 60,
+    "escopo": "aposto, vocativo, enumeração",
+    "objetivo": "Testar como vírgula, dois-pontos, ponto e vírgula e travessão delimitam blocos",
+    "conceitos": [
+      "aposto",
+      "vocativo",
+      "enumeração"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 2"
+    },
+    "competencias": [
+      "C6"
+    ],
+    "habilidades": [
+      "H18"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em processo de coesão textual: elementos de articulação das sequências dos textos ou à construção da micro estrutura do texto — Testar como vírgula, dois-pontos, ponto e vírgula e travessão delimitam blocos.",
+    "ambiguidades": [
+      "Vírgula não corresponde a qualquer pausa"
+    ],
+    "buscas": [
+      "Pontuação e organização do sentido ENEM português",
+      "aposto, vocativo, enumeração interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para pontuação e organização do sentido"
+    ]
+  },
+  {
+    "id": "portugues-marcas",
+    "nome": "Aspas e sinais expressivos",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-escrita",
+      "nome": "Convenções e efeitos da escrita"
+    },
+    "requisitos": [],
+    "pai": "portugues-pontuacao",
+    "ordem": 61,
+    "escopo": "aspas, parênteses, reticências",
+    "objetivo": "Interpretar distanciamento e comentário em citações",
+    "conceitos": [
+      "aspas",
+      "parênteses",
+      "reticências"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H22"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Interpretar distanciamento e comentário em citações.",
+    "ambiguidades": [
+      "Aspas não indicam sempre ironia"
+    ],
+    "buscas": [
+      "Aspas e sinais expressivos ENEM português",
+      "aspas, parênteses, reticências interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para aspas e sinais expressivos"
+    ]
+  },
+  {
+    "id": "portugues-ortografia",
+    "nome": "Ortografia e acentuação",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-escrita",
+      "nome": "Convenções e efeitos da escrita"
+    },
+    "requisitos": [],
+    "ordem": 62,
+    "escopo": "acento, hífen, grafia",
+    "objetivo": "Consultar convenções de escrita ao revisar enunciados formais",
+    "conceitos": [
+      "acento",
+      "hífen",
+      "grafia"
+    ],
+    "objetos": [],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 1, eixo cognitivo I — Dominar linguagens (apoio à escrita)"
+    },
+    "competencias": [
+      "C8"
+    ],
+    "habilidades": [
+      "H27"
+    ],
+    "tratamento": "complementar",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Consultar convenções de escrita ao revisar enunciados formais.",
+    "ambiguidades": [
+      "Listas de exceções não são programa literal"
+    ],
+    "buscas": [
+      "Ortografia e acentuação ENEM português",
+      "acento, hífen, grafia interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Redação — aplicação na escrita"
+    ],
+    "reutilizacao": [
+      "Redação — aplicação na escrita como contexto para ortografia e acentuação"
+    ]
+  },
+  {
+    "id": "portugues-visual",
+    "nome": "Imagem, composição e enquadramento",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-visual",
+      "nome": "Leitura multimodal"
+    },
+    "requisitos": [],
+    "ordem": 63,
+    "escopo": "contraste, enquadramento, plano",
+    "objetivo": "Analisar como cor, ângulo e composição orientam o olhar numa fotografia",
+    "conceitos": [
+      "contraste",
+      "enquadramento",
+      "plano"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "competencias": [
+      "C1"
+    ],
+    "habilidades": [
+      "H1"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Artes Visuais: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade — Analisar como cor, ângulo e composição orientam o olhar numa fotografia.",
+    "ambiguidades": [
+      "Recorte visual é uma escolha"
+    ],
+    "buscas": [
+      "Imagem, composição e enquadramento ENEM português",
+      "contraste, enquadramento, plano interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Artes — composição visual"
+    ],
+    "reutilizacao": [
+      "Artes — composição visual como contexto para imagem, composição e enquadramento"
+    ]
+  },
+  {
+    "id": "portugues-quadrinhos",
+    "nome": "Charges, cartuns e quadrinhos",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-visual",
+      "nome": "Leitura multimodal"
+    },
+    "requisitos": [],
+    "ordem": 64,
+    "escopo": "balão, expressão facial, tira",
+    "objetivo": "Cruzar sequência visual, gestos e falas para inferir crítica",
+    "conceitos": [
+      "balão",
+      "expressão facial",
+      "tira"
+    ],
+    "objetos": [
+      "enem-2026-lc-1-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 1"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H21"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "modos de organização da composição textual — Cruzar sequência visual, gestos e falas para inferir crítica.",
+    "ambiguidades": [
+      "Charge pode depender de evento datado"
+    ],
+    "buscas": [
+      "Charges, cartuns e quadrinhos ENEM português",
+      "balão, expressão facial, tira interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Artes — composição visual"
+    ],
+    "reutilizacao": [
+      "Artes — composição visual como contexto para charges, cartuns e quadrinhos"
+    ]
+  },
+  {
+    "id": "portugues-infografico",
+    "nome": "Infográficos e leitura integrada",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-visual",
+      "nome": "Leitura multimodal"
+    },
+    "requisitos": [],
+    "ordem": 65,
+    "escopo": "pictograma, unidade, proporção",
+    "objetivo": "Confrontar título, legenda, escala e dados do gráfico",
+    "conceitos": [
+      "pictograma",
+      "unidade",
+      "proporção"
+    ],
+    "objetos": [
+      "enem-2026-lc-1-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 1"
+    },
+    "competencias": [
+      "C1"
+    ],
+    "habilidades": [
+      "H3"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "modos de organização da composição textual — Confrontar título, legenda, escala e dados do gráfico.",
+    "ambiguidades": [
+      "Escalas truncadas podem ampliar diferenças"
+    ],
+    "buscas": [
+      "Infográficos e leitura integrada ENEM português",
+      "pictograma, unidade, proporção interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Matemática — escala e proporção"
+    ],
+    "reutilizacao": [
+      "Matemática — escala e proporção como contexto para infográficos e leitura integrada"
+    ]
+  },
+  {
+    "id": "portugues-campanha",
+    "nome": "Publicidade e campanhas sociais",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-visual",
+      "nome": "Leitura multimodal"
+    },
+    "requisitos": [
+      "portugues-signos"
+    ],
+    "ordem": 66,
+    "escopo": "slogan, tipografia, público",
+    "objetivo": "Explicar a mudança de conduta pretendida pela combinação de texto e imagem",
+    "conceitos": [
+      "slogan",
+      "tipografia",
+      "público"
+    ],
+    "objetos": [
+      "enem-2026-lc-6-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 3"
+    },
+    "competencias": [
+      "C7",
+      "C1"
+    ],
+    "habilidades": [
+      "H21",
+      "H2"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "papéis sociais e comunicativos dos interlocutores, relação entre usos e propósitos comunicativos, função sociocomunicativa do gênero, aspectos da dimensão espaçotemporal em que se produz o texto — Explicar a mudança de conduta pretendida pela combinação de texto e imagem.",
+    "ambiguidades": [
+      "Campanha institucional também persuade"
+    ],
+    "buscas": [
+      "Publicidade e campanhas sociais ENEM português",
+      "slogan, tipografia, público interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Artes — composição visual"
+    ],
+    "reutilizacao": [
+      "Artes — composição visual como contexto para publicidade e campanhas sociais"
+    ]
+  },
+  {
+    "id": "portugues-hipertexto",
+    "nome": "Hipertexto e navegação",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-digital",
+      "nome": "Comunicação digital"
+    },
+    "requisitos": [],
+    "ordem": 67,
+    "escopo": "hiperlink, interatividade, não linearidade",
+    "objetivo": "Comparar percursos de leitura construídos por links",
+    "conceitos": [
+      "hiperlink",
+      "interatividade",
+      "não linearidade"
+    ],
+    "objetos": [
+      "enem-2026-lc-8-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 3"
+    },
+    "competencias": [
+      "C9"
+    ],
+    "habilidades": [
+      "H29"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "os recursos linguísticos e os gêneros digitais — Comparar percursos de leitura construídos por links.",
+    "ambiguidades": [
+      "Links não têm todos a mesma função"
+    ],
+    "buscas": [
+      "Hipertexto e navegação ENEM português",
+      "hiperlink, interatividade, não linearidade interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Sociologia — circulação de informação"
+    ],
+    "reutilizacao": [
+      "Sociologia — circulação de informação como contexto para hipertexto e navegação"
+    ]
+  },
+  {
+    "id": "portugues-suporte",
+    "nome": "Literatura em suportes digitais",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-digital",
+      "nome": "Comunicação digital"
+    },
+    "requisitos": [],
+    "ordem": 68,
+    "escopo": "suporte, autoria, cultura de massa",
+    "objetivo": "Investigar como circulação em tela altera a leitura de microcontos",
+    "conceitos": [
+      "suporte",
+      "autoria",
+      "cultura de massa"
+    ],
+    "objetos": [
+      "enem-2026-lc-8-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 1"
+    },
+    "competencias": [
+      "C9"
+    ],
+    "habilidades": [
+      "H29"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "o texto literário típico da cultura de massa: o suporte textual em gêneros digitais — Investigar como circulação em tela altera a leitura de microcontos.",
+    "ambiguidades": [
+      "Digitalização não implica interatividade"
+    ],
+    "buscas": [
+      "Literatura em suportes digitais ENEM português",
+      "suporte, autoria, cultura de massa interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Sociologia — circulação de informação"
+    ],
+    "reutilizacao": [
+      "Sociologia — circulação de informação como contexto para literatura em suportes digitais"
+    ]
+  },
+  {
+    "id": "portugues-redes",
+    "nome": "Interlocutores em redes sociais",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-digital",
+      "nome": "Comunicação digital"
+    },
+    "requisitos": [],
+    "ordem": 69,
+    "escopo": "meme, conversa instantânea, contexto",
+    "objetivo": "Identificar mudanças de público quando uma mensagem é compartilhada",
+    "conceitos": [
+      "meme",
+      "conversa instantânea",
+      "contexto"
+    ],
+    "objetos": [
+      "enem-2026-lc-8-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 2"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H23"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "a caracterização dos interlocutores na comunicação tecnológica — Identificar mudanças de público quando uma mensagem é compartilhada.",
+    "ambiguidades": [
+      "O destinatário original pode não ser o leitor final"
+    ],
+    "buscas": [
+      "Interlocutores em redes sociais ENEM português",
+      "meme, conversa instantânea, contexto interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Sociologia — circulação de informação"
+    ],
+    "reutilizacao": [
+      "Sociologia — circulação de informação como contexto para interlocutores em redes sociais"
+    ]
+  },
+  {
+    "id": "portugues-digital",
+    "nome": "Recursos linguísticos dos gêneros digitais",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-digital",
+      "nome": "Comunicação digital"
+    },
+    "requisitos": [],
+    "ordem": 70,
+    "escopo": "multiletramentos, colaboração, interface",
+    "objetivo": "Relacionar abreviações, imagens e marcas de resposta ao meio",
+    "conceitos": [
+      "multiletramentos",
+      "colaboração",
+      "interface"
+    ],
+    "objetos": [
+      "enem-2026-lc-8-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 3"
+    },
+    "competencias": [
+      "C9"
+    ],
+    "habilidades": [
+      "H29"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "os recursos linguísticos e os gêneros digitais — Relacionar abreviações, imagens e marcas de resposta ao meio.",
+    "ambiguidades": [
+      "Economia de caracteres não implica desconhecimento da norma"
+    ],
+    "buscas": [
+      "Recursos linguísticos dos gêneros digitais ENEM português",
+      "multiletramentos, colaboração, interface interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Sociologia — circulação de informação"
+    ],
+    "reutilizacao": [
+      "Sociologia — circulação de informação como contexto para recursos linguísticos dos gêneros digitais"
+    ]
+  },
+  {
+    "id": "portugues-fontes",
+    "nome": "Credibilidade e circulação da informação",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-digital",
+      "nome": "Comunicação digital"
+    },
+    "requisitos": [],
+    "ordem": 71,
+    "escopo": "desinformação, patrocínio, verificação",
+    "objetivo": "Comparar fonte, data, autoria e indícios de publicidade em postagens",
+    "conceitos": [
+      "desinformação",
+      "patrocínio",
+      "verificação"
+    ],
+    "objetos": [
+      "enem-2026-lc-8-4"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 4"
+    },
+    "competencias": [
+      "C1"
+    ],
+    "habilidades": [
+      "H4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "a função social das novas tecnologias — Comparar fonte, data, autoria e indícios de publicidade em postagens.",
+    "ambiguidades": [
+      "Popularidade não comprova veracidade"
+    ],
+    "buscas": [
+      "Credibilidade e circulação da informação ENEM português",
+      "desinformação, patrocínio, verificação interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Sociologia — circulação de informação"
+    ],
+    "reutilizacao": [
+      "Sociologia — circulação de informação como contexto para credibilidade e circulação da informação"
+    ]
+  },
+  {
+    "id": "portugues-acesso",
+    "nome": "Tecnologia e acesso ao conhecimento",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-digital",
+      "nome": "Comunicação digital"
+    },
+    "requisitos": [],
+    "ordem": 72,
+    "escopo": "inclusão digital, mediação, produção coletiva",
+    "objetivo": "Comparar redes de difusão e barreiras de participação",
+    "conceitos": [
+      "inclusão digital",
+      "mediação",
+      "produção coletiva"
+    ],
+    "objetos": [
+      "enem-2026-lc-8-4"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 4"
+    },
+    "competencias": [
+      "C9"
+    ],
+    "habilidades": [
+      "H30"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "a função social das novas tecnologias — Comparar redes de difusão e barreiras de participação.",
+    "ambiguidades": [
+      "Conexão não garante domínio crítico"
+    ],
+    "buscas": [
+      "Tecnologia e acesso ao conhecimento ENEM português",
+      "inclusão digital, mediação, produção coletiva interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Sociologia — circulação de informação"
+    ],
+    "reutilizacao": [
+      "Sociologia — circulação de informação como contexto para tecnologia e acesso ao conhecimento"
+    ]
+  },
+  {
+    "id": "portugues-impacto",
+    "nome": "Função social das tecnologias",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-digital",
+      "nome": "Comunicação digital"
+    },
+    "requisitos": [],
+    "ordem": 73,
+    "escopo": "mídia, circulação, interação",
+    "objetivo": "Relacionar mudanças no meio de comunicação a novas práticas sociais",
+    "conceitos": [
+      "mídia",
+      "circulação",
+      "interação"
+    ],
+    "objetos": [
+      "enem-2026-lc-8-4"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 4"
+    },
+    "competencias": [
+      "C9"
+    ],
+    "habilidades": [
+      "H28"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "a função social das novas tecnologias — Relacionar mudanças no meio de comunicação a novas práticas sociais.",
+    "ambiguidades": [
+      "Mudança técnica não determina sozinha o uso"
+    ],
+    "buscas": [
+      "Função social das tecnologias ENEM português",
+      "mídia, circulação, interação interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Sociologia — circulação de informação"
+    ],
+    "reutilizacao": [
+      "Sociologia — circulação de informação como contexto para função social das tecnologias"
+    ]
+  },
+  {
+    "id": "portugues-turnos",
+    "nome": "Conversação e turnos de fala",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-oral",
+      "nome": "Oralidade e escuta"
+    },
+    "requisitos": [],
+    "ordem": 74,
+    "escopo": "diálogo, turno, interlocução",
+    "objetivo": "Analisar como perguntas, interrupções e respostas organizam entrevistas",
+    "conceitos": [
+      "diálogo",
+      "turno",
+      "interlocução"
+    ],
+    "objetos": [
+      "enem-2026-lc-6-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 3"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H23"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "papéis sociais e comunicativos dos interlocutores, relação entre usos e propósitos comunicativos, função sociocomunicativa do gênero, aspectos da dimensão espaçotemporal em que se produz o texto — Analisar como perguntas, interrupções e respostas organizam entrevistas.",
+    "ambiguidades": [
+      "Interrupção pode indicar colaboração"
+    ],
+    "buscas": [
+      "Conversação e turnos de fala ENEM português",
+      "diálogo, turno, interlocução interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Sociologia — papéis sociais"
+    ],
+    "reutilizacao": [
+      "Sociologia — papéis sociais como contexto para conversação e turnos de fala"
+    ]
+  },
+  {
+    "id": "portugues-prosodia",
+    "nome": "Entonação e transcrição da fala",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-oral",
+      "nome": "Oralidade e escuta"
+    },
+    "requisitos": [],
+    "ordem": 75,
+    "escopo": "prosódia, transcrição, marca oral",
+    "objetivo": "Comparar efeitos de pausas e pronúncia na passagem ao escrito",
+    "conceitos": [
+      "prosódia",
+      "transcrição",
+      "marca oral"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "competencias": [
+      "C8"
+    ],
+    "habilidades": [
+      "H25"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais — Comparar efeitos de pausas e pronúncia na passagem ao escrito.",
+    "ambiguidades": [
+      "Transcrição seleciona traços da fala"
+    ],
+    "buscas": [
+      "Entonação e transcrição da fala ENEM português",
+      "prosódia, transcrição, marca oral interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Sociologia — papéis sociais"
+    ],
+    "reutilizacao": [
+      "Sociologia — papéis sociais como contexto para entonação e transcrição da fala"
+    ]
+  },
+  {
+    "id": "portugues-debate",
+    "nome": "Debate, exposição oral e podcast",
+    "disciplina": "portugues",
+    "eixo": {
+      "id": "portugues-eixo-oral",
+      "nome": "Oralidade e escuta"
+    },
+    "requisitos": [
+      "portugues-turnos"
+    ],
+    "ordem": 76,
+    "escopo": "réplica, exposição, discurso público",
+    "objetivo": "Comparar a defesa de posições em gêneros orais públicos",
+    "conceitos": [
+      "réplica",
+      "exposição",
+      "discurso público"
+    ],
+    "objetos": [
+      "enem-2026-lc-6-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 1"
+    },
+    "competencias": [
+      "C7"
+    ],
+    "habilidades": [
+      "H22"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "formas de apresentação de diferentes pontos de vista — Comparar a defesa de posições em gêneros orais públicos.",
+    "ambiguidades": [
+      "Podcast designa um formato com gêneros diversos"
+    ],
+    "buscas": [
+      "Debate, exposição oral e podcast ENEM português",
+      "réplica, exposição, discurso público interpretação de textos"
+    ],
+    "interdisciplinaridade": [
+      "Sociologia — papéis sociais"
+    ],
+    "reutilizacao": [
+      "Sociologia — papéis sociais como contexto para debate, exposição oral e podcast"
+    ]
+  }
+]
