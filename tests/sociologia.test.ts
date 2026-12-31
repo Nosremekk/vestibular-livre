@@ -32,7 +32,7 @@ test('Sociologia compartilha objetos com Humanas sem contar complementos no prog
   }
 })
 
-test('o inventário 15A segue a hierarquia e preserva as possibilidades de reuso fora da curadoria', () => {
+test('o inventário 15A segue a hierarquia e confere os materiais candidatos a reuso', () => {
   assert.equal(disciplina.url, '/enem/sociologia/')
   assert.equal(disciplina.grupos.length, 11)
   assert.equal(roteiro.length, 64)
@@ -47,7 +47,7 @@ test('o inventário 15A segue a hierarquia e preserva as possibilidades de reuso
     assert.deepEqual(r.requisitos, t.requisitos.map(p => p.topico))
     assert.deepEqual({ ...r.eixo, disciplina: 'sociologia' }, catalogo.eixos.find(e => e.id === t.eixo))
     assert.ok(r.escopo && r.conceitos.length && r.ambiguidades && r.buscas.length && r.interdisciplinaridade.length)
-    assert.deepEqual(materiaisDoTopico(catalogo, r.id), [])
+    assert.ok(materiaisDoTopico(catalogo, r.id).length > 0)
     for (const uso of r.reutilizacao) {
       assert.ok(uso.motivo && catalogo.materiais.some(m => m.id === uso.material && m.nome === uso.nome))
     }

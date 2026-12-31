@@ -36883,6 +36883,11 @@
           "topico": "historia-patrimonio",
           "prioridade": "complementar",
           "justificativa": "A distinção entre material e imaterial permite comparar os tipos de bem reconhecido."
+        },
+        {
+          "topico": "sociologia-patrimonio",
+          "prioridade": "complementar",
+          "justificativa": "Observar exemplos brasileiros."
         }
       ]
     },
@@ -39656,6 +39661,11 @@
           "topico": "historia-china",
           "prioridade": "principal",
           "justificativa": "O marco de 1949 delimita a tomada de poder que o tópico investiga."
+        },
+        {
+          "topico": "sociologia-revolucoes",
+          "prioridade": "complementar",
+          "justificativa": "Comparar com a revolução chinesa de 1949."
         }
       ]
     },
@@ -40008,6 +40018,11 @@
           "topico": "historia-constituicao",
           "prioridade": "principal",
           "justificativa": "O estudo da Carta de 1988 introduz o ordenamento democrático contemporâneo."
+        },
+        {
+          "topico": "sociologia-constituicoes",
+          "prioridade": "complementar",
+          "justificativa": "Aprofundar o caso de 1988."
         }
       ]
     },
@@ -40096,6 +40111,11 @@
           "topico": "historia-direitos",
           "prioridade": "complementar",
           "justificativa": "As mobilizações ajudam a discutir quem reivindica a ampliação de direitos."
+        },
+        {
+          "topico": "sociologia-movimentos",
+          "prioridade": "alternativa",
+          "justificativa": "Revisar o conceito de movimento social."
         }
       ]
     },
@@ -40189,6 +40209,21 @@
           "topico": "filosofia-acoes",
           "prioridade": "complementar",
           "justificativa": "Fornece o contexto brasileiro para avaliar instrumentos de inclusão."
+        },
+        {
+          "topico": "sociologia-afirmativas",
+          "prioridade": "principal",
+          "justificativa": "Relacionar racismo histórico e ação afirmativa.",
+          "capitulos": [
+            {
+              "nome": "Igualdade e equidade",
+              "inicioSegundos": 796
+            },
+            {
+              "nome": "Ações afirmativas e cotas",
+              "inicioSegundos": 890
+            }
+          ]
         }
       ]
     },
@@ -40216,6 +40251,11 @@
           "topico": "geografia-migracoes",
           "prioridade": "principal",
           "justificativa": "O enfoque brasileiro permite situar deslocamentos entre regiões do país."
+        },
+        {
+          "topico": "sociologia-migracoes",
+          "prioridade": "complementar",
+          "justificativa": "Ampliar a análise das migrações brasileiras."
         }
       ]
     },
@@ -40238,6 +40278,11 @@
           "topico": "historia-migracoes",
           "prioridade": "complementar",
           "justificativa": "O século XIX oferece um recorte para investigar políticas de imigração."
+        },
+        {
+          "topico": "sociologia-migracoes",
+          "prioridade": "complementar",
+          "justificativa": "Contextualizar fluxos de imigração no século XIX."
         }
       ]
     },
@@ -40378,6 +40423,11 @@
           "topico": "historia-segregacao",
           "prioridade": "principal",
           "justificativa": "A ligação entre urbanização e segregação permite discutir distribuição desigual na cidade."
+        },
+        {
+          "topico": "sociologia-pobreza",
+          "prioridade": "complementar",
+          "justificativa": "Relacionar segregação e urbanização."
         }
       ]
     },
@@ -40427,6 +40477,11 @@
           "topico": "geografia-campo",
           "prioridade": "principal",
           "justificativa": "A estrutura fundiária delimita a distribuição das propriedades."
+        },
+        {
+          "topico": "sociologia-terra",
+          "prioridade": "complementar",
+          "justificativa": "Contextualizar a estrutura fundiária."
         }
       ]
     },
@@ -40530,6 +40585,11 @@
           "topico": "geografia-modelos",
           "prioridade": "principal",
           "justificativa": "A comparação das formas de organizar a produção coincide com o núcleo do tópico."
+        },
+        {
+          "topico": "sociologia-modelos",
+          "prioridade": "principal",
+          "justificativa": "Comparar organização e controle das tarefas industriais."
         }
       ]
     },
@@ -40699,6 +40759,11 @@
           "topico": "geografia-recursos",
           "prioridade": "principal",
           "justificativa": "O título explicita diferenças entre sociedades na transformação da natureza."
+        },
+        {
+          "topico": "sociologia-recursos",
+          "prioridade": "principal",
+          "justificativa": "Comparar apropriação da natureza entre sociedades."
         }
       ]
     },
@@ -42404,6 +42469,11 @@
           "topico": "geografia-lutas",
           "prioridade": "principal",
           "justificativa": "A relação entre reforma agrária e MST situa a organização da luta por terra."
+        },
+        {
+          "topico": "sociologia-terra",
+          "prioridade": "principal",
+          "justificativa": "Relacionar reforma agrária e organização do MST."
         }
       ]
     },
@@ -42426,6 +42496,11 @@
           "topico": "geografia-lutas",
           "prioridade": "complementar",
           "justificativa": "O contraste entre Ligas, sindicatos e movimentos amplia o repertório de agentes."
+        },
+        {
+          "topico": "sociologia-terra",
+          "prioridade": "complementar",
+          "justificativa": "Comparar Ligas Camponesas, CONTAG, CPT e MST."
         }
       ]
     },
@@ -45979,6 +46054,11 @@
           "topico": "filosofia-democracia",
           "prioridade": "principal",
           "justificativa": "A classificação permite iniciar a comparação entre formas de decisão."
+        },
+        {
+          "topico": "sociologia-democracia",
+          "prioridade": "alternativa",
+          "justificativa": "Comparar formas de participação."
         }
       ]
     },
@@ -46089,6 +46169,11 @@
           "topico": "filosofia-direitos",
           "prioridade": "principal",
           "justificativa": "O curso escolar oferece vocabulário para examinar conquistas."
+        },
+        {
+          "topico": "sociologia-direitos",
+          "prioridade": "principal",
+          "justificativa": "Relacionar cidadania e conquista de direitos."
         }
       ]
     },
@@ -47001,6 +47086,2717 @@
           "topico": "filosofia-indigenas",
           "prioridade": "complementar",
           "justificativa": "Fonte em primeira pessoa sobre vida e natureza. Dantes Editora, 2020. Conversas com Anna Dantes, transcrição e coedição de Victoria Mouawad. Não representa a fala de Kopenawa."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-7556444f5f7177314d6567",
+      "nome": "Comte e as origens da Sociologia",
+      "autor": "Prof. Braian",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=uVDO_qw1Meg",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-surgimento",
+          "prioridade": "principal",
+          "justificativa": "Comte e a busca por leis sociais."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-5f3144647a596f746b6c77",
+      "nome": "Revoluções e positivismo",
+      "autor": "História com o Dhé",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=_1DdzYotklw",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-surgimento",
+          "prioridade": "alternativa",
+          "justificativa": "Contexto histórico do positivismo."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-6c375052734e7a4d654655",
+      "nome": "Imaginação sociológica e experiência pessoal",
+      "autor": "Coletivo Sociologiartesanal",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=l7PRsNzMeFU",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-imaginacao",
+          "prioridade": "principal",
+          "justificativa": "Relacionar trajetória pessoal e estrutura social."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-436c484871366561594d30",
+      "nome": "A imaginação sociológica em Mills",
+      "autor": "Mythós Sophia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ClHHq6eaYM0",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-imaginacao",
+          "prioridade": "alternativa",
+          "justificativa": "Retomar a formulação de Mills."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-68564e6466424b426b5463",
+      "nome": "Pesquisa qualitativa e quantitativa",
+      "autor": "Eliseo Reategui",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=hVNdfBKBkTc",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-pesquisa",
+          "prioridade": "complementar",
+          "justificativa": "Comparar abordagens qualitativas e quantitativas."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-4b4137345a5f656f4e7263",
+      "nome": "Observação participante",
+      "autor": "Déa Pavão",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=KA74Z_eoNrc",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-pesquisa",
+          "prioridade": "complementar",
+          "justificativa": "Observar práticas em campo."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-316743646b55724c735945",
+      "nome": "Pré-teste de entrevistas",
+      "autor": "Anis - Instituto de Bioética",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=1gCdkUrLsYE",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-pesquisa",
+          "prioridade": "complementar",
+          "justificativa": "Testar perguntas de entrevista."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-6431366c3358674c686630",
+      "nome": "Dados de trabalho, renda e educação",
+      "autor": "IBGE",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=d16l3XgLhf0",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-indicadores",
+          "prioridade": "complementar",
+          "justificativa": "Localizar dados de trabalho, renda e educação."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-4d4e4643673842416a5f45",
+      "nome": "Trabalho e desocupação na PNAD Contínua",
+      "autor": "IBGE",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=MNFCg8BAj_E",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "capitulos",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-indicadores",
+          "prioridade": "complementar",
+          "justificativa": "Identificar a base da taxa de desocupação.",
+          "capitulos": [
+            {
+              "nome": "PNAD Contínua",
+              "inicioSegundos": 48
+            }
+          ]
+        },
+        {
+          "topico": "sociologia-emprego",
+          "prioridade": "complementar",
+          "justificativa": "Interpretar o indicador de desocupação.",
+          "capitulos": [
+            {
+              "nome": "Ocupação e trabalho",
+              "inicioSegundos": 325
+            },
+            {
+              "nome": "Desocupação e desemprego",
+              "inicioSegundos": 502
+            }
+          ]
+        },
+        {
+          "topico": "sociologia-automacao",
+          "prioridade": "complementar",
+          "justificativa": "Discutir a classificação dos trabalhadores de aplicativos.",
+          "capitulos": [
+            {
+              "nome": "Trabalho em aplicativos",
+              "inicioSegundos": 779
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-45312d6f6f42444c4b4949",
+      "nome": "Correlação, causalidade e terceira variável",
+      "autor": "Ricardo Cabeças",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=E1-ooBDLKII",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "capitulos",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-causa",
+          "prioridade": "principal",
+          "justificativa": "Diferenciar associação e causalidade.",
+          "capitulos": [
+            {
+              "nome": "Correlação e causalidade",
+              "inicioSegundos": 267
+            },
+            {
+              "nome": "Terceira variável",
+              "inicioSegundos": 356
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-46546e653369516a686f30",
+      "nome": "Correlações espúrias",
+      "autor": "Prof. Diogenes S. BIDO",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=FTne3iQjho0",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-causa",
+          "prioridade": "complementar",
+          "justificativa": "Discutir associações espúrias."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-7668475f527a7a5a655367",
+      "nome": "Durkheim e o fato social",
+      "autor": "Poliedro Educação",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=vhG_RzzZeSg",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-fato",
+          "prioridade": "principal",
+          "justificativa": "Reconhecer as propriedades do fato social."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-32694f6c444b6b6578376b",
+      "nome": "Propriedades do fato social",
+      "autor": "Bruno Pontes — Não Perca a Cabeça",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=2iOlDKkex7k",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-fato",
+          "prioridade": "alternativa",
+          "justificativa": "Revisar o conceito em Durkheim."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-446b46433061746d304655",
+      "nome": "Divisão do trabalho e solidariedade em Durkheim",
+      "autor": "Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=DkFC0atm0FU",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-solidariedade",
+          "prioridade": "principal",
+          "justificativa": "Relacionar divisão do trabalho e formas de solidariedade."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-4835433255477448306a6f",
+      "nome": "Anomia em Durkheim",
+      "autor": "Caroline Blum — Aula Paraná",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=H5C2UGtH0jo",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-solidariedade",
+          "prioridade": "complementar",
+          "justificativa": "Analisar anomia e regulação moral."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-4c70714f55357358787467",
+      "nome": "Correntes do pensamento social no século XIX",
+      "autor": "Questão de História",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=LpqOU5sXxtg",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-liberalismo",
+          "prioridade": "principal",
+          "justificativa": "Contrastar correntes sociais do século XIX."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-6476667470534d364c6855",
+      "nome": "Marx e a crítica do capitalismo",
+      "autor": "Sociologia no Tucupi",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=dvftpSM6LhU",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-liberalismo",
+          "prioridade": "complementar",
+          "justificativa": "Examinar a crítica marxista."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-35642d4859785a7132696f",
+      "nome": "Mais-valia e luta de classes",
+      "autor": "Professor Tiago Valenciano",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=5d-HYxZq2io",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-classes",
+          "prioridade": "principal",
+          "justificativa": "Relacionar mais-valia e antagonismo de classes."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-6d5a6267646f324a51686f",
+      "nome": "Conceitos de Marx",
+      "autor": "Toda Matéria",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=mZbgdo2JQho",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "capitulos",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-classes",
+          "prioridade": "complementar",
+          "justificativa": "Contextualizar o pensamento de Marx.",
+          "capitulos": [
+            {
+              "nome": "Classes e consciência de classe",
+              "inicioSegundos": 292
+            },
+            {
+              "nome": "Mais-valia",
+              "inicioSegundos": 450
+            }
+          ]
+        },
+        {
+          "topico": "sociologia-alienacao",
+          "prioridade": "complementar",
+          "justificativa": "Identificar alienação na teoria marxista.",
+          "capitulos": [
+            {
+              "nome": "Alienação",
+              "inicioSegundos": 378
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-354a2d68643861464a416f",
+      "nome": "Alienação no trabalho em Marx",
+      "autor": "Thais Gamma",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=5J-hd8aFJAo",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-alienacao",
+          "prioridade": "principal",
+          "justificativa": "Identificar alienação no processo de trabalho."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-5652346b445f396b59344d",
+      "nome": "Alienação segundo Ricardo Antunes",
+      "autor": "TV Boitempo",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=VR4kD_9kY4M",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-alienacao",
+          "prioridade": "complementar",
+          "justificativa": "Aprofundar a definição com Ricardo Antunes."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-4c327474544567354f6e6b",
+      "nome": "Ação social e tipo ideal em Weber",
+      "autor": "Prof. Gabriel Maia (Canal Humanoide)",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=L2ttTEg5Onk",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-acao",
+          "prioridade": "principal",
+          "justificativa": "Aproximar ação social e construção de tipos ideais."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-4b33453643375956495751",
+      "nome": "Tipos de ação social",
+      "autor": "Prof. Matheus Passos",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=K3E6C7YVIWQ",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-acao",
+          "prioridade": "complementar",
+          "justificativa": "Distinguir motivos da ação."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-337a77594e395376336355",
+      "nome": "Tipos de dominação em Weber",
+      "autor": "História Online",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=3zwYN9Sv3cU",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-dominacao",
+          "prioridade": "principal",
+          "justificativa": "Comparar fundamentos da dominação legítima."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-55646a386f6c7355777945",
+      "nome": "Leitura de Weber sobre legitimidade",
+      "autor": "Sociologia do Direito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Udj8olsUwyE",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-dominacao",
+          "prioridade": "complementar",
+          "justificativa": "Aprofundar a tipologia de Weber."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-707930314a44544a535451",
+      "nome": "Burocracia em Weber",
+      "autor": "Diacrônico",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=py01JDTJSTQ",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "capitulos",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-burocracia",
+          "prioridade": "principal",
+          "justificativa": "Estudar a organização burocrática.",
+          "capitulos": [
+            {
+              "nome": "Perspectiva de Weber",
+              "inicioSegundos": 1037
+            },
+            {
+              "nome": "Vantagens e problemas",
+              "inicioSegundos": 1339
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-5a6d52473747357a706f67",
+      "nome": "Racionalidade e desencantamento",
+      "autor": "PUC Ensina",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ZmRG7G5zpog",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-burocracia",
+          "prioridade": "complementar",
+          "justificativa": "Situar o processo de racionalização."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-714476786d712d73354f4d",
+      "nome": "Papel e posição social",
+      "autor": "Aula De",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=qDvxmq-s5OM",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-instituicoes",
+          "prioridade": "complementar",
+          "justificativa": "Distinguir papel e posição social."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-3932554270566b6c307630",
+      "nome": "Socialização primária e secundária",
+      "autor": "Filosofia e Sociologia by Thaís Oliveira",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=92UBpVkl0v0",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-socializacao",
+          "prioridade": "principal",
+          "justificativa": "Distinguir etapas da socialização."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-596d346948365972504467",
+      "nome": "Estigma em Goffman",
+      "autor": "sociologia etc & tal",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Ym4iH6YrPDg",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-interacao",
+          "prioridade": "principal",
+          "justificativa": "Estudar a atribuição de estigmas."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-695a3561487735346b5863",
+      "nome": "Estigma e identidade",
+      "autor": "harleypachecodesousa",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=iZ5aHw54kXc",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-interacao",
+          "prioridade": "complementar",
+          "justificativa": "Relacionar estigma e identidade."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-3948766731456b45336151",
+      "nome": "Disciplina, vigilância e panoptismo",
+      "autor": "Professora Jheniffer",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=9Hvg1EkE3aQ",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-controle",
+          "prioridade": "principal",
+          "justificativa": "Interpretar vigilância e disciplina."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-6536464e4b426a6b47354d",
+      "nome": "Controle formal e informal",
+      "autor": "Guilherme Degraf",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=e6FNKBjkG5M",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-controle",
+          "prioridade": "complementar",
+          "justificativa": "Distinguir controles formais e informais."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-656d747961303531705777",
+      "nome": "Diversidade cultural no Brasil",
+      "autor": "Dudu — Nota Máxima",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=emtya051pWw",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-cultura",
+          "prioridade": "principal",
+          "justificativa": "Identificar diferenças culturais no Brasil."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-624a696455557630424134",
+      "nome": "Cultura e identidade",
+      "autor": "História é Vida",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=bJidUUv0BA4",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-cultura",
+          "prioridade": "complementar",
+          "justificativa": "Relacionar identidade e cultura."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-4a67366b6a503179304741",
+      "nome": "Etnocentrismo e relativismo cultural",
+      "autor": "Paideia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Jg6kjP1y0GA",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-relativismo",
+          "prioridade": "principal",
+          "justificativa": "Comparar critérios de julgamento cultural."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-6c776a7164523379745263",
+      "nome": "Relativismo e diversidade",
+      "autor": "Herbert Galeno",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=lwjqdR3ytRc",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-relativismo",
+          "prioridade": "alternativa",
+          "justificativa": "Associar relativismo e diversidade."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-4d743469344966567a4377",
+      "nome": "Patrimônio material e imaterial",
+      "autor": "Projeto EP",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Mt4i4IfVzCw",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-patrimonio",
+          "prioridade": "principal",
+          "justificativa": "Distinguir patrimônio material e imaterial."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-766f53532d4276634a5f41",
+      "nome": "Religião como instituição social",
+      "autor": "salviano feitoza",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=voSS-BvcJ_A",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-religiao",
+          "prioridade": "principal",
+          "justificativa": "Analisar a religião como instituição."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-4a5031637032657339326f",
+      "nome": "Sincretismo na umbanda",
+      "autor": "CESAR MOTA",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=JP1cp2es92o",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-religiao",
+          "prioridade": "complementar",
+          "justificativa": "Examinar o sincretismo na umbanda."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-573556724d544f39584145",
+      "nome": "Durkheim e a vida religiosa",
+      "autor": "Prof. Márcio Caniello",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=W5VrMTO9XAE",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-religiao",
+          "prioridade": "complementar",
+          "justificativa": "Aprofundar a leitura de Durkheim."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-2d375f794f4a62446e4a6b",
+      "nome": "Marx e a ideologia",
+      "autor": "Dudu — Nota Máxima",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=-7_yOJbDnJk",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-representacoes",
+          "prioridade": "principal",
+          "justificativa": "Estudar ideologia pela perspectiva marxista."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-5a746f4869424431797045",
+      "nome": "Ideologia e hegemonia",
+      "autor": "The Enem (Hora do Enem)",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ZtoHiBD1ypE",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-representacoes",
+          "prioridade": "complementar",
+          "justificativa": "Relacionar ideologia e hegemonia."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-4d352d77385a674c494773",
+      "nome": "Cultura e indústria cultural",
+      "autor": "Dudu — Nota Máxima",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=M5-w8ZgLIGs",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-industria-cultural",
+          "prioridade": "principal",
+          "justificativa": "Examinar a produção industrial de cultura."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-5f386170717a6963354c41",
+      "nome": "Indústria cultural no ENEM",
+      "autor": "Portal do Enem",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=_8apqzic5LA",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-industria-cultural",
+          "prioridade": "alternativa",
+          "justificativa": "Revisar a indústria cultural para o ENEM."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-3761504d384b6475335941",
+      "nome": "Identidade e redes sociais",
+      "autor": "Ramon Chaves — TV Escola",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=7aPM8Kdu3YA",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-redes",
+          "prioridade": "principal",
+          "justificativa": "Examinar identidade e interação nas redes."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-4434783574496957477041",
+      "nome": "Cibercultura e sociabilidade",
+      "autor": "TV UFBA",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=D4x5tIiWGpA",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "capitulos",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-redes",
+          "prioridade": "complementar",
+          "justificativa": "Aprofundar a análise da cibercultura.",
+          "capitulos": [
+            {
+              "nome": "Cibercultura",
+              "inicioSegundos": 88
+            },
+            {
+              "nome": "Acesso à internet",
+              "inicioSegundos": 232
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-586f453050343144385f63",
+      "nome": "Modos de produção",
+      "autor": "Curso Enem Gratuito",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=XoE0P41D8_c",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-modos",
+          "prioridade": "principal",
+          "justificativa": "Diferenciar modos de produção."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-5f47445a49414d39596777",
+      "nome": "Condições de trabalho na Revolução Industrial",
+      "autor": "HISTÓRICA",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=_GDZIAM9Ygw",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-fabrica",
+          "prioridade": "principal",
+          "justificativa": "Analisar condições de trabalho nas fábricas."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-654d75656d6c7342344763",
+      "nome": "Industrialização nos séculos XVIII e XIX",
+      "autor": "Canal História e Imagens",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=eMuemlsB4Gc",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-fabrica",
+          "prioridade": "complementar",
+          "justificativa": "Contextualizar a industrialização europeia."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-716c46374b475936636230",
+      "nome": "Toyotismo",
+      "autor": "Thiago Alexandre — Proenem",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=qlF7KGY6cb0",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-modelos",
+          "prioridade": "complementar",
+          "justificativa": "Detalhar a organização toyotista."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-726d41502d74686d6b6334",
+      "nome": "Informalidade e desemprego",
+      "autor": "Silharney — Centro de Mídias Educacionais do Acre - CEMEAC",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=rmAP-thmkc4",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-emprego",
+          "prioridade": "principal",
+          "justificativa": "Identificar formas de trabalho informal."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-534338466a5637364d5241",
+      "nome": "Precariedade e precarização do trabalho",
+      "autor": "PPG SOCIO UFRGS",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=SC8FjV76MRA",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-emprego",
+          "prioridade": "complementar",
+          "justificativa": "Aprofundar a distinção entre precariedade e precarização."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-6b6e4538394563492d4c49",
+      "nome": "Uberização e trabalho",
+      "autor": "Sociologia Animada",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=knE89EcI-LI",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-automacao",
+          "prioridade": "principal",
+          "justificativa": "Examinar controle do trabalho por plataformas."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-5070385a4e68786e533745",
+      "nome": "Uberização segundo Ludmila Abílio",
+      "autor": "Instituto de Economia da Unicamp",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=Pp8ZNhxnS7E",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-automacao",
+          "prioridade": "complementar",
+          "justificativa": "Aprofundar a análise da uberização com Ludmila Abílio."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-5348534d70324e76524b45",
+      "nome": "Cadeias globais de produção",
+      "autor": "CSA - TUCA",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=SHSMp2NvRKE",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-globalizacao",
+          "prioridade": "complementar",
+          "justificativa": "Localizar etapas das cadeias globais."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-456d585933355633494873",
+      "nome": "Divisão internacional do trabalho",
+      "autor": "Profª. Fernanda Clemente - Geografia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=EmXY35V3IHs",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "capitulos",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-globalizacao",
+          "prioridade": "complementar",
+          "justificativa": "Relacionar produção e divisão internacional do trabalho.",
+          "capitulos": [
+            {
+              "nome": "Conceito de DIT",
+              "inicioSegundos": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-7658377056555838536173",
+      "nome": "Classes, estamentos, castas e mobilidade",
+      "autor": "Professora Rita de Cássia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=vX7pVUX8Sas",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-estratificacao",
+          "prioridade": "principal",
+          "justificativa": "Comparar formas de estratificação."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-5a66596372784759314655",
+      "nome": "Estratificação e desigualdades",
+      "autor": "Prof. Lindemberg Segundo",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ZfYcrxGY1FU",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-estratificacao",
+          "prioridade": "complementar",
+          "justificativa": "Relacionar estratificação e desigualdade."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-333837776879476d596467",
+      "nome": "A teoria dos capitais de Bourdieu",
+      "autor": "Canal Futura",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=387whyGmYdg",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-capitais",
+          "prioridade": "principal",
+          "justificativa": "Distinguir espécies de capital em Bourdieu."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-553654346b6c6957334538",
+      "nome": "Reprodução das desigualdades escolares",
+      "autor": "Coletivo Sociologiartesanal",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=U6T4kliW3E8",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "capitulos",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-capitais",
+          "prioridade": "complementar",
+          "justificativa": "Estudar reprodução de vantagens escolares.",
+          "capitulos": [
+            {
+              "nome": "Campo, capital e habitus",
+              "inicioSegundos": 93
+            },
+            {
+              "nome": "Reprodução e violência simbólica",
+              "inicioSegundos": 493
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-3333656b425f7874526e30",
+      "nome": "Divisão sexual do trabalho e cuidado",
+      "autor": "Podcast Dazumana",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=33ekB_xtRn0",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "capitulos",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-genero",
+          "prioridade": "complementar",
+          "justificativa": "Relacionar divisão sexual do trabalho e cuidado.",
+          "capitulos": [
+            {
+              "nome": "Conceitos",
+              "inicioSegundos": 0
+            },
+            {
+              "nome": "Experiências de mulheres",
+              "inicioSegundos": 1108
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-796f4f79506a3846754938",
+      "nome": "Trabalho de cuidado invisível",
+      "autor": "Assembleia de Minas Gerais",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=yoOyPj8FuI8",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-genero",
+          "prioridade": "complementar",
+          "justificativa": "Examinar a sobrecarga feminina."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-667672425166466532746f",
+      "nome": "Divisão sexual do trabalho",
+      "autor": "OBSERVATÓRIO DAS DESIGUALDADES UFRN",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=fvrBQfFe2to",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-genero",
+          "prioridade": "complementar",
+          "justificativa": "Definir divisão sexual do trabalho."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-6e644b37644b612d73436f",
+      "nome": "Tipos de violência na Lei Maria da Penha",
+      "autor": "Canal MPF",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ndK7dKa-sCo",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-violencia",
+          "prioridade": "complementar",
+          "justificativa": "Distinguir tipos de violência."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-653172574737696d4d6830",
+      "nome": "Rede de enfrentamento da violência",
+      "autor": "União de Mulheres de São Paulo",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=e1rWG7imMh0",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-violencia",
+          "prioridade": "complementar",
+          "justificativa": "Situar a rede de enfrentamento."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-5859517a6d314648455163",
+      "nome": "História da Lei Maria da Penha",
+      "autor": "ministeriopublicosc",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=XYQzm1FHEQc",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-violencia",
+          "prioridade": "complementar",
+          "justificativa": "Contextualizar a criação da lei."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-58377679666b326e4c6559",
+      "nome": "Interseccionalidade de raça, gênero e classe",
+      "autor": "Plataforma Gonçalves Dias",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=X7vyfk2nLeY",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-interseccoes",
+          "prioridade": "principal",
+          "justificativa": "Analisar barreiras combinadas de raça, classe e gênero."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-6734525636354f38436659",
+      "nome": "Desigualdades no trabalho",
+      "autor": "mptrabalho",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=g4RV65O8CfY",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-interseccoes",
+          "prioridade": "complementar",
+          "justificativa": "Observar desigualdades no trabalho."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-59684554577744542d5734",
+      "nome": "Freyre e Sérgio Buarque de Holanda",
+      "autor": "TV Oficina",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=YhETWwDT-W4",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-formacao",
+          "prioridade": "complementar",
+          "justificativa": "Comparar Freyre e Sérgio Buarque."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-7242747247766936795730",
+      "nome": "Darcy Ribeiro e os cinco Brasis",
+      "autor": "Parabólica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=rBtrGvi6yW0",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-formacao",
+          "prioridade": "complementar",
+          "justificativa": "Examinar a formação brasileira em Darcy Ribeiro."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-374a726270655933495341",
+      "nome": "Resistências quilombolas e indígenas",
+      "autor": "MultiRio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=7JrbpeY3ISA",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-escravidao",
+          "prioridade": "complementar",
+          "justificativa": "Comparar resistência quilombola e indígena."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-6f6357713734304268434d",
+      "nome": "Resistência à escravidão indígena",
+      "autor": "outra.historia",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ocWq740BhCM",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-escravidao",
+          "prioridade": "complementar",
+          "justificativa": "Aprofundar estratégias indígenas."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-305a4e6b74485078706538",
+      "nome": "Discriminação e resistência após a abolição",
+      "autor": "Canal Futura",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=0ZNktHPxpe8",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-pos-abolicao",
+          "prioridade": "complementar",
+          "justificativa": "Relacionar discriminação e resistência após a abolição."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-6a795343577853344e7a30",
+      "nome": "Florestan Fernandes e a integração social",
+      "autor": "PROF. MARCOS HENRIQUE AMARAL",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=jySCWxS4Nz0",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-pos-abolicao",
+          "prioridade": "complementar",
+          "justificativa": "Examinar a interpretação de Florestan Fernandes."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-38396344794866314b4651",
+      "nome": "Movimento negro brasileiro contemporâneo I",
+      "autor": "uspfflch",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=89cDyHf1KFQ",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-movimento-negro",
+          "prioridade": "complementar",
+          "justificativa": "Situar a formação do movimento negro contemporâneo."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-475163524b533478617077",
+      "nome": "Movimento negro brasileiro contemporâneo II",
+      "autor": "uspfflch",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=GQcRKS4xapw",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-movimento-negro",
+          "prioridade": "complementar",
+          "justificativa": "Prosseguir no estudo de sua organização."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-38475034335f7138686138",
+      "nome": "Trajetória do Movimento Negro Unificado",
+      "autor": "Rede TVT",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=8GP43_q8ha8",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-movimento-negro",
+          "prioridade": "complementar",
+          "justificativa": "Contextualizar a trajetória do MNU."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-414938556f3754476a7751",
+      "nome": "Epistemicídio em Sueli Carneiro",
+      "autor": "Isaac Torquato - Canal de História.",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=AI8Uo7TGjwQ",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-intelectuais",
+          "prioridade": "complementar",
+          "justificativa": "Contrastar com o epistemicídio em Sueli Carneiro."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-6f7a41676531435a647563",
+      "nome": "Amefricanidade em Lélia Gonzalez",
+      "autor": "Plano Geral Filmes",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ozAge1CZduc",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-intelectuais",
+          "prioridade": "complementar",
+          "justificativa": "Explorar a noção de amefricanidade."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-4945635a3670546c5a4a59",
+      "nome": "Povos indígenas e direitos",
+      "autor": "Partiu Universidade",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=IEcZ6pTlZJY",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-indigenas",
+          "prioridade": "principal",
+          "justificativa": "Introduzir pluralidade e direitos indígenas."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-2d6f3849756e7071675859",
+      "nome": "Trajetória de Ailton Krenak",
+      "autor": "Assembleia de Minas Gerais",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=-o8IunpqgXY",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-indigenas",
+          "prioridade": "complementar",
+          "justificativa": "Ouvir a trajetória de luta de Ailton Krenak."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-4e7157654a53344b497545",
+      "nome": "Txai Suruí em questão do ENEM",
+      "autor": "Prof. Braian",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=NqWeJS4KIuE",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-indigenas",
+          "prioridade": "resolucao",
+          "justificativa": "Analisar uma questão sobre Txai Suruí."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-777377696c4346337a4f41",
+      "nome": "Estado e poder",
+      "autor": "Parabólica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=wswilCF3zOA",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-estado",
+          "prioridade": "principal",
+          "justificativa": "Diferenciar Estado e poder."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-5571696157307a49455367",
+      "nome": "Poder político e Estado moderno",
+      "autor": "Herbert Miguel",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=UqiaW0zIESg",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-estado",
+          "prioridade": "complementar",
+          "justificativa": "Relacionar poder político e Estado moderno."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-4d532d2d6b674d4e504951",
+      "nome": "Patrimonialismo na administração pública",
+      "autor": "Gustavo Bisinoto",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=MS--kgMNPIQ",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-patrimonialismo",
+          "prioridade": "complementar",
+          "justificativa": "Identificar a lógica patrimonialista."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-33644d4d78424855474a38",
+      "nome": "Modalidades de democracia",
+      "autor": "Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=3dMMxBHUGJ8",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-democracia",
+          "prioridade": "principal",
+          "justificativa": "Distinguir modalidades de democracia."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-42385130384f3979573049",
+      "nome": "Cidadania e direitos individuais",
+      "autor": "Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=B8Q08O9yW0I",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-direitos",
+          "prioridade": "complementar",
+          "justificativa": "Diferenciar direitos individuais."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-7237556632785f61676a6b",
+      "nome": "Constituições brasileiras",
+      "autor": "Débora Aladim",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=r7Uf2x_agjk",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "capitulos",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-constituicoes",
+          "prioridade": "principal",
+          "justificativa": "Comparar constituições brasileiras.",
+          "capitulos": [
+            {
+              "nome": "Panorama constitucional",
+              "inicioSegundos": 60
+            },
+            {
+              "nome": "Constituição de 1988",
+              "inicioSegundos": 1581
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-7937496a53585246626930",
+      "nome": "Políticas públicas e direitos sociais",
+      "autor": "centrodemidias",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=y7IjSXRFbi0",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-politicas",
+          "prioridade": "principal",
+          "justificativa": "Examinar acesso a moradia e saneamento."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-7347456573326458614345",
+      "nome": "Participação nas políticas públicas",
+      "autor": "Maria da Glória Gohn — Plataforma dos Centros Urbanos",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=sGEes2dXaCE",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-politicas",
+          "prioridade": "complementar",
+          "justificativa": "Estudar participação em políticas públicas."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-5545695272303845382d45",
+      "nome": "Cotas e acesso ao ensino superior",
+      "autor": "Ufes Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=UEiRr08E8-E",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-afirmativas",
+          "prioridade": "complementar",
+          "justificativa": "Examinar acesso ao ensino superior."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-744e6362613369786a7977",
+      "nome": "Permanência na universidade",
+      "autor": "Unesp Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=tNcba3ixjyw",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-afirmativas",
+          "prioridade": "complementar",
+          "justificativa": "Aprofundar a permanência na universidade."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-743330726457312d463473",
+      "nome": "Direitos humanos e acesso à justiça",
+      "autor": "Patricia Magno Estudos Juridicos",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=t30rdW1-F4s",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-justica",
+          "prioridade": "complementar",
+          "justificativa": "Relacionar direitos humanos e acesso à justiça."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-3736475f5759684341496b",
+      "nome": "Defensoria Pública e cidadania",
+      "autor": "TV Senado",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=76G_WYhCAIk",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-justica",
+          "prioridade": "complementar",
+          "justificativa": "Estudar o papel da Defensoria."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-344c742d76324e436b4c38",
+      "nome": "Movimentos sociais e mobilização",
+      "autor": "Toda Matéria",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=4Lt-v2NCkL8",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-movimentos",
+          "prioridade": "principal",
+          "justificativa": "Identificar formas de mobilização coletiva."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-7a5567775a7071386e456b",
+      "nome": "Movimento operário na Primeira República",
+      "autor": "Explicador Virtual - EV@",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=zUgwZpq8nEk",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-operarios",
+          "prioridade": "principal",
+          "justificativa": "Situar a organização operária na Primeira República."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-365873597031386873796f",
+      "nome": "Greve geral de 1917",
+      "autor": "Rede TVT",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=6XsYp18hsyo",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-operarios",
+          "prioridade": "complementar",
+          "justificativa": "Examinar a greve de 1917."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-4c50575936376e41337138",
+      "nome": "Movimento sufragista",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=LPWY67nA3q8",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-mulheres",
+          "prioridade": "principal",
+          "justificativa": "Relacionar sufrágio e participação eleitoral."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-376336594351382d434777",
+      "nome": "Feminismos e suas reivindicações",
+      "autor": "Filadd Brasil",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=7c6YCQ8-CGw",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-mulheres",
+          "prioridade": "complementar",
+          "justificativa": "Comparar fases do feminismo."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-5956456465464866512d77",
+      "nome": "Revolução Russa de 1917",
+      "autor": "Canal História e Imagens",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=YVEdeFHfQ-w",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "capitulos",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-revolucoes",
+          "prioridade": "complementar",
+          "justificativa": "Examinar a experiência revolucionária russa.",
+          "capitulos": [
+            {
+              "nome": "Revolução de Outubro",
+              "inicioSegundos": 264
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-6b46736e55795f68514659",
+      "nome": "Revolução Cubana",
+      "autor": "Descomplica",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=kFsnUy_hQFY",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-revolucoes",
+          "prioridade": "complementar",
+          "justificativa": "Incluir o caso cubano na comparação."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-5a706759525849776f3445",
+      "nome": "Revoltas regenciais",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=ZpgYRXIwo4E",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-nacao",
+          "prioridade": "principal",
+          "justificativa": "Situar as disputas regionais na Regência."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-71556c7a4f725379576577",
+      "nome": "Cabanagem e demandas regionais",
+      "autor": "Canal History Brasil",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=qUlzOrSyWew",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "capitulos",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-nacao",
+          "prioridade": "complementar",
+          "justificativa": "Examinar atores e demandas da Cabanagem.",
+          "capitulos": [
+            {
+              "nome": "Documento dos cabanos",
+              "inicioSegundos": 63
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-3436385a56516846376749",
+      "nome": "Branqueamento e imigração no Brasil",
+      "autor": "Canal História Nossas Histórias",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=468ZVQhF7gI",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-migracoes",
+          "prioridade": "complementar",
+          "justificativa": "Investigar a política de branqueamento."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-4a524e37745a6439745338",
+      "nome": "Vilas operárias de São Paulo",
+      "autor": "TV Brasil",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=JRN7tZd9tS8",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-urbana",
+          "prioridade": "complementar",
+          "justificativa": "Examinar registros das vilas operárias paulistas."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-643133305653486f775f6b",
+      "nome": "Modernização do campo",
+      "autor": "Prof. Rafael - Cola no Careca",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=d130VSHow_k",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-rural",
+          "prioridade": "principal",
+          "justificativa": "Relacionar técnicas e transformações do campo."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-56736a6679554f6b544767",
+      "nome": "Relações de trabalho no campo",
+      "autor": "Quadro Livre",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=VsjfyUOkTGg",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-rural",
+          "prioridade": "complementar",
+          "justificativa": "Comparar vínculos de trabalho rural."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-533847434b587636474641",
+      "nome": "Relações entre campo e cidade",
+      "autor": "Prof. Paulo de Oliveira",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=S8GCKXv6GFA",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-campo-cidade",
+          "prioridade": "complementar",
+          "justificativa": "Investigar relações econômicas entre campo e cidade."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-4f5236684d2d517242476b",
+      "nome": "Pluriatividade no campo",
+      "autor": "MultiRio",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=OR6hM-QrBGk",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-campo-cidade",
+          "prioridade": "complementar",
+          "justificativa": "Examinar a combinação de ocupações rurais."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-51575f47774a6c76694767",
+      "nome": "Bens comuns e ação coletiva",
+      "autor": "Rafael Duckur",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=QW_GwJlviGg",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-recursos",
+          "prioridade": "complementar",
+          "justificativa": "Discutir a gestão de bens comuns."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-4e4f69336f6a786b796367",
+      "nome": "Racismo ambiental e conflitos",
+      "autor": "Tribunal Superior do Trabalho",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=NOi3ojxkycg",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-riscos",
+          "prioridade": "complementar",
+          "justificativa": "Identificar distribuição racialmente desigual de riscos."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-53594f6144764157775467",
+      "nome": "Vulnerabilidade e crise climática",
+      "autor": "TV Senado",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=SYOaDvAWwTg",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-riscos",
+          "prioridade": "complementar",
+          "justificativa": "Observar a exposição de populações vulneráveis."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-44314653424e486971684d",
+      "nome": "Conflitos fundiários em áreas protegidas",
+      "autor": "Brasil Bioma",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=D1FSBNHiqhM",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-conservacao",
+          "prioridade": "complementar",
+          "justificativa": "Examinar conflitos fundiários em áreas protegidas."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-595a302d567776586f3841",
+      "nome": "Comunidades tradicionais e conservação",
+      "autor": "Cultural Values of Nature",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=YZ0-VwvXo8A",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-conservacao",
+          "prioridade": "complementar",
+          "justificativa": "Contrastar a perspectiva de comunidades tradicionais."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-746c664d7a774476307163",
+      "nome": "Sociedade de consumo",
+      "autor": "Brasil Escola Oficial",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=tlfMzwDv0qc",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "referencia-externa",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-consumo",
+          "prioridade": "principal",
+          "justificativa": "Estudar a organização social do consumo."
+        }
+      ]
+    },
+    {
+      "id": "sociologia-video-6259587563797532374930",
+      "nome": "Consumo consciente",
+      "autor": "Marcela Miranda",
+      "tipo": "videoaula",
+      "plataforma": "YouTube",
+      "endereco": "https://www.youtube.com/watch?v=bYXucyu27I0",
+      "verificacao": {
+        "data": "2026-12-31",
+        "metodo": "capitulos",
+        "publicacao": "documentada-externamente",
+        "reproducao": "pendente"
+      },
+      "direitos": "Link para a publicação original. Sem autorização presumida de reprodução.",
+      "associacoes": [
+        {
+          "topico": "sociologia-consumo",
+          "prioridade": "complementar",
+          "justificativa": "Discutir práticas de consumo consciente.",
+          "capitulos": [
+            {
+              "nome": "Consumo consciente",
+              "inicioSegundos": 39
+            }
+          ]
         }
       ]
     }
@@ -68477,6 +71273,326 @@
       "id": "filosofia-natureza",
       "suficiencia": "parcial",
       "justificativa": "Falta comparar justificações do uso privado e comum e consequências físicas em contextos distintos."
+    },
+    {
+      "id": "sociologia-surgimento",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir os vínculos com industrialização e a pluralidade de projetos de ciência social."
+    },
+    {
+      "id": "sociologia-imaginacao",
+      "suficiencia": "prevista",
+      "justificativa": "A passagem da biografia à estrutura é o eixo comum. Aplicar a um caso de desemprego."
+    },
+    {
+      "id": "sociologia-pesquisa",
+      "suficiencia": "parcial",
+      "justificativa": "Faltam uma introdução geral e critérios de escolha da amostra. Os exemplos tratam de coleta."
+    },
+    {
+      "id": "sociologia-indicadores",
+      "suficiencia": "parcial",
+      "justificativa": "Falta calcular uma taxa educacional e comparar períodos de mesma base."
+    },
+    {
+      "id": "sociologia-causa",
+      "suficiencia": "prevista",
+      "justificativa": "O capítulo sobre terceira variável permite examinar uma explicação rival para a associação observada."
+    },
+    {
+      "id": "sociologia-fato",
+      "suficiencia": "prevista",
+      "justificativa": "O par permite estudar coerção e exterioridade. Conferir se as ilustrações distinguem sanção e força física."
+    },
+    {
+      "id": "sociologia-solidariedade",
+      "suficiencia": "prevista",
+      "justificativa": "A combinação aproxima as formas de coesão da regulação moral. Evitar definir anomia como simples falta de leis."
+    },
+    {
+      "id": "sociologia-liberalismo",
+      "suficiencia": "parcial",
+      "justificativa": "Falta confronto explícito entre liberdade contratual e assimetria de negociação no século XX."
+    },
+    {
+      "id": "sociologia-classes",
+      "suficiencia": "prevista",
+      "justificativa": "Os capítulos articulam consciência de classe e produção de excedente. Distinguir propriedade e nível de renda."
+    },
+    {
+      "id": "sociologia-alienacao",
+      "suficiencia": "prevista",
+      "justificativa": "A entrada pelo trabalho e o verbete especializado permitem distinguir perda do controle sobre a atividade e sobre o produto."
+    },
+    {
+      "id": "sociologia-acao",
+      "suficiencia": "prevista",
+      "justificativa": "Separar os motivos da ação do recurso teórico usado para compará-los. Tipo ideal não é padrão de virtude."
+    },
+    {
+      "id": "sociologia-dominacao",
+      "suficiencia": "prevista",
+      "justificativa": "A revisão e a leitura do clássico permitem contrastar razões de obediência sem confundir legitimidade e aprovação moral."
+    },
+    {
+      "id": "sociologia-burocracia",
+      "suficiencia": "prevista",
+      "justificativa": "A exposição de vantagens e problemas permite situar a administração por regras no processo de racionalização."
+    },
+    {
+      "id": "sociologia-instituicoes",
+      "suficiencia": "parcial",
+      "justificativa": "Falta articular papéis a regras duráveis e às funções de família, escola e Estado."
+    },
+    {
+      "id": "sociologia-socializacao",
+      "suficiencia": "prevista",
+      "justificativa": "A comparação das etapas permite reconhecer agentes de socialização. Verificar se evita limites rígidos de idade."
+    },
+    {
+      "id": "sociologia-interacao",
+      "suficiencia": "parcial",
+      "justificativa": "A identidade atribuída está presente. Falta evidência sobre apresentação de si no cotidiano."
+    },
+    {
+      "id": "sociologia-controle",
+      "suficiencia": "parcial",
+      "justificativa": "Falta ligar as formas de sanção à produção social do desvio. A abordagem criminológica é complementar."
+    },
+    {
+      "id": "sociologia-cultura",
+      "suficiencia": "prevista",
+      "justificativa": "As diferenças brasileiras e a construção de pertencimento permitem discutir cultura sem hierarquia escolar."
+    },
+    {
+      "id": "sociologia-relativismo",
+      "suficiencia": "prevista",
+      "justificativa": "As duas perspectivas favorecem comparar critérios de julgamento. Contextualizar não implica aprovar toda prática."
+    },
+    {
+      "id": "sociologia-patrimonio",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir quem decide o reconhecimento de um bem e quais memórias ficam excluídas."
+    },
+    {
+      "id": "sociologia-religiao",
+      "suficiencia": "prevista",
+      "justificativa": "O estudo institucional, o caso brasileiro e a leitura clássica permitem relacionar rito e pertencimento sem generalizar uma tradição."
+    },
+    {
+      "id": "sociologia-representacoes",
+      "suficiencia": "parcial",
+      "justificativa": "Falta distinguir representações coletivas e ideologia a partir de discursos cotidianos."
+    },
+    {
+      "id": "sociologia-industria-cultural",
+      "suficiencia": "parcial",
+      "justificativa": "Falta contraste documentado entre cultura popular e mercantilização, incluindo a ação das audiências."
+    },
+    {
+      "id": "sociologia-redes",
+      "suficiencia": "prevista",
+      "justificativa": "A aula escolar e a entrevista permitem contrastar vínculos digitais e condições de acesso. Datar os dados citados."
+    },
+    {
+      "id": "sociologia-modos",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir as diferenças entre escravidão, servidão e assalariamento sem propor uma sequência universal."
+    },
+    {
+      "id": "sociologia-fabrica",
+      "suficiencia": "parcial",
+      "justificativa": "Falta evidência específica sobre disciplina do tempo e controle do ritmo fabril."
+    },
+    {
+      "id": "sociologia-modelos",
+      "suficiencia": "prevista",
+      "justificativa": "A comparação entre modelos e o recorte toyotista permitem investigar a organização das tarefas."
+    },
+    {
+      "id": "sociologia-emprego",
+      "suficiencia": "prevista",
+      "justificativa": "A base escolar, a definição estatística e o debate acadêmico distinguem vínculo, ocupação e condições de trabalho."
+    },
+    {
+      "id": "sociologia-automacao",
+      "suficiencia": "parcial",
+      "justificativa": "Falta distinguir automação de tarefas de gestão algorítmica do trabalho."
+    },
+    {
+      "id": "sociologia-globalizacao",
+      "suficiencia": "parcial",
+      "justificativa": "O enfoque sindical e a distribuição das etapas produtivas precisam de uma introdução sobre terceirização e telecomunicações."
+    },
+    {
+      "id": "sociologia-estratificacao",
+      "suficiencia": "prevista",
+      "justificativa": "A comparação de posições e possibilidades de mudança evita reduzir hierarquias a faixas de renda."
+    },
+    {
+      "id": "sociologia-capitais",
+      "suficiencia": "prevista",
+      "justificativa": "Conectar capitais e reprodução escolar com o capítulo de violência simbólica. Evitar determinismo."
+    },
+    {
+      "id": "sociologia-pobreza",
+      "suficiencia": "parcial",
+      "justificativa": "A distribuição urbana contextualiza a questão. Falta a explicação multidimensional da pobreza."
+    },
+    {
+      "id": "sociologia-genero",
+      "suficiencia": "parcial",
+      "justificativa": "Falta comparar uso do tempo em bases equivalentes. Depoimentos ilustram experiências sem estimar prevalência."
+    },
+    {
+      "id": "sociologia-violencia",
+      "suficiencia": "parcial",
+      "justificativa": "Relacionar mobilização e proteção institucional. Conferir vigência das referências legais e alcance local da rede."
+    },
+    {
+      "id": "sociologia-interseccoes",
+      "suficiencia": "prevista",
+      "justificativa": "Conceito e exemplo laboral permitem analisar barreiras combinadas. Evitar somar mecanicamente disparidades."
+    },
+    {
+      "id": "sociologia-formacao",
+      "suficiencia": "parcial",
+      "justificativa": "As exposições separadas não asseguram cotejo crítico de patriarcalismo, personalismo e diversidade regional."
+    },
+    {
+      "id": "sociologia-escravidao",
+      "suficiencia": "parcial",
+      "justificativa": "Introdução escolar e caso histórico. Falta comparar a organização coercitiva do trabalho com formas coletivas de resistência."
+    },
+    {
+      "id": "sociologia-pos-abolicao",
+      "suficiencia": "parcial",
+      "justificativa": "Confrontar as barreiras de inserção laboral com o conceito posterior de racismo estrutural."
+    },
+    {
+      "id": "sociologia-movimento-negro",
+      "suficiencia": "parcial",
+      "justificativa": "A sequência universitária e a entrevista exigem mediação sobre organização, pautas e conquistas."
+    },
+    {
+      "id": "sociologia-intelectuais",
+      "suficiencia": "parcial",
+      "justificativa": "Falta uma comparação contextualizada entre as autoras e a discussão do acesso à educação."
+    },
+    {
+      "id": "sociologia-indigenas",
+      "suficiencia": "prevista",
+      "justificativa": "Combinar diversidade, reivindicações e voz indígena. Não tomar uma liderança como representante de todos os povos."
+    },
+    {
+      "id": "sociologia-estado",
+      "suficiencia": "prevista",
+      "justificativa": "A relação entre poder e instituições pode ser examinada em perspectiva histórica. Distinguir Estado e governo."
+    },
+    {
+      "id": "sociologia-patrimonialismo",
+      "suficiencia": "parcial",
+      "justificativa": "Falta conectar a forma administrativa à dominação tradicional sem usar o termo como sinônimo de corrupção."
+    },
+    {
+      "id": "sociologia-democracia",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir se os dois percursos permitem comparar participação formal e capacidade efetiva de influenciar decisões."
+    },
+    {
+      "id": "sociologia-direitos",
+      "suficiencia": "parcial",
+      "justificativa": "Falta evidência de comparação entre direitos civis, sociais e políticos como conquistas históricas."
+    },
+    {
+      "id": "sociologia-constituicoes",
+      "suficiencia": "parcial",
+      "justificativa": "Comparar a inscrição constitucional dos direitos e as condições materiais de acesso."
+    },
+    {
+      "id": "sociologia-politicas",
+      "suficiencia": "prevista",
+      "justificativa": "O caso da moradia e do saneamento permite discutir acesso e participação na definição de prioridades."
+    },
+    {
+      "id": "sociologia-afirmativas",
+      "suficiencia": "prevista",
+      "justificativa": "Distinguir ingresso de permanência por meio de dois casos institucionais. Datar as regras de cada política."
+    },
+    {
+      "id": "sociologia-justica",
+      "suficiencia": "parcial",
+      "justificativa": "A discussão jurídica e o caso institucional precisam de comparação entre igualdade formal e barreiras de acesso."
+    },
+    {
+      "id": "sociologia-movimentos",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir como se constroem alianças, recursos e estratégias coletivas além da definição do movimento."
+    },
+    {
+      "id": "sociologia-operarios",
+      "suficiencia": "prevista",
+      "justificativa": "O caso da greve permite examinar as reivindicações e formas de organização no período."
+    },
+    {
+      "id": "sociologia-mulheres",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir diferenças de classe e raça e os limites da periodização em ondas."
+    },
+    {
+      "id": "sociologia-revolucoes",
+      "suficiencia": "parcial",
+      "justificativa": "Comparar o papel de trabalhadores e camponeses nas três experiências. Os casos não fazem a síntese."
+    },
+    {
+      "id": "sociologia-nacao",
+      "suficiencia": "parcial",
+      "justificativa": "Falta explicitar a disputa pelo pertencimento à nação além do conflito regional."
+    },
+    {
+      "id": "sociologia-migracoes",
+      "suficiencia": "parcial",
+      "justificativa": "O recorte histórico e o panorama dos fluxos exigem comparação das políticas de integração e exclusão."
+    },
+    {
+      "id": "sociologia-urbana",
+      "suficiencia": "parcial",
+      "justificativa": "Falta documentar relações de ajuda e sociabilidade para além do local de trabalho."
+    },
+    {
+      "id": "sociologia-rural",
+      "suficiencia": "prevista",
+      "justificativa": "A mudança técnica pode ser confrontada com a diversidade de vínculos e posições no campo."
+    },
+    {
+      "id": "sociologia-terra",
+      "suficiencia": "prevista",
+      "justificativa": "Cruzar concentração da propriedade com reivindicações e diferenças entre organizações rurais."
+    },
+    {
+      "id": "sociologia-campo-cidade",
+      "suficiencia": "parcial",
+      "justificativa": "A dimensão econômica e as ocupações combinadas precisam de evidência sobre vínculos familiares e circulação de pessoas."
+    },
+    {
+      "id": "sociologia-recursos",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir diversidade de regras de acesso e gestão coletiva. A degradação não é inevitável."
+    },
+    {
+      "id": "sociologia-riscos",
+      "suficiencia": "parcial",
+      "justificativa": "Conferir o vínculo com uma atividade econômica. A descrição do primeiro vídeo corrige o gráfico aos 19min56s. Não ensinar o valor da tela como dado atual."
+    },
+    {
+      "id": "sociologia-conservacao",
+      "suficiencia": "parcial",
+      "justificativa": "Distinguir o manifesto de uma análise independente e verificar quem participou das decisões."
+    },
+    {
+      "id": "sociologia-consumo",
+      "suficiencia": "parcial",
+      "justificativa": "Falta articular escolhas individuais, incentivos à produção e responsabilidade coletiva."
     }
   ],
   "eixos": [

@@ -1,0 +1,2412 @@
+[
+  {
+    "youtubeId": "uVDO_qw1Meg",
+    "material": "sociologia-video-7556444f5f7177314d6567",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-surgimento",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Comte e a busca por leis sociais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "_1DdzYotklw",
+    "material": "sociologia-video-5f3144647a596f746b6c77",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-surgimento",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Contexto histórico do positivismo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "l7PRsNzMeFU",
+    "material": "sociologia-video-6c375052734e7a4d654655",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-imaginacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Relacionar trajetória pessoal e estrutura social."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ClHHq6eaYM0",
+    "material": "sociologia-video-436c484871366561594d30",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-imaginacao",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Retomar a formulação de Mills."
+      }
+    ]
+  },
+  {
+    "youtubeId": "5p_nV95_3s8",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "sociologia-pesquisa",
+        "decisao": "pendente",
+        "motivo": "A primeira parte de metodologia geral não delimita a pesquisa social."
+      }
+    ]
+  },
+  {
+    "youtubeId": "hVNdfBKBkTc",
+    "material": "sociologia-video-68564e6466424b426b5463",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-pesquisa",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Comparar abordagens qualitativas e quantitativas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "KA74Z_eoNrc",
+    "material": "sociologia-video-4b4137345a5f656f4e7263",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-pesquisa",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Observar práticas em campo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "1gCdkUrLsYE",
+    "material": "sociologia-video-316743646b55724c735945",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-pesquisa",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Testar perguntas de entrevista."
+      }
+    ]
+  },
+  {
+    "youtubeId": "xVfZ2zu07mg",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "sociologia-indicadores",
+        "decisao": "pendente",
+        "motivo": "A identificação pela biblioteca não esclarece a procedência da aula."
+      }
+    ]
+  },
+  {
+    "youtubeId": "d16l3XgLhf0",
+    "material": "sociologia-video-6431366c3358674c686630",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-indicadores",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Localizar dados de trabalho, renda e educação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "xx0h3yXa_FU",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "sociologia-indicadores",
+        "decisao": "rejeitada",
+        "motivo": "O exemplo isolado não explica o denominador e pode ser lido como dado atual."
+      }
+    ]
+  },
+  {
+    "youtubeId": "MNFCg8BAj_E",
+    "material": "sociologia-video-4d4e4643673842416a5f45",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-indicadores",
+        "decisao": "aprovada",
+        "capitulos": [
+          {
+            "nome": "PNAD Contínua",
+            "inicioSegundos": 48
+          }
+        ],
+        "prioridade": "complementar",
+        "motivo": "Identificar a base da taxa de desocupação."
+      },
+      {
+        "topico": "sociologia-emprego",
+        "decisao": "aprovada",
+        "capitulos": [
+          {
+            "nome": "Ocupação e trabalho",
+            "inicioSegundos": 325
+          },
+          {
+            "nome": "Desocupação e desemprego",
+            "inicioSegundos": 502
+          }
+        ],
+        "prioridade": "complementar",
+        "motivo": "Interpretar o indicador de desocupação."
+      },
+      {
+        "topico": "sociologia-automacao",
+        "decisao": "aprovada",
+        "capitulos": [
+          {
+            "nome": "Trabalho em aplicativos",
+            "inicioSegundos": 779
+          }
+        ],
+        "prioridade": "complementar",
+        "motivo": "Discutir a classificação dos trabalhadores de aplicativos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "E1-ooBDLKII",
+    "material": "sociologia-video-45312d6f6f42444c4b4949",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-causa",
+        "decisao": "aprovada",
+        "capitulos": [
+          {
+            "nome": "Correlação e causalidade",
+            "inicioSegundos": 267
+          },
+          {
+            "nome": "Terceira variável",
+            "inicioSegundos": 356
+          }
+        ],
+        "prioridade": "principal",
+        "motivo": "Diferenciar associação e causalidade."
+      }
+    ]
+  },
+  {
+    "youtubeId": "FTne3iQjho0",
+    "material": "sociologia-video-46546e653369516a686f30",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-causa",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Discutir associações espúrias."
+      }
+    ]
+  },
+  {
+    "youtubeId": "85ERH2rAYUg",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "sociologia-causa",
+        "decisao": "rejeitada",
+        "motivo": "A formalização paramétrica excede o nível necessário para distinguir explicações rivais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "vhG_RzzZeSg",
+    "material": "sociologia-video-7668475f527a7a5a655367",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-fato",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Reconhecer as propriedades do fato social."
+      }
+    ]
+  },
+  {
+    "youtubeId": "2iOlDKkex7k",
+    "material": "sociologia-video-32694f6c444b6b6578376b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-fato",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Revisar o conceito em Durkheim."
+      }
+    ]
+  },
+  {
+    "youtubeId": "DkFC0atm0FU",
+    "material": "sociologia-video-446b46433061746d304655",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-solidariedade",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Relacionar divisão do trabalho e formas de solidariedade."
+      }
+    ]
+  },
+  {
+    "youtubeId": "GaZ_A7c3sAE",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "sociologia-solidariedade",
+        "decisao": "rejeitada",
+        "motivo": "Repete a comparação sem trazer a questão da regulação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "H5C2UGtH0jo",
+    "material": "sociologia-video-4835433255477448306a6f",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-solidariedade",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Analisar anomia e regulação moral."
+      }
+    ]
+  },
+  {
+    "youtubeId": "LpqOU5sXxtg",
+    "material": "sociologia-video-4c70714f55357358787467",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-liberalismo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Contrastar correntes sociais do século XIX."
+      }
+    ]
+  },
+  {
+    "youtubeId": "dvftpSM6LhU",
+    "material": "sociologia-video-6476667470534d364c6855",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-liberalismo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Examinar a crítica marxista."
+      }
+    ]
+  },
+  {
+    "youtubeId": "xLzGr2ShOeY",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "sociologia-liberalismo",
+        "decisao": "rejeitada",
+        "motivo": "O contexto econômico das Luzes é anterior à controvérsia central do tópico."
+      }
+    ]
+  },
+  {
+    "youtubeId": "5d-HYxZq2io",
+    "material": "sociologia-video-35642d4859785a7132696f",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-classes",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Relacionar mais-valia e antagonismo de classes."
+      }
+    ]
+  },
+  {
+    "youtubeId": "mZbgdo2JQho",
+    "material": "sociologia-video-6d5a6267646f324a51686f",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-classes",
+        "decisao": "aprovada",
+        "capitulos": [
+          {
+            "nome": "Classes e consciência de classe",
+            "inicioSegundos": 292
+          },
+          {
+            "nome": "Mais-valia",
+            "inicioSegundos": 450
+          }
+        ],
+        "prioridade": "complementar",
+        "motivo": "Contextualizar o pensamento de Marx."
+      },
+      {
+        "topico": "sociologia-alienacao",
+        "decisao": "aprovada",
+        "capitulos": [
+          {
+            "nome": "Alienação",
+            "inicioSegundos": 378
+          }
+        ],
+        "prioridade": "complementar",
+        "motivo": "Identificar alienação na teoria marxista."
+      }
+    ]
+  },
+  {
+    "youtubeId": "5J-hd8aFJAo",
+    "material": "sociologia-video-354a2d68643861464a416f",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-alienacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Identificar alienação no processo de trabalho."
+      }
+    ]
+  },
+  {
+    "youtubeId": "VR4kD_9kY4M",
+    "material": "sociologia-video-5652346b445f396b59344d",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-alienacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aprofundar a definição com Ricardo Antunes."
+      }
+    ]
+  },
+  {
+    "youtubeId": "L2ttTEg5Onk",
+    "material": "sociologia-video-4c327474544567354f6e6b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-acao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Aproximar ação social e construção de tipos ideais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "K3E6C7YVIWQ",
+    "material": "sociologia-video-4b33453643375956495751",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-acao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Distinguir motivos da ação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "3gbw7-lCNWI",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "sociologia-acao",
+        "decisao": "rejeitada",
+        "motivo": "A aula inicial já explicita o instrumento analítico e a segunda detalha os motivos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "3zwYN9Sv3cU",
+    "material": "sociologia-video-337a77594e395376336355",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-dominacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Comparar fundamentos da dominação legítima."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Udj8olsUwyE",
+    "material": "sociologia-video-55646a386f6c7355777945",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-dominacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aprofundar a tipologia de Weber."
+      }
+    ]
+  },
+  {
+    "youtubeId": "py01JDTJSTQ",
+    "material": "sociologia-video-707930314a44544a535451",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-burocracia",
+        "decisao": "aprovada",
+        "capitulos": [
+          {
+            "nome": "Perspectiva de Weber",
+            "inicioSegundos": 1037
+          },
+          {
+            "nome": "Vantagens e problemas",
+            "inicioSegundos": 1339
+          }
+        ],
+        "prioridade": "principal",
+        "motivo": "Estudar a organização burocrática."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ZmRG7G5zpog",
+    "material": "sociologia-video-5a6d52473747357a706f67",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-burocracia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Situar o processo de racionalização."
+      }
+    ]
+  },
+  {
+    "youtubeId": "iNDJtmGxrUY",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "sociologia-instituicoes",
+        "decisao": "pendente",
+        "motivo": "O título genérico não indica quais mecanismos ou exemplos de instituição são tratados."
+      }
+    ]
+  },
+  {
+    "youtubeId": "qDvxmq-s5OM",
+    "material": "sociologia-video-714476786d712d73354f4d",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-instituicoes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Distinguir papel e posição social."
+      }
+    ]
+  },
+  {
+    "youtubeId": "92UBpVkl0v0",
+    "material": "sociologia-video-3932554270566b6c307630",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-socializacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Distinguir etapas da socialização."
+      }
+    ]
+  },
+  {
+    "youtubeId": "c9EOlJ6l7IQ",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "sociologia-socializacao",
+        "decisao": "rejeitada",
+        "motivo": "Repete as duas etapas sem exemplo distinto documentado."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Ym4iH6YrPDg",
+    "material": "sociologia-video-596d346948365972504467",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-interacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Estudar a atribuição de estigmas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "iZ5aHw54kXc",
+    "material": "sociologia-video-695a3561487735346b5863",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-interacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Relacionar estigma e identidade."
+      }
+    ]
+  },
+  {
+    "youtubeId": "9Hvg1EkE3aQ",
+    "material": "sociologia-video-3948766731456b45336151",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-controle",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Interpretar vigilância e disciplina."
+      }
+    ]
+  },
+  {
+    "youtubeId": "e6FNKBjkG5M",
+    "material": "sociologia-video-6536464e4b426a6b47354d",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-controle",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Distinguir controles formais e informais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "emtya051pWw",
+    "material": "sociologia-video-656d747961303531705777",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-cultura",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Identificar diferenças culturais no Brasil."
+      }
+    ]
+  },
+  {
+    "youtubeId": "bJidUUv0BA4",
+    "material": "sociologia-video-624a696455557630424134",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-cultura",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Relacionar identidade e cultura."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Jg6kjP1y0GA",
+    "material": "sociologia-video-4a67366b6a503179304741",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-relativismo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Comparar critérios de julgamento cultural."
+      }
+    ]
+  },
+  {
+    "youtubeId": "lwjqdR3ytRc",
+    "material": "sociologia-video-6c776a7164523379745263",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-relativismo",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Associar relativismo e diversidade."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Mt4i4IfVzCw",
+    "material": "sociologia-video-4d743469344966567a4377",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-patrimonio",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Distinguir patrimônio material e imaterial."
+      }
+    ]
+  },
+  {
+    "youtubeId": "-Hnu9H7SniM",
+    "material": "historia-video-2d486e75394837536e694d",
+    "coincidencia": "historia-video-2d486e75394837536e694d",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-patrimonio",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Observar exemplos brasileiros."
+      }
+    ]
+  },
+  {
+    "youtubeId": "voSS-BvcJ_A",
+    "material": "sociologia-video-766f53532d4276634a5f41",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-religiao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Analisar a religião como instituição."
+      }
+    ]
+  },
+  {
+    "youtubeId": "JP1cp2es92o",
+    "material": "sociologia-video-4a5031637032657339326f",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-religiao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Examinar o sincretismo na umbanda."
+      }
+    ]
+  },
+  {
+    "youtubeId": "W5VrMTO9XAE",
+    "material": "sociologia-video-573556724d544f39584145",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-religiao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aprofundar a leitura de Durkheim."
+      }
+    ]
+  },
+  {
+    "youtubeId": "-7_yOJbDnJk",
+    "material": "sociologia-video-2d375f794f4a62446e4a6b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-representacoes",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Estudar ideologia pela perspectiva marxista."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ZtoHiBD1ypE",
+    "material": "sociologia-video-5a746f4869424431797045",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-representacoes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Relacionar ideologia e hegemonia."
+      }
+    ]
+  },
+  {
+    "youtubeId": "M5-w8ZgLIGs",
+    "material": "sociologia-video-4d352d77385a674c494773",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-industria-cultural",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Examinar a produção industrial de cultura."
+      }
+    ]
+  },
+  {
+    "youtubeId": "_8apqzic5LA",
+    "material": "sociologia-video-5f386170717a6963354c41",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-industria-cultural",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Revisar a indústria cultural para o ENEM."
+      }
+    ]
+  },
+  {
+    "youtubeId": "7aPM8Kdu3YA",
+    "material": "sociologia-video-3761504d384b6475335941",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-redes",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Examinar identidade e interação nas redes."
+      }
+    ]
+  },
+  {
+    "youtubeId": "RXxeV_M27RU",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "sociologia-redes",
+        "decisao": "pendente",
+        "motivo": "A segunda parte isolada não permite situar os dados sobre exclusão digital."
+      }
+    ]
+  },
+  {
+    "youtubeId": "D4x5tIiWGpA",
+    "material": "sociologia-video-4434783574496957477041",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-redes",
+        "decisao": "aprovada",
+        "capitulos": [
+          {
+            "nome": "Cibercultura",
+            "inicioSegundos": 88
+          },
+          {
+            "nome": "Acesso à internet",
+            "inicioSegundos": 232
+          }
+        ],
+        "prioridade": "complementar",
+        "motivo": "Aprofundar a análise da cibercultura."
+      }
+    ]
+  },
+  {
+    "youtubeId": "XoE0P41D8_c",
+    "material": "sociologia-video-586f453050343144385f63",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-modos",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Diferenciar modos de produção."
+      }
+    ]
+  },
+  {
+    "youtubeId": "e0m86u9maAs",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "sociologia-modos",
+        "decisao": "pendente",
+        "motivo": "A descrição não discrimina as formas de apropriação comparadas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "_GDZIAM9Ygw",
+    "material": "sociologia-video-5f47445a49414d39596777",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-fabrica",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Analisar condições de trabalho nas fábricas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "eMuemlsB4Gc",
+    "material": "sociologia-video-654d75656d6c7342344763",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-fabrica",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Contextualizar a industrialização europeia."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ErerfC2F9Lg",
+    "material": "historia-video-4572657266433246394c67",
+    "coincidencia": "historia-video-4572657266433246394c67",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-modelos",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Comparar organização e controle das tarefas industriais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "qlF7KGY6cb0",
+    "material": "sociologia-video-716c46374b475936636230",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-modelos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Detalhar a organização toyotista."
+      }
+    ]
+  },
+  {
+    "youtubeId": "rmAP-thmkc4",
+    "material": "sociologia-video-726d41502d74686d6b6334",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-emprego",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Identificar formas de trabalho informal."
+      }
+    ]
+  },
+  {
+    "youtubeId": "SC8FjV76MRA",
+    "material": "sociologia-video-534338466a5637364d5241",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-emprego",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aprofundar a distinção entre precariedade e precarização."
+      }
+    ]
+  },
+  {
+    "youtubeId": "knE89EcI-LI",
+    "material": "sociologia-video-6b6e4538394563492d4c49",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-automacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Examinar controle do trabalho por plataformas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Pp8ZNhxnS7E",
+    "material": "sociologia-video-5070385a4e68786e533745",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-automacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aprofundar a análise da uberização com Ludmila Abílio."
+      }
+    ]
+  },
+  {
+    "youtubeId": "uetmOZMiMDk",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "sociologia-automacao",
+        "decisao": "pendente",
+        "motivo": "Confirmar se a revisão trata de substituição tecnológica de tarefas antes de adicionar outra aula ampla."
+      }
+    ]
+  },
+  {
+    "youtubeId": "SHSMp2NvRKE",
+    "material": "sociologia-video-5348534d70324e76524b45",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-globalizacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Localizar etapas das cadeias globais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "EmXY35V3IHs",
+    "material": "sociologia-video-456d585933355633494873",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-globalizacao",
+        "decisao": "aprovada",
+        "capitulos": [
+          {
+            "nome": "Conceito de DIT",
+            "inicioSegundos": 15
+          }
+        ],
+        "prioridade": "complementar",
+        "motivo": "Relacionar produção e divisão internacional do trabalho."
+      }
+    ]
+  },
+  {
+    "youtubeId": "vX7pVUX8Sas",
+    "material": "sociologia-video-7658377056555838536173",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-estratificacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Comparar formas de estratificação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ZfYcrxGY1FU",
+    "material": "sociologia-video-5a66596372784759314655",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-estratificacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Relacionar estratificação e desigualdade."
+      }
+    ]
+  },
+  {
+    "youtubeId": "387whyGmYdg",
+    "material": "sociologia-video-333837776879476d596467",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-capitais",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Distinguir espécies de capital em Bourdieu."
+      }
+    ]
+  },
+  {
+    "youtubeId": "U6T4kliW3E8",
+    "material": "sociologia-video-553654346b6c6957334538",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-capitais",
+        "decisao": "aprovada",
+        "capitulos": [
+          {
+            "nome": "Campo, capital e habitus",
+            "inicioSegundos": 93
+          },
+          {
+            "nome": "Reprodução e violência simbólica",
+            "inicioSegundos": 493
+          }
+        ],
+        "prioridade": "complementar",
+        "motivo": "Estudar reprodução de vantagens escolares."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Eh5wskUcEpg",
+    "material": "historia-video-45683577736b5563457067",
+    "coincidencia": "historia-video-45683577736b5563457067",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-pobreza",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Relacionar segregação e urbanização."
+      }
+    ]
+  },
+  {
+    "youtubeId": "7b3v-PNAofI",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "sociologia-pobreza",
+        "decisao": "rejeitada",
+        "motivo": "Segundo panorama geográfico sem novo mecanismo de exclusão identificado."
+      }
+    ]
+  },
+  {
+    "youtubeId": "33ekB_xtRn0",
+    "material": "sociologia-video-3333656b425f7874526e30",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-genero",
+        "decisao": "aprovada",
+        "capitulos": [
+          {
+            "nome": "Conceitos",
+            "inicioSegundos": 0
+          },
+          {
+            "nome": "Experiências de mulheres",
+            "inicioSegundos": 1108
+          }
+        ],
+        "prioridade": "complementar",
+        "motivo": "Relacionar divisão sexual do trabalho e cuidado."
+      }
+    ]
+  },
+  {
+    "youtubeId": "yoOyPj8FuI8",
+    "material": "sociologia-video-796f4f79506a3846754938",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-genero",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Examinar a sobrecarga feminina."
+      }
+    ]
+  },
+  {
+    "youtubeId": "fvrBQfFe2to",
+    "material": "sociologia-video-667672425166466532746f",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-genero",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Definir divisão sexual do trabalho."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ndK7dKa-sCo",
+    "material": "sociologia-video-6e644b37644b612d73436f",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-violencia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Distinguir tipos de violência."
+      }
+    ]
+  },
+  {
+    "youtubeId": "e1rWG7imMh0",
+    "material": "sociologia-video-653172574737696d4d6830",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-violencia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Situar a rede de enfrentamento."
+      }
+    ]
+  },
+  {
+    "youtubeId": "XYQzm1FHEQc",
+    "material": "sociologia-video-5859517a6d314648455163",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-violencia",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Contextualizar a criação da lei."
+      }
+    ]
+  },
+  {
+    "youtubeId": "X7vyfk2nLeY",
+    "material": "sociologia-video-58377679666b326e4c6559",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-interseccoes",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Analisar barreiras combinadas de raça, classe e gênero."
+      }
+    ]
+  },
+  {
+    "youtubeId": "g4RV65O8CfY",
+    "material": "sociologia-video-6734525636354f38436659",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-interseccoes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Observar desigualdades no trabalho."
+      }
+    ]
+  },
+  {
+    "youtubeId": "xMIiMNI6iGU",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "sociologia-interseccoes",
+        "decisao": "pendente",
+        "motivo": "Conferir período e base de comparação salarial antes de usar os números."
+      }
+    ]
+  },
+  {
+    "youtubeId": "YhETWwDT-W4",
+    "material": "sociologia-video-59684554577744542d5734",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-formacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Comparar Freyre e Sérgio Buarque."
+      }
+    ]
+  },
+  {
+    "youtubeId": "rBtrGvi6yW0",
+    "material": "sociologia-video-7242747247766936795730",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-formacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Examinar a formação brasileira em Darcy Ribeiro."
+      }
+    ]
+  },
+  {
+    "youtubeId": "7JrbpeY3ISA",
+    "material": "sociologia-video-374a726270655933495341",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-escravidao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Comparar resistência quilombola e indígena."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ocWq740BhCM",
+    "material": "sociologia-video-6f6357713734304268434d",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-escravidao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aprofundar estratégias indígenas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "0ZNktHPxpe8",
+    "material": "sociologia-video-305a4e6b74485078706538",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-pos-abolicao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Relacionar discriminação e resistência após a abolição."
+      }
+    ]
+  },
+  {
+    "youtubeId": "jySCWxS4Nz0",
+    "material": "sociologia-video-6a795343577853344e7a30",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-pos-abolicao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Examinar a interpretação de Florestan Fernandes."
+      }
+    ]
+  },
+  {
+    "youtubeId": "89cDyHf1KFQ",
+    "material": "sociologia-video-38396344794866314b4651",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-movimento-negro",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Situar a formação do movimento negro contemporâneo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "GQcRKS4xapw",
+    "material": "sociologia-video-475163524b533478617077",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-movimento-negro",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Prosseguir no estudo de sua organização."
+      }
+    ]
+  },
+  {
+    "youtubeId": "8GP43_q8ha8",
+    "material": "sociologia-video-38475034335f7138686138",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-movimento-negro",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Contextualizar a trajetória do MNU."
+      }
+    ]
+  },
+  {
+    "youtubeId": "Nf6h7_z5_r8",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "sociologia-intelectuais",
+        "decisao": "pendente",
+        "motivo": "A segunda aula do minicurso não documenta o recorte conceitual de que precisamos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "AI8Uo7TGjwQ",
+    "material": "sociologia-video-414938556f3754476a7751",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-intelectuais",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Contrastar com o epistemicídio em Sueli Carneiro."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ozAge1CZduc",
+    "material": "sociologia-video-6f7a41676531435a647563",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-intelectuais",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Explorar a noção de amefricanidade."
+      }
+    ]
+  },
+  {
+    "youtubeId": "IEcZ6pTlZJY",
+    "material": "sociologia-video-4945635a3670546c5a4a59",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-indigenas",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Introduzir pluralidade e direitos indígenas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "-o8IunpqgXY",
+    "material": "sociologia-video-2d6f3849756e7071675859",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-indigenas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Ouvir a trajetória de luta de Ailton Krenak."
+      }
+    ]
+  },
+  {
+    "youtubeId": "NqWeJS4KIuE",
+    "material": "sociologia-video-4e7157654a53344b497545",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-indigenas",
+        "decisao": "aprovada",
+        "prioridade": "resolucao",
+        "motivo": "Analisar uma questão sobre Txai Suruí."
+      }
+    ]
+  },
+  {
+    "youtubeId": "wswilCF3zOA",
+    "material": "sociologia-video-777377696c4346337a4f41",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-estado",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Diferenciar Estado e poder."
+      }
+    ]
+  },
+  {
+    "youtubeId": "UqiaW0zIESg",
+    "material": "sociologia-video-5571696157307a49455367",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-estado",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Relacionar poder político e Estado moderno."
+      }
+    ]
+  },
+  {
+    "youtubeId": "MS--kgMNPIQ",
+    "material": "sociologia-video-4d532d2d6b674d4e504951",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-patrimonialismo",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Identificar a lógica patrimonialista."
+      }
+    ]
+  },
+  {
+    "youtubeId": "xGjMs4RyEdQ",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "sociologia-patrimonialismo",
+        "decisao": "rejeitada",
+        "motivo": "Reitera o enquadramento administrativo sem documentar a passagem à análise de Weber."
+      }
+    ]
+  },
+  {
+    "youtubeId": "3dMMxBHUGJ8",
+    "material": "sociologia-video-33644d4d78424855474a38",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-democracia",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Distinguir modalidades de democracia."
+      }
+    ]
+  },
+  {
+    "youtubeId": "2XCZeXC54HY",
+    "material": "filosofia-video-3258435a65584335344859",
+    "coincidencia": "filosofia-video-3258435a65584335344859",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-democracia",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Comparar formas de participação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "0V1m1UXR0-4",
+    "material": "filosofia-video-3056316d31555852302d34",
+    "coincidencia": "filosofia-video-3056316d31555852302d34",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-direitos",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Relacionar cidadania e conquista de direitos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "B8Q08O9yW0I",
+    "material": "sociologia-video-42385130384f3979573049",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-direitos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Diferenciar direitos individuais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "r7Uf2x_agjk",
+    "material": "sociologia-video-7237556632785f61676a6b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-constituicoes",
+        "decisao": "aprovada",
+        "capitulos": [
+          {
+            "nome": "Panorama constitucional",
+            "inicioSegundos": 60
+          },
+          {
+            "nome": "Constituição de 1988",
+            "inicioSegundos": 1581
+          }
+        ],
+        "prioridade": "principal",
+        "motivo": "Comparar constituições brasileiras."
+      }
+    ]
+  },
+  {
+    "youtubeId": "-BFLiUBwNFA",
+    "material": "historia-video-2d42464c695542774e4641",
+    "coincidencia": "historia-video-2d42464c695542774e4641",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-constituicoes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aprofundar o caso de 1988."
+      }
+    ]
+  },
+  {
+    "youtubeId": "dkkW8VF-ef4",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "sociologia-constituicoes",
+        "decisao": "rejeitada",
+        "motivo": "O panorama documental se sobrepõe à sequência e não especifica a garantia social em foco."
+      }
+    ]
+  },
+  {
+    "youtubeId": "y7IjSXRFbi0",
+    "material": "sociologia-video-7937496a53585246626930",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-politicas",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Examinar acesso a moradia e saneamento."
+      }
+    ]
+  },
+  {
+    "youtubeId": "sGEes2dXaCE",
+    "material": "sociologia-video-7347456573326458614345",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-politicas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Estudar participação em políticas públicas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "UdcKVhu_ilk",
+    "material": "historia-video-5564634b5668755f696c6b",
+    "coincidencia": "historia-video-5564634b5668755f696c6b",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-afirmativas",
+        "decisao": "aprovada",
+        "capitulos": [
+          {
+            "nome": "Igualdade e equidade",
+            "inicioSegundos": 796
+          },
+          {
+            "nome": "Ações afirmativas e cotas",
+            "inicioSegundos": 890
+          }
+        ],
+        "prioridade": "principal",
+        "motivo": "Relacionar racismo histórico e ação afirmativa."
+      }
+    ]
+  },
+  {
+    "youtubeId": "UEiRr08E8-E",
+    "material": "sociologia-video-5545695272303845382d45",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-afirmativas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Examinar acesso ao ensino superior."
+      }
+    ]
+  },
+  {
+    "youtubeId": "tNcba3ixjyw",
+    "material": "sociologia-video-744e6362613369786a7977",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-afirmativas",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Aprofundar a permanência na universidade."
+      }
+    ]
+  },
+  {
+    "youtubeId": "t30rdW1-F4s",
+    "material": "sociologia-video-743330726457312d463473",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-justica",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Relacionar direitos humanos e acesso à justiça."
+      }
+    ]
+  },
+  {
+    "youtubeId": "76G_WYhCAIk",
+    "material": "sociologia-video-3736475f5759684341496b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-justica",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Estudar o papel da Defensoria."
+      }
+    ]
+  },
+  {
+    "youtubeId": "4Lt-v2NCkL8",
+    "material": "sociologia-video-344c742d76324e436b4c38",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-movimentos",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Identificar formas de mobilização coletiva."
+      }
+    ]
+  },
+  {
+    "youtubeId": "nu505BvywsU",
+    "material": "historia-video-6e75353035427679777355",
+    "coincidencia": "historia-video-6e75353035427679777355",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-movimentos",
+        "decisao": "aprovada",
+        "prioridade": "alternativa",
+        "motivo": "Revisar o conceito de movimento social."
+      }
+    ]
+  },
+  {
+    "youtubeId": "zUgwZpq8nEk",
+    "material": "sociologia-video-7a5567775a7071386e456b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-operarios",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Situar a organização operária na Primeira República."
+      }
+    ]
+  },
+  {
+    "youtubeId": "6XsYp18hsyo",
+    "material": "sociologia-video-365873597031386873796f",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-operarios",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Examinar a greve de 1917."
+      }
+    ]
+  },
+  {
+    "youtubeId": "LPWY67nA3q8",
+    "material": "sociologia-video-4c50575936376e41337138",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-mulheres",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Relacionar sufrágio e participação eleitoral."
+      }
+    ]
+  },
+  {
+    "youtubeId": "7c6YCQ8-CGw",
+    "material": "sociologia-video-376336594351382d434777",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-mulheres",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Comparar fases do feminismo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "YVEdeFHfQ-w",
+    "material": "sociologia-video-5956456465464866512d77",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-revolucoes",
+        "decisao": "aprovada",
+        "capitulos": [
+          {
+            "nome": "Revolução de Outubro",
+            "inicioSegundos": 264
+          }
+        ],
+        "prioridade": "complementar",
+        "motivo": "Examinar a experiência revolucionária russa."
+      }
+    ]
+  },
+  {
+    "youtubeId": "oF8cC9ONt_M",
+    "material": "historia-video-6f46386343394f4e745f4d",
+    "coincidencia": "historia-video-6f46386343394f4e745f4d",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-revolucoes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Comparar com a revolução chinesa de 1949."
+      }
+    ]
+  },
+  {
+    "youtubeId": "kFsnUy_hQFY",
+    "material": "sociologia-video-6b46736e55795f68514659",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-revolucoes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Incluir o caso cubano na comparação."
+      }
+    ]
+  },
+  {
+    "youtubeId": "ZpgYRXIwo4E",
+    "material": "sociologia-video-5a706759525849776f3445",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-nacao",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Situar as disputas regionais na Regência."
+      }
+    ]
+  },
+  {
+    "youtubeId": "qUlzOrSyWew",
+    "material": "sociologia-video-71556c7a4f725379576577",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-nacao",
+        "decisao": "aprovada",
+        "capitulos": [
+          {
+            "nome": "Documento dos cabanos",
+            "inicioSegundos": 63
+          }
+        ],
+        "prioridade": "complementar",
+        "motivo": "Examinar atores e demandas da Cabanagem."
+      }
+    ]
+  },
+  {
+    "youtubeId": "LS7E0Zl-CVg",
+    "material": "historia-video-4c533745305a6c2d435667",
+    "coincidencia": "historia-video-4c533745305a6c2d435667",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-migracoes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Contextualizar fluxos de imigração no século XIX."
+      }
+    ]
+  },
+  {
+    "youtubeId": "468ZVQhF7gI",
+    "material": "sociologia-video-3436385a56516846376749",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-migracoes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Investigar a política de branqueamento."
+      }
+    ]
+  },
+  {
+    "youtubeId": "8eX1EkICOf8",
+    "material": "historia-video-38655831456b49434f6638",
+    "coincidencia": "historia-video-38655831456b49434f6638",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-migracoes",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Ampliar a análise das migrações brasileiras."
+      }
+    ]
+  },
+  {
+    "youtubeId": "JRN7tZd9tS8",
+    "material": "sociologia-video-4a524e37745a6439745338",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-urbana",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Examinar registros das vilas operárias paulistas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "J4jpjCIyIVQ",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "sociologia-urbana",
+        "decisao": "pendente",
+        "motivo": "Os depoimentos sobre sindicatos não comprovam vínculos de vizinhança."
+      }
+    ]
+  },
+  {
+    "youtubeId": "d130VSHow_k",
+    "material": "sociologia-video-643133305653486f775f6b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-rural",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Relacionar técnicas e transformações do campo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "VsjfyUOkTGg",
+    "material": "sociologia-video-56736a6679554f6b544767",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-rural",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Comparar vínculos de trabalho rural."
+      }
+    ]
+  },
+  {
+    "youtubeId": "EYTYpscxH84",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "rejeitada",
+    "associacoes": [
+      {
+        "topico": "sociologia-rural",
+        "decisao": "rejeitada",
+        "motivo": "O exemplo técnico de automação não acrescenta um vínculo de trabalho específico."
+      }
+    ]
+  },
+  {
+    "youtubeId": "cv_qWIRGhhA",
+    "material": "geografia-video-63765f7157495247686841",
+    "coincidencia": "geografia-video-63765f7157495247686841",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-terra",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Relacionar reforma agrária e organização do MST."
+      }
+    ]
+  },
+  {
+    "youtubeId": "L7J8Ke8_gjs",
+    "material": "historia-video-4c374a384b65385f676a73",
+    "coincidencia": "historia-video-4c374a384b65385f676a73",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-terra",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Contextualizar a estrutura fundiária."
+      }
+    ]
+  },
+  {
+    "youtubeId": "vcobbrDXTuY",
+    "material": "geografia-video-76636f6262724458547559",
+    "coincidencia": "geografia-video-76636f6262724458547559",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-terra",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Comparar Ligas Camponesas, CONTAG, CPT e MST."
+      }
+    ]
+  },
+  {
+    "youtubeId": "S8GCKXv6GFA",
+    "material": "sociologia-video-533847434b587636474641",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-campo-cidade",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Investigar relações econômicas entre campo e cidade."
+      }
+    ]
+  },
+  {
+    "youtubeId": "OR6hM-QrBGk",
+    "material": "sociologia-video-4f5236684d2d517242476b",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-campo-cidade",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Examinar a combinação de ocupações rurais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "HX13IX_4290",
+    "material": "historia-video-4858313349585f34323930",
+    "coincidencia": "historia-video-4858313349585f34323930",
+    "reutilizado": true,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-recursos",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Comparar apropriação da natureza entre sociedades."
+      }
+    ]
+  },
+  {
+    "youtubeId": "QW_GwJlviGg",
+    "material": "sociologia-video-51575f47774a6c76694767",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-recursos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Discutir a gestão de bens comuns."
+      }
+    ]
+  },
+  {
+    "youtubeId": "2-j_RrXlciE",
+    "material": null,
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "pendente",
+    "associacoes": [
+      {
+        "topico": "sociologia-recursos",
+        "decisao": "pendente",
+        "motivo": "A descrição não explicita contraste histórico suficiente com a primeira aula."
+      }
+    ]
+  },
+  {
+    "youtubeId": "NOi3ojxkycg",
+    "material": "sociologia-video-4e4f69336f6a786b796367",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-riscos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Identificar distribuição racialmente desigual de riscos."
+      }
+    ]
+  },
+  {
+    "youtubeId": "SYOaDvAWwTg",
+    "material": "sociologia-video-53594f6144764157775467",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-riscos",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Observar a exposição de populações vulneráveis."
+      }
+    ]
+  },
+  {
+    "youtubeId": "D1FSBNHiqhM",
+    "material": "sociologia-video-44314653424e486971684d",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-conservacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Examinar conflitos fundiários em áreas protegidas."
+      }
+    ]
+  },
+  {
+    "youtubeId": "YZ0-VwvXo8A",
+    "material": "sociologia-video-595a302d567776586f3841",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-conservacao",
+        "decisao": "aprovada",
+        "prioridade": "complementar",
+        "motivo": "Contrastar a perspectiva de comunidades tradicionais."
+      }
+    ]
+  },
+  {
+    "youtubeId": "tlfMzwDv0qc",
+    "material": "sociologia-video-746c664d7a774476307163",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-consumo",
+        "decisao": "aprovada",
+        "prioridade": "principal",
+        "motivo": "Estudar a organização social do consumo."
+      }
+    ]
+  },
+  {
+    "youtubeId": "bYXucyu27I0",
+    "material": "sociologia-video-6259587563797532374930",
+    "coincidencia": null,
+    "reutilizado": false,
+    "decisao": "aprovada",
+    "associacoes": [
+      {
+        "topico": "sociologia-consumo",
+        "decisao": "aprovada",
+        "capitulos": [
+          {
+            "nome": "Consumo consciente",
+            "inicioSegundos": 39
+          }
+        ],
+        "prioridade": "complementar",
+        "motivo": "Discutir práticas de consumo consciente."
+      }
+    ]
+  }
+]
