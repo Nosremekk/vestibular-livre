@@ -1,0 +1,5789 @@
+[
+  {
+    "id": "enem-2022-regular-dia1-azul-1-ingles",
+    "ano": 2022,
+    "numero": 1,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-2-ingles",
+    "ano": 2022,
+    "numero": 2,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-3-ingles",
+    "ano": 2022,
+    "numero": 3,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-4-ingles",
+    "ano": 2022,
+    "numero": 4,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-5-ingles",
+    "ano": 2022,
+    "numero": 5,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-1-espanhol",
+    "ano": 2022,
+    "numero": 1,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-2-espanhol",
+    "ano": 2022,
+    "numero": 2,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-3-espanhol",
+    "ano": 2022,
+    "numero": 3,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-4-espanhol",
+    "ano": 2022,
+    "numero": 4,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-5-espanhol",
+    "ano": 2022,
+    "numero": 5,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-6",
+    "ano": 2022,
+    "numero": 6,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-7",
+    "ano": 2022,
+    "numero": 7,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-8",
+    "ano": 2022,
+    "numero": 8,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-9",
+    "ano": 2022,
+    "numero": 9,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-10",
+    "ano": 2022,
+    "numero": 10,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "artes"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-11",
+    "ano": 2022,
+    "numero": 11,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-12",
+    "ano": 2022,
+    "numero": 12,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-13",
+    "ano": 2022,
+    "numero": 13,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-14",
+    "ano": 2022,
+    "numero": 14,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-15",
+    "ano": 2022,
+    "numero": 15,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-16",
+    "ano": 2022,
+    "numero": 16,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-17",
+    "ano": 2022,
+    "numero": 17,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-18",
+    "ano": 2022,
+    "numero": 18,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-19",
+    "ano": 2022,
+    "numero": 19,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-20",
+    "ano": 2022,
+    "numero": 20,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-21",
+    "ano": 2022,
+    "numero": 21,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-22",
+    "ano": 2022,
+    "numero": 22,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-23",
+    "ano": 2022,
+    "numero": 23,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-24",
+    "ano": 2022,
+    "numero": 24,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-25",
+    "ano": 2022,
+    "numero": 25,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-26",
+    "ano": 2022,
+    "numero": 26,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-27",
+    "ano": 2022,
+    "numero": 27,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-28",
+    "ano": 2022,
+    "numero": 28,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-29",
+    "ano": 2022,
+    "numero": 29,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-30",
+    "ano": 2022,
+    "numero": 30,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-31",
+    "ano": 2022,
+    "numero": 31,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-32",
+    "ano": 2022,
+    "numero": 32,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-33",
+    "ano": 2022,
+    "numero": 33,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-34",
+    "ano": 2022,
+    "numero": 34,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-35",
+    "ano": 2022,
+    "numero": 35,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-36",
+    "ano": 2022,
+    "numero": 36,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-37",
+    "ano": 2022,
+    "numero": 37,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-38",
+    "ano": 2022,
+    "numero": 38,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-39",
+    "ano": 2022,
+    "numero": 39,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-40",
+    "ano": 2022,
+    "numero": 40,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-41",
+    "ano": 2022,
+    "numero": 41,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-42",
+    "ano": 2022,
+    "numero": 42,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-43",
+    "ano": 2022,
+    "numero": 43,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        19
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-44",
+    "ano": 2022,
+    "numero": 44,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        19
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-45",
+    "ano": 2022,
+    "numero": 45,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        19
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-1-ingles",
+    "ano": 2023,
+    "numero": 1,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-2-ingles",
+    "ano": 2023,
+    "numero": 2,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-3-ingles",
+    "ano": 2023,
+    "numero": 3,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-4-ingles",
+    "ano": 2023,
+    "numero": 4,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-5-ingles",
+    "ano": 2023,
+    "numero": 5,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-1-espanhol",
+    "ano": 2023,
+    "numero": 1,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-2-espanhol",
+    "ano": 2023,
+    "numero": 2,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-3-espanhol",
+    "ano": 2023,
+    "numero": 3,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-4-espanhol",
+    "ano": 2023,
+    "numero": 4,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-5-espanhol",
+    "ano": 2023,
+    "numero": 5,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-6",
+    "ano": 2023,
+    "numero": 6,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-7",
+    "ano": 2023,
+    "numero": 7,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-8",
+    "ano": 2023,
+    "numero": 8,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-9",
+    "ano": 2023,
+    "numero": 9,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-10",
+    "ano": 2023,
+    "numero": 10,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-11",
+    "ano": 2023,
+    "numero": 11,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-12",
+    "ano": 2023,
+    "numero": 12,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-13",
+    "ano": 2023,
+    "numero": 13,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-14",
+    "ano": 2023,
+    "numero": 14,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-15",
+    "ano": 2023,
+    "numero": 15,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-16",
+    "ano": 2023,
+    "numero": 16,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-17",
+    "ano": 2023,
+    "numero": 17,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-18",
+    "ano": 2023,
+    "numero": 18,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-19",
+    "ano": 2023,
+    "numero": 19,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-20",
+    "ano": 2023,
+    "numero": 20,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-21",
+    "ano": 2023,
+    "numero": 21,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-22",
+    "ano": 2023,
+    "numero": 22,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-23",
+    "ano": 2023,
+    "numero": 23,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-24",
+    "ano": 2023,
+    "numero": 24,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-25",
+    "ano": 2023,
+    "numero": 25,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-26",
+    "ano": 2023,
+    "numero": 26,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-27",
+    "ano": 2023,
+    "numero": 27,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-28",
+    "ano": 2023,
+    "numero": 28,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-29",
+    "ano": 2023,
+    "numero": 29,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-30",
+    "ano": 2023,
+    "numero": 30,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-31",
+    "ano": 2023,
+    "numero": 31,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-32",
+    "ano": 2023,
+    "numero": 32,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-33",
+    "ano": 2023,
+    "numero": 33,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-34",
+    "ano": 2023,
+    "numero": 34,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-35",
+    "ano": 2023,
+    "numero": 35,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-36",
+    "ano": 2023,
+    "numero": 36,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-37",
+    "ano": 2023,
+    "numero": 37,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "artes"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-38",
+    "ano": 2023,
+    "numero": 38,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-39",
+    "ano": 2023,
+    "numero": 39,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-40",
+    "ano": 2023,
+    "numero": 40,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-41",
+    "ano": 2023,
+    "numero": 41,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-42",
+    "ano": 2023,
+    "numero": 42,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-43",
+    "ano": 2023,
+    "numero": 43,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-44",
+    "ano": 2023,
+    "numero": 44,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-45",
+    "ano": 2023,
+    "numero": 45,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-1-ingles",
+    "ano": 2024,
+    "numero": 1,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-2-ingles",
+    "ano": 2024,
+    "numero": 2,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-3-ingles",
+    "ano": 2024,
+    "numero": 3,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-4-ingles",
+    "ano": 2024,
+    "numero": 4,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-5-ingles",
+    "ano": 2024,
+    "numero": 5,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-1-espanhol",
+    "ano": 2024,
+    "numero": 1,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-2-espanhol",
+    "ano": 2024,
+    "numero": 2,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-3-espanhol",
+    "ano": 2024,
+    "numero": 3,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-4-espanhol",
+    "ano": 2024,
+    "numero": 4,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-5-espanhol",
+    "ano": 2024,
+    "numero": 5,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-6",
+    "ano": 2024,
+    "numero": 6,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-7",
+    "ano": 2024,
+    "numero": 7,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-8",
+    "ano": 2024,
+    "numero": 8,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-9",
+    "ano": 2024,
+    "numero": 9,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-10",
+    "ano": 2024,
+    "numero": 10,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-11",
+    "ano": 2024,
+    "numero": 11,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-12",
+    "ano": 2024,
+    "numero": 12,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-13",
+    "ano": 2024,
+    "numero": 13,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-14",
+    "ano": 2024,
+    "numero": 14,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-15",
+    "ano": 2024,
+    "numero": 15,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-16",
+    "ano": 2024,
+    "numero": 16,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-17",
+    "ano": 2024,
+    "numero": 17,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-18",
+    "ano": 2024,
+    "numero": 18,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "pendente"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-19",
+    "ano": 2024,
+    "numero": 19,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-20",
+    "ano": 2024,
+    "numero": 20,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-21",
+    "ano": 2024,
+    "numero": 21,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-22",
+    "ano": 2024,
+    "numero": 22,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-23",
+    "ano": 2024,
+    "numero": 23,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-24",
+    "ano": 2024,
+    "numero": 24,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-25",
+    "ano": 2024,
+    "numero": 25,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-26",
+    "ano": 2024,
+    "numero": 26,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-27",
+    "ano": 2024,
+    "numero": 27,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-28",
+    "ano": 2024,
+    "numero": 28,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-29",
+    "ano": 2024,
+    "numero": 29,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-30",
+    "ano": 2024,
+    "numero": 30,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-31",
+    "ano": 2024,
+    "numero": 31,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-32",
+    "ano": 2024,
+    "numero": 32,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-33",
+    "ano": 2024,
+    "numero": 33,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-34",
+    "ano": 2024,
+    "numero": 34,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-35",
+    "ano": 2024,
+    "numero": 35,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-36",
+    "ano": 2024,
+    "numero": 36,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-37",
+    "ano": 2024,
+    "numero": 37,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-38",
+    "ano": 2024,
+    "numero": 38,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-39",
+    "ano": 2024,
+    "numero": 39,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-40",
+    "ano": 2024,
+    "numero": 40,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-41",
+    "ano": 2024,
+    "numero": 41,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-42",
+    "ano": 2024,
+    "numero": 42,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-43",
+    "ano": 2024,
+    "numero": 43,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-44",
+    "ano": 2024,
+    "numero": 44,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-45",
+    "ano": 2024,
+    "numero": 45,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-1-ingles",
+    "ano": 2025,
+    "numero": 1,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-2-ingles",
+    "ano": 2025,
+    "numero": 2,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-3-ingles",
+    "ano": 2025,
+    "numero": 3,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-4-ingles",
+    "ano": 2025,
+    "numero": 4,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-5-ingles",
+    "ano": 2025,
+    "numero": 5,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-1-espanhol",
+    "ano": 2025,
+    "numero": 1,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-2-espanhol",
+    "ano": 2025,
+    "numero": 2,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-3-espanhol",
+    "ano": 2025,
+    "numero": 3,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-4-espanhol",
+    "ano": 2025,
+    "numero": 4,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-5-espanhol",
+    "ano": 2025,
+    "numero": 5,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-6",
+    "ano": 2025,
+    "numero": 6,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-7",
+    "ano": 2025,
+    "numero": 7,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-8",
+    "ano": 2025,
+    "numero": 8,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-9",
+    "ano": 2025,
+    "numero": 9,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-10",
+    "ano": 2025,
+    "numero": 10,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-11",
+    "ano": 2025,
+    "numero": 11,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-12",
+    "ano": 2025,
+    "numero": 12,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-13",
+    "ano": 2025,
+    "numero": 13,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-14",
+    "ano": 2025,
+    "numero": 14,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-15",
+    "ano": 2025,
+    "numero": 15,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-16",
+    "ano": 2025,
+    "numero": 16,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-17",
+    "ano": 2025,
+    "numero": 17,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-18",
+    "ano": 2025,
+    "numero": 18,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-19",
+    "ano": 2025,
+    "numero": 19,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-20",
+    "ano": 2025,
+    "numero": 20,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-21",
+    "ano": 2025,
+    "numero": 21,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-22",
+    "ano": 2025,
+    "numero": 22,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-23",
+    "ano": 2025,
+    "numero": 23,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-24",
+    "ano": 2025,
+    "numero": 24,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-25",
+    "ano": 2025,
+    "numero": 25,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-26",
+    "ano": 2025,
+    "numero": 26,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-27",
+    "ano": 2025,
+    "numero": 27,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-28",
+    "ano": 2025,
+    "numero": 28,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-29",
+    "ano": 2025,
+    "numero": 29,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-30",
+    "ano": 2025,
+    "numero": 30,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-31",
+    "ano": 2025,
+    "numero": 31,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-32",
+    "ano": 2025,
+    "numero": 32,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-33",
+    "ano": 2025,
+    "numero": 33,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-34",
+    "ano": 2025,
+    "numero": 34,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-35",
+    "ano": 2025,
+    "numero": 35,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-36",
+    "ano": 2025,
+    "numero": 36,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-37",
+    "ano": 2025,
+    "numero": 37,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-38",
+    "ano": 2025,
+    "numero": 38,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-39",
+    "ano": 2025,
+    "numero": 39,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-40",
+    "ano": 2025,
+    "numero": 40,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-41",
+    "ano": 2025,
+    "numero": 41,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "pendente"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-42",
+    "ano": 2025,
+    "numero": 42,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-43",
+    "ano": 2025,
+    "numero": 43,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        19
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-44",
+    "ano": 2025,
+    "numero": 44,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        19
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-45",
+    "ano": 2025,
+    "numero": 45,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        19
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-1-ingles",
+    "ano": 2026,
+    "numero": 1,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-2-ingles",
+    "ano": 2026,
+    "numero": 2,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-3-ingles",
+    "ano": 2026,
+    "numero": 3,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-4-ingles",
+    "ano": 2026,
+    "numero": 4,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        2
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-5-ingles",
+    "ano": 2026,
+    "numero": 5,
+    "idioma": "ingles",
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "ingles"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-1-espanhol",
+    "ano": 2026,
+    "numero": 1,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-2-espanhol",
+    "ano": 2026,
+    "numero": 2,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        3
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-3-espanhol",
+    "ano": 2026,
+    "numero": 3,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-4-espanhol",
+    "ano": 2026,
+    "numero": 4,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-5-espanhol",
+    "ano": 2026,
+    "numero": 5,
+    "idioma": "espanhol",
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        4
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "espanhol"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-6",
+    "ano": 2026,
+    "numero": 6,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-7",
+    "ano": 2026,
+    "numero": 7,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-8",
+    "ano": 2026,
+    "numero": 8,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-9",
+    "ano": 2026,
+    "numero": 9,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-10",
+    "ano": 2026,
+    "numero": 10,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-11",
+    "ano": 2026,
+    "numero": 11,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-12",
+    "ano": 2026,
+    "numero": 12,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-13",
+    "ano": 2026,
+    "numero": 13,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-14",
+    "ano": 2026,
+    "numero": 14,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-15",
+    "ano": 2026,
+    "numero": 15,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-16",
+    "ano": 2026,
+    "numero": 16,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-17",
+    "ano": 2026,
+    "numero": 17,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-18",
+    "ano": 2026,
+    "numero": 18,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-19",
+    "ano": 2026,
+    "numero": 19,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-20",
+    "ano": 2026,
+    "numero": 20,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-21",
+    "ano": 2026,
+    "numero": 21,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-22",
+    "ano": 2026,
+    "numero": 22,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-23",
+    "ano": 2026,
+    "numero": 23,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-24",
+    "ano": 2026,
+    "numero": 24,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-25",
+    "ano": 2026,
+    "numero": 25,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-26",
+    "ano": 2026,
+    "numero": 26,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-27",
+    "ano": 2026,
+    "numero": 27,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-28",
+    "ano": 2026,
+    "numero": 28,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-29",
+    "ano": 2026,
+    "numero": 29,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-30",
+    "ano": 2026,
+    "numero": 30,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-31",
+    "ano": 2026,
+    "numero": 31,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-32",
+    "ano": 2026,
+    "numero": 32,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-33",
+    "ano": 2026,
+    "numero": 33,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-34",
+    "ano": 2026,
+    "numero": 34,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-35",
+    "ano": 2026,
+    "numero": 35,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-36",
+    "ano": 2026,
+    "numero": 36,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-37",
+    "ano": 2026,
+    "numero": 37,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-38",
+    "ano": 2026,
+    "numero": 38,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-39",
+    "ano": 2026,
+    "numero": 39,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-40",
+    "ano": 2026,
+    "numero": 40,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-41",
+    "ano": 2026,
+    "numero": 41,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-42",
+    "ano": 2026,
+    "numero": 42,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-43",
+    "ano": 2026,
+    "numero": 43,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-44",
+    "ano": 2026,
+    "numero": 44,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-45",
+    "ano": 2026,
+    "numero": 45,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false
+  }
+]

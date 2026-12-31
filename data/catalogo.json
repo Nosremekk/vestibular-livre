@@ -68349,6 +68349,3930 @@
         "justificativa": "Reconhecer a padronização de símbolos em redes cartográficas. Os símbolos comuns de estações e linhas permitem interpretar esquemas de redes distintas.",
         "ambiguidade": "A convenção gráfica é o foco, sem pressupor escala métrica dos diagramas."
       }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-1-ingles",
+      "numero": 1,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-2-ingles",
+      "numero": 2,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-3-ingles",
+      "numero": 3,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-4-ingles",
+      "numero": 4,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-5-ingles",
+      "numero": 5,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-1-espanhol",
+      "numero": 1,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-2-espanhol",
+      "numero": 2,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-3-espanhol",
+      "numero": 3,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-4-espanhol",
+      "numero": 4,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-5-espanhol",
+      "numero": 5,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-6",
+      "numero": 6,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A metáfora coloquial diminui a distância com o leitor.",
+        "principal": "portugues-registro",
+        "secundarios": [
+          "portugues-imagens"
+        ]
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-7",
+      "numero": 7,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A defesa da adoção distingue as abordagens do abandono.",
+        "principal": "portugues-comparacao",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-8",
+      "numero": 8,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Inferir a formação cidadã como propósito do jogo.",
+        "principal": "portugues-interacao",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-9",
+      "numero": 9,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A culpa projetada sobre o motorista sustenta o apelo.",
+        "principal": "portugues-campanha",
+        "secundarios": [
+          "portugues-persuasao"
+        ]
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-10",
+      "numero": 10,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A circulação digital dificulta proteger a criação.",
+        "principal": "portugues-impacto",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-11",
+      "numero": 11,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Reconhecer a barreira de aprendizagem imposta pelo novo código.",
+        "principal": "portugues-digital",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-12",
+      "numero": 12,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "O contexto torna desproporcional a exigência de padrão.",
+        "principal": "portugues-norma",
+        "secundarios": [
+          "portugues-registro"
+        ]
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-13",
+      "numero": 13,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Os dados de uso contestam a ideia de acesso universal.",
+        "principal": "portugues-acesso",
+        "secundarios": [
+          "portugues-tese"
+        ]
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-14",
+      "numero": 14,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A escolha de termos incorpora juízos sociais.",
+        "principal": "portugues-sentido",
+        "secundarios": [
+          "portugues-preconceito"
+        ]
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-15",
+      "numero": 15,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A adaptação do gênero ao post divulga uma iniciativa.",
+        "principal": "portugues-redes",
+        "secundarios": [
+          "portugues-generos"
+        ]
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-16",
+      "numero": 16,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A avaliação do filme distingue resenha de sinopse.",
+        "principal": "portugues-opiniao",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-17",
+      "numero": 17,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A metáfora rompe a expectativa de definição de verbete.",
+        "principal": "portugues-imagens",
+        "secundarios": [
+          "portugues-generos"
+        ]
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-18",
+      "numero": 18,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "O arranjo de segmentos nominais e verbais organiza a passagem.",
+        "principal": "portugues-oracao",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-19",
+      "numero": 19,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar violência esportiva como expressão social."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-20",
+      "numero": 20,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer barreiras de acesso à prática física."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-21",
+      "numero": 21,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar crítica da hipocrisia ao contexto oitocentista."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-22",
+      "numero": 22,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A difusão de saber aproxima os projetos acessíveis.",
+        "principal": "portugues-comparacao",
+        "secundarios": [
+          "portugues-acesso"
+        ]
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-23",
+      "numero": 23,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "O olhar remete à interioridade da personagem."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-24",
+      "numero": 24,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "O uso rebuscado contrasta com uma compra rotineira.",
+        "principal": "portugues-registro",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-25",
+      "numero": 25,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "O desempenho da skatista questiona papéis de gênero."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-26",
+      "numero": 26,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Localizar a expressão da subjetividade entre recursos poéticos.",
+        "principal": "portugues-funcoes",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-27",
+      "numero": 27,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Inferir a intenção de rever estereótipos de gênero.",
+        "principal": "portugues-campanha",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-28",
+      "numero": 28,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A retomada da língua liga memória e resistência coletiva.",
+        "principal": "portugues-patrimonio",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-29",
+      "numero": 29,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "O contraste entre ingenuidade e cálculo constrói a ironia.",
+        "principal": "portugues-ironia",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-30",
+      "numero": 30,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar julgamento das personagens ao cientificismo."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-31",
+      "numero": 31,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Associar o drama dos retirantes ao romance de 1930."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-32",
+      "numero": 32,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "As orientações variam conforme a faixa etária.",
+        "principal": "portugues-injuncao",
+        "secundarios": [
+          "portugues-interacao"
+        ]
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-33",
+      "numero": 33,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A enumeração mobiliza a forma do inventário.",
+        "principal": "portugues-generos",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-34",
+      "numero": 34,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "A reinvenção dos espaços caracteriza práticas de aventura."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-35",
+      "numero": 35,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Identificar a discussão metalinguística da brevidade da crônica.",
+        "principal": "portugues-memoria",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-36",
+      "numero": 36,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A notícia combina informação e conscientização.",
+        "principal": "portugues-jornalismo",
+        "secundarios": [
+          "portugues-funcoes"
+        ]
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-37",
+      "numero": 37,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Inferir o ideal de felicidade subjacente à positividade tóxica.",
+        "principal": "portugues-inferencias",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-38",
+      "numero": 38,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Distinguir a deformação maneirista da figura humana."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-39",
+      "numero": 39,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar forma minimalista e uso do espaço."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-40",
+      "numero": 40,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          18
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer o afeto na construção lírica do luto."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-41",
+      "numero": 41,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          18
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar a atitude ambivalente perante comportamentos coletivos."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-42",
+      "numero": 42,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          18
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "O contraste entre a idade do destinatário e a intimação produz crítica.",
+        "principal": "portugues-ironia",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-43",
+      "numero": 43,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          19
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Analisar o tratamento anedótico da violência narrada."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-44",
+      "numero": 44,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          19
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Comparar as operações estéticas das duas instalações."
+      }
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-45",
+      "numero": 45,
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-prova",
+        "paginas": [
+          19
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar matrizes musicais e invenção do manguebeat."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-1-ingles",
+      "numero": 1,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-2-ingles",
+      "numero": 2,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-3-ingles",
+      "numero": 3,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-4-ingles",
+      "numero": 4,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-5-ingles",
+      "numero": 5,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-1-espanhol",
+      "numero": 1,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-2-espanhol",
+      "numero": 2,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-3-espanhol",
+      "numero": 3,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-4-espanhol",
+      "numero": 4,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-5-espanhol",
+      "numero": 5,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-6",
+      "numero": 6,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar o valor da cooperação olímpica."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-7",
+      "numero": 7,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Analisar marcas narrativas das violências racial e de gênero."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-8",
+      "numero": 8,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A crença numa língua ideal sustenta a discriminação.",
+        "principal": "portugues-preconceito",
+        "secundarios": [
+          "portugues-norma"
+        ]
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-9",
+      "numero": 9,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Relacionar circulação da informação à disponibilidade histórica de meios.",
+        "principal": "portugues-impacto",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-10",
+      "numero": 10,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Reconhecer padrões de escrita de contas automatizadas.",
+        "principal": "portugues-fontes",
+        "secundarios": [
+          "portugues-digital"
+        ]
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-11",
+      "numero": 11,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Inferir a finalidade de sensibilização pelo modo de argumentar.",
+        "principal": "portugues-persuasao",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-12",
+      "numero": 12,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Situar a descrição impressionista na renovação do romance urbano."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-13",
+      "numero": 13,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar a atitude lírica diante do desejo."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-14",
+      "numero": 14,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "O modo de narrar oralmente explica a atração pela novela.",
+        "principal": "portugues-prosodia",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-15",
+      "numero": 15,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Relacionar perda documental e memória coletiva.",
+        "principal": "portugues-patrimonio",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-16",
+      "numero": 16,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Identificar variação em Libras sem reduzi-la ao português.",
+        "principal": "portugues-variacao",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-17",
+      "numero": 17,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A função gráfica dos colchetes sinaliza o projeto da revista.",
+        "principal": "portugues-marcas",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-18",
+      "numero": 18,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Aproximar canções pela percepção da sobrecarga informativa.",
+        "principal": "portugues-comparacao",
+        "secundarios": [
+          "portugues-impacto"
+        ]
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-19",
+      "numero": 19,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Citação e números reforçam a posição defendida.",
+        "principal": "portugues-evidencia",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-20",
+      "numero": 20,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Inferir a crítica à barreira criada pela linguagem especializada.",
+        "principal": "portugues-registro",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-21",
+      "numero": 21,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A pesquisa lexical regional facilita a comunicação médica.",
+        "principal": "portugues-variacao",
+        "secundarios": [
+          "portugues-registro"
+        ]
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-22",
+      "numero": 22,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Associar transmissão oral e ancestralidade africana.",
+        "principal": "portugues-patrimonio",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-23",
+      "numero": 23,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Explicar a imagem da mulher confrontando duas representações.",
+        "principal": "portugues-comparacao",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-24",
+      "numero": 24,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A denúncia é a ação pretendida pelo anúncio.",
+        "principal": "portugues-campanha",
+        "secundarios": [
+          "portugues-persuasao"
+        ]
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-25",
+      "numero": 25,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A lavoura oferece uma imagem do trabalho com a palavra.",
+        "principal": "portugues-imagens",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-26",
+      "numero": 26,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Analisar a antecipação literária do apagamento da escravidão."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-27",
+      "numero": 27,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A recorrência do indefinido universaliza a experiência.",
+        "principal": "portugues-repeticao",
+        "secundarios": [
+          "portugues-progressao"
+        ]
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-28",
+      "numero": 28,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Relacionar expressão emotiva e dificuldade de comunicar.",
+        "principal": "portugues-funcoes",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-29",
+      "numero": 29,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A oposição de imagens gera desconcerto na retomada histórica.",
+        "principal": "portugues-contraste",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-30",
+      "numero": 30,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer a representação do medo político na década de 1970."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-31",
+      "numero": 31,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Distinguir tradição lírica e banalização contemporânea."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-32",
+      "numero": 32,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar o diálogo entre repertórios musicais."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-33",
+      "numero": 33,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Situar a condenação de uma estética pelo regime."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-34",
+      "numero": 34,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar a reelaboração cênica de práticas religiosas."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-35",
+      "numero": 35,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Avaliar condições de difusão do esporte eletrônico."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-36",
+      "numero": 36,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Analisar a ressignificação cultural pelo Marabaixo."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-37",
+      "numero": 37,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A plataforma amplia a visibilidade da obra além das fronteiras.",
+        "principal": "portugues-impacto",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-38",
+      "numero": 38,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar o encontro do rap com a criação indígena."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-39",
+      "numero": 39,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A mobilização por petição influencia a revisão do dicionário.",
+        "principal": "portugues-participacao",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-40",
+      "numero": 40,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer limites da inclusão no esporte."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-41",
+      "numero": 41,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar desempenho e saúde emocional no esporte."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-42",
+      "numero": 42,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar a desigualdade de acesso ao lazer corporal."
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-43",
+      "numero": 43,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          18
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A metáfora caracteriza a homenagem pública.",
+        "principal": "portugues-imagens",
+        "secundarios": [
+          "portugues-debate"
+        ]
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-44",
+      "numero": 44,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          18
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Identificar benefícios divulgados pela campanha de saúde.",
+        "principal": "portugues-campanha",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-45",
+      "numero": 45,
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-prova",
+        "paginas": [
+          18
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "O destinatário coletivo da carta orienta o alerta sobre envelhecimento.",
+        "principal": "portugues-participacao",
+        "secundarios": [
+          "portugues-interacao"
+        ]
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-1-ingles",
+      "numero": 1,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-2-ingles",
+      "numero": 2,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-3-ingles",
+      "numero": 3,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-4-ingles",
+      "numero": 4,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-5-ingles",
+      "numero": 5,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-1-espanhol",
+      "numero": 1,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-2-espanhol",
+      "numero": 2,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-3-espanhol",
+      "numero": 3,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-4-espanhol",
+      "numero": 4,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-5-espanhol",
+      "numero": 5,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-6",
+      "numero": 6,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Reconhecer a valorização do repertório amazônico.",
+        "principal": "portugues-variacao",
+        "secundarios": [
+          "portugues-patrimonio"
+        ]
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-7",
+      "numero": 7,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A síntese biográfica evidencia as trajetórias de atletas.",
+        "principal": "portugues-memoria",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-8",
+      "numero": 8,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Analisar transformações culturais de instrumentos musicais."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-9",
+      "numero": 9,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Associar pressões competitivas e saúde mental."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-10",
+      "numero": 10,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "O podcast amplia a circulação de conhecimento.",
+        "principal": "portugues-acesso",
+        "secundarios": [
+          "portugues-debate"
+        ]
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-11",
+      "numero": 11,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          6
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "O vocabulário especializado identifica o grupo profissional.",
+        "principal": "portugues-variacao",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-12",
+      "numero": 12,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A identidade coletiva explica a conservação da língua.",
+        "principal": "portugues-patrimonio",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-13",
+      "numero": 13,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "O predomínio informativo orienta a exposição sobre pobreza menstrual.",
+        "principal": "portugues-funcoes",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-14",
+      "numero": 14,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Reconhecer a diversidade constitutiva do português brasileiro.",
+        "principal": "portugues-variacao",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-15",
+      "numero": 15,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A mediação tecnológica permite atendimento antes inacessível.",
+        "principal": "portugues-impacto",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-16",
+      "numero": 16,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar as experiências pessoais na criação afro-brasileira."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-17",
+      "numero": 17,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "O dado ao final sustenta a conclusão sobre alcance digital.",
+        "principal": "portugues-evidencia",
+        "secundarios": [
+          "portugues-progressao"
+        ]
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-18",
+      "numero": 18,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Delimitar se determinantes sociais da saúde ou estratégia de leitura são centrais."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-19",
+      "numero": 19,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar a voz narrativa à exploração após a abolição."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-20",
+      "numero": 20,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A reiteração mantém a unidade temática da crônica.",
+        "principal": "portugues-progressao",
+        "secundarios": [
+          "portugues-repeticao"
+        ]
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-21",
+      "numero": 21,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar a arte plumária em seu contexto ritual."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-22",
+      "numero": 22,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Reconhecer a tematização da própria palavra na canção.",
+        "principal": "portugues-funcoes",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-23",
+      "numero": 23,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A adversativa introduz ressalva numa avaliação favorável.",
+        "principal": "portugues-operadores",
+        "secundarios": [
+          "portugues-opiniao"
+        ]
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-24",
+      "numero": 24,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A discussão contrapõe preciosismo e uso situado.",
+        "principal": "portugues-registro",
+        "secundarios": [
+          "portugues-norma"
+        ]
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-25",
+      "numero": 25,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer a representação impressionista da luz."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-26",
+      "numero": 26,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar assimetria de gênero nas lutas escolares."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-27",
+      "numero": 27,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A avaliação subjetiva aproxima autora e leitor.",
+        "principal": "portugues-modalizacao",
+        "secundarios": [
+          "portugues-persuasao"
+        ]
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-28",
+      "numero": 28,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Interpretar a apropriação de uma narrativa machadiana.",
+        "principal": "portugues-intertexto",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-29",
+      "numero": 29,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconstruir as representações de parentesco pela perspectiva narrativa."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-30",
+      "numero": 30,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Confrontar as duas teses sobre a arte desestabilizadora.",
+        "principal": "portugues-comparacao",
+        "secundarios": [
+          "portugues-tese"
+        ]
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-31",
+      "numero": 31,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar ironia narrativa e alienação da elite."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-32",
+      "numero": 32,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer a construção lírica de um vínculo afetivo."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-33",
+      "numero": 33,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A imagem reorienta o sentido de desapego para a doação.",
+        "principal": "portugues-campanha",
+        "secundarios": [
+          "portugues-signos"
+        ]
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-34",
+      "numero": 34,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A ferramenta facilita o registro de línguas indígenas.",
+        "principal": "portugues-acesso",
+        "secundarios": [
+          "portugues-patrimonio"
+        ]
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-35",
+      "numero": 35,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Situar a tensão entre casamento e patrimônio no romantismo."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-36",
+      "numero": 36,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Comparar permanências estéticas nas esculturas."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-37",
+      "numero": 37,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A retomada de canções confere força ao apelo.",
+        "principal": "portugues-intertexto",
+        "secundarios": [
+          "portugues-persuasao"
+        ]
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-38",
+      "numero": 38,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A metáfora espacial traduz uma crise de identidade.",
+        "principal": "portugues-imagens",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-39",
+      "numero": 39,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Interpretar o conflito entre padrão histórico e fala representada.",
+        "principal": "portugues-norma",
+        "secundarios": [
+          "portugues-variacao"
+        ]
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-40",
+      "numero": 40,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar ritual competitivo e práticas esportivas."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-41",
+      "numero": 41,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Localizar os sinais apresentados como alerta preventivo.",
+        "principal": "portugues-campanha",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-42",
+      "numero": 42,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Distinguir expressão poética e formatos de carta e receita.",
+        "principal": "portugues-generos",
+        "secundarios": [
+          "portugues-funcoes"
+        ]
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-43",
+      "numero": 43,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          18
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar o acaso como procedimento de criação."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-44",
+      "numero": 44,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          18
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Examinar a transformação histórica do esporte."
+      }
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-45",
+      "numero": 45,
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-prova",
+        "paginas": [
+          18
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A leitura de memes permite identificar manipulação informativa.",
+        "principal": "portugues-fontes",
+        "secundarios": [
+          "portugues-redes"
+        ]
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-1-ingles",
+      "numero": 1,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-2-ingles",
+      "numero": 2,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-3-ingles",
+      "numero": 3,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-4-ingles",
+      "numero": 4,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-5-ingles",
+      "numero": 5,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-1-espanhol",
+      "numero": 1,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-2-espanhol",
+      "numero": 2,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-3-espanhol",
+      "numero": 3,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-4-espanhol",
+      "numero": 4,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-5-espanhol",
+      "numero": 5,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-6",
+      "numero": 6,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          6,
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Reconhecer usos sociais diversos do bilhete na crônica.",
+        "principal": "portugues-generos",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-7",
+      "numero": 7,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          6,
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A experiência pessoal sustenta a identificação da crônica.",
+        "principal": "portugues-memoria",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-8",
+      "numero": 8,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          6,
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A variedade tipográfica representa a escrita digital.",
+        "principal": "portugues-visual",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-9",
+      "numero": 9,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          6,
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A autora defende coexistência de tecnologias de escrita.",
+        "principal": "portugues-tese",
+        "secundarios": [
+          "portugues-impacto"
+        ]
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-10",
+      "numero": 10,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          6,
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A substituição de termos sintetiza a posição da autora.",
+        "principal": "portugues-lexical",
+        "secundarios": [
+          "portugues-tese"
+        ]
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-11",
+      "numero": 11,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer idealização romântica do papel feminino."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-12",
+      "numero": 12,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Analisar a inclusão pelo incentivo ao parasurf."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-13",
+      "numero": 13,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A situação do gênero justifica a escolha do padrão.",
+        "principal": "portugues-norma",
+        "secundarios": [
+          "portugues-generos"
+        ]
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-14",
+      "numero": 14,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "O argumento associa leitura e transformação pessoal.",
+        "principal": "portugues-campanha",
+        "secundarios": [
+          "portugues-signos"
+        ]
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-15",
+      "numero": 15,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Avaliar a afirmação identitária construída pelo artista."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-16",
+      "numero": 16,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar conflito amoroso e estética simbolista."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-17",
+      "numero": 17,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A retomada de um termo modifica o sentido dos fatos.",
+        "principal": "portugues-progressao",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-18",
+      "numero": 18,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Examinar visibilidade midiática do futebol feminino."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-19",
+      "numero": 19,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar a defesa do cuidado emocional pelas atletas."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-20",
+      "numero": 20,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "O registro de falares preserva memória linguística.",
+        "principal": "portugues-patrimonio",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-21",
+      "numero": 21,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Analisar a reiteração do medo como expressão de incerteza."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-22",
+      "numero": 22,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer a transformação artística da matéria local."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-23",
+      "numero": 23,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar as referências à violência colonial na obra."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-24",
+      "numero": 24,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A projeção de futuros profissionais mobiliza o público.",
+        "principal": "portugues-campanha",
+        "secundarios": [
+          "portugues-persuasao"
+        ]
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-25",
+      "numero": 25,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A repetição de fórmulas automatizadas produz humor.",
+        "principal": "portugues-ironia",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-26",
+      "numero": 26,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "As denominações do prato evidenciam diferenças regionais.",
+        "principal": "portugues-variacao",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-27",
+      "numero": 27,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Distinguir luta e briga pela finalidade da prática."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-28",
+      "numero": 28,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar a recusa lírica da perda."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-29",
+      "numero": 29,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar a representação da terra à permanência de privilégios."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-30",
+      "numero": 30,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A definição situada preserva um uso culturalmente marcado.",
+        "principal": "portugues-patrimonio",
+        "secundarios": [
+          "portugues-sentido"
+        ]
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-31",
+      "numero": 31,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A polissemia de rede articula relações sociais e tecnologia.",
+        "principal": "portugues-ambiguidade",
+        "secundarios": [
+          "portugues-impacto"
+        ]
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-32",
+      "numero": 32,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A limitação espacial do suporte condiciona a escrita.",
+        "principal": "portugues-suporte",
+        "secundarios": [
+          "portugues-memoria"
+        ]
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-33",
+      "numero": 33,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Inferir a finalidade de mobilizar o setor educacional.",
+        "principal": "portugues-interacao",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-34",
+      "numero": 34,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A capa destaca o trabalho com a forma do enunciado.",
+        "principal": "portugues-funcoes",
+        "secundarios": [
+          "portugues-ambiguidade"
+        ]
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-35",
+      "numero": 35,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A enumeração sustenta a tese de vigilância da aparência.",
+        "principal": "portugues-evidencia",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-36",
+      "numero": 36,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Identificar o papel conversacional da repetição de daí.",
+        "principal": "portugues-turnos",
+        "secundarios": [
+          "portugues-conectores"
+        ]
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-37",
+      "numero": 37,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A alusão ao mito reorganiza a leitura entre textos.",
+        "principal": "portugues-intertexto",
+        "secundarios": [
+          "portugues-comparacao"
+        ]
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-38",
+      "numero": 38,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Resolver a retomada possessiva pela cadeia de referentes.",
+        "principal": "portugues-referencia",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-39",
+      "numero": 39,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Explicar a permanência do rádio em novos meios.",
+        "principal": "portugues-impacto",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-40",
+      "numero": 40,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer a construção narrativa do escárnio."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-41",
+      "numero": 41,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          18
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "A relação natureza e herança cultural exige delimitar a abordagem artística."
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-42",
+      "numero": 42,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          18
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A reformulação de jargão jurídico amplia a compreensão.",
+        "principal": "portugues-registro",
+        "secundarios": [
+          "portugues-norma"
+        ]
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-43",
+      "numero": 43,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          19
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A reportagem evidencia o protagonismo feminino.",
+        "principal": "portugues-jornalismo",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-44",
+      "numero": 44,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          19
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A enumeração de razões sustenta o incentivo à leitura.",
+        "principal": "portugues-evidencia",
+        "secundarios": [
+          "portugues-persuasao"
+        ]
+      }
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-45",
+      "numero": 45,
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-prova",
+        "paginas": [
+          19
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "O texto verbal esclarece a expressão representada.",
+        "principal": "portugues-signos",
+        "secundarios": [
+          "portugues-visual"
+        ]
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-1-ingles",
+      "numero": 1,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-2-ingles",
+      "numero": 2,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-3-ingles",
+      "numero": 3,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-4-ingles",
+      "numero": 4,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          2
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-5-ingles",
+      "numero": 5,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção ingles e preservar a coluna própria de resposta."
+      },
+      "idioma": "ingles"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-1-espanhol",
+      "numero": 1,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-2-espanhol",
+      "numero": 2,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          3
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-3-espanhol",
+      "numero": 3,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-4-espanhol",
+      "numero": 4,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-5-espanhol",
+      "numero": 5,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          4
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Aguardar o currículo da opção espanhol e preservar a coluna própria de resposta."
+      },
+      "idioma": "espanhol"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-6",
+      "numero": 6,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer pluralidade corporal na dança contemporânea."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-7",
+      "numero": 7,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar a mudança de função de objetos na obra."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-8",
+      "numero": 8,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          5
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A publicação sobre línguas amazônicas valoriza diversidade.",
+        "principal": "portugues-patrimonio",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-9",
+      "numero": 9,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          6,
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar relações de sujeição na representação das mulheres."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-10",
+      "numero": 10,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          6,
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar a subserviência rural ao romance de 1930."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-11",
+      "numero": 11,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          6,
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Reconhecer regionalismos na fala ficcional.",
+        "principal": "portugues-variacao",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-12",
+      "numero": 12,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          6,
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "O aspecto habitual do imperfeito sustenta a memória.",
+        "principal": "portugues-verbos",
+        "secundarios": [
+          "portugues-memoria"
+        ]
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-13",
+      "numero": 13,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          6,
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar a construção estética à fala da coletividade."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-14",
+      "numero": 14,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Analisar a mediação econômica do futebol."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-15",
+      "numero": 15,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          7
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Identificar a busca de adesão à petição ambiental.",
+        "principal": "portugues-participacao",
+        "secundarios": [
+          "portugues-persuasao"
+        ]
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-16",
+      "numero": 16,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Articular dados e imagens para inferir o argumento sobre incentivo cultural.",
+        "principal": "portugues-infografico",
+        "secundarios": [
+          "portugues-evidencia"
+        ]
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-17",
+      "numero": 17,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Reconhecer condições sociais da atividade física."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-18",
+      "numero": 18,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          8
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "O adjetivo avaliativo caracteriza a resenha.",
+        "principal": "portugues-opiniao",
+        "secundarios": [
+          "portugues-modalizacao"
+        ]
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-19",
+      "numero": 19,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Reconhecer a transformação de um gênero jurídico em crítica.",
+        "principal": "portugues-intertexto",
+        "secundarios": [
+          "portugues-generos"
+        ]
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-20",
+      "numero": 20,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Relacionar as perspectivas de escrita e recepção.",
+        "principal": "portugues-comparacao",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-21",
+      "numero": 21,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          9
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Identificar valorização da identidade pela fala regional.",
+        "principal": "portugues-patrimonio",
+        "secundarios": [
+          "portugues-variacao"
+        ]
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-22",
+      "numero": 22,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Relacionar referência e fixação de princípios no estatuto.",
+        "principal": "portugues-funcoes",
+        "secundarios": [
+          "portugues-injuncao"
+        ]
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-23",
+      "numero": 23,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A posição na quarta capa orienta o destaque de atributos da obra.",
+        "principal": "portugues-generos",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-24",
+      "numero": 24,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          10
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar a construção abstrata por camadas."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-25",
+      "numero": 25,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar a transfiguração poética da floresta."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-26",
+      "numero": 26,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Identificar a capacidade física requerida pela prática."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-27",
+      "numero": 27,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          11
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar participação indígena e visibilidade artística."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-28",
+      "numero": 28,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Interpretar soberania na construção do eu lírico."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-29",
+      "numero": 29,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Relacionar simbolismo e repressão na década de 1970."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-30",
+      "numero": 30,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          12
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "O sentido figurado expressa incerteza diante das consequências.",
+        "principal": "portugues-imagens",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-31",
+      "numero": 31,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "O panorama social sustenta a tese de racismo estrutural.",
+        "principal": "portugues-evidencia",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-32",
+      "numero": 32,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "As expectativas formais de evento acadêmico motivam estranhamento.",
+        "principal": "portugues-norma",
+        "secundarios": [
+          "portugues-registro"
+        ]
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-33",
+      "numero": 33,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          13
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Inferir a finalidade de alertar usuários sobre riscos.",
+        "principal": "portugues-interacao",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-34",
+      "numero": 34,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Reconhecer a inovação na mediação do acompanhamento clínico.",
+        "principal": "portugues-impacto",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-35",
+      "numero": 35,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Delimitar a defesa do equilíbrio no uso digital.",
+        "principal": "portugues-tese",
+        "secundarios": [
+          "portugues-impacto"
+        ]
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-36",
+      "numero": 36,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          14
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Inferir a finalidade de combater estigmas na fala.",
+        "principal": "portugues-campanha",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-37",
+      "numero": 37,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Comparar cenas infantis nas pinturas."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-38",
+      "numero": 38,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          15
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A sequência interrogativa convida o leitor à reflexão.",
+        "principal": "portugues-atos",
+        "secundarios": [
+          "portugues-persuasao"
+        ]
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-39",
+      "numero": 39,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Integrar os códigos do alerta sobre velocidade.",
+        "principal": "portugues-campanha",
+        "secundarios": [
+          "portugues-signos"
+        ]
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-40",
+      "numero": 40,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Reconhecer padrões de linguagem na escrita automática.",
+        "principal": "portugues-digital",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-41",
+      "numero": 41,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Relacionar a tecnologia televisiva à influência sobre os usuários.",
+        "principal": "portugues-impacto",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-42",
+      "numero": 42,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          16
+        ]
+      },
+      "classificacao": {
+        "estado": "pendente",
+        "justificativa": "Situar obstáculos históricos à participação olímpica."
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-43",
+      "numero": 43,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Reconhecer marca lexical do português angolano.",
+        "principal": "portugues-variacao",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-44",
+      "numero": 44,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "A meta internacional sustenta a discussão de desigualdade.",
+        "principal": "portugues-evidencia",
+        "secundarios": []
+      }
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-45",
+      "numero": 45,
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-prova",
+        "paginas": [
+          17
+        ]
+      },
+      "classificacao": {
+        "estado": "classificada",
+        "justificativa": "Inferir a inversão irônica entre máquina e comportamento humano.",
+        "principal": "portugues-quadrinhos",
+        "secundarios": [
+          "portugues-ironia"
+        ]
+      }
     }
   ],
   "gabaritos": [
@@ -75168,6 +79092,2506 @@
     {
       "id": "enem-2026-regular-dia1-azul-90-gabarito",
       "questao": "enem-2026-regular-dia1-azul-90",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-1-ingles-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-1-ingles",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-2-ingles-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-2-ingles",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-3-ingles-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-3-ingles",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-4-ingles-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-4-ingles",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-5-ingles-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-5-ingles",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-1-espanhol-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-1-espanhol",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-2-espanhol-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-2-espanhol",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-3-espanhol-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-3-espanhol",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-4-espanhol-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-4-espanhol",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-5-espanhol-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-5-espanhol",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-6-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-6",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-7-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-7",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-8-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-8",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-9-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-9",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-10-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-10",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-11-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-11",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-12-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-12",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-13-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-13",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-14-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-14",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-15-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-15",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-16-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-16",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-17-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-17",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-18-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-18",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-19-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-19",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-20-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-20",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-21-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-21",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-22-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-22",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-23-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-23",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-24-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-24",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-25-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-25",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-26-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-26",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-27-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-27",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-28-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-28",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-29-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-29",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-30-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-30",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-31-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-31",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-32-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-32",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-33-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-33",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-34-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-34",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-35-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-35",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-36-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-36",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-37-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-37",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-38-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-38",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-39-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-39",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-40-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-40",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-41-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-41",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-42-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-42",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-43-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-43",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-44-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-44",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2022-regular-dia1-azul-45-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-45",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-1-ingles-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-1-ingles",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-2-ingles-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-2-ingles",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-3-ingles-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-3-ingles",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-4-ingles-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-4-ingles",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-5-ingles-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-5-ingles",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-1-espanhol-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-1-espanhol",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-2-espanhol-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-2-espanhol",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-3-espanhol-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-3-espanhol",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-4-espanhol-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-4-espanhol",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-5-espanhol-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-5-espanhol",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-6-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-6",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-7-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-7",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-8-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-8",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-9-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-9",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-10-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-10",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-11-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-11",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-12-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-12",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-13-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-13",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-14-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-14",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-15-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-15",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-16-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-16",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-17-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-17",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-18-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-18",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-19-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-19",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-20-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-20",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-21-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-21",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-22-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-22",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-23-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-23",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-24-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-24",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-25-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-25",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-26-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-26",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-27-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-27",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-28-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-28",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-29-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-29",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-30-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-30",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-31-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-31",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-32-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-32",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-33-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-33",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-34-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-34",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-35-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-35",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-36-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-36",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-37-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-37",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-38-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-38",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-39-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-39",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-40-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-40",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-41-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-41",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-42-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-42",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-43-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-43",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-44-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-44",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2023-regular-dia1-azul-45-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-45",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-1-ingles-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-1-ingles",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-2-ingles-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-2-ingles",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-3-ingles-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-3-ingles",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-4-ingles-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-4-ingles",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-5-ingles-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-5-ingles",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-1-espanhol-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-1-espanhol",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-2-espanhol-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-2-espanhol",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-3-espanhol-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-3-espanhol",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-4-espanhol-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-4-espanhol",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-5-espanhol-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-5-espanhol",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-6-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-6",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-7-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-7",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-8-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-8",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-9-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-9",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-10-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-10",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-11-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-11",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-12-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-12",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-13-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-13",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-14-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-14",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-15-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-15",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-16-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-16",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-17-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-17",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-18-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-18",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-19-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-19",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-20-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-20",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-21-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-21",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-22-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-22",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-23-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-23",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-24-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-24",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-25-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-25",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-26-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-26",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-27-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-27",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-28-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-28",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-29-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-29",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-30-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-30",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-31-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-31",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-32-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-32",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-33-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-33",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-34-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-34",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-35-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-35",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-36-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-36",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-37-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-37",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-38-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-38",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-39-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-39",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-40-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-40",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-41-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-41",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-42-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-42",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-43-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-43",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-44-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-44",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2024-regular-dia1-azul-45-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-45",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-1-ingles-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-1-ingles",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-2-ingles-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-2-ingles",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-3-ingles-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-3-ingles",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-4-ingles-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-4-ingles",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-5-ingles-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-5-ingles",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-1-espanhol-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-1-espanhol",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-2-espanhol-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-2-espanhol",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-3-espanhol-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-3-espanhol",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-4-espanhol-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-4-espanhol",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-5-espanhol-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-5-espanhol",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-6-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-6",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-7-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-7",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-8-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-8",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-9-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-9",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-10-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-10",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-11-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-11",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-12-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-12",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-13-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-13",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-14-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-14",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-15-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-15",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-16-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-16",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-17-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-17",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-18-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-18",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-19-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-19",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-20-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-20",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-21-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-21",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-22-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-22",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-23-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-23",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-24-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-24",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-25-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-25",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-26-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-26",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-27-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-27",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-28-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-28",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-29-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-29",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-30-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-30",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-31-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-31",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-32-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-32",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-33-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-33",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-34-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-34",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-35-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-35",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-36-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-36",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-37-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-37",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-38-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-38",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-39-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-39",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-40-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-40",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-41-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-41",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-42-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-42",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-43-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-43",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-44-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-44",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2025-regular-dia1-azul-45-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-45",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-1-ingles-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-1-ingles",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-2-ingles-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-2-ingles",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-3-ingles-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-3-ingles",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-4-ingles-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-4-ingles",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-5-ingles-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-5-ingles",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-1-espanhol-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-1-espanhol",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-2-espanhol-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-2-espanhol",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-3-espanhol-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-3-espanhol",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-4-espanhol-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-4-espanhol",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-5-espanhol-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-5-espanhol",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-6-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-6",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-7-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-7",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-8-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-8",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-9-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-9",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-10-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-10",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-11-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-11",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-12-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-12",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-13-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-13",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-14-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-14",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-15-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-15",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-16-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-16",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-17-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-17",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-18-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-18",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-19-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-19",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-20-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-20",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-21-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-21",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-22-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-22",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-23-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-23",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-24-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-24",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-25-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-25",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-26-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-26",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-27-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-27",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-28-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-28",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-29-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-29",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-30-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-30",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-31-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-31",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-32-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-32",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-33-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-33",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-34-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-34",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-35-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-35",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-36-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-36",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-37-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-37",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-38-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-38",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-39-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-39",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-40-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-40",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-41-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-41",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-42-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-42",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-43-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-43",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-44-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-44",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    {
+      "id": "enem-2026-regular-dia1-azul-45-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-45",
       "fonte": {
         "documento": "enem-2026-regular-dia1-azul-gabarito",
         "pagina": 1

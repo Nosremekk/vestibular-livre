@@ -95,7 +95,7 @@ const esquema = z.strictObject({
     id, suficiencia: z.enum(['pendente', 'parcial', 'prevista', 'confirmada']), justificativa: texto,
   }),
   questoes: tabela({
-    id, numero: z.int().positive(), classificacao,
+    id, numero: z.int().positive(), idioma: z.enum(['ingles', 'espanhol']).optional(), classificacao,
     fonte: z.strictObject({ documento: id, paginas: z.array(z.int().positive()).min(1) }),
   }),
   gabaritos: gabarito.array(),
@@ -321,7 +321,10 @@ export function validar(entrada: unknown): Catalogo {
   const provas = new Map<string, ReturnType<typeof identificar>>()
   for (const q of dados.questoes) {
     const prova = identificar(q.fonte.documento, 'prova')
-    if (q.id !== prova.prefixo + '-' + q.numero) throw Error('Identidade divergente em ' + q.id)
+    const alternativa = prova.prefixo.startsWith('enem-') && prova.prefixo.includes('-dia1-') && q.numero <= 5
+    if (alternativa !== Boolean(q.idioma)) throw Error('Idioma incompatível em ' + q.id)
+    const sufixo = q.idioma ? '-' + q.idioma : ''
+    if (q.id !== prova.prefixo + '-' + q.numero + sufixo) throw Error('Identidade divergente em ' + q.id)
     const paginas = q.fonte.paginas
     if (paginas.some((p, i) => p !== paginas[0] + i)) throw Error('Páginas descontínuas em ' + q.id)
     provas.set(q.id, prova)
