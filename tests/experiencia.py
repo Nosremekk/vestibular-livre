@@ -319,6 +319,17 @@ def testar(base):
             expect(link).to_have_attribute("href", f"{video}&t={inicio}s")
             abrir_externo(pagina, link)
 
+        pagina.goto(base + "/enem/sociologia/sociologia-classes/")
+        pagina.locator("details.materiais summary").press("Enter")
+        for inicio in (292, 450):
+            abrir_externo(pagina, pagina.locator(f'a[href$="mZbgdo2JQho&t={inicio}s"]'))
+
+        pagina.goto(base + "/listas/")
+        pagina.locator('[data-lista="sociologia-cultura"]').press("Enter")
+        expect(pagina.locator("#questoes li")).to_have_count(8)
+        compartilhada = pagina.locator("#questoes li").filter(has_text="2026 — Questão 50")
+        expect(compartilhada).to_contain_text("Etnocentrismo e relativismo cultural")
+
         pagina.goto(base + "/enem/historia/historia-cidade-industrial/")
         pagina.locator("details.materiais summary").press("Enter")
         abrir_externo(pagina, pagina.locator('a[href$="jyf44-qo4p4&t=157s"]'))

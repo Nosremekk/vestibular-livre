@@ -51,3 +51,5 @@ HX13IX_4290 | historia-video-4858313349585f34323930 | aprovada | Comparar apropr
 ## Candidatas antes dispensadas por redundância
 
 Três IDs da pesquisa de Geografia estavam fora do catálogo. A [13C](13c-decisoes.json) já tinha alternativas para os mesmos objetivos. Em Sociologia, `Mt4i4IfVzCw` introduz a distinção material e imaterial antes dos exemplos brasileiros, `EmXY35V3IHs` delimita a divisão internacional do trabalho para o estudo de cadeias produtivas e `S8GCKXv6GFA` contextualiza o caso da pluriatividade. Contam entre as novas publicações. As três decisões de Geografia permanecem intactas.
+
+Em História, [12C](12c-decisoes.json) dispensou `kFsnUy_hQFY` por repetir a introdução à Revolução Cubana sem detalhar as mudanças econômicas. A seleção de Sociologia admite o vídeo apenas como um caso para comparação entre revoluções. Não acrescentamos associação em História.
