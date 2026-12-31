@@ -122,7 +122,14 @@ test('seleção de Natureza combina áreas, eixos, anos e vínculos sem duplica�
   })
   assert.deepEqual(restrito.map(i => i.id), ['enem-2025-regular-dia2-azul-122'])
   const quimica = filtrar(banco, { disciplinas: ['quimica'] })
-  assert.equal(banco.listas.length, 31)
+  assert.equal(banco.listas.length, 36)
+  const sociologia = filtrar(banco, { disciplinas: ['sociologia'], secundarios: true })
+  const novasSoc = banco.listas.filter(l => l.disciplina === 'sociologia')
+  assert.equal(novasSoc.length, 5)
+  const anteriores = new Set(banco.listas.filter(l => !l.disciplina).flatMap(l => l.questoes))
+  assert.equal(anteriores.size > 0, true)
+  assert.equal(new Set(novasSoc.flatMap(l => l.questoes)).size, 40)
+  assert.ok(novasSoc.every(l => l.questoes.every(q => !anteriores.has(q))))
   const filosofia = filtrar(banco, { disciplinas: ['filosofia'] })
   const filo = banco.listas.filter(l => l.id.startsWith('filosofia-'))
   assert.equal(filo.length, 4)
@@ -144,7 +151,8 @@ test('seleção de Natureza combina áreas, eixos, anos e vínculos sem duplica�
   assert.equal(new Set(novas.flatMap(l => l.questoes)).size, 32)
   for (const l of banco.listas) {
     assert.equal(l.questoes.length, 8)
-    const base = l.id.startsWith('filosofia-') ? filosofia
+    const base = l.disciplina === 'sociologia' ? sociologia
+      : l.id.startsWith('filosofia-') ? filosofia
       : l.id.startsWith('geografia-') ? geografia
       : l.id.startsWith('historia-') ? historia
       : l.id.startsWith('biologia-') ? biologia
@@ -176,4 +184,16 @@ test('combina os dois dias sem repetir vínculos e localiza o texto comum de Hum
     topicos: ['historia-fontes', 'historia-memoria'],
   })
   assert.equal(recorte.filter(q => q.id === 'enem-2026-regular-dia1-azul-49').length, 1)
+})
+
+test('o assunto acompanha o recorte sem trocar o principal ou a chave da questão', () => {
+  const item = banco.questoes.find(q => q.id === 'enem-2026-regular-dia1-azul-50')!
+  const [original] = apresentar(banco, [item])
+  const [local] = apresentar(banco, [item], { disciplinas: ['sociologia'] })
+  assert.equal(original.assunto, 'Fontes históricas e historiografia')
+  assert.deepEqual(local, { ...original, assunto: 'Etnocentrismo e relativismo cultural' })
+  assert.deepEqual(apresentar(banco, [item], { topicos: ['sociologia-relativismo'] }), [local])
+  const copia = structuredClone(catalogo)
+  copia.listas.find(l => l.disciplina === 'sociologia')!.disciplina = 'matematica'
+  assert.throws(() => validar(copia), /fora da disciplina/)
 })

@@ -68496,6 +68496,81 @@
         "enem-2022-regular-dia1-azul-57",
         "enem-2025-regular-dia1-azul-55"
       ]
+    },
+    {
+      "id": "sociologia-cultura",
+      "nome": "Cultura, mídia e pertencimento",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-53",
+        "enem-2023-regular-dia1-azul-58",
+        "enem-2024-regular-dia1-azul-51",
+        "enem-2024-regular-dia1-azul-63",
+        "enem-2024-regular-dia1-azul-80",
+        "enem-2025-regular-dia1-azul-53",
+        "enem-2025-regular-dia1-azul-74",
+        "enem-2026-regular-dia1-azul-50"
+      ],
+      "disciplina": "sociologia"
+    },
+    {
+      "id": "sociologia-trabalho",
+      "nome": "Trabalho, tecnologia e organização coletiva",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-60",
+        "enem-2022-regular-dia1-azul-61",
+        "enem-2022-regular-dia1-azul-73",
+        "enem-2023-regular-dia1-azul-61",
+        "enem-2023-regular-dia1-azul-84",
+        "enem-2024-regular-dia1-azul-47",
+        "enem-2024-regular-dia1-azul-90",
+        "enem-2026-regular-dia1-azul-52"
+      ],
+      "disciplina": "sociologia"
+    },
+    {
+      "id": "sociologia-desigualdades",
+      "nome": "Desigualdades, gênero e relações raciais",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-48",
+        "enem-2022-regular-dia1-azul-65",
+        "enem-2022-regular-dia1-azul-70",
+        "enem-2023-regular-dia1-azul-59",
+        "enem-2023-regular-dia1-azul-60",
+        "enem-2023-regular-dia1-azul-66",
+        "enem-2023-regular-dia1-azul-75",
+        "enem-2026-regular-dia1-azul-60"
+      ],
+      "disciplina": "sociologia"
+    },
+    {
+      "id": "sociologia-participacao",
+      "nome": "Cidadania, representação e poder",
+      "questoes": [
+        "enem-2023-regular-dia1-azul-56",
+        "enem-2023-regular-dia1-azul-65",
+        "enem-2024-regular-dia1-azul-52",
+        "enem-2024-regular-dia1-azul-57",
+        "enem-2025-regular-dia1-azul-81",
+        "enem-2026-regular-dia1-azul-67",
+        "enem-2026-regular-dia1-azul-75",
+        "enem-2026-regular-dia1-azul-84"
+      ],
+      "disciplina": "sociologia"
+    },
+    {
+      "id": "sociologia-territorio",
+      "nome": "Território, recursos e mobilização social",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-67",
+        "enem-2024-regular-dia1-azul-60",
+        "enem-2024-regular-dia1-azul-71",
+        "enem-2025-regular-dia1-azul-67",
+        "enem-2025-regular-dia1-azul-88",
+        "enem-2026-regular-dia1-azul-56",
+        "enem-2026-regular-dia1-azul-61",
+        "enem-2026-regular-dia1-azul-76"
+      ],
+      "disciplina": "sociologia"
     }
   ],
   "revisoesMateriais": [
