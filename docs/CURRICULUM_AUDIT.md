@@ -54,3 +54,7 @@ Reexaminar todas as unidades da área, inclusive as já mapeadas. Registrar os m
 A [auditoria de Filosofia](../research/enem/filosofia-2026.md) exemplifica o uso de complementos. Quando o eixo cognitivo apenas justifica uma finalidade geral de aprendizagem, indicar seu localizador de contexto e registrar uma recomendação editorial. Não transformar o eixo em objeto nem contar esses tópicos no numerador documental. Quando houver um problema diretamente ligado ao anexo, indicar o objeto e justificar o recorte. A menção a um autor nos termos de pesquisa não constitui prescrição do Inep.
 
 A [auditoria de Sociologia](../research/enem/sociologia-2026.md) registra uma decisão para cada uma das 48 unidades. Ao comparar disciplinas, contar separadamente unidades distintas, vínculos a tópicos e complementos pedagógicos. A união de Humanas já cobria o anexo antes da 15A. Para reproduzir, execute `python scripts/audit/enem_sociologia.py caminho/da/matriz.pdf`.
+
+### Linguagens
+
+Execute `python scripts/audit/enem_portugues.py caminho-do-pdf` com a [versão preservada](../research/enem/linguagens-2026.md). A [tabela editorial](../research/enem/16a-area.md) distingue o recorte central ou compartilhado do apoio. Ao integrar outra disciplina, reutilize a unidade existente e atualize sua cobertura global e os testes de união, preservando o recorte de Português.

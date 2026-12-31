@@ -100,3 +100,7 @@ A [auditoria](reports/15a-sociologia.md) disponibiliza 64 tópicos e registra os
 ## 15B a 15E — Consolidação de Sociologia
 
 A [consolidação](reports/15cde-sociologia.md) reúne 132 vídeos indicados, 52 questões com secundários e cinco listas. Priorizar os 20 tópicos sem aula principal, a revisão audiovisual e a avaliação das sete questões sem vínculo sociológico. Manter os indicadores datados e acompanhar as mudanças metodológicas das pesquisas oficiais.
+
+## 16A — Linguagens e Língua Portuguesa
+
+[Auditoria e roteiro](reports/16a-portugues.md) concluídos. A próxima pesquisa externa parte dos 76 tópicos. Planejamento editorial posterior em ordem de integração: Literatura (17), Artes (18), Educação Física (19), Inglês (20), Espanhol (21) e Redação (22). A avaliação da produção escrita tem critérios próprios.

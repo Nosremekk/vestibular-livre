@@ -14,3 +14,7 @@ Consulta em 24/12/2026. Os inventários registram URLs diretas, instituições, 
 As edições estaduais foram pesquisadas para o vestibular regular. O [catálogo](../data/catalogo.json) inclui as fontes dos vínculos curriculares e os pares de prova e gabarito do [índice de Matemática do ENEM de 2022 a 2026](../research/enem/questoes.md), consultados em 25/12/2026. As demais fontes ficam no inventário, inclusive os atos que demonstram vigência.
 
 Para atualizar o registro, siga a [metodologia](CURRICULUM_AUDIT.md). Registre as limitações de consulta separadamente da ausência confirmada de um documento. Preserve os originais nas instituições responsáveis.
+
+### Linguagens
+
+A [auditoria de 2026](../research/enem/linguagens-2026.md) registra a remissão do edital, as duas apresentações da matriz, a variante de C9, os hashes e os cuidados com a numeração do primeiro dia.

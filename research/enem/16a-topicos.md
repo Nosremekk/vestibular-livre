@@ -1,12 +1,16 @@
 # Língua Portuguesa — roteiro de pesquisa
 
+Os códigos remetem à [matriz de pertinência](16a-area.md). Os pré-requisitos são sugestões. As habilidades são associações interpretativas.
+
 ## Interação e linguagem
 
 ### 1. Comunicação e interlocutores (`portugues-interacao`)
 
 Identificar quem fala, a quem, por qual canal e com que finalidade. O leitor real pode divergir do público projetado.
 
-língua, fala, código, referente. explicito · 1-2 · C7 H23 · PDF p. 14, Anexo 1, grupo 1, segmento 2.
+Conceitos — língua, fala, código, referente.
+
+Tema explícito · enem-2026-lc-1-2 · C7 · H23 · PDF p. 14, Anexo 1, grupo 1, segmento 2
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -16,7 +20,9 @@ Buscar — Comunicação e interlocutores ENEM português / língua, fala, códi
 
 Explicar como palavra, imagem e gesto se completam ou divergem. Uma imagem pode contrariar a legenda.
 
-signo, símbolo, multimodalidade. desdobramento · 1-1 · C1 H1 · PDF p. 14, Anexo 1, grupo 1, segmento 1.
+Conceitos — signo, símbolo, multimodalidade.
+
+Desdobramento pedagógico · enem-2026-lc-1-1 · C1 · H1 · PDF p. 14, Anexo 1, grupo 1, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -26,9 +32,11 @@ Buscar — Linguagem verbal e não verbal ENEM português / signo, símbolo, mul
 
 Justificar a função predominante pelas marcas da mensagem. Uma função não exclui as demais.
 
-referencial, emotiva, conativa, fática, poética, metalinguística. desdobramento · 6-3 · C6 H19 · PDF p. 15, Anexo 1, grupo 6, segmento 3.
+Conceitos — referencial, emotiva, conativa, fática, poética, metalinguística.
 
-Requisito sugerido — interacao · Superior — nenhum · Redação — aplicação na escrita.
+Desdobramento pedagógico · enem-2026-lc-6-3 · C6 · H19 · PDF p. 15, Anexo 1, grupo 6, segmento 3
+
+Requisito sugerido — Comunicação e interlocutores · Superior — nenhum · Redação — aplicação na escrita.
 
 Buscar — Funções da linguagem ENEM português / referencial, emotiva, conativa, fática, poética, metalinguística interpretação de textos
 
@@ -38,7 +46,9 @@ Buscar — Funções da linguagem ENEM português / referencial, emotiva, conati
 
 Recuperar dados com suas restrições de tempo e alcance. Uma alternativa pode omitir uma condição.
 
-enunciado, contexto, quantificador. desdobramento · 5-1 · C6 H18 · PDF p. 15, Anexo 1, grupo 5, segmento 1.
+Conceitos — enunciado, contexto, quantificador.
+
+Desdobramento pedagógico · enem-2026-lc-5-1 · C6 · H18 · PDF p. 15, Anexo 1, grupo 5, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Filosofia — avaliação de inferências.
 
@@ -48,7 +58,9 @@ Buscar — Informações explícitas e contexto ENEM português / enunciado, con
 
 Resumir em uma frase o que o texto afirma sobre o tema. Tema não equivale a tese.
 
-assunto, ideia secundária, síntese. desdobramento · 5-1 · C7 H22 · PDF p. 15, Anexo 1, grupo 5, segmento 1.
+Conceitos — assunto, ideia secundária, síntese.
+
+Desdobramento pedagógico · enem-2026-lc-5-1 · C7 · H22 · PDF p. 15, Anexo 1, grupo 5, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Filosofia — avaliação de inferências.
 
@@ -58,9 +70,11 @@ Buscar — Tema e ideia central ENEM português / assunto, ideia secundária, s�
 
 Combinar duas pistas para justificar uma conclusão implícita. Conhecimento externo não basta para sustentar a leitura.
 
-inferência, conhecimento prévio. desdobramento · 5-1 · C7 H23 · PDF p. 15, Anexo 1, grupo 5, segmento 1.
+Conceitos — inferência, conhecimento prévio.
 
-Requisito sugerido — localizacao · Superior — nenhum · Filosofia — avaliação de inferências.
+Desdobramento pedagógico · enem-2026-lc-5-1 · C7 · H23 · PDF p. 15, Anexo 1, grupo 5, segmento 1
+
+Requisito sugerido — Informações explícitas e contexto · Superior — nenhum · Filosofia — avaliação de inferências.
 
 Buscar — Inferências e pistas textuais ENEM português / inferência, conhecimento prévio interpretação de textos
 
@@ -68,9 +82,11 @@ Buscar — Inferências e pistas textuais ENEM português / inferência, conheci
 
 Negar uma frase e verificar que informação permanece pressuposta. O subentendido depende mais da situação.
 
-marcador lexical, contexto, implícito. desdobramento · 7-1 · C7 H23 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — marcador lexical, contexto, implícito.
 
-Requisito sugerido — inferencias · Superior — inferencias · Filosofia — avaliação de inferências.
+Desdobramento pedagógico · enem-2026-lc-7-1 · C7 · H23 · PDF p. 15, Anexo 1, grupo 7, segmento 1
+
+Requisito sugerido — Inferências e pistas textuais · Superior — Inferências e pistas textuais · Filosofia — avaliação de inferências.
 
 Buscar — Pressupostos e subentendidos ENEM português / marcador lexical, contexto, implícito interpretação de textos
 
@@ -78,7 +94,9 @@ Buscar — Pressupostos e subentendidos ENEM português / marcador lexical, cont
 
 Separar o acontecimento relatado da avaliação de quem o relata. Uma afirmação verificável pode ser falsa.
 
-opinião, fonte, julgamento. explicito · 6-1 · C7 H22 · PDF p. 15, Anexo 1, grupo 6, segmento 1.
+Conceitos — opinião, fonte, julgamento.
+
+Tema explícito · enem-2026-lc-6-1 · C7 · H22 · PDF p. 15, Anexo 1, grupo 6, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Filosofia — avaliação de inferências.
 
@@ -88,7 +106,9 @@ Buscar — Fato, avaliação e ponto de vista ENEM português / opinião, fonte,
 
 Confrontar recortes, omissões e posições sobre um mesmo tema. Diferença de enfoque não implica contradição.
 
-convergência, divergência, síntese. desdobramento · 6-1 · C7 H22 · PDF p. 15, Anexo 1, grupo 6, segmento 1.
+Conceitos — convergência, divergência, síntese.
+
+Desdobramento pedagógico · enem-2026-lc-6-1 · C7 · H22 · PDF p. 15, Anexo 1, grupo 6, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Filosofia — avaliação de inferências.
 
@@ -98,9 +118,11 @@ Buscar — Comparação de textos ENEM português / convergência, divergência,
 
 Testar cada conclusão contra as evidências e os limites do texto. Um caso não representa necessariamente o conjunto.
 
-extrapolação, ressalva, contraexemplo. desdobramento · 5-1 · C1 H3 · PDF p. 15, Anexo 1, grupo 5, segmento 1.
+Conceitos — extrapolação, ressalva, contraexemplo.
 
-Requisito sugerido — inferencias · Superior — nenhum · Filosofia — avaliação de inferências.
+Desdobramento pedagógico · enem-2026-lc-5-1 · C1 · H3 · PDF p. 15, Anexo 1, grupo 5, segmento 1
+
+Requisito sugerido — Inferências e pistas textuais · Superior — nenhum · Filosofia — avaliação de inferências.
 
 Buscar — Leitura crítica e generalizações ENEM português / extrapolação, ressalva, contraexemplo interpretação de textos
 
@@ -110,7 +132,9 @@ Buscar — Leitura crítica e generalizações ENEM português / extrapolação,
 
 Distinguir função social do gênero e sequência dominante. Um gênero pode combinar vários tipos.
 
-tipo, suporte, esfera social. explicito · 1-1 · C7 H23 · PDF p. 14, Anexo 1, grupo 1, segmento 1.
+Conceitos — tipo, suporte, esfera social.
+
+Tema explícito · enem-2026-lc-1-1 · C7 · H23 · PDF p. 14, Anexo 1, grupo 1, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -120,7 +144,9 @@ Buscar — Gêneros e sequências discursivas ENEM português / tipo, suporte, e
 
 Separar avanço da ação e caracterização do cenário. A ordem do relato pode inverter a dos fatos.
 
-enredo, tempo, descrição. desdobramento · 1-1 · C6 H18 · PDF p. 14, Anexo 1, grupo 1, segmento 1.
+Conceitos — enredo, tempo, descrição.
+
+Desdobramento pedagógico · enem-2026-lc-1-1 · C6 · H18 · PDF p. 14, Anexo 1, grupo 1, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -130,7 +156,9 @@ Buscar — Narração e descrição ENEM português / enredo, tempo, descrição
 
 Reconstruir a passagem de uma definição a um exemplo. Explicar um fenômeno não implica defendê-lo.
 
-conceito, classificação, explicação. desdobramento · 1-1 · C6 H18 · PDF p. 14, Anexo 1, grupo 1, segmento 1.
+Conceitos — conceito, classificação, explicação.
+
+Desdobramento pedagógico · enem-2026-lc-1-1 · C6 · H18 · PDF p. 14, Anexo 1, grupo 1, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -140,7 +168,9 @@ Buscar — Exposição e explicação ENEM português / conceito, classificaçã
 
 Comparar como manual, receita e regulamento orientam condutas. Uma ordem pode vir no infinitivo.
 
-injunção, obrigação, permissão. desdobramento · 1-2 · C7 H23 · PDF p. 14, Anexo 1, grupo 1, segmento 2.
+Conceitos — injunção, obrigação, permissão.
+
+Desdobramento pedagógico · enem-2026-lc-1-2 · C7 · H23 · PDF p. 14, Anexo 1, grupo 1, segmento 2
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -152,9 +182,11 @@ Buscar — Instruções e normas ENEM português / injunção, obrigação, perm
 
 Comparar seleção de fontes e enquadramento do acontecimento. Impessoalidade não elimina seleção.
 
-manchete, lide, apuração. desdobramento · 1-2 · C7 H22 · PDF p. 14, Anexo 1, grupo 1, segmento 2.
+Conceitos — manchete, lide, apuração.
 
-Requisito sugerido — generos · Superior — nenhum · Redação — aplicação na escrita.
+Desdobramento pedagógico · enem-2026-lc-1-2 · C7 · H22 · PDF p. 14, Anexo 1, grupo 1, segmento 2
+
+Requisito sugerido — Gêneros e sequências discursivas · Superior — nenhum · Redação — aplicação na escrita.
 
 Buscar — Notícia e reportagem ENEM português / manchete, lide, apuração interpretação de textos
 
@@ -162,9 +194,11 @@ Buscar — Notícia e reportagem ENEM português / manchete, lide, apuração in
 
 Reconhecer a voz institucional, a posição assinada e a avaliação de obra. Resenha não é mero resumo.
 
-autoria, crítica, argumento. desdobramento · 6-1 · C7 H22 · PDF p. 15, Anexo 1, grupo 6, segmento 1.
+Conceitos — autoria, crítica, argumento.
 
-Requisito sugerido — fato · Superior — nenhum · Redação — aplicação na escrita.
+Desdobramento pedagógico · enem-2026-lc-6-1 · C7 · H22 · PDF p. 15, Anexo 1, grupo 6, segmento 1
+
+Requisito sugerido — Fato, avaliação e ponto de vista · Superior — nenhum · Redação — aplicação na escrita.
 
 Buscar — Editorial, artigo e resenha ENEM português / autoria, crítica, argumento interpretação de textos
 
@@ -172,7 +206,9 @@ Buscar — Editorial, artigo e resenha ENEM português / autoria, crítica, argu
 
 Comparar pedidos e destinatários em cartas abertas, manifestos e abaixo-assinados. O destinatário nomeado pode não ser o único.
 
-interlocução, reivindicação, adesão. desdobramento · 6-3 · C7 H23 · PDF p. 15, Anexo 1, grupo 6, segmento 3.
+Conceitos — interlocução, reivindicação, adesão.
+
+Desdobramento pedagógico · enem-2026-lc-6-3 · C7 · H23 · PDF p. 15, Anexo 1, grupo 6, segmento 3
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -182,7 +218,9 @@ Buscar — Cartas e manifestações públicas ENEM português / interlocução, 
 
 Analisar a adaptação de um artigo para leitores não especializados. Simplificar não autoriza suprimir incertezas.
 
-termo técnico, definição, analogia. desdobramento · 1-2 · C7 H23 · PDF p. 14, Anexo 1, grupo 1, segmento 2.
+Conceitos — termo técnico, definição, analogia.
+
+Desdobramento pedagógico · enem-2026-lc-1-2 · C7 · H23 · PDF p. 14, Anexo 1, grupo 1, segmento 2
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -192,7 +230,9 @@ Buscar — Divulgação científica e verbetes ENEM português / termo técnico,
 
 Comparar a construção da memória no relato pessoal e na narrativa cotidiana. Narrador não se identifica automaticamente com autor.
 
-autobiografia, perspectiva, recorte. desdobramento · 1-2 · C7 H22 · PDF p. 14, Anexo 1, grupo 1, segmento 2.
+Conceitos — autobiografia, perspectiva, recorte.
+
+Desdobramento pedagógico · enem-2026-lc-1-2 · C7 · H22 · PDF p. 14, Anexo 1, grupo 1, segmento 2
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -204,7 +244,9 @@ Buscar — Biografia, diário e crônica ENEM português / autobiografia, perspe
 
 Localizar antecedentes e antecipações em cadeias pronominais. Dois referentes possíveis podem gerar ambiguidade.
 
-anáfora, catáfora, elipse. explicito · 7-2 · C6 H18 · PDF p. 15, Anexo 1, grupo 7, segmento 2.
+Conceitos — anáfora, catáfora, elipse.
+
+Tema explícito · enem-2026-lc-7-2 · C6 · H18 · PDF p. 15, Anexo 1, grupo 7, segmento 2
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -214,7 +256,9 @@ Buscar — Coesão referencial ENEM português / anáfora, catáfora, elipse int
 
 Reconstruir uma cadeia de nomes e substituições. Um termo mais geral pode apagar distinções.
 
-reiteração, sinonímia, hiperônimo, hipônimo. desdobramento · 7-2 · C6 H18 · PDF p. 15, Anexo 1, grupo 7, segmento 2.
+Conceitos — reiteração, sinonímia, hiperônimo, hipônimo.
+
+Desdobramento pedagógico · enem-2026-lc-7-2 · C6 · H18 · PDF p. 15, Anexo 1, grupo 7, segmento 2
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -224,7 +268,9 @@ Buscar — Coesão lexical ENEM português / reiteração, sinonímia, hiperôni
 
 Substituir conectores e testar se a relação de sentido se mantém. Sequência temporal não prova causalidade.
 
-causa, consequência, concessão, condição. explicito · 7-2 · C6 H18 · PDF p. 15, Anexo 1, grupo 7, segmento 2.
+Conceitos — causa, consequência, concessão, condição.
+
+Tema explícito · enem-2026-lc-7-2 · C6 · H18 · PDF p. 15, Anexo 1, grupo 7, segmento 2
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -234,9 +280,11 @@ Buscar — Coesão sequencial e conectivos ENEM português / causa, consequênci
 
 Mapear o que cada parágrafo retoma e acrescenta. Repetição pode assegurar continuidade.
 
-tema, informação nova, continuidade. explicito · 6-2 · C6 H18 · PDF p. 15, Anexo 1, grupo 6, segmento 2.
+Conceitos — tema, informação nova, continuidade.
 
-Requisito sugerido — tema · Superior — nenhum · Redação — aplicação na escrita.
+Tema explícito · enem-2026-lc-6-2 · C6 · H18 · PDF p. 15, Anexo 1, grupo 6, segmento 2
+
+Requisito sugerido — Tema e ideia central · Superior — nenhum · Redação — aplicação na escrita.
 
 Buscar — Progressão temática ENEM português / tema, informação nova, continuidade interpretação de textos
 
@@ -244,9 +292,11 @@ Buscar — Progressão temática ENEM português / tema, informação nova, cont
 
 Testar pertinência e compatibilidade das proposições no universo do texto. Ficção pode estabelecer regras próprias.
 
-não contradição, coerência interna e externa. desdobramento · 5-1 · C6 H18 · PDF p. 15, Anexo 1, grupo 5, segmento 1.
+Conceitos — não contradição, coerência interna e externa.
 
-Requisito sugerido — conectores · Superior — nenhum · Redação — aplicação na escrita.
+Desdobramento pedagógico · enem-2026-lc-5-1 · C6 · H18 · PDF p. 15, Anexo 1, grupo 5, segmento 1
+
+Requisito sugerido — Coesão sequencial e conectivos · Superior — nenhum · Redação — aplicação na escrita.
 
 Buscar — Coerência textual ENEM português / não contradição, coerência interna e externa interpretação de textos
 
@@ -256,7 +306,9 @@ Buscar — Coerência textual ENEM português / não contradição, coerência i
 
 Comparar valores afetivos de palavras próximas em uma manchete. Sinônimos raramente são intercambiáveis em todo contexto.
 
-denotação, conotação, antonímia, campo semântico. desdobramento · 7-1 · C7 H22 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — denotação, conotação, antonímia, campo semântico.
+
+Desdobramento pedagógico · enem-2026-lc-7-1 · C7 · H22 · PDF p. 15, Anexo 1, grupo 7, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -266,7 +318,9 @@ Buscar — Escolha lexical e conotação ENEM português / denotação, conotaç
 
 Demonstrar duas leituras possíveis e localizar o gatilho lexical. Semelhança sonora não basta para produzir ambiguidade.
 
-polissemia, homonímia, paronímia. desdobramento · 7-1 · C1 H1 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — polissemia, homonímia, paronímia.
+
+Desdobramento pedagógico · enem-2026-lc-7-1 · C1 · H1 · PDF p. 15, Anexo 1, grupo 7, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -276,9 +330,11 @@ Buscar — Polissemia e duplo sentido ENEM português / polissemia, homonímia, 
 
 Identificar a tensão entre o sentido literal e a posição sugerida. Nem todo humor é irônico.
 
-ironia, sarcasmo, quebra de expectativa. desdobramento · 6-1 · C7 H22 · PDF p. 15, Anexo 1, grupo 6, segmento 1.
+Conceitos — ironia, sarcasmo, quebra de expectativa.
 
-Requisito sugerido — inferencias · Superior — nenhum · Redação — aplicação na escrita.
+Desdobramento pedagógico · enem-2026-lc-6-1 · C7 · H22 · PDF p. 15, Anexo 1, grupo 6, segmento 1
+
+Requisito sugerido — Inferências e pistas textuais · Superior — nenhum · Redação — aplicação na escrita.
 
 Buscar — Ironia e humor ENEM português / ironia, sarcasmo, quebra de expectativa interpretação de textos
 
@@ -286,7 +342,9 @@ Buscar — Ironia e humor ENEM português / ironia, sarcasmo, quebra de expectat
 
 Reconstituir quem diz aqui e agora ao mudar a situação de fala. O centro de referência muda na fala citada.
 
-dêixis, pessoa, tempo, espaço. explicito · 7-1 · C7 H23 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — dêixis, pessoa, tempo, espaço.
+
+Tema explícito · enem-2026-lc-7-1 · C7 · H23 · PDF p. 15, Anexo 1, grupo 7, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -296,7 +354,9 @@ Buscar — Referências pessoais, temporais e espaciais ENEM português / dêixi
 
 Inferir se uma pergunta funciona como pedido ou crítica. A forma interrogativa admite várias funções.
 
-ato indireto, intenção, polidez. desdobramento · 6-3 · C7 H23 · PDF p. 15, Anexo 1, grupo 6, segmento 3.
+Conceitos — ato indireto, intenção, polidez.
+
+Desdobramento pedagógico · enem-2026-lc-6-3 · C7 · H23 · PDF p. 15, Anexo 1, grupo 6, segmento 3
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -308,7 +368,9 @@ Buscar — Atos de fala e implícitos ENEM português / ato indireto, intenção
 
 Relacionar imagens de época ao contexto social de um poema. A figura não dispensa contexto histórico.
 
-metáfora, comparação, metonímia, sinestesia, personificação. desdobramento · 4-7 · C5 H15 · PDF p. 15, Anexo 1, grupo 4, segmento 7.
+Conceitos — metáfora, comparação, metonímia, sinestesia, personificação.
+
+Desdobramento pedagógico · enem-2026-lc-4-7 · C5 · H15 · PDF p. 15, Anexo 1, grupo 4, segmento 7
 
 Requisito sugerido — nenhum · Superior — nenhum · Literatura — construção estética.
 
@@ -318,7 +380,9 @@ Buscar — Imagens e figuras de sentido ENEM português / metáfora, comparaçã
 
 Explicar o efeito de oposição ou atenuação numa passagem. Paradoxo aparente pode ser interpretável.
 
-antítese, paradoxo, hipérbole, eufemismo, gradação. desdobramento · 5-1 · C1 H1 · PDF p. 15, Anexo 1, grupo 5, segmento 1.
+Conceitos — antítese, paradoxo, hipérbole, eufemismo, gradação.
+
+Desdobramento pedagógico · enem-2026-lc-5-1 · C1 · H1 · PDF p. 15, Anexo 1, grupo 5, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Literatura — construção estética.
 
@@ -328,7 +392,9 @@ Buscar — Contraste e intensidade ENEM português / antítese, paradoxo, hipér
 
 Comparar versões com e sem repetição de estruturas. Anáfora retórica difere de retomada referencial.
 
-anáfora retórica, zeugma, hipérbato, assíndeto, polissíndeto. desdobramento · 7-2 · C6 H18 · PDF p. 15, Anexo 1, grupo 7, segmento 2.
+Conceitos — anáfora retórica, zeugma, hipérbato, assíndeto, polissíndeto.
+
+Desdobramento pedagógico · enem-2026-lc-7-2 · C6 · H18 · PDF p. 15, Anexo 1, grupo 7, segmento 2
 
 Requisito sugerido — nenhum · Superior — nenhum · Literatura — construção estética.
 
@@ -338,7 +404,9 @@ Buscar — Repetição, inversão e omissão ENEM português / anáfora retóric
 
 Ler em voz alta e relacionar recorrências sonoras ao efeito do verso. Letra e fonema não coincidem sempre.
 
-rima, ritmo, aliteração, assonância, onomatopeia. desdobramento · 4-6 · C5 H16 · PDF p. 15, Anexo 1, grupo 4, segmento 6.
+Conceitos — rima, ritmo, aliteração, assonância, onomatopeia.
+
+Desdobramento pedagógico · enem-2026-lc-4-6 · C5 · H16 · PDF p. 15, Anexo 1, grupo 4, segmento 6
 
 Requisito sugerido — nenhum · Superior — nenhum · Literatura — construção estética.
 
@@ -348,7 +416,9 @@ Buscar — Ritmo e expressividade sonora ENEM português / rima, ritmo, alitera�
 
 Comparar uma obra e sua retomada em outra linguagem. Semelhança temática não prova alusão.
 
-alusão, citação, epígrafe, paráfrase, paródia. desdobramento · 4-9 · C5 H16 · PDF p. 15, Anexo 1, grupo 4, segmento 9.
+Conceitos — alusão, citação, epígrafe, paráfrase, paródia.
+
+Desdobramento pedagógico · enem-2026-lc-4-9 · C5 · H16 · PDF p. 15, Anexo 1, grupo 4, segmento 9
 
 Requisito sugerido — nenhum · Superior — nenhum · Literatura — construção estética.
 
@@ -360,7 +430,9 @@ Buscar — Intertextualidade e releitura ENEM português / alusão, citação, e
 
 Reconstruir a passagem das razões à posição defendida. A tese pode estar implícita.
 
-premissa, tese, conclusão. desdobramento · 6-2 · C7 H24 · PDF p. 15, Anexo 1, grupo 6, segmento 2.
+Conceitos — premissa, tese, conclusão.
+
+Desdobramento pedagógico · enem-2026-lc-6-2 · C7 · H24 · PDF p. 15, Anexo 1, grupo 6, segmento 2
 
 Requisito sugerido — nenhum · Superior — nenhum · Filosofia — justificação.
 
@@ -370,9 +442,11 @@ Buscar — Tese, argumento e conclusão ENEM português / premissa, tese, conclu
 
 Avaliar a pertinência de exemplos, dados e fontes para sustentar a tese. Prestígio não garante pertinência.
 
-autoridade, analogia, estatística, falácia. desdobramento · 6-2 · C7 H24 · PDF p. 15, Anexo 1, grupo 6, segmento 2.
+Conceitos — autoridade, analogia, estatística, falácia.
 
-Requisito sugerido — tese · Superior — tese · Filosofia — justificação.
+Desdobramento pedagógico · enem-2026-lc-6-2 · C7 · H24 · PDF p. 15, Anexo 1, grupo 6, segmento 2
+
+Requisito sugerido — Tese, argumento e conclusão · Superior — Tese, argumento e conclusão · Filosofia — justificação.
 
 Buscar — Evidências e estratégias argumentativas ENEM português / autoridade, analogia, estatística, falácia interpretação de textos
 
@@ -380,9 +454,11 @@ Buscar — Evidências e estratégias argumentativas ENEM português / autoridad
 
 Distinguir a objeção citada da resposta do autor. Citar não é aderir.
 
-concessão, objeção, réplica. desdobramento · 6-1 · C7 H22 · PDF p. 15, Anexo 1, grupo 6, segmento 1.
+Conceitos — concessão, objeção, réplica.
 
-Requisito sugerido — tese · Superior — tese · Filosofia — justificação.
+Desdobramento pedagógico · enem-2026-lc-6-1 · C7 · H22 · PDF p. 15, Anexo 1, grupo 6, segmento 1
+
+Requisito sugerido — Tese, argumento e conclusão · Superior — Tese, argumento e conclusão · Filosofia — justificação.
 
 Buscar — Contra-argumentação e refutação ENEM português / concessão, objeção, réplica interpretação de textos
 
@@ -390,7 +466,9 @@ Buscar — Contra-argumentação e refutação ENEM português / concessão, obj
 
 Relacionar medo, sedução ou intimidação ao público visado. Reconhecer estratégia não prova eficácia.
 
-apelo, convencimento, imagem social. desdobramento · 6-3 · C7 H24 · PDF p. 15, Anexo 1, grupo 6, segmento 3.
+Conceitos — apelo, convencimento, imagem social.
+
+Desdobramento pedagógico · enem-2026-lc-6-3 · C7 · H24 · PDF p. 15, Anexo 1, grupo 6, segmento 3
 
 Requisito sugerido — nenhum · Superior — nenhum · Filosofia — justificação.
 
@@ -400,7 +478,9 @@ Buscar — Persuasão e apelos emocionais ENEM português / apelo, convencimento
 
 Comparar a orientação de até, apenas e mesmo em conclusões. A mesma palavra pode marcar tempo.
 
-escala, restrição, inclusão. desdobramento · 7-2 · C6 H18 · PDF p. 15, Anexo 1, grupo 7, segmento 2.
+Conceitos — escala, restrição, inclusão.
+
+Desdobramento pedagógico · enem-2026-lc-7-2 · C6 · H18 · PDF p. 15, Anexo 1, grupo 7, segmento 2
 
 Requisito sugerido — nenhum · Superior — nenhum · Filosofia — justificação.
 
@@ -410,7 +490,9 @@ Buscar — Operadores argumentativos ENEM português / escala, restrição, incl
 
 Graduar certeza, possibilidade e obrigação em versões da mesma afirmação. Dever pode indicar probabilidade.
 
-modalizador, avaliação, compromisso. desdobramento · 7-1 · C7 H22 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — modalizador, avaliação, compromisso.
+
+Desdobramento pedagógico · enem-2026-lc-7-1 · C7 · H22 · PDF p. 15, Anexo 1, grupo 7, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Filosofia — justificação.
 
@@ -420,7 +502,9 @@ Buscar — Modalização e posicionamento ENEM português / modalizador, avalia�
 
 Localizar a voz da personagem e a do narrador em trechos de ficção. A fusão de vozes pode ser intencional.
 
-direto, indireto, indireto livre, polifonia. desdobramento · 4-6 · C5 H16 · PDF p. 15, Anexo 1, grupo 4, segmento 6.
+Conceitos — direto, indireto, indireto livre, polifonia.
+
+Desdobramento pedagógico · enem-2026-lc-4-6 · C5 · H16 · PDF p. 15, Anexo 1, grupo 4, segmento 6
 
 Requisito sugerido — nenhum · Superior — nenhum · Filosofia — justificação.
 
@@ -432,7 +516,9 @@ Buscar — Vozes narrativas e discurso relatado ENEM português / direto, indire
 
 Identificar marcas de tempo, região e grupos de falantes. Um traço isolado não identifica a origem do falante.
 
-léxico, pronúncia, mudança linguística. explicito · 7-1 · C8 H25 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — léxico, pronúncia, mudança linguística.
+
+Tema explícito · enem-2026-lc-7-1 · C8 · H25 · PDF p. 15, Anexo 1, grupo 7, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · História — identidade e memória.
 
@@ -442,7 +528,9 @@ Buscar — Variação regional, histórica e social ENEM português / léxico, p
 
 Reformular uma mensagem para interlocutores e meios distintos. Fala não equivale a informalidade.
 
-formalidade, situação, oralidade. explicito · 7-1 · C8 H26 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — formalidade, situação, oralidade.
+
+Tema explícito · enem-2026-lc-7-1 · C8 · H26 · PDF p. 15, Anexo 1, grupo 7, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · História — identidade e memória.
 
@@ -452,9 +540,11 @@ Buscar — Registro e adequação linguística ENEM português / formalidade, si
 
 Comparar prescrição, escrita monitorada e usos cultos reais. Uso culto também varia.
 
-padrão, variedade, convenção. desdobramento · 7-1 · C8 H27 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — padrão, variedade, convenção.
 
-Requisito sugerido — registro · Superior — nenhum · História — identidade e memória.
+Desdobramento pedagógico · enem-2026-lc-7-1 · C8 · H27 · PDF p. 15, Anexo 1, grupo 7, segmento 1
+
+Requisito sugerido — Registro e adequação linguística · Superior — nenhum · História — identidade e memória.
 
 Buscar — Norma-padrão e usos cultos ENEM português / padrão, variedade, convenção interpretação de textos
 
@@ -462,9 +552,11 @@ Buscar — Norma-padrão e usos cultos ENEM português / padrão, variedade, con
 
 Analisar como julgamentos sobre fala atingem grupos sociais. Adequação não estabelece superioridade entre variedades.
 
-estigma, prestígio, variedade popular. desdobramento · 7-1 · C8 H26 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — estigma, prestígio, variedade popular.
 
-Requisito sugerido — variacao · Superior — nenhum · História — identidade e memória.
+Desdobramento pedagógico · enem-2026-lc-7-1 · C8 · H26 · PDF p. 15, Anexo 1, grupo 7, segmento 1
+
+Requisito sugerido — Variação regional, histórica e social · Superior — nenhum · História — identidade e memória.
 
 Buscar — Preconceito linguístico e identidade ENEM português / estigma, prestígio, variedade popular interpretação de textos
 
@@ -472,7 +564,9 @@ Buscar — Preconceito linguístico e identidade ENEM português / estigma, pres
 
 Relacionar memória coletiva e contato com línguas indígenas e africanas. Línguas indígenas atuais não são variedades do português.
 
-contato, empréstimo, diversidade linguística. desdobramento · 7-1 · C6 H20 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — contato, empréstimo, diversidade linguística.
+
+Desdobramento pedagógico · enem-2026-lc-7-1 · C6 · H20 · PDF p. 15, Anexo 1, grupo 7, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · História — identidade e memória.
 
@@ -484,7 +578,9 @@ Buscar — Português brasileiro e patrimônio linguístico ENEM português / co
 
 Interpretar neologismos e empréstimos em diferentes grupos. Termo novo não é necessariamente erro.
 
-derivação, composição, estrangeirismo. desdobramento · 7-1 · C8 H25 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — derivação, composição, estrangeirismo.
+
+Desdobramento pedagógico · enem-2026-lc-7-1 · C8 · H25 · PDF p. 15, Anexo 1, grupo 7, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -494,7 +590,9 @@ Buscar — Formação de palavras e inovação lexical ENEM português / deriva�
 
 Comparar efeitos de substantivos, adjetivos, artigos e numerais sobre a referência. A classe depende do emprego.
 
-determinação, qualificação, flexão. desdobramento · 7-1 · C7 H22 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — determinação, qualificação, flexão.
+
+Desdobramento pedagógico · enem-2026-lc-7-1 · C7 · H22 · PDF p. 15, Anexo 1, grupo 7, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -504,7 +602,9 @@ Buscar — Classes nominais e determinação ENEM português / determinação, q
 
 Reconstruir duração e sequência de eventos a partir das formas verbais. Presente pode narrar fato passado.
 
-tempo, modo, aspecto, locução. explicito · 7-1 · C6 H18 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — tempo, modo, aspecto, locução.
+
+Tema explícito · enem-2026-lc-7-1 · C6 · H18 · PDF p. 15, Anexo 1, grupo 7, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -514,7 +614,9 @@ Buscar — Tempos, modos e aspecto verbal ENEM português / tempo, modo, aspecto
 
 Localizar marcas de avaliação e intensidade na fala. A posição do advérbio altera o alcance.
 
-escopo, intensidade, atitude. desdobramento · 7-1 · C7 H22 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — escopo, intensidade, atitude.
+
+Desdobramento pedagógico · enem-2026-lc-7-1 · C7 · H22 · PDF p. 15, Anexo 1, grupo 7, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -526,7 +628,9 @@ Buscar — Advérbios, interjeições e locuções ENEM português / escopo, int
 
 Delimitar predicações e identificar de quem se fala. Sujeito não é sempre agente.
 
-sujeito, predicado, oração sem sujeito. desdobramento · 5-1 · C6 H18 · PDF p. 15, Anexo 1, grupo 5, segmento 1.
+Conceitos — sujeito, predicado, oração sem sujeito.
+
+Desdobramento pedagógico · enem-2026-lc-5-1 · C6 · H18 · PDF p. 15, Anexo 1, grupo 5, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -536,9 +640,11 @@ Buscar — Frase, oração e período ENEM português / sujeito, predicado, ora�
 
 Comparar o papel de termos exigidos e informações acrescentadas. Posição não determina função.
 
-transitividade, complemento nominal, adjunto, predicativo. desdobramento · 5-1 · C6 H18 · PDF p. 15, Anexo 1, grupo 5, segmento 1.
+Conceitos — transitividade, complemento nominal, adjunto, predicativo.
 
-Requisito sugerido — oracao · Superior — nenhum · Redação — aplicação na escrita.
+Desdobramento pedagógico · enem-2026-lc-5-1 · C6 · H18 · PDF p. 15, Anexo 1, grupo 5, segmento 1
+
+Requisito sugerido — Frase, oração e período · Superior — nenhum · Redação — aplicação na escrita.
 
 Buscar — Complementos e modificadores ENEM português / transitividade, complemento nominal, adjunto, predicativo interpretação de textos
 
@@ -546,7 +652,9 @@ Buscar — Complementos e modificadores ENEM português / transitividade, comple
 
 Comparar versões ativa e passiva de uma notícia. Ocultar o agente não implica intenção comprovada.
 
-agente da passiva, impessoalidade, foco. desdobramento · 7-1 · C7 H22 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — agente da passiva, impessoalidade, foco.
+
+Desdobramento pedagógico · enem-2026-lc-7-1 · C7 · H22 · PDF p. 15, Anexo 1, grupo 7, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -556,9 +664,11 @@ Buscar — Voz verbal e apagamento do agente ENEM português / agente da passiva
 
 Explicitar relações entre orações de um período composto. Coordenação pode sugerir consequência.
 
-conjunção, oração substantiva, adverbial, reduzida. desdobramento · 7-2 · C6 H18 · PDF p. 15, Anexo 1, grupo 7, segmento 2.
+Conceitos — conjunção, oração substantiva, adverbial, reduzida.
 
-Requisito sugerido — oracao · Superior — nenhum · Redação — aplicação na escrita.
+Desdobramento pedagógico · enem-2026-lc-7-2 · C6 · H18 · PDF p. 15, Anexo 1, grupo 7, segmento 2
+
+Requisito sugerido — Frase, oração e período · Superior — nenhum · Redação — aplicação na escrita.
 
 Buscar — Coordenação e subordinação ENEM português / conjunção, oração substantiva, adverbial, reduzida interpretação de textos
 
@@ -566,9 +676,11 @@ Buscar — Coordenação e subordinação ENEM português / conjunção, oraçã
 
 Comparar a extensão do antecedente com e sem vírgulas. Uma pausa oral não decide o sentido.
 
-pronome relativo, restrição, explicação. desdobramento · 7-2 · C6 H18 · PDF p. 15, Anexo 1, grupo 7, segmento 2.
+Conceitos — pronome relativo, restrição, explicação.
 
-Requisito sugerido — referencia · Superior — periodo · Redação — aplicação na escrita.
+Desdobramento pedagógico · enem-2026-lc-7-2 · C6 · H18 · PDF p. 15, Anexo 1, grupo 7, segmento 2
+
+Requisito sugerido — Coesão referencial · Superior — Coordenação e subordinação · Redação — aplicação na escrita.
 
 Buscar — Orações relativas e alcance da referência ENEM português / pronome relativo, restrição, explicação interpretação de textos
 
@@ -576,7 +688,9 @@ Buscar — Orações relativas e alcance da referência ENEM português / pronom
 
 Reordenar constituintes e comparar as interpretações resultantes. Uma leitura ambígua pode ser deliberada.
 
-foco, paralelismo, ligação sintática. desdobramento · 5-1 · C6 H18 · PDF p. 15, Anexo 1, grupo 5, segmento 1.
+Conceitos — foco, paralelismo, ligação sintática.
+
+Desdobramento pedagógico · enem-2026-lc-5-1 · C6 · H18 · PDF p. 15, Anexo 1, grupo 5, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -588,7 +702,9 @@ Buscar — Ordem, paralelismo e ambiguidade sintática ENEM português / foco, p
 
 Reconhecer o núcleo que orienta a flexão em escrita formal. Proximidade não determina o núcleo.
 
-concordância, número, gênero. desdobramento · 7-1 · C8 H27 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — concordância, número, gênero.
+
+Desdobramento pedagógico · enem-2026-lc-7-1 · C8 · H27 · PDF p. 15, Anexo 1, grupo 7, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -598,9 +714,11 @@ Buscar — Concordância nominal e verbal ENEM português / concordância, núme
 
 Justificar escolhas de preposição e ocorrência de artigo em contexto. Acento grave não acompanha qualquer palavra feminina.
 
-regência verbal e nominal, fusão, crase. desdobramento · 7-1 · C8 H27 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — regência verbal e nominal, fusão, crase.
 
-Requisito sugerido — termos · Superior — nenhum · Redação — aplicação na escrita.
+Desdobramento pedagógico · enem-2026-lc-7-1 · C8 · H27 · PDF p. 15, Anexo 1, grupo 7, segmento 1
+
+Requisito sugerido — Complementos e modificadores · Superior — nenhum · Redação — aplicação na escrita.
 
 Buscar — Regência e crase ENEM português / regência verbal e nominal, fusão, crase interpretação de textos
 
@@ -608,7 +726,9 @@ Buscar — Regência e crase ENEM português / regência verbal e nominal, fusã
 
 Comparar posição dos pronomes na escrita formal e na fala brasileira. Prescrição não descreve todo uso.
 
-próclise, ênclise, mesóclise. desdobramento · 7-1 · C8 H27 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — próclise, ênclise, mesóclise.
+
+Desdobramento pedagógico · enem-2026-lc-7-1 · C8 · H27 · PDF p. 15, Anexo 1, grupo 7, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -618,7 +738,9 @@ Buscar — Colocação pronominal ENEM português / próclise, ênclise, mesócl
 
 Testar como vírgula, dois-pontos, ponto e vírgula e travessão delimitam blocos. Vírgula não corresponde a qualquer pausa.
 
-aposto, vocativo, enumeração. desdobramento · 7-2 · C6 H18 · PDF p. 15, Anexo 1, grupo 7, segmento 2.
+Conceitos — aposto, vocativo, enumeração.
+
+Desdobramento pedagógico · enem-2026-lc-7-2 · C6 · H18 · PDF p. 15, Anexo 1, grupo 7, segmento 2
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -628,9 +750,11 @@ Buscar — Pontuação e organização do sentido ENEM português / aposto, voca
 
 Interpretar distanciamento e comentário em citações. Aspas não indicam sempre ironia.
 
-aspas, parênteses, reticências. desdobramento · 7-1 · C7 H22 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — aspas, parênteses, reticências.
 
-Requisito sugerido — nenhum · Superior — pontuacao · Redação — aplicação na escrita.
+Desdobramento pedagógico · enem-2026-lc-7-1 · C7 · H22 · PDF p. 15, Anexo 1, grupo 7, segmento 1
+
+Requisito sugerido — nenhum · Superior — Pontuação e organização do sentido · Redação — aplicação na escrita.
 
 Buscar — Aspas e sinais expressivos ENEM português / aspas, parênteses, reticências interpretação de textos
 
@@ -638,7 +762,9 @@ Buscar — Aspas e sinais expressivos ENEM português / aspas, parênteses, reti
 
 Consultar convenções de escrita ao revisar enunciados formais. Listas de exceções não são programa literal.
 
-acento, hífen, grafia. complementar · 7-1 · C8 H27 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — acento, hífen, grafia.
+
+Complemento editorial · C8 · H27 · PDF p. 1, eixo cognitivo I — Dominar linguagens (apoio à escrita)
 
 Requisito sugerido — nenhum · Superior — nenhum · Redação — aplicação na escrita.
 
@@ -650,7 +776,9 @@ Buscar — Ortografia e acentuação ENEM português / acento, hífen, grafia in
 
 Analisar como cor, ângulo e composição orientam o olhar numa fotografia. Recorte visual é uma escolha.
 
-contraste, enquadramento, plano. desdobramento · 3-1 · C1 H1 · PDF p. 14, Anexo 1, grupo 3, segmento 1.
+Conceitos — contraste, enquadramento, plano.
+
+Desdobramento pedagógico · enem-2026-lc-3-1 · C1 · H1 · PDF p. 14, Anexo 1, grupo 3, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Artes — composição visual.
 
@@ -660,7 +788,9 @@ Buscar — Imagem, composição e enquadramento ENEM português / contraste, enq
 
 Cruzar sequência visual, gestos e falas para inferir crítica. Charge pode depender de evento datado.
 
-balão, expressão facial, tira. desdobramento · 1-1 · C7 H21 · PDF p. 14, Anexo 1, grupo 1, segmento 1.
+Conceitos — balão, expressão facial, tira.
+
+Desdobramento pedagógico · enem-2026-lc-1-1 · C7 · H21 · PDF p. 14, Anexo 1, grupo 1, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Artes — composição visual.
 
@@ -670,7 +800,9 @@ Buscar — Charges, cartuns e quadrinhos ENEM português / balão, expressão fa
 
 Confrontar título, legenda, escala e dados do gráfico. Escalas truncadas podem ampliar diferenças.
 
-pictograma, unidade, proporção. desdobramento · 1-1 · C1 H3 · PDF p. 14, Anexo 1, grupo 1, segmento 1.
+Conceitos — pictograma, unidade, proporção.
+
+Desdobramento pedagógico · enem-2026-lc-1-1 · C1 · H3 · PDF p. 14, Anexo 1, grupo 1, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Matemática — escala e proporção.
 
@@ -680,9 +812,11 @@ Buscar — Infográficos e leitura integrada ENEM português / pictograma, unida
 
 Explicar a mudança de conduta pretendida pela combinação de texto e imagem. Campanha institucional também persuade.
 
-slogan, tipografia, público. desdobramento · 6-3 · C7 H21 · PDF p. 15, Anexo 1, grupo 6, segmento 3.
+Conceitos — slogan, tipografia, público.
 
-Requisito sugerido — signos · Superior — nenhum · Artes — composição visual.
+Desdobramento pedagógico · enem-2026-lc-6-3 · C7 · C1 · H21 · H2 · PDF p. 15, Anexo 1, grupo 6, segmento 3
+
+Requisito sugerido — Linguagem verbal e não verbal · Superior — nenhum · Artes — composição visual.
 
 Buscar — Publicidade e campanhas sociais ENEM português / slogan, tipografia, público interpretação de textos
 
@@ -692,7 +826,9 @@ Buscar — Publicidade e campanhas sociais ENEM português / slogan, tipografia,
 
 Comparar percursos de leitura construídos por links. Links não têm todos a mesma função.
 
-hiperlink, interatividade, não linearidade. desdobramento · 8-3 · C9 H29 · PDF p. 15, Anexo 1, grupo 8, segmento 3.
+Conceitos — hiperlink, interatividade, não linearidade.
+
+Desdobramento pedagógico · enem-2026-lc-8-3 · C9 · H29 · PDF p. 15, Anexo 1, grupo 8, segmento 3
 
 Requisito sugerido — nenhum · Superior — nenhum · Sociologia — circulação de informação.
 
@@ -702,7 +838,9 @@ Buscar — Hipertexto e navegação ENEM português / hiperlink, interatividade,
 
 Investigar como circulação em tela altera a leitura de microcontos. Digitalização não implica interatividade.
 
-suporte, autoria, cultura de massa. desdobramento · 8-1 · C9 H29 · PDF p. 15, Anexo 1, grupo 8, segmento 1.
+Conceitos — suporte, autoria, cultura de massa.
+
+Desdobramento pedagógico · enem-2026-lc-8-1 · C9 · H29 · PDF p. 15, Anexo 1, grupo 8, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Sociologia — circulação de informação.
 
@@ -712,7 +850,9 @@ Buscar — Literatura em suportes digitais ENEM português / suporte, autoria, c
 
 Identificar mudanças de público quando uma mensagem é compartilhada. O destinatário original pode não ser o leitor final.
 
-meme, conversa instantânea, contexto. explicito · 8-2 · C7 H23 · PDF p. 15, Anexo 1, grupo 8, segmento 2.
+Conceitos — meme, conversa instantânea, contexto.
+
+Tema explícito · enem-2026-lc-8-2 · C7 · H23 · PDF p. 15, Anexo 1, grupo 8, segmento 2
 
 Requisito sugerido — nenhum · Superior — nenhum · Sociologia — circulação de informação.
 
@@ -722,7 +862,9 @@ Buscar — Interlocutores em redes sociais ENEM português / meme, conversa inst
 
 Relacionar abreviações, imagens e marcas de resposta ao meio. Economia de caracteres não implica desconhecimento da norma.
 
-multiletramentos, colaboração, interface. explicito · 8-3 · C9 H29 · PDF p. 15, Anexo 1, grupo 8, segmento 3.
+Conceitos — multiletramentos, colaboração, interface.
+
+Tema explícito · enem-2026-lc-8-3 · C9 · H29 · PDF p. 15, Anexo 1, grupo 8, segmento 3
 
 Requisito sugerido — nenhum · Superior — nenhum · Sociologia — circulação de informação.
 
@@ -732,7 +874,9 @@ Buscar — Recursos linguísticos dos gêneros digitais ENEM português / multil
 
 Comparar fonte, data, autoria e indícios de publicidade em postagens. Popularidade não comprova veracidade.
 
-desinformação, patrocínio, verificação. desdobramento · 8-4 · C1 H4 · PDF p. 15, Anexo 1, grupo 8, segmento 4.
+Conceitos — desinformação, patrocínio, verificação.
+
+Desdobramento pedagógico · enem-2026-lc-8-4 · C1 · H4 · PDF p. 15, Anexo 1, grupo 8, segmento 4
 
 Requisito sugerido — nenhum · Superior — nenhum · Sociologia — circulação de informação.
 
@@ -742,7 +886,9 @@ Buscar — Credibilidade e circulação da informação ENEM português / desinf
 
 Comparar redes de difusão e barreiras de participação. Conexão não garante domínio crítico.
 
-inclusão digital, mediação, produção coletiva. desdobramento · 8-4 · C9 H30 · PDF p. 15, Anexo 1, grupo 8, segmento 4.
+Conceitos — inclusão digital, mediação, produção coletiva.
+
+Desdobramento pedagógico · enem-2026-lc-8-4 · C9 · H30 · PDF p. 15, Anexo 1, grupo 8, segmento 4
 
 Requisito sugerido — nenhum · Superior — nenhum · Sociologia — circulação de informação.
 
@@ -752,7 +898,9 @@ Buscar — Tecnologia e acesso ao conhecimento ENEM português / inclusão digit
 
 Relacionar mudanças no meio de comunicação a novas práticas sociais. Mudança técnica não determina sozinha o uso.
 
-mídia, circulação, interação. explicito · 8-4 · C9 H28 · PDF p. 15, Anexo 1, grupo 8, segmento 4.
+Conceitos — mídia, circulação, interação.
+
+Tema explícito · enem-2026-lc-8-4 · C9 · H28 · PDF p. 15, Anexo 1, grupo 8, segmento 4
 
 Requisito sugerido — nenhum · Superior — nenhum · Sociologia — circulação de informação.
 
@@ -764,7 +912,9 @@ Buscar — Função social das tecnologias ENEM português / mídia, circulaçã
 
 Analisar como perguntas, interrupções e respostas organizam entrevistas. Interrupção pode indicar colaboração.
 
-diálogo, turno, interlocução. desdobramento · 6-3 · C7 H23 · PDF p. 15, Anexo 1, grupo 6, segmento 3.
+Conceitos — diálogo, turno, interlocução.
+
+Desdobramento pedagógico · enem-2026-lc-6-3 · C7 · H23 · PDF p. 15, Anexo 1, grupo 6, segmento 3
 
 Requisito sugerido — nenhum · Superior — nenhum · Sociologia — papéis sociais.
 
@@ -774,7 +924,9 @@ Buscar — Conversação e turnos de fala ENEM português / diálogo, turno, int
 
 Comparar efeitos de pausas e pronúncia na passagem ao escrito. Transcrição seleciona traços da fala.
 
-prosódia, transcrição, marca oral. desdobramento · 7-1 · C8 H25 · PDF p. 15, Anexo 1, grupo 7, segmento 1.
+Conceitos — prosódia, transcrição, marca oral.
+
+Desdobramento pedagógico · enem-2026-lc-7-1 · C8 · H25 · PDF p. 15, Anexo 1, grupo 7, segmento 1
 
 Requisito sugerido — nenhum · Superior — nenhum · Sociologia — papéis sociais.
 
@@ -784,8 +936,10 @@ Buscar — Entonação e transcrição da fala ENEM português / prosódia, tran
 
 Comparar a defesa de posições em gêneros orais públicos. Podcast designa um formato com gêneros diversos.
 
-réplica, exposição, discurso público. desdobramento · 6-1 · C7 H22 · PDF p. 15, Anexo 1, grupo 6, segmento 1.
+Conceitos — réplica, exposição, discurso público.
 
-Requisito sugerido — turnos · Superior — nenhum · Sociologia — papéis sociais.
+Desdobramento pedagógico · enem-2026-lc-6-1 · C7 · H22 · PDF p. 15, Anexo 1, grupo 6, segmento 1
+
+Requisito sugerido — Conversação e turnos de fala · Superior — nenhum · Sociologia — papéis sociais.
 
 Buscar — Debate, exposição oral e podcast ENEM português / réplica, exposição, discurso público interpretação de textos
