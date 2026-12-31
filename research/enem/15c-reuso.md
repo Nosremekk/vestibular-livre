@@ -47,3 +47,7 @@ cv_qWIRGhhA | geografia-video-63765f7157495247686841 | aprovada | Relacionar ref
 L7J8Ke8_gjs | historia-video-4c374a384b65385f676a73 | aprovada | Contextualizar a estrutura fundiária.
 vcobbrDXTuY | geografia-video-76636f6262724458547559 | aprovada | Comparar Ligas Camponesas, CONTAG, CPT e MST.
 HX13IX_4290 | historia-video-4858313349585f34323930 | aprovada | Comparar apropriação da natureza entre sociedades.
+
+## Candidatas antes dispensadas por redundância
+
+Três IDs da pesquisa de Geografia estavam fora do catálogo. A [13C](13c-decisoes.json) já tinha alternativas para os mesmos objetivos. Em Sociologia, `Mt4i4IfVzCw` introduz a distinção material e imaterial antes dos exemplos brasileiros, `EmXY35V3IHs` delimita a divisão internacional do trabalho para o estudo de cadeias produtivas e `S8GCKXv6GFA` contextualiza o caso da pluriatividade. Contam entre as novas publicações. As três decisões de Geografia permanecem intactas.
