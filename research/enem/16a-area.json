@@ -1,0 +1,565 @@
+{
+  "eixos": "(comuns a todas as áreas de conhecimento) I. Dominar linguagens (DL): dominar a norma culta da Língua Portuguesa e fazer uso das linguagens matemática, artística e científica e das línguas espanhola e inglesa. II. Compreender fenômenos (CF): construir e aplicar conceitos das várias áreas do conhecimento para a compreensão de fenômenos naturais, de processos históricogeográficos, da produção tecnológica e das manifestações artísticas. III. Enfrentar situações-problema (SP): selecionar, organizar, relacionar, interpretar dados e informações representados de diferentes formas, para tomar decisões e enfrentar situações-problema. IV. Construir argumentação (CA): relacionar informações, representadas em diferentes formas, e conhecimentos disponíveis em situações concretas, para construir argumentação consistente. V. Elaborar propostas (EP): recorrer aos conhecimentos desenvolvidos na escola para elaboração de propostas de intervenção solidária na realidade, respeitando os valores humanos e considerando a diversidade sociocultural.",
+  "unidades": [
+    {
+      "objeto": "enem-2026-lc-1-1",
+      "pertinencia": {
+        "portugues": "C",
+        "literatura": "S",
+        "artes": "A",
+        "educacao-fisica": "A",
+        "ingles": "S",
+        "espanhol": "S",
+        "redacao": "A"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 1, segmento 1 · C6 H18",
+      "justificativa": "Comparar a composição em diferentes línguas e gêneros."
+    },
+    {
+      "objeto": "enem-2026-lc-1-2",
+      "pertinencia": {
+        "portugues": "C",
+        "literatura": "S",
+        "artes": "A",
+        "educacao-fisica": "A",
+        "ingles": "S",
+        "espanhol": "S",
+        "redacao": "S"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 1, segmento 2 · C7 H23",
+      "justificativa": "Investigar leitores, esfera de circulação e propósito da escrita."
+    },
+    {
+      "objeto": "enem-2026-lc-2-1",
+      "pertinencia": {
+        "portugues": "–",
+        "literatura": "–",
+        "artes": "–",
+        "educacao-fisica": "C",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 1 · C3 H9",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "objeto": "enem-2026-lc-2-2",
+      "pertinencia": {
+        "portugues": "–",
+        "literatura": "–",
+        "artes": "–",
+        "educacao-fisica": "C",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 2 · C3 H10",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "objeto": "enem-2026-lc-2-3",
+      "pertinencia": {
+        "portugues": "–",
+        "literatura": "–",
+        "artes": "–",
+        "educacao-fisica": "C",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 3 · C3 H9",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "objeto": "enem-2026-lc-2-4",
+      "pertinencia": {
+        "portugues": "–",
+        "literatura": "–",
+        "artes": "–",
+        "educacao-fisica": "C",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 4 · C3 H10",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "objeto": "enem-2026-lc-2-5",
+      "pertinencia": {
+        "portugues": "–",
+        "literatura": "–",
+        "artes": "S",
+        "educacao-fisica": "C",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 5 · C3 H11",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "objeto": "enem-2026-lc-2-6",
+      "pertinencia": {
+        "portugues": "–",
+        "literatura": "–",
+        "artes": "–",
+        "educacao-fisica": "C",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 6 · C3 H9",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "objeto": "enem-2026-lc-2-7",
+      "pertinencia": {
+        "portugues": "–",
+        "literatura": "–",
+        "artes": "–",
+        "educacao-fisica": "C",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 7 · C3 H11",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "objeto": "enem-2026-lc-2-8",
+      "pertinencia": {
+        "portugues": "–",
+        "literatura": "–",
+        "artes": "–",
+        "educacao-fisica": "C",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 8 · C3 H10",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "objeto": "enem-2026-lc-2-9",
+      "pertinencia": {
+        "portugues": "–",
+        "literatura": "–",
+        "artes": "–",
+        "educacao-fisica": "C",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 9 · C3 H9",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "objeto": "enem-2026-lc-2-10",
+      "pertinencia": {
+        "portugues": "–",
+        "literatura": "–",
+        "artes": "S",
+        "educacao-fisica": "C",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 10 · C3 H9",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "objeto": "enem-2026-lc-2-11",
+      "pertinencia": {
+        "portugues": "–",
+        "literatura": "–",
+        "artes": "–",
+        "educacao-fisica": "C",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 11 · C3 H9",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "objeto": "enem-2026-lc-2-12",
+      "pertinencia": {
+        "portugues": "–",
+        "literatura": "–",
+        "artes": "–",
+        "educacao-fisica": "C",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 12 · C3 H9",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "objeto": "enem-2026-lc-2-13",
+      "pertinencia": {
+        "portugues": "–",
+        "literatura": "–",
+        "artes": "–",
+        "educacao-fisica": "C",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 13 · C3 H9",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "objeto": "enem-2026-lc-3-1",
+      "pertinencia": {
+        "portugues": "S",
+        "literatura": "A",
+        "artes": "C",
+        "educacao-fisica": "A",
+        "ingles": "A",
+        "espanhol": "A",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 3, segmento 1 · C4 H12",
+      "justificativa": "Distinguir a construção visual de sentido da história da obra."
+    },
+    {
+      "objeto": "enem-2026-lc-3-2",
+      "pertinencia": {
+        "portugues": "A",
+        "literatura": "S",
+        "artes": "C",
+        "educacao-fisica": "A",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 3, segmento 2 · C4 H13",
+      "justificativa": "O objeto de análise é a produção artística em seu contexto cultural."
+    },
+    {
+      "objeto": "enem-2026-lc-3-3",
+      "pertinencia": {
+        "portugues": "A",
+        "literatura": "S",
+        "artes": "C",
+        "educacao-fisica": "A",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 3, segmento 3 · C4 H13",
+      "justificativa": "O objeto de análise é a produção artística em seu contexto cultural."
+    },
+    {
+      "objeto": "enem-2026-lc-3-4",
+      "pertinencia": {
+        "portugues": "A",
+        "literatura": "S",
+        "artes": "C",
+        "educacao-fisica": "S",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 3, segmento 4 · C4 H13",
+      "justificativa": "O objeto de análise é a produção artística em seu contexto cultural."
+    },
+    {
+      "objeto": "enem-2026-lc-3-5",
+      "pertinencia": {
+        "portugues": "A",
+        "literatura": "S",
+        "artes": "C",
+        "educacao-fisica": "A",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 3, segmento 5 · C4 H13",
+      "justificativa": "O objeto de análise é a produção artística em seu contexto cultural."
+    },
+    {
+      "objeto": "enem-2026-lc-3-6",
+      "pertinencia": {
+        "portugues": "A",
+        "literatura": "S",
+        "artes": "C",
+        "educacao-fisica": "A",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 3, segmento 6 · C4 H14",
+      "justificativa": "O objeto de análise é a produção artística em seu contexto cultural."
+    },
+    {
+      "objeto": "enem-2026-lc-4-1",
+      "pertinencia": {
+        "portugues": "A",
+        "literatura": "C",
+        "artes": "A",
+        "educacao-fisica": "–",
+        "ingles": "A",
+        "espanhol": "A",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 4, segmento 1 · C5 H15",
+      "justificativa": "O foco é a formação, circulação ou interpretação da obra literária como tal."
+    },
+    {
+      "objeto": "enem-2026-lc-4-2",
+      "pertinencia": {
+        "portugues": "A",
+        "literatura": "C",
+        "artes": "A",
+        "educacao-fisica": "–",
+        "ingles": "A",
+        "espanhol": "A",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 4, segmento 2 · C5 H15",
+      "justificativa": "O foco é a formação, circulação ou interpretação da obra literária como tal."
+    },
+    {
+      "objeto": "enem-2026-lc-4-3",
+      "pertinencia": {
+        "portugues": "A",
+        "literatura": "C",
+        "artes": "A",
+        "educacao-fisica": "–",
+        "ingles": "A",
+        "espanhol": "A",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 4, segmento 3 · C5 H15",
+      "justificativa": "O foco é a formação, circulação ou interpretação da obra literária como tal."
+    },
+    {
+      "objeto": "enem-2026-lc-4-4",
+      "pertinencia": {
+        "portugues": "A",
+        "literatura": "C",
+        "artes": "A",
+        "educacao-fisica": "–",
+        "ingles": "A",
+        "espanhol": "A",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 14, Anexo 1, grupo 4, segmento 4 · C5 H15",
+      "justificativa": "O foco é a formação, circulação ou interpretação da obra literária como tal."
+    },
+    {
+      "objeto": "enem-2026-lc-4-5",
+      "pertinencia": {
+        "portugues": "A",
+        "literatura": "C",
+        "artes": "A",
+        "educacao-fisica": "–",
+        "ingles": "A",
+        "espanhol": "A",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 15, Anexo 1, grupo 4, segmento 5 · C5 H15",
+      "justificativa": "O foco é a formação, circulação ou interpretação da obra literária como tal."
+    },
+    {
+      "objeto": "enem-2026-lc-4-6",
+      "pertinencia": {
+        "portugues": "S",
+        "literatura": "C",
+        "artes": "S",
+        "educacao-fisica": "–",
+        "ingles": "A",
+        "espanhol": "A",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 15, Anexo 1, grupo 4, segmento 6 · C5 H16",
+      "justificativa": "Analisar a voz narrativa antes de situar o gênero na tradição."
+    },
+    {
+      "objeto": "enem-2026-lc-4-7",
+      "pertinencia": {
+        "portugues": "S",
+        "literatura": "C",
+        "artes": "S",
+        "educacao-fisica": "–",
+        "ingles": "A",
+        "espanhol": "A",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 15, Anexo 1, grupo 4, segmento 7 · C5 H15",
+      "justificativa": "Relacionar marcas expressivas ao momento social da produção."
+    },
+    {
+      "objeto": "enem-2026-lc-4-8",
+      "pertinencia": {
+        "portugues": "A",
+        "literatura": "C",
+        "artes": "A",
+        "educacao-fisica": "–",
+        "ingles": "A",
+        "espanhol": "A",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 15, Anexo 1, grupo 4, segmento 8 · C5 H17",
+      "justificativa": "O foco é a formação, circulação ou interpretação da obra literária como tal."
+    },
+    {
+      "objeto": "enem-2026-lc-4-9",
+      "pertinencia": {
+        "portugues": "S",
+        "literatura": "C",
+        "artes": "S",
+        "educacao-fisica": "–",
+        "ingles": "A",
+        "espanhol": "A",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 15, Anexo 1, grupo 4, segmento 9 · C5 H16",
+      "justificativa": "Comparar a transformação de um texto em outra linguagem."
+    },
+    {
+      "objeto": "enem-2026-lc-5-1",
+      "pertinencia": {
+        "portugues": "C",
+        "literatura": "S",
+        "artes": "A",
+        "educacao-fisica": "–",
+        "ingles": "S",
+        "espanhol": "S",
+        "redacao": "S"
+      },
+      "referencia": "PDF p. 15, Anexo 1, grupo 5, segmento 1 · C6 H18",
+      "justificativa": "Reconstruir relações de sentido para ler ou organizar um texto."
+    },
+    {
+      "objeto": "enem-2026-lc-6-1",
+      "pertinencia": {
+        "portugues": "C",
+        "literatura": "S",
+        "artes": "A",
+        "educacao-fisica": "–",
+        "ingles": "S",
+        "espanhol": "S",
+        "redacao": "S"
+      },
+      "referencia": "PDF p. 15, Anexo 1, grupo 6, segmento 1 · C7 H22",
+      "justificativa": "Distinguir posições na leitura e formular posição própria na escrita."
+    },
+    {
+      "objeto": "enem-2026-lc-6-2",
+      "pertinencia": {
+        "portugues": "C",
+        "literatura": "A",
+        "artes": "A",
+        "educacao-fisica": "–",
+        "ingles": "S",
+        "espanhol": "S",
+        "redacao": "S"
+      },
+      "referencia": "PDF p. 15, Anexo 1, grupo 6, segmento 2 · C6 H18",
+      "justificativa": "Seguir o encadeamento de argumentos entre parágrafos."
+    },
+    {
+      "objeto": "enem-2026-lc-6-3",
+      "pertinencia": {
+        "portugues": "C",
+        "literatura": "S",
+        "artes": "A",
+        "educacao-fisica": "A",
+        "ingles": "S",
+        "espanhol": "S",
+        "redacao": "S"
+      },
+      "referencia": "PDF p. 15, Anexo 1, grupo 6, segmento 3 · C7 H23",
+      "justificativa": "Inferir papéis e propósitos a partir da situação comunicativa."
+    },
+    {
+      "objeto": "enem-2026-lc-7-1",
+      "pertinencia": {
+        "portugues": "C",
+        "literatura": "S",
+        "artes": "–",
+        "educacao-fisica": "–",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "S"
+      },
+      "referencia": "PDF p. 15, Anexo 1, grupo 7, segmento 1 · C8 H26",
+      "justificativa": "Relacionar escolhas do português ao registro e ao interlocutor."
+    },
+    {
+      "objeto": "enem-2026-lc-7-2",
+      "pertinencia": {
+        "portugues": "C",
+        "literatura": "S",
+        "artes": "–",
+        "educacao-fisica": "–",
+        "ingles": "–",
+        "espanhol": "–",
+        "redacao": "S"
+      },
+      "referencia": "PDF p. 15, Anexo 1, grupo 7, segmento 2 · C6 H18",
+      "justificativa": "Rastrear referências e conectores em português."
+    },
+    {
+      "objeto": "enem-2026-lc-8-1",
+      "pertinencia": {
+        "portugues": "S",
+        "literatura": "C",
+        "artes": "S",
+        "educacao-fisica": "–",
+        "ingles": "A",
+        "espanhol": "A",
+        "redacao": "–"
+      },
+      "referencia": "PDF p. 15, Anexo 1, grupo 8, segmento 1 · C9 H29",
+      "justificativa": "Examinar como a interface interfere na leitura literária."
+    },
+    {
+      "objeto": "enem-2026-lc-8-2",
+      "pertinencia": {
+        "portugues": "C",
+        "literatura": "A",
+        "artes": "A",
+        "educacao-fisica": "–",
+        "ingles": "S",
+        "espanhol": "S",
+        "redacao": "A"
+      },
+      "referencia": "PDF p. 15, Anexo 1, grupo 8, segmento 2 · C7 H23",
+      "justificativa": "Distinguir destinatário imaginado e leitor efetivo na rede."
+    },
+    {
+      "objeto": "enem-2026-lc-8-3",
+      "pertinencia": {
+        "portugues": "C",
+        "literatura": "S",
+        "artes": "S",
+        "educacao-fisica": "–",
+        "ingles": "S",
+        "espanhol": "S",
+        "redacao": "A"
+      },
+      "referencia": "PDF p. 15, Anexo 1, grupo 8, segmento 3 · C9 H29",
+      "justificativa": "Analisar a combinação de recursos no suporte digital."
+    },
+    {
+      "objeto": "enem-2026-lc-8-4",
+      "pertinencia": {
+        "portugues": "S",
+        "literatura": "A",
+        "artes": "A",
+        "educacao-fisica": "A",
+        "ingles": "S",
+        "espanhol": "S",
+        "redacao": "A"
+      },
+      "referencia": "PDF p. 15, Anexo 1, grupo 8, segmento 4 · C9 H28",
+      "justificativa": "Avaliar acesso e efeitos sociais dos meios digitais."
+    }
+  ]
+}

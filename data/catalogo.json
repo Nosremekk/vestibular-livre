@@ -86,6 +86,11 @@
       "id": "sociologia",
       "nome": "Sociologia",
       "area": "ciencias-humanas"
+    },
+    {
+      "id": "portugues",
+      "nome": "Língua Portuguesa",
+      "area": "linguagens"
     }
   ],
   "documentos": [
@@ -672,6 +677,96 @@
         "localizador": "PDF p. 13, Ciências Humanas e suas Tecnologias, C6"
       },
       "area": "ciencias-humanas"
+    },
+    {
+      "id": "enem-2026-lc-c1",
+      "codigo": "C1",
+      "nome": "Aplicar as tecnologias da comunicação e da informação na escola, no trabalho e em outros contextos relevantes para sua vida.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 2, Linguagens, C1"
+      },
+      "area": "linguagens"
+    },
+    {
+      "id": "enem-2026-lc-c2",
+      "codigo": "C2",
+      "nome": "Conhecer e usar língua(s) estrangeira(s) moderna(s) como instrumento de acesso a informações e a outras culturas e grupos sociais*.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 2, Linguagens, C2"
+      },
+      "area": "linguagens"
+    },
+    {
+      "id": "enem-2026-lc-c3",
+      "codigo": "C3",
+      "nome": "Compreender e usar a linguagem corporal como relevante para a própria vida, integradora social e formadora da identidade.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 2, Linguagens, C3"
+      },
+      "area": "linguagens"
+    },
+    {
+      "id": "enem-2026-lc-c4",
+      "codigo": "C4",
+      "nome": "Compreender a arte como saber cultural e estético gerador de significação e integrador da organização do mundo e da própria identidade.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 3, Linguagens, C4"
+      },
+      "area": "linguagens"
+    },
+    {
+      "id": "enem-2026-lc-c5",
+      "codigo": "C5",
+      "nome": "Analisar, interpretar e aplicar recursos expressivos das linguagens, relacionando textos com seus contextos, mediante a natureza, função, organização, estrutura das manifestações, de acordo com as condições de produção e recepção.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 3, Linguagens, C5"
+      },
+      "area": "linguagens"
+    },
+    {
+      "id": "enem-2026-lc-c6",
+      "codigo": "C6",
+      "nome": "Compreender e usar os sistemas simbólicos das diferentes linguagens como meios de organização cognitiva da realidade pela constituição de significados, expressão, comunicação e informação.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 3, Linguagens, C6"
+      },
+      "area": "linguagens"
+    },
+    {
+      "id": "enem-2026-lc-c7",
+      "codigo": "C7",
+      "nome": "Confrontar opiniões e pontos de vista sobre as diferentes linguagens e suas manifestações específicas.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 4, Linguagens, C7"
+      },
+      "area": "linguagens"
+    },
+    {
+      "id": "enem-2026-lc-c8",
+      "codigo": "C8",
+      "nome": "Compreender e usar a língua portuguesa como língua materna, geradora de significação e integradora da organização do mundo e da própria identidade.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 4, Linguagens, C8"
+      },
+      "area": "linguagens"
+    },
+    {
+      "id": "enem-2026-lc-c9",
+      "codigo": "C9",
+      "nome": "Entender os princípios, a natureza, a função e o impacto das tecnologias da comunicação e da informação na sua vida pessoal e social, no desenvolvimento do conhecimento, associando-o aos conhecimentos científicos, às linguagens que lhes dão suporte, às demais tecnologias, aos processos de produção e aos problemas que se propõem solucionar.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 4, Linguagens, C9"
+      },
+      "area": "linguagens"
     }
   ],
   "habilidades": [
@@ -1574,6 +1669,306 @@
         "localizador": "PDF p. 13, Ciências Humanas e suas Tecnologias, H30"
       },
       "competencia": "enem-2026-ch-c6"
+    },
+    {
+      "id": "enem-2026-lc-h1",
+      "codigo": "H1",
+      "nome": "Identificar as diferentes linguagens e seus recursos expressivos como elementos de caracterização dos sistemas de comunicação.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 2, Linguagens, H1"
+      },
+      "competencia": "enem-2026-lc-c1"
+    },
+    {
+      "id": "enem-2026-lc-h2",
+      "codigo": "H2",
+      "nome": "Recorrer aos conhecimentos sobre as linguagens dos sistemas de comunicação e informação para resolver problemas sociais.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 2, Linguagens, H2"
+      },
+      "competencia": "enem-2026-lc-c1"
+    },
+    {
+      "id": "enem-2026-lc-h3",
+      "codigo": "H3",
+      "nome": "Relacionar informações geradas nos sistemas de comunicação e informação, considerando a função social desses sistemas.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 2, Linguagens, H3"
+      },
+      "competencia": "enem-2026-lc-c1"
+    },
+    {
+      "id": "enem-2026-lc-h4",
+      "codigo": "H4",
+      "nome": "Reconhecer posições críticas aos usos sociais que são feitos das linguagens e dos sistemas de comunicação e informação.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 2, Linguagens, H4"
+      },
+      "competencia": "enem-2026-lc-c1"
+    },
+    {
+      "id": "enem-2026-lc-h5",
+      "codigo": "H5",
+      "nome": "Associar vocábulos e expressões de um texto em LEM ao seu tema.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 2, Linguagens, H5"
+      },
+      "competencia": "enem-2026-lc-c2"
+    },
+    {
+      "id": "enem-2026-lc-h6",
+      "codigo": "H6",
+      "nome": "Utilizar os conhecimentos da LEM e de seus mecanismos como meio de ampliar as possibilidades de acesso a informações, tecnologias e culturas.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 2, Linguagens, H6"
+      },
+      "competencia": "enem-2026-lc-c2"
+    },
+    {
+      "id": "enem-2026-lc-h7",
+      "codigo": "H7",
+      "nome": "Relacionar um texto em LEM, as estruturas linguísticas, sua função e seu uso social.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 2, Linguagens, H7"
+      },
+      "competencia": "enem-2026-lc-c2"
+    },
+    {
+      "id": "enem-2026-lc-h8",
+      "codigo": "H8",
+      "nome": "Reconhecer a importância da produção cultural em LEM como representação da diversidade cultural e linguística.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 2, Linguagens, H8"
+      },
+      "competencia": "enem-2026-lc-c2"
+    },
+    {
+      "id": "enem-2026-lc-h9",
+      "codigo": "H9",
+      "nome": "Reconhecer as manifestações corporais de movimento como originárias de necessidades cotidianas de um grupo social.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 2, Linguagens, H9"
+      },
+      "competencia": "enem-2026-lc-c3"
+    },
+    {
+      "id": "enem-2026-lc-h10",
+      "codigo": "H10",
+      "nome": "Reconhecer a necessidade de transformação de hábitos corporais em função das necessidades cinestésicas.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 2, Linguagens, H10"
+      },
+      "competencia": "enem-2026-lc-c3"
+    },
+    {
+      "id": "enem-2026-lc-h11",
+      "codigo": "H11",
+      "nome": "Reconhecer a linguagem corporal como meio de interação social, considerando os limites de desempenho e as alternativas de adaptação para diferentes indivíduos.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 2, Linguagens, H11"
+      },
+      "competencia": "enem-2026-lc-c3"
+    },
+    {
+      "id": "enem-2026-lc-h12",
+      "codigo": "H12",
+      "nome": "Reconhecer diferentes funções da arte, do trabalho da produção dos artistas em seus meios culturais.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 3, Linguagens, H12"
+      },
+      "competencia": "enem-2026-lc-c4"
+    },
+    {
+      "id": "enem-2026-lc-h13",
+      "codigo": "H13",
+      "nome": "Analisar as diversas produções artísticas como meio de explicar diferentes culturas, padrões de beleza e preconceitos.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 3, Linguagens, H13"
+      },
+      "competencia": "enem-2026-lc-c4"
+    },
+    {
+      "id": "enem-2026-lc-h14",
+      "codigo": "H14",
+      "nome": "Reconhecer o valor da diversidade artística e das inter-relações de elementos que se apresentam nas manifestações de vários grupos sociais e étnicos.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 3, Linguagens, H14"
+      },
+      "competencia": "enem-2026-lc-c4"
+    },
+    {
+      "id": "enem-2026-lc-h15",
+      "codigo": "H15",
+      "nome": "Estabelecer relações entre o texto literário e o momento de sua produção, situando aspectos do contexto histórico, social e político.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 3, Linguagens, H15"
+      },
+      "competencia": "enem-2026-lc-c5"
+    },
+    {
+      "id": "enem-2026-lc-h16",
+      "codigo": "H16",
+      "nome": "Relacionar informações sobre concepções artísticas e procedimentos de construção do texto literário.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 3, Linguagens, H16"
+      },
+      "competencia": "enem-2026-lc-c5"
+    },
+    {
+      "id": "enem-2026-lc-h17",
+      "codigo": "H17",
+      "nome": "Reconhecer a presença de valores sociais e humanos atualizáveis e permanentes no patrimônio literário nacional.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 3, Linguagens, H17"
+      },
+      "competencia": "enem-2026-lc-c5"
+    },
+    {
+      "id": "enem-2026-lc-h18",
+      "codigo": "H18",
+      "nome": "Identificar os elementos que concorrem para a progressão temática e para a organização e estruturação de textos de diferentes gêneros e tipos.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 3, Linguagens, H18"
+      },
+      "competencia": "enem-2026-lc-c6"
+    },
+    {
+      "id": "enem-2026-lc-h19",
+      "codigo": "H19",
+      "nome": "Analisar a função da linguagem predominante nos textos em situações específicas de interlocução.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 3, Linguagens, H19"
+      },
+      "competencia": "enem-2026-lc-c6"
+    },
+    {
+      "id": "enem-2026-lc-h20",
+      "codigo": "H20",
+      "nome": "Reconhecer a importância do patrimônio linguístico para a preservação da memória e da identidade nacional.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 3, Linguagens, H20"
+      },
+      "competencia": "enem-2026-lc-c6"
+    },
+    {
+      "id": "enem-2026-lc-h21",
+      "codigo": "H21",
+      "nome": "Reconhecer em textos de diferentes gêneros, recursos verbais e não-verbais utilizados com a finalidade de criar e mudar comportamentos e hábitos.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 4, Linguagens, H21"
+      },
+      "competencia": "enem-2026-lc-c7"
+    },
+    {
+      "id": "enem-2026-lc-h22",
+      "codigo": "H22",
+      "nome": "Relacionar, em diferentes textos, opiniões, temas, assuntos e recursos linguísticos.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 4, Linguagens, H22"
+      },
+      "competencia": "enem-2026-lc-c7"
+    },
+    {
+      "id": "enem-2026-lc-h23",
+      "codigo": "H23",
+      "nome": "Inferir em um texto quais são os objetivos de seu produtor e quem é seu público alvo, pela análise dos procedimentos argumentativos utilizados.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 4, Linguagens, H23"
+      },
+      "competencia": "enem-2026-lc-c7"
+    },
+    {
+      "id": "enem-2026-lc-h24",
+      "codigo": "H24",
+      "nome": "Reconhecer no texto estratégias argumentativas empregadas para o convencimento do público, tais como a intimidação, sedução, comoção, chantagem, entre outras.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 4, Linguagens, H24"
+      },
+      "competencia": "enem-2026-lc-c7"
+    },
+    {
+      "id": "enem-2026-lc-h25",
+      "codigo": "H25",
+      "nome": "Identificar, em textos de diferentes gêneros, as marcas linguísticas que singularizam as variedades linguísticas sociais, regionais e de registro.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 4, Linguagens, H25"
+      },
+      "competencia": "enem-2026-lc-c8"
+    },
+    {
+      "id": "enem-2026-lc-h26",
+      "codigo": "H26",
+      "nome": "Relacionar as variedades linguísticas a situações específicas de uso social.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 4, Linguagens, H26"
+      },
+      "competencia": "enem-2026-lc-c8"
+    },
+    {
+      "id": "enem-2026-lc-h27",
+      "codigo": "H27",
+      "nome": "Reconhecer os usos da norma padrão da língua portuguesa nas diferentes situações de comunicação.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 4, Linguagens, H27"
+      },
+      "competencia": "enem-2026-lc-c8"
+    },
+    {
+      "id": "enem-2026-lc-h28",
+      "codigo": "H28",
+      "nome": "Reconhecer a função e o impacto social das diferentes tecnologias da comunicação e informação.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 4, Linguagens, H28"
+      },
+      "competencia": "enem-2026-lc-c9"
+    },
+    {
+      "id": "enem-2026-lc-h29",
+      "codigo": "H29",
+      "nome": "Identificar pela análise de suas linguagens, as tecnologias da comunicação e informação.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 4, Linguagens, H29"
+      },
+      "competencia": "enem-2026-lc-c9"
+    },
+    {
+      "id": "enem-2026-lc-h30",
+      "codigo": "H30",
+      "nome": "Relacionar as tecnologias de comunicação e informação ao desenvolvimento das sociedades e ao conhecimento que elas produzem.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 4, Linguagens, H30"
+      },
+      "competencia": "enem-2026-lc-c9"
     }
   ],
   "objetos": [
@@ -5325,6 +5720,470 @@
       "fonte": {
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 24, Anexo, 4 Ciências Humanas, grupo 5, frase 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-lc-1-1",
+      "area": "linguagens",
+      "grupo": "Estudo do texto: as sequências discursivas e os gêneros textuais no sistema de comunicação e informação",
+      "nome": "modos de organização da composição textual",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-lc-1-2",
+      "area": "linguagens",
+      "grupo": "Estudo do texto: as sequências discursivas e os gêneros textuais no sistema de comunicação e informação",
+      "nome": "atividades de produção escrita e de leitura de textos gerados nas diferentes esferas sociais - públicas e privadas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-lc-2-1",
+      "area": "linguagens",
+      "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+      "nome": "performance corporal e identidades juvenis",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 1"
+      },
+      "revisao": "pendente",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "id": "enem-2026-lc-2-2",
+      "area": "linguagens",
+      "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+      "nome": "possibilidades de vivência crítica e emancipada do lazer",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 2"
+      },
+      "revisao": "pendente",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "id": "enem-2026-lc-2-3",
+      "area": "linguagens",
+      "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+      "nome": "mitos e verdades sobre os corpos masculino e feminino na sociedade atual",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 3"
+      },
+      "revisao": "pendente",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "id": "enem-2026-lc-2-4",
+      "area": "linguagens",
+      "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+      "nome": "exercício físico e saúde",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 4"
+      },
+      "revisao": "pendente",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "id": "enem-2026-lc-2-5",
+      "area": "linguagens",
+      "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+      "nome": "o corpo e a expressão artística e cultural",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 5"
+      },
+      "revisao": "pendente",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "id": "enem-2026-lc-2-6",
+      "area": "linguagens",
+      "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+      "nome": "o corpo no mundo dos símbolos e como produção da cultura",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 6"
+      },
+      "revisao": "pendente",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "id": "enem-2026-lc-2-7",
+      "area": "linguagens",
+      "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+      "nome": "práticas corporais e autonomia",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 7"
+      },
+      "revisao": "pendente",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "id": "enem-2026-lc-2-8",
+      "area": "linguagens",
+      "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+      "nome": "condicionamentos e esforços físicos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 8"
+      },
+      "revisao": "pendente",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "id": "enem-2026-lc-2-9",
+      "area": "linguagens",
+      "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+      "nome": "o esporte",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 9"
+      },
+      "revisao": "pendente",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "id": "enem-2026-lc-2-10",
+      "area": "linguagens",
+      "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+      "nome": "a dança",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 10"
+      },
+      "revisao": "pendente",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "id": "enem-2026-lc-2-11",
+      "area": "linguagens",
+      "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+      "nome": "as lutas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 11"
+      },
+      "revisao": "pendente",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "id": "enem-2026-lc-2-12",
+      "area": "linguagens",
+      "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+      "nome": "os jogos",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 12"
+      },
+      "revisao": "pendente",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "id": "enem-2026-lc-2-13",
+      "area": "linguagens",
+      "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+      "nome": "as brincadeiras",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 13"
+      },
+      "revisao": "pendente",
+      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+    },
+    {
+      "id": "enem-2026-lc-3-1",
+      "area": "linguagens",
+      "grupo": "Produção e recepção de textos artísticos: interpretação e representação do mundo para o fortalecimento dos processos de identidade e cidadania",
+      "nome": "Artes Visuais: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-lc-3-2",
+      "area": "linguagens",
+      "grupo": "Produção e recepção de textos artísticos: interpretação e representação do mundo para o fortalecimento dos processos de identidade e cidadania",
+      "nome": "Teatro: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade, as fontes de criação",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 2"
+      },
+      "revisao": "pendente",
+      "justificativa": "O objeto de análise é a produção artística em seu contexto cultural."
+    },
+    {
+      "id": "enem-2026-lc-3-3",
+      "area": "linguagens",
+      "grupo": "Produção e recepção de textos artísticos: interpretação e representação do mundo para o fortalecimento dos processos de identidade e cidadania",
+      "nome": "Música: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade, as fontes de criação",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 3"
+      },
+      "revisao": "pendente",
+      "justificativa": "O objeto de análise é a produção artística em seu contexto cultural."
+    },
+    {
+      "id": "enem-2026-lc-3-4",
+      "area": "linguagens",
+      "grupo": "Produção e recepção de textos artísticos: interpretação e representação do mundo para o fortalecimento dos processos de identidade e cidadania",
+      "nome": "Dança: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade, as fontes de criação",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 4"
+      },
+      "revisao": "pendente",
+      "justificativa": "O objeto de análise é a produção artística em seu contexto cultural."
+    },
+    {
+      "id": "enem-2026-lc-3-5",
+      "area": "linguagens",
+      "grupo": "Produção e recepção de textos artísticos: interpretação e representação do mundo para o fortalecimento dos processos de identidade e cidadania",
+      "nome": "Conteúdos estruturantes das linguagens artísticas (Artes Visuais, Dança, Música, Teatro), elaborados a partir de suas estruturas morfológicas e sintáticas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 5"
+      },
+      "revisao": "pendente",
+      "justificativa": "O objeto de análise é a produção artística em seu contexto cultural."
+    },
+    {
+      "id": "enem-2026-lc-3-6",
+      "area": "linguagens",
+      "grupo": "Produção e recepção de textos artísticos: interpretação e representação do mundo para o fortalecimento dos processos de identidade e cidadania",
+      "nome": "inclusão, diversidade e multiculturalidade: a valorização da pluralidade expressada nas produções estéticas e artísticas das minorias sociais e dos portadores de necessidades especiais educacionais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 6"
+      },
+      "revisao": "pendente",
+      "justificativa": "O objeto de análise é a produção artística em seu contexto cultural."
+    },
+    {
+      "id": "enem-2026-lc-4-1",
+      "area": "linguagens",
+      "grupo": "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos",
+      "nome": "produção literária e processo social",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 1"
+      },
+      "revisao": "pendente",
+      "justificativa": "O foco é a formação, circulação ou interpretação da obra literária como tal."
+    },
+    {
+      "id": "enem-2026-lc-4-2",
+      "area": "linguagens",
+      "grupo": "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos",
+      "nome": "processos de formação literária e de formação nacional",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 2"
+      },
+      "revisao": "pendente",
+      "justificativa": "O foco é a formação, circulação ou interpretação da obra literária como tal."
+    },
+    {
+      "id": "enem-2026-lc-4-3",
+      "area": "linguagens",
+      "grupo": "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos",
+      "nome": "produção de textos literários, sua recepção e a constituição do patrimônio literário nacional",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 3"
+      },
+      "revisao": "pendente",
+      "justificativa": "O foco é a formação, circulação ou interpretação da obra literária como tal."
+    },
+    {
+      "id": "enem-2026-lc-4-4",
+      "area": "linguagens",
+      "grupo": "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos",
+      "nome": "relações entre a dialética cosmopolitismo/localismo e a produção literária nacional",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 4"
+      },
+      "revisao": "pendente",
+      "justificativa": "O foco é a formação, circulação ou interpretação da obra literária como tal."
+    },
+    {
+      "id": "enem-2026-lc-4-5",
+      "area": "linguagens",
+      "grupo": "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos",
+      "nome": "elementos de continuidade e ruptura entre os diversos momentos da literatura brasileira",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 5"
+      },
+      "revisao": "pendente",
+      "justificativa": "O foco é a formação, circulação ou interpretação da obra literária como tal."
+    },
+    {
+      "id": "enem-2026-lc-4-6",
+      "area": "linguagens",
+      "grupo": "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos",
+      "nome": "associações entre concepções artísticas e procedimentos de construção do texto literário em seus gêneros (épico/narrativo, lírico e dramático) e formas diversas",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 6"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-lc-4-7",
+      "area": "linguagens",
+      "grupo": "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos",
+      "nome": "articulações entre os recursos expressivos e estruturais do texto literário e o processo social relacionado ao momento de sua produção",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 7"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-lc-4-8",
+      "area": "linguagens",
+      "grupo": "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos",
+      "nome": "representação literária: natureza, função, organização e estrutura do texto literário",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 8"
+      },
+      "revisao": "pendente",
+      "justificativa": "O foco é a formação, circulação ou interpretação da obra literária como tal."
+    },
+    {
+      "id": "enem-2026-lc-4-9",
+      "area": "linguagens",
+      "grupo": "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos",
+      "nome": "relações entre literatura, outras artes e outros saberes",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 9"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-lc-5-1",
+      "area": "linguagens",
+      "grupo": "Estudo dos aspectos linguísticos em diferentes textos: recursos expressivos da língua, procedimentos de construção e recepção de textos",
+      "nome": "organização da macroestrutura semântica e a articulação entre idéias e proposições (relações lógicosemânticas)",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 15, Anexo 1, grupo 5, segmento 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-lc-6-1",
+      "area": "linguagens",
+      "grupo": "Estudo do texto argumentativo, seus gêneros e recursos linguísticos: argumentação: tipo, gêneros e usos em língua portuguesa",
+      "nome": "formas de apresentação de diferentes pontos de vista",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-lc-6-2",
+      "area": "linguagens",
+      "grupo": "Estudo do texto argumentativo, seus gêneros e recursos linguísticos: argumentação: tipo, gêneros e usos em língua portuguesa",
+      "nome": "organização e progressão textual",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-lc-6-3",
+      "area": "linguagens",
+      "grupo": "Estudo do texto argumentativo, seus gêneros e recursos linguísticos: argumentação: tipo, gêneros e usos em língua portuguesa",
+      "nome": "papéis sociais e comunicativos dos interlocutores, relação entre usos e propósitos comunicativos, função sociocomunicativa do gênero, aspectos da dimensão espaçotemporal em que se produz o texto",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-lc-7-1",
+      "area": "linguagens",
+      "grupo": "Estudo dos aspectos linguísticos da língua portuguesa: usos da língua: norma culta e variação linguística",
+      "nome": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-lc-7-2",
+      "area": "linguagens",
+      "grupo": "Estudo dos aspectos linguísticos da língua portuguesa: usos da língua: norma culta e variação linguística",
+      "nome": "uso dos recursos linguísticos em processo de coesão textual: elementos de articulação das sequências dos textos ou à construção da micro estrutura do texto",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-lc-8-1",
+      "area": "linguagens",
+      "grupo": "Estudo dos gêneros digitais: tecnologia da comunicação e informação: impacto e função social",
+      "nome": "o texto literário típico da cultura de massa: o suporte textual em gêneros digitais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 1"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-lc-8-2",
+      "area": "linguagens",
+      "grupo": "Estudo dos gêneros digitais: tecnologia da comunicação e informação: impacto e função social",
+      "nome": "a caracterização dos interlocutores na comunicação tecnológica",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 2"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-lc-8-3",
+      "area": "linguagens",
+      "grupo": "Estudo dos gêneros digitais: tecnologia da comunicação e informação: impacto e função social",
+      "nome": "os recursos linguísticos e os gêneros digitais",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 3"
+      },
+      "revisao": "mapeado"
+    },
+    {
+      "id": "enem-2026-lc-8-4",
+      "area": "linguagens",
+      "grupo": "Estudo dos gêneros digitais: tecnologia da comunicação e informação: impacto e função social",
+      "nome": "a função social das novas tecnologias",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 4"
       },
       "revisao": "mapeado"
     }
@@ -10731,6 +11590,638 @@
       "disciplina": "sociologia",
       "eixo": "sociologia-eixo-ambiente",
       "requisitos": []
+    },
+    {
+      "id": "portugues-interacao",
+      "nome": "Comunicação e interlocutores",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-interacao",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-signos",
+      "nome": "Linguagem verbal e não verbal",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-interacao",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-funcoes",
+      "nome": "Funções da linguagem",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-interacao",
+      "requisitos": [
+        {
+          "topico": "portugues-interacao",
+          "motivo": "Retome comunicação e interlocutores para justificar a função predominante pelas marcas da mensagem."
+        }
+      ]
+    },
+    {
+      "id": "portugues-localizacao",
+      "nome": "Informações explícitas e contexto",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-leitura",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-tema",
+      "nome": "Tema e ideia central",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-leitura",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-inferencias",
+      "nome": "Inferências e pistas textuais",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-leitura",
+      "requisitos": [
+        {
+          "topico": "portugues-localizacao",
+          "motivo": "Retome informações explícitas e contexto para combinar duas pistas para justificar uma conclusão implícita."
+        }
+      ]
+    },
+    {
+      "id": "portugues-pressupostos",
+      "nome": "Pressupostos e subentendidos",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-leitura",
+      "requisitos": [
+        {
+          "topico": "portugues-inferencias",
+          "motivo": "Retome inferências e pistas textuais para negar uma frase e verificar que informação permanece pressuposta."
+        }
+      ],
+      "pai": "portugues-inferencias"
+    },
+    {
+      "id": "portugues-fato",
+      "nome": "Fato, avaliação e ponto de vista",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-leitura",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-comparacao",
+      "nome": "Comparação de textos",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-leitura",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-critica",
+      "nome": "Leitura crítica e generalizações",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-leitura",
+      "requisitos": [
+        {
+          "topico": "portugues-inferencias",
+          "motivo": "Retome inferências e pistas textuais para testar cada conclusão contra as evidências e os limites do texto."
+        }
+      ]
+    },
+    {
+      "id": "portugues-generos",
+      "nome": "Gêneros e sequências discursivas",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-sequencias",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-narracao",
+      "nome": "Narração e descrição",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-sequencias",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-exposicao",
+      "nome": "Exposição e explicação",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-sequencias",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-injuncao",
+      "nome": "Instruções e normas",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-sequencias",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-jornalismo",
+      "nome": "Notícia e reportagem",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-generos",
+      "requisitos": [
+        {
+          "topico": "portugues-generos",
+          "motivo": "Retome gêneros e sequências discursivas para comparar seleção de fontes e enquadramento do acontecimento."
+        }
+      ]
+    },
+    {
+      "id": "portugues-opiniao",
+      "nome": "Editorial, artigo e resenha",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-generos",
+      "requisitos": [
+        {
+          "topico": "portugues-fato",
+          "motivo": "Retome fato, avaliação e ponto de vista para reconhecer a voz institucional, a posição assinada e a avaliação de obra."
+        }
+      ]
+    },
+    {
+      "id": "portugues-participacao",
+      "nome": "Cartas e manifestações públicas",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-generos",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-ciencia",
+      "nome": "Divulgação científica e verbetes",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-generos",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-memoria",
+      "nome": "Biografia, diário e crônica",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-generos",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-referencia",
+      "nome": "Coesão referencial",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-coesao",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-lexical",
+      "nome": "Coesão lexical",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-coesao",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-conectores",
+      "nome": "Coesão sequencial e conectivos",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-coesao",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-progressao",
+      "nome": "Progressão temática",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-coesao",
+      "requisitos": [
+        {
+          "topico": "portugues-tema",
+          "motivo": "Retome tema e ideia central para mapear o que cada parágrafo retoma e acrescenta."
+        }
+      ]
+    },
+    {
+      "id": "portugues-coerencia",
+      "nome": "Coerência textual",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-coesao",
+      "requisitos": [
+        {
+          "topico": "portugues-conectores",
+          "motivo": "Retome coesão sequencial e conectivos para testar pertinência e compatibilidade das proposições no universo do texto."
+        }
+      ]
+    },
+    {
+      "id": "portugues-sentido",
+      "nome": "Escolha lexical e conotação",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-sentidos",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-ambiguidade",
+      "nome": "Polissemia e duplo sentido",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-sentidos",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-ironia",
+      "nome": "Ironia e humor",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-sentidos",
+      "requisitos": [
+        {
+          "topico": "portugues-inferencias",
+          "motivo": "Retome inferências e pistas textuais para identificar a tensão entre o sentido literal e a posição sugerida."
+        }
+      ]
+    },
+    {
+      "id": "portugues-deixis",
+      "nome": "Referências pessoais, temporais e espaciais",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-sentidos",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-atos",
+      "nome": "Atos de fala e implícitos",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-sentidos",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-imagens",
+      "nome": "Imagens e figuras de sentido",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-expressividade",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-contraste",
+      "nome": "Contraste e intensidade",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-expressividade",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-repeticao",
+      "nome": "Repetição, inversão e omissão",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-expressividade",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-som",
+      "nome": "Ritmo e expressividade sonora",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-expressividade",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-intertexto",
+      "nome": "Intertextualidade e releitura",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-expressividade",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-tese",
+      "nome": "Tese, argumento e conclusão",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-argumentos",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-evidencia",
+      "nome": "Evidências e estratégias argumentativas",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-argumentos",
+      "requisitos": [
+        {
+          "topico": "portugues-tese",
+          "motivo": "Retome tese, argumento e conclusão para avaliar a pertinência de exemplos, dados e fontes para sustentar a tese."
+        }
+      ],
+      "pai": "portugues-tese"
+    },
+    {
+      "id": "portugues-refutacao",
+      "nome": "Contra-argumentação e refutação",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-argumentos",
+      "requisitos": [
+        {
+          "topico": "portugues-tese",
+          "motivo": "Retome tese, argumento e conclusão para distinguir a objeção citada da resposta do autor."
+        }
+      ],
+      "pai": "portugues-tese"
+    },
+    {
+      "id": "portugues-persuasao",
+      "nome": "Persuasão e apelos emocionais",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-argumentos",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-operadores",
+      "nome": "Operadores argumentativos",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-argumentos",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-modalizacao",
+      "nome": "Modalização e posicionamento",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-argumentos",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-vozes",
+      "nome": "Vozes narrativas e discurso relatado",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-argumentos",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-variacao",
+      "nome": "Variação regional, histórica e social",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-variacao",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-registro",
+      "nome": "Registro e adequação linguística",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-variacao",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-norma",
+      "nome": "Norma-padrão e usos cultos",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-variacao",
+      "requisitos": [
+        {
+          "topico": "portugues-registro",
+          "motivo": "Retome registro e adequação linguística para comparar prescrição, escrita monitorada e usos cultos reais."
+        }
+      ]
+    },
+    {
+      "id": "portugues-preconceito",
+      "nome": "Preconceito linguístico e identidade",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-variacao",
+      "requisitos": [
+        {
+          "topico": "portugues-variacao",
+          "motivo": "Retome variação regional, histórica e social para analisar como julgamentos sobre fala atingem grupos sociais."
+        }
+      ]
+    },
+    {
+      "id": "portugues-patrimonio",
+      "nome": "Português brasileiro e patrimônio linguístico",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-variacao",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-formacao",
+      "nome": "Formação de palavras e inovação lexical",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-palavras",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-nomes",
+      "nome": "Classes nominais e determinação",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-palavras",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-verbos",
+      "nome": "Tempos, modos e aspecto verbal",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-palavras",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-modificadores",
+      "nome": "Advérbios, interjeições e locuções",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-palavras",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-oracao",
+      "nome": "Frase, oração e período",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-sintaxe",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-termos",
+      "nome": "Complementos e modificadores",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-sintaxe",
+      "requisitos": [
+        {
+          "topico": "portugues-oracao",
+          "motivo": "Retome frase, oração e período para comparar o papel de termos exigidos e informações acrescentadas."
+        }
+      ]
+    },
+    {
+      "id": "portugues-vozes-verbais",
+      "nome": "Voz verbal e apagamento do agente",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-sintaxe",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-periodo",
+      "nome": "Coordenação e subordinação",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-sintaxe",
+      "requisitos": [
+        {
+          "topico": "portugues-oracao",
+          "motivo": "Retome frase, oração e período para explicitar relações entre orações de um período composto."
+        }
+      ]
+    },
+    {
+      "id": "portugues-relativas",
+      "nome": "Orações relativas e alcance da referência",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-sintaxe",
+      "requisitos": [
+        {
+          "topico": "portugues-referencia",
+          "motivo": "Retome coesão referencial para comparar a extensão do antecedente com e sem vírgulas."
+        }
+      ],
+      "pai": "portugues-periodo"
+    },
+    {
+      "id": "portugues-ordem",
+      "nome": "Ordem, paralelismo e ambiguidade sintática",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-sintaxe",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-concordancia",
+      "nome": "Concordância nominal e verbal",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-escrita",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-regencia",
+      "nome": "Regência e crase",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-escrita",
+      "requisitos": [
+        {
+          "topico": "portugues-termos",
+          "motivo": "Retome complementos e modificadores para justificar escolhas de preposição e ocorrência de artigo em contexto."
+        }
+      ]
+    },
+    {
+      "id": "portugues-colocacao",
+      "nome": "Colocação pronominal",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-escrita",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-pontuacao",
+      "nome": "Pontuação e organização do sentido",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-escrita",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-marcas",
+      "nome": "Aspas e sinais expressivos",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-escrita",
+      "requisitos": [],
+      "pai": "portugues-pontuacao"
+    },
+    {
+      "id": "portugues-ortografia",
+      "nome": "Ortografia e acentuação",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-escrita",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-visual",
+      "nome": "Imagem, composição e enquadramento",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-visual",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-quadrinhos",
+      "nome": "Charges, cartuns e quadrinhos",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-visual",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-infografico",
+      "nome": "Infográficos e leitura integrada",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-visual",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-campanha",
+      "nome": "Publicidade e campanhas sociais",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-visual",
+      "requisitos": [
+        {
+          "topico": "portugues-signos",
+          "motivo": "Retome linguagem verbal e não verbal para explicar a mudança de conduta pretendida pela combinação de texto e imagem."
+        }
+      ]
+    },
+    {
+      "id": "portugues-hipertexto",
+      "nome": "Hipertexto e navegação",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-digital",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-suporte",
+      "nome": "Literatura em suportes digitais",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-digital",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-redes",
+      "nome": "Interlocutores em redes sociais",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-digital",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-digital",
+      "nome": "Recursos linguísticos dos gêneros digitais",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-digital",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-fontes",
+      "nome": "Credibilidade e circulação da informação",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-digital",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-acesso",
+      "nome": "Tecnologia e acesso ao conhecimento",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-digital",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-impacto",
+      "nome": "Função social das tecnologias",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-digital",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-turnos",
+      "nome": "Conversação e turnos de fala",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-oral",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-prosodia",
+      "nome": "Entonação e transcrição da fala",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-oral",
+      "requisitos": []
+    },
+    {
+      "id": "portugues-debate",
+      "nome": "Debate, exposição oral e podcast",
+      "disciplina": "portugues",
+      "eixo": "portugues-eixo-oral",
+      "requisitos": [
+        {
+          "topico": "portugues-turnos",
+          "motivo": "Retome conversação e turnos de fala para comparar a defesa de posições em gêneros orais públicos."
+        }
+      ]
     }
   ],
   "cobertura": [
@@ -20446,6 +21937,1229 @@
       "objeto": "enem-2026-ch-4-7",
       "tratamento": "desdobramento",
       "justificativa": "Relaciona mudanças do conceito de sustentabilidade a escolhas coletivas."
+    },
+    {
+      "id": "enem-2026-portugues-interacao",
+      "edicao": "enem-2026",
+      "topico": "portugues-interacao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h23",
+          "natureza": "interpretativa",
+          "motivo": "Identificar quem fala, a quem, por qual canal e com que finalidade."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-1-2",
+      "tratamento": "explicito",
+      "justificativa": "Identificar quem fala, a quem, por qual canal e com que finalidade."
+    },
+    {
+      "id": "enem-2026-portugues-signos",
+      "edicao": "enem-2026",
+      "topico": "portugues-signos",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h1",
+          "natureza": "interpretativa",
+          "motivo": "Explicar como palavra, imagem e gesto se completam ou divergem."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-1-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Explicar como palavra, imagem e gesto se completam ou divergem."
+    },
+    {
+      "id": "enem-2026-portugues-funcoes",
+      "edicao": "enem-2026",
+      "topico": "portugues-funcoes",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h19",
+          "natureza": "interpretativa",
+          "motivo": "Justificar a função predominante pelas marcas da mensagem."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-6-3",
+      "tratamento": "desdobramento",
+      "justificativa": "Justificar a função predominante pelas marcas da mensagem."
+    },
+    {
+      "id": "enem-2026-portugues-localizacao",
+      "edicao": "enem-2026",
+      "topico": "portugues-localizacao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Recuperar dados com suas restrições de tempo e alcance."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-5-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Recuperar dados com suas restrições de tempo e alcance."
+    },
+    {
+      "id": "enem-2026-portugues-tema",
+      "edicao": "enem-2026",
+      "topico": "portugues-tema",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h22",
+          "natureza": "interpretativa",
+          "motivo": "Resumir em uma frase o que o texto afirma sobre o tema."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-5-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Resumir em uma frase o que o texto afirma sobre o tema."
+    },
+    {
+      "id": "enem-2026-portugues-inferencias",
+      "edicao": "enem-2026",
+      "topico": "portugues-inferencias",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h23",
+          "natureza": "interpretativa",
+          "motivo": "Combinar duas pistas para justificar uma conclusão implícita."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-5-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Combinar duas pistas para justificar uma conclusão implícita."
+    },
+    {
+      "id": "enem-2026-portugues-pressupostos",
+      "edicao": "enem-2026",
+      "topico": "portugues-pressupostos",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h23",
+          "natureza": "interpretativa",
+          "motivo": "Negar uma frase e verificar que informação permanece pressuposta."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Negar uma frase e verificar que informação permanece pressuposta."
+    },
+    {
+      "id": "enem-2026-portugues-fato",
+      "edicao": "enem-2026",
+      "topico": "portugues-fato",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h22",
+          "natureza": "interpretativa",
+          "motivo": "Separar o acontecimento relatado da avaliação de quem o relata."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-6-1",
+      "tratamento": "explicito",
+      "justificativa": "Separar o acontecimento relatado da avaliação de quem o relata."
+    },
+    {
+      "id": "enem-2026-portugues-comparacao",
+      "edicao": "enem-2026",
+      "topico": "portugues-comparacao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h22",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar recortes, omissões e posições sobre um mesmo tema."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-6-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Confrontar recortes, omissões e posições sobre um mesmo tema."
+    },
+    {
+      "id": "enem-2026-portugues-critica",
+      "edicao": "enem-2026",
+      "topico": "portugues-critica",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h3",
+          "natureza": "interpretativa",
+          "motivo": "Testar cada conclusão contra as evidências e os limites do texto."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-5-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Testar cada conclusão contra as evidências e os limites do texto."
+    },
+    {
+      "id": "enem-2026-portugues-generos",
+      "edicao": "enem-2026",
+      "topico": "portugues-generos",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h23",
+          "natureza": "interpretativa",
+          "motivo": "Distinguir função social do gênero e sequência dominante."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-1-1",
+      "tratamento": "explicito",
+      "justificativa": "Distinguir função social do gênero e sequência dominante."
+    },
+    {
+      "id": "enem-2026-portugues-narracao",
+      "edicao": "enem-2026",
+      "topico": "portugues-narracao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Separar avanço da ação e caracterização do cenário."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-1-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Separar avanço da ação e caracterização do cenário."
+    },
+    {
+      "id": "enem-2026-portugues-exposicao",
+      "edicao": "enem-2026",
+      "topico": "portugues-exposicao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Reconstruir a passagem de uma definição a um exemplo."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-1-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Reconstruir a passagem de uma definição a um exemplo."
+    },
+    {
+      "id": "enem-2026-portugues-injuncao",
+      "edicao": "enem-2026",
+      "topico": "portugues-injuncao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h23",
+          "natureza": "interpretativa",
+          "motivo": "Comparar como manual, receita e regulamento orientam condutas."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-1-2",
+      "tratamento": "desdobramento",
+      "justificativa": "Comparar como manual, receita e regulamento orientam condutas."
+    },
+    {
+      "id": "enem-2026-portugues-jornalismo",
+      "edicao": "enem-2026",
+      "topico": "portugues-jornalismo",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h22",
+          "natureza": "interpretativa",
+          "motivo": "Comparar seleção de fontes e enquadramento do acontecimento."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-1-2",
+      "tratamento": "desdobramento",
+      "justificativa": "Comparar seleção de fontes e enquadramento do acontecimento."
+    },
+    {
+      "id": "enem-2026-portugues-opiniao",
+      "edicao": "enem-2026",
+      "topico": "portugues-opiniao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h22",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer a voz institucional, a posição assinada e a avaliação de obra."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-6-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Reconhecer a voz institucional, a posição assinada e a avaliação de obra."
+    },
+    {
+      "id": "enem-2026-portugues-participacao",
+      "edicao": "enem-2026",
+      "topico": "portugues-participacao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h23",
+          "natureza": "interpretativa",
+          "motivo": "Comparar pedidos e destinatários em cartas abertas, manifestos e abaixo-assinados."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-6-3",
+      "tratamento": "desdobramento",
+      "justificativa": "Comparar pedidos e destinatários em cartas abertas, manifestos e abaixo-assinados."
+    },
+    {
+      "id": "enem-2026-portugues-ciencia",
+      "edicao": "enem-2026",
+      "topico": "portugues-ciencia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h23",
+          "natureza": "interpretativa",
+          "motivo": "Analisar a adaptação de um artigo para leitores não especializados."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-1-2",
+      "tratamento": "desdobramento",
+      "justificativa": "Analisar a adaptação de um artigo para leitores não especializados."
+    },
+    {
+      "id": "enem-2026-portugues-memoria",
+      "edicao": "enem-2026",
+      "topico": "portugues-memoria",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h22",
+          "natureza": "interpretativa",
+          "motivo": "Comparar a construção da memória no relato pessoal e na narrativa cotidiana."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-1-2",
+      "tratamento": "desdobramento",
+      "justificativa": "Comparar a construção da memória no relato pessoal e na narrativa cotidiana."
+    },
+    {
+      "id": "enem-2026-portugues-referencia",
+      "edicao": "enem-2026",
+      "topico": "portugues-referencia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Localizar antecedentes e antecipações em cadeias pronominais."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-2",
+      "tratamento": "explicito",
+      "justificativa": "Localizar antecedentes e antecipações em cadeias pronominais."
+    },
+    {
+      "id": "enem-2026-portugues-lexical",
+      "edicao": "enem-2026",
+      "topico": "portugues-lexical",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Reconstruir uma cadeia de nomes e substituições."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-2",
+      "tratamento": "desdobramento",
+      "justificativa": "Reconstruir uma cadeia de nomes e substituições."
+    },
+    {
+      "id": "enem-2026-portugues-conectores",
+      "edicao": "enem-2026",
+      "topico": "portugues-conectores",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Substituir conectores e testar se a relação de sentido se mantém."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-2",
+      "tratamento": "explicito",
+      "justificativa": "Substituir conectores e testar se a relação de sentido se mantém."
+    },
+    {
+      "id": "enem-2026-portugues-progressao",
+      "edicao": "enem-2026",
+      "topico": "portugues-progressao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Mapear o que cada parágrafo retoma e acrescenta."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-6-2",
+      "tratamento": "explicito",
+      "justificativa": "Mapear o que cada parágrafo retoma e acrescenta."
+    },
+    {
+      "id": "enem-2026-portugues-coerencia",
+      "edicao": "enem-2026",
+      "topico": "portugues-coerencia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Testar pertinência e compatibilidade das proposições no universo do texto."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-5-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Testar pertinência e compatibilidade das proposições no universo do texto."
+    },
+    {
+      "id": "enem-2026-portugues-sentido",
+      "edicao": "enem-2026",
+      "topico": "portugues-sentido",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h22",
+          "natureza": "interpretativa",
+          "motivo": "Comparar valores afetivos de palavras próximas em uma manchete."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Comparar valores afetivos de palavras próximas em uma manchete."
+    },
+    {
+      "id": "enem-2026-portugues-ambiguidade",
+      "edicao": "enem-2026",
+      "topico": "portugues-ambiguidade",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h1",
+          "natureza": "interpretativa",
+          "motivo": "Demonstrar duas leituras possíveis e localizar o gatilho lexical."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Demonstrar duas leituras possíveis e localizar o gatilho lexical."
+    },
+    {
+      "id": "enem-2026-portugues-ironia",
+      "edicao": "enem-2026",
+      "topico": "portugues-ironia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h22",
+          "natureza": "interpretativa",
+          "motivo": "Identificar a tensão entre o sentido literal e a posição sugerida."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-6-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Identificar a tensão entre o sentido literal e a posição sugerida."
+    },
+    {
+      "id": "enem-2026-portugues-deixis",
+      "edicao": "enem-2026",
+      "topico": "portugues-deixis",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h23",
+          "natureza": "interpretativa",
+          "motivo": "Reconstituir quem diz aqui e agora ao mudar a situação de fala."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "explicito",
+      "justificativa": "Reconstituir quem diz aqui e agora ao mudar a situação de fala."
+    },
+    {
+      "id": "enem-2026-portugues-atos",
+      "edicao": "enem-2026",
+      "topico": "portugues-atos",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h23",
+          "natureza": "interpretativa",
+          "motivo": "Inferir se uma pergunta funciona como pedido ou crítica."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-6-3",
+      "tratamento": "desdobramento",
+      "justificativa": "Inferir se uma pergunta funciona como pedido ou crítica."
+    },
+    {
+      "id": "enem-2026-portugues-imagens",
+      "edicao": "enem-2026",
+      "topico": "portugues-imagens",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar imagens de época ao contexto social de um poema."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-7",
+      "tratamento": "desdobramento",
+      "justificativa": "Relacionar imagens de época ao contexto social de um poema."
+    },
+    {
+      "id": "enem-2026-portugues-contraste",
+      "edicao": "enem-2026",
+      "topico": "portugues-contraste",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h1",
+          "natureza": "interpretativa",
+          "motivo": "Explicar o efeito de oposição ou atenuação numa passagem."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-5-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Explicar o efeito de oposição ou atenuação numa passagem."
+    },
+    {
+      "id": "enem-2026-portugues-repeticao",
+      "edicao": "enem-2026",
+      "topico": "portugues-repeticao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Comparar versões com e sem repetição de estruturas."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-2",
+      "tratamento": "desdobramento",
+      "justificativa": "Comparar versões com e sem repetição de estruturas."
+    },
+    {
+      "id": "enem-2026-portugues-som",
+      "edicao": "enem-2026",
+      "topico": "portugues-som",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Ler em voz alta e relacionar recorrências sonoras ao efeito do verso."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-6",
+      "tratamento": "desdobramento",
+      "justificativa": "Ler em voz alta e relacionar recorrências sonoras ao efeito do verso."
+    },
+    {
+      "id": "enem-2026-portugues-intertexto",
+      "edicao": "enem-2026",
+      "topico": "portugues-intertexto",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar uma obra e sua retomada em outra linguagem."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-9",
+      "tratamento": "desdobramento",
+      "justificativa": "Comparar uma obra e sua retomada em outra linguagem."
+    },
+    {
+      "id": "enem-2026-portugues-tese",
+      "edicao": "enem-2026",
+      "topico": "portugues-tese",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h24",
+          "natureza": "interpretativa",
+          "motivo": "Reconstruir a passagem das razões à posição defendida."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-6-2",
+      "tratamento": "desdobramento",
+      "justificativa": "Reconstruir a passagem das razões à posição defendida."
+    },
+    {
+      "id": "enem-2026-portugues-evidencia",
+      "edicao": "enem-2026",
+      "topico": "portugues-evidencia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h24",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar a pertinência de exemplos, dados e fontes para sustentar a tese."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-6-2",
+      "tratamento": "desdobramento",
+      "justificativa": "Avaliar a pertinência de exemplos, dados e fontes para sustentar a tese."
+    },
+    {
+      "id": "enem-2026-portugues-refutacao",
+      "edicao": "enem-2026",
+      "topico": "portugues-refutacao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h22",
+          "natureza": "interpretativa",
+          "motivo": "Distinguir a objeção citada da resposta do autor."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-6-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Distinguir a objeção citada da resposta do autor."
+    },
+    {
+      "id": "enem-2026-portugues-persuasao",
+      "edicao": "enem-2026",
+      "topico": "portugues-persuasao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h24",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar medo, sedução ou intimidação ao público visado."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-6-3",
+      "tratamento": "desdobramento",
+      "justificativa": "Relacionar medo, sedução ou intimidação ao público visado."
+    },
+    {
+      "id": "enem-2026-portugues-operadores",
+      "edicao": "enem-2026",
+      "topico": "portugues-operadores",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Comparar a orientação de até, apenas e mesmo em conclusões."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-2",
+      "tratamento": "desdobramento",
+      "justificativa": "Comparar a orientação de até, apenas e mesmo em conclusões."
+    },
+    {
+      "id": "enem-2026-portugues-modalizacao",
+      "edicao": "enem-2026",
+      "topico": "portugues-modalizacao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h22",
+          "natureza": "interpretativa",
+          "motivo": "Graduar certeza, possibilidade e obrigação em versões da mesma afirmação."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Graduar certeza, possibilidade e obrigação em versões da mesma afirmação."
+    },
+    {
+      "id": "enem-2026-portugues-vozes",
+      "edicao": "enem-2026",
+      "topico": "portugues-vozes",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Localizar a voz da personagem e a do narrador em trechos de ficção."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-6",
+      "tratamento": "desdobramento",
+      "justificativa": "Localizar a voz da personagem e a do narrador em trechos de ficção."
+    },
+    {
+      "id": "enem-2026-portugues-variacao",
+      "edicao": "enem-2026",
+      "topico": "portugues-variacao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h25",
+          "natureza": "interpretativa",
+          "motivo": "Identificar marcas de tempo, região e grupos de falantes."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "explicito",
+      "justificativa": "Identificar marcas de tempo, região e grupos de falantes."
+    },
+    {
+      "id": "enem-2026-portugues-registro",
+      "edicao": "enem-2026",
+      "topico": "portugues-registro",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h26",
+          "natureza": "interpretativa",
+          "motivo": "Reformular uma mensagem para interlocutores e meios distintos."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "explicito",
+      "justificativa": "Reformular uma mensagem para interlocutores e meios distintos."
+    },
+    {
+      "id": "enem-2026-portugues-norma",
+      "edicao": "enem-2026",
+      "topico": "portugues-norma",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h27",
+          "natureza": "interpretativa",
+          "motivo": "Comparar prescrição, escrita monitorada e usos cultos reais."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Comparar prescrição, escrita monitorada e usos cultos reais."
+    },
+    {
+      "id": "enem-2026-portugues-preconceito",
+      "edicao": "enem-2026",
+      "topico": "portugues-preconceito",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h26",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como julgamentos sobre fala atingem grupos sociais."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Analisar como julgamentos sobre fala atingem grupos sociais."
+    },
+    {
+      "id": "enem-2026-portugues-patrimonio",
+      "edicao": "enem-2026",
+      "topico": "portugues-patrimonio",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h20",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar memória coletiva e contato com línguas indígenas e africanas."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Relacionar memória coletiva e contato com línguas indígenas e africanas."
+    },
+    {
+      "id": "enem-2026-portugues-formacao",
+      "edicao": "enem-2026",
+      "topico": "portugues-formacao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h25",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar neologismos e empréstimos em diferentes grupos."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Interpretar neologismos e empréstimos em diferentes grupos."
+    },
+    {
+      "id": "enem-2026-portugues-nomes",
+      "edicao": "enem-2026",
+      "topico": "portugues-nomes",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h22",
+          "natureza": "interpretativa",
+          "motivo": "Comparar efeitos de substantivos, adjetivos, artigos e numerais sobre a referência."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Comparar efeitos de substantivos, adjetivos, artigos e numerais sobre a referência."
+    },
+    {
+      "id": "enem-2026-portugues-verbos",
+      "edicao": "enem-2026",
+      "topico": "portugues-verbos",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Reconstruir duração e sequência de eventos a partir das formas verbais."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "explicito",
+      "justificativa": "Reconstruir duração e sequência de eventos a partir das formas verbais."
+    },
+    {
+      "id": "enem-2026-portugues-modificadores",
+      "edicao": "enem-2026",
+      "topico": "portugues-modificadores",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h22",
+          "natureza": "interpretativa",
+          "motivo": "Localizar marcas de avaliação e intensidade na fala."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Localizar marcas de avaliação e intensidade na fala."
+    },
+    {
+      "id": "enem-2026-portugues-oracao",
+      "edicao": "enem-2026",
+      "topico": "portugues-oracao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Delimitar predicações e identificar de quem se fala."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-5-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Delimitar predicações e identificar de quem se fala."
+    },
+    {
+      "id": "enem-2026-portugues-termos",
+      "edicao": "enem-2026",
+      "topico": "portugues-termos",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Comparar o papel de termos exigidos e informações acrescentadas."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-5-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Comparar o papel de termos exigidos e informações acrescentadas."
+    },
+    {
+      "id": "enem-2026-portugues-vozes-verbais",
+      "edicao": "enem-2026",
+      "topico": "portugues-vozes-verbais",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h22",
+          "natureza": "interpretativa",
+          "motivo": "Comparar versões ativa e passiva de uma notícia."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Comparar versões ativa e passiva de uma notícia."
+    },
+    {
+      "id": "enem-2026-portugues-periodo",
+      "edicao": "enem-2026",
+      "topico": "portugues-periodo",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Explicitar relações entre orações de um período composto."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-2",
+      "tratamento": "desdobramento",
+      "justificativa": "Explicitar relações entre orações de um período composto."
+    },
+    {
+      "id": "enem-2026-portugues-relativas",
+      "edicao": "enem-2026",
+      "topico": "portugues-relativas",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Comparar a extensão do antecedente com e sem vírgulas."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-2",
+      "tratamento": "desdobramento",
+      "justificativa": "Comparar a extensão do antecedente com e sem vírgulas."
+    },
+    {
+      "id": "enem-2026-portugues-ordem",
+      "edicao": "enem-2026",
+      "topico": "portugues-ordem",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Reordenar constituintes e comparar as interpretações resultantes."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-5-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Reordenar constituintes e comparar as interpretações resultantes."
+    },
+    {
+      "id": "enem-2026-portugues-concordancia",
+      "edicao": "enem-2026",
+      "topico": "portugues-concordancia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h27",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer o núcleo que orienta a flexão em escrita formal."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Reconhecer o núcleo que orienta a flexão em escrita formal."
+    },
+    {
+      "id": "enem-2026-portugues-regencia",
+      "edicao": "enem-2026",
+      "topico": "portugues-regencia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h27",
+          "natureza": "interpretativa",
+          "motivo": "Justificar escolhas de preposição e ocorrência de artigo em contexto."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Justificar escolhas de preposição e ocorrência de artigo em contexto."
+    },
+    {
+      "id": "enem-2026-portugues-colocacao",
+      "edicao": "enem-2026",
+      "topico": "portugues-colocacao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h27",
+          "natureza": "interpretativa",
+          "motivo": "Comparar posição dos pronomes na escrita formal e na fala brasileira."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Comparar posição dos pronomes na escrita formal e na fala brasileira."
+    },
+    {
+      "id": "enem-2026-portugues-pontuacao",
+      "edicao": "enem-2026",
+      "topico": "portugues-pontuacao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Testar como vírgula, dois-pontos, ponto e vírgula e travessão delimitam blocos."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-2",
+      "tratamento": "desdobramento",
+      "justificativa": "Testar como vírgula, dois-pontos, ponto e vírgula e travessão delimitam blocos."
+    },
+    {
+      "id": "enem-2026-portugues-marcas",
+      "edicao": "enem-2026",
+      "topico": "portugues-marcas",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h22",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar distanciamento e comentário em citações."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Interpretar distanciamento e comentário em citações."
+    },
+    {
+      "id": "enem-2026-portugues-ortografia",
+      "edicao": "enem-2026",
+      "topico": "portugues-ortografia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h27",
+          "natureza": "interpretativa",
+          "motivo": "Consultar convenções de escrita ao revisar enunciados formais."
+        }
+      ],
+      "origem": "complementar",
+      "justificativa": "Apoio à revisão formal. Consultar convenções de escrita ao revisar enunciados formais.",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 1, eixo cognitivo I — Dominar linguagens (apoio à escrita)"
+      }
+    },
+    {
+      "id": "enem-2026-portugues-visual",
+      "edicao": "enem-2026",
+      "topico": "portugues-visual",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h1",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como cor, ângulo e composição orientam o olhar numa fotografia."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Analisar como cor, ângulo e composição orientam o olhar numa fotografia."
+    },
+    {
+      "id": "enem-2026-portugues-quadrinhos",
+      "edicao": "enem-2026",
+      "topico": "portugues-quadrinhos",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h21",
+          "natureza": "interpretativa",
+          "motivo": "Cruzar sequência visual, gestos e falas para inferir crítica."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-1-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Cruzar sequência visual, gestos e falas para inferir crítica."
+    },
+    {
+      "id": "enem-2026-portugues-infografico",
+      "edicao": "enem-2026",
+      "topico": "portugues-infografico",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h3",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar título, legenda, escala e dados do gráfico."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-1-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Confrontar título, legenda, escala e dados do gráfico."
+    },
+    {
+      "id": "enem-2026-portugues-campanha",
+      "edicao": "enem-2026",
+      "topico": "portugues-campanha",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h21",
+          "natureza": "interpretativa",
+          "motivo": "Explicar a mudança de conduta pretendida pela combinação de texto e imagem."
+        },
+        {
+          "id": "enem-2026-lc-h2",
+          "natureza": "interpretativa",
+          "motivo": "Examinar como a campanha mobiliza a comunidade diante de um problema social."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-6-3",
+      "tratamento": "desdobramento",
+      "justificativa": "Explicar a mudança de conduta pretendida pela combinação de texto e imagem."
+    },
+    {
+      "id": "enem-2026-portugues-hipertexto",
+      "edicao": "enem-2026",
+      "topico": "portugues-hipertexto",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h29",
+          "natureza": "interpretativa",
+          "motivo": "Comparar percursos de leitura construídos por links."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-8-3",
+      "tratamento": "desdobramento",
+      "justificativa": "Comparar percursos de leitura construídos por links."
+    },
+    {
+      "id": "enem-2026-portugues-suporte",
+      "edicao": "enem-2026",
+      "topico": "portugues-suporte",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h29",
+          "natureza": "interpretativa",
+          "motivo": "Investigar como circulação em tela altera a leitura de microcontos."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-8-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Investigar como circulação em tela altera a leitura de microcontos."
+    },
+    {
+      "id": "enem-2026-portugues-redes",
+      "edicao": "enem-2026",
+      "topico": "portugues-redes",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h23",
+          "natureza": "interpretativa",
+          "motivo": "Identificar mudanças de público quando uma mensagem é compartilhada."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-8-2",
+      "tratamento": "explicito",
+      "justificativa": "Identificar mudanças de público quando uma mensagem é compartilhada."
+    },
+    {
+      "id": "enem-2026-portugues-digital",
+      "edicao": "enem-2026",
+      "topico": "portugues-digital",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h29",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar abreviações, imagens e marcas de resposta ao meio."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-8-3",
+      "tratamento": "explicito",
+      "justificativa": "Relacionar abreviações, imagens e marcas de resposta ao meio."
+    },
+    {
+      "id": "enem-2026-portugues-fontes",
+      "edicao": "enem-2026",
+      "topico": "portugues-fontes",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h4",
+          "natureza": "interpretativa",
+          "motivo": "Comparar fonte, data, autoria e indícios de publicidade em postagens."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-8-4",
+      "tratamento": "desdobramento",
+      "justificativa": "Comparar fonte, data, autoria e indícios de publicidade em postagens."
+    },
+    {
+      "id": "enem-2026-portugues-acesso",
+      "edicao": "enem-2026",
+      "topico": "portugues-acesso",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h30",
+          "natureza": "interpretativa",
+          "motivo": "Comparar redes de difusão e barreiras de participação."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-8-4",
+      "tratamento": "desdobramento",
+      "justificativa": "Comparar redes de difusão e barreiras de participação."
+    },
+    {
+      "id": "enem-2026-portugues-impacto",
+      "edicao": "enem-2026",
+      "topico": "portugues-impacto",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h28",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar mudanças no meio de comunicação a novas práticas sociais."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-8-4",
+      "tratamento": "explicito",
+      "justificativa": "Relacionar mudanças no meio de comunicação a novas práticas sociais."
+    },
+    {
+      "id": "enem-2026-portugues-turnos",
+      "edicao": "enem-2026",
+      "topico": "portugues-turnos",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h23",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como perguntas, interrupções e respostas organizam entrevistas."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-6-3",
+      "tratamento": "desdobramento",
+      "justificativa": "Analisar como perguntas, interrupções e respostas organizam entrevistas."
+    },
+    {
+      "id": "enem-2026-portugues-prosodia",
+      "edicao": "enem-2026",
+      "topico": "portugues-prosodia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h25",
+          "natureza": "interpretativa",
+          "motivo": "Comparar efeitos de pausas e pronúncia na passagem ao escrito."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Comparar efeitos de pausas e pronúncia na passagem ao escrito."
+    },
+    {
+      "id": "enem-2026-portugues-debate",
+      "edicao": "enem-2026",
+      "topico": "portugues-debate",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h22",
+          "natureza": "interpretativa",
+          "motivo": "Comparar a defesa de posições em gêneros orais públicos."
+        }
+      ],
+      "origem": "programa",
+      "objeto": "enem-2026-lc-6-1",
+      "tratamento": "desdobramento",
+      "justificativa": "Comparar a defesa de posições em gêneros orais públicos."
     }
   ],
   "materiais": [
@@ -72465,6 +75179,81 @@
       "id": "sociologia-eixo-ambiente",
       "nome": "Consumo, ambiente e ação pública",
       "disciplina": "sociologia"
+    },
+    {
+      "id": "portugues-eixo-interacao",
+      "nome": "Interação e linguagem",
+      "disciplina": "portugues"
+    },
+    {
+      "id": "portugues-eixo-leitura",
+      "nome": "Leitura e interpretação",
+      "disciplina": "portugues"
+    },
+    {
+      "id": "portugues-eixo-sequencias",
+      "nome": "Sequências e gêneros textuais",
+      "disciplina": "portugues"
+    },
+    {
+      "id": "portugues-eixo-generos",
+      "nome": "Gêneros de circulação social",
+      "disciplina": "portugues"
+    },
+    {
+      "id": "portugues-eixo-coesao",
+      "nome": "Coesão e coerência",
+      "disciplina": "portugues"
+    },
+    {
+      "id": "portugues-eixo-sentidos",
+      "nome": "Sentidos em contexto",
+      "disciplina": "portugues"
+    },
+    {
+      "id": "portugues-eixo-expressividade",
+      "nome": "Expressividade e diálogo entre textos",
+      "disciplina": "portugues"
+    },
+    {
+      "id": "portugues-eixo-argumentos",
+      "nome": "Argumentação e discurso",
+      "disciplina": "portugues"
+    },
+    {
+      "id": "portugues-eixo-variacao",
+      "nome": "Variação e patrimônio linguístico",
+      "disciplina": "portugues"
+    },
+    {
+      "id": "portugues-eixo-palavras",
+      "nome": "Palavras em uso",
+      "disciplina": "portugues"
+    },
+    {
+      "id": "portugues-eixo-sintaxe",
+      "nome": "Sintaxe e organização textual",
+      "disciplina": "portugues"
+    },
+    {
+      "id": "portugues-eixo-escrita",
+      "nome": "Convenções e efeitos da escrita",
+      "disciplina": "portugues"
+    },
+    {
+      "id": "portugues-eixo-visual",
+      "nome": "Leitura multimodal",
+      "disciplina": "portugues"
+    },
+    {
+      "id": "portugues-eixo-digital",
+      "nome": "Comunicação digital",
+      "disciplina": "portugues"
+    },
+    {
+      "id": "portugues-eixo-oral",
+      "nome": "Oralidade e escuta",
+      "disciplina": "portugues"
     }
   ]
 }
