@@ -6,6 +6,7 @@ export interface Filtros {
   eixos?: string[]
   topicos?: string[]
   anos?: number[]
+  idioma?: 'ingles' | 'espanhol'
   secundarios?: boolean
   quantidade?: number
   ordem?: 'cronologica' | 'aleatoria'
@@ -22,6 +23,7 @@ function temasDoFiltro(banco: Banco, f: Filtros) {
 export function filtrar(banco: Banco, f: Filtros) {
   const temas = temasDoFiltro(banco, f)
   return banco.questoes.filter(q =>
+    (!q.idioma || q.idioma === f.idioma) &&
     (!f.vestibulares || f.vestibulares.includes(q.vestibular)) &&
     (!f.anos || f.anos.includes(q.ano)) &&
     q.topicos.some((id, i) => (i === 0 || f.secundarios) && temas.has(id))

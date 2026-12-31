@@ -23,7 +23,7 @@ def conferir(dados, paginas):
 
 
 def fila(dados):
-    itens = {q["id"]: q for q in dados["questoes"] if "-dia1-" in q["id"]}
+    itens = {q["id"]: q for q in dados["questoes"] if "-dia1-" in q["id"] and 46 <= q["numero"] <= 90}
     chaves = {g["questao"]: g for g in dados["gabaritos"]}
     revisados = set()
     recorte = []

@@ -82109,6 +82109,126 @@
         "enem-2026-regular-dia1-azul-76"
       ],
       "disciplina": "sociologia"
+    },
+    {
+      "id": "portugues-leitura",
+      "nome": "Português — Leitura e inferência",
+      "disciplina": "portugues",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-7",
+        "enem-2022-regular-dia1-azul-22",
+        "enem-2022-regular-dia1-azul-37",
+        "enem-2023-regular-dia1-azul-18",
+        "enem-2023-regular-dia1-azul-23",
+        "enem-2024-regular-dia1-azul-30",
+        "enem-2025-regular-dia1-azul-33",
+        "enem-2026-regular-dia1-azul-20"
+      ]
+    },
+    {
+      "id": "portugues-generos",
+      "nome": "Português — Gêneros e comunicação",
+      "disciplina": "portugues",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-16",
+        "enem-2022-regular-dia1-azul-35",
+        "enem-2022-regular-dia1-azul-36",
+        "enem-2023-regular-dia1-azul-45",
+        "enem-2024-regular-dia1-azul-7",
+        "enem-2025-regular-dia1-azul-6",
+        "enem-2025-regular-dia1-azul-7",
+        "enem-2026-regular-dia1-azul-18"
+      ]
+    },
+    {
+      "id": "portugues-argumentos",
+      "nome": "Português — Argumentação e persuasão",
+      "disciplina": "portugues",
+      "questoes": [
+        "enem-2023-regular-dia1-azul-11",
+        "enem-2023-regular-dia1-azul-19",
+        "enem-2024-regular-dia1-azul-17",
+        "enem-2024-regular-dia1-azul-27",
+        "enem-2025-regular-dia1-azul-35",
+        "enem-2025-regular-dia1-azul-44",
+        "enem-2026-regular-dia1-azul-31",
+        "enem-2026-regular-dia1-azul-38"
+      ]
+    },
+    {
+      "id": "portugues-sentidos",
+      "nome": "Português — Humor e efeitos de sentido",
+      "disciplina": "portugues",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-17",
+        "enem-2022-regular-dia1-azul-29",
+        "enem-2022-regular-dia1-azul-42",
+        "enem-2023-regular-dia1-azul-25",
+        "enem-2023-regular-dia1-azul-29",
+        "enem-2024-regular-dia1-azul-38",
+        "enem-2025-regular-dia1-azul-25",
+        "enem-2025-regular-dia1-azul-31"
+      ]
+    },
+    {
+      "id": "portugues-variacao",
+      "nome": "Português — Variação e identidade",
+      "disciplina": "portugues",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-28",
+        "enem-2023-regular-dia1-azul-8",
+        "enem-2023-regular-dia1-azul-15",
+        "enem-2023-regular-dia1-azul-16",
+        "enem-2023-regular-dia1-azul-21",
+        "enem-2024-regular-dia1-azul-6",
+        "enem-2024-regular-dia1-azul-12",
+        "enem-2026-regular-dia1-azul-21"
+      ]
+    },
+    {
+      "id": "portugues-coesao",
+      "nome": "Português — Coesão e escolhas gramaticais",
+      "disciplina": "portugues",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-18",
+        "enem-2023-regular-dia1-azul-27",
+        "enem-2024-regular-dia1-azul-20",
+        "enem-2024-regular-dia1-azul-23",
+        "enem-2025-regular-dia1-azul-10",
+        "enem-2025-regular-dia1-azul-17",
+        "enem-2025-regular-dia1-azul-38",
+        "enem-2026-regular-dia1-azul-12"
+      ]
+    },
+    {
+      "id": "portugues-imagem",
+      "nome": "Português — Imagem e publicidade",
+      "disciplina": "portugues",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-9",
+        "enem-2022-regular-dia1-azul-15",
+        "enem-2023-regular-dia1-azul-24",
+        "enem-2024-regular-dia1-azul-33",
+        "enem-2025-regular-dia1-azul-14",
+        "enem-2025-regular-dia1-azul-45",
+        "enem-2026-regular-dia1-azul-16",
+        "enem-2026-regular-dia1-azul-45"
+      ]
+    },
+    {
+      "id": "portugues-digital",
+      "nome": "Português — Tecnologias e circulação",
+      "disciplina": "portugues",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-13",
+        "enem-2023-regular-dia1-azul-9",
+        "enem-2023-regular-dia1-azul-10",
+        "enem-2024-regular-dia1-azul-10",
+        "enem-2024-regular-dia1-azul-34",
+        "enem-2024-regular-dia1-azul-45",
+        "enem-2025-regular-dia1-azul-39",
+        "enem-2026-regular-dia1-azul-40"
+      ]
     }
   ],
   "revisoesMateriais": [
