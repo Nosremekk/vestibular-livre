@@ -12,7 +12,11 @@
 #montagem fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
 #montagem :is(legend, summary, .ajustes label) { font-weight: 600; padding: 0; }
 #montagem .par, #montagem .ajustes { display: grid; gap: var(--intervalo); }
-#montagem .par { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: var(--intervalo); }
+#montagem .par { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); margin-bottom: var(--intervalo); }
+#montagem .par fieldset:last-child {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+}
 #montagem input[type=checkbox] { width: var(--texto); height: var(--texto); flex: none; accent-color: var(--destaque); }
 #montagem .anos { margin-top: var(--sm); }
 #montagem .anos > div { flex-wrap: wrap; column-gap: var(--lg); }
@@ -91,10 +95,6 @@
     align-items: center;
     width: 50%;
     min-height: var(--alvo);
-  }
-  #montagem .par fieldset:last-child {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
   }
 }
 @media screen and (max-width: 24rem) {
