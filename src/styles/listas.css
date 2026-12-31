@@ -84,9 +84,6 @@
   #montagem .gerar button { width: 100%; justify-content: center; }
   #questoes li { grid-template-columns: 2em 1fr; }
   #questoes div:last-child { grid-column: 2; text-align: left; margin-top: var(--sm); }
-}
-@media screen and (max-width: 24rem) {
-  #montagem .colunas { margin-top: var(--xs); }
   #montagem .par { grid-template-columns: minmax(0, 1fr); gap: 0; margin-bottom: 0; }
   #montagem .par fieldset:first-child legend {
     float: left;
@@ -99,6 +96,9 @@
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
   }
+}
+@media screen and (max-width: 24rem) {
+  #montagem .colunas { margin-top: var(--xs); }
   #montagem details summary { padding-block: var(--sm); }
   #montagem .topo h2 { padding-block: var(--xs); }
   #montagem .gerar { padding-top: 0; }
