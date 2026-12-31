@@ -7,11 +7,11 @@ import { apresentar, filtrar, ordenar, predefinida, resumo } from '../src/lib/li
 
 const banco = montarBanco(catalogo)
 
-test('restringe a prática às 613 questões válidas e classificadas', () => {
-  assert.equal(banco.questoes.length, 613)
-  assert.equal(new Set(banco.questoes.map(q => q.id)).size, 613)
+test('restringe a prática às 642 questões válidas e classificadas', () => {
+  assert.equal(banco.questoes.length, 642)
+  assert.equal(new Set(banco.questoes.map(q => q.id)).size, 642)
   assert.deepEqual(banco.vestibulares.map(v => v.id), ['enem'])
-  assert.deepEqual(banco.disciplinas.map(d => d.id), ['matematica', 'fisica', 'quimica', 'biologia', 'historia', 'geografia', 'filosofia'])
+  assert.deepEqual(banco.disciplinas.map(d => d.id), ['matematica', 'fisica', 'quimica', 'biologia', 'historia', 'geografia', 'filosofia', 'sociologia'])
   assert.equal(filtrar(banco, { anos: [] }).length, 0)
   assert.equal(filtrar(banco, { vestibulares: ['unesp'] }).length, 0)
   const excluidas = catalogo.gabaritos.filter(g => g.situacao === 'anulada').map(g => g.questao)
@@ -166,8 +166,8 @@ test('mantém espalhamento em Física e usa apenas Química para as duas fontes 
 test('combina os dois dias sem repetir vínculos e localiza o texto comum de Humanas', () => {
   const disciplinas = banco.disciplinas.map(d => d.id)
   const total = filtrar(banco, { disciplinas, secundarios: true })
-  assert.equal(total.length, 613)
-  assert.equal(new Set(total.map(q => q.id)).size, 613)
+  assert.equal(total.length, 642)
+  assert.equal(new Set(total.map(q => q.id)).size, 642)
   const historia = filtrar(banco, { disciplinas: ['historia'] })
   assert.equal(historia.length, 76)
   assert.ok(historia.every(q => q.id.includes('-dia1-')))

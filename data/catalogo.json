@@ -57430,7 +57430,9 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "filosofia-linguagem",
-        "secundarios": [],
+        "secundarios": [
+          "sociologia-instituicoes"
+        ],
         "justificativa": "Interpretar a função política da linguagem na convivência. A inteligibilidade recíproca permite construir sentido no uso público da palavra e constituir vínculos sociais.",
         "ambiguidade": "A relação é com uso e sentido partilhado em Arendt. Não atribuir a ela a teoria de Wittgenstein."
       }
@@ -57445,8 +57447,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer discriminação estrutural no episódio cotidiano. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-pos-abolicao",
+        "secundarios": [],
+        "justificativa": "Reconhecer discriminação estrutural no episódio cotidiano. O exercício racialmente seletivo da violência por um agente público dá continuidade a relações de subordinação após a abolição."
       }
     },
     {
@@ -57528,7 +57532,8 @@
         "estado": "classificada",
         "principal": "historia-genero",
         "secundarios": [
-          "historia-segundo-reinado"
+          "historia-segundo-reinado",
+          "sociologia-industria-cultural"
         ],
         "justificativa": "Examinar a mudança das práticas de leitura e escrita das mulheres na sociedade imperial."
       }
@@ -57577,8 +57582,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar exclusão no acesso ao ensino remoto. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-redes",
+        "secundarios": [],
+        "justificativa": "Interpretar exclusão no acesso ao ensino remoto. Equipamento limitado e sinal precário impedem a participação escolar mesmo quando a tecnologia está presente."
       }
     },
     {
@@ -57593,7 +57600,9 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "filosofia-poder",
-        "secundarios": [],
+        "secundarios": [
+          "sociologia-controle"
+        ],
         "justificativa": "Reconhecer a disciplina dos corpos como mecanismo de poder. O contraste entre exclusão e distribuição vigiada dos corpos permite reconhecer a disciplina como forma de controle.",
         "ambiguidade": "A organização social é o contexto compartilhado. A chave exige identificar o mecanismo de poder."
       }
@@ -57642,8 +57651,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Analisar reciprocidade mediada por tecnologias digitais. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-redes",
+        "secundarios": [],
+        "justificativa": "Analisar reciprocidade mediada por tecnologias digitais. A troca mediada por celulares incentiva reciprocidade e modifica as formas de apoio entre pessoas."
       }
     },
     {
@@ -57656,8 +57667,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar automação à substituição de trabalho humano. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-automacao",
+        "secundarios": [],
+        "justificativa": "Relacionar automação à substituição de trabalho humano. A substituição de uma tarefa ocupacional por tecnologia reduz permanentemente a demanda pela função atingida.",
+        "ambiguidade": "O efeito descrito é estrutural, sem estimativa do saldo total de empregos."
       }
     },
     {
@@ -57725,8 +57739,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar o extremo da violência de gênero. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-violencia",
+        "secundarios": [],
+        "justificativa": "Identificar o extremo da violência de gênero. A escalada de agressões contra a mulher culmina no feminicídio representado no diagrama.",
+        "ambiguidade": "O desenho ilustra um padrão de violência e não uma trajetória inevitável."
       }
     },
     {
@@ -57741,7 +57758,9 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "historia-genero",
-        "secundarios": [],
+        "secundarios": [
+          "sociologia-representacoes"
+        ],
         "justificativa": "Comparar discursos sobre educação feminina e igualdade no Senado imperial."
       }
     },
@@ -57755,8 +57774,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar a mobilização por moradia como reivindicação de direito. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-movimentos",
+        "secundarios": [
+          "sociologia-direitos"
+        ],
+        "justificativa": "Interpretar a mobilização por moradia como reivindicação de direito. Uma ocupação organizada converte a necessidade de moradia em reivindicação de efetivação de um direito constitucional."
       }
     },
     {
@@ -57806,8 +57829,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Cruzar indicadores de desigualdade por raça e gênero. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-interseccoes",
+        "secundarios": [
+          "sociologia-indicadores"
+        ],
+        "justificativa": "Cruzar indicadores de desigualdade por raça e gênero. A comparação dos percentuais entre arranjos familiares revela sobreposição das desigualdades de raça e gênero.",
+        "ambiguidade": "Os dados de 2017 não isolam efeitos causais individuais."
       }
     },
     {
@@ -57857,7 +57885,8 @@
         "estado": "classificada",
         "principal": "historia-socialismo",
         "secundarios": [
-          "historia-memoria"
+          "historia-memoria",
+          "sociologia-operarios"
         ],
         "justificativa": "Explicar o calendário de mobilização operária como construção de identidade do movimento."
       }
@@ -58180,7 +58209,9 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "historia-genero",
-        "secundarios": [],
+        "secundarios": [
+          "sociologia-socializacao"
+        ],
         "justificativa": "Relacionar mudanças oitocentistas nos costumes femininos à expansão do letramento."
       }
     },
@@ -58317,7 +58348,9 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "filosofia-industria",
-        "secundarios": [],
+        "secundarios": [
+          "sociologia-industria-cultural"
+        ],
         "justificativa": "Interpretar o lazer segundo a crítica à indústria cultural. O lazer reproduz a organização do trabalho porque os bens culturais obedecem ao mesmo processo produtivo.",
         "ambiguidade": "O uso social do tempo é o contexto. O nexo exigido é a crítica à produção industrial da cultura."
       }
@@ -58332,8 +58365,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Distinguir participação nas decisões de outras formas de poder. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-democracia",
+        "secundarios": [],
+        "justificativa": "Distinguir participação nas decisões de outras formas de poder. A personagem reivindica participação nas decisões coletivas ao pedir poder político."
       }
     },
     {
@@ -58365,7 +58400,9 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "historia-patrimonio",
-        "secundarios": [],
+        "secundarios": [
+          "sociologia-religiao"
+        ],
         "justificativa": "Perceber a transformação de uma tradição religiosa pela incorporação de elementos novos."
       }
     },
@@ -58379,8 +58416,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar a etiqueta moderna como construção histórica de distinção social. O currículo não individualiza a sociabilidade de corte. A cronologia só não justifica vincular a Estados modernos."
+        "estado": "classificada",
+        "principal": "sociologia-estratificacao",
+        "secundarios": [],
+        "justificativa": "Interpretar a etiqueta moderna como construção histórica de distinção social. O acesso seletivo a um utensílio e a difusão da etiqueta transformam hábitos em sinais de posição de classe.",
+        "ambiguidade": "A distinção social em Elias não exige aplicar toda a teoria dos capitais."
       }
     },
     {
@@ -58393,8 +58433,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar controle econômico como violência patrimonial. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-violencia",
+        "secundarios": [],
+        "justificativa": "Identificar controle econômico como violência patrimonial. O controle de dinheiro e bens restringe a autonomia material e caracteriza violência patrimonial."
       }
     },
     {
@@ -58407,8 +58449,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer trabalho invisibilizado em serviços automatizados. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-automacao",
+        "secundarios": [],
+        "justificativa": "Reconhecer trabalho invisibilizado em serviços automatizados. A aparência de operação automática oculta a contribuição das pessoas que treinam os sistemas."
       }
     },
     {
@@ -58472,8 +58516,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar a demanda de reconhecimento profissional das mulheres. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-mulheres",
+        "secundarios": [],
+        "justificativa": "Identificar a demanda de reconhecimento profissional das mulheres. A revisão da autoria reconhecida de um projeto arquitetônico evidencia conquistas coletivas por equidade de gênero."
       }
     },
     {
@@ -58486,8 +58532,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Comparar testemunhos da persistência da pobreza. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-pobreza",
+        "secundarios": [],
+        "justificativa": "Comparar testemunhos da persistência da pobreza. A comparação de testemunhos distantes no tempo identifica a persistência da privação alimentar em espaços urbanos.",
+        "ambiguidade": "Os relatos não estimam a incidência nacional da fome."
       }
     },
     {
@@ -58537,7 +58586,9 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "filosofia-direitos",
-        "secundarios": [],
+        "secundarios": [
+          "sociologia-violencia"
+        ],
         "justificativa": "Identificar violação de dignidade na perseguição às magistradas. A perseguição das magistradas exige reconhecer a negação da dignidade protegida pelos direitos humanos.",
         "ambiguidade": "O gênero situa a desigualdade. O objeto da resposta é a violação normativa."
       }
@@ -58632,8 +58683,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar mudança na percepção social do racismo no futebol. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-pos-abolicao",
+        "secundarios": [],
+        "justificativa": "Identificar mudança na percepção social do racismo no futebol. A contestação da linguagem depreciativa no esporte reconhece a permanência de um estigma ligado à escravização.",
+        "ambiguidade": "O julgamento da prática é central, não uma mudança penal."
       }
     },
     {
@@ -58648,7 +58702,9 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "geografia-transicao",
-        "secundarios": [],
+        "secundarios": [
+          "sociologia-genero"
+        ],
         "justificativa": "Relacionar queda da fecundidade e trabalho feminino. A série de fecundidade exige relacionar a mudança demográfica à inserção feminina no trabalho.",
         "ambiguidade": "O gráfico sozinho não demonstra causalidade exclusiva."
       }
@@ -58778,7 +58834,9 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "historia-genero",
-        "secundarios": [],
+        "secundarios": [
+          "sociologia-genero"
+        ],
         "justificativa": "Explicar a ampliação da sociabilidade feminina a partir dos anos 1930."
       }
     },
@@ -58911,8 +58969,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar a analogia militar como legitimação da hierarquia profissional. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-representacoes",
+        "secundarios": [
+          "sociologia-estratificacao"
+        ],
+        "justificativa": "Interpretar a analogia militar como legitimação da hierarquia profissional. A analogia militar apresenta a subordinação entre posições profissionais como uma ordem necessária."
       }
     },
     {
@@ -58975,8 +59037,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer o conflito de classe na recepção histórica de uma dança popular. Falta recorte de história social da dança europeia. O período não basta para associar a Renascimento."
+        "estado": "classificada",
+        "principal": "sociologia-estratificacao",
+        "secundarios": [],
+        "justificativa": "Reconhecer o conflito de classe na recepção histórica de uma dança popular. A rejeição aristocrática mobiliza a origem popular da dança como fronteira de posição social.",
+        "ambiguidade": "O mecanismo é distinção de status. Não depende de validar a cronologia histórica da valsa."
       }
     },
     {
@@ -58989,8 +59054,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer a diversidade interna reivindicada pelo movimento antirracista. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-movimentos",
+        "secundarios": [
+          "sociologia-interseccoes"
+        ],
+        "justificativa": "Reconhecer a diversidade interna reivindicada pelo movimento antirracista. A organização inclui diferenças internas na construção da solidariedade antirracista.",
+        "ambiguidade": "O caso internacional não descreve diretamente o movimento negro brasileiro."
       }
     },
     {
@@ -59055,7 +59125,9 @@
         "estado": "classificada",
         "principal": "historia-memoria",
         "secundarios": [
-          "historia-afro-brasil"
+          "historia-afro-brasil",
+          "sociologia-patrimonio",
+          "sociologia-religiao"
         ],
         "justificativa": "Relacionar a transmissão ritual afro-brasileira à continuidade da memória da comunidade."
       }
@@ -59070,8 +59142,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar apropriação do espaço público e participação democrática. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-democracia",
+        "secundarios": [],
+        "justificativa": "Relacionar apropriação do espaço público e participação democrática. A construção contínua do espaço público por seus usuários constitui participação na vida democrática."
       }
     },
     {
@@ -59116,7 +59190,10 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "geografia-conservacao",
-        "secundarios": [],
+        "secundarios": [
+          "sociologia-conservacao",
+          "sociologia-recursos"
+        ],
         "justificativa": "Reconhecer a dimensão local da gestão coletiva do território. A reserva extrativista articula uso da floresta e decisão coletiva local sobre o território."
       }
     },
@@ -59161,8 +59238,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar o mecanismo de controle social apresentado. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-industria-cultural",
+        "secundarios": [
+          "sociologia-controle"
+        ],
+        "justificativa": "Interpretar o mecanismo de controle social apresentado. A aparente liberdade oferecida pelos produtos padronizados induz conformidade e reduz a reflexão crítica."
       }
     },
     {
@@ -59191,8 +59272,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar transformação das identidades e reivindicação de minorias. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-cultura",
+        "secundarios": [],
+        "justificativa": "Relacionar transformação das identidades e reivindicação de minorias. A contestação das identidades dominantes abre espaço ao reconhecimento de diferenças e reivindicações de minorias.",
+        "ambiguidade": "O efeito identitário da globalização difere da organização das cadeias de produção."
       }
     },
     {
@@ -59290,7 +59374,9 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "geografia-governanca",
-        "secundarios": [],
+        "secundarios": [
+          "sociologia-conservacao"
+        ],
         "justificativa": "Distinguir atores da pressão internacional por compromissos climáticos. A cobrança por compromissos climáticos envolve articulação entre instâncias internacionais e sociedade civil."
       }
     },
@@ -59417,7 +59503,9 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "geografia-refugio",
-        "secundarios": [],
+        "secundarios": [
+          "sociologia-migracoes"
+        ],
         "justificativa": "Identificar barreiras sociais e econômicas à integração de refugiados. A inserção no país de destino exige superar obstáculos econômicos e sociais além da entrada legal."
       }
     },
@@ -59431,8 +59519,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar a apropriação de costumes pela recepção de novelas. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-industria-cultural",
+        "secundarios": [
+          "sociologia-cultura"
+        ],
+        "justificativa": "Interpretar a apropriação de costumes pela recepção de novelas. A recepção de novelas em sociedades distintas produz apropriação local de referências culturais estrangeiras.",
+        "ambiguidade": "Não supor que os públicos se tornam idênticos."
       }
     },
     {
@@ -59601,8 +59694,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer alienação na organização capitalista do trabalho. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-alienacao",
+        "secundarios": [],
+        "justificativa": "Reconhecer alienação na organização capitalista do trabalho. O controle fabril tenta retirar a iniciativa do trabalhador ao mesmo tempo que depende da participação dele.",
+        "ambiguidade": "A aproximação conceitual não identifica integralmente Castoriadis com Marx."
       }
     },
     {
@@ -59731,7 +59827,9 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "historia-tempo",
-        "secundarios": [],
+        "secundarios": [
+          "sociologia-religiao"
+        ],
         "justificativa": "Contrastar os sentidos religiosos da dança no cristianismo antigo e atual.",
         "ambiguidade": "Comparação temporal de práticas, sem supor uma tradição religiosa uniforme."
       }
@@ -59955,8 +60053,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar a função redistributiva da justiça. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-justica",
+        "secundarios": [
+          "sociologia-terra"
+        ],
+        "justificativa": "Interpretar a função redistributiva da justiça. A aplicação da função social da propriedade em decisão sobre a terra permite enfrentar desigualdades de acesso a recursos.",
+        "ambiguidade": "A desapropriação deve ser lida no contexto do conflito fundiário e da exploração do trabalho."
       }
     },
     {
@@ -60070,7 +60173,10 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "historia-afro-brasil",
-        "secundarios": [],
+        "secundarios": [
+          "sociologia-religiao",
+          "sociologia-relativismo"
+        ],
         "justificativa": "Interpretar a invisibilização de cultos afro-brasileiros por barreiras de representação e intolerância."
       }
     },
@@ -60180,8 +60286,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Vincular proteção contra violência a uma instituição especializada. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-violencia",
+        "secundarios": [
+          "sociologia-politicas"
+        ],
+        "justificativa": "Vincular proteção contra violência a uma instituição especializada. A instituição de atendimento policial especializado enfrenta a naturalização da subordinação feminina no acesso à proteção."
       }
     },
     {
@@ -60295,8 +60405,13 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer a diversidade de conhecimentos protegidos pela declaração indígena. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-indigenas",
+        "secundarios": [
+          "sociologia-patrimonio"
+        ],
+        "justificativa": "Reconhecer a diversidade de conhecimentos protegidos pela declaração indígena. O controle coletivo sobre diferentes formas de conhecimento evidencia a complexidade dos saberes indígenas protegidos.",
+        "ambiguidade": "A declaração internacional define direitos e não fala em nome de um povo específico."
       }
     },
     {
@@ -60420,7 +60535,9 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "historia-fontes",
-        "secundarios": [],
+        "secundarios": [
+          "sociologia-relativismo"
+        ],
         "justificativa": "Identificar pressupostos etnocêntricos na organização histórica das coleções científicas."
       }
     },
@@ -60456,7 +60573,9 @@
         "estado": "classificada",
         "principal": "historia-socialismo",
         "secundarios": [
-          "historia-direitos"
+          "historia-direitos",
+          "sociologia-operarios",
+          "sociologia-direitos"
         ],
         "justificativa": "Relacionar organização operária e ampliação histórica de direitos sociais."
       }
@@ -60526,7 +60645,9 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "geografia-recursos",
-        "secundarios": [],
+        "secundarios": [
+          "sociologia-recursos"
+        ],
         "justificativa": "Relacionar transformação dos recursos e acumulação privada. A lógica de acumulação converte elementos naturais em meios de produção para a obtenção de lucro."
       }
     },
@@ -60594,7 +60715,9 @@
         "estado": "classificada",
         "principal": "historia-genero",
         "secundarios": [
-          "historia-midia"
+          "historia-midia",
+          "sociologia-representacoes",
+          "sociologia-genero"
         ],
         "justificativa": "Contrastar representações da participação pública e doméstica das mulheres na imprensa de 1915."
       }
@@ -60609,8 +60732,11 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar o sentido de autonomia coletiva atribuído à tecnologia. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-movimentos",
+        "secundarios": [],
+        "justificativa": "Interpretar o sentido de autonomia coletiva atribuído à tecnologia. A atuação conjunta de coletivos locais na definição de técnicas e soluções amplia a autonomia dos sujeitos envolvidos.",
+        "ambiguidade": "Usar a capacidade de organização comunitária e não atribuir o caso à automação industrial."
       }
     },
     {
@@ -60639,8 +60765,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar reconhecimento identitário e inclusão social dos ciganos. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-politicas",
+        "secundarios": [
+          "sociologia-cultura"
+        ],
+        "justificativa": "Relacionar reconhecimento identitário e inclusão social dos ciganos. A inclusão exige garantias de expressão da identidade coletiva, preservando diferenças em vez de exigir assimilação."
       }
     },
     {
@@ -60709,8 +60839,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Distinguir políticas de ingresso e de permanência universitária. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-afirmativas",
+        "secundarios": [
+          "sociologia-politicas"
+        ],
+        "justificativa": "Distinguir políticas de ingresso e de permanência universitária. O acesso à universidade não assegura a conclusão sem medidas de permanência sensíveis às necessidades dos estudantes indígenas."
       }
     },
     {
@@ -60839,8 +60973,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer a apropriação privada do interesse público pelo patrimonialismo. Aguarda currículo da disciplina indicada na triagem."
+        "estado": "classificada",
+        "principal": "sociologia-patrimonialismo",
+        "secundarios": [],
+        "justificativa": "Reconhecer a apropriação privada do interesse público pelo patrimonialismo. A apropriação de atribuições públicas em benefício de interesses particulares subordina a finalidade coletiva do Estado."
       }
     },
     {
@@ -60855,7 +60991,9 @@
       "classificacao": {
         "estado": "classificada",
         "principal": "geografia-lutas",
-        "secundarios": [],
+        "secundarios": [
+          "sociologia-terra"
+        ],
         "justificativa": "Relacionar organização social e transformação da estrutura agrária. A formação promovida por organizações do campo sustenta a mobilização em torno do acesso à terra."
       }
     },
@@ -60993,7 +61131,9 @@
         "estado": "classificada",
         "principal": "historia-genero",
         "secundarios": [
-          "historia-direitos"
+          "historia-direitos",
+          "sociologia-mulheres",
+          "sociologia-democracia"
         ],
         "justificativa": "Identificar a continuidade da reivindicação feminina de participação política em momentos distintos."
       }

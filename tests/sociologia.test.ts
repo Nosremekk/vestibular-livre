@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
+import { filtrar } from '../src/lib/listas.ts'
 import roteiro from '../research/enem/15a-topicos.json' with { type: 'json' }
 import fila from '../research/enem/15a-questoes.json' with { type: 'json' }
 import { coberturaDocumental } from '../src/lib/catalogo.ts'
@@ -66,17 +67,29 @@ test('o inventário 15A segue a hierarquia e confere os materiais candidatos a r
   }
 })
 
-test('a fila de Sociologia não ativa a disciplina nos filtros nem desativa os itens compartilhados', () => {
+test('distingue a fila 15A, a prática por disciplina e a união sem duplicações', () => {
   const banco = montarBanco(catalogo)
-  assert.ok(!banco.disciplinas.some(d => d.id === 'sociologia'))
-  const ids = new Set(banco.questoes.map(q => q.id))
-  assert.equal(ids.size, 613)
+  const consultar = (disciplinas: string[], secundarios = true) =>
+    filtrar(banco, { disciplinas, secundarios }).map(q => q.id)
+  const anteriores = new Set(consultar(banco.disciplinas.map(d => d.id).filter(id => id !== 'sociologia')))
+  const principais = consultar(['sociologia'], false)
+  const todos = consultar(['sociologia'])
+  assert.equal(anteriores.size, 613)
+  assert.equal(principais.length, 29)
+  assert.equal(todos.length, 52)
+  assert.equal(todos.filter(id => anteriores.has(id)).length, 23)
+  assert.deepEqual(new Set([...anteriores, ...todos]), new Set(banco.questoes.map(q => q.id)))
   assert.equal(new Set(fila.map(q => q.id)).size, 59)
   assert.equal(fila.filter(q => q.elegivelGlobal).length, 25)
   for (const q of fila) {
     assert.equal(q.revisaoSociologia, 'pendente')
-    assert.equal(q.elegivelGlobal, ids.has(q.id))
     assert.ok(q.disciplinas.includes('sociologia'))
+    assert.equal(q.elegivelGlobal, anteriores.has(q.id))
     assert.equal(q.elegivelGlobal, Object.values(q.pareceresAnteriores).includes('classificada'))
+  }
+  for (const d of ['historia', 'geografia', 'filosofia']) {
+    const combinados = consultar([d, 'sociologia'])
+    assert.equal(combinados.length, new Set(combinados).size)
+    assert.deepEqual(new Set(combinados), new Set([...consultar([d]), ...todos]))
   }
 })

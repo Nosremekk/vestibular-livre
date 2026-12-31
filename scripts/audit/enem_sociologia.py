@@ -60,7 +60,13 @@ def referencias(dados):
         if "sociologia" not in ficha["disciplinas"]:
             continue
         q, g = itens[id_], chaves[id_]
+        # Projetar o retrato 15A sem perder vínculos das disciplinas anteriores.
         c = q["classificacao"]
+        principal = c.get("principal")
+        if principal and principal.startswith("sociologia-"):
+            principal = None
+        secundarios = [t for t in c.get("secundarios", []) if not t.startswith("sociologia-")]
+        estado = "classificada" if principal else "pendente"
         vinculos = {}
         for disciplina in ficha["disciplinas"]:
             if disciplina == "historia":
@@ -73,10 +79,10 @@ def referencias(dados):
         yield dict(id=id_, ano=int(id_.split("-")[1]), numero=q["numero"], fonte=q["fonte"],
                    gabarito=g["id"], fonteGabarito=g["fonte"], situacao=g["situacao"],
                    resposta=g.get("resposta"), disciplinas=ficha["disciplinas"],
-                   motivoTriagem=ficha["motivo"], estadoNoCatalogo=c["estado"],
-                   elegivelGlobal=c["estado"] == "classificada" and g["situacao"] == "valida",
-                   pareceresAnteriores=vinculos, principalAnterior=c.get("principal"),
-                   secundariosAnteriores=c.get("secundarios", []), revisaoSociologia="pendente")
+                   motivoTriagem=ficha["motivo"], estadoNoCatalogo=estado,
+                   elegivelGlobal=estado == "classificada" and g["situacao"] == "valida",
+                   pareceresAnteriores=vinculos, principalAnterior=principal,
+                   secundariosAnteriores=secundarios, revisaoSociologia="pendente")
 
 
 def conferir_fila(dados):

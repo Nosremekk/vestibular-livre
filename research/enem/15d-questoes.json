@@ -1,0 +1,1895 @@
+[
+  {
+    "id": "enem-2022-regular-dia1-azul-47",
+    "ano": 2022,
+    "numero": 47,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-47-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-47",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-instituicoes",
+    "secundarios": [],
+    "justificativa": "A discussão em comum organiza relações entre pessoas e funda a sociabilidade política.",
+    "ambiguidade": "A tese de Arendt sobre discurso continua como foco filosófico.",
+    "principalNoCatalogo": "filosofia-linguagem",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-48",
+    "ano": 2022,
+    "numero": 48,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-48-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-48",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-pos-abolicao",
+    "secundarios": [],
+    "justificativa": "O exercício racialmente seletivo da violência por um agente público dá continuidade a relações de subordinação após a abolição.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "sociologia-pos-abolicao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-53",
+    "ano": 2022,
+    "numero": 53,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-53-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-53",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-industria-cultural",
+    "secundarios": [],
+    "justificativa": "A publicação seriada participa da formação de um público leitor feminino e transforma práticas de consumo cultural.",
+    "ambiguidade": "Usar o recorte de circulação e recepção, sem projetar a teoria de Frankfurt sobre as leitoras.",
+    "principalNoCatalogo": "historia-genero",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-56",
+    "ano": 2022,
+    "numero": 56,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-56-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-56",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-redes",
+    "secundarios": [],
+    "justificativa": "Equipamento limitado e sinal precário impedem a participação escolar mesmo quando a tecnologia está presente.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "sociologia-redes",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-57",
+    "ano": 2022,
+    "numero": 57,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-57-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-57",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-controle",
+    "secundarios": [],
+    "justificativa": "O contraste entre exclusão e ordenamento minucioso dos corpos permite identificar técnicas de disciplina institucional.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "filosofia-poder",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-60",
+    "ano": 2022,
+    "numero": 60,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-60-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-60",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-redes",
+    "secundarios": [],
+    "justificativa": "A troca mediada por celulares incentiva reciprocidade e modifica as formas de apoio entre pessoas.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "sociologia-redes",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-61",
+    "ano": 2022,
+    "numero": 61,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-61-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-61",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-automacao",
+    "secundarios": [],
+    "justificativa": "A substituição de uma tarefa ocupacional por tecnologia reduz permanentemente a demanda pela função atingida.",
+    "ambiguidade": "O efeito descrito é estrutural, sem estimativa do saldo total de empregos.",
+    "principalNoCatalogo": "sociologia-automacao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-65",
+    "ano": 2022,
+    "numero": 65,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-65-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-65",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-violencia",
+    "secundarios": [],
+    "justificativa": "A escalada de agressões contra a mulher culmina no feminicídio representado no diagrama.",
+    "ambiguidade": "O desenho ilustra um padrão de violência e não uma trajetória inevitável.",
+    "principalNoCatalogo": "sociologia-violencia",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-66",
+    "ano": 2022,
+    "numero": 66,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-66-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-66",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-representacoes",
+    "secundarios": [],
+    "justificativa": "A alegação de incapacidade natural das meninas legitima um currículo desigual e se contrapõe à defesa de igualdade.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "historia-genero",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-67",
+    "ano": 2022,
+    "numero": 67,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-67-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-67",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-movimentos",
+    "secundarios": [
+      "sociologia-direitos"
+    ],
+    "justificativa": "Uma ocupação organizada converte a necessidade de moradia em reivindicação de efetivação de um direito constitucional.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "sociologia-movimentos",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-70",
+    "ano": 2022,
+    "numero": 70,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-70-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-70",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-interseccoes",
+    "secundarios": [
+      "sociologia-indicadores"
+    ],
+    "justificativa": "A comparação dos percentuais entre arranjos familiares revela sobreposição das desigualdades de raça e gênero.",
+    "ambiguidade": "Os dados de 2017 não isolam efeitos causais individuais.",
+    "principalNoCatalogo": "sociologia-interseccoes",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-73",
+    "ano": 2022,
+    "numero": 73,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-73-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-73",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-operarios",
+    "secundarios": [],
+    "justificativa": "A data comum permite aos trabalhadores se reconhecerem como coletivo mobilizado em torno de demandas.",
+    "ambiguidade": "O foco é a identidade operária e não o calendário cívico nacional.",
+    "principalNoCatalogo": "historia-socialismo",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-83",
+    "ano": 2022,
+    "numero": 83,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2022-regular-dia1-azul-83-gabarito",
+      "questao": "enem-2022-regular-dia1-azul-83",
+      "fonte": {
+        "documento": "enem-2022-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "pendente",
+    "principal": null,
+    "secundarios": [],
+    "justificativa": "É preciso reconhecer ausência de nacionalidade pela incompatibilidade de critérios jurídicos.",
+    "ambiguidade": "Apatridia não se confunde com migração ou acesso genérico à cidadania.",
+    "principalNoCatalogo": null,
+    "elegivelComSecundarios": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-47",
+    "ano": 2023,
+    "numero": 47,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        20
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-47-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-47",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-socializacao",
+    "secundarios": [],
+    "justificativa": "O letramento permite rever expectativas familiares sobre comunicação e circulação de moças.",
+    "ambiguidade": "O relato expressa um ponto de vista sobre costumes.",
+    "principalNoCatalogo": "historia-genero",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-55",
+    "ano": 2023,
+    "numero": 55,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-55-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-55",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-industria-cultural",
+    "secundarios": [],
+    "justificativa": "A produção padronizada da diversão prolonga a lógica do trabalho no tempo livre.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "filosofia-industria",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-56",
+    "ano": 2023,
+    "numero": 56,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-56-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-56",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-democracia",
+    "secundarios": [],
+    "justificativa": "A personagem reivindica participação nas decisões coletivas ao pedir poder político.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "sociologia-democracia",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-58",
+    "ano": 2023,
+    "numero": 58,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-58-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-58",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-religiao",
+    "secundarios": [],
+    "justificativa": "A continuidade de uma devoção em formatos renovados articula tradição e mudança nas práticas religiosas.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "historia-patrimonio",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-59",
+    "ano": 2023,
+    "numero": 59,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-59-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-59",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "sociologia",
+      "historia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-estratificacao",
+    "secundarios": [],
+    "justificativa": "O acesso seletivo a um utensílio e a difusão da etiqueta transformam hábitos em sinais de posição de classe.",
+    "ambiguidade": "A distinção social em Elias não exige aplicar toda a teoria dos capitais.",
+    "principalNoCatalogo": "sociologia-estratificacao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-60",
+    "ano": 2023,
+    "numero": 60,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-60-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-60",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-violencia",
+    "secundarios": [],
+    "justificativa": "O controle de dinheiro e bens restringe a autonomia material e caracteriza violência patrimonial.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "sociologia-violencia",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-61",
+    "ano": 2023,
+    "numero": 61,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-61-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-61",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-automacao",
+    "secundarios": [],
+    "justificativa": "A aparência de operação automática oculta a contribuição das pessoas que treinam os sistemas.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "sociologia-automacao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-65",
+    "ano": 2023,
+    "numero": 65,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-65-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-65",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-mulheres",
+    "secundarios": [],
+    "justificativa": "A revisão da autoria reconhecida de um projeto arquitetônico evidencia conquistas coletivas por equidade de gênero.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "sociologia-mulheres",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-66",
+    "ano": 2023,
+    "numero": 66,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-66-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-66",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-pobreza",
+    "secundarios": [],
+    "justificativa": "A comparação de testemunhos distantes no tempo identifica a persistência da privação alimentar em espaços urbanos.",
+    "ambiguidade": "Os relatos não estimam a incidência nacional da fome.",
+    "principalNoCatalogo": "sociologia-pobreza",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-69",
+    "ano": 2023,
+    "numero": 69,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-69-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-69",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "sociologia",
+      "filosofia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-violencia",
+    "secundarios": [],
+    "justificativa": "A ameaça dirigida às magistradas combina violência de gênero e exclusão das mulheres do espaço público.",
+    "ambiguidade": "Preservar a leitura em direitos humanos. Não aplicar a legislação brasileira ao Afeganistão.",
+    "principalNoCatalogo": "filosofia-direitos",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-72",
+    "ano": 2023,
+    "numero": 72,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-72-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-72",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "pendente",
+    "principal": null,
+    "secundarios": [],
+    "justificativa": "O contraste está nas expectativas comerciais e na desconfiança expressa pela charge.",
+    "ambiguidade": "A restrição de renda contextualiza o texto, mas não determina a oposição pedida.",
+    "principalNoCatalogo": null,
+    "elegivelComSecundarios": false
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-75",
+    "ano": 2023,
+    "numero": 75,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-75-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-75",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-pos-abolicao",
+    "secundarios": [],
+    "justificativa": "A contestação da linguagem depreciativa no esporte reconhece a permanência de um estigma ligado à escravização.",
+    "ambiguidade": "O julgamento da prática é central, não uma mudança penal.",
+    "principalNoCatalogo": "sociologia-pos-abolicao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-76",
+    "ano": 2023,
+    "numero": 76,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-76-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-76",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-genero",
+    "secundarios": [],
+    "justificativa": "Relacionar inserção feminina no mercado de trabalho e mudanças na organização familiar ajuda a interpretar a transição demográfica.",
+    "ambiguidade": "O gráfico de fecundidade não demonstra sozinho a causa ou sua exclusividade.",
+    "principalNoCatalogo": "geografia-transicao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-84",
+    "ano": 2023,
+    "numero": 84,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2023-regular-dia1-azul-84-gabarito",
+      "questao": "enem-2023-regular-dia1-azul-84",
+      "fonte": {
+        "documento": "enem-2023-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-genero",
+    "secundarios": [],
+    "justificativa": "A economia de tempo no trabalho doméstico altera as possibilidades de convivência das mulheres.",
+    "ambiguidade": "Não inferir redistribuição igualitária do cuidado.",
+    "principalNoCatalogo": "historia-genero",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-47",
+    "ano": 2024,
+    "numero": 47,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        20
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-47-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-47",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-representacoes",
+    "secundarios": [
+      "sociologia-estratificacao"
+    ],
+    "justificativa": "A analogia militar apresenta a subordinação entre posições profissionais como uma ordem necessária.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "sociologia-representacoes",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-51",
+    "ano": 2024,
+    "numero": 51,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-51-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-51",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-estratificacao",
+    "secundarios": [],
+    "justificativa": "A rejeição aristocrática mobiliza a origem popular da dança como fronteira de posição social.",
+    "ambiguidade": "O mecanismo é distinção de status. Não depende de validar a cronologia histórica da valsa.",
+    "principalNoCatalogo": "sociologia-estratificacao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-52",
+    "ano": 2024,
+    "numero": 52,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-52-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-52",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-movimentos",
+    "secundarios": [
+      "sociologia-interseccoes"
+    ],
+    "justificativa": "A organização inclui diferenças internas na construção da solidariedade antirracista.",
+    "ambiguidade": "O caso internacional não descreve diretamente o movimento negro brasileiro.",
+    "principalNoCatalogo": "sociologia-movimentos",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-56",
+    "ano": 2024,
+    "numero": 56,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-56-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-56",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-patrimonio",
+    "secundarios": [
+      "sociologia-religiao"
+    ],
+    "justificativa": "A repetição ritual transmite referências comuns ao grupo e conserva a memória coletiva.",
+    "ambiguidade": "O reconhecimento é comunitário, sem necessidade de tombamento oficial.",
+    "principalNoCatalogo": "historia-memoria",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-57",
+    "ano": 2024,
+    "numero": 57,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-57-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-57",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-democracia",
+    "secundarios": [],
+    "justificativa": "A construção contínua do espaço público por seus usuários constitui participação na vida democrática.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "sociologia-democracia",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-60",
+    "ano": 2024,
+    "numero": 60,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-60-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-60",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-conservacao",
+    "secundarios": [
+      "sociologia-recursos"
+    ],
+    "justificativa": "O controle local dos usos da natureza articula valores culturais e decisões comunitárias de gestão territorial.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-conservacao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-63",
+    "ano": 2024,
+    "numero": 63,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-63-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-63",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-industria-cultural",
+    "secundarios": [
+      "sociologia-controle"
+    ],
+    "justificativa": "A aparente liberdade oferecida pelos produtos padronizados induz conformidade e reduz a reflexão crítica.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "sociologia-industria-cultural",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-65",
+    "ano": 2024,
+    "numero": 65,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-65-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-65",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-cultura",
+    "secundarios": [],
+    "justificativa": "A contestação das identidades dominantes abre espaço ao reconhecimento de diferenças e reivindicações de minorias.",
+    "ambiguidade": "O efeito identitário da globalização difere da organização das cadeias de produção.",
+    "principalNoCatalogo": "sociologia-cultura",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-66",
+    "ano": 2024,
+    "numero": 66,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        25
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-66-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-66",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "estado": "pendente",
+    "principal": null,
+    "secundarios": [],
+    "justificativa": "O avanço contraceptivo torna o planejamento familiar objeto de controvérsia pública.",
+    "ambiguidade": "O item não exige explicar divisão do cuidado, reivindicações organizadas ou política de acesso.",
+    "principalNoCatalogo": "historia-genero",
+    "elegivelComSecundarios": false
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-71",
+    "ano": 2024,
+    "numero": 71,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-71-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-71",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-conservacao",
+    "secundarios": [],
+    "justificativa": "A pressão da sociedade civil em articulação com instâncias internacionais condiciona compromissos de proteção ambiental.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-governanca",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-79",
+    "ano": 2024,
+    "numero": 79,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-79-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-79",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-migracoes",
+    "secundarios": [],
+    "justificativa": "Distinguir acolhimento jurídico e inserção efetiva na sociedade receptora evidencia obstáculos à integração.",
+    "ambiguidade": "Trata de refúgio e vulnerabilidade, sem exigir os ciclos da imigração brasileira.",
+    "principalNoCatalogo": "geografia-refugio",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-80",
+    "ano": 2024,
+    "numero": 80,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        29
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-80-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-80",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-industria-cultural",
+    "secundarios": [
+      "sociologia-cultura"
+    ],
+    "justificativa": "A recepção de novelas em sociedades distintas produz apropriação local de referências culturais estrangeiras.",
+    "ambiguidade": "Não supor que os públicos se tornam idênticos.",
+    "principalNoCatalogo": "sociologia-industria-cultural",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-90",
+    "ano": 2024,
+    "numero": 90,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2024-regular-dia1-azul-90-gabarito",
+      "questao": "enem-2024-regular-dia1-azul-90",
+      "fonte": {
+        "documento": "enem-2024-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-alienacao",
+    "secundarios": [],
+    "justificativa": "O controle fabril tenta retirar a iniciativa do trabalhador ao mesmo tempo que depende da participação dele.",
+    "ambiguidade": "A aproximação conceitual não identifica integralmente Castoriadis com Marx.",
+    "principalNoCatalogo": "sociologia-alienacao",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-51",
+    "ano": 2025,
+    "numero": 51,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-51-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-51",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "pendente",
+    "principal": null,
+    "secundarios": [],
+    "justificativa": "A conversa interrompida sugere vínculos afetivos efêmeros.",
+    "ambiguidade": "Não há mecanismo de estigmatização ou mediação digital que permita usar os tópicos de interação ou redes.",
+    "principalNoCatalogo": null,
+    "elegivelComSecundarios": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-53",
+    "ano": 2025,
+    "numero": 53,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-53-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-53",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-religiao",
+    "secundarios": [],
+    "justificativa": "Regras religiosas sobre o corpo e novas práticas de dança expressam estratégias distintas de adesão dos fiéis.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "historia-tempo",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-62",
+    "ano": 2025,
+    "numero": 62,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-62-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-62",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "estado": "pendente",
+    "principal": null,
+    "secundarios": [],
+    "justificativa": "A utopia permite imaginar alternativas diante da insatisfação com a ordem vigente.",
+    "ambiguidade": "A imaginação sociológica de Mills é outra operação. Não se exige analisar um movimento organizado.",
+    "principalNoCatalogo": null,
+    "elegivelComSecundarios": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-66",
+    "ano": 2025,
+    "numero": 66,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-66-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-66",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "filosofia",
+      "sociologia"
+    ],
+    "estado": "pendente",
+    "principal": null,
+    "secundarios": [],
+    "justificativa": "A integração pelo atendimento de necessidades reduz a oposição crítica na leitura de Marcuse.",
+    "ambiguidade": "A unidimensionalidade não exige analisar produtos culturais ou consumo sustentável. Falta recorte preciso.",
+    "principalNoCatalogo": null,
+    "elegivelComSecundarios": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-67",
+    "ano": 2025,
+    "numero": 67,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        27
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-67-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-67",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-justica",
+    "secundarios": [
+      "sociologia-terra"
+    ],
+    "justificativa": "A aplicação da função social da propriedade em decisão sobre a terra permite enfrentar desigualdades de acesso a recursos.",
+    "ambiguidade": "A desapropriação deve ser lida no contexto do conflito fundiário e da exploração do trabalho.",
+    "principalNoCatalogo": "sociologia-justica",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-74",
+    "ano": 2025,
+    "numero": 74,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-74-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-74",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-religiao",
+    "secundarios": [
+      "sociologia-relativismo"
+    ],
+    "justificativa": "A fragmentação organizativa dos cultos e a recusa de reconhecer outra tradição operam juntas na invisibilização religiosa.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "historia-afro-brasil",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-81",
+    "ano": 2025,
+    "numero": 81,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-81-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-81",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-violencia",
+    "secundarios": [
+      "sociologia-politicas"
+    ],
+    "justificativa": "A instituição de atendimento policial especializado enfrenta a naturalização da subordinação feminina no acesso à proteção.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "sociologia-violencia",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-85",
+    "ano": 2025,
+    "numero": 85,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-85-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-85",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "estado": "pendente",
+    "principal": null,
+    "secundarios": [],
+    "justificativa": "A operação pedida é reconhecer avaliações divergentes do cinema.",
+    "ambiguidade": "A simples presença do meio de comunicação não exige explicar sua estrutura de produção e circulação.",
+    "principalNoCatalogo": "historia-midia",
+    "elegivelComSecundarios": false
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-88",
+    "ano": 2025,
+    "numero": 88,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        31
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2025-regular-dia1-azul-88-gabarito",
+      "questao": "enem-2025-regular-dia1-azul-88",
+      "fonte": {
+        "documento": "enem-2025-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-indigenas",
+    "secundarios": [
+      "sociologia-patrimonio"
+    ],
+    "justificativa": "O controle coletivo sobre diferentes formas de conhecimento evidencia a complexidade dos saberes indígenas protegidos.",
+    "ambiguidade": "A declaração internacional define direitos e não fala em nome de um povo específico.",
+    "principalNoCatalogo": "sociologia-indigenas",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-50",
+    "ano": 2026,
+    "numero": 50,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        20,
+        21
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-50-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-50",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-relativismo",
+    "secundarios": [],
+    "justificativa": "A hierarquização de povos por um padrão de desenvolvimento tomado como universal revela a perspectiva etnocêntrica dos museus.",
+    "ambiguidade": "Apoio indispensável na página 20, além da página 21. Não confundir evolucionismo social com evolução biológica.",
+    "principalNoCatalogo": "historia-fontes",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-52",
+    "ano": 2026,
+    "numero": 52,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        21
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-52-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-52",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-operarios",
+    "secundarios": [
+      "sociologia-direitos"
+    ],
+    "justificativa": "A organização de trabalhadores torna a liberdade de associação e a proteção laboral resultados de mobilização.",
+    "ambiguidade": "O caso europeu explica o mecanismo coletivo, sem transpor datas ao Brasil.",
+    "principalNoCatalogo": "historia-socialismo",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-56",
+    "ano": 2026,
+    "numero": 56,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        22
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-56-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-56",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "E"
+    },
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-recursos",
+    "secundarios": [],
+    "justificativa": "A subordinação dos usos da natureza ao processo de acumulação privilegia o ganho privado.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-recursos",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-60",
+    "ano": 2026,
+    "numero": 60,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        23
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-60-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-60",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-representacoes",
+    "secundarios": [
+      "sociologia-genero"
+    ],
+    "justificativa": "O contraste entre atuação pública e papéis domésticos revela expectativas normativas concorrentes sobre as mulheres.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "historia-genero",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-61",
+    "ano": 2026,
+    "numero": 61,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-61-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-61",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "A"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-movimentos",
+    "secundarios": [],
+    "justificativa": "A atuação conjunta de coletivos locais na definição de técnicas e soluções amplia a autonomia dos sujeitos envolvidos.",
+    "ambiguidade": "Usar a capacidade de organização comunitária e não atribuir o caso à automação industrial.",
+    "principalNoCatalogo": "sociologia-movimentos",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-63",
+    "ano": 2026,
+    "numero": 63,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        24
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-63-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-63",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-politicas",
+    "secundarios": [
+      "sociologia-cultura"
+    ],
+    "justificativa": "A inclusão exige garantias de expressão da identidade coletiva, preservando diferenças em vez de exigir assimilação.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "sociologia-politicas",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-67",
+    "ano": 2026,
+    "numero": 67,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        26
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-67-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-67",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-afirmativas",
+    "secundarios": [
+      "sociologia-politicas"
+    ],
+    "justificativa": "O acesso à universidade não assegura a conclusão sem medidas de permanência sensíveis às necessidades dos estudantes indígenas.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "sociologia-afirmativas",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-75",
+    "ano": 2026,
+    "numero": 75,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-75-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-75",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "D"
+    },
+    "disciplinas": [
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-patrimonialismo",
+    "secundarios": [],
+    "justificativa": "A apropriação de atribuições públicas em benefício de interesses particulares subordina a finalidade coletiva do Estado.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "sociologia-patrimonialismo",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-76",
+    "ano": 2026,
+    "numero": 76,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        28
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-76-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-76",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "B"
+    },
+    "disciplinas": [
+      "geografia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-terra",
+    "secundarios": [],
+    "justificativa": "O movimento organiza a formação em agroecologia como estratégia de mudança das relações de propriedade e de uso da terra.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "geografia-lutas",
+    "elegivelComSecundarios": true
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-84",
+    "ano": 2026,
+    "numero": 84,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        30
+      ]
+    },
+    "gabarito": {
+      "id": "enem-2026-regular-dia1-azul-84-gabarito",
+      "questao": "enem-2026-regular-dia1-azul-84",
+      "fonte": {
+        "documento": "enem-2026-regular-dia1-azul-gabarito",
+        "pagina": 1
+      },
+      "situacao": "valida",
+      "resposta": "C"
+    },
+    "disciplinas": [
+      "historia",
+      "sociologia"
+    ],
+    "estado": "classificada",
+    "principal": "sociologia-mulheres",
+    "secundarios": [
+      "sociologia-democracia"
+    ],
+    "justificativa": "O contraste entre sufrágio e ocupação de cargos evidencia a continuidade da reivindicação por poder de decisão.",
+    "ambiguidade": null,
+    "principalNoCatalogo": "historia-genero",
+    "elegivelComSecundarios": true
+  }
+]
