@@ -127,7 +127,7 @@ class TestListas(unittest.TestCase):
 
     def test_sorteio_completo(self):
         lista, = selecionar({"ordem": "aleatoria"})
-        self.assertEqual(len({q["id"] for q in lista["questoes"]}), 766)
+        self.assertEqual(len({q["id"] for q in lista["questoes"]}), 796)
         self.assertGreater(self.conferir(lista, "comentado"), 2)
 
     def test_lista_mista_sem_repetir_vinculos_interdisciplinares(self):

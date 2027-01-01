@@ -112,3 +112,7 @@ Na [revisão 15D](../research/enem/15d-distribuicao.md), os pareceres distinguem
 ## Linguagens
 
 Execute `python scripts/audit/enem_linguagens.py DIRETORIO` com os dez arquivos listados em [cadernos](../research/enem/12a-cadernos.json). Confira hashes, cabeçalho, colunas e textos comuns. Preserve a posição inicial do apoio no link. Separe necessidade de imagem de permissão para reproduzi-la. No [inventário](../research/enem/16d-questoes.json), o comando e a operação de leitura prevalecem sobre a mera presença de um poema, anúncio ou fotografia.
+
+## Leitura literária
+
+Um poema como suporte não basta para classificar o item em Literatura. Documentar a operação exigida sobre voz, forma, tradição ou contexto. Preservar Português como principal quando o comando privilegia a leitura linguística e registrar a contribuição literária demonstrável como secundária. Ver [revisão de Literatura](../research/enem/17d-questoes.json).

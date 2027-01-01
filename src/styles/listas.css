@@ -98,8 +98,8 @@
   }
 }
 @media screen and (max-width: 24rem) {
-  #montagem .par label.linha { min-height: 2.125rem; }
-  #montagem .par fieldset:last-child label:last-child { grid-column: 1 / -1; }
+  #montagem .par label.linha { min-height: 2rem; }
+  #montagem .par fieldset:last-child label:last-child:nth-of-type(odd) { grid-column: 1 / -1; }
   #montagem .colunas { margin-top: var(--xs); }
   #montagem details summary { padding-block: var(--sm); }
   #montagem .topo h2 { padding-block: var(--xs); }

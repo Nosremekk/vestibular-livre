@@ -1,0 +1,1297 @@
+[
+  {
+    "id": "enem-2022-regular-dia1-azul-17",
+    "ano": 2022,
+    "numero": 17,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "proposta17A": "literatura-imagem",
+    "topico": "literatura-imagem",
+    "papel": "secundária",
+    "justificativa": "A metáfora rompe a expectativa de definição de verbete.",
+    "principalGlobal": "portugues-imagens",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-21",
+    "ano": 2022,
+    "numero": 21,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "proposta17A": "literatura-firmina",
+    "topico": "literatura-firmina",
+    "papel": "principal",
+    "justificativa": "Relacionar crítica da hipocrisia ao contexto oitocentista.",
+    "principalGlobal": "literatura-firmina",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-23",
+    "ano": 2022,
+    "numero": 23,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "proposta17A": "literatura-personagem",
+    "topico": "literatura-personagem",
+    "papel": "principal",
+    "justificativa": "O olhar remete à interioridade da personagem.",
+    "principalGlobal": "literatura-personagem",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-26",
+    "ano": 2022,
+    "numero": 26,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "proposta17A": "literatura-cancao",
+    "topico": "literatura-cancao",
+    "papel": "secundária",
+    "justificativa": "Localizar a expressão da subjetividade entre recursos poéticos.",
+    "principalGlobal": "portugues-funcoes",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-29",
+    "ano": 2022,
+    "numero": 29,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "proposta17A": "literatura-ironia",
+    "topico": "literatura-ironia",
+    "papel": "secundária",
+    "justificativa": "O contraste entre ingenuidade e cálculo constrói a ironia.",
+    "principalGlobal": "portugues-ironia",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-30",
+    "ano": 2022,
+    "numero": 30,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "proposta17A": "literatura-naturalismo",
+    "topico": "literatura-naturalismo",
+    "papel": "principal",
+    "justificativa": "Relacionar julgamento das personagens ao cientificismo.",
+    "principalGlobal": "literatura-naturalismo",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-31",
+    "ano": 2022,
+    "numero": 31,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "proposta17A": "literatura-trinta",
+    "topico": "literatura-trinta",
+    "papel": "principal",
+    "justificativa": "Associar o drama dos retirantes ao romance de 1930.",
+    "principalGlobal": "literatura-trinta",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-33",
+    "ano": 2022,
+    "numero": 33,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "proposta17A": "literatura-generos",
+    "topico": null,
+    "papel": "somente Português",
+    "justificativa": "A enumeração identifica o inventário, sem exigir distinção entre gêneros literários.",
+    "principalGlobal": "portugues-generos",
+    "elegivelLiteratura": false,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-35",
+    "ano": 2022,
+    "numero": 35,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "proposta17A": "literatura-meta",
+    "topico": "literatura-meta",
+    "papel": "secundária",
+    "justificativa": "Identificar a discussão metalinguística da brevidade da crônica.",
+    "principalGlobal": "portugues-memoria",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-40",
+    "ano": 2022,
+    "numero": 40,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "proposta17A": "literatura-eu",
+    "topico": "literatura-eu",
+    "papel": "principal",
+    "justificativa": "Reconhecer o afeto na construção lírica do luto.",
+    "principalGlobal": "literatura-eu",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-41",
+    "ano": 2022,
+    "numero": 41,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "proposta17A": "literatura-ironia",
+    "topico": "literatura-foco",
+    "papel": "principal",
+    "justificativa": "Identificar a atitude ambivalente perante comportamentos coletivos. A ambivalência é da perspectiva de quem observa. Não é preciso demonstrar intenção satírica.",
+    "principalGlobal": "literatura-foco",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-43",
+    "ano": 2022,
+    "numero": 43,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        19
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "proposta17A": "literatura-cronica",
+    "topico": "literatura-ironia",
+    "papel": "principal",
+    "justificativa": "Analisar o tratamento anedótico da violência narrada. Distinguir o efeito de humor da banalização da violência contra a trabalhadora.",
+    "principalGlobal": "literatura-ironia",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-7",
+    "ano": 2023,
+    "numero": 7,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "proposta17A": "literatura-negra",
+    "topico": "literatura-vozes",
+    "papel": "principal",
+    "justificativa": "Analisar marcas narrativas das violências racial e de gênero. A escolha da voz e suas marcas de violência são decisivas. Não inferir a identidade da autora pela narradora.",
+    "principalGlobal": "literatura-vozes",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-12",
+    "ano": 2023,
+    "numero": 12,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "proposta17A": "literatura-imagem",
+    "topico": "literatura-imagem",
+    "papel": "principal",
+    "justificativa": "Situar a descrição impressionista na renovação do romance urbano.",
+    "principalGlobal": "literatura-imagem",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-13",
+    "ano": 2023,
+    "numero": 13,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "proposta17A": "literatura-eu",
+    "topico": "literatura-eu",
+    "papel": "principal",
+    "justificativa": "Identificar a atitude lírica diante do desejo.",
+    "principalGlobal": "literatura-eu",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-14",
+    "ano": 2023,
+    "numero": 14,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "proposta17A": "literatura-oral",
+    "topico": "literatura-oral",
+    "papel": "secundária",
+    "justificativa": "O modo de narrar oralmente explica a atração pela novela.",
+    "principalGlobal": "portugues-prosodia",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-18",
+    "ano": 2023,
+    "numero": 18,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "proposta17A": "literatura-cancao",
+    "topico": null,
+    "papel": "somente Português",
+    "justificativa": "A convergência temática não exige analisar música ou forma do poema.",
+    "principalGlobal": "portugues-comparacao",
+    "elegivelLiteratura": false,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-22",
+    "ano": 2023,
+    "numero": 22,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "proposta17A": "literatura-oral",
+    "topico": "literatura-oral",
+    "papel": "secundária",
+    "justificativa": "Associar transmissão oral e ancestralidade africana. A transmissão da cantiga estrutura a memória de ancestralidade no romance.",
+    "principalGlobal": "portugues-patrimonio",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-25",
+    "ano": 2023,
+    "numero": 25,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "proposta17A": "literatura-meta",
+    "topico": "literatura-meta",
+    "papel": "secundária",
+    "justificativa": "A lavoura oferece uma imagem do trabalho com a palavra.",
+    "principalGlobal": "portugues-imagens",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-26",
+    "ano": 2023,
+    "numero": 26,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "proposta17A": "literatura-recepcao",
+    "topico": "literatura-sociedade",
+    "papel": "principal",
+    "justificativa": "Analisar a antecipação literária do apagamento da escravidão. A projeção ficcional denuncia o apagamento do cativeiro, não a recepção do livro.",
+    "principalGlobal": "literatura-sociedade",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-28",
+    "ano": 2023,
+    "numero": 28,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "proposta17A": "literatura-eu",
+    "topico": "literatura-eu",
+    "papel": "secundária",
+    "justificativa": "Relacionar expressão emotiva e dificuldade de comunicar.",
+    "principalGlobal": "portugues-funcoes",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-29",
+    "ano": 2023,
+    "numero": 29,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "proposta17A": "literatura-parodia",
+    "topico": "literatura-dialogo",
+    "papel": "secundária",
+    "justificativa": "A oposição de imagens gera desconcerto na retomada histórica. Reconhecer o deslocamento da memória da Inconfidência sem presumir paródia.",
+    "principalGlobal": "portugues-contraste",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-30",
+    "ano": 2023,
+    "numero": 30,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "proposta17A": "literatura-resistencia",
+    "topico": "literatura-resistencia",
+    "papel": "principal",
+    "justificativa": "Reconhecer a representação do medo político na década de 1970.",
+    "principalGlobal": "literatura-resistencia",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-31",
+    "ano": 2023,
+    "numero": 31,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "proposta17A": "literatura-dialogo",
+    "topico": "literatura-dialogo",
+    "papel": "principal",
+    "justificativa": "Distinguir tradição lírica e banalização contemporânea.",
+    "principalGlobal": "literatura-dialogo",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-19",
+    "ano": 2024,
+    "numero": 19,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "proposta17A": "literatura-sociedade",
+    "topico": "literatura-sociedade",
+    "papel": "principal",
+    "justificativa": "Relacionar a voz narrativa à exploração após a abolição. O ponto de vista revela a continuidade de relações de exploração após a abolição.",
+    "principalGlobal": "literatura-sociedade",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-20",
+    "ano": 2024,
+    "numero": 20,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "proposta17A": "literatura-cronica",
+    "topico": null,
+    "papel": "somente Português",
+    "justificativa": "A retomada lexical resolve a coesão sem exigir a teoria da crônica.",
+    "principalGlobal": "portugues-progressao",
+    "elegivelLiteratura": false,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-22",
+    "ano": 2024,
+    "numero": 22,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "proposta17A": "literatura-meta",
+    "topico": "literatura-meta",
+    "papel": "secundária",
+    "justificativa": "Reconhecer a tematização da própria palavra na canção.",
+    "principalGlobal": "portugues-funcoes",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-28",
+    "ano": 2024,
+    "numero": 28,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "proposta17A": "literatura-adaptacao",
+    "topico": "literatura-dialogo",
+    "papel": "secundária",
+    "justificativa": "Interpretar a apropriação de uma narrativa machadiana. A releitura subjetiva transforma um enredo anterior sem exigir mudança de mídia.",
+    "principalGlobal": "portugues-intertexto",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-29",
+    "ano": 2024,
+    "numero": 29,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "proposta17A": "literatura-auto",
+    "topico": "literatura-memoria",
+    "papel": "principal",
+    "justificativa": "Reconstruir as representações de parentesco pela perspectiva narrativa. Reconstruir a filiação pelo relato, sem tomar a narrativa como autobiografia comprovada.",
+    "principalGlobal": "literatura-memoria",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-30",
+    "ano": 2024,
+    "numero": 30,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "proposta17A": "literatura-recepcao",
+    "topico": null,
+    "papel": "somente Português",
+    "justificativa": "O contraste das teses basta, sem investigar a recepção histórica de uma obra.",
+    "principalGlobal": "portugues-comparacao",
+    "elegivelLiteratura": false,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-31",
+    "ano": 2024,
+    "numero": 31,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "proposta17A": "literatura-machado",
+    "topico": "literatura-machado",
+    "papel": "principal",
+    "justificativa": "Relacionar ironia narrativa e alienação da elite.",
+    "principalGlobal": "literatura-machado",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-32",
+    "ano": 2024,
+    "numero": 32,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "proposta17A": "literatura-eu",
+    "topico": "literatura-eu",
+    "papel": "principal",
+    "justificativa": "Reconhecer a construção lírica de um vínculo afetivo.",
+    "principalGlobal": "literatura-eu",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-35",
+    "ano": 2024,
+    "numero": 35,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "proposta17A": "literatura-urbano",
+    "topico": "literatura-urbano",
+    "papel": "principal",
+    "justificativa": "Situar a tensão entre casamento e patrimônio no romantismo.",
+    "principalGlobal": "literatura-urbano",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-38",
+    "ano": 2024,
+    "numero": 38,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "proposta17A": "literatura-imagem",
+    "topico": "literatura-imagem",
+    "papel": "secundária",
+    "justificativa": "A metáfora espacial traduz uma crise de identidade.",
+    "principalGlobal": "portugues-imagens",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-39",
+    "ano": 2024,
+    "numero": 39,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "proposta17A": "literatura-fala",
+    "topico": "literatura-fala",
+    "papel": "secundária",
+    "justificativa": "Interpretar o conflito entre padrão histórico e fala representada.",
+    "principalGlobal": "portugues-norma",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-42",
+    "ano": 2024,
+    "numero": 42,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "proposta17A": "literatura-generos",
+    "topico": "literatura-generos",
+    "papel": "secundária",
+    "justificativa": "Distinguir expressão poética e formatos de carta e receita.",
+    "principalGlobal": "portugues-generos",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-6",
+    "ano": 2025,
+    "numero": 6,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "proposta17A": "literatura-cronica",
+    "topico": null,
+    "papel": "somente Português",
+    "justificativa": "O uso social do bilhete é o objeto, embora a crônica seja o suporte.",
+    "principalGlobal": "portugues-generos",
+    "elegivelLiteratura": false,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-7",
+    "ano": 2025,
+    "numero": 7,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "proposta17A": "literatura-cronica",
+    "topico": "literatura-cronica",
+    "papel": "secundária",
+    "justificativa": "A experiência pessoal sustenta a identificação da crônica.",
+    "principalGlobal": "portugues-memoria",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-11",
+    "ano": 2025,
+    "numero": 11,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "proposta17A": "literatura-regional",
+    "topico": "literatura-regional",
+    "papel": "principal",
+    "justificativa": "Reconhecer idealização romântica do papel feminino.",
+    "principalGlobal": "literatura-regional",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-16",
+    "ano": 2025,
+    "numero": 16,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "proposta17A": "literatura-simbolo",
+    "topico": "literatura-simbolo",
+    "papel": "principal",
+    "justificativa": "Relacionar conflito amoroso e estética simbolista.",
+    "principalGlobal": "literatura-simbolo",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-21",
+    "ano": 2025,
+    "numero": 21,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "proposta17A": "literatura-figuras",
+    "topico": "literatura-figuras",
+    "papel": "principal",
+    "justificativa": "Analisar a reiteração do medo como expressão de incerteza.",
+    "principalGlobal": "literatura-figuras",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-28",
+    "ano": 2025,
+    "numero": 28,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "proposta17A": "literatura-eu",
+    "topico": "literatura-eu",
+    "papel": "principal",
+    "justificativa": "Interpretar a recusa lírica da perda.",
+    "principalGlobal": "literatura-eu",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-29",
+    "ano": 2025,
+    "numero": 29,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "proposta17A": "literatura-memoria",
+    "topico": "literatura-sociedade",
+    "papel": "principal",
+    "justificativa": "Relacionar a representação da terra à permanência de privilégios. A permanência do legado escravista se inscreve na imagem da terra.",
+    "principalGlobal": "literatura-sociedade",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-32",
+    "ano": 2025,
+    "numero": 32,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "proposta17A": "literatura-massa",
+    "topico": "literatura-massa",
+    "papel": "secundária",
+    "justificativa": "A limitação espacial do suporte condiciona a escrita.",
+    "principalGlobal": "portugues-suporte",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-37",
+    "ano": 2025,
+    "numero": 37,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "proposta17A": "literatura-dialogo",
+    "topico": "literatura-dialogo",
+    "papel": "secundária",
+    "justificativa": "A alusão ao mito reorganiza a leitura entre textos. O efeito depende de confrontar o modelo mítico e sua atualização.",
+    "principalGlobal": "portugues-intertexto",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-40",
+    "ano": 2025,
+    "numero": 40,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "proposta17A": "literatura-ironia",
+    "topico": "literatura-ironia",
+    "papel": "principal",
+    "justificativa": "Reconhecer a construção narrativa do escárnio.",
+    "principalGlobal": "literatura-ironia",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-9",
+    "ano": 2026,
+    "numero": 9,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "proposta17A": "literatura-sociedade",
+    "topico": "literatura-sociedade",
+    "papel": "principal",
+    "justificativa": "Identificar relações de sujeição na representação das mulheres.",
+    "principalGlobal": "literatura-sociedade",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-10",
+    "ano": 2026,
+    "numero": 10,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "proposta17A": "literatura-trinta",
+    "topico": "literatura-trinta",
+    "papel": "principal",
+    "justificativa": "Relacionar a subserviência rural ao romance de 1930.",
+    "principalGlobal": "literatura-trinta",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-11",
+    "ano": 2026,
+    "numero": 11,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "proposta17A": "literatura-fala",
+    "topico": null,
+    "papel": "somente Português",
+    "justificativa": "O item pede reconhecer uma variante regional, não sua recriação estética.",
+    "principalGlobal": "portugues-variacao",
+    "elegivelLiteratura": false,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-12",
+    "ano": 2026,
+    "numero": 12,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "proposta17A": "literatura-tempo",
+    "topico": "literatura-tempo",
+    "papel": "secundária",
+    "justificativa": "O aspecto habitual do imperfeito sustenta a memória.",
+    "principalGlobal": "portugues-verbos",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-13",
+    "ano": 2026,
+    "numero": 13,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "proposta17A": "literatura-regiao",
+    "topico": "literatura-regiao",
+    "papel": "principal",
+    "justificativa": "Relacionar a construção estética à fala da coletividade.",
+    "principalGlobal": "literatura-regiao",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-19",
+    "ano": 2026,
+    "numero": 19,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "proposta17A": "literatura-parodia",
+    "topico": "literatura-parodia",
+    "papel": "secundária",
+    "justificativa": "Reconhecer a transformação de um gênero jurídico em crítica.",
+    "principalGlobal": "portugues-intertexto",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-20",
+    "ano": 2026,
+    "numero": 20,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "proposta17A": "literatura-recepcao",
+    "topico": "literatura-recepcao",
+    "papel": "secundária",
+    "justificativa": "Relacionar as perspectivas de escrita e recepção.",
+    "principalGlobal": "portugues-comparacao",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-25",
+    "ano": 2026,
+    "numero": 25,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "proposta17A": "literatura-imagem",
+    "topico": "literatura-imagem",
+    "papel": "principal",
+    "justificativa": "Interpretar a transfiguração poética da floresta.",
+    "principalGlobal": "literatura-imagem",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-28",
+    "ano": 2026,
+    "numero": 28,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "proposta17A": "literatura-eu",
+    "topico": "literatura-eu",
+    "papel": "principal",
+    "justificativa": "Interpretar soberania na construção do eu lírico.",
+    "principalGlobal": "literatura-eu",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-29",
+    "ano": 2026,
+    "numero": 29,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "proposta17A": "literatura-resistencia",
+    "topico": "literatura-resistencia",
+    "papel": "principal",
+    "justificativa": "Relacionar simbolismo e repressão na década de 1970.",
+    "principalGlobal": "literatura-resistencia",
+    "elegivelLiteratura": true,
+    "revisao": "editorial automatizada"
+  }
+]

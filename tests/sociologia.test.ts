@@ -71,14 +71,14 @@ test('distingue a fila 15A, a prática por disciplina e a união sem duplicaçõ
   const banco = montarBanco(catalogo)
   const consultar = (disciplinas: string[], secundarios = true) =>
     filtrar(banco, { disciplinas, secundarios }).map(q => q.id)
-  const anteriores = new Set(consultar(banco.disciplinas.map(d => d.id).filter(id => id !== 'sociologia' && id !== 'portugues')))
+  const anteriores = new Set(consultar(banco.disciplinas.map(d => d.id).filter(id => id !== 'sociologia' && id !== 'portugues' && id !== 'literatura')))
   const principais = consultar(['sociologia'], false)
   const todos = consultar(['sociologia'])
   assert.equal(anteriores.size, 613)
   assert.equal(principais.length, 29)
   assert.equal(todos.length, 52)
   assert.equal(todos.filter(id => anteriores.has(id)).length, 23)
-  assert.deepEqual(new Set([...anteriores, ...todos, ...consultar(['portugues'])]), new Set(banco.questoes.map(q => q.id)))
+  assert.deepEqual(new Set([...anteriores, ...todos, ...consultar(['portugues']), ...consultar(['literatura'])]), new Set(banco.questoes.map(q => q.id)))
   assert.equal(new Set(fila.map(q => q.id)).size, 59)
   assert.equal(fila.filter(q => q.elegivelGlobal).length, 25)
   for (const q of fila) {
