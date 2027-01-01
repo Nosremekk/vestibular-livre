@@ -1,0 +1,482 @@
+[
+  {
+    "objeto": "enem-2026-lc-1-1",
+    "descricao": "modos de organização da composição textual",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 1"
+    },
+    "literatura": "S",
+    "portugues": "C",
+    "acrescenta": false,
+    "motivo": " Reconstruir uma passagem omitida e testar a moral sugerida. Reconstruir a cadeia de escolhas que sustenta o conflito."
+  },
+  {
+    "objeto": "enem-2026-lc-1-2",
+    "descricao": "atividades de produção escrita e de leitura de textos gerados nas diferentes esferas sociais - públicas e privadas",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 2"
+    },
+    "literatura": "S",
+    "portugues": "C",
+    "acrescenta": false,
+    "motivo": " Mostrar como o relato cotidiano muda ao circular em livro. Avaliar como a distância temporal transforma o relato de si. Interpretar mudanças de uma narrativa entre versões."
+  },
+  {
+    "objeto": "enem-2026-lc-2-1",
+    "descricao": "performance corporal e identidades juvenis",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 1"
+    },
+    "literatura": "–",
+    "portugues": "–",
+    "acrescenta": false,
+    "motivo": "Identidade corporal juvenil pertence ao estudo das práticas corporais. Um texto sobre isso não basta."
+  },
+  {
+    "objeto": "enem-2026-lc-2-2",
+    "descricao": "possibilidades de vivência crítica e emancipada do lazer",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 2"
+    },
+    "literatura": "–",
+    "portugues": "–",
+    "acrescenta": false,
+    "motivo": "Lazer pertence ao estudo das práticas corporais. Um texto sobre isso não basta."
+  },
+  {
+    "objeto": "enem-2026-lc-2-3",
+    "descricao": "mitos e verdades sobre os corpos masculino e feminino na sociedade atual",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 3"
+    },
+    "literatura": "–",
+    "portugues": "–",
+    "acrescenta": false,
+    "motivo": "Estereótipos corporais pertence ao estudo das práticas corporais. Um texto sobre isso não basta."
+  },
+  {
+    "objeto": "enem-2026-lc-2-4",
+    "descricao": "exercício físico e saúde",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 4"
+    },
+    "literatura": "–",
+    "portugues": "–",
+    "acrescenta": false,
+    "motivo": "Saúde física pertence ao estudo das práticas corporais. Um texto sobre isso não basta."
+  },
+  {
+    "objeto": "enem-2026-lc-2-5",
+    "descricao": "o corpo e a expressão artística e cultural",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 5"
+    },
+    "literatura": "–",
+    "portugues": "–",
+    "acrescenta": false,
+    "motivo": "Expressão corporal pertence ao estudo das práticas corporais. Um texto sobre isso não basta."
+  },
+  {
+    "objeto": "enem-2026-lc-2-6",
+    "descricao": "o corpo no mundo dos símbolos e como produção da cultura",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 6"
+    },
+    "literatura": "–",
+    "portugues": "–",
+    "acrescenta": false,
+    "motivo": "Corpo simbólico pertence ao estudo das práticas corporais. Um texto sobre isso não basta."
+  },
+  {
+    "objeto": "enem-2026-lc-2-7",
+    "descricao": "práticas corporais e autonomia",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 7"
+    },
+    "literatura": "–",
+    "portugues": "–",
+    "acrescenta": false,
+    "motivo": "Autonomia corporal pertence ao estudo das práticas corporais. Um texto sobre isso não basta."
+  },
+  {
+    "objeto": "enem-2026-lc-2-8",
+    "descricao": "condicionamentos e esforços físicos",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 8"
+    },
+    "literatura": "–",
+    "portugues": "–",
+    "acrescenta": false,
+    "motivo": "Esforço pertence ao estudo das práticas corporais. Um texto sobre isso não basta."
+  },
+  {
+    "objeto": "enem-2026-lc-2-9",
+    "descricao": "o esporte",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 9"
+    },
+    "literatura": "–",
+    "portugues": "–",
+    "acrescenta": false,
+    "motivo": "Esporte pertence ao estudo das práticas corporais. Um texto sobre isso não basta."
+  },
+  {
+    "objeto": "enem-2026-lc-2-10",
+    "descricao": "a dança",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 10"
+    },
+    "literatura": "–",
+    "portugues": "–",
+    "acrescenta": false,
+    "motivo": "Dança como prática pertence ao estudo das práticas corporais. Um texto sobre isso não basta."
+  },
+  {
+    "objeto": "enem-2026-lc-2-11",
+    "descricao": "as lutas",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 11"
+    },
+    "literatura": "–",
+    "portugues": "–",
+    "acrescenta": false,
+    "motivo": "Lutas pertence ao estudo das práticas corporais. Um texto sobre isso não basta."
+  },
+  {
+    "objeto": "enem-2026-lc-2-12",
+    "descricao": "os jogos",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 12"
+    },
+    "literatura": "–",
+    "portugues": "–",
+    "acrescenta": false,
+    "motivo": "Jogos pertence ao estudo das práticas corporais. Um texto sobre isso não basta."
+  },
+  {
+    "objeto": "enem-2026-lc-2-13",
+    "descricao": "as brincadeiras",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 13"
+    },
+    "literatura": "–",
+    "portugues": "–",
+    "acrescenta": false,
+    "motivo": "Brincadeiras pertence ao estudo das práticas corporais. Um texto sobre isso não basta."
+  },
+  {
+    "objeto": "enem-2026-lc-3-1",
+    "descricao": "Artes Visuais: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "literatura": "A",
+    "portugues": "S",
+    "acrescenta": false,
+    "motivo": "Apoio à comparação visual, sem estudar a composição plástica isolada."
+  },
+  {
+    "objeto": "enem-2026-lc-3-2",
+    "descricao": "Teatro: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade, as fontes de criação",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 2"
+    },
+    "literatura": "S",
+    "portugues": "A",
+    "acrescenta": true,
+    "motivo": " Inferir uma decisão de encenação e o efeito cômico ou trágico. Ler a tensão entre norma social e gesto cênico."
+  },
+  {
+    "objeto": "enem-2026-lc-3-3",
+    "descricao": "Música: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade, as fontes de criação",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 3"
+    },
+    "literatura": "S",
+    "portugues": "A",
+    "acrescenta": true,
+    "motivo": " Demonstrar como retornos sonoros organizam a leitura. Examinar como a interpretação musical reorganiza a voz poética."
+  },
+  {
+    "objeto": "enem-2026-lc-3-4",
+    "descricao": "Dança: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade, as fontes de criação",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 4"
+    },
+    "literatura": "S",
+    "portugues": "A",
+    "acrescenta": true,
+    "motivo": " Comparar o ritmo verbal à organização corporal em uma transposição para dança."
+  },
+  {
+    "objeto": "enem-2026-lc-3-5",
+    "descricao": "Conteúdos estruturantes das linguagens artísticas (Artes Visuais, Dança, Música, Teatro), elaborados a partir de suas estruturas morfológicas e sintáticas",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 5"
+    },
+    "literatura": "S",
+    "portugues": "A",
+    "acrescenta": true,
+    "motivo": " Comparar percursos de leitura e intervenção do leitor."
+  },
+  {
+    "objeto": "enem-2026-lc-3-6",
+    "descricao": "inclusão, diversidade e multiculturalidade: a valorização da pluralidade expressada nas produções estéticas e artísticas das minorias sociais e dos portadores de necessidades especiais educacionais",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 6"
+    },
+    "literatura": "S",
+    "portugues": "A",
+    "acrescenta": true,
+    "motivo": " Interpretar a cidade a partir da posição de quem narra. Contrastar perspectiva de pertencimento e representação externa."
+  },
+  {
+    "objeto": "enem-2026-lc-4-1",
+    "descricao": "produção literária e processo social",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 1"
+    },
+    "literatura": "C",
+    "portugues": "A",
+    "acrescenta": true,
+    "motivo": " Relacionar escolhas de voz a um conflito histórico. Analisar o conflito entre autonomia e contrato social. Reconhecer a agência das personagens escravizadas pelo relato de origem. Relacionar o deslocamento das personagens às relações de trabalho. Relacionar silêncios e fragmentação ao contexto autoritário. Relacionar experiência individual e construção coletiva em Evaristo."
+  },
+  {
+    "objeto": "enem-2026-lc-4-2",
+    "descricao": "processos de formação literária e de formação nacional",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 2"
+    },
+    "literatura": "C",
+    "portugues": "A",
+    "acrescenta": true,
+    "motivo": " Identificar interesses coloniais no recorte da paisagem. Reconhecer como a situação missionária orienta o diálogo. Confrontar representação da guerra e legitimação colonial. Explicar como a paisagem produz pertencimento. Contrastar o herói nacional com a pluralidade indígena. Comparar reivindicação de voz e representação por terceiros."
+  },
+  {
+    "objeto": "enem-2026-lc-4-3",
+    "descricao": "produção de textos literários, sua recepção e a constituição do patrimônio literário nacional",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 3"
+    },
+    "literatura": "C",
+    "portugues": "A",
+    "acrescenta": true,
+    "motivo": " Distinguir leitor previsto e recepção histórica por marcas de interlocução. Comparar as condições de publicação e reconhecimento de duas obras. Relacionar o evento paulista a processos anteriores e regionais. Comparar distribuição alternativa e circulação editorial. Comparar barreiras de publicação e estratégias de voz desde o século XIX."
+  },
+  {
+    "objeto": "enem-2026-lc-4-4",
+    "descricao": "relações entre a dialética cosmopolitismo/localismo e a produção literária nacional",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 4"
+    },
+    "literatura": "C",
+    "portugues": "A",
+    "acrescenta": true,
+    "motivo": " Contrastar paisagem idealizada e sociedade mineradora. Examinar a seleção de práticas locais para o público nacional. Explicar a inversão da dependência cultural pela paródia. Comparar quem pode narrar a experiência do deslocamento."
+  },
+  {
+    "objeto": "enem-2026-lc-4-5",
+    "descricao": "elementos de continuidade e ruptura entre os diversos momentos da literatura brasileira",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 5"
+    },
+    "literatura": "C",
+    "portugues": "A",
+    "acrescenta": true,
+    "motivo": " Identificar o texto retomado e a alteração de perspectiva. Comparar o efeito de imitar um estilo e transformar um modelo. Comparar aparência de virtude e motivação social. Comparar a sugestão sonora com a descrição plástica. Comparar crítica urbana e representação do interior. Relacionar disciplina formal e voz social no poema."
+  },
+  {
+    "objeto": "enem-2026-lc-4-6",
+    "descricao": "associações entre concepções artísticas e procedimentos de construção do texto literário em seus gêneros (épico/narrativo, lírico e dramático) e formas diversas",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 6"
+    },
+    "literatura": "C",
+    "portugues": "S",
+    "acrescenta": false,
+    "motivo": " Justificar o modo dominante em um texto híbrido. Investigar quem a narrativa heroica inclui na comunidade. Comparar a articulação de episódios e conflitos. Inferir a posição da voz pelos pronomes e imagens. Relacionar divisão estrófica e mudança de pensamento. Comparar pausa sintática e limite do verso na leitura em voz alta. Comparar idealização e autoironia na mesma voz. Verificar como a precisão formal produz uma imagem. Comparar a construção lírica da perda e do desejo. Distinguir circulação impressa e desafio oral por marcas compositivas."
+  },
+  {
+    "objeto": "enem-2026-lc-4-7",
+    "descricao": "articulações entre os recursos expressivos e estruturais do texto literário e o processo social relacionado ao momento de sua produção",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 7"
+    },
+    "literatura": "C",
+    "portugues": "S",
+    "acrescenta": false,
+    "motivo": " Associar tensões entre devoção e desejo à organização verbal. Reconstruir a passagem do exemplo à exortação. Interpretar a construção de um auditório contra a escravidão. Mostrar como desvios e apelos ao leitor induzem cumplicidade. Identificar como a linguagem naturaliza hierarquias raciais e sociais. Relacionar uma imagem cotidiana à tensão coletiva."
+  },
+  {
+    "objeto": "enem-2026-lc-4-8",
+    "descricao": "representação literária: natureza, função, organização e estrutura do texto literário",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 8"
+    },
+    "literatura": "C",
+    "portugues": "A",
+    "acrescenta": true,
+    "motivo": " Comparar uma descrição informativa e uma literária pelo trabalho com a forma. Explicar a coerência interna de uma situação impossível. Inferir traços de uma personagem pelas relações com o espaço. Explicar como a obra encena a própria escrita. Relacionar imagens recorrentes à transformação do tema. Localizar a mudança de percepção e suas consequências formais. Examinar a instabilidade entre memória e ficção."
+  },
+  {
+    "objeto": "enem-2026-lc-4-9",
+    "descricao": "relações entre literatura, outras artes e outros saberes",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 9"
+    },
+    "literatura": "C",
+    "portugues": "S",
+    "acrescenta": false,
+    "motivo": " Distinguir justaposição cubista e associação surrealista na escrita. Comparar focalização verbal e enquadramento de uma cena adaptada."
+  },
+  {
+    "objeto": "enem-2026-lc-5-1",
+    "descricao": "organização da macroestrutura semântica e a articulação entre idéias e proposições (relações lógicosemânticas)",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 5, segmento 1"
+    },
+    "literatura": "S",
+    "portugues": "C",
+    "acrescenta": false,
+    "motivo": " Reordenar eventos e explicar o efeito da montagem."
+  },
+  {
+    "objeto": "enem-2026-lc-6-1",
+    "descricao": "formas de apresentação de diferentes pontos de vista",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 1"
+    },
+    "literatura": "S",
+    "portugues": "C",
+    "acrescenta": false,
+    "motivo": " Separar quem fala de quem percebe e delimitar o acesso às consciências. Confrontar a versão narrada com dois indícios que a desestabilizam."
+  },
+  {
+    "objeto": "enem-2026-lc-6-2",
+    "descricao": "organização e progressão textual",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 2"
+    },
+    "literatura": "A",
+    "portugues": "C",
+    "acrescenta": false,
+    "motivo": "Progressão textual é base de Português."
+  },
+  {
+    "objeto": "enem-2026-lc-6-3",
+    "descricao": "papéis sociais e comunicativos dos interlocutores, relação entre usos e propósitos comunicativos, função sociocomunicativa do gênero, aspectos da dimensão espaçotemporal em que se produz o texto",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 3"
+    },
+    "literatura": "S",
+    "portugues": "C",
+    "acrescenta": false,
+    "motivo": " Atribuir avaliações distintas ao narrador e à personagem pela dicção."
+  },
+  {
+    "objeto": "enem-2026-lc-7-1",
+    "descricao": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "literatura": "S",
+    "portugues": "C",
+    "acrescenta": false,
+    "motivo": " Reconstruir o movimento do pensamento por quebras sintáticas. Inferir o alvo da avaliação confrontando enunciado e contexto. Reconhecer o trabalho formal na aparente espontaneidade. Interpretar uma invenção lexical na perspectiva do narrador."
+  },
+  {
+    "objeto": "enem-2026-lc-7-2",
+    "descricao": "uso dos recursos linguísticos em processo de coesão textual: elementos de articulação das sequências dos textos ou à construção da micro estrutura do texto",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 2"
+    },
+    "literatura": "S",
+    "portugues": "C",
+    "acrescenta": false,
+    "motivo": " Reescrever em ordem direta e medir perdas de ritmo e ênfase."
+  },
+  {
+    "objeto": "enem-2026-lc-8-1",
+    "descricao": "o texto literário típico da cultura de massa: o suporte textual em gêneros digitais",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 1"
+    },
+    "literatura": "C",
+    "portugues": "S",
+    "acrescenta": false,
+    "motivo": " Analisar como a circulação comercial transforma a leitura da obra."
+  },
+  {
+    "objeto": "enem-2026-lc-8-2",
+    "descricao": "a caracterização dos interlocutores na comunicação tecnológica",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 2"
+    },
+    "literatura": "A",
+    "portugues": "C",
+    "acrescenta": false,
+    "motivo": "Perfil do interlocutor digital não caracteriza por si a ficção."
+  },
+  {
+    "objeto": "enem-2026-lc-8-3",
+    "descricao": "os recursos linguísticos e os gêneros digitais",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 3"
+    },
+    "literatura": "S",
+    "portugues": "C",
+    "acrescenta": false,
+    "motivo": " Comparar ordem de leitura em rede e brevidade impressa."
+  },
+  {
+    "objeto": "enem-2026-lc-8-4",
+    "descricao": "a função social das novas tecnologias",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 4"
+    },
+    "literatura": "A",
+    "portugues": "S",
+    "acrescenta": false,
+    "motivo": "Impacto social das redes contextualiza a circulação."
+  }
+]

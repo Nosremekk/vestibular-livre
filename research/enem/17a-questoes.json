@@ -1,0 +1,6603 @@
+[
+  {
+    "id": "enem-2022-regular-dia1-azul-6",
+    "ano": 2022,
+    "numero": 6,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A metáfora coloquial diminui a distância com o leitor.",
+    "principal": "portugues-registro",
+    "secundarios": [
+      "portugues-imagens"
+    ],
+    "habilidadeInterpretativa": "H26",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-7",
+    "ano": 2022,
+    "numero": 7,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A defesa da adoção distingue as abordagens do abandono.",
+    "principal": "portugues-comparacao",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H22",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-8",
+    "ano": 2022,
+    "numero": 8,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Inferir a formação cidadã como propósito do jogo.",
+    "principal": "portugues-interacao",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H23",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-9",
+    "ano": 2022,
+    "numero": 9,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A culpa projetada sobre o motorista sustenta o apelo.",
+    "principal": "portugues-campanha",
+    "secundarios": [
+      "portugues-persuasao"
+    ],
+    "habilidadeInterpretativa": "H21",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-10",
+    "ano": 2022,
+    "numero": 10,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "artes"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A circulação digital dificulta proteger a criação.",
+    "principal": "portugues-impacto",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H28",
+    "ambiguidade": "Rever a fronteira com artes",
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-11",
+    "ano": 2022,
+    "numero": 11,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Reconhecer a barreira de aprendizagem imposta pelo novo código.",
+    "principal": "portugues-digital",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H29",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-12",
+    "ano": 2022,
+    "numero": 12,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "O contexto torna desproporcional a exigência de padrão.",
+    "principal": "portugues-norma",
+    "secundarios": [
+      "portugues-registro"
+    ],
+    "habilidadeInterpretativa": "H27",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-13",
+    "ano": 2022,
+    "numero": 13,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Os dados de uso contestam a ideia de acesso universal.",
+    "principal": "portugues-acesso",
+    "secundarios": [
+      "portugues-tese"
+    ],
+    "habilidadeInterpretativa": "H30",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-14",
+    "ano": 2022,
+    "numero": 14,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A escolha de termos incorpora juízos sociais.",
+    "principal": "portugues-sentido",
+    "secundarios": [
+      "portugues-preconceito"
+    ],
+    "habilidadeInterpretativa": "H22",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-15",
+    "ano": 2022,
+    "numero": 15,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A adaptação do gênero ao post divulga uma iniciativa.",
+    "principal": "portugues-redes",
+    "secundarios": [
+      "portugues-generos"
+    ],
+    "habilidadeInterpretativa": "H23",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-16",
+    "ano": 2022,
+    "numero": 16,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A avaliação do filme distingue resenha de sinopse.",
+    "principal": "portugues-opiniao",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H22",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-17",
+    "ano": 2022,
+    "numero": 17,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A metáfora rompe a expectativa de definição de verbete.",
+    "principal": "portugues-imagens",
+    "secundarios": [
+      "portugues-generos"
+    ],
+    "habilidadeInterpretativa": "H15",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-imagem",
+    "criterioLiteratura": "Relacionar imagens recorrentes à transformação do tema. Símbolo não tem sentido universal fixo.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-18",
+    "ano": 2022,
+    "numero": 18,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "O arranjo de segmentos nominais e verbais organiza a passagem.",
+    "principal": "portugues-oracao",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H18",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-19",
+    "ano": 2022,
+    "numero": 19,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Interpretar violência esportiva como expressão social.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-20",
+    "ano": 2022,
+    "numero": 20,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Reconhecer barreiras de acesso à prática física.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-21",
+    "ano": 2022,
+    "numero": 21,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Relacionar crítica da hipocrisia ao contexto oitocentista.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-firmina",
+    "criterioLiteratura": "Reconhecer a agência das personagens escravizadas pelo relato de origem. Distinguir voz ficcional de documento oral.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-22",
+    "ano": 2022,
+    "numero": 22,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A difusão de saber aproxima os projetos acessíveis.",
+    "principal": "portugues-comparacao",
+    "secundarios": [
+      "portugues-acesso"
+    ],
+    "habilidadeInterpretativa": "H22",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-23",
+    "ano": 2022,
+    "numero": 23,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "O olhar remete à interioridade da personagem.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-personagem",
+    "criterioLiteratura": "Inferir traços de uma personagem pelas relações com o espaço. O meio não determina toda conduta.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-24",
+    "ano": 2022,
+    "numero": 24,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "O uso rebuscado contrasta com uma compra rotineira.",
+    "principal": "portugues-registro",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H26",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-25",
+    "ano": 2022,
+    "numero": 25,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "O desempenho da skatista questiona papéis de gênero.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-26",
+    "ano": 2022,
+    "numero": 26,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Localizar a expressão da subjetividade entre recursos poéticos.",
+    "principal": "portugues-funcoes",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H19",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-cancao",
+    "criterioLiteratura": "Examinar como a interpretação musical reorganiza a voz poética. Não separar letra e execução sem justificar.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-27",
+    "ano": 2022,
+    "numero": 27,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Inferir a intenção de rever estereótipos de gênero.",
+    "principal": "portugues-campanha",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H21",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-28",
+    "ano": 2022,
+    "numero": 28,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A retomada da língua liga memória e resistência coletiva.",
+    "principal": "portugues-patrimonio",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H20",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-29",
+    "ano": 2022,
+    "numero": 29,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "O contraste entre ingenuidade e cálculo constrói a ironia.",
+    "principal": "portugues-ironia",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H22",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-ironia",
+    "criterioLiteratura": "Inferir o alvo da avaliação confrontando enunciado e contexto. Humor nem sempre é sátira.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-30",
+    "ano": 2022,
+    "numero": 30,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Relacionar julgamento das personagens ao cientificismo.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-naturalismo",
+    "criterioLiteratura": "Identificar como a linguagem naturaliza hierarquias raciais e sociais. Racismo científico é ideologia histórica refutada.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-31",
+    "ano": 2022,
+    "numero": 31,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Associar o drama dos retirantes ao romance de 1930.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-trinta",
+    "criterioLiteratura": "Relacionar o deslocamento das personagens às relações de trabalho. Evitar explicação só climática.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-32",
+    "ano": 2022,
+    "numero": 32,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "As orientações variam conforme a faixa etária.",
+    "principal": "portugues-injuncao",
+    "secundarios": [
+      "portugues-interacao"
+    ],
+    "habilidadeInterpretativa": "H23",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-33",
+    "ano": 2022,
+    "numero": 33,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A enumeração mobiliza a forma do inventário.",
+    "principal": "portugues-generos",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H23",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-generos",
+    "criterioLiteratura": "Justificar o modo dominante em um texto híbrido. Poesia e verso não são equivalentes.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-34",
+    "ano": 2022,
+    "numero": 34,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "A reinvenção dos espaços caracteriza práticas de aventura.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-35",
+    "ano": 2022,
+    "numero": 35,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Identificar a discussão metalinguística da brevidade da crônica.",
+    "principal": "portugues-memoria",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H22",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-meta",
+    "criterioLiteratura": "Explicar como a obra encena a própria escrita. Menção a livros não basta.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-36",
+    "ano": 2022,
+    "numero": 36,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A notícia combina informação e conscientização.",
+    "principal": "portugues-jornalismo",
+    "secundarios": [
+      "portugues-funcoes"
+    ],
+    "habilidadeInterpretativa": "H22",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-37",
+    "ano": 2022,
+    "numero": 37,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Inferir o ideal de felicidade subjacente à positividade tóxica.",
+    "principal": "portugues-inferencias",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H23",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-38",
+    "ano": 2022,
+    "numero": 38,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Distinguir a deformação maneirista da figura humana.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-39",
+    "ano": 2022,
+    "numero": 39,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Relacionar forma minimalista e uso do espaço.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-40",
+    "ano": 2022,
+    "numero": 40,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Reconhecer o afeto na construção lírica do luto.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-eu",
+    "criterioLiteratura": "Inferir a posição da voz pelos pronomes e imagens. Não converter o poema em confissão biográfica.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-41",
+    "ano": 2022,
+    "numero": 41,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Identificar a atitude ambivalente perante comportamentos coletivos.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-ironia",
+    "criterioLiteratura": "Inferir o alvo da avaliação confrontando enunciado e contexto. Humor nem sempre é sátira.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-42",
+    "ano": 2022,
+    "numero": 42,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "O contraste entre a idade do destinatário e a intimação produz crítica.",
+    "principal": "portugues-ironia",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H22",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-43",
+    "ano": 2022,
+    "numero": 43,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        19
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Analisar o tratamento anedótico da violência narrada.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-cronica",
+    "criterioLiteratura": "Mostrar como o relato cotidiano muda ao circular em livro. Cronista e persona podem divergir.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-44",
+    "ano": 2022,
+    "numero": 44,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        19
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Comparar as operações estéticas das duas instalações.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2022-regular-dia1-azul-45",
+    "ano": 2022,
+    "numero": 45,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2022-regular-dia1-azul-prova",
+      "paginas": [
+        19
+      ]
+    },
+    "chave": {
+      "documento": "enem-2022-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Relacionar matrizes musicais e invenção do manguebeat.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-6",
+    "ano": 2023,
+    "numero": 6,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Interpretar o valor da cooperação olímpica.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-7",
+    "ano": 2023,
+    "numero": 7,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Analisar marcas narrativas das violências racial e de gênero.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-negra",
+    "criterioLiteratura": "Comparar reivindicação de voz e representação por terceiros. Reconhecer também o trabalho formal.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-8",
+    "ano": 2023,
+    "numero": 8,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A crença numa língua ideal sustenta a discriminação.",
+    "principal": "portugues-preconceito",
+    "secundarios": [
+      "portugues-norma"
+    ],
+    "habilidadeInterpretativa": "H26",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-9",
+    "ano": 2023,
+    "numero": 9,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Relacionar circulação da informação à disponibilidade histórica de meios.",
+    "principal": "portugues-impacto",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H28",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-10",
+    "ano": 2023,
+    "numero": 10,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Reconhecer padrões de escrita de contas automatizadas.",
+    "principal": "portugues-fontes",
+    "secundarios": [
+      "portugues-digital"
+    ],
+    "habilidadeInterpretativa": "H4",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-11",
+    "ano": 2023,
+    "numero": 11,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Inferir a finalidade de sensibilização pelo modo de argumentar.",
+    "principal": "portugues-persuasao",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H24",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-12",
+    "ano": 2023,
+    "numero": 12,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Situar a descrição impressionista na renovação do romance urbano.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-imagem",
+    "criterioLiteratura": "Relacionar imagens recorrentes à transformação do tema. Símbolo não tem sentido universal fixo.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-13",
+    "ano": 2023,
+    "numero": 13,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Identificar a atitude lírica diante do desejo.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-eu",
+    "criterioLiteratura": "Inferir a posição da voz pelos pronomes e imagens. Não converter o poema em confissão biográfica.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-14",
+    "ano": 2023,
+    "numero": 14,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "O modo de narrar oralmente explica a atração pela novela.",
+    "principal": "portugues-prosodia",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H25",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-oral",
+    "criterioLiteratura": "Interpretar mudanças de uma narrativa entre versões. Variação não é corrupção do original.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-15",
+    "ano": 2023,
+    "numero": 15,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Relacionar perda documental e memória coletiva.",
+    "principal": "portugues-patrimonio",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H20",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-16",
+    "ano": 2023,
+    "numero": 16,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Identificar variação em Libras sem reduzi-la ao português.",
+    "principal": "portugues-variacao",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H25",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-17",
+    "ano": 2023,
+    "numero": 17,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A função gráfica dos colchetes sinaliza o projeto da revista.",
+    "principal": "portugues-marcas",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H22",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-18",
+    "ano": 2023,
+    "numero": 18,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Aproximar canções pela percepção da sobrecarga informativa.",
+    "principal": "portugues-comparacao",
+    "secundarios": [
+      "portugues-impacto"
+    ],
+    "habilidadeInterpretativa": "H22",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-cancao",
+    "criterioLiteratura": "Examinar como a interpretação musical reorganiza a voz poética. Não separar letra e execução sem justificar.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-19",
+    "ano": 2023,
+    "numero": 19,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Citação e números reforçam a posição defendida.",
+    "principal": "portugues-evidencia",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H24",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-20",
+    "ano": 2023,
+    "numero": 20,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Inferir a crítica à barreira criada pela linguagem especializada.",
+    "principal": "portugues-registro",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H26",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-21",
+    "ano": 2023,
+    "numero": 21,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A pesquisa lexical regional facilita a comunicação médica.",
+    "principal": "portugues-variacao",
+    "secundarios": [
+      "portugues-registro"
+    ],
+    "habilidadeInterpretativa": "H25",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-22",
+    "ano": 2023,
+    "numero": 22,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Associar transmissão oral e ancestralidade africana.",
+    "principal": "portugues-patrimonio",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H20",
+    "ambiguidade": null,
+    "papelLiteratura": "reexaminar como secundária",
+    "propostaLiteratura": "literatura-oral",
+    "criterioLiteratura": "Examinar a função narrativa da cantiga em Ponciá Vicêncio sem perder o foco patrimonial.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-23",
+    "ano": 2023,
+    "numero": 23,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Explicar a imagem da mulher confrontando duas representações.",
+    "principal": "portugues-comparacao",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H22",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-24",
+    "ano": 2023,
+    "numero": 24,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A denúncia é a ação pretendida pelo anúncio.",
+    "principal": "portugues-campanha",
+    "secundarios": [
+      "portugues-persuasao"
+    ],
+    "habilidadeInterpretativa": "H21",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-25",
+    "ano": 2023,
+    "numero": 25,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A lavoura oferece uma imagem do trabalho com a palavra.",
+    "principal": "portugues-imagens",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H15",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-meta",
+    "criterioLiteratura": "Explicar como a obra encena a própria escrita. Menção a livros não basta.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-26",
+    "ano": 2023,
+    "numero": 26,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Analisar a antecipação literária do apagamento da escravidão.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-recepcao",
+    "criterioLiteratura": "Distinguir leitor previsto e recepção histórica por marcas de interlocução. Autor empírico não controla todas as leituras.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-27",
+    "ano": 2023,
+    "numero": 27,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A recorrência do indefinido universaliza a experiência.",
+    "principal": "portugues-repeticao",
+    "secundarios": [
+      "portugues-progressao"
+    ],
+    "habilidadeInterpretativa": "H18",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O romance fornece suporte, mas o quantificador indefinido resolve a questão.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-28",
+    "ano": 2023,
+    "numero": 28,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Relacionar expressão emotiva e dificuldade de comunicar.",
+    "principal": "portugues-funcoes",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H19",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-eu",
+    "criterioLiteratura": "Inferir a posição da voz pelos pronomes e imagens. Não converter o poema em confissão biográfica.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-29",
+    "ano": 2023,
+    "numero": 29,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A oposição de imagens gera desconcerto na retomada histórica.",
+    "principal": "portugues-contraste",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H1",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-parodia",
+    "criterioLiteratura": "Comparar o efeito de imitar um estilo e transformar um modelo. Paródia não exige riso.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-30",
+    "ano": 2023,
+    "numero": 30,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Reconhecer a representação do medo político na década de 1970.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-resistencia",
+    "criterioLiteratura": "Relacionar silêncios e fragmentação ao contexto autoritário. Distinguir testemunho e invenção.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-31",
+    "ano": 2023,
+    "numero": 31,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Distinguir tradição lírica e banalização contemporânea.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-dialogo",
+    "criterioLiteratura": "Identificar o texto retomado e a alteração de perspectiva. Tema comum não prova influência.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-32",
+    "ano": 2023,
+    "numero": 32,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Identificar o diálogo entre repertórios musicais.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-33",
+    "ano": 2023,
+    "numero": 33,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Situar a condenação de uma estética pelo regime.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-34",
+    "ano": 2023,
+    "numero": 34,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Identificar a reelaboração cênica de práticas religiosas.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-35",
+    "ano": 2023,
+    "numero": 35,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Avaliar condições de difusão do esporte eletrônico.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-36",
+    "ano": 2023,
+    "numero": 36,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Analisar a ressignificação cultural pelo Marabaixo.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-37",
+    "ano": 2023,
+    "numero": 37,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "artes"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A plataforma amplia a visibilidade da obra além das fronteiras.",
+    "principal": "portugues-impacto",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H28",
+    "ambiguidade": "Rever a fronteira com artes",
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "Visibilidade da obra na plataforma é efeito social da tecnologia.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-38",
+    "ano": 2023,
+    "numero": 38,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Interpretar o encontro do rap com a criação indígena.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-39",
+    "ano": 2023,
+    "numero": 39,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A mobilização por petição influencia a revisão do dicionário.",
+    "principal": "portugues-participacao",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H23",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-40",
+    "ano": 2023,
+    "numero": 40,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Reconhecer limites da inclusão no esporte.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-41",
+    "ano": 2023,
+    "numero": 41,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Relacionar desempenho e saúde emocional no esporte.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-42",
+    "ano": 2023,
+    "numero": 42,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Interpretar a desigualdade de acesso ao lazer corporal.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-43",
+    "ano": 2023,
+    "numero": 43,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A metáfora caracteriza a homenagem pública.",
+    "principal": "portugues-imagens",
+    "secundarios": [
+      "portugues-debate"
+    ],
+    "habilidadeInterpretativa": "H15",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-44",
+    "ano": 2023,
+    "numero": 44,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Identificar benefícios divulgados pela campanha de saúde.",
+    "principal": "portugues-campanha",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H21",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2023-regular-dia1-azul-45",
+    "ano": 2023,
+    "numero": 45,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2023-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2023-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "O destinatário coletivo da carta orienta o alerta sobre envelhecimento.",
+    "principal": "portugues-participacao",
+    "secundarios": [
+      "portugues-interacao"
+    ],
+    "habilidadeInterpretativa": "H23",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-6",
+    "ano": 2024,
+    "numero": 6,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Reconhecer a valorização do repertório amazônico.",
+    "principal": "portugues-variacao",
+    "secundarios": [
+      "portugues-patrimonio"
+    ],
+    "habilidadeInterpretativa": "H25",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-7",
+    "ano": 2024,
+    "numero": 7,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A síntese biográfica evidencia as trajetórias de atletas.",
+    "principal": "portugues-memoria",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H22",
+    "ambiguidade": "Rever a fronteira com educacao-fisica",
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-8",
+    "ano": 2024,
+    "numero": 8,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Analisar transformações culturais de instrumentos musicais.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-9",
+    "ano": 2024,
+    "numero": 9,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Associar pressões competitivas e saúde mental.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-10",
+    "ano": 2024,
+    "numero": 10,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "O podcast amplia a circulação de conhecimento.",
+    "principal": "portugues-acesso",
+    "secundarios": [
+      "portugues-debate"
+    ],
+    "habilidadeInterpretativa": "H30",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-11",
+    "ano": 2024,
+    "numero": 11,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        6
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "O vocabulário especializado identifica o grupo profissional.",
+    "principal": "portugues-variacao",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H25",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-12",
+    "ano": 2024,
+    "numero": 12,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A identidade coletiva explica a conservação da língua.",
+    "principal": "portugues-patrimonio",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H20",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-13",
+    "ano": 2024,
+    "numero": 13,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "O predomínio informativo orienta a exposição sobre pobreza menstrual.",
+    "principal": "portugues-funcoes",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H19",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-14",
+    "ano": 2024,
+    "numero": 14,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Reconhecer a diversidade constitutiva do português brasileiro.",
+    "principal": "portugues-variacao",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H25",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-15",
+    "ano": 2024,
+    "numero": 15,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A mediação tecnológica permite atendimento antes inacessível.",
+    "principal": "portugues-impacto",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H28",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-16",
+    "ano": 2024,
+    "numero": 16,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Interpretar as experiências pessoais na criação afro-brasileira.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-17",
+    "ano": 2024,
+    "numero": 17,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "O dado ao final sustenta a conclusão sobre alcance digital.",
+    "principal": "portugues-evidencia",
+    "secundarios": [
+      "portugues-progressao"
+    ],
+    "habilidadeInterpretativa": "H24",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-18",
+    "ano": 2024,
+    "numero": 18,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "pendente"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Delimitar se determinantes sociais da saúde ou estratégia de leitura são centrais.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": "Delimitar se determinantes sociais da saúde ou estratégia de leitura são centrais",
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O comando pede os determinantes sociais da pandemia em divulgação jornalística. Manter em revisão fora de Literatura.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-19",
+    "ano": 2024,
+    "numero": 19,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Relacionar a voz narrativa à exploração após a abolição.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-sociedade",
+    "criterioLiteratura": "Relacionar escolhas de voz a um conflito histórico. A ficção não documenta transparentemente a realidade.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-20",
+    "ano": 2024,
+    "numero": 20,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A reiteração mantém a unidade temática da crônica.",
+    "principal": "portugues-progressao",
+    "secundarios": [
+      "portugues-repeticao"
+    ],
+    "habilidadeInterpretativa": "H18",
+    "ambiguidade": null,
+    "papelLiteratura": "reexaminar como secundária",
+    "propostaLiteratura": "literatura-cronica",
+    "criterioLiteratura": "Verificar se o retorno do motivo organiza a perspectiva da cronista além da coesão.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-21",
+    "ano": 2024,
+    "numero": 21,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Interpretar a arte plumária em seu contexto ritual.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-22",
+    "ano": 2024,
+    "numero": 22,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Reconhecer a tematização da própria palavra na canção.",
+    "principal": "portugues-funcoes",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H19",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-meta",
+    "criterioLiteratura": "Explicar como a obra encena a própria escrita. Menção a livros não basta.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-23",
+    "ano": 2024,
+    "numero": 23,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A adversativa introduz ressalva numa avaliação favorável.",
+    "principal": "portugues-operadores",
+    "secundarios": [
+      "portugues-opiniao"
+    ],
+    "habilidadeInterpretativa": "H18",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-24",
+    "ano": 2024,
+    "numero": 24,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A discussão contrapõe preciosismo e uso situado.",
+    "principal": "portugues-registro",
+    "secundarios": [
+      "portugues-norma"
+    ],
+    "habilidadeInterpretativa": "H26",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-25",
+    "ano": 2024,
+    "numero": 25,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Reconhecer a representação impressionista da luz.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-26",
+    "ano": 2024,
+    "numero": 26,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Identificar assimetria de gênero nas lutas escolares.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-27",
+    "ano": 2024,
+    "numero": 27,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A avaliação subjetiva aproxima autora e leitor.",
+    "principal": "portugues-modalizacao",
+    "secundarios": [
+      "portugues-persuasao"
+    ],
+    "habilidadeInterpretativa": "H22",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-28",
+    "ano": 2024,
+    "numero": 28,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Interpretar a apropriação de uma narrativa machadiana.",
+    "principal": "portugues-intertexto",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H16",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-adaptacao",
+    "criterioLiteratura": "Comparar focalização verbal e enquadramento de uma cena adaptada. Fidelidade literal não mede o efeito estético.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-29",
+    "ano": 2024,
+    "numero": 29,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Reconstruir as representações de parentesco pela perspectiva narrativa.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-auto",
+    "criterioLiteratura": "Examinar a instabilidade entre memória e ficção. Coincidência nominal não decide o gênero.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-30",
+    "ano": 2024,
+    "numero": 30,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Confrontar as duas teses sobre a arte desestabilizadora.",
+    "principal": "portugues-comparacao",
+    "secundarios": [
+      "portugues-tese"
+    ],
+    "habilidadeInterpretativa": "H22",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-recepcao",
+    "criterioLiteratura": "Distinguir leitor previsto e recepção histórica por marcas de interlocução. Autor empírico não controla todas as leituras.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-31",
+    "ano": 2024,
+    "numero": 31,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Relacionar ironia narrativa e alienação da elite.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-machado",
+    "criterioLiteratura": "Mostrar como desvios e apelos ao leitor induzem cumplicidade. Não resolver ambiguidades do romance por biografia.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-32",
+    "ano": 2024,
+    "numero": 32,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Reconhecer a construção lírica de um vínculo afetivo.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-eu",
+    "criterioLiteratura": "Inferir a posição da voz pelos pronomes e imagens. Não converter o poema em confissão biográfica.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-33",
+    "ano": 2024,
+    "numero": 33,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A imagem reorienta o sentido de desapego para a doação.",
+    "principal": "portugues-campanha",
+    "secundarios": [
+      "portugues-signos"
+    ],
+    "habilidadeInterpretativa": "H21",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-34",
+    "ano": 2024,
+    "numero": 34,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A ferramenta facilita o registro de línguas indígenas.",
+    "principal": "portugues-acesso",
+    "secundarios": [
+      "portugues-patrimonio"
+    ],
+    "habilidadeInterpretativa": "H30",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-35",
+    "ano": 2024,
+    "numero": 35,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Situar a tensão entre casamento e patrimônio no romantismo.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-urbano",
+    "criterioLiteratura": "Analisar o conflito entre autonomia e contrato social. Nem toda personagem confirma a norma.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-36",
+    "ano": 2024,
+    "numero": 36,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Comparar permanências estéticas nas esculturas.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-37",
+    "ano": 2024,
+    "numero": 37,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A retomada de canções confere força ao apelo.",
+    "principal": "portugues-intertexto",
+    "secundarios": [
+      "portugues-persuasao"
+    ],
+    "habilidadeInterpretativa": "H16",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "Versos retomados como recurso de persuasão. O objetivo é discursivo.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-38",
+    "ano": 2024,
+    "numero": 38,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A metáfora espacial traduz uma crise de identidade.",
+    "principal": "portugues-imagens",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H15",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-imagem",
+    "criterioLiteratura": "Relacionar imagens recorrentes à transformação do tema. Símbolo não tem sentido universal fixo.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-39",
+    "ano": 2024,
+    "numero": 39,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Interpretar o conflito entre padrão histórico e fala representada.",
+    "principal": "portugues-norma",
+    "secundarios": [
+      "portugues-variacao"
+    ],
+    "habilidadeInterpretativa": "H27",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-fala",
+    "criterioLiteratura": "Reconhecer o trabalho formal na aparente espontaneidade. A escrita recria a fala.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-40",
+    "ano": 2024,
+    "numero": 40,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Relacionar ritual competitivo e práticas esportivas.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-41",
+    "ano": 2024,
+    "numero": 41,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Localizar os sinais apresentados como alerta preventivo.",
+    "principal": "portugues-campanha",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H21",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-42",
+    "ano": 2024,
+    "numero": 42,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Distinguir expressão poética e formatos de carta e receita.",
+    "principal": "portugues-generos",
+    "secundarios": [
+      "portugues-funcoes"
+    ],
+    "habilidadeInterpretativa": "H23",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-generos",
+    "criterioLiteratura": "Justificar o modo dominante em um texto híbrido. Poesia e verso não são equivalentes.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-43",
+    "ano": 2024,
+    "numero": 43,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Interpretar o acaso como procedimento de criação.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-44",
+    "ano": 2024,
+    "numero": 44,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Examinar a transformação histórica do esporte.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2024-regular-dia1-azul-45",
+    "ano": 2024,
+    "numero": 45,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2024-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2024-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A leitura de memes permite identificar manipulação informativa.",
+    "principal": "portugues-fontes",
+    "secundarios": [
+      "portugues-redes"
+    ],
+    "habilidadeInterpretativa": "H4",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-6",
+    "ano": 2025,
+    "numero": 6,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true,
+    "estado": "classificada",
+    "justificativa": "Reconhecer usos sociais diversos do bilhete na crônica.",
+    "principal": "portugues-generos",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H23",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-cronica",
+    "criterioLiteratura": "Mostrar como o relato cotidiano muda ao circular em livro. Cronista e persona podem divergir.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-7",
+    "ano": 2025,
+    "numero": 7,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true,
+    "estado": "classificada",
+    "justificativa": "A experiência pessoal sustenta a identificação da crônica.",
+    "principal": "portugues-memoria",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H22",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-cronica",
+    "criterioLiteratura": "Mostrar como o relato cotidiano muda ao circular em livro. Cronista e persona podem divergir.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-8",
+    "ano": 2025,
+    "numero": 8,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true,
+    "estado": "classificada",
+    "justificativa": "A variedade tipográfica representa a escrita digital.",
+    "principal": "portugues-visual",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H1",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-9",
+    "ano": 2025,
+    "numero": 9,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true,
+    "estado": "classificada",
+    "justificativa": "A autora defende coexistência de tecnologias de escrita.",
+    "principal": "portugues-tese",
+    "secundarios": [
+      "portugues-impacto"
+    ],
+    "habilidadeInterpretativa": "H24",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-10",
+    "ano": 2025,
+    "numero": 10,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true,
+    "estado": "classificada",
+    "justificativa": "A substituição de termos sintetiza a posição da autora.",
+    "principal": "portugues-lexical",
+    "secundarios": [
+      "portugues-tese"
+    ],
+    "habilidadeInterpretativa": "H18",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-11",
+    "ano": 2025,
+    "numero": 11,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Reconhecer idealização romântica do papel feminino.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-regional",
+    "criterioLiteratura": "Examinar a seleção de práticas locais para o público nacional. Região narrada não é retrato integral.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-12",
+    "ano": 2025,
+    "numero": 12,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Analisar a inclusão pelo incentivo ao parasurf.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-13",
+    "ano": 2025,
+    "numero": 13,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A situação do gênero justifica a escolha do padrão.",
+    "principal": "portugues-norma",
+    "secundarios": [
+      "portugues-generos"
+    ],
+    "habilidadeInterpretativa": "H27",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-14",
+    "ano": 2025,
+    "numero": 14,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "O argumento associa leitura e transformação pessoal.",
+    "principal": "portugues-campanha",
+    "secundarios": [
+      "portugues-signos"
+    ],
+    "habilidadeInterpretativa": "H21",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-15",
+    "ano": 2025,
+    "numero": 15,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Avaliar a afirmação identitária construída pelo artista.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-16",
+    "ano": 2025,
+    "numero": 16,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Relacionar conflito amoroso e estética simbolista.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-simbolo",
+    "criterioLiteratura": "Comparar a sugestão sonora com a descrição plástica. Escolas coexistem e partilham recursos.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-17",
+    "ano": 2025,
+    "numero": 17,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A retomada de um termo modifica o sentido dos fatos.",
+    "principal": "portugues-progressao",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H18",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-18",
+    "ano": 2025,
+    "numero": 18,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Examinar visibilidade midiática do futebol feminino.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-19",
+    "ano": 2025,
+    "numero": 19,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Interpretar a defesa do cuidado emocional pelas atletas.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-20",
+    "ano": 2025,
+    "numero": 20,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "O registro de falares preserva memória linguística.",
+    "principal": "portugues-patrimonio",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H20",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-21",
+    "ano": 2025,
+    "numero": 21,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Analisar a reiteração do medo como expressão de incerteza.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-figuras",
+    "criterioLiteratura": "Reescrever em ordem direta e medir perdas de ritmo e ênfase. Repetição pode estruturar o poema.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-22",
+    "ano": 2025,
+    "numero": 22,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Reconhecer a transformação artística da matéria local.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-23",
+    "ano": 2025,
+    "numero": 23,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Interpretar as referências à violência colonial na obra.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-24",
+    "ano": 2025,
+    "numero": 24,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A projeção de futuros profissionais mobiliza o público.",
+    "principal": "portugues-campanha",
+    "secundarios": [
+      "portugues-persuasao"
+    ],
+    "habilidadeInterpretativa": "H21",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-25",
+    "ano": 2025,
+    "numero": 25,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A repetição de fórmulas automatizadas produz humor.",
+    "principal": "portugues-ironia",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H22",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-26",
+    "ano": 2025,
+    "numero": 26,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "As denominações do prato evidenciam diferenças regionais.",
+    "principal": "portugues-variacao",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H25",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-27",
+    "ano": 2025,
+    "numero": 27,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Distinguir luta e briga pela finalidade da prática.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-28",
+    "ano": 2025,
+    "numero": 28,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Interpretar a recusa lírica da perda.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-eu",
+    "criterioLiteratura": "Inferir a posição da voz pelos pronomes e imagens. Não converter o poema em confissão biográfica.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-29",
+    "ano": 2025,
+    "numero": 29,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Relacionar a representação da terra à permanência de privilégios.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-memoria",
+    "criterioLiteratura": "Avaliar como a distância temporal transforma o relato de si. Um diário também seleciona experiências.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-30",
+    "ano": 2025,
+    "numero": 30,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A definição situada preserva um uso culturalmente marcado.",
+    "principal": "portugues-patrimonio",
+    "secundarios": [
+      "portugues-sentido"
+    ],
+    "habilidadeInterpretativa": "H20",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-31",
+    "ano": 2025,
+    "numero": 31,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A polissemia de rede articula relações sociais e tecnologia.",
+    "principal": "portugues-ambiguidade",
+    "secundarios": [
+      "portugues-impacto"
+    ],
+    "habilidadeInterpretativa": "H1",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-32",
+    "ano": 2025,
+    "numero": 32,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A limitação espacial do suporte condiciona a escrita.",
+    "principal": "portugues-suporte",
+    "secundarios": [
+      "portugues-memoria"
+    ],
+    "habilidadeInterpretativa": "H29",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-massa",
+    "criterioLiteratura": "Analisar como a circulação comercial transforma a leitura da obra. Popularidade não define qualidade.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-33",
+    "ano": 2025,
+    "numero": 33,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Inferir a finalidade de mobilizar o setor educacional.",
+    "principal": "portugues-interacao",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H23",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-34",
+    "ano": 2025,
+    "numero": 34,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A capa destaca o trabalho com a forma do enunciado.",
+    "principal": "portugues-funcoes",
+    "secundarios": [
+      "portugues-ambiguidade"
+    ],
+    "habilidadeInterpretativa": "H19",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A capa explora a forma da mensagem. Função poética não basta para estabelecer leitura literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-35",
+    "ano": 2025,
+    "numero": 35,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A enumeração sustenta a tese de vigilância da aparência.",
+    "principal": "portugues-evidencia",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H24",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-36",
+    "ano": 2025,
+    "numero": 36,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Identificar o papel conversacional da repetição de daí.",
+    "principal": "portugues-turnos",
+    "secundarios": [
+      "portugues-conectores"
+    ],
+    "habilidadeInterpretativa": "H23",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-37",
+    "ano": 2025,
+    "numero": 37,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A alusão ao mito reorganiza a leitura entre textos.",
+    "principal": "portugues-intertexto",
+    "secundarios": [
+      "portugues-comparacao"
+    ],
+    "habilidadeInterpretativa": "H16",
+    "ambiguidade": null,
+    "papelLiteratura": "reexaminar como secundária",
+    "propostaLiteratura": "literatura-dialogo",
+    "criterioLiteratura": "Testar se a transformação do mito é indispensável ou apenas ilustra a relação entre os textos.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-38",
+    "ano": 2025,
+    "numero": 38,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Resolver a retomada possessiva pela cadeia de referentes.",
+    "principal": "portugues-referencia",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H18",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-39",
+    "ano": 2025,
+    "numero": 39,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Explicar a permanência do rádio em novos meios.",
+    "principal": "portugues-impacto",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H28",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-40",
+    "ano": 2025,
+    "numero": 40,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Reconhecer a construção narrativa do escárnio.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-ironia",
+    "criterioLiteratura": "Inferir o alvo da avaliação confrontando enunciado e contexto. Humor nem sempre é sátira.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-41",
+    "ano": 2025,
+    "numero": 41,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "pendente"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "A relação natureza e herança cultural exige delimitar a abordagem artística.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": "A relação natureza e herança cultural exige delimitar a abordagem artística",
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A herança cultural se materializa nos bancos indígenas. Investigar Artes, sem inferir tradição literária pela origem indígena.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-42",
+    "ano": 2025,
+    "numero": 42,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        18
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A reformulação de jargão jurídico amplia a compreensão.",
+    "principal": "portugues-registro",
+    "secundarios": [
+      "portugues-norma"
+    ],
+    "habilidadeInterpretativa": "H26",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-43",
+    "ano": 2025,
+    "numero": 43,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        19
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A reportagem evidencia o protagonismo feminino.",
+    "principal": "portugues-jornalismo",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H22",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-44",
+    "ano": 2025,
+    "numero": 44,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        19
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A enumeração de razões sustenta o incentivo à leitura.",
+    "principal": "portugues-evidencia",
+    "secundarios": [
+      "portugues-persuasao"
+    ],
+    "habilidadeInterpretativa": "H24",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2025-regular-dia1-azul-45",
+    "ano": 2025,
+    "numero": 45,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2025-regular-dia1-azul-prova",
+      "paginas": [
+        19
+      ]
+    },
+    "chave": {
+      "documento": "enem-2025-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "O texto verbal esclarece a expressão representada.",
+    "principal": "portugues-signos",
+    "secundarios": [
+      "portugues-visual"
+    ],
+    "habilidadeInterpretativa": "H1",
+    "ambiguidade": "Rever a fronteira com artes",
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-6",
+    "ano": 2026,
+    "numero": 6,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Reconhecer pluralidade corporal na dança contemporânea.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-7",
+    "ano": 2026,
+    "numero": 7,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Interpretar a mudança de função de objetos na obra.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-8",
+    "ano": 2026,
+    "numero": 8,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        5
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A publicação sobre línguas amazônicas valoriza diversidade.",
+    "principal": "portugues-patrimonio",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H20",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-9",
+    "ano": 2026,
+    "numero": 9,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true,
+    "estado": "pendente",
+    "justificativa": "Identificar relações de sujeição na representação das mulheres.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-sociedade",
+    "criterioLiteratura": "Relacionar escolhas de voz a um conflito histórico. A ficção não documenta transparentemente a realidade.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-10",
+    "ano": 2026,
+    "numero": 10,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true,
+    "estado": "pendente",
+    "justificativa": "Relacionar a subserviência rural ao romance de 1930.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-trinta",
+    "criterioLiteratura": "Relacionar o deslocamento das personagens às relações de trabalho. Evitar explicação só climática.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-11",
+    "ano": 2026,
+    "numero": 11,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true,
+    "estado": "classificada",
+    "justificativa": "Reconhecer regionalismos na fala ficcional.",
+    "principal": "portugues-variacao",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H25",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-fala",
+    "criterioLiteratura": "Reconhecer o trabalho formal na aparente espontaneidade. A escrita recria a fala.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-12",
+    "ano": 2026,
+    "numero": 12,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true,
+    "estado": "classificada",
+    "justificativa": "O aspecto habitual do imperfeito sustenta a memória.",
+    "principal": "portugues-verbos",
+    "secundarios": [
+      "portugues-memoria"
+    ],
+    "habilidadeInterpretativa": "H18",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-tempo",
+    "criterioLiteratura": "Reordenar eventos e explicar o efeito da montagem. Tempo vivido difere da ordem de exposição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-13",
+    "ano": 2026,
+    "numero": 13,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        6,
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": true,
+    "estado": "pendente",
+    "justificativa": "Relacionar a construção estética à fala da coletividade.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-regiao",
+    "criterioLiteratura": "Comparar quem pode narrar a experiência do deslocamento. Regionalismo não se limita ao Nordeste.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-14",
+    "ano": 2026,
+    "numero": 14,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Analisar a mediação econômica do futebol.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-15",
+    "ano": 2026,
+    "numero": 15,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        7
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Identificar a busca de adesão à petição ambiental.",
+    "principal": "portugues-participacao",
+    "secundarios": [
+      "portugues-persuasao"
+    ],
+    "habilidadeInterpretativa": "H23",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-16",
+    "ano": 2026,
+    "numero": 16,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Articular dados e imagens para inferir o argumento sobre incentivo cultural.",
+    "principal": "portugues-infografico",
+    "secundarios": [
+      "portugues-evidencia"
+    ],
+    "habilidadeInterpretativa": "H3",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-17",
+    "ano": 2026,
+    "numero": 17,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Reconhecer condições sociais da atividade física.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-18",
+    "ano": 2026,
+    "numero": 18,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        8
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "O adjetivo avaliativo caracteriza a resenha.",
+    "principal": "portugues-opiniao",
+    "secundarios": [
+      "portugues-modalizacao"
+    ],
+    "habilidadeInterpretativa": "H22",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-19",
+    "ano": 2026,
+    "numero": 19,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Reconhecer a transformação de um gênero jurídico em crítica.",
+    "principal": "portugues-intertexto",
+    "secundarios": [
+      "portugues-generos"
+    ],
+    "habilidadeInterpretativa": "H16",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-parodia",
+    "criterioLiteratura": "Comparar o efeito de imitar um estilo e transformar um modelo. Paródia não exige riso.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-20",
+    "ano": 2026,
+    "numero": 20,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues",
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Relacionar as perspectivas de escrita e recepção.",
+    "principal": "portugues-comparacao",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H22",
+    "ambiguidade": "Rever a fronteira com literatura",
+    "papelLiteratura": "secundária",
+    "propostaLiteratura": "literatura-recepcao",
+    "criterioLiteratura": "Distinguir leitor previsto e recepção histórica por marcas de interlocução. Autor empírico não controla todas as leituras.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-21",
+    "ano": 2026,
+    "numero": 21,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        9
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Identificar valorização da identidade pela fala regional.",
+    "principal": "portugues-patrimonio",
+    "secundarios": [
+      "portugues-variacao"
+    ],
+    "habilidadeInterpretativa": "H20",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-22",
+    "ano": 2026,
+    "numero": 22,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Relacionar referência e fixação de princípios no estatuto.",
+    "principal": "portugues-funcoes",
+    "secundarios": [
+      "portugues-injuncao"
+    ],
+    "habilidadeInterpretativa": "H19",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-23",
+    "ano": 2026,
+    "numero": 23,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A posição na quarta capa orienta o destaque de atributos da obra.",
+    "principal": "portugues-generos",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H23",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A posição do destaque na quarta capa orienta o leitor sem exigir análise da obra.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-24",
+    "ano": 2026,
+    "numero": 24,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        10
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Identificar a construção abstrata por camadas.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-25",
+    "ano": 2026,
+    "numero": 25,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Interpretar a transfiguração poética da floresta.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-imagem",
+    "criterioLiteratura": "Relacionar imagens recorrentes à transformação do tema. Símbolo não tem sentido universal fixo.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-26",
+    "ano": 2026,
+    "numero": 26,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Identificar a capacidade física requerida pela prática.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-27",
+    "ano": 2026,
+    "numero": 27,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        11
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Relacionar participação indígena e visibilidade artística.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-28",
+    "ano": 2026,
+    "numero": 28,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Interpretar soberania na construção do eu lírico.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-eu",
+    "criterioLiteratura": "Inferir a posição da voz pelos pronomes e imagens. Não converter o poema em confissão biográfica.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-29",
+    "ano": 2026,
+    "numero": 29,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "literatura"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Relacionar simbolismo e repressão na década de 1970.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "principal",
+    "propostaLiteratura": "literatura-resistencia",
+    "criterioLiteratura": "Relacionar silêncios e fragmentação ao contexto autoritário. Distinguir testemunho e invenção.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-30",
+    "ano": 2026,
+    "numero": 30,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        12
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "O sentido figurado expressa incerteza diante das consequências.",
+    "principal": "portugues-imagens",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H15",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-31",
+    "ano": 2026,
+    "numero": 31,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "O panorama social sustenta a tese de racismo estrutural.",
+    "principal": "portugues-evidencia",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H24",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-32",
+    "ano": 2026,
+    "numero": 32,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "As expectativas formais de evento acadêmico motivam estranhamento.",
+    "principal": "portugues-norma",
+    "secundarios": [
+      "portugues-registro"
+    ],
+    "habilidadeInterpretativa": "H27",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-33",
+    "ano": 2026,
+    "numero": 33,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        13
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Inferir a finalidade de alertar usuários sobre riscos.",
+    "principal": "portugues-interacao",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H23",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-34",
+    "ano": 2026,
+    "numero": 34,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Reconhecer a inovação na mediação do acompanhamento clínico.",
+    "principal": "portugues-impacto",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H28",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-35",
+    "ano": 2026,
+    "numero": 35,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Delimitar a defesa do equilíbrio no uso digital.",
+    "principal": "portugues-tese",
+    "secundarios": [
+      "portugues-impacto"
+    ],
+    "habilidadeInterpretativa": "H24",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-36",
+    "ano": 2026,
+    "numero": 36,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        14
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Inferir a finalidade de combater estigmas na fala.",
+    "principal": "portugues-campanha",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H21",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-37",
+    "ano": 2026,
+    "numero": 37,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "artes"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Comparar cenas infantis nas pinturas.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O procedimento artístico avaliado independe da construção verbal literária.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-38",
+    "ano": 2026,
+    "numero": 38,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        15
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A sequência interrogativa convida o leitor à reflexão.",
+    "principal": "portugues-atos",
+    "secundarios": [
+      "portugues-persuasao"
+    ],
+    "habilidadeInterpretativa": "H23",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-39",
+    "ano": 2026,
+    "numero": 39,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "A",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Integrar os códigos do alerta sobre velocidade.",
+    "principal": "portugues-campanha",
+    "secundarios": [
+      "portugues-signos"
+    ],
+    "habilidadeInterpretativa": "H21",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-40",
+    "ano": 2026,
+    "numero": 40,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "B",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Reconhecer padrões de linguagem na escrita automática.",
+    "principal": "portugues-digital",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H29",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-41",
+    "ano": 2026,
+    "numero": 41,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "C",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Relacionar a tecnologia televisiva à influência sobre os usuários.",
+    "principal": "portugues-impacto",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H28",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-42",
+    "ano": 2026,
+    "numero": 42,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        16
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "educacao-fisica"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "pendente",
+    "justificativa": "Situar obstáculos históricos à participação olímpica.",
+    "habilidadeInterpretativa": null,
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "O foco é uma prática corporal, sem análise estética do texto.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-43",
+    "ano": 2026,
+    "numero": 43,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Reconhecer marca lexical do português angolano.",
+    "principal": "portugues-variacao",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H25",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-44",
+    "ano": 2026,
+    "numero": 44,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "D",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Sem indicação automática, conferir diagramação no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "A meta internacional sustenta a discussão de desigualdade.",
+    "principal": "portugues-evidencia",
+    "secundarios": [],
+    "habilidadeInterpretativa": "H24",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  },
+  {
+    "id": "enem-2026-regular-dia1-azul-45",
+    "ano": 2026,
+    "numero": 45,
+    "idioma": null,
+    "fonte": {
+      "documento": "enem-2026-regular-dia1-azul-prova",
+      "paginas": [
+        17
+      ]
+    },
+    "chave": {
+      "documento": "enem-2026-regular-dia1-azul-gabarito",
+      "pagina": 1
+    },
+    "resposta": "E",
+    "situacao": "valida",
+    "disciplinas": [
+      "portugues"
+    ],
+    "imagem": "Consultar imagem no original",
+    "apoio": false,
+    "estado": "classificada",
+    "justificativa": "Inferir a inversão irônica entre máquina e comportamento humano.",
+    "principal": "portugues-quadrinhos",
+    "secundarios": [
+      "portugues-ironia"
+    ],
+    "habilidadeInterpretativa": "H21",
+    "ambiguidade": null,
+    "papelLiteratura": "sem proposta",
+    "propostaLiteratura": null,
+    "criterioLiteratura": "A operação de leitura indicada basta sem reconstruir poética, gênero literário ou tradição.",
+    "revisao17D": "pendente"
+  }
+]

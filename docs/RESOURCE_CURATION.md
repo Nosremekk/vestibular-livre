@@ -134,3 +134,7 @@ Na [curadoria 15C](../research/enem/15c-materiais.md), entrevistas e reportagens
 ## Leitura contextualizada
 
 Nas [decisões de Português](../research/enem/16c-decisoes.json), avaliar cada associação separadamente. Uma resolução pode ilustrar uma inferência sem constituir introdução. Procurar justificativas de descarte das alternativas, adequação de registro e efeitos das escolhas linguísticas. Conferir marcas temporais na descrição antes de dirigir a um capítulo. Preservar os títulos indexados no inventário e usar rótulos descritivos quando a forma original for incerta.
+
+### Literatura
+
+Para a 17B usar os esquemas separados de [aulas](../research/enem/17a-candidatas.schema.json) e [leituras](../research/enem/17a-leituras.schema.json). Exigir que o exemplo explique como um recurso produz sentido. Distinguir análise de resumo de enredo. Antes de sugerir leitura, registrar o acesso e as condições da edição, inclusive tradução e paratextos.

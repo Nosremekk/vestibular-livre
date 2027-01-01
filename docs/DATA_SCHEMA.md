@@ -163,3 +163,7 @@ Os [pareceres 15D](../research/enem/15d-questoes.json) usam `estado` e `principa
 ## Opção estrangeira
 
 Para o ENEM do primeiro dia, as posições 1 a 5 exigem o campo `idioma` e sufixo correspondente (`-ingles` ou `-espanhol`). A chave de gabarito referencia o ID completo. As demais posições mantêm o formato sem idioma. Um índice por ano e número perde uma das duas versões.
+
+### Pesquisa de Literatura
+
+Os arquivos 17A ficam fora do catálogo público. Em [tópicos](../research/enem/17a-topicos.json), objetos de complementos indicam afinidade, sem gerar associação de programa. Em [questões](../research/enem/17a-questoes.json), estado e principal são herdados da 16D. Usar papelLiteratura e propostaLiteratura para a fila de revisão, sem tratar esses campos como elegibilidade.
