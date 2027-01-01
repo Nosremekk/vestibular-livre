@@ -1,0 +1,3551 @@
+[
+  {
+    "id": "artes-funcoes",
+    "nome": "Funções da arte",
+    "disciplina": "artes",
+    "slug": "artes-funcoes",
+    "materiais": "pendentes",
+    "ordem": 1,
+    "eixo": {
+      "id": "artes-eixo-leitura",
+      "nome": "Experiência e interpretação",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Comparar usos rituais, políticos e estéticos de uma mesma forma a partir de função social, encomenda, fruição.",
+    "objetivo": "Comparar usos rituais, políticos e estéticos de uma mesma forma",
+    "conceitos": [
+      "função social",
+      "encomenda",
+      "fruição"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-5"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 5"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "Comparar usos rituais, políticos e estéticos de uma mesma forma. O uso muda com o público.",
+    "ambiguidades": [
+      "O uso muda com o público"
+    ],
+    "limite": "O uso muda com o público",
+    "interdisciplinaridade": [
+      "Filosofia — distinguir fruição e juízo"
+    ],
+    "buscas": [
+      "Funções da arte ENEM análise de obra",
+      "Funções da arte função social"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como comparar usos rituais, políticos e estéticos de uma mesma forma. Justificar com duas marcas formais e afastar uma leitura concorrente. O uso muda com o público.",
+    "reutilizacao": [
+      "filosofia-video-316868534a394435627855"
+    ]
+  },
+  {
+    "id": "artes-recepcao",
+    "nome": "Criação, circulação e recepção",
+    "disciplina": "artes",
+    "slug": "artes-recepcao",
+    "materiais": "pendentes",
+    "ordem": 2,
+    "eixo": {
+      "id": "artes-eixo-leitura",
+      "nome": "Experiência e interpretação",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Reconstituir como artista, instituição e público participam do sentido a partir de autoria, mediação, experiência estética.",
+    "objetivo": "Reconstituir como artista, instituição e público participam do sentido",
+    "conceitos": [
+      "autoria",
+      "mediação",
+      "experiência estética"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-5"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 5"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "Reconstituir como artista, instituição e público participam do sentido. Intenção não encerra a interpretação.",
+    "ambiguidades": [
+      "Intenção não encerra a interpretação"
+    ],
+    "limite": "Intenção não encerra a interpretação",
+    "interdisciplinaridade": [
+      "Filosofia — distinguir fruição e juízo"
+    ],
+    "buscas": [
+      "Criação, circulação e recepção ENEM análise de obra",
+      "Criação, circulação e recepção autoria"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como reconstituir como artista, instituição e público participam do sentido. Justificar com duas marcas formais e afastar uma leitura concorrente. Intenção não encerra a interpretação.",
+    "reutilizacao": [
+      "literatura-video-3867544946643175426c38"
+    ]
+  },
+  {
+    "id": "artes-leitura",
+    "nome": "Evidências visuais e contexto",
+    "disciplina": "artes",
+    "slug": "artes-leitura",
+    "materiais": "pendentes",
+    "ordem": 3,
+    "eixo": {
+      "id": "artes-eixo-leitura",
+      "nome": "Experiência e interpretação",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Testar hipóteses de leitura com duas marcas visuais e a legenda a partir de descrição, representação, símbolo.",
+    "objetivo": "Testar hipóteses de leitura com duas marcas visuais e a legenda",
+    "conceitos": [
+      "descrição",
+      "representação",
+      "símbolo"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12",
+      "H1"
+    ],
+    "competencias": [
+      "C1",
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Testar hipóteses de leitura com duas marcas visuais e a legenda. Legenda não substitui observação.",
+    "ambiguidades": [
+      "Legenda não substitui observação"
+    ],
+    "limite": "Legenda não substitui observação",
+    "interdisciplinaridade": [
+      "Filosofia — distinguir fruição e juízo"
+    ],
+    "buscas": [
+      "Evidências visuais e contexto ENEM análise de obra",
+      "Evidências visuais e contexto descrição"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como testar hipóteses de leitura com duas marcas visuais e a legenda. Justificar com duas marcas formais e afastar uma leitura concorrente. Legenda não substitui observação.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-comparar",
+    "nome": "Comparação de obras",
+    "disciplina": "artes",
+    "slug": "artes-comparar",
+    "materiais": "pendentes",
+    "ordem": 4,
+    "eixo": {
+      "id": "artes-eixo-leitura",
+      "nome": "Experiência e interpretação",
+      "disciplina": "artes"
+    },
+    "requisitos": [
+      "artes-leitura"
+    ],
+    "escopo": "Eliminar uma alternativa que descreve só uma das obras a partir de semelhança, contraste, comando.",
+    "objetivo": "Eliminar uma alternativa que descreve só uma das obras",
+    "conceitos": [
+      "semelhança",
+      "contraste",
+      "comando"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-5"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 5"
+    },
+    "habilidades": [
+      "H12",
+      "H22"
+    ],
+    "competencias": [
+      "C4",
+      "C7"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Eliminar uma alternativa que descreve só uma das obras. Mesmo tema admite soluções distintas.",
+    "ambiguidades": [
+      "Mesmo tema admite soluções distintas"
+    ],
+    "limite": "Mesmo tema admite soluções distintas",
+    "interdisciplinaridade": [
+      "Filosofia — distinguir fruição e juízo"
+    ],
+    "buscas": [
+      "Comparação de obras ENEM análise de obra",
+      "Comparação de obras semelhança"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como eliminar uma alternativa que descreve só uma das obras. Justificar com duas marcas formais e afastar uma leitura concorrente. Mesmo tema admite soluções distintas.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-linha",
+    "nome": "Linha, forma e ritmo visual",
+    "disciplina": "artes",
+    "slug": "artes-linha",
+    "materiais": "pendentes",
+    "ordem": 5,
+    "eixo": {
+      "id": "artes-eixo-forma",
+      "nome": "Composição visual",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Seguir o percurso do olhar em repetições e contrastes a partir de ponto, linha, plano, equilíbrio.",
+    "objetivo": "Seguir o percurso do olhar em repetições e contrastes",
+    "conceitos": [
+      "ponto",
+      "linha",
+      "plano",
+      "equilíbrio"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Seguir o percurso do olhar em repetições e contrastes. Simetria não garante repouso.",
+    "ambiguidades": [
+      "Simetria não garante repouso"
+    ],
+    "limite": "Simetria não garante repouso",
+    "interdisciplinaridade": [
+      "Português — composição multimodal"
+    ],
+    "buscas": [
+      "Linha, forma e ritmo visual ENEM análise de obra",
+      "Linha, forma e ritmo visual ponto"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como seguir o percurso do olhar em repetições e contrastes. Justificar com duas marcas formais e afastar uma leitura concorrente. Simetria não garante repouso.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-cor",
+    "nome": "Cor, luz e sombra",
+    "disciplina": "artes",
+    "slug": "artes-cor",
+    "materiais": "pendentes",
+    "ordem": 6,
+    "eixo": {
+      "id": "artes-eixo-forma",
+      "nome": "Composição visual",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar contraste cromático e iluminação à hierarquia visual a partir de saturação, valor, volume.",
+    "objetivo": "Relacionar contraste cromático e iluminação à hierarquia visual",
+    "conceitos": [
+      "saturação",
+      "valor",
+      "volume"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Relacionar contraste cromático e iluminação à hierarquia visual. Cor não tem significado universal.",
+    "ambiguidades": [
+      "Cor não tem significado universal"
+    ],
+    "limite": "Cor não tem significado universal",
+    "interdisciplinaridade": [
+      "Português — composição multimodal"
+    ],
+    "buscas": [
+      "Cor, luz e sombra ENEM análise de obra",
+      "Cor, luz e sombra saturação"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como relacionar contraste cromático e iluminação à hierarquia visual. Justificar com duas marcas formais e afastar uma leitura concorrente. Cor não tem significado universal.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-espaco",
+    "nome": "Perspectiva e composição espacial",
+    "disciplina": "artes",
+    "slug": "artes-espaco",
+    "materiais": "pendentes",
+    "ordem": 7,
+    "eixo": {
+      "id": "artes-eixo-forma",
+      "nome": "Composição visual",
+      "disciplina": "artes"
+    },
+    "requisitos": [
+      "artes-linha"
+    ],
+    "escopo": "Comparar profundidade sugerida e superfície plana a partir de escala, sobreposição, ponto de fuga.",
+    "objetivo": "Comparar profundidade sugerida e superfície plana",
+    "conceitos": [
+      "escala",
+      "sobreposição",
+      "ponto de fuga"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar profundidade sugerida e superfície plana. Planificação pode ser deliberada.",
+    "ambiguidades": [
+      "Planificação pode ser deliberada"
+    ],
+    "limite": "Planificação pode ser deliberada",
+    "interdisciplinaridade": [
+      "Português — composição multimodal"
+    ],
+    "buscas": [
+      "Perspectiva e composição espacial ENEM análise de obra",
+      "Perspectiva e composição espacial escala"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como comparar profundidade sugerida e superfície plana. Justificar com duas marcas formais e afastar uma leitura concorrente. Planificação pode ser deliberada.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-abstracao",
+    "nome": "Figuração e abstração",
+    "disciplina": "artes",
+    "slug": "artes-abstracao",
+    "materiais": "pendentes",
+    "ordem": 8,
+    "eixo": {
+      "id": "artes-eixo-forma",
+      "nome": "Composição visual",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Reconhecer a transformação do referente em camadas de formas a partir de geometria, gesto, textura.",
+    "objetivo": "Reconhecer a transformação do referente em camadas de formas",
+    "conceitos": [
+      "geometria",
+      "gesto",
+      "textura"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Reconhecer a transformação do referente em camadas de formas. Abstração pode partir de observação.",
+    "ambiguidades": [
+      "Abstração pode partir de observação"
+    ],
+    "limite": "Abstração pode partir de observação",
+    "interdisciplinaridade": [
+      "Português — composição multimodal"
+    ],
+    "buscas": [
+      "Figuração e abstração ENEM análise de obra",
+      "Figuração e abstração geometria"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como reconhecer a transformação do referente em camadas de formas. Justificar com duas marcas formais e afastar uma leitura concorrente. Abstração pode partir de observação.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-pintura",
+    "nome": "Desenho, pintura e colagem",
+    "disciplina": "artes",
+    "slug": "artes-pintura",
+    "materiais": "pendentes",
+    "ordem": 9,
+    "eixo": {
+      "id": "artes-eixo-meios",
+      "nome": "Técnicas e suportes",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Inferir gestos a partir de traços, pinceladas e recortes a partir de matéria, suporte, montagem.",
+    "objetivo": "Inferir gestos a partir de traços, pinceladas e recortes",
+    "conceitos": [
+      "matéria",
+      "suporte",
+      "montagem"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Inferir gestos a partir de traços, pinceladas e recortes. Reprodução altera textura e escala.",
+    "ambiguidades": [
+      "Reprodução altera textura e escala"
+    ],
+    "limite": "Reprodução altera textura e escala",
+    "interdisciplinaridade": [
+      "Geografia — espaço construído e paisagem"
+    ],
+    "buscas": [
+      "Desenho, pintura e colagem ENEM análise de obra",
+      "Desenho, pintura e colagem matéria"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como inferir gestos a partir de traços, pinceladas e recortes. Justificar com duas marcas formais e afastar uma leitura concorrente. Reprodução altera textura e escala.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-gravura",
+    "nome": "Gravura, cordel e ilustração",
+    "disciplina": "artes",
+    "slug": "artes-gravura",
+    "materiais": "pendentes",
+    "ordem": 10,
+    "eixo": {
+      "id": "artes-eixo-meios",
+      "nome": "Técnicas e suportes",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Comparar capa xilográfica e narrativa em versos a partir de matriz, impressão, circulação.",
+    "objetivo": "Comparar capa xilográfica e narrativa em versos",
+    "conceitos": [
+      "matriz",
+      "impressão",
+      "circulação"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-9"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 9"
+    },
+    "habilidades": [
+      "H16",
+      "H12"
+    ],
+    "competencias": [
+      "C4",
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar capa xilográfica e narrativa em versos. Imagem pode deslocar a leitura.",
+    "ambiguidades": [
+      "Imagem pode deslocar a leitura"
+    ],
+    "limite": "Imagem pode deslocar a leitura",
+    "interdisciplinaridade": [
+      "Geografia — espaço construído e paisagem"
+    ],
+    "buscas": [
+      "Gravura, cordel e ilustração ENEM análise de obra",
+      "Gravura, cordel e ilustração matriz"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como comparar capa xilográfica e narrativa em versos. Justificar com duas marcas formais e afastar uma leitura concorrente. Imagem pode deslocar a leitura.",
+    "reutilizacao": [
+      "literatura-video-51336d55536f45536d3530"
+    ]
+  },
+  {
+    "id": "artes-escultura",
+    "nome": "Escultura e espaço",
+    "disciplina": "artes",
+    "slug": "artes-escultura",
+    "materiais": "pendentes",
+    "ordem": 11,
+    "eixo": {
+      "id": "artes-eixo-meios",
+      "nome": "Técnicas e suportes",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Analisar como vazios e volumes mudam com o ponto de vista a partir de relevo, escala, percurso.",
+    "objetivo": "Analisar como vazios e volumes mudam com o ponto de vista",
+    "conceitos": [
+      "relevo",
+      "escala",
+      "percurso"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Analisar como vazios e volumes mudam com o ponto de vista. Fotografia mostra um ângulo.",
+    "ambiguidades": [
+      "Fotografia mostra um ângulo"
+    ],
+    "limite": "Fotografia mostra um ângulo",
+    "interdisciplinaridade": [
+      "Geografia — espaço construído e paisagem"
+    ],
+    "buscas": [
+      "Escultura e espaço ENEM análise de obra",
+      "Escultura e espaço relevo"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como analisar como vazios e volumes mudam com o ponto de vista. Justificar com duas marcas formais e afastar uma leitura concorrente. Fotografia mostra um ângulo.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-arquitetura",
+    "nome": "Arquitetura e cidade",
+    "disciplina": "artes",
+    "slug": "artes-arquitetura",
+    "materiais": "pendentes",
+    "ordem": 12,
+    "eixo": {
+      "id": "artes-eixo-meios",
+      "nome": "Técnicas e suportes",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar estrutura, luz e circulação ao uso coletivo a partir de planta, fachada, espaço público.",
+    "objetivo": "Relacionar estrutura, luz e circulação ao uso coletivo",
+    "conceitos": [
+      "planta",
+      "fachada",
+      "espaço público"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Relacionar estrutura, luz e circulação ao uso coletivo. Monumentalidade não prova acesso.",
+    "ambiguidades": [
+      "Monumentalidade não prova acesso"
+    ],
+    "limite": "Monumentalidade não prova acesso",
+    "interdisciplinaridade": [
+      "Geografia — espaço construído e paisagem"
+    ],
+    "buscas": [
+      "Arquitetura e cidade ENEM análise de obra",
+      "Arquitetura e cidade planta"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como relacionar estrutura, luz e circulação ao uso coletivo. Justificar com duas marcas formais e afastar uma leitura concorrente. Monumentalidade não prova acesso.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-foto",
+    "nome": "Fotografia e ponto de vista",
+    "disciplina": "artes",
+    "slug": "artes-foto",
+    "materiais": "pendentes",
+    "ordem": 13,
+    "eixo": {
+      "id": "artes-eixo-meios",
+      "nome": "Técnicas e suportes",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Detectar escolhas no registro documental a partir de recorte, instante, série.",
+    "objetivo": "Detectar escolhas no registro documental",
+    "conceitos": [
+      "recorte",
+      "instante",
+      "série"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Detectar escolhas no registro documental. Registro também constrói perspectiva.",
+    "ambiguidades": [
+      "Registro também constrói perspectiva"
+    ],
+    "limite": "Registro também constrói perspectiva",
+    "interdisciplinaridade": [
+      "Geografia — espaço construído e paisagem"
+    ],
+    "buscas": [
+      "Fotografia e ponto de vista ENEM análise de obra",
+      "Fotografia e ponto de vista recorte"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como detectar escolhas no registro documental. Justificar com duas marcas formais e afastar uma leitura concorrente. Registro também constrói perspectiva.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-design",
+    "nome": "Design, cartaz e publicidade",
+    "disciplina": "artes",
+    "slug": "artes-design",
+    "materiais": "pendentes",
+    "ordem": 14,
+    "eixo": {
+      "id": "artes-eixo-meios",
+      "nome": "Técnicas e suportes",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar a apropriação de um texto literário na cultura de massa a partir de tipografia, suporte, citação.",
+    "objetivo": "Interpretar a apropriação de um texto literário na cultura de massa",
+    "conceitos": [
+      "tipografia",
+      "suporte",
+      "citação"
+    ],
+    "objetos": [
+      "enem-2026-lc-8-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 1"
+    },
+    "habilidades": [
+      "H29",
+      "H12",
+      "H21"
+    ],
+    "competencias": [
+      "C4",
+      "C7",
+      "C9"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Interpretar a apropriação de um texto literário na cultura de massa. Propósito persuasivo não explica toda a composição.",
+    "ambiguidades": [
+      "Propósito persuasivo não explica toda a composição"
+    ],
+    "limite": "Propósito persuasivo não explica toda a composição",
+    "interdisciplinaridade": [
+      "Geografia — espaço construído e paisagem"
+    ],
+    "buscas": [
+      "Design, cartaz e publicidade ENEM análise de obra",
+      "Design, cartaz e publicidade tipografia"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como interpretar a apropriação de um texto literário na cultura de massa. Justificar com duas marcas formais e afastar uma leitura concorrente. Propósito persuasivo não explica toda a composição.",
+    "reutilizacao": [
+      "portugues-video-7849552d666f7232647945"
+    ]
+  },
+  {
+    "id": "artes-rupestre",
+    "nome": "Registros rupestres brasileiros",
+    "disciplina": "artes",
+    "slug": "artes-rupestre",
+    "materiais": "pendentes",
+    "ordem": 15,
+    "eixo": {
+      "id": "artes-eixo-historia",
+      "nome": "Imagens em perspectiva histórica",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Comparar figuras e suportes em sítios arqueológicos a partir de pigmento, rocha, cena.",
+    "objetivo": "Comparar figuras e suportes em sítios arqueológicos",
+    "conceitos": [
+      "pigmento",
+      "rocha",
+      "cena"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar figuras e suportes em sítios arqueológicos. Evitar atribuir ritual sem evidência.",
+    "ambiguidades": [
+      "Evitar atribuir ritual sem evidência"
+    ],
+    "limite": "Evitar atribuir ritual sem evidência",
+    "interdisciplinaridade": [
+      "História — instituições e encomendas"
+    ],
+    "buscas": [
+      "Registros rupestres brasileiros ENEM análise de obra",
+      "Registros rupestres brasileiros pigmento"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como comparar figuras e suportes em sítios arqueológicos. Justificar com duas marcas formais e afastar uma leitura concorrente. Evitar atribuir ritual sem evidência.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-sagrado",
+    "nome": "Imagem e poder na Antiguidade e no medievo",
+    "disciplina": "artes",
+    "slug": "artes-sagrado",
+    "materiais": "pendentes",
+    "ordem": 16,
+    "eixo": {
+      "id": "artes-eixo-historia",
+      "nome": "Imagens em perspectiva histórica",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Contrastar convenções de autoridade em escultura e mosaico a partir de frontalidade, escala hierárquica.",
+    "objetivo": "Contrastar convenções de autoridade em escultura e mosaico",
+    "conceitos": [
+      "frontalidade",
+      "escala hierárquica"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "complementar",
+    "justificativa": "Contrastar convenções de autoridade em escultura e mosaico. Evitar uma linha de progresso técnico.",
+    "ambiguidades": [
+      "Evitar uma linha de progresso técnico"
+    ],
+    "limite": "Evitar uma linha de progresso técnico",
+    "interdisciplinaridade": [
+      "História — instituições e encomendas"
+    ],
+    "buscas": [
+      "Imagem e poder na Antiguidade e no medievo ENEM análise de obra",
+      "Imagem e poder na Antiguidade e no medievo frontalidade"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como contrastar convenções de autoridade em escultura e mosaico. Justificar com duas marcas formais e afastar uma leitura concorrente. Evitar uma linha de progresso técnico.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-renascimento",
+    "nome": "Renascimento e Maneirismo",
+    "disciplina": "artes",
+    "slug": "artes-renascimento",
+    "materiais": "pendentes",
+    "ordem": 17,
+    "eixo": {
+      "id": "artes-eixo-historia",
+      "nome": "Imagens em perspectiva histórica",
+      "disciplina": "artes"
+    },
+    "requisitos": [
+      "artes-espaco"
+    ],
+    "escopo": "Comparar proporção idealizada e deformação expressiva a partir de perspectiva, alongamento, tensão.",
+    "objetivo": "Comparar proporção idealizada e deformação expressiva",
+    "conceitos": [
+      "perspectiva",
+      "alongamento",
+      "tensão"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "complementar",
+    "justificativa": "Comparar proporção idealizada e deformação expressiva. Distorção pode ser um projeto.",
+    "ambiguidades": [
+      "Distorção pode ser um projeto"
+    ],
+    "limite": "Distorção pode ser um projeto",
+    "interdisciplinaridade": [
+      "História — instituições e encomendas"
+    ],
+    "buscas": [
+      "Renascimento e Maneirismo ENEM análise de obra",
+      "Renascimento e Maneirismo perspectiva"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como comparar proporção idealizada e deformação expressiva. Justificar com duas marcas formais e afastar uma leitura concorrente. Distorção pode ser um projeto.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-barroco",
+    "nome": "Barroco e Rococó no Brasil",
+    "disciplina": "artes",
+    "slug": "artes-barroco",
+    "materiais": "pendentes",
+    "ordem": 18,
+    "eixo": {
+      "id": "artes-eixo-historia",
+      "nome": "Imagens em perspectiva histórica",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar como arquitetura e imagem mobilizam o fiel a partir de talha, teatralidade, pintura de teto.",
+    "objetivo": "Interpretar como arquitetura e imagem mobilizam o fiel",
+    "conceitos": [
+      "talha",
+      "teatralidade",
+      "pintura de teto"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Interpretar como arquitetura e imagem mobilizam o fiel. Distinguir encomenda religiosa e trabalho de oficina.",
+    "ambiguidades": [
+      "Distinguir encomenda religiosa e trabalho de oficina"
+    ],
+    "limite": "Distinguir encomenda religiosa e trabalho de oficina",
+    "interdisciplinaridade": [
+      "História — instituições e encomendas"
+    ],
+    "buscas": [
+      "Barroco e Rococó no Brasil ENEM análise de obra",
+      "Barroco e Rococó no Brasil talha"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como interpretar como arquitetura e imagem mobilizam o fiel. Justificar com duas marcas formais e afastar uma leitura concorrente. Distinguir encomenda religiosa e trabalho de oficina.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-academia",
+    "nome": "Academia e representação nacional",
+    "disciplina": "artes",
+    "slug": "artes-academia",
+    "materiais": "pendentes",
+    "ordem": 19,
+    "eixo": {
+      "id": "artes-eixo-historia",
+      "nome": "Imagens em perspectiva histórica",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Contrastar ideal clássico, invenção romântica e realismo cotidiano a partir de Missão Francesa, pintura histórica, trabalho.",
+    "objetivo": "Contrastar ideal clássico, invenção romântica e realismo cotidiano",
+    "conceitos": [
+      "Missão Francesa",
+      "pintura histórica",
+      "trabalho"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Contrastar ideal clássico, invenção romântica e realismo cotidiano. Pintura histórica não documenta literalmente o evento.",
+    "ambiguidades": [
+      "Pintura histórica não documenta literalmente o evento"
+    ],
+    "limite": "Pintura histórica não documenta literalmente o evento",
+    "interdisciplinaridade": [
+      "História — instituições e encomendas"
+    ],
+    "buscas": [
+      "Academia e representação nacional ENEM análise de obra",
+      "Academia e representação nacional Missão Francesa"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como contrastar ideal clássico, invenção romântica e realismo cotidiano. Justificar com duas marcas formais e afastar uma leitura concorrente. Pintura histórica não documenta literalmente o evento.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-luz",
+    "nome": "Impressionismo e Pós-Impressionismo",
+    "disciplina": "artes",
+    "slug": "artes-luz",
+    "materiais": "pendentes",
+    "ordem": 20,
+    "eixo": {
+      "id": "artes-eixo-historia",
+      "nome": "Imagens em perspectiva histórica",
+      "disciplina": "artes"
+    },
+    "requisitos": [
+      "artes-cor"
+    ],
+    "escopo": "Comparar impressão luminosa e reconstrução da paisagem pela cor a partir de pincelada, instante, estrutura.",
+    "objetivo": "Comparar impressão luminosa e reconstrução da paisagem pela cor",
+    "conceitos": [
+      "pincelada",
+      "instante",
+      "estrutura"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar impressão luminosa e reconstrução da paisagem pela cor. Pós-impressionismo reúne projetos diferentes.",
+    "ambiguidades": [
+      "Pós-impressionismo reúne projetos diferentes"
+    ],
+    "limite": "Pós-impressionismo reúne projetos diferentes",
+    "interdisciplinaridade": [
+      "História — instituições e encomendas"
+    ],
+    "buscas": [
+      "Impressionismo e Pós-Impressionismo ENEM análise de obra",
+      "Impressionismo e Pós-Impressionismo pincelada"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como comparar impressão luminosa e reconstrução da paisagem pela cor. Justificar com duas marcas formais e afastar uma leitura concorrente. Pós-impressionismo reúne projetos diferentes.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-expressao",
+    "nome": "Cor e deformação nas vanguardas",
+    "disciplina": "artes",
+    "slug": "artes-expressao",
+    "materiais": "pendentes",
+    "ordem": 21,
+    "eixo": {
+      "id": "artes-eixo-rupturas",
+      "nome": "Vanguardas e arte brasileira moderna",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir usos expressivos de cor e distorção a partir de Fauvismo, Expressionismo.",
+    "objetivo": "Distinguir usos expressivos de cor e distorção",
+    "conceitos": [
+      "Fauvismo",
+      "Expressionismo"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Distinguir usos expressivos de cor e distorção. Uma cor forte não identifica uma escola.",
+    "ambiguidades": [
+      "Uma cor forte não identifica uma escola"
+    ],
+    "limite": "Uma cor forte não identifica uma escola",
+    "interdisciplinaridade": [
+      "Literatura — manifestos e rupturas"
+    ],
+    "buscas": [
+      "Cor e deformação nas vanguardas ENEM análise de obra",
+      "Cor e deformação nas vanguardas Fauvismo"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como distinguir usos expressivos de cor e distorção. Justificar com duas marcas formais e afastar uma leitura concorrente. Uma cor forte não identifica uma escola.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-cubismo",
+    "nome": "Cubismo e Futurismo",
+    "disciplina": "artes",
+    "slug": "artes-cubismo",
+    "materiais": "pendentes",
+    "ordem": 22,
+    "eixo": {
+      "id": "artes-eixo-rupturas",
+      "nome": "Vanguardas e arte brasileira moderna",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Diferenciar multiplicação de vistas e sugestão de velocidade a partir de fragmentação, indústria, movimento.",
+    "objetivo": "Diferenciar multiplicação de vistas e sugestão de velocidade",
+    "conceitos": [
+      "fragmentação",
+      "indústria",
+      "movimento"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Diferenciar multiplicação de vistas e sugestão de velocidade. Fragmentação não implica exaltação da máquina.",
+    "ambiguidades": [
+      "Fragmentação não implica exaltação da máquina"
+    ],
+    "limite": "Fragmentação não implica exaltação da máquina",
+    "interdisciplinaridade": [
+      "Literatura — manifestos e rupturas"
+    ],
+    "buscas": [
+      "Cubismo e Futurismo ENEM análise de obra",
+      "Cubismo e Futurismo fragmentação"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como diferenciar multiplicação de vistas e sugestão de velocidade. Justificar com duas marcas formais e afastar uma leitura concorrente. Fragmentação não implica exaltação da máquina.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-acaso",
+    "nome": "Dadaísmo e Surrealismo",
+    "disciplina": "artes",
+    "slug": "artes-acaso",
+    "materiais": "pendentes",
+    "ordem": 23,
+    "eixo": {
+      "id": "artes-eixo-rupturas",
+      "nome": "Vanguardas e arte brasileira moderna",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Comparar acaso e automatismo como procedimentos criativos a partir de objeto deslocado, sonho, associação.",
+    "objetivo": "Comparar acaso e automatismo como procedimentos criativos",
+    "conceitos": [
+      "objeto deslocado",
+      "sonho",
+      "associação"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-5"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 5"
+    },
+    "habilidades": [
+      "H12",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar acaso e automatismo como procedimentos criativos. Estranhamento não basta para atribuir um movimento.",
+    "ambiguidades": [
+      "Estranhamento não basta para atribuir um movimento"
+    ],
+    "limite": "Estranhamento não basta para atribuir um movimento",
+    "interdisciplinaridade": [
+      "Literatura — manifestos e rupturas"
+    ],
+    "buscas": [
+      "Dadaísmo e Surrealismo ENEM análise de obra",
+      "Dadaísmo e Surrealismo objeto deslocado"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como comparar acaso e automatismo como procedimentos criativos. Justificar com duas marcas formais e afastar uma leitura concorrente. Estranhamento não basta para atribuir um movimento.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-semana",
+    "nome": "Modernismo e Semana de 1922",
+    "disciplina": "artes",
+    "slug": "artes-semana",
+    "materiais": "pendentes",
+    "ordem": 24,
+    "eixo": {
+      "id": "artes-eixo-rupturas",
+      "nome": "Vanguardas e arte brasileira moderna",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Confrontar experiências plásticas e ruptura da escrita acadêmica a partir de exposição, oralidade, manifesto.",
+    "objetivo": "Confrontar experiências plásticas e ruptura da escrita acadêmica",
+    "conceitos": [
+      "exposição",
+      "oralidade",
+      "manifesto"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 6"
+    },
+    "habilidades": [
+      "H16",
+      "H13"
+    ],
+    "competencias": [
+      "C4",
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Confrontar experiências plásticas e ruptura da escrita acadêmica. Modernismos excedem o evento paulista.",
+    "ambiguidades": [
+      "Modernismos excedem o evento paulista"
+    ],
+    "limite": "Modernismos excedem o evento paulista",
+    "interdisciplinaridade": [
+      "Literatura — manifestos e rupturas"
+    ],
+    "buscas": [
+      "Modernismo e Semana de 1922 ENEM análise de obra",
+      "Modernismo e Semana de 1922 exposição"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como confrontar experiências plásticas e ruptura da escrita acadêmica. Justificar com duas marcas formais e afastar uma leitura concorrente. Modernismos excedem o evento paulista.",
+    "reutilizacao": [
+      "literatura-leitura-10e3865f2274330e",
+      "historia-video-5a67336b6436746c423230",
+      "literatura-video-6c5362437351442d4e6359"
+    ]
+  },
+  {
+    "id": "artes-antropofagia",
+    "nome": "Antropofagia e identidade",
+    "disciplina": "artes",
+    "slug": "artes-antropofagia",
+    "materiais": "pendentes",
+    "ordem": 25,
+    "eixo": {
+      "id": "artes-eixo-rupturas",
+      "nome": "Vanguardas e arte brasileira moderna",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Ler a transformação de referências externas entre pintura e manifesto a partir de apropriação, paródia, nacionalismo crítico.",
+    "objetivo": "Ler a transformação de referências externas entre pintura e manifesto",
+    "conceitos": [
+      "apropriação",
+      "paródia",
+      "nacionalismo crítico"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-9"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 9"
+    },
+    "habilidades": [
+      "H16",
+      "H13"
+    ],
+    "competencias": [
+      "C4",
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Ler a transformação de referências externas entre pintura e manifesto. Distinguir metáfora modernista de autoria indígena.",
+    "ambiguidades": [
+      "Distinguir metáfora modernista de autoria indígena"
+    ],
+    "limite": "Distinguir metáfora modernista de autoria indígena",
+    "interdisciplinaridade": [
+      "Literatura — manifestos e rupturas"
+    ],
+    "buscas": [
+      "Antropofagia e identidade ENEM análise de obra",
+      "Antropofagia e identidade apropriação"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como ler a transformação de referências externas entre pintura e manifesto. Justificar com duas marcas formais e afastar uma leitura concorrente. Distinguir metáfora modernista de autoria indígena.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-social",
+    "nome": "Trabalho, migração e regionalismos",
+    "disciplina": "artes",
+    "slug": "artes-social",
+    "materiais": "pendentes",
+    "ordem": 26,
+    "eixo": {
+      "id": "artes-eixo-rupturas",
+      "nome": "Vanguardas e arte brasileira moderna",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Comparar a construção de sujeitos sociais na pintura e na prosa de 1930 a partir de seca, expressão, narrativa.",
+    "objetivo": "Comparar a construção de sujeitos sociais na pintura e na prosa de 1930",
+    "conceitos": [
+      "seca",
+      "expressão",
+      "narrativa"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-7"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 7"
+    },
+    "habilidades": [
+      "H15",
+      "H13"
+    ],
+    "competencias": [
+      "C4",
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar a construção de sujeitos sociais na pintura e na prosa de 1930. Desigualdade não apaga diferenças formais.",
+    "ambiguidades": [
+      "Desigualdade não apaga diferenças formais"
+    ],
+    "limite": "Desigualdade não apaga diferenças formais",
+    "interdisciplinaridade": [
+      "Literatura — manifestos e rupturas"
+    ],
+    "buscas": [
+      "Trabalho, migração e regionalismos ENEM análise de obra",
+      "Trabalho, migração e regionalismos seca"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como comparar a construção de sujeitos sociais na pintura e na prosa de 1930. Justificar com duas marcas formais e afastar uma leitura concorrente. Desigualdade não apaga diferenças formais.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-concreto",
+    "nome": "Concretismo e Neoconcretismo",
+    "disciplina": "artes",
+    "slug": "artes-concreto",
+    "materiais": "pendentes",
+    "ordem": 27,
+    "eixo": {
+      "id": "artes-eixo-rupturas",
+      "nome": "Vanguardas e arte brasileira moderna",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Reconhecer a passagem da construção geométrica à participação corporal a partir de plano, dobra, manipulação.",
+    "objetivo": "Reconhecer a passagem da construção geométrica à participação corporal",
+    "conceitos": [
+      "plano",
+      "dobra",
+      "manipulação"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-5"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 5"
+    },
+    "habilidades": [
+      "H12",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Reconhecer a passagem da construção geométrica à participação corporal. Nem toda geometria requer interação.",
+    "ambiguidades": [
+      "Nem toda geometria requer interação"
+    ],
+    "limite": "Nem toda geometria requer interação",
+    "interdisciplinaridade": [
+      "Literatura — manifestos e rupturas"
+    ],
+    "buscas": [
+      "Concretismo e Neoconcretismo ENEM análise de obra",
+      "Concretismo e Neoconcretismo plano"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como reconhecer a passagem da construção geométrica à participação corporal. Justificar com duas marcas formais e afastar uma leitura concorrente. Nem toda geometria requer interação.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-indigena",
+    "nome": "Grafismos e objetos indígenas",
+    "disciplina": "artes",
+    "slug": "artes-indigena",
+    "materiais": "pendentes",
+    "ordem": 28,
+    "eixo": {
+      "id": "artes-eixo-matrizes",
+      "nome": "Matrizes culturais e autoria",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar grafismo, cerâmica, trançado e plumária a usos situados a partir de corpo, território, ritual.",
+    "objetivo": "Relacionar grafismo, cerâmica, trançado e plumária a usos situados",
+    "conceitos": [
+      "corpo",
+      "território",
+      "ritual"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 6"
+    },
+    "habilidades": [
+      "H14",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Relacionar grafismo, cerâmica, trançado e plumária a usos situados. Respeitar restrições comunitárias.",
+    "ambiguidades": [
+      "Respeitar restrições comunitárias"
+    ],
+    "limite": "Respeitar restrições comunitárias",
+    "interdisciplinaridade": [
+      "História — memória e colonização"
+    ],
+    "buscas": [
+      "Grafismos e objetos indígenas ENEM análise de obra",
+      "Grafismos e objetos indígenas corpo"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como relacionar grafismo, cerâmica, trançado e plumária a usos situados. Justificar com duas marcas formais e afastar uma leitura concorrente. Respeitar restrições comunitárias.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-autoria",
+    "nome": "Autoria indígena contemporânea",
+    "disciplina": "artes",
+    "slug": "artes-autoria",
+    "materiais": "pendentes",
+    "ordem": 29,
+    "eixo": {
+      "id": "artes-eixo-matrizes",
+      "nome": "Matrizes culturais e autoria",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar a retomada de imagens coloniais por artistas indígenas a partir de autorrepresentação, memória, circulação.",
+    "objetivo": "Interpretar a retomada de imagens coloniais por artistas indígenas",
+    "conceitos": [
+      "autorrepresentação",
+      "memória",
+      "circulação"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 6"
+    },
+    "habilidades": [
+      "H14",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Interpretar a retomada de imagens coloniais por artistas indígenas. Não confundir representação externa e autoria.",
+    "ambiguidades": [
+      "Não confundir representação externa e autoria"
+    ],
+    "limite": "Não confundir representação externa e autoria",
+    "interdisciplinaridade": [
+      "História — memória e colonização"
+    ],
+    "buscas": [
+      "Autoria indígena contemporânea ENEM análise de obra",
+      "Autoria indígena contemporânea autorrepresentação"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como interpretar a retomada de imagens coloniais por artistas indígenas. Justificar com duas marcas formais e afastar uma leitura concorrente. Não confundir representação externa e autoria.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-africa",
+    "nome": "Diversidade das artes africanas",
+    "disciplina": "artes",
+    "slug": "artes-africa",
+    "materiais": "pendentes",
+    "ordem": 30,
+    "eixo": {
+      "id": "artes-eixo-matrizes",
+      "nome": "Matrizes culturais e autoria",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Contrastar funções de esculturas e objetos em comunidades distintas a partir de ancestralidade, corte, ritual.",
+    "objetivo": "Contrastar funções de esculturas e objetos em comunidades distintas",
+    "conceitos": [
+      "ancestralidade",
+      "corte",
+      "ritual"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 6"
+    },
+    "habilidades": [
+      "H14",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Contrastar funções de esculturas e objetos em comunidades distintas. Evitar atribuir função religiosa a todo objeto.",
+    "ambiguidades": [
+      "Evitar atribuir função religiosa a todo objeto"
+    ],
+    "limite": "Evitar atribuir função religiosa a todo objeto",
+    "interdisciplinaridade": [
+      "História — memória e colonização"
+    ],
+    "buscas": [
+      "Diversidade das artes africanas ENEM análise de obra",
+      "Diversidade das artes africanas ancestralidade"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como contrastar funções de esculturas e objetos em comunidades distintas. Justificar com duas marcas formais e afastar uma leitura concorrente. Evitar atribuir função religiosa a todo objeto.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-negra",
+    "nome": "Arte afro-brasileira e memória",
+    "disciplina": "artes",
+    "slug": "artes-negra",
+    "materiais": "pendentes",
+    "ordem": 31,
+    "eixo": {
+      "id": "artes-eixo-matrizes",
+      "nome": "Matrizes culturais e autoria",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Examinar reelaborações de arquivos, símbolos e experiências negras a partir de diáspora, religiosidade, resistência.",
+    "objetivo": "Examinar reelaborações de arquivos, símbolos e experiências negras",
+    "conceitos": [
+      "diáspora",
+      "religiosidade",
+      "resistência"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 6"
+    },
+    "habilidades": [
+      "H14",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Examinar reelaborações de arquivos, símbolos e experiências negras. Autoria não determina um estilo.",
+    "ambiguidades": [
+      "Autoria não determina um estilo"
+    ],
+    "limite": "Autoria não determina um estilo",
+    "interdisciplinaridade": [
+      "História — memória e colonização"
+    ],
+    "buscas": [
+      "Arte afro-brasileira e memória ENEM análise de obra",
+      "Arte afro-brasileira e memória diáspora"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como examinar reelaborações de arquivos, símbolos e experiências negras. Justificar com duas marcas formais e afastar uma leitura concorrente. Autoria não determina um estilo.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-patrimonio",
+    "nome": "Patrimônio e museus",
+    "disciplina": "artes",
+    "slug": "artes-patrimonio",
+    "materiais": "pendentes",
+    "ordem": 32,
+    "eixo": {
+      "id": "artes-eixo-matrizes",
+      "nome": "Matrizes culturais e autoria",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Comparar preservação de bens materiais e transmissão de saberes a partir de acervo, salvaguarda, curadoria.",
+    "objetivo": "Comparar preservação de bens materiais e transmissão de saberes",
+    "conceitos": [
+      "acervo",
+      "salvaguarda",
+      "curadoria"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-5"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 5"
+    },
+    "habilidades": [
+      "H12",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar preservação de bens materiais e transmissão de saberes. Salvaguarda admite mudança.",
+    "ambiguidades": [
+      "Salvaguarda admite mudança"
+    ],
+    "limite": "Salvaguarda admite mudança",
+    "interdisciplinaridade": [
+      "História — memória e colonização"
+    ],
+    "buscas": [
+      "Patrimônio e museus ENEM análise de obra",
+      "Patrimônio e museus acervo"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como comparar preservação de bens materiais e transmissão de saberes. Justificar com duas marcas formais e afastar uma leitura concorrente. Salvaguarda admite mudança.",
+    "reutilizacao": [
+      "leitura-historia-iphan-imaterial",
+      "historia-video-485778752d345256616267"
+    ]
+  },
+  {
+    "id": "artes-popular",
+    "nome": "Artesanato e festas populares",
+    "disciplina": "artes",
+    "slug": "artes-popular",
+    "materiais": "pendentes",
+    "ordem": 33,
+    "eixo": {
+      "id": "artes-eixo-matrizes",
+      "nome": "Matrizes culturais e autoria",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar técnicas locais e transmissão coletiva em festas e ofícios a partir de barro, celebração, cultura popular.",
+    "objetivo": "Relacionar técnicas locais e transmissão coletiva em festas e ofícios",
+    "conceitos": [
+      "barro",
+      "celebração",
+      "cultura popular"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 6"
+    },
+    "habilidades": [
+      "H14",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Relacionar técnicas locais e transmissão coletiva em festas e ofícios. Tradição viva comporta autoria individual.",
+    "ambiguidades": [
+      "Tradição viva comporta autoria individual"
+    ],
+    "limite": "Tradição viva comporta autoria individual",
+    "interdisciplinaridade": [
+      "História — memória e colonização"
+    ],
+    "buscas": [
+      "Artesanato e festas populares ENEM análise de obra",
+      "Artesanato e festas populares barro"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como relacionar técnicas locais e transmissão coletiva em festas e ofícios. Justificar com duas marcas formais e afastar uma leitura concorrente. Tradição viva comporta autoria individual.",
+    "reutilizacao": [
+      "historia-video-5875426b74436370693834"
+    ]
+  },
+  {
+    "id": "artes-som",
+    "nome": "Som e silêncio",
+    "disciplina": "artes",
+    "slug": "artes-som",
+    "materiais": "pendentes",
+    "ordem": 34,
+    "eixo": {
+      "id": "artes-eixo-som",
+      "nome": "Escuta e organização musical",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir mudanças de registro, força, duração e fonte sonora a partir de altura, intensidade, timbre, pausa.",
+    "objetivo": "Distinguir mudanças de registro, força, duração e fonte sonora",
+    "conceitos": [
+      "altura",
+      "intensidade",
+      "timbre",
+      "pausa"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 3"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "Distinguir mudanças de registro, força, duração e fonte sonora. Agudo não significa forte.",
+    "ambiguidades": [
+      "Agudo não significa forte"
+    ],
+    "limite": "Agudo não significa forte",
+    "interdisciplinaridade": [
+      "Física — distinguir propriedade acústica e efeito estético"
+    ],
+    "buscas": [
+      "Som e silêncio ENEM análise de obra",
+      "Som e silêncio altura"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como distinguir mudanças de registro, força, duração e fonte sonora. Justificar com duas marcas formais e afastar uma leitura concorrente. Agudo não significa forte.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-ritmo",
+    "nome": "Ritmo e movimento",
+    "disciplina": "artes",
+    "slug": "artes-ritmo",
+    "materiais": "pendentes",
+    "ordem": 35,
+    "eixo": {
+      "id": "artes-eixo-som",
+      "nome": "Escuta e organização musical",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Identificar como acentos alteram a expectativa de pulsação a partir de pulso, síncope, andamento.",
+    "objetivo": "Identificar como acentos alteram a expectativa de pulsação",
+    "conceitos": [
+      "pulso",
+      "síncope",
+      "andamento"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 3"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Identificar como acentos alteram a expectativa de pulsação. Velocidade não define ritmo.",
+    "ambiguidades": [
+      "Velocidade não define ritmo"
+    ],
+    "limite": "Velocidade não define ritmo",
+    "interdisciplinaridade": [
+      "Física — distinguir propriedade acústica e efeito estético"
+    ],
+    "buscas": [
+      "Ritmo e movimento ENEM análise de obra",
+      "Ritmo e movimento pulso"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como identificar como acentos alteram a expectativa de pulsação. Justificar com duas marcas formais e afastar uma leitura concorrente. Velocidade não define ritmo.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-melodia",
+    "nome": "Melodia, harmonia e textura",
+    "disciplina": "artes",
+    "slug": "artes-melodia",
+    "materiais": "pendentes",
+    "ordem": 36,
+    "eixo": {
+      "id": "artes-eixo-som",
+      "nome": "Escuta e organização musical",
+      "disciplina": "artes"
+    },
+    "requisitos": [
+      "artes-som"
+    ],
+    "escopo": "Distinguir sucessão melódica e combinação simultânea de sons a partir de acorde, camada, contraponto.",
+    "objetivo": "Distinguir sucessão melódica e combinação simultânea de sons",
+    "conceitos": [
+      "acorde",
+      "camada",
+      "contraponto"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 3"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Distinguir sucessão melódica e combinação simultânea de sons. Dispensa transcrição especializada.",
+    "ambiguidades": [
+      "Dispensa transcrição especializada"
+    ],
+    "limite": "Dispensa transcrição especializada",
+    "interdisciplinaridade": [
+      "Física — distinguir propriedade acústica e efeito estético"
+    ],
+    "buscas": [
+      "Melodia, harmonia e textura ENEM análise de obra",
+      "Melodia, harmonia e textura acorde"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como distinguir sucessão melódica e combinação simultânea de sons. Justificar com duas marcas formais e afastar uma leitura concorrente. Dispensa transcrição especializada.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-arranjo",
+    "nome": "Voz e instrumentação",
+    "disciplina": "artes",
+    "slug": "artes-arranjo",
+    "materiais": "pendentes",
+    "ordem": 37,
+    "eixo": {
+      "id": "artes-eixo-som",
+      "nome": "Escuta e organização musical",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Comparar versões pela distribuição de funções entre vozes e instrumentos a partir de arranjo, timbre, conjunto.",
+    "objetivo": "Comparar versões pela distribuição de funções entre vozes e instrumentos",
+    "conceitos": [
+      "arranjo",
+      "timbre",
+      "conjunto"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 3"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar versões pela distribuição de funções entre vozes e instrumentos. Instrumento não determina gênero.",
+    "ambiguidades": [
+      "Instrumento não determina gênero"
+    ],
+    "limite": "Instrumento não determina gênero",
+    "interdisciplinaridade": [
+      "Física — distinguir propriedade acústica e efeito estético"
+    ],
+    "buscas": [
+      "Voz e instrumentação ENEM análise de obra",
+      "Voz e instrumentação arranjo"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como comparar versões pela distribuição de funções entre vozes e instrumentos. Justificar com duas marcas formais e afastar uma leitura concorrente. Instrumento não determina gênero.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-cancao",
+    "nome": "Canção, palavra e sonoridade",
+    "disciplina": "artes",
+    "slug": "artes-cancao",
+    "materiais": "pendentes",
+    "ordem": 38,
+    "eixo": {
+      "id": "artes-eixo-som",
+      "nome": "Escuta e organização musical",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Justificar como a interpretação vocal transforma o sentido verbal a partir de prosódia, refrão, entonação.",
+    "objetivo": "Justificar como a interpretação vocal transforma o sentido verbal",
+    "conceitos": [
+      "prosódia",
+      "refrão",
+      "entonação"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-9"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 9"
+    },
+    "habilidades": [
+      "H16",
+      "H12"
+    ],
+    "competencias": [
+      "C4",
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Justificar como a interpretação vocal transforma o sentido verbal. Somente a letra não documenta a execução.",
+    "ambiguidades": [
+      "Somente a letra não documenta a execução"
+    ],
+    "limite": "Somente a letra não documenta a execução",
+    "interdisciplinaridade": [
+      "Física — distinguir propriedade acústica e efeito estético"
+    ],
+    "buscas": [
+      "Canção, palavra e sonoridade ENEM análise de obra",
+      "Canção, palavra e sonoridade prosódia"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como justificar como a interpretação vocal transforma o sentido verbal. Justificar com duas marcas formais e afastar uma leitura concorrente. Somente a letra não documenta a execução.",
+    "reutilizacao": [
+      "literatura-leitura-b99bec36220e6ae6"
+    ]
+  },
+  {
+    "id": "artes-matrizes",
+    "nome": "Encontros e matrizes musicais",
+    "disciplina": "artes",
+    "slug": "artes-matrizes",
+    "materiais": "pendentes",
+    "ordem": 39,
+    "eixo": {
+      "id": "artes-eixo-musica",
+      "nome": "Música brasileira e circulação",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Investigar transformações de instrumentos e repertórios indígenas, africanos e europeus a partir de troca, ritual, reinvenção.",
+    "objetivo": "Investigar transformações de instrumentos e repertórios indígenas, africanos e europeus",
+    "conceitos": [
+      "troca",
+      "ritual",
+      "reinvenção"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 3"
+    },
+    "habilidades": [
+      "H12",
+      "H14"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Investigar transformações de instrumentos e repertórios indígenas, africanos e europeus. Evitar origem única ou mistura sem conflito.",
+    "ambiguidades": [
+      "Evitar origem única ou mistura sem conflito"
+    ],
+    "limite": "Evitar origem única ou mistura sem conflito",
+    "interdisciplinaridade": [
+      "Sociologia — circulação e identidade"
+    ],
+    "buscas": [
+      "Encontros e matrizes musicais ENEM análise de obra",
+      "Encontros e matrizes musicais troca"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como investigar transformações de instrumentos e repertórios indígenas, africanos e europeus. Justificar com duas marcas formais e afastar uma leitura concorrente. Evitar origem única ou mistura sem conflito.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-samba",
+    "nome": "Samba e choro",
+    "disciplina": "artes",
+    "slug": "artes-samba",
+    "materiais": "pendentes",
+    "ordem": 40,
+    "eixo": {
+      "id": "artes-eixo-musica",
+      "nome": "Música brasileira e circulação",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Comparar organização das rodas e funções instrumentais a partir de improviso, dança, sociabilidade.",
+    "objetivo": "Comparar organização das rodas e funções instrumentais",
+    "conceitos": [
+      "improviso",
+      "dança",
+      "sociabilidade"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 3"
+    },
+    "habilidades": [
+      "H12",
+      "H14"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar organização das rodas e funções instrumentais. Evitar opor rigidamente canto e instrumento.",
+    "ambiguidades": [
+      "Evitar opor rigidamente canto e instrumento"
+    ],
+    "limite": "Evitar opor rigidamente canto e instrumento",
+    "interdisciplinaridade": [
+      "Sociologia — circulação e identidade"
+    ],
+    "buscas": [
+      "Samba e choro ENEM análise de obra",
+      "Samba e choro improviso"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como comparar organização das rodas e funções instrumentais. Justificar com duas marcas formais e afastar uma leitura concorrente. Evitar opor rigidamente canto e instrumento.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-baiao",
+    "nome": "Baião e músicas regionais",
+    "disciplina": "artes",
+    "slug": "artes-baiao",
+    "materiais": "pendentes",
+    "ordem": 41,
+    "eixo": {
+      "id": "artes-eixo-musica",
+      "nome": "Música brasileira e circulação",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Analisar como migração e rádio transformam repertórios a partir de sanfona, circulação, identidade.",
+    "objetivo": "Analisar como migração e rádio transformam repertórios",
+    "conceitos": [
+      "sanfona",
+      "circulação",
+      "identidade"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 3"
+    },
+    "habilidades": [
+      "H12",
+      "H14"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Analisar como migração e rádio transformam repertórios. Região não tem uma única música.",
+    "ambiguidades": [
+      "Região não tem uma única música"
+    ],
+    "limite": "Região não tem uma única música",
+    "interdisciplinaridade": [
+      "Sociologia — circulação e identidade"
+    ],
+    "buscas": [
+      "Baião e músicas regionais ENEM análise de obra",
+      "Baião e músicas regionais sanfona"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como analisar como migração e rádio transformam repertórios. Justificar com duas marcas formais e afastar uma leitura concorrente. Região não tem uma única música.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-bossa",
+    "nome": "Bossa nova e Tropicalismo",
+    "disciplina": "artes",
+    "slug": "artes-bossa",
+    "materiais": "pendentes",
+    "ordem": 42,
+    "eixo": {
+      "id": "artes-eixo-musica",
+      "nome": "Música brasileira e circulação",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Comparar contenção vocal e montagem de referências sonoras a partir de batida, colagem, experimentação.",
+    "objetivo": "Comparar contenção vocal e montagem de referências sonoras",
+    "conceitos": [
+      "batida",
+      "colagem",
+      "experimentação"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 3"
+    },
+    "habilidades": [
+      "H12",
+      "H14"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar contenção vocal e montagem de referências sonoras. Evitar separar repertórios por valor.",
+    "ambiguidades": [
+      "Evitar separar repertórios por valor"
+    ],
+    "limite": "Evitar separar repertórios por valor",
+    "interdisciplinaridade": [
+      "Sociologia — circulação e identidade"
+    ],
+    "buscas": [
+      "Bossa nova e Tropicalismo ENEM análise de obra",
+      "Bossa nova e Tropicalismo batida"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como comparar contenção vocal e montagem de referências sonoras. Justificar com duas marcas formais e afastar uma leitura concorrente. Evitar separar repertórios por valor.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-mpb",
+    "nome": "Música e resistência política",
+    "disciplina": "artes",
+    "slug": "artes-mpb",
+    "materiais": "pendentes",
+    "ordem": 43,
+    "eixo": {
+      "id": "artes-eixo-musica",
+      "nome": "Música brasileira e circulação",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar performance, festivais e censura na MPB e no rock a partir de metáfora, protesto, recepção.",
+    "objetivo": "Relacionar performance, festivais e censura na MPB e no rock",
+    "conceitos": [
+      "metáfora",
+      "protesto",
+      "recepção"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 3"
+    },
+    "habilidades": [
+      "H12",
+      "H14"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Relacionar performance, festivais e censura na MPB e no rock. Contexto não comprova intenção.",
+    "ambiguidades": [
+      "Contexto não comprova intenção"
+    ],
+    "limite": "Contexto não comprova intenção",
+    "interdisciplinaridade": [
+      "Sociologia — circulação e identidade"
+    ],
+    "buscas": [
+      "Música e resistência política ENEM análise de obra",
+      "Música e resistência política metáfora"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como relacionar performance, festivais e censura na MPB e no rock. Justificar com duas marcas formais e afastar uma leitura concorrente. Contexto não comprova intenção.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-rap",
+    "nome": "Rap, funk e culturas periféricas",
+    "disciplina": "artes",
+    "slug": "artes-rap",
+    "materiais": "pendentes",
+    "ordem": 44,
+    "eixo": {
+      "id": "artes-eixo-musica",
+      "nome": "Música brasileira e circulação",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Contrastar usos da voz e de bases gravadas na afirmação de identidades a partir de hip-hop, território, produção independente.",
+    "objetivo": "Contrastar usos da voz e de bases gravadas na afirmação de identidades",
+    "conceitos": [
+      "hip-hop",
+      "território",
+      "produção independente"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 3"
+    },
+    "habilidades": [
+      "H12",
+      "H14"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Contrastar usos da voz e de bases gravadas na afirmação de identidades. Não reduzir gêneros a denúncia.",
+    "ambiguidades": [
+      "Não reduzir gêneros a denúncia"
+    ],
+    "limite": "Não reduzir gêneros a denúncia",
+    "interdisciplinaridade": [
+      "Sociologia — circulação e identidade"
+    ],
+    "buscas": [
+      "Rap, funk e culturas periféricas ENEM análise de obra",
+      "Rap, funk e culturas periféricas hip-hop"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como contrastar usos da voz e de bases gravadas na afirmação de identidades. Justificar com duas marcas formais e afastar uma leitura concorrente. Não reduzir gêneros a denúncia.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-producao",
+    "nome": "Música experimental e gravação",
+    "disciplina": "artes",
+    "slug": "artes-producao",
+    "materiais": "pendentes",
+    "ordem": 45,
+    "eixo": {
+      "id": "artes-eixo-musica",
+      "nome": "Música brasileira e circulação",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Analisar como edição e circulação transformam o som a partir de amostragem, ruído, remix.",
+    "objetivo": "Analisar como edição e circulação transformam o som",
+    "conceitos": [
+      "amostragem",
+      "ruído",
+      "remix"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 3"
+    },
+    "habilidades": [
+      "H12",
+      "H14"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Analisar como edição e circulação transformam o som. Distinguir gravação de execução ao vivo.",
+    "ambiguidades": [
+      "Distinguir gravação de execução ao vivo"
+    ],
+    "limite": "Distinguir gravação de execução ao vivo",
+    "interdisciplinaridade": [
+      "Sociologia — circulação e identidade"
+    ],
+    "buscas": [
+      "Música experimental e gravação ENEM análise de obra",
+      "Música experimental e gravação amostragem"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como analisar como edição e circulação transformam o som. Justificar com duas marcas formais e afastar uma leitura concorrente. Distinguir gravação de execução ao vivo.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-teatro",
+    "nome": "Atuação e público",
+    "disciplina": "artes",
+    "slug": "artes-teatro",
+    "materiais": "pendentes",
+    "ordem": 46,
+    "eixo": {
+      "id": "artes-eixo-cena",
+      "nome": "Teatro e artes cênicas",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Inferir a relação com o espectador por voz, gesto e posição a partir de personagem, presença, plateia.",
+    "objetivo": "Inferir a relação com o espectador por voz, gesto e posição",
+    "conceitos": [
+      "personagem",
+      "presença",
+      "plateia"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 2"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "Inferir a relação com o espectador por voz, gesto e posição. Ator não equivale a personagem.",
+    "ambiguidades": [
+      "Ator não equivale a personagem"
+    ],
+    "limite": "Ator não equivale a personagem",
+    "interdisciplinaridade": [
+      "Literatura — texto dramático"
+    ],
+    "buscas": [
+      "Atuação e público ENEM análise de obra",
+      "Atuação e público personagem"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como inferir a relação com o espectador por voz, gesto e posição. Justificar com duas marcas formais e afastar uma leitura concorrente. Ator não equivale a personagem.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-palco",
+    "nome": "Espaço cênico",
+    "disciplina": "artes",
+    "slug": "artes-palco",
+    "materiais": "pendentes",
+    "ordem": 47,
+    "eixo": {
+      "id": "artes-eixo-cena",
+      "nome": "Teatro e artes cênicas",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Explicar como cenário, figurino e iluminação constroem conflitos a partir de objeto, luz, espaço.",
+    "objetivo": "Explicar como cenário, figurino e iluminação constroem conflitos",
+    "conceitos": [
+      "objeto",
+      "luz",
+      "espaço"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 2"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Explicar como cenário, figurino e iluminação constroem conflitos. Ausência de cenário também é escolha.",
+    "ambiguidades": [
+      "Ausência de cenário também é escolha"
+    ],
+    "limite": "Ausência de cenário também é escolha",
+    "interdisciplinaridade": [
+      "Literatura — texto dramático"
+    ],
+    "buscas": [
+      "Espaço cênico ENEM análise de obra",
+      "Espaço cênico objeto"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como explicar como cenário, figurino e iluminação constroem conflitos. Justificar com duas marcas formais e afastar uma leitura concorrente. Ausência de cenário também é escolha.",
+    "reutilizacao": [
+      "literatura-video-7777355962414a70323559"
+    ]
+  },
+  {
+    "id": "artes-drama",
+    "nome": "Texto dramático e encenação",
+    "disciplina": "artes",
+    "slug": "artes-drama",
+    "materiais": "pendentes",
+    "ordem": 48,
+    "eixo": {
+      "id": "artes-eixo-cena",
+      "nome": "Teatro e artes cênicas",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Comparar rubrica e solução de cena do teatro clássico ao moderno a partir de diálogo, coro, ruptura.",
+    "objetivo": "Comparar rubrica e solução de cena do teatro clássico ao moderno",
+    "conceitos": [
+      "diálogo",
+      "coro",
+      "ruptura"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 6"
+    },
+    "habilidades": [
+      "H16",
+      "H12"
+    ],
+    "competencias": [
+      "C4",
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar rubrica e solução de cena do teatro clássico ao moderno. Texto não fixa a montagem.",
+    "ambiguidades": [
+      "Texto não fixa a montagem"
+    ],
+    "limite": "Texto não fixa a montagem",
+    "interdisciplinaridade": [
+      "Literatura — texto dramático"
+    ],
+    "buscas": [
+      "Texto dramático e encenação ENEM análise de obra",
+      "Texto dramático e encenação diálogo"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como comparar rubrica e solução de cena do teatro clássico ao moderno. Justificar com duas marcas formais e afastar uma leitura concorrente. Texto não fixa a montagem.",
+    "reutilizacao": [
+      "literatura-leitura-5aa0f879a1ad3ba8",
+      "literatura-video-446b7a6162324d53696855"
+    ]
+  },
+  {
+    "id": "artes-rua",
+    "nome": "Teatro popular, rua e circo",
+    "disciplina": "artes",
+    "slug": "artes-rua",
+    "materiais": "pendentes",
+    "ordem": 49,
+    "eixo": {
+      "id": "artes-eixo-cena",
+      "nome": "Teatro e artes cênicas",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Analisar improvisação em espaços partilhados a partir de máscara, comicidade, público.",
+    "objetivo": "Analisar improvisação em espaços partilhados",
+    "conceitos": [
+      "máscara",
+      "comicidade",
+      "público"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 2"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Analisar improvisação em espaços partilhados. Improvisação pode ter estrutura.",
+    "ambiguidades": [
+      "Improvisação pode ter estrutura"
+    ],
+    "limite": "Improvisação pode ter estrutura",
+    "interdisciplinaridade": [
+      "Literatura — texto dramático"
+    ],
+    "buscas": [
+      "Teatro popular, rua e circo ENEM análise de obra",
+      "Teatro popular, rua e circo máscara"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como analisar improvisação em espaços partilhados. Justificar com duas marcas formais e afastar uma leitura concorrente. Improvisação pode ter estrutura.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-oprimido",
+    "nome": "Teatro político e Teatro do Oprimido",
+    "disciplina": "artes",
+    "slug": "artes-oprimido",
+    "materiais": "pendentes",
+    "ordem": 50,
+    "eixo": {
+      "id": "artes-eixo-cena",
+      "nome": "Teatro e artes cênicas",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Reconhecer a intervenção do espectador no conflito encenado a partir de fórum, participação, Boal.",
+    "objetivo": "Reconhecer a intervenção do espectador no conflito encenado",
+    "conceitos": [
+      "fórum",
+      "participação",
+      "Boal"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 2"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Reconhecer a intervenção do espectador no conflito encenado. Tema social não basta para identificar o método.",
+    "ambiguidades": [
+      "Tema social não basta para identificar o método"
+    ],
+    "limite": "Tema social não basta para identificar o método",
+    "interdisciplinaridade": [
+      "Literatura — texto dramático"
+    ],
+    "buscas": [
+      "Teatro político e Teatro do Oprimido ENEM análise de obra",
+      "Teatro político e Teatro do Oprimido fórum"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como reconhecer a intervenção do espectador no conflito encenado. Justificar com duas marcas formais e afastar uma leitura concorrente. Tema social não basta para identificar o método.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-performance",
+    "nome": "Performance e presença",
+    "disciplina": "artes",
+    "slug": "artes-performance",
+    "materiais": "pendentes",
+    "ordem": 51,
+    "eixo": {
+      "id": "artes-eixo-cena",
+      "nome": "Teatro e artes cênicas",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir ação artística, representação e documentação a partir de gesto, duração, corpo.",
+    "objetivo": "Distinguir ação artística, representação e documentação",
+    "conceitos": [
+      "gesto",
+      "duração",
+      "corpo"
+    ],
+    "objetos": [
+      "enem-2026-lc-2-5"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 5"
+    },
+    "habilidades": [
+      "H11",
+      "H12"
+    ],
+    "competencias": [
+      "C3",
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Distinguir ação artística, representação e documentação. Registro não substitui a experiência.",
+    "ambiguidades": [
+      "Registro não substitui a experiência"
+    ],
+    "limite": "Registro não substitui a experiência",
+    "interdisciplinaridade": [
+      "Literatura — texto dramático"
+    ],
+    "buscas": [
+      "Performance e presença ENEM análise de obra",
+      "Performance e presença gesto"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como distinguir ação artística, representação e documentação. Justificar com duas marcas formais e afastar uma leitura concorrente. Registro não substitui a experiência.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-movimento",
+    "nome": "Espaço e tempo na dança",
+    "disciplina": "artes",
+    "slug": "artes-movimento",
+    "materiais": "pendentes",
+    "ordem": 52,
+    "eixo": {
+      "id": "artes-eixo-danca",
+      "nome": "Dança e expressão corporal",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Descrever efeitos de trajetória, peso e ritmo a partir de nível, pausa, direção.",
+    "objetivo": "Descrever efeitos de trajetória, peso e ritmo",
+    "conceitos": [
+      "nível",
+      "pausa",
+      "direção"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-4"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 4"
+    },
+    "habilidades": [
+      "H12",
+      "H14"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "Descrever efeitos de trajetória, peso e ritmo. Gesto não tem tradução fixa.",
+    "ambiguidades": [
+      "Gesto não tem tradução fixa"
+    ],
+    "limite": "Gesto não tem tradução fixa",
+    "interdisciplinaridade": [
+      "Educação Física futura — prática corporal"
+    ],
+    "buscas": [
+      "Espaço e tempo na dança ENEM análise de obra",
+      "Espaço e tempo na dança nível"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como descrever efeitos de trajetória, peso e ritmo. Justificar com duas marcas formais e afastar uma leitura concorrente. Gesto não tem tradução fixa.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-coreografia",
+    "nome": "Composição coreográfica",
+    "disciplina": "artes",
+    "slug": "artes-coreografia",
+    "materiais": "pendentes",
+    "ordem": 53,
+    "eixo": {
+      "id": "artes-eixo-danca",
+      "nome": "Dança e expressão corporal",
+      "disciplina": "artes"
+    },
+    "requisitos": [
+      "artes-movimento"
+    ],
+    "escopo": "Comparar movimentos individuais e organização coletiva a partir de uníssono, contraste, improvisação.",
+    "objetivo": "Comparar movimentos individuais e organização coletiva",
+    "conceitos": [
+      "uníssono",
+      "contraste",
+      "improvisação"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-4"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 4"
+    },
+    "habilidades": [
+      "H12",
+      "H14"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar movimentos individuais e organização coletiva. Repetição não exige uniformidade.",
+    "ambiguidades": [
+      "Repetição não exige uniformidade"
+    ],
+    "limite": "Repetição não exige uniformidade",
+    "interdisciplinaridade": [
+      "Educação Física futura — prática corporal"
+    ],
+    "buscas": [
+      "Composição coreográfica ENEM análise de obra",
+      "Composição coreográfica uníssono"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como comparar movimentos individuais e organização coletiva. Justificar com duas marcas formais e afastar uma leitura concorrente. Repetição não exige uniformidade.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-bale",
+    "nome": "Balé e dança moderna",
+    "disciplina": "artes",
+    "slug": "artes-bale",
+    "materiais": "pendentes",
+    "ordem": 54,
+    "eixo": {
+      "id": "artes-eixo-danca",
+      "nome": "Dança e expressão corporal",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Comparar convenções de eixo e peso a partir de verticalidade, chão, ruptura.",
+    "objetivo": "Comparar convenções de eixo e peso",
+    "conceitos": [
+      "verticalidade",
+      "chão",
+      "ruptura"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-4"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 4"
+    },
+    "habilidades": [
+      "H12",
+      "H14"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar convenções de eixo e peso. Técnicas coexistem.",
+    "ambiguidades": [
+      "Técnicas coexistem"
+    ],
+    "limite": "Técnicas coexistem",
+    "interdisciplinaridade": [
+      "Educação Física futura — prática corporal"
+    ],
+    "buscas": [
+      "Balé e dança moderna ENEM análise de obra",
+      "Balé e dança moderna verticalidade"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como comparar convenções de eixo e peso. Justificar com duas marcas formais e afastar uma leitura concorrente. Técnicas coexistem.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-rodas",
+    "nome": "Danças populares e pertencimento",
+    "disciplina": "artes",
+    "slug": "artes-rodas",
+    "materiais": "pendentes",
+    "ordem": 55,
+    "eixo": {
+      "id": "artes-eixo-danca",
+      "nome": "Dança e expressão corporal",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar vínculos entre festa, roda e participação a partir de frevo, samba de roda, Marabaixo.",
+    "objetivo": "Interpretar vínculos entre festa, roda e participação",
+    "conceitos": [
+      "frevo",
+      "samba de roda",
+      "Marabaixo"
+    ],
+    "objetos": [
+      "enem-2026-lc-2-10"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 10"
+    },
+    "habilidades": [
+      "H9",
+      "H14"
+    ],
+    "competencias": [
+      "C3",
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Interpretar vínculos entre festa, roda e participação. Foco na composição, sem prescrever prática física.",
+    "ambiguidades": [
+      "Foco na composição, sem prescrever prática física"
+    ],
+    "limite": "Foco na composição, sem prescrever prática física",
+    "interdisciplinaridade": [
+      "Educação Física futura — prática corporal"
+    ],
+    "buscas": [
+      "Danças populares e pertencimento ENEM análise de obra",
+      "Danças populares e pertencimento frevo"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como interpretar vínculos entre festa, roda e participação. Justificar com duas marcas formais e afastar uma leitura concorrente. Foco na composição, sem prescrever prática física.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-ritual",
+    "nome": "Corpo, ancestralidade e celebração",
+    "disciplina": "artes",
+    "slug": "artes-ritual",
+    "materiais": "pendentes",
+    "ordem": 56,
+    "eixo": {
+      "id": "artes-eixo-danca",
+      "nome": "Dança e expressão corporal",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Situar gestos indígenas e afro-brasileiros na comunidade pertinente a partir de memória, transmissão, simbolismo.",
+    "objetivo": "Situar gestos indígenas e afro-brasileiros na comunidade pertinente",
+    "conceitos": [
+      "memória",
+      "transmissão",
+      "simbolismo"
+    ],
+    "objetos": [
+      "enem-2026-lc-2-5"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 5"
+    },
+    "habilidades": [
+      "H11",
+      "H14"
+    ],
+    "competencias": [
+      "C3",
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Situar gestos indígenas e afro-brasileiros na comunidade pertinente. Não generalizar ritos entre povos.",
+    "ambiguidades": [
+      "Não generalizar ritos entre povos"
+    ],
+    "limite": "Não generalizar ritos entre povos",
+    "interdisciplinaridade": [
+      "Educação Física futura — prática corporal"
+    ],
+    "buscas": [
+      "Corpo, ancestralidade e celebração ENEM análise de obra",
+      "Corpo, ancestralidade e celebração memória"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como situar gestos indígenas e afro-brasileiros na comunidade pertinente. Justificar com duas marcas formais e afastar uma leitura concorrente. Não generalizar ritos entre povos.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-urbana",
+    "nome": "Danças urbanas",
+    "disciplina": "artes",
+    "slug": "artes-urbana",
+    "materiais": "pendentes",
+    "ordem": 57,
+    "eixo": {
+      "id": "artes-eixo-danca",
+      "nome": "Dança e expressão corporal",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Examinar diálogo corporal em batalhas e ocupações a partir de breaking, improvisação, território.",
+    "objetivo": "Examinar diálogo corporal em batalhas e ocupações",
+    "conceitos": [
+      "breaking",
+      "improvisação",
+      "território"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-4"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 4"
+    },
+    "habilidades": [
+      "H12",
+      "H14"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Examinar diálogo corporal em batalhas e ocupações. Evitar confundir a dança com todo o hip-hop.",
+    "ambiguidades": [
+      "Evitar confundir a dança com todo o hip-hop"
+    ],
+    "limite": "Evitar confundir a dança com todo o hip-hop",
+    "interdisciplinaridade": [
+      "Educação Física futura — prática corporal"
+    ],
+    "buscas": [
+      "Danças urbanas ENEM análise de obra",
+      "Danças urbanas breaking"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como examinar diálogo corporal em batalhas e ocupações. Justificar com duas marcas formais e afastar uma leitura concorrente. Evitar confundir a dança com todo o hip-hop.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-plural",
+    "nome": "Dança contemporânea e diversidade corporal",
+    "disciplina": "artes",
+    "slug": "artes-plural",
+    "materiais": "pendentes",
+    "ordem": 58,
+    "eixo": {
+      "id": "artes-eixo-danca",
+      "nome": "Dança e expressão corporal",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Analisar como diferentes corpos e tecnologias alteram a cena a partir de acessibilidade, projeção, criação.",
+    "objetivo": "Analisar como diferentes corpos e tecnologias alteram a cena",
+    "conceitos": [
+      "acessibilidade",
+      "projeção",
+      "criação"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 6"
+    },
+    "habilidades": [
+      "H14"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Analisar como diferentes corpos e tecnologias alteram a cena. Evitar reduzir deficiência a superação.",
+    "ambiguidades": [
+      "Evitar reduzir deficiência a superação"
+    ],
+    "limite": "Evitar reduzir deficiência a superação",
+    "interdisciplinaridade": [
+      "Educação Física futura — prática corporal"
+    ],
+    "buscas": [
+      "Dança contemporânea e diversidade corporal ENEM análise de obra",
+      "Dança contemporânea e diversidade corporal acessibilidade"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como analisar como diferentes corpos e tecnologias alteram a cena. Justificar com duas marcas formais e afastar uma leitura concorrente. Evitar reduzir deficiência a superação.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-plano",
+    "nome": "Planos e fotografia cinematográfica",
+    "disciplina": "artes",
+    "slug": "artes-plano",
+    "materiais": "pendentes",
+    "ordem": 59,
+    "eixo": {
+      "id": "artes-eixo-cinema",
+      "nome": "Cinema e audiovisual",
+      "disciplina": "artes"
+    },
+    "requisitos": [
+      "artes-foto"
+    ],
+    "escopo": "Relacionar distância e ângulo à perspectiva narrativa a partir de enquadramento, luz, câmera.",
+    "objetivo": "Relacionar distância e ângulo à perspectiva narrativa",
+    "conceitos": [
+      "enquadramento",
+      "luz",
+      "câmera"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Relacionar distância e ângulo à perspectiva narrativa. Plano não determina emoção isoladamente.",
+    "ambiguidades": [
+      "Plano não determina emoção isoladamente"
+    ],
+    "limite": "Plano não determina emoção isoladamente",
+    "interdisciplinaridade": [
+      "Literatura — perspectiva narrativa"
+    ],
+    "buscas": [
+      "Planos e fotografia cinematográfica ENEM análise de obra",
+      "Planos e fotografia cinematográfica enquadramento"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como relacionar distância e ângulo à perspectiva narrativa. Justificar com duas marcas formais e afastar uma leitura concorrente. Plano não determina emoção isoladamente.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-montagem",
+    "nome": "Montagem e som no audiovisual",
+    "disciplina": "artes",
+    "slug": "artes-montagem",
+    "materiais": "pendentes",
+    "ordem": 60,
+    "eixo": {
+      "id": "artes-eixo-cinema",
+      "nome": "Cinema e audiovisual",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Comparar sentidos gerados pela ordem de planos e trilha a partir de corte, duração, videoclipe.",
+    "objetivo": "Comparar sentidos gerados pela ordem de planos e trilha",
+    "conceitos": [
+      "corte",
+      "duração",
+      "videoclipe"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-5"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 5"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar sentidos gerados pela ordem de planos e trilha. Trilha pode contradizer a imagem.",
+    "ambiguidades": [
+      "Trilha pode contradizer a imagem"
+    ],
+    "limite": "Trilha pode contradizer a imagem",
+    "interdisciplinaridade": [
+      "Literatura — perspectiva narrativa"
+    ],
+    "buscas": [
+      "Montagem e som no audiovisual ENEM análise de obra",
+      "Montagem e som no audiovisual corte"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como comparar sentidos gerados pela ordem de planos e trilha. Justificar com duas marcas formais e afastar uma leitura concorrente. Trilha pode contradizer a imagem.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-cinema",
+    "nome": "Cinema brasileiro e representação",
+    "disciplina": "artes",
+    "slug": "artes-cinema",
+    "materiais": "pendentes",
+    "ordem": 61,
+    "eixo": {
+      "id": "artes-eixo-cinema",
+      "nome": "Cinema e audiovisual",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Contrastar estratégias documentais e ficcionais do Cinema Novo à produção recente a partir de autoria, paisagem, conflito.",
+    "objetivo": "Contrastar estratégias documentais e ficcionais do Cinema Novo à produção recente",
+    "conceitos": [
+      "autoria",
+      "paisagem",
+      "conflito"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Contrastar estratégias documentais e ficcionais do Cinema Novo à produção recente. Documentário também seleciona.",
+    "ambiguidades": [
+      "Documentário também seleciona"
+    ],
+    "limite": "Documentário também seleciona",
+    "interdisciplinaridade": [
+      "Literatura — perspectiva narrativa"
+    ],
+    "buscas": [
+      "Cinema brasileiro e representação ENEM análise de obra",
+      "Cinema brasileiro e representação autoria"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como contrastar estratégias documentais e ficcionais do Cinema Novo à produção recente. Justificar com duas marcas formais e afastar uma leitura concorrente. Documentário também seleciona.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-adaptacao",
+    "nome": "Adaptação audiovisual",
+    "disciplina": "artes",
+    "slug": "artes-adaptacao",
+    "materiais": "pendentes",
+    "ordem": 62,
+    "eixo": {
+      "id": "artes-eixo-cinema",
+      "nome": "Cinema e audiovisual",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Analisar como escolhas visuais substituem uma voz narrativa a partir de foco, roteiro, tradução intersemiótica.",
+    "objetivo": "Analisar como escolhas visuais substituem uma voz narrativa",
+    "conceitos": [
+      "foco",
+      "roteiro",
+      "tradução intersemiótica"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-9"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 9"
+    },
+    "habilidades": [
+      "H16",
+      "H12"
+    ],
+    "competencias": [
+      "C4",
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Analisar como escolhas visuais substituem uma voz narrativa. Fidelidade não é o único critério.",
+    "ambiguidades": [
+      "Fidelidade não é o único critério"
+    ],
+    "limite": "Fidelidade não é o único critério",
+    "interdisciplinaridade": [
+      "Literatura — perspectiva narrativa"
+    ],
+    "buscas": [
+      "Adaptação audiovisual ENEM análise de obra",
+      "Adaptação audiovisual foco"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como analisar como escolhas visuais substituem uma voz narrativa. Justificar com duas marcas formais e afastar uma leitura concorrente. Fidelidade não é o único critério.",
+    "reutilizacao": [
+      "literatura-video-6e5a642d6c543142687763"
+    ]
+  },
+  {
+    "id": "artes-conceito",
+    "nome": "Pop Art e arte conceitual",
+    "disciplina": "artes",
+    "slug": "artes-conceito",
+    "materiais": "pendentes",
+    "ordem": 63,
+    "eixo": {
+      "id": "artes-eixo-atual",
+      "nome": "Arte contemporânea e tecnologia",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Diferenciar repetição de ícones de consumo e deslocamento conceitual a partir de série, apropriação, objeto.",
+    "objetivo": "Diferenciar repetição de ícones de consumo e deslocamento conceitual",
+    "conceitos": [
+      "série",
+      "apropriação",
+      "objeto"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-5"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 5"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Diferenciar repetição de ícones de consumo e deslocamento conceitual. Uso de marca não implica endosso.",
+    "ambiguidades": [
+      "Uso de marca não implica endosso"
+    ],
+    "limite": "Uso de marca não implica endosso",
+    "interdisciplinaridade": [
+      "Português — suporte digital"
+    ],
+    "buscas": [
+      "Pop Art e arte conceitual ENEM análise de obra",
+      "Pop Art e arte conceitual série"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como diferenciar repetição de ícones de consumo e deslocamento conceitual. Justificar com duas marcas formais e afastar uma leitura concorrente. Uso de marca não implica endosso.",
+    "reutilizacao": [
+      "filosofia-video-4b3664774c53574c387341"
+    ]
+  },
+  {
+    "id": "artes-instalacao",
+    "nome": "Instalação e participação",
+    "disciplina": "artes",
+    "slug": "artes-instalacao",
+    "materiais": "pendentes",
+    "ordem": 64,
+    "eixo": {
+      "id": "artes-eixo-atual",
+      "nome": "Arte contemporânea e tecnologia",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar percurso e escala à transformação do espaço a partir de ambiente, minimalismo, espectador.",
+    "objetivo": "Relacionar percurso e escala à transformação do espaço",
+    "conceitos": [
+      "ambiente",
+      "minimalismo",
+      "espectador"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Relacionar percurso e escala à transformação do espaço. Nem toda instalação é manipulável.",
+    "ambiguidades": [
+      "Nem toda instalação é manipulável"
+    ],
+    "limite": "Nem toda instalação é manipulável",
+    "interdisciplinaridade": [
+      "Português — suporte digital"
+    ],
+    "buscas": [
+      "Instalação e participação ENEM análise de obra",
+      "Instalação e participação ambiente"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como relacionar percurso e escala à transformação do espaço. Justificar com duas marcas formais e afastar uma leitura concorrente. Nem toda instalação é manipulável.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-cidade",
+    "nome": "Grafite e intervenção urbana",
+    "disciplina": "artes",
+    "slug": "artes-cidade",
+    "materiais": "pendentes",
+    "ordem": 65,
+    "eixo": {
+      "id": "artes-eixo-atual",
+      "nome": "Arte contemporânea e tecnologia",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Investigar a disputa pelo espaço público em ações efêmeras a partir de muro, território, intervenção.",
+    "objetivo": "Investigar a disputa pelo espaço público em ações efêmeras",
+    "conceitos": [
+      "muro",
+      "território",
+      "intervenção"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Investigar a disputa pelo espaço público em ações efêmeras. Distinguir local e imagem divulgada.",
+    "ambiguidades": [
+      "Distinguir local e imagem divulgada"
+    ],
+    "limite": "Distinguir local e imagem divulgada",
+    "interdisciplinaridade": [
+      "Português — suporte digital"
+    ],
+    "buscas": [
+      "Grafite e intervenção urbana ENEM análise de obra",
+      "Grafite e intervenção urbana muro"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como investigar a disputa pelo espaço público em ações efêmeras. Justificar com duas marcas formais e afastar uma leitura concorrente. Distinguir local e imagem divulgada.",
+    "reutilizacao": [
+      "geografia-video-6a393539365943367a6a6f"
+    ]
+  },
+  {
+    "id": "artes-digital",
+    "nome": "Arte digital e interatividade",
+    "disciplina": "artes",
+    "slug": "artes-digital",
+    "materiais": "pendentes",
+    "ordem": 66,
+    "eixo": {
+      "id": "artes-eixo-atual",
+      "nome": "Arte contemporânea e tecnologia",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Ler escolhas de navegação e participação em obras de rede a partir de interface, hipertexto, colaboração.",
+    "objetivo": "Ler escolhas de navegação e participação em obras de rede",
+    "conceitos": [
+      "interface",
+      "hipertexto",
+      "colaboração"
+    ],
+    "objetos": [
+      "enem-2026-lc-8-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 3"
+    },
+    "habilidades": [
+      "H29",
+      "H12",
+      "H1"
+    ],
+    "competencias": [
+      "C1",
+      "C4",
+      "C9"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Ler escolhas de navegação e participação em obras de rede. Digitalização não implica interatividade.",
+    "ambiguidades": [
+      "Digitalização não implica interatividade"
+    ],
+    "limite": "Digitalização não implica interatividade",
+    "interdisciplinaridade": [
+      "Português — suporte digital"
+    ],
+    "buscas": [
+      "Arte digital e interatividade ENEM análise de obra",
+      "Arte digital e interatividade interface"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como ler escolhas de navegação e participação em obras de rede. Justificar com duas marcas formais e afastar uma leitura concorrente. Digitalização não implica interatividade.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-rede",
+    "nome": "Reprodução técnica e acesso",
+    "disciplina": "artes",
+    "slug": "artes-rede",
+    "materiais": "pendentes",
+    "ordem": 67,
+    "eixo": {
+      "id": "artes-eixo-atual",
+      "nome": "Arte contemporânea e tecnologia",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Avaliar mudanças de escala e acesso na circulação em plataformas a partir de cópia, alcance, autoria.",
+    "objetivo": "Avaliar mudanças de escala e acesso na circulação em plataformas",
+    "conceitos": [
+      "cópia",
+      "alcance",
+      "autoria"
+    ],
+    "objetos": [
+      "enem-2026-lc-8-4"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 4"
+    },
+    "habilidades": [
+      "H28",
+      "H12",
+      "H30"
+    ],
+    "competencias": [
+      "C4",
+      "C9"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Avaliar mudanças de escala e acesso na circulação em plataformas. Visibilidade não autoriza redistribuição.",
+    "ambiguidades": [
+      "Visibilidade não autoriza redistribuição"
+    ],
+    "limite": "Visibilidade não autoriza redistribuição",
+    "interdisciplinaridade": [
+      "Português — suporte digital"
+    ],
+    "buscas": [
+      "Reprodução técnica e acesso ENEM análise de obra",
+      "Reprodução técnica e acesso cópia"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como avaliar mudanças de escala e acesso na circulação em plataformas. Justificar com duas marcas formais e afastar uma leitura concorrente. Visibilidade não autoriza redistribuição.",
+    "reutilizacao": [
+      "sociologia-video-4d352d77385a674c494773"
+    ]
+  },
+  {
+    "id": "artes-censura",
+    "nome": "Arte, propaganda e censura",
+    "disciplina": "artes",
+    "slug": "artes-censura",
+    "materiais": "pendentes",
+    "ordem": 68,
+    "eixo": {
+      "id": "artes-eixo-politica",
+      "nome": "Arte, poder e diversidade",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Confrontar usos políticos da imagem e intervenções de resistência a partir de ditadura, controle, circulação.",
+    "objetivo": "Confrontar usos políticos da imagem e intervenções de resistência",
+    "conceitos": [
+      "ditadura",
+      "controle",
+      "circulação"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-5"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 5"
+    },
+    "habilidades": [
+      "H12",
+      "H13",
+      "H4"
+    ],
+    "competencias": [
+      "C1",
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Confrontar usos políticos da imagem e intervenções de resistência. Distinguir voz da obra e discurso citado.",
+    "ambiguidades": [
+      "Distinguir voz da obra e discurso citado"
+    ],
+    "limite": "Distinguir voz da obra e discurso citado",
+    "interdisciplinaridade": [
+      "Sociologia — poder e representação"
+    ],
+    "buscas": [
+      "Arte, propaganda e censura ENEM análise de obra",
+      "Arte, propaganda e censura ditadura"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como confrontar usos políticos da imagem e intervenções de resistência. Justificar com duas marcas formais e afastar uma leitura concorrente. Distinguir voz da obra e discurso citado.",
+    "reutilizacao": [
+      "historia-video-30413866764a4b7a686363"
+    ]
+  },
+  {
+    "id": "artes-genero",
+    "nome": "Gênero e representação",
+    "disciplina": "artes",
+    "slug": "artes-genero",
+    "materiais": "pendentes",
+    "ordem": 69,
+    "eixo": {
+      "id": "artes-eixo-politica",
+      "nome": "Arte, poder e diversidade",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Analisar quem produz a imagem e quem é objeto do olhar a partir de estereótipo, autoria feminina, cânone.",
+    "objetivo": "Analisar quem produz a imagem e quem é objeto do olhar",
+    "conceitos": [
+      "estereótipo",
+      "autoria feminina",
+      "cânone"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 6"
+    },
+    "habilidades": [
+      "H14",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Analisar quem produz a imagem e quem é objeto do olhar. Gênero da autoria não determina o sentido.",
+    "ambiguidades": [
+      "Gênero da autoria não determina o sentido"
+    ],
+    "limite": "Gênero da autoria não determina o sentido",
+    "interdisciplinaridade": [
+      "Sociologia — poder e representação"
+    ],
+    "buscas": [
+      "Gênero e representação ENEM análise de obra",
+      "Gênero e representação estereótipo"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como analisar quem produz a imagem e quem é objeto do olhar. Justificar com duas marcas formais e afastar uma leitura concorrente. Gênero da autoria não determina o sentido.",
+    "reutilizacao": []
+  },
+  {
+    "id": "artes-acesso",
+    "nome": "Mediação e inclusão cultural",
+    "disciplina": "artes",
+    "slug": "artes-acesso",
+    "materiais": "pendentes",
+    "ordem": 70,
+    "eixo": {
+      "id": "artes-eixo-politica",
+      "nome": "Arte, poder e diversidade",
+      "disciplina": "artes"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar condições de acesso e participação estética a partir de audiodescrição, território, desigualdade.",
+    "objetivo": "Relacionar condições de acesso e participação estética",
+    "conceitos": [
+      "audiodescrição",
+      "território",
+      "desigualdade"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 6"
+    },
+    "habilidades": [
+      "H14",
+      "H13"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "Relacionar condições de acesso e participação estética. Acesso físico não garante participação.",
+    "ambiguidades": [
+      "Acesso físico não garante participação"
+    ],
+    "limite": "Acesso físico não garante participação",
+    "interdisciplinaridade": [
+      "Sociologia — poder e representação"
+    ],
+    "buscas": [
+      "Mediação e inclusão cultural ENEM análise de obra",
+      "Mediação e inclusão cultural audiodescrição"
+    ],
+    "suficiencia": "Demonstrar em exemplo identificado como relacionar condições de acesso e participação estética. Justificar com duas marcas formais e afastar uma leitura concorrente. Acesso físico não garante participação.",
+    "reutilizacao": []
+  }
+]

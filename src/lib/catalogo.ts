@@ -60,7 +60,7 @@ const esquema = z.strictObject({
   disciplinas: tabela({ ...nomeado, area: id.optional() }),
   eixos: tabela({ ...nomeado, disciplina: id }),
   topicos: tabela({
-    ...nomeado, disciplina: id, eixo: id, pai: id.optional(),
+    ...nomeado, disciplina: id, eixo: id, pai: id.optional(), objetivo: texto.optional(),
     requisitos: tabela({ topico: id, motivo: texto }),
   }),
   competencias: tabela({ ...descritor, area: id }),

@@ -1,0 +1,207 @@
+[
+  {
+    "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/legislacao/enem/2026",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "Inep",
+    "titulo": "Legislação ENEM 2026",
+    "localizador": "Edital 64 e retificações",
+    "estado": "índice institucional"
+  },
+  {
+    "url": "https://mecnormas.mec.gov.br/pesquisa/detalhar/11900",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "sha256Texto": "796e0ba47cedd4d3e2767fb79e2db07be7c60b2602e91504f216063d4ad40cd5",
+    "instituicao": "Inep",
+    "titulo": "Edital 64 de 21/05/2026",
+    "localizador": "3.1–3.3",
+    "estado": "Aplicação MEC, conferido texto preservado"
+  },
+  {
+    "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf",
+    "http": "503",
+    "consulta": "2027-01-01",
+    "sha256": "6b56d523ccb85f74f7ed33e0cd679f3dd178ed6f13a5b0948bcfdfe8964ce6a1",
+    "instituicao": "Inep",
+    "titulo": "Matriz de Referência ENEM",
+    "localizador": "p. 1–4, 14–15",
+    "estado": "PDF preservado"
+  },
+  {
+    "url": "https://mecnormas.mec.gov.br/pesquisa/detalhar/12113",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "sha256Texto": "d856ef774d93eea514e08877c9a32c67291e4a6be4f67b94d1e509956374a443",
+    "instituicao": "Inep",
+    "titulo": "Retificação 05/06/2026",
+    "localizador": "1 e 4",
+    "estado": "Aplicação MEC, conferido texto preservado"
+  },
+  {
+    "url": "https://mecnormas.mec.gov.br/pesquisa/detalhar/15620",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "sha256Texto": "881f839042c983738521145fdd098aff232de0d01903a9ffae71b32b4dbe83ab",
+    "instituicao": "Inep",
+    "titulo": "Retificação 07/10/2026",
+    "localizador": "5",
+    "estado": "Aplicação MEC, conferido texto preservado"
+  },
+  {
+    "url": "https://mecnormas.mec.gov.br/pesquisa/detalhar/15959",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "sha256Texto": "4f81b848a0429a906eb81433f0eded8d8dd09a761c157050f1874937b684501c",
+    "instituicao": "Inep",
+    "titulo": "Retificação 10/11/2026",
+    "localizador": "13",
+    "estado": "Aplicação MEC, conferido texto preservado"
+  },
+  {
+    "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/outros-documentos",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "Inep",
+    "titulo": "Outros documentos",
+    "localizador": "Matrizes",
+    "estado": "índice institucional"
+  },
+  {
+    "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2022_PV_impresso_D1_CD1.pdf",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "sha256": "4aafd3567873578507f2bd47970c71d701c3db776654188b7d597e7284303adc",
+    "instituicao": "Inep",
+    "titulo": "ENEM 2022 regular, 1 azul, prova",
+    "localizador": "Questões 6–45, pp. 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19",
+    "estado": "PDF remoto idêntico"
+  },
+  {
+    "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2022_GB_impresso_D1_CD1.pdf",
+    "http": "503",
+    "consulta": "2027-01-01",
+    "sha256": "023dda43b3b4e7b275d7155d9d856451dc14d607f891601c65f9a0fcc3c8ed7e",
+    "instituicao": "Inep",
+    "titulo": "ENEM 2022 regular, 1 azul, gabarito",
+    "localizador": "p. 1",
+    "estado": "PDF preservado"
+  },
+  {
+    "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2023_PV_impresso_D1_CD1.pdf",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "sha256": "8f0f7ff3ae3bdf64754fdc48d7c79bad696b053f80d3083373580dc48b484fc8",
+    "instituicao": "Inep",
+    "titulo": "ENEM 2023 regular, 1 azul, prova",
+    "localizador": "Questões 6–45, pp. 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18",
+    "estado": "PDF remoto idêntico"
+  },
+  {
+    "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2023_GB_impresso_D1_CD1.pdf",
+    "http": "503",
+    "consulta": "2027-01-01",
+    "sha256": "d01f0ca9e0855b69428cf0942585259d046a2d63706568fa73a1efefb760d5c1",
+    "instituicao": "Inep",
+    "titulo": "ENEM 2023 regular, 1 azul, gabarito",
+    "localizador": "p. 1",
+    "estado": "PDF preservado"
+  },
+  {
+    "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D1_CD1.pdf",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "sha256": "b0adc1dc79a002aba36f725f1ef792cf53e47ff75ee012638ef34a4e6fbb18f5",
+    "instituicao": "Inep",
+    "titulo": "ENEM 2024 regular, 1 azul, prova",
+    "localizador": "Questões 6–45, pp. 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18",
+    "estado": "PDF remoto idêntico"
+  },
+  {
+    "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D1_CD1.pdf",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "sha256": "673d3d060156d6ad610ecf96c3dd0b8c61f361e16c57860c4ca5b5fecc8be050",
+    "instituicao": "Inep",
+    "titulo": "ENEM 2024 regular, 1 azul, gabarito",
+    "localizador": "p. 1",
+    "estado": "PDF remoto idêntico"
+  },
+  {
+    "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_PV_impresso_D1_CD1.pdf",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "sha256": "a0f19f878d4ef3ba94c3e0f5ef9e57c13fb046d4bb362f72651898b473ddb7c8",
+    "instituicao": "Inep",
+    "titulo": "ENEM 2025 regular, 1 azul, prova",
+    "localizador": "Questões 6–45, pp. 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19",
+    "estado": "PDF remoto idêntico"
+  },
+  {
+    "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_GB_impresso_D1_CD1.pdf",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "sha256": "583ac1950cd1927c42c971c270f96c0e33816844084fd5866a13bf94d8e08a81",
+    "instituicao": "Inep",
+    "titulo": "ENEM 2025 regular, 1 azul, gabarito",
+    "localizador": "p. 1",
+    "estado": "PDF remoto idêntico"
+  },
+  {
+    "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2026_PV_impresso_D1_CD1.pdf",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "sha256": "a3619d4d70cf62e47c07a5b53d3319de8b34d5766a90e0e690db5a2c2647d9ea",
+    "instituicao": "Inep",
+    "titulo": "ENEM 2026 regular, 1 azul, prova",
+    "localizador": "Questões 6–45, pp. 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17",
+    "estado": "PDF remoto idêntico"
+  },
+  {
+    "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2026_GB_impresso_D1_CD1.pdf",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "sha256": "fa646f7a4ba5a43e1202f720572092b70d225eca420bed891153e93c3f6c887e",
+    "instituicao": "Inep",
+    "titulo": "ENEM 2026 regular, 1 azul, gabarito",
+    "localizador": "p. 1",
+    "estado": "PDF remoto idêntico"
+  },
+  {
+    "url": "https://www.in.gov.br/web/dou/-/retificacao-743375913",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "DOU",
+    "titulo": "Retificação de novembro",
+    "localizador": "13",
+    "estado": "Desafio de segurança, sem acesso ao teor"
+  },
+  {
+    "url": "https://www.in.gov.br/web/dou/-/retificacao-737098769",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "DOU",
+    "titulo": "Retificação de outubro",
+    "localizador": "5",
+    "estado": "Desafio de segurança, sem acesso ao teor"
+  },
+  {
+    "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+    "http": "503",
+    "consulta": "2027-01-01",
+    "sha256": "4f540d5439df00f88e13363ecaff3d884b83d16c1ae6cedbe5c2c3aabbf288b6",
+    "instituicao": "Inep",
+    "titulo": "Matrizes de Referência ENEM",
+    "localizador": "10–14, 33–36",
+    "estado": "PDF preservado"
+  },
+  {
+    "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "Inep",
+    "titulo": "Provas e gabaritos",
+    "localizador": "Aplicação regular",
+    "estado": "índice institucional"
+  }
+]

@@ -1,0 +1,1344 @@
+[
+  {
+    "objeto": "enem-2026-lc-1-1",
+    "grupo": "Estudo do texto: as sequências discursivas e os gêneros textuais no sistema de comunicação e informação",
+    "descricao": "modos de organização da composição textual",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 1"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 1, segmento 1 · C6 H18",
+    "pertinencia": {
+      "portugues": "C",
+      "literatura": "S",
+      "artes": "A",
+      "educacao-fisica": "A",
+      "ingles": "S",
+      "espanhol": "S",
+      "redacao": "A"
+    },
+    "anterior": "A",
+    "motivo": "Composição verbal auxilia a leitura de legendas.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": [
+      "portugues",
+      "literatura"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-1-2",
+    "grupo": "Estudo do texto: as sequências discursivas e os gêneros textuais no sistema de comunicação e informação",
+    "descricao": "atividades de produção escrita e de leitura de textos gerados nas diferentes esferas sociais - públicas e privadas",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 2"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 1, segmento 2 · C7 H23",
+    "pertinencia": {
+      "portugues": "C",
+      "literatura": "S",
+      "artes": "A",
+      "educacao-fisica": "A",
+      "ingles": "S",
+      "espanhol": "S",
+      "redacao": "S"
+    },
+    "anterior": "A",
+    "motivo": "Esferas de circulação situam o cartaz.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": [
+      "portugues",
+      "literatura"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-2-1",
+    "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+    "descricao": "performance corporal e identidades juvenis",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 1"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 1 · C3 H9",
+    "pertinencia": {
+      "portugues": "–",
+      "literatura": "–",
+      "artes": "A",
+      "educacao-fisica": "C",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "–"
+    },
+    "anterior": "–",
+    "motivo": "Corpo juvenil contextualiza danças urbanas.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": []
+  },
+  {
+    "objeto": "enem-2026-lc-2-2",
+    "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+    "descricao": "possibilidades de vivência crítica e emancipada do lazer",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 2"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 2 · C3 H10",
+    "pertinencia": {
+      "portugues": "–",
+      "literatura": "–",
+      "artes": "–",
+      "educacao-fisica": "C",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "–"
+    },
+    "anterior": "–",
+    "motivo": "Lazer não implica composição estética.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": []
+  },
+  {
+    "objeto": "enem-2026-lc-2-3",
+    "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+    "descricao": "mitos e verdades sobre os corpos masculino e feminino na sociedade atual",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 3"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 3 · C3 H9",
+    "pertinencia": {
+      "portugues": "–",
+      "literatura": "–",
+      "artes": "A",
+      "educacao-fisica": "C",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "–"
+    },
+    "anterior": "–",
+    "motivo": "Padrões de gênero contextualizam a representação.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": []
+  },
+  {
+    "objeto": "enem-2026-lc-2-4",
+    "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+    "descricao": "exercício físico e saúde",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 4"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 4 · C3 H10",
+    "pertinencia": {
+      "portugues": "–",
+      "literatura": "–",
+      "artes": "–",
+      "educacao-fisica": "C",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "–"
+    },
+    "anterior": "–",
+    "motivo": "Saúde não é operação estética.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": []
+  },
+  {
+    "objeto": "enem-2026-lc-2-5",
+    "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+    "descricao": "o corpo e a expressão artística e cultural",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 5"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 5 · C3 H11",
+    "pertinencia": {
+      "portugues": "–",
+      "literatura": "–",
+      "artes": "S",
+      "educacao-fisica": "C",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "–"
+    },
+    "anterior": "S",
+    "motivo": "A ação corporal produz sentido em cena.",
+    "habilidades": [
+      "H11",
+      "H12",
+      "H14"
+    ],
+    "competencias": [
+      "C3",
+      "C4"
+    ],
+    "eixos": [
+      "artes-eixo-cena",
+      "artes-eixo-danca"
+    ],
+    "topicos": [
+      "artes-performance",
+      "artes-ritual"
+    ],
+    "cobertura": [
+      "artes"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-2-6",
+    "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+    "descricao": "o corpo no mundo dos símbolos e como produção da cultura",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 6"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 6 · C3 H9",
+    "pertinencia": {
+      "portugues": "–",
+      "literatura": "–",
+      "artes": "A",
+      "educacao-fisica": "C",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "–"
+    },
+    "anterior": "–",
+    "motivo": "Simbolismo corporal contextualiza gestos.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": []
+  },
+  {
+    "objeto": "enem-2026-lc-2-7",
+    "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+    "descricao": "práticas corporais e autonomia",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 7"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 7 · C3 H11",
+    "pertinencia": {
+      "portugues": "–",
+      "literatura": "–",
+      "artes": "–",
+      "educacao-fisica": "C",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "–"
+    },
+    "anterior": "–",
+    "motivo": "Autonomia motora exige outra abordagem.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": []
+  },
+  {
+    "objeto": "enem-2026-lc-2-8",
+    "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+    "descricao": "condicionamentos e esforços físicos",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 8"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 8 · C3 H10",
+    "pertinencia": {
+      "portugues": "–",
+      "literatura": "–",
+      "artes": "–",
+      "educacao-fisica": "C",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "–"
+    },
+    "anterior": "–",
+    "motivo": "Esforço físico não mede expressividade.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": []
+  },
+  {
+    "objeto": "enem-2026-lc-2-9",
+    "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+    "descricao": "o esporte",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 9"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 9 · C3 H9",
+    "pertinencia": {
+      "portugues": "–",
+      "literatura": "–",
+      "artes": "–",
+      "educacao-fisica": "C",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "–"
+    },
+    "anterior": "–",
+    "motivo": "Competição não define fruição.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": []
+  },
+  {
+    "objeto": "enem-2026-lc-2-10",
+    "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+    "descricao": "a dança",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 10"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 10 · C3 H9",
+    "pertinencia": {
+      "portugues": "–",
+      "literatura": "–",
+      "artes": "S",
+      "educacao-fisica": "C",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "–"
+    },
+    "anterior": "S",
+    "motivo": "A dança articula linguagem e prática coletiva.",
+    "habilidades": [
+      "H14",
+      "H9"
+    ],
+    "competencias": [
+      "C3",
+      "C4"
+    ],
+    "eixos": [
+      "artes-eixo-danca"
+    ],
+    "topicos": [
+      "artes-rodas"
+    ],
+    "cobertura": [
+      "artes"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-2-11",
+    "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+    "descricao": "as lutas",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 11"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 11 · C3 H9",
+    "pertinencia": {
+      "portugues": "–",
+      "literatura": "–",
+      "artes": "–",
+      "educacao-fisica": "C",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "–"
+    },
+    "anterior": "–",
+    "motivo": "Luta não equivale a coreografia.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": []
+  },
+  {
+    "objeto": "enem-2026-lc-2-12",
+    "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+    "descricao": "os jogos",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 12"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 12 · C3 H9",
+    "pertinencia": {
+      "portugues": "–",
+      "literatura": "–",
+      "artes": "–",
+      "educacao-fisica": "C",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "–"
+    },
+    "anterior": "–",
+    "motivo": "Regras de jogo não caracterizam encenação.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": []
+  },
+  {
+    "objeto": "enem-2026-lc-2-13",
+    "grupo": "Estudo das práticas corporais: a linguagem corporal como integradora social e formadora de identidade",
+    "descricao": "as brincadeiras",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 13"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 2, segmento 13 · C3 H9",
+    "pertinencia": {
+      "portugues": "–",
+      "literatura": "–",
+      "artes": "–",
+      "educacao-fisica": "C",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "–"
+    },
+    "anterior": "–",
+    "motivo": "Brincadeira pode ser tema sem ser linguagem.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": []
+  },
+  {
+    "objeto": "enem-2026-lc-3-1",
+    "grupo": "Produção e recepção de textos artísticos: interpretação e representação do mundo para o fortalecimento dos processos de identidade e cidadania",
+    "descricao": "Artes Visuais: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 3, segmento 1 · C4 H12",
+    "pertinencia": {
+      "portugues": "S",
+      "literatura": "A",
+      "artes": "C",
+      "educacao-fisica": "A",
+      "ingles": "A",
+      "espanhol": "A",
+      "redacao": "–"
+    },
+    "anterior": "C",
+    "motivo": "Forma visual em contexto comunitário.",
+    "habilidades": [
+      "H1",
+      "H12",
+      "H13"
+    ],
+    "competencias": [
+      "C1",
+      "C4"
+    ],
+    "eixos": [
+      "artes-eixo-atual",
+      "artes-eixo-cinema",
+      "artes-eixo-forma",
+      "artes-eixo-historia",
+      "artes-eixo-leitura",
+      "artes-eixo-meios",
+      "artes-eixo-rupturas"
+    ],
+    "topicos": [
+      "artes-abstracao",
+      "artes-academia",
+      "artes-arquitetura",
+      "artes-barroco",
+      "artes-cidade",
+      "artes-cinema",
+      "artes-cor",
+      "artes-cubismo",
+      "artes-escultura",
+      "artes-espaco",
+      "artes-expressao",
+      "artes-foto",
+      "artes-instalacao",
+      "artes-leitura",
+      "artes-linha",
+      "artes-luz",
+      "artes-pintura",
+      "artes-plano",
+      "artes-rupestre"
+    ],
+    "cobertura": [
+      "portugues",
+      "artes"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-3-2",
+    "grupo": "Produção e recepção de textos artísticos: interpretação e representação do mundo para o fortalecimento dos processos de identidade e cidadania",
+    "descricao": "Teatro: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade, as fontes de criação",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 2"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 3, segmento 2 · C4 H13",
+    "pertinencia": {
+      "portugues": "A",
+      "literatura": "S",
+      "artes": "C",
+      "educacao-fisica": "A",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "–"
+    },
+    "anterior": "C",
+    "motivo": "A cena articula ator e plateia.",
+    "habilidades": [
+      "H12"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "eixos": [
+      "artes-eixo-cena"
+    ],
+    "topicos": [
+      "artes-oprimido",
+      "artes-palco",
+      "artes-rua",
+      "artes-teatro"
+    ],
+    "cobertura": [
+      "literatura",
+      "artes"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-3-3",
+    "grupo": "Produção e recepção de textos artísticos: interpretação e representação do mundo para o fortalecimento dos processos de identidade e cidadania",
+    "descricao": "Música: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade, as fontes de criação",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 3"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 3, segmento 3 · C4 H13",
+    "pertinencia": {
+      "portugues": "A",
+      "literatura": "S",
+      "artes": "C",
+      "educacao-fisica": "A",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "–"
+    },
+    "anterior": "C",
+    "motivo": "Fontes sonoras e práticas musicais.",
+    "habilidades": [
+      "H12",
+      "H14"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "eixos": [
+      "artes-eixo-musica",
+      "artes-eixo-som"
+    ],
+    "topicos": [
+      "artes-arranjo",
+      "artes-baiao",
+      "artes-bossa",
+      "artes-matrizes",
+      "artes-melodia",
+      "artes-mpb",
+      "artes-producao",
+      "artes-rap",
+      "artes-ritmo",
+      "artes-samba",
+      "artes-som"
+    ],
+    "cobertura": [
+      "literatura",
+      "artes"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-3-4",
+    "grupo": "Produção e recepção de textos artísticos: interpretação e representação do mundo para o fortalecimento dos processos de identidade e cidadania",
+    "descricao": "Dança: estrutura morfológica, sintática, o contexto da obra artística, o contexto da comunidade, as fontes de criação",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 4"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 3, segmento 4 · C4 H13",
+    "pertinencia": {
+      "portugues": "A",
+      "literatura": "S",
+      "artes": "C",
+      "educacao-fisica": "S",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "–"
+    },
+    "anterior": "C",
+    "motivo": "Movimento organizado como linguagem.",
+    "habilidades": [
+      "H12",
+      "H14"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "eixos": [
+      "artes-eixo-danca"
+    ],
+    "topicos": [
+      "artes-bale",
+      "artes-coreografia",
+      "artes-movimento",
+      "artes-urbana"
+    ],
+    "cobertura": [
+      "literatura",
+      "artes"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-3-5",
+    "grupo": "Produção e recepção de textos artísticos: interpretação e representação do mundo para o fortalecimento dos processos de identidade e cidadania",
+    "descricao": "Conteúdos estruturantes das linguagens artísticas (Artes Visuais, Dança, Música, Teatro), elaborados a partir de suas estruturas morfológicas e sintáticas",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 5"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 3, segmento 5 · C4 H13",
+    "pertinencia": {
+      "portugues": "A",
+      "literatura": "S",
+      "artes": "C",
+      "educacao-fisica": "A",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "–"
+    },
+    "anterior": "C",
+    "motivo": "Estrutura expressiva das quatro linguagens.",
+    "habilidades": [
+      "H12",
+      "H13",
+      "H22",
+      "H4"
+    ],
+    "competencias": [
+      "C1",
+      "C4",
+      "C7"
+    ],
+    "eixos": [
+      "artes-eixo-atual",
+      "artes-eixo-cinema",
+      "artes-eixo-leitura",
+      "artes-eixo-matrizes",
+      "artes-eixo-politica",
+      "artes-eixo-rupturas"
+    ],
+    "topicos": [
+      "artes-acaso",
+      "artes-censura",
+      "artes-comparar",
+      "artes-conceito",
+      "artes-concreto",
+      "artes-funcoes",
+      "artes-montagem",
+      "artes-patrimonio",
+      "artes-recepcao"
+    ],
+    "cobertura": [
+      "literatura",
+      "artes"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-3-6",
+    "grupo": "Produção e recepção de textos artísticos: interpretação e representação do mundo para o fortalecimento dos processos de identidade e cidadania",
+    "descricao": "inclusão, diversidade e multiculturalidade: a valorização da pluralidade expressada nas produções estéticas e artísticas das minorias sociais e dos portadores de necessidades especiais educacionais",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 6"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 3, segmento 6 · C4 H14",
+    "pertinencia": {
+      "portugues": "A",
+      "literatura": "S",
+      "artes": "C",
+      "educacao-fisica": "A",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "–"
+    },
+    "anterior": "C",
+    "motivo": "Pluralidade de autoria e acesso.",
+    "habilidades": [
+      "H13",
+      "H14"
+    ],
+    "competencias": [
+      "C4"
+    ],
+    "eixos": [
+      "artes-eixo-danca",
+      "artes-eixo-matrizes",
+      "artes-eixo-politica"
+    ],
+    "topicos": [
+      "artes-acesso",
+      "artes-africa",
+      "artes-autoria",
+      "artes-genero",
+      "artes-indigena",
+      "artes-negra",
+      "artes-plural",
+      "artes-popular"
+    ],
+    "cobertura": [
+      "literatura",
+      "artes"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-4-1",
+    "grupo": "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos",
+    "descricao": "produção literária e processo social",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 1"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 4, segmento 1 · C5 H15",
+    "pertinencia": {
+      "portugues": "A",
+      "literatura": "C",
+      "artes": "A",
+      "educacao-fisica": "–",
+      "ingles": "A",
+      "espanhol": "A",
+      "redacao": "–"
+    },
+    "anterior": "A",
+    "motivo": "Processo social situa adaptações.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": [
+      "literatura"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-4-2",
+    "grupo": "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos",
+    "descricao": "processos de formação literária e de formação nacional",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 2"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 4, segmento 2 · C5 H15",
+    "pertinencia": {
+      "portugues": "A",
+      "literatura": "C",
+      "artes": "A",
+      "educacao-fisica": "–",
+      "ingles": "A",
+      "espanhol": "A",
+      "redacao": "–"
+    },
+    "anterior": "A",
+    "motivo": "Formação nacional contextualiza pintura histórica.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": [
+      "literatura"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-4-3",
+    "grupo": "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos",
+    "descricao": "produção de textos literários, sua recepção e a constituição do patrimônio literário nacional",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 3"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 4, segmento 3 · C5 H15",
+    "pertinencia": {
+      "portugues": "A",
+      "literatura": "C",
+      "artes": "A",
+      "educacao-fisica": "–",
+      "ingles": "A",
+      "espanhol": "A",
+      "redacao": "–"
+    },
+    "anterior": "A",
+    "motivo": "Cânone literário permite contrastar instituições.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": [
+      "literatura"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-4-4",
+    "grupo": "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos",
+    "descricao": "relações entre a dialética cosmopolitismo/localismo e a produção literária nacional",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 4"
+    },
+    "referencia": "PDF p. 14, Anexo 1, grupo 4, segmento 4 · C5 H15",
+    "pertinencia": {
+      "portugues": "A",
+      "literatura": "C",
+      "artes": "A",
+      "educacao-fisica": "–",
+      "ingles": "A",
+      "espanhol": "A",
+      "redacao": "–"
+    },
+    "anterior": "A",
+    "motivo": "Regionalismos auxiliam comparações.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": [
+      "literatura"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-4-5",
+    "grupo": "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos",
+    "descricao": "elementos de continuidade e ruptura entre os diversos momentos da literatura brasileira",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 5"
+    },
+    "referencia": "PDF p. 15, Anexo 1, grupo 4, segmento 5 · C5 H15",
+    "pertinencia": {
+      "portugues": "A",
+      "literatura": "C",
+      "artes": "A",
+      "educacao-fisica": "–",
+      "ingles": "A",
+      "espanhol": "A",
+      "redacao": "–"
+    },
+    "anterior": "A",
+    "motivo": "Rupturas literárias contextualizam vanguardas.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": [
+      "literatura"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-4-6",
+    "grupo": "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos",
+    "descricao": "associações entre concepções artísticas e procedimentos de construção do texto literário em seus gêneros (épico/narrativo, lírico e dramático) e formas diversas",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 6"
+    },
+    "referencia": "PDF p. 15, Anexo 1, grupo 4, segmento 6 · C5 H16",
+    "pertinencia": {
+      "portugues": "S",
+      "literatura": "C",
+      "artes": "S",
+      "educacao-fisica": "–",
+      "ingles": "A",
+      "espanhol": "A",
+      "redacao": "–"
+    },
+    "anterior": "S",
+    "motivo": "Da escrita à cena e ao manifesto.",
+    "habilidades": [
+      "H12",
+      "H13",
+      "H16"
+    ],
+    "competencias": [
+      "C4",
+      "C5"
+    ],
+    "eixos": [
+      "artes-eixo-cena",
+      "artes-eixo-rupturas"
+    ],
+    "topicos": [
+      "artes-drama",
+      "artes-semana"
+    ],
+    "cobertura": [
+      "portugues",
+      "literatura",
+      "artes"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-4-7",
+    "grupo": "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos",
+    "descricao": "articulações entre os recursos expressivos e estruturais do texto literário e o processo social relacionado ao momento de sua produção",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 7"
+    },
+    "referencia": "PDF p. 15, Anexo 1, grupo 4, segmento 7 · C5 H15",
+    "pertinencia": {
+      "portugues": "S",
+      "literatura": "C",
+      "artes": "S",
+      "educacao-fisica": "–",
+      "ingles": "A",
+      "espanhol": "A",
+      "redacao": "–"
+    },
+    "anterior": "S",
+    "motivo": "Recursos de pintura e romance diante do mesmo processo social.",
+    "habilidades": [
+      "H13",
+      "H15"
+    ],
+    "competencias": [
+      "C4",
+      "C5"
+    ],
+    "eixos": [
+      "artes-eixo-rupturas"
+    ],
+    "topicos": [
+      "artes-social"
+    ],
+    "cobertura": [
+      "portugues",
+      "literatura",
+      "artes"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-4-8",
+    "grupo": "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos",
+    "descricao": "representação literária: natureza, função, organização e estrutura do texto literário",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 8"
+    },
+    "referencia": "PDF p. 15, Anexo 1, grupo 4, segmento 8 · C5 H17",
+    "pertinencia": {
+      "portugues": "A",
+      "literatura": "C",
+      "artes": "A",
+      "educacao-fisica": "–",
+      "ingles": "A",
+      "espanhol": "A",
+      "redacao": "–"
+    },
+    "anterior": "A",
+    "motivo": "Representação literária auxilia a comparação.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": [
+      "literatura"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-4-9",
+    "grupo": "Estudo do texto literário: relações entre produção literária e processo social, concepções artísticas, procedimentos de construção e recepção de textos",
+    "descricao": "relações entre literatura, outras artes e outros saberes",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 9"
+    },
+    "referencia": "PDF p. 15, Anexo 1, grupo 4, segmento 9 · C5 H16",
+    "pertinencia": {
+      "portugues": "S",
+      "literatura": "C",
+      "artes": "S",
+      "educacao-fisica": "–",
+      "ingles": "A",
+      "espanhol": "A",
+      "redacao": "–"
+    },
+    "anterior": "S",
+    "motivo": "Transposição entre palavra e outros meios.",
+    "habilidades": [
+      "H12",
+      "H13",
+      "H16"
+    ],
+    "competencias": [
+      "C4",
+      "C5"
+    ],
+    "eixos": [
+      "artes-eixo-cinema",
+      "artes-eixo-meios",
+      "artes-eixo-rupturas",
+      "artes-eixo-som"
+    ],
+    "topicos": [
+      "artes-adaptacao",
+      "artes-antropofagia",
+      "artes-cancao",
+      "artes-gravura"
+    ],
+    "cobertura": [
+      "portugues",
+      "literatura",
+      "artes"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-5-1",
+    "grupo": "Estudo dos aspectos linguísticos em diferentes textos: recursos expressivos da língua, procedimentos de construção e recepção de textos",
+    "descricao": "organização da macroestrutura semântica e a articulação entre idéias e proposições (relações lógicosemânticas)",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 5, segmento 1"
+    },
+    "referencia": "PDF p. 15, Anexo 1, grupo 5, segmento 1 · C6 H18",
+    "pertinencia": {
+      "portugues": "C",
+      "literatura": "S",
+      "artes": "A",
+      "educacao-fisica": "–",
+      "ingles": "S",
+      "espanhol": "S",
+      "redacao": "S"
+    },
+    "anterior": "A",
+    "motivo": "Macroestrutura auxilia leitura de roteiro.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": [
+      "portugues",
+      "literatura"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-6-1",
+    "grupo": "Estudo do texto argumentativo, seus gêneros e recursos linguísticos: argumentação: tipo, gêneros e usos em língua portuguesa",
+    "descricao": "formas de apresentação de diferentes pontos de vista",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 1"
+    },
+    "referencia": "PDF p. 15, Anexo 1, grupo 6, segmento 1 · C7 H22",
+    "pertinencia": {
+      "portugues": "C",
+      "literatura": "S",
+      "artes": "A",
+      "educacao-fisica": "–",
+      "ingles": "S",
+      "espanhol": "S",
+      "redacao": "S"
+    },
+    "anterior": "A",
+    "motivo": "Pontos de vista auxiliam leitura de propaganda.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": [
+      "portugues",
+      "literatura"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-6-2",
+    "grupo": "Estudo do texto argumentativo, seus gêneros e recursos linguísticos: argumentação: tipo, gêneros e usos em língua portuguesa",
+    "descricao": "organização e progressão textual",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 2"
+    },
+    "referencia": "PDF p. 15, Anexo 1, grupo 6, segmento 2 · C6 H18",
+    "pertinencia": {
+      "portugues": "C",
+      "literatura": "A",
+      "artes": "A",
+      "educacao-fisica": "–",
+      "ingles": "S",
+      "espanhol": "S",
+      "redacao": "S"
+    },
+    "anterior": "A",
+    "motivo": "Progressão textual auxilia contraste com montagem.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": [
+      "portugues"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-6-3",
+    "grupo": "Estudo do texto argumentativo, seus gêneros e recursos linguísticos: argumentação: tipo, gêneros e usos em língua portuguesa",
+    "descricao": "papéis sociais e comunicativos dos interlocutores, relação entre usos e propósitos comunicativos, função sociocomunicativa do gênero, aspectos da dimensão espaçotemporal em que se produz o texto",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 3"
+    },
+    "referencia": "PDF p. 15, Anexo 1, grupo 6, segmento 3 · C7 H23",
+    "pertinencia": {
+      "portugues": "C",
+      "literatura": "S",
+      "artes": "A",
+      "educacao-fisica": "A",
+      "ingles": "S",
+      "espanhol": "S",
+      "redacao": "S"
+    },
+    "anterior": "A",
+    "motivo": "Intenção do interlocutor contextualiza cartazes.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": [
+      "portugues",
+      "literatura"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-7-1",
+    "grupo": "Estudo dos aspectos linguísticos da língua portuguesa: usos da língua: norma culta e variação linguística",
+    "descricao": "uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "referencia": "PDF p. 15, Anexo 1, grupo 7, segmento 1 · C8 H26",
+    "pertinencia": {
+      "portugues": "C",
+      "literatura": "S",
+      "artes": "–",
+      "educacao-fisica": "–",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "S"
+    },
+    "anterior": "–",
+    "motivo": "Adequação verbal por si pertence a Português.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": [
+      "portugues",
+      "literatura"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-7-2",
+    "grupo": "Estudo dos aspectos linguísticos da língua portuguesa: usos da língua: norma culta e variação linguística",
+    "descricao": "uso dos recursos linguísticos em processo de coesão textual: elementos de articulação das sequências dos textos ou à construção da micro estrutura do texto",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 2"
+    },
+    "referencia": "PDF p. 15, Anexo 1, grupo 7, segmento 2 · C6 H18",
+    "pertinencia": {
+      "portugues": "C",
+      "literatura": "S",
+      "artes": "–",
+      "educacao-fisica": "–",
+      "ingles": "–",
+      "espanhol": "–",
+      "redacao": "S"
+    },
+    "anterior": "–",
+    "motivo": "Coesão verbal não é montagem.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": [
+      "portugues",
+      "literatura"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-8-1",
+    "grupo": "Estudo dos gêneros digitais: tecnologia da comunicação e informação: impacto e função social",
+    "descricao": "o texto literário típico da cultura de massa: o suporte textual em gêneros digitais",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 1"
+    },
+    "referencia": "PDF p. 15, Anexo 1, grupo 8, segmento 1 · C9 H29",
+    "pertinencia": {
+      "portugues": "S",
+      "literatura": "C",
+      "artes": "S",
+      "educacao-fisica": "–",
+      "ingles": "A",
+      "espanhol": "A",
+      "redacao": "–"
+    },
+    "anterior": "S",
+    "motivo": "Recriação visual de textos em circulação massiva.",
+    "habilidades": [
+      "H12",
+      "H21",
+      "H29"
+    ],
+    "competencias": [
+      "C4",
+      "C7",
+      "C9"
+    ],
+    "eixos": [
+      "artes-eixo-meios"
+    ],
+    "topicos": [
+      "artes-design"
+    ],
+    "cobertura": [
+      "portugues",
+      "literatura",
+      "artes"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-8-2",
+    "grupo": "Estudo dos gêneros digitais: tecnologia da comunicação e informação: impacto e função social",
+    "descricao": "a caracterização dos interlocutores na comunicação tecnológica",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 2"
+    },
+    "referencia": "PDF p. 15, Anexo 1, grupo 8, segmento 2 · C7 H23",
+    "pertinencia": {
+      "portugues": "C",
+      "literatura": "A",
+      "artes": "A",
+      "educacao-fisica": "–",
+      "ingles": "S",
+      "espanhol": "S",
+      "redacao": "A"
+    },
+    "anterior": "A",
+    "motivo": "Perfil do usuário contextualiza recepção.",
+    "habilidades": [],
+    "competencias": [],
+    "eixos": [],
+    "topicos": [],
+    "cobertura": [
+      "portugues"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-8-3",
+    "grupo": "Estudo dos gêneros digitais: tecnologia da comunicação e informação: impacto e função social",
+    "descricao": "os recursos linguísticos e os gêneros digitais",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 3"
+    },
+    "referencia": "PDF p. 15, Anexo 1, grupo 8, segmento 3 · C9 H29",
+    "pertinencia": {
+      "portugues": "C",
+      "literatura": "S",
+      "artes": "S",
+      "educacao-fisica": "–",
+      "ingles": "S",
+      "espanhol": "S",
+      "redacao": "A"
+    },
+    "anterior": "S",
+    "motivo": "Forma digital participa da construção artística.",
+    "habilidades": [
+      "H1",
+      "H12",
+      "H29"
+    ],
+    "competencias": [
+      "C1",
+      "C4",
+      "C9"
+    ],
+    "eixos": [
+      "artes-eixo-atual"
+    ],
+    "topicos": [
+      "artes-digital"
+    ],
+    "cobertura": [
+      "portugues",
+      "literatura",
+      "artes"
+    ]
+  },
+  {
+    "objeto": "enem-2026-lc-8-4",
+    "grupo": "Estudo dos gêneros digitais: tecnologia da comunicação e informação: impacto e função social",
+    "descricao": "a função social das novas tecnologias",
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 4"
+    },
+    "referencia": "PDF p. 15, Anexo 1, grupo 8, segmento 4 · C9 H28",
+    "pertinencia": {
+      "portugues": "S",
+      "literatura": "A",
+      "artes": "S",
+      "educacao-fisica": "A",
+      "ingles": "S",
+      "espanhol": "S",
+      "redacao": "A"
+    },
+    "anterior": "A",
+    "motivo": "A plataforma reorganiza acesso e autoria, operação central da análise da circulação.",
+    "habilidades": [
+      "H12",
+      "H28",
+      "H30"
+    ],
+    "competencias": [
+      "C4",
+      "C9"
+    ],
+    "eixos": [
+      "artes-eixo-atual"
+    ],
+    "topicos": [
+      "artes-rede"
+    ],
+    "cobertura": [
+      "portugues",
+      "artes"
+    ]
+  }
+]

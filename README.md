@@ -4,11 +4,13 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 ## Beta v0.1.0-beta.1
 
-O ENEM tem currículos de Matemática, Física, Química, Biologia, História, Geografia, Filosofia, Sociologia, Língua Portuguesa e Literatura. As dez disciplinas oferecem prática nos tópicos com questões classificadas. A revisão audiovisual permanece pendente. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
+O ENEM tem currículos de Matemática, Física, Química, Biologia, História, Geografia, Filosofia, Sociologia, Língua Portuguesa, Literatura e Artes. As dez primeiras disciplinas oferecem prática nos tópicos com questões classificadas. A revisão audiovisual permanece pendente. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
 
 ## Estado do projeto
 
 [Literatura](docs/reports/17a-literatura.md) está disponível em `/enem/literatura/` com [81 tópicos](research/enem/17a-topicos.md) e progresso local. A [consolidação](docs/reports/17cde-literatura.md) acrescentou cinco listas. Em Mais filtros, marque “Incluir tópicos secundários” para incluir também os 20 itens compartilhados com Português.
+
+[Artes](docs/reports/18a-artes.md) oferece [70 tópicos em 13 eixos](research/enem/18a-topicos.md) em `/enem/artes/`, com objetivos e progresso local. A pesquisa de materiais e a classificação definitiva ficam para as próximas etapas.
 
 [Língua Portuguesa](docs/reports/16a-portugues.md) oferece um [roteiro de 76 tópicos](research/enem/16a-topicos.md) com progresso local em `/enem/portugues/`. A [consolidação](docs/reports/16cde-portugues.md) inclui [indicações em todos os tópicos](research/enem/16c-materiais.md), 124 questões elegíveis e oito listas referenciais.
 

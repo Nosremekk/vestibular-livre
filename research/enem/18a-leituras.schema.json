@@ -1,0 +1,236 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Candidatas a leitura de Artes por edição",
+  "type": "array",
+  "uniqueItems": true,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "titulo",
+      "autor",
+      "instituicao",
+      "tipo",
+      "urlOficial",
+      "edicao",
+      "tradutor",
+      "ano",
+      "dataPesquisa",
+      "evidenciaDocumental",
+      "acesso",
+      "direitosOriginal",
+      "direitosEdicao",
+      "associacoes",
+      "idioma",
+      "limitacoes"
+    ],
+    "properties": {
+      "titulo": {
+        "$ref": "#/$defs/texto"
+      },
+      "autor": {
+        "$ref": "#/$defs/opcional"
+      },
+      "instituicao": {
+        "$ref": "#/$defs/texto"
+      },
+      "tipo": {
+        "enum": [
+          "obra",
+          "excerto",
+          "critica",
+          "introducao"
+        ]
+      },
+      "urlOficial": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https?://[^/\\s]+"
+      },
+      "edicao": {
+        "$ref": "#/$defs/opcional"
+      },
+      "tradutor": {
+        "$ref": "#/$defs/opcional"
+      },
+      "ano": {
+        "type": [
+          "integer",
+          "null"
+        ]
+      },
+      "dataPesquisa": {
+        "type": "string",
+        "format": "date"
+      },
+      "evidenciaDocumental": {
+        "$ref": "#/$defs/texto"
+      },
+      "acesso": {
+        "enum": [
+          "integral-gratuito",
+          "parcial",
+          "restrito",
+          "pendente"
+        ]
+      },
+      "direitosOriginal": {
+        "$ref": "#/$defs/texto"
+      },
+      "direitosEdicao": {
+        "$ref": "#/$defs/texto"
+      },
+      "associacoes": {
+        "type": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "topico",
+            "escopo",
+            "localizador",
+            "prioridade"
+          ],
+          "properties": {
+            "topico": {
+              "enum": [
+                "artes-funcoes",
+                "artes-recepcao",
+                "artes-leitura",
+                "artes-comparar",
+                "artes-linha",
+                "artes-cor",
+                "artes-espaco",
+                "artes-abstracao",
+                "artes-pintura",
+                "artes-gravura",
+                "artes-escultura",
+                "artes-arquitetura",
+                "artes-foto",
+                "artes-design",
+                "artes-rupestre",
+                "artes-sagrado",
+                "artes-renascimento",
+                "artes-barroco",
+                "artes-academia",
+                "artes-luz",
+                "artes-expressao",
+                "artes-cubismo",
+                "artes-acaso",
+                "artes-semana",
+                "artes-antropofagia",
+                "artes-social",
+                "artes-concreto",
+                "artes-indigena",
+                "artes-autoria",
+                "artes-africa",
+                "artes-negra",
+                "artes-patrimonio",
+                "artes-popular",
+                "artes-som",
+                "artes-ritmo",
+                "artes-melodia",
+                "artes-arranjo",
+                "artes-cancao",
+                "artes-matrizes",
+                "artes-samba",
+                "artes-baiao",
+                "artes-bossa",
+                "artes-mpb",
+                "artes-rap",
+                "artes-producao",
+                "artes-teatro",
+                "artes-palco",
+                "artes-drama",
+                "artes-rua",
+                "artes-oprimido",
+                "artes-performance",
+                "artes-movimento",
+                "artes-coreografia",
+                "artes-bale",
+                "artes-rodas",
+                "artes-ritual",
+                "artes-urbana",
+                "artes-plural",
+                "artes-plano",
+                "artes-montagem",
+                "artes-cinema",
+                "artes-adaptacao",
+                "artes-conceito",
+                "artes-instalacao",
+                "artes-cidade",
+                "artes-digital",
+                "artes-rede",
+                "artes-censura",
+                "artes-genero",
+                "artes-acesso"
+              ]
+            },
+            "escopo": {
+              "$ref": "#/$defs/texto"
+            },
+            "localizador": {
+              "$ref": "#/$defs/opcional"
+            },
+            "prioridade": {
+              "enum": [
+                "principal",
+                "alternativa",
+                "complementar"
+              ]
+            },
+            "suficiencia": {
+              "enum": [
+                "pendente",
+                "parcial",
+                "prevista",
+                "insuficiente"
+              ]
+            }
+          }
+        }
+      },
+      "idioma": {
+        "anyOf": [
+          {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "limitacoes": {
+        "anyOf": [
+          {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "texto": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "opcional": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/$defs/texto"
+        }
+      ]
+    }
+  },
+  "minItems": 1
+}
