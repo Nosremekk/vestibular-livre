@@ -60,3 +60,7 @@ A [auditoria de Sociologia](../research/enem/sociologia-2026.md) registra uma de
 Execute `python scripts/audit/enem_portugues.py caminho-do-pdf` com a [versão preservada](../research/enem/linguagens-2026.md). A [tabela editorial](../research/enem/16a-area.md) distingue o recorte central ou compartilhado do apoio. Ao integrar outra disciplina, reutilize a unidade existente e atualize sua cobertura global e os testes de união, preservando o recorte de Português.
 
 Para Literatura, revisar os 30 focos preliminares e os 23 cruzamentos com Português na [distribuição de Linguagens](../research/enem/16d-distribuicao.md). Separar construção estética, tradição e contexto de circulação da inferência linguística. Preservar o mesmo item em ambos os recortes.
+
+## Literatura
+
+Execute `python scripts/audit/enem_literatura.py caminho-da-matriz.pdf`. O script reutiliza a conferência das pp. 2–4 e 14–15, confronta a segmentação histórica de 16A, os tópicos, as obras, o reuso e a triagem de Linguagens. Para recalcular a união, contar IDs distintos de objetos com origem programa. A fonte de um complemento explica o recorte e não soma cobertura.

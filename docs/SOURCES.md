@@ -18,3 +18,7 @@ Para atualizar o registro, siga a [metodologia](CURRICULUM_AUDIT.md). Registre a
 ### Linguagens
 
 A [auditoria de 2026](../research/enem/linguagens-2026.md) registra a remissão do edital, as duas apresentações da matriz, a variante de C9, os hashes e os cuidados com a numeração do primeiro dia.
+
+### Literatura — 2026
+
+[Registro das consultas de 17A](../research/enem/17a-fontes.json) e [análise de vigência, divergência de C9 e acesso a edições](../research/enem/literatura-2026.md). Preservar a redação do documento apontado no edital enquanto não houver substituição comprovada.
