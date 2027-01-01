@@ -77037,7 +77037,8 @@
         "justificativa": "A metáfora rompe a expectativa de definição de verbete.",
         "principal": "portugues-imagens",
         "secundarios": [
-          "portugues-generos"
+          "portugues-generos",
+          "literatura-imagem"
         ]
       }
     },
@@ -77095,8 +77096,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar crítica da hipocrisia ao contexto oitocentista."
+        "estado": "classificada",
+        "justificativa": "Relacionar crítica da hipocrisia ao contexto oitocentista.",
+        "principal": "literatura-firmina",
+        "secundarios": []
       }
     },
     {
@@ -77127,8 +77130,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "O olhar remete à interioridade da personagem."
+        "estado": "classificada",
+        "justificativa": "O olhar remete à interioridade da personagem.",
+        "principal": "literatura-personagem",
+        "secundarios": []
       }
     },
     {
@@ -77174,7 +77179,9 @@
         "estado": "classificada",
         "justificativa": "Localizar a expressão da subjetividade entre recursos poéticos.",
         "principal": "portugues-funcoes",
-        "secundarios": []
+        "secundarios": [
+          "literatura-cancao"
+        ]
       }
     },
     {
@@ -77222,7 +77229,9 @@
         "estado": "classificada",
         "justificativa": "O contraste entre ingenuidade e cálculo constrói a ironia.",
         "principal": "portugues-ironia",
-        "secundarios": []
+        "secundarios": [
+          "literatura-ironia"
+        ]
       }
     },
     {
@@ -77235,8 +77244,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar julgamento das personagens ao cientificismo."
+        "estado": "classificada",
+        "justificativa": "Relacionar julgamento das personagens ao cientificismo.",
+        "principal": "literatura-naturalismo",
+        "secundarios": []
       }
     },
     {
@@ -77249,8 +77260,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Associar o drama dos retirantes ao romance de 1930."
+        "estado": "classificada",
+        "justificativa": "Associar o drama dos retirantes ao romance de 1930.",
+        "principal": "literatura-trinta",
+        "secundarios": []
       }
     },
     {
@@ -77314,7 +77327,9 @@
         "estado": "classificada",
         "justificativa": "Identificar a discussão metalinguística da brevidade da crônica.",
         "principal": "portugues-memoria",
-        "secundarios": []
+        "secundarios": [
+          "literatura-meta"
+        ]
       }
     },
     {
@@ -77389,8 +77404,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer o afeto na construção lírica do luto."
+        "estado": "classificada",
+        "justificativa": "Reconhecer o afeto na construção lírica do luto.",
+        "principal": "literatura-eu",
+        "secundarios": []
       }
     },
     {
@@ -77403,8 +77420,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar a atitude ambivalente perante comportamentos coletivos."
+        "estado": "classificada",
+        "justificativa": "Identificar a atitude ambivalente perante comportamentos coletivos. A ambivalência é da perspectiva de quem observa. Não é preciso demonstrar intenção satírica.",
+        "principal": "literatura-foco",
+        "secundarios": []
       }
     },
     {
@@ -77433,8 +77452,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Analisar o tratamento anedótico da violência narrada."
+        "estado": "classificada",
+        "justificativa": "Analisar o tratamento anedótico da violência narrada. Distinguir o efeito de humor da banalização da violência contra a trabalhadora.",
+        "principal": "literatura-ironia",
+        "secundarios": []
       }
     },
     {
@@ -77639,8 +77660,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Analisar marcas narrativas das violências racial e de gênero."
+        "estado": "classificada",
+        "justificativa": "Analisar marcas narrativas das violências racial e de gênero. A escolha da voz e suas marcas de violência são decisivas. Não inferir a identidade da autora pela narradora.",
+        "principal": "literatura-vozes",
+        "secundarios": []
       }
     },
     {
@@ -77721,8 +77744,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Situar a descrição impressionista na renovação do romance urbano."
+        "estado": "classificada",
+        "justificativa": "Situar a descrição impressionista na renovação do romance urbano.",
+        "principal": "literatura-imagem",
+        "secundarios": []
       }
     },
     {
@@ -77735,8 +77760,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar a atitude lírica diante do desejo."
+        "estado": "classificada",
+        "justificativa": "Identificar a atitude lírica diante do desejo.",
+        "principal": "literatura-eu",
+        "secundarios": []
       }
     },
     {
@@ -77752,7 +77779,9 @@
         "estado": "classificada",
         "justificativa": "O modo de narrar oralmente explica a atração pela novela.",
         "principal": "portugues-prosodia",
-        "secundarios": []
+        "secundarios": [
+          "literatura-oral"
+        ]
       }
     },
     {
@@ -77884,7 +77913,9 @@
         "estado": "classificada",
         "justificativa": "Associar transmissão oral e ancestralidade africana.",
         "principal": "portugues-patrimonio",
-        "secundarios": []
+        "secundarios": [
+          "literatura-oral"
+        ]
       }
     },
     {
@@ -77934,7 +77965,9 @@
         "estado": "classificada",
         "justificativa": "A lavoura oferece uma imagem do trabalho com a palavra.",
         "principal": "portugues-imagens",
-        "secundarios": []
+        "secundarios": [
+          "literatura-meta"
+        ]
       }
     },
     {
@@ -77947,8 +77980,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Analisar a antecipação literária do apagamento da escravidão."
+        "estado": "classificada",
+        "justificativa": "Analisar a antecipação literária do apagamento da escravidão. A projeção ficcional denuncia o apagamento do cativeiro, não a recepção do livro.",
+        "principal": "literatura-sociedade",
+        "secundarios": []
       }
     },
     {
@@ -77982,7 +78017,9 @@
         "estado": "classificada",
         "justificativa": "Relacionar expressão emotiva e dificuldade de comunicar.",
         "principal": "portugues-funcoes",
-        "secundarios": []
+        "secundarios": [
+          "literatura-eu"
+        ]
       }
     },
     {
@@ -77998,7 +78035,9 @@
         "estado": "classificada",
         "justificativa": "A oposição de imagens gera desconcerto na retomada histórica.",
         "principal": "portugues-contraste",
-        "secundarios": []
+        "secundarios": [
+          "literatura-dialogo"
+        ]
       }
     },
     {
@@ -78011,8 +78050,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer a representação do medo político na década de 1970."
+        "estado": "classificada",
+        "justificativa": "Reconhecer a representação do medo político na década de 1970.",
+        "principal": "literatura-resistencia",
+        "secundarios": []
       }
     },
     {
@@ -78025,8 +78066,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Distinguir tradição lírica e banalização contemporânea."
+        "estado": "classificada",
+        "justificativa": "Distinguir tradição lírica e banalização contemporânea.",
+        "principal": "literatura-dialogo",
+        "secundarios": []
       }
     },
     {
@@ -78605,8 +78648,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar a voz narrativa à exploração após a abolição."
+        "estado": "classificada",
+        "justificativa": "Relacionar a voz narrativa à exploração após a abolição. O ponto de vista revela a continuidade de relações de exploração após a abolição.",
+        "principal": "literatura-sociedade",
+        "secundarios": []
       }
     },
     {
@@ -78654,7 +78699,9 @@
         "estado": "classificada",
         "justificativa": "Reconhecer a tematização da própria palavra na canção.",
         "principal": "portugues-funcoes",
-        "secundarios": []
+        "secundarios": [
+          "literatura-meta"
+        ]
       }
     },
     {
@@ -78752,7 +78799,9 @@
         "estado": "classificada",
         "justificativa": "Interpretar a apropriação de uma narrativa machadiana.",
         "principal": "portugues-intertexto",
-        "secundarios": []
+        "secundarios": [
+          "literatura-dialogo"
+        ]
       }
     },
     {
@@ -78765,8 +78814,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconstruir as representações de parentesco pela perspectiva narrativa."
+        "estado": "classificada",
+        "justificativa": "Reconstruir as representações de parentesco pela perspectiva narrativa. Reconstruir a filiação pelo relato, sem tomar a narrativa como autobiografia comprovada.",
+        "principal": "literatura-memoria",
+        "secundarios": []
       }
     },
     {
@@ -78797,8 +78848,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar ironia narrativa e alienação da elite."
+        "estado": "classificada",
+        "justificativa": "Relacionar ironia narrativa e alienação da elite.",
+        "principal": "literatura-machado",
+        "secundarios": []
       }
     },
     {
@@ -78811,8 +78864,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer a construção lírica de um vínculo afetivo."
+        "estado": "classificada",
+        "justificativa": "Reconhecer a construção lírica de um vínculo afetivo.",
+        "principal": "literatura-eu",
+        "secundarios": []
       }
     },
     {
@@ -78861,8 +78916,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Situar a tensão entre casamento e patrimônio no romantismo."
+        "estado": "classificada",
+        "justificativa": "Situar a tensão entre casamento e patrimônio no romantismo.",
+        "principal": "literatura-urbano",
+        "secundarios": []
       }
     },
     {
@@ -78910,7 +78967,9 @@
         "estado": "classificada",
         "justificativa": "A metáfora espacial traduz uma crise de identidade.",
         "principal": "portugues-imagens",
-        "secundarios": []
+        "secundarios": [
+          "literatura-imagem"
+        ]
       }
     },
     {
@@ -78927,7 +78986,8 @@
         "justificativa": "Interpretar o conflito entre padrão histórico e fala representada.",
         "principal": "portugues-norma",
         "secundarios": [
-          "portugues-variacao"
+          "portugues-variacao",
+          "literatura-fala"
         ]
       }
     },
@@ -78975,7 +79035,8 @@
         "justificativa": "Distinguir expressão poética e formatos de carta e receita.",
         "principal": "portugues-generos",
         "secundarios": [
-          "portugues-funcoes"
+          "portugues-funcoes",
+          "literatura-generos"
         ]
       }
     },
@@ -79206,7 +79267,9 @@
         "estado": "classificada",
         "justificativa": "A experiência pessoal sustenta a identificação da crônica.",
         "principal": "portugues-memoria",
-        "secundarios": []
+        "secundarios": [
+          "literatura-cronica"
+        ]
       }
     },
     {
@@ -79274,8 +79337,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer idealização romântica do papel feminino."
+        "estado": "classificada",
+        "justificativa": "Reconhecer idealização romântica do papel feminino.",
+        "principal": "literatura-regional",
+        "secundarios": []
       }
     },
     {
@@ -79352,8 +79417,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar conflito amoroso e estética simbolista."
+        "estado": "classificada",
+        "justificativa": "Relacionar conflito amoroso e estética simbolista.",
+        "principal": "literatura-simbolo",
+        "secundarios": []
       }
     },
     {
@@ -79426,8 +79493,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Analisar a reiteração do medo como expressão de incerteza."
+        "estado": "classificada",
+        "justificativa": "Analisar a reiteração do medo como expressão de incerteza.",
+        "principal": "literatura-figuras",
+        "secundarios": []
       }
     },
     {
@@ -79532,8 +79601,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar a recusa lírica da perda."
+        "estado": "classificada",
+        "justificativa": "Interpretar a recusa lírica da perda.",
+        "principal": "literatura-eu",
+        "secundarios": []
       }
     },
     {
@@ -79546,8 +79617,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar a representação da terra à permanência de privilégios."
+        "estado": "classificada",
+        "justificativa": "Relacionar a representação da terra à permanência de privilégios. A permanência do legado escravista se inscreve na imagem da terra.",
+        "principal": "literatura-sociedade",
+        "secundarios": []
       }
     },
     {
@@ -79600,7 +79673,8 @@
         "justificativa": "A limitação espacial do suporte condiciona a escrita.",
         "principal": "portugues-suporte",
         "secundarios": [
-          "portugues-memoria"
+          "portugues-memoria",
+          "literatura-massa"
         ]
       }
     },
@@ -79686,7 +79760,8 @@
         "justificativa": "A alusão ao mito reorganiza a leitura entre textos.",
         "principal": "portugues-intertexto",
         "secundarios": [
-          "portugues-comparacao"
+          "portugues-comparacao",
+          "literatura-dialogo"
         ]
       }
     },
@@ -79732,8 +79807,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer a construção narrativa do escárnio."
+        "estado": "classificada",
+        "justificativa": "Reconhecer a construção narrativa do escárnio.",
+        "principal": "literatura-ironia",
+        "secundarios": []
       }
     },
     {
@@ -80025,8 +80102,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar relações de sujeição na representação das mulheres."
+        "estado": "classificada",
+        "justificativa": "Identificar relações de sujeição na representação das mulheres.",
+        "principal": "literatura-sociedade",
+        "secundarios": []
       }
     },
     {
@@ -80040,8 +80119,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar a subserviência rural ao romance de 1930."
+        "estado": "classificada",
+        "justificativa": "Relacionar a subserviência rural ao romance de 1930.",
+        "principal": "literatura-trinta",
+        "secundarios": []
       }
     },
     {
@@ -80076,7 +80157,8 @@
         "justificativa": "O aspecto habitual do imperfeito sustenta a memória.",
         "principal": "portugues-verbos",
         "secundarios": [
-          "portugues-memoria"
+          "portugues-memoria",
+          "literatura-tempo"
         ]
       }
     },
@@ -80091,8 +80173,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar a construção estética à fala da coletividade."
+        "estado": "classificada",
+        "justificativa": "Relacionar a construção estética à fala da coletividade.",
+        "principal": "literatura-regiao",
+        "secundarios": []
       }
     },
     {
@@ -80191,7 +80275,8 @@
         "justificativa": "Reconhecer a transformação de um gênero jurídico em crítica.",
         "principal": "portugues-intertexto",
         "secundarios": [
-          "portugues-generos"
+          "portugues-generos",
+          "literatura-parodia"
         ]
       }
     },
@@ -80208,7 +80293,9 @@
         "estado": "classificada",
         "justificativa": "Relacionar as perspectivas de escrita e recepção.",
         "principal": "portugues-comparacao",
-        "secundarios": []
+        "secundarios": [
+          "literatura-recepcao"
+        ]
       }
     },
     {
@@ -80287,8 +80374,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar a transfiguração poética da floresta."
+        "estado": "classificada",
+        "justificativa": "Interpretar a transfiguração poética da floresta.",
+        "principal": "literatura-imagem",
+        "secundarios": []
       }
     },
     {
@@ -80329,8 +80418,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar soberania na construção do eu lírico."
+        "estado": "classificada",
+        "justificativa": "Interpretar soberania na construção do eu lírico.",
+        "principal": "literatura-eu",
+        "secundarios": []
       }
     },
     {
@@ -80343,8 +80434,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar simbolismo e repressão na década de 1970."
+        "estado": "classificada",
+        "justificativa": "Relacionar simbolismo e repressão na década de 1970.",
+        "principal": "literatura-resistencia",
+        "secundarios": []
       }
     },
     {
