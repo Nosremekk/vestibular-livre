@@ -4,11 +4,11 @@ Projeto brasileiro gratuito e de código aberto para organizar materiais de estu
 
 ## Beta v0.1.0-beta.1
 
-O ENEM tem currículos de Matemática, Física, Química, Biologia, História, Geografia, Filosofia, Sociologia e Língua Portuguesa. As oito primeiras oferecem prática nos tópicos com questões classificadas. A revisão audiovisual permanece pendente. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
+O ENEM tem currículos de Matemática, Física, Química, Biologia, História, Geografia, Filosofia, Sociologia e Língua Portuguesa. As nove disciplinas oferecem prática nos tópicos com questões classificadas. A revisão audiovisual permanece pendente. FUVEST, UNESP e UNICAMP estão em preparação. As listas públicas usam referências às provas. Não há gabarito comentado aprovado. Consulte a [auditoria da beta](docs/BETA.md).
 
 ## Estado do projeto
 
-[Língua Portuguesa](docs/reports/16a-portugues.md) oferece um [roteiro de 76 tópicos](research/enem/16a-topicos.md) com progresso local em `/enem/portugues/`. Aulas e questões ainda não foram associadas.
+[Língua Portuguesa](docs/reports/16a-portugues.md) oferece um [roteiro de 76 tópicos](research/enem/16a-topicos.md) com progresso local em `/enem/portugues/`. A [consolidação](docs/reports/16cde-portugues.md) inclui [indicações em todos os tópicos](research/enem/16c-materiais.md), 124 questões elegíveis e oito listas referenciais.
 
 [Sociologia do ENEM 2026](research/enem/sociologia-2026.md) está em `/enem/sociologia/` com 64 tópicos em 11 eixos e progresso local. A [consolidação](docs/reports/15cde-sociologia.md) acrescenta [indicações nos 64 tópicos](research/enem/15c-materiais.md), [29 questões principais e 23 compartilhadas](research/enem/15d-distribuicao.md) e [cinco listas](docs/reports/15e-listas-sociologia.md). Para acessar as 52 questões na seleção personalizada, marque **Incluir tópicos secundários**. A [auditoria 15A](docs/reports/15a-sociologia.md) documenta os limites do recorte curricular.
 

@@ -159,3 +159,7 @@ O [roteiro 15A](../research/enem/15a-topicos.json) mantém o formato da 14A. O [
 Na [fila 15A](../research/enem/15a-questoes.json), `elegivelGlobal` descreve a prática anterior à classificação de Sociologia. O campo `pareceresAnteriores` conserva a decisão por disciplina. O valor pendente de `revisaoSociologia` não altera a resposta oficial nem os tópicos já classificados. A fila é um retrato de pesquisa, fora do build.
 
 Os [pareceres 15D](../research/enem/15d-questoes.json) usam `estado` e `principal` para o recorte local. `principalNoCatalogo` pode continuar em outra disciplina mesmo sem tema de Sociologia aceito. Para confrontar a fila original, o auditor desconsidera apenas os vínculos novos de Sociologia. Os testes da área conferem os vínculos atuais contra as decisões individuais.
+
+## Opção estrangeira
+
+Para o ENEM do primeiro dia, as posições 1 a 5 exigem o campo `idioma` e sufixo correspondente (`-ingles` ou `-espanhol`). A chave de gabarito referencia o ID completo. As demais posições mantêm o formato sem idioma. Um índice por ano e número perde uma das duas versões.
