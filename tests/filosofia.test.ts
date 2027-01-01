@@ -58,7 +58,7 @@ test('preserva a fila preliminar e deduplica o recorte de Filosofia com Históri
   const banco = montarBanco(catalogo)
   const consultar = (disciplinas: string[], secundarios = true) =>
     filtrar(banco, { disciplinas, secundarios }).map(q => q.id)
-  const ativos = new Set(consultar(banco.disciplinas.map(d => d.id).filter(id => id !== 'filosofia' && id !== 'sociologia' && id !== 'portugues')))
+  const ativos = new Set(consultar(banco.disciplinas.map(d => d.id).filter(id => id !== 'filosofia' && id !== 'sociologia' && id !== 'portugues' && id !== 'literatura')))
   assert.equal(ativos.size, 577)
   const principais = consultar(['filosofia'], false)
   const todos = consultar(['filosofia'])
@@ -66,7 +66,7 @@ test('preserva a fila preliminar e deduplica o recorte de Filosofia com Históri
   assert.equal(todos.length, 39)
   assert.ok(todos.every(id => fila.some(q => q.id === id)))
   assert.equal(todos.filter(id => ativos.has(id)).length, 3)
-  assert.deepEqual(new Set([...ativos, ...todos]), new Set(banco.questoes.filter(q => !q.topicos[0].startsWith('sociologia-') && !q.topicos[0].startsWith('portugues-')).map(q => q.id)))
+  assert.deepEqual(new Set([...ativos, ...todos]), new Set(banco.questoes.filter(q => !q.topicos[0].startsWith('sociologia-') && !q.topicos[0].startsWith('portugues-') && !q.topicos[0].startsWith('literatura-')).map(q => q.id)))
   const combinados = consultar(['historia', 'filosofia'])
   assert.equal(combinados.length, 112)
   assert.deepEqual(new Set(combinados), new Set([...consultar(['historia']), ...todos]))

@@ -56,7 +56,14 @@ test('reconcilia pesquisa, prioridades, capítulos e reuso em Português', () =>
     assert.deepEqual(d.associacoes.map(a => a.topico), v.associacoes.map(a => a.topico))
     assert.equal(v.urlOficial, 'https://www.youtube.com/watch?v=' + v.youtubeId)
     const aulas = catalogo.materiais.filter(m => m.endereco === v.urlOficial)
-    assert.equal(aulas.length, d.material ? 1 : 0)
+    // A seleção em outro recorte não altera a decisão da 16C.
+    if (['a_aYxgtmUKQ', 'KuF5k0o8JQo', '6YKY4IfIVtc'].includes(v.youtubeId)) {
+      assert.equal(d.material, undefined)
+      assert.equal(aulas.length, 1)
+      assert.ok(aulas[0].associacoes.every(a => a.topico.startsWith('literatura-')))
+    } else {
+      assert.equal(aulas.length, d.material ? 1 : 0)
+    }
     for (const a of d.associacoes) {
       assert.ok(a.justificativa.trim())
       if (['rejeitada', 'pendente'].includes(a.decisao)) continue
@@ -84,7 +91,7 @@ test('mantém as opções estrangeiras e seus gabaritos independentes', () => {
     assert.equal(q.numero, i.numero)
     assert.deepEqual(q.fonte, i.fonte)
     assert.ok(g.situacao === 'valida' && g.resposta === i.resposta)
-    assert.equal(banco.questoes.some(x => x.id === i.id), i.estado === 'classificada')
+    assert.equal(banco.questoes.some(x => x.id === i.id), i.estado === 'classificada' || i.disciplinas[0] === 'literatura')
   }
   const copia = structuredClone(catalogo)
   const ingles = copia.questoes.find(q => q.idioma === 'ingles')!

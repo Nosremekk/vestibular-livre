@@ -59719,7 +59719,7 @@
         "reproducao": "pendente"
       },
       "direitos": "Somente link para a publicação original.",
-      "nome": "ENEM PPL 2017 - Teoria Literária | Nesse trecho, Vinicius de Moraes exercita a crônica para...",
+      "nome": "ENEM PPL 2017 — a crônica de Vinicius de Moraes",
       "endereco": "https://www.youtube.com/watch?v=Sdoi4mmAbpI",
       "associacoes": [
         {
@@ -63175,7 +63175,7 @@
         {
           "topico": "literatura-digital",
           "prioridade": "complementar",
-          "justificativa": "Apoio para comparar ordem de leitura em rede e brevidade impressa. Digitalização não implica hiperficção."
+          "justificativa": "Comparar brevidade e hipertexto. A definição do microconto sozinha não explica o suporte digital."
         }
       ]
     },
@@ -63936,8 +63936,8 @@
       "associacoes": [
         {
           "topico": "literatura-digital",
-          "prioridade": "principal",
-          "justificativa": "Introdução para comparar ordem de leitura em rede e brevidade impressa. Digitalização não implica hiperficção."
+          "prioridade": "complementar",
+          "justificativa": "Contexto de criação de literatura digital. Verificar acessibilidade da formação antes de indicar como introdução."
         }
       ]
     },
@@ -90656,6 +90656,81 @@
         "enem-2024-regular-dia1-azul-45",
         "enem-2025-regular-dia1-azul-39",
         "enem-2026-regular-dia1-azul-40"
+      ]
+    },
+    {
+      "id": "literatura-narrativa",
+      "nome": "Literatura — Narrador e personagens",
+      "disciplina": "literatura",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-23",
+        "enem-2022-regular-dia1-azul-29",
+        "enem-2022-regular-dia1-azul-41",
+        "enem-2023-regular-dia1-azul-7",
+        "enem-2024-regular-dia1-azul-29",
+        "enem-2024-regular-dia1-azul-31",
+        "enem-2025-regular-dia1-azul-40",
+        "enem-2026-regular-dia1-azul-12"
+      ]
+    },
+    {
+      "id": "literatura-poesia",
+      "nome": "Literatura — Voz lírica e imagem",
+      "disciplina": "literatura",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-26",
+        "enem-2022-regular-dia1-azul-40",
+        "enem-2023-regular-dia1-azul-13",
+        "enem-2023-regular-dia1-azul-28",
+        "enem-2024-regular-dia1-azul-32",
+        "enem-2024-regular-dia1-azul-38",
+        "enem-2025-regular-dia1-azul-28",
+        "enem-2026-regular-dia1-azul-28"
+      ]
+    },
+    {
+      "id": "literatura-sociedade",
+      "nome": "Literatura — Literatura e sociedade",
+      "disciplina": "literatura",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-21",
+        "enem-2022-regular-dia1-azul-30",
+        "enem-2022-regular-dia1-azul-31",
+        "enem-2023-regular-dia1-azul-26",
+        "enem-2024-regular-dia1-azul-19",
+        "enem-2024-regular-dia1-azul-35",
+        "enem-2025-regular-dia1-azul-11",
+        "enem-2025-regular-dia1-azul-29"
+      ]
+    },
+    {
+      "id": "literatura-dialogo",
+      "nome": "Literatura — Tradição e reescrita",
+      "disciplina": "literatura",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-17",
+        "enem-2022-regular-dia1-azul-35",
+        "enem-2023-regular-dia1-azul-25",
+        "enem-2023-regular-dia1-azul-29",
+        "enem-2023-regular-dia1-azul-31",
+        "enem-2024-regular-dia1-azul-28",
+        "enem-2025-regular-dia1-azul-37",
+        "enem-2026-regular-dia1-azul-19"
+      ]
+    },
+    {
+      "id": "literatura-moderna",
+      "nome": "Literatura — Formas modernas e contemporâneas",
+      "disciplina": "literatura",
+      "questoes": [
+        "enem-2023-regular-dia1-azul-12",
+        "enem-2023-regular-dia1-azul-30",
+        "enem-2025-regular-dia1-azul-21",
+        "enem-2026-regular-dia1-azul-10",
+        "enem-2026-regular-dia1-azul-13",
+        "enem-2026-regular-dia1-azul-20",
+        "enem-2026-regular-dia1-azul-25",
+        "enem-2026-regular-dia1-azul-29"
       ]
     }
   ],

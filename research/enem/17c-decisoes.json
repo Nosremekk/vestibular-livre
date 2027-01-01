@@ -3250,7 +3250,7 @@
         "topico": "literatura-digital",
         "prioridade": "complementar",
         "decisao": "selecionada",
-        "motivo": "Apoio para comparar ordem de leitura em rede e brevidade impressa. Digitalização não implica hiperficção"
+        "motivo": "Comparar brevidade e hipertexto. A definição do microconto sozinha não explica o suporte digital."
       }
     ],
     "material": "literatura-video-4b7546356b306f384a516f",
@@ -3848,9 +3848,9 @@
     "associacoes": [
       {
         "topico": "literatura-digital",
-        "prioridade": "principal",
+        "prioridade": "complementar",
         "decisao": "selecionada",
-        "motivo": "Introdução para comparar ordem de leitura em rede e brevidade impressa. Digitalização não implica hiperficção"
+        "motivo": "Contexto de criação de literatura digital. Verificar acessibilidade da formação antes de indicar como introdução."
       }
     ],
     "material": "literatura-video-36594b5934496649567463",
