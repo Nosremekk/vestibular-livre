@@ -116,3 +116,7 @@ Execute `python scripts/audit/enem_linguagens.py DIRETORIO` com os dez arquivos 
 ## Leitura literária
 
 Um poema como suporte não basta para classificar o item em Literatura. Documentar a operação exigida sobre voz, forma, tradição ou contexto. Preservar Português como principal quando o comando privilegia a leitura linguística e registrar a contribuição literária demonstrável como secundária. Ver [revisão de Literatura](../research/enem/17d-questoes.json).
+
+## Artes
+
+A [revisão 18D](../research/enem/18d-questoes.json) mantém a proposta e a classificação anterior ao lado da decisão final. Identificar a operação solicitada pelo comando. A mera presença de uma imagem ou letra não estabelece foco em Artes. Consultar a [distribuição](../research/enem/18d-distribuicao.md).

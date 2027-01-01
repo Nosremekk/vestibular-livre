@@ -146,3 +146,5 @@ Conferir o recorte de cada associação. Uma resolução de Português pode most
 ## Artes
 
 Na [pesquisa em quatro frentes](../research/enem/artes-2026.md), separar criação, execução, registro e reprodução digital. Para cada camada, distinguir possibilidade de consulta, inclusão e redistribuição. Conservar limitações de uso e mediação da comunidade. Na dúvida, manter o vínculo em pesquisa.
+
+As [decisões de Artes](../research/enem/18c-decisoes.json) seguem a ordem dos lotes de aulas, obras, leituras e audiovisuais. A decisão de cada vínculo prevalece. Se a mesma URL já atende o mesmo tópico, rejeitar a repetição conserva o vínculo inicial. A prioridade principal identifica a melhor entrada disponível, mesmo quando a suficiência é parcial. Consultar os [critérios de revisão](../research/enem/18c-materiais.md).
