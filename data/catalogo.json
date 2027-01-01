@@ -96,6 +96,11 @@
       "id": "literatura",
       "nome": "Literatura",
       "area": "linguagens"
+    },
+    {
+      "id": "artes",
+      "nome": "Artes",
+      "area": "linguagens"
     }
   ],
   "documentos": [
@@ -5807,8 +5812,7 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 5"
       },
-      "revisao": "pendente",
-      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+      "revisao": "mapeado"
     },
     {
       "id": "enem-2026-lc-2-6",
@@ -5867,8 +5871,7 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 14, Anexo 1, grupo 2, segmento 10"
       },
-      "revisao": "pendente",
-      "justificativa": "O foco é o movimento corporal como prática social, não a leitura de gestos representados."
+      "revisao": "mapeado"
     },
     {
       "id": "enem-2026-lc-2-11",
@@ -12872,6 +12875,601 @@
       "nome": "Literatura, publicidade e cultura de massa",
       "disciplina": "literatura",
       "eixo": "literatura-eixo-artes",
+      "requisitos": []
+    },
+    {
+      "id": "artes-funcoes",
+      "nome": "Funções da arte",
+      "objetivo": "Comparar usos rituais, políticos e estéticos de uma mesma forma.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-leitura",
+      "requisitos": []
+    },
+    {
+      "id": "artes-recepcao",
+      "nome": "Criação, circulação e recepção",
+      "objetivo": "Reconstituir como artista, instituição e público participam do sentido.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-leitura",
+      "requisitos": []
+    },
+    {
+      "id": "artes-leitura",
+      "nome": "Evidências visuais e contexto",
+      "objetivo": "Testar hipóteses de leitura com duas marcas visuais e a legenda.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-leitura",
+      "requisitos": []
+    },
+    {
+      "id": "artes-comparar",
+      "nome": "Comparação de obras",
+      "objetivo": "Eliminar uma alternativa que descreve só uma das obras.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-leitura",
+      "requisitos": [
+        {
+          "topico": "artes-leitura",
+          "motivo": "Retome Evidências visuais e contexto para eliminar uma alternativa que descreve só uma das obras."
+        }
+      ]
+    },
+    {
+      "id": "artes-linha",
+      "nome": "Linha, forma e ritmo visual",
+      "objetivo": "Seguir o percurso do olhar em repetições e contrastes.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-forma",
+      "requisitos": []
+    },
+    {
+      "id": "artes-cor",
+      "nome": "Cor, luz e sombra",
+      "objetivo": "Relacionar contraste cromático e iluminação à hierarquia visual.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-forma",
+      "requisitos": []
+    },
+    {
+      "id": "artes-espaco",
+      "nome": "Perspectiva e composição espacial",
+      "objetivo": "Comparar profundidade sugerida e superfície plana.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-forma",
+      "requisitos": [
+        {
+          "topico": "artes-linha",
+          "motivo": "Retome Linha, forma e ritmo visual para comparar profundidade sugerida e superfície plana."
+        }
+      ]
+    },
+    {
+      "id": "artes-abstracao",
+      "nome": "Figuração e abstração",
+      "objetivo": "Reconhecer a transformação do referente em camadas de formas.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-forma",
+      "requisitos": []
+    },
+    {
+      "id": "artes-pintura",
+      "nome": "Desenho, pintura e colagem",
+      "objetivo": "Inferir gestos a partir de traços, pinceladas e recortes.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-meios",
+      "requisitos": []
+    },
+    {
+      "id": "artes-gravura",
+      "nome": "Gravura, cordel e ilustração",
+      "objetivo": "Comparar capa xilográfica e narrativa em versos.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-meios",
+      "requisitos": []
+    },
+    {
+      "id": "artes-escultura",
+      "nome": "Escultura e espaço",
+      "objetivo": "Analisar como vazios e volumes mudam com o ponto de vista.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-meios",
+      "requisitos": []
+    },
+    {
+      "id": "artes-arquitetura",
+      "nome": "Arquitetura e cidade",
+      "objetivo": "Relacionar estrutura, luz e circulação ao uso coletivo.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-meios",
+      "requisitos": []
+    },
+    {
+      "id": "artes-foto",
+      "nome": "Fotografia e ponto de vista",
+      "objetivo": "Detectar escolhas no registro documental.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-meios",
+      "requisitos": []
+    },
+    {
+      "id": "artes-design",
+      "nome": "Design, cartaz e publicidade",
+      "objetivo": "Interpretar a apropriação de um texto literário na cultura de massa.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-meios",
+      "requisitos": []
+    },
+    {
+      "id": "artes-rupestre",
+      "nome": "Registros rupestres brasileiros",
+      "objetivo": "Comparar figuras e suportes em sítios arqueológicos.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-historia",
+      "requisitos": []
+    },
+    {
+      "id": "artes-sagrado",
+      "nome": "Imagem e poder na Antiguidade e no medievo",
+      "objetivo": "Contrastar convenções de autoridade em escultura e mosaico.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-historia",
+      "requisitos": []
+    },
+    {
+      "id": "artes-renascimento",
+      "nome": "Renascimento e Maneirismo",
+      "objetivo": "Comparar proporção idealizada e deformação expressiva.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-historia",
+      "requisitos": [
+        {
+          "topico": "artes-espaco",
+          "motivo": "Retome Perspectiva e composição espacial para comparar proporção idealizada e deformação expressiva."
+        }
+      ]
+    },
+    {
+      "id": "artes-barroco",
+      "nome": "Barroco e Rococó no Brasil",
+      "objetivo": "Interpretar como arquitetura e imagem mobilizam o fiel.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-historia",
+      "requisitos": []
+    },
+    {
+      "id": "artes-academia",
+      "nome": "Academia e representação nacional",
+      "objetivo": "Contrastar ideal clássico, invenção romântica e realismo cotidiano.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-historia",
+      "requisitos": []
+    },
+    {
+      "id": "artes-luz",
+      "nome": "Impressionismo e Pós-Impressionismo",
+      "objetivo": "Comparar impressão luminosa e reconstrução da paisagem pela cor.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-historia",
+      "requisitos": [
+        {
+          "topico": "artes-cor",
+          "motivo": "Retome Cor, luz e sombra para comparar impressão luminosa e reconstrução da paisagem pela cor."
+        }
+      ]
+    },
+    {
+      "id": "artes-expressao",
+      "nome": "Cor e deformação nas vanguardas",
+      "objetivo": "Distinguir usos expressivos de cor e distorção.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-rupturas",
+      "requisitos": []
+    },
+    {
+      "id": "artes-cubismo",
+      "nome": "Cubismo e Futurismo",
+      "objetivo": "Diferenciar multiplicação de vistas e sugestão de velocidade.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-rupturas",
+      "requisitos": []
+    },
+    {
+      "id": "artes-acaso",
+      "nome": "Dadaísmo e Surrealismo",
+      "objetivo": "Comparar acaso e automatismo como procedimentos criativos.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-rupturas",
+      "requisitos": []
+    },
+    {
+      "id": "artes-semana",
+      "nome": "Modernismo e Semana de 1922",
+      "objetivo": "Confrontar experiências plásticas e ruptura da escrita acadêmica.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-rupturas",
+      "requisitos": []
+    },
+    {
+      "id": "artes-antropofagia",
+      "nome": "Antropofagia e identidade",
+      "objetivo": "Ler a transformação de referências externas entre pintura e manifesto.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-rupturas",
+      "requisitos": []
+    },
+    {
+      "id": "artes-social",
+      "nome": "Trabalho, migração e regionalismos",
+      "objetivo": "Comparar a construção de sujeitos sociais na pintura e na prosa de 1930.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-rupturas",
+      "requisitos": []
+    },
+    {
+      "id": "artes-concreto",
+      "nome": "Concretismo e Neoconcretismo",
+      "objetivo": "Reconhecer a passagem da construção geométrica à participação corporal.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-rupturas",
+      "requisitos": []
+    },
+    {
+      "id": "artes-indigena",
+      "nome": "Grafismos e objetos indígenas",
+      "objetivo": "Relacionar grafismo, cerâmica, trançado e plumária a usos situados.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-matrizes",
+      "requisitos": []
+    },
+    {
+      "id": "artes-autoria",
+      "nome": "Autoria indígena contemporânea",
+      "objetivo": "Interpretar a retomada de imagens coloniais por artistas indígenas.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-matrizes",
+      "requisitos": []
+    },
+    {
+      "id": "artes-africa",
+      "nome": "Diversidade das artes africanas",
+      "objetivo": "Contrastar funções de esculturas e objetos em comunidades distintas.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-matrizes",
+      "requisitos": []
+    },
+    {
+      "id": "artes-negra",
+      "nome": "Arte afro-brasileira e memória",
+      "objetivo": "Examinar reelaborações de arquivos, símbolos e experiências negras.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-matrizes",
+      "requisitos": []
+    },
+    {
+      "id": "artes-patrimonio",
+      "nome": "Patrimônio e museus",
+      "objetivo": "Comparar preservação de bens materiais e transmissão de saberes.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-matrizes",
+      "requisitos": []
+    },
+    {
+      "id": "artes-popular",
+      "nome": "Artesanato e festas populares",
+      "objetivo": "Relacionar técnicas locais e transmissão coletiva em festas e ofícios.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-matrizes",
+      "requisitos": []
+    },
+    {
+      "id": "artes-som",
+      "nome": "Som e silêncio",
+      "objetivo": "Distinguir mudanças de registro, força, duração e fonte sonora.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-som",
+      "requisitos": []
+    },
+    {
+      "id": "artes-ritmo",
+      "nome": "Ritmo e movimento",
+      "objetivo": "Identificar como acentos alteram a expectativa de pulsação.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-som",
+      "requisitos": []
+    },
+    {
+      "id": "artes-melodia",
+      "nome": "Melodia, harmonia e textura",
+      "objetivo": "Distinguir sucessão melódica e combinação simultânea de sons.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-som",
+      "requisitos": [
+        {
+          "topico": "artes-som",
+          "motivo": "Retome Som e silêncio para distinguir sucessão melódica e combinação simultânea de sons."
+        }
+      ]
+    },
+    {
+      "id": "artes-arranjo",
+      "nome": "Voz e instrumentação",
+      "objetivo": "Comparar versões pela distribuição de funções entre vozes e instrumentos.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-som",
+      "requisitos": []
+    },
+    {
+      "id": "artes-cancao",
+      "nome": "Canção, palavra e sonoridade",
+      "objetivo": "Justificar como a interpretação vocal transforma o sentido verbal.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-som",
+      "requisitos": []
+    },
+    {
+      "id": "artes-matrizes",
+      "nome": "Encontros e matrizes musicais",
+      "objetivo": "Investigar transformações de instrumentos e repertórios indígenas, africanos e europeus.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-musica",
+      "requisitos": []
+    },
+    {
+      "id": "artes-samba",
+      "nome": "Samba e choro",
+      "objetivo": "Comparar organização das rodas e funções instrumentais.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-musica",
+      "requisitos": []
+    },
+    {
+      "id": "artes-baiao",
+      "nome": "Baião e músicas regionais",
+      "objetivo": "Analisar como migração e rádio transformam repertórios.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-musica",
+      "requisitos": []
+    },
+    {
+      "id": "artes-bossa",
+      "nome": "Bossa nova e Tropicalismo",
+      "objetivo": "Comparar contenção vocal e montagem de referências sonoras.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-musica",
+      "requisitos": []
+    },
+    {
+      "id": "artes-mpb",
+      "nome": "Música e resistência política",
+      "objetivo": "Relacionar performance, festivais e censura na MPB e no rock.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-musica",
+      "requisitos": []
+    },
+    {
+      "id": "artes-rap",
+      "nome": "Rap, funk e culturas periféricas",
+      "objetivo": "Contrastar usos da voz e de bases gravadas na afirmação de identidades.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-musica",
+      "requisitos": []
+    },
+    {
+      "id": "artes-producao",
+      "nome": "Música experimental e gravação",
+      "objetivo": "Analisar como edição e circulação transformam o som.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-musica",
+      "requisitos": []
+    },
+    {
+      "id": "artes-teatro",
+      "nome": "Atuação e público",
+      "objetivo": "Inferir a relação com o espectador por voz, gesto e posição.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-cena",
+      "requisitos": []
+    },
+    {
+      "id": "artes-palco",
+      "nome": "Espaço cênico",
+      "objetivo": "Explicar como cenário, figurino e iluminação constroem conflitos.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-cena",
+      "requisitos": []
+    },
+    {
+      "id": "artes-drama",
+      "nome": "Texto dramático e encenação",
+      "objetivo": "Comparar rubrica e solução de cena do teatro clássico ao moderno.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-cena",
+      "requisitos": []
+    },
+    {
+      "id": "artes-rua",
+      "nome": "Teatro popular, rua e circo",
+      "objetivo": "Analisar improvisação em espaços partilhados.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-cena",
+      "requisitos": []
+    },
+    {
+      "id": "artes-oprimido",
+      "nome": "Teatro político e Teatro do Oprimido",
+      "objetivo": "Reconhecer a intervenção do espectador no conflito encenado.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-cena",
+      "requisitos": []
+    },
+    {
+      "id": "artes-performance",
+      "nome": "Performance e presença",
+      "objetivo": "Distinguir ação artística, representação e documentação.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-cena",
+      "requisitos": []
+    },
+    {
+      "id": "artes-movimento",
+      "nome": "Espaço e tempo na dança",
+      "objetivo": "Descrever efeitos de trajetória, peso e ritmo.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-danca",
+      "requisitos": []
+    },
+    {
+      "id": "artes-coreografia",
+      "nome": "Composição coreográfica",
+      "objetivo": "Comparar movimentos individuais e organização coletiva.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-danca",
+      "requisitos": [
+        {
+          "topico": "artes-movimento",
+          "motivo": "Retome Espaço e tempo na dança para comparar movimentos individuais e organização coletiva."
+        }
+      ]
+    },
+    {
+      "id": "artes-bale",
+      "nome": "Balé e dança moderna",
+      "objetivo": "Comparar convenções de eixo e peso.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-danca",
+      "requisitos": []
+    },
+    {
+      "id": "artes-rodas",
+      "nome": "Danças populares e pertencimento",
+      "objetivo": "Interpretar vínculos entre festa, roda e participação.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-danca",
+      "requisitos": []
+    },
+    {
+      "id": "artes-ritual",
+      "nome": "Corpo, ancestralidade e celebração",
+      "objetivo": "Situar gestos indígenas e afro-brasileiros na comunidade pertinente.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-danca",
+      "requisitos": []
+    },
+    {
+      "id": "artes-urbana",
+      "nome": "Danças urbanas",
+      "objetivo": "Examinar diálogo corporal em batalhas e ocupações.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-danca",
+      "requisitos": []
+    },
+    {
+      "id": "artes-plural",
+      "nome": "Dança contemporânea e diversidade corporal",
+      "objetivo": "Analisar como diferentes corpos e tecnologias alteram a cena.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-danca",
+      "requisitos": []
+    },
+    {
+      "id": "artes-plano",
+      "nome": "Planos e fotografia cinematográfica",
+      "objetivo": "Relacionar distância e ângulo à perspectiva narrativa.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-cinema",
+      "requisitos": [
+        {
+          "topico": "artes-foto",
+          "motivo": "Retome Fotografia e ponto de vista para relacionar distância e ângulo à perspectiva narrativa."
+        }
+      ]
+    },
+    {
+      "id": "artes-montagem",
+      "nome": "Montagem e som no audiovisual",
+      "objetivo": "Comparar sentidos gerados pela ordem de planos e trilha.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-cinema",
+      "requisitos": []
+    },
+    {
+      "id": "artes-cinema",
+      "nome": "Cinema brasileiro e representação",
+      "objetivo": "Contrastar estratégias documentais e ficcionais do Cinema Novo à produção recente.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-cinema",
+      "requisitos": []
+    },
+    {
+      "id": "artes-adaptacao",
+      "nome": "Adaptação audiovisual",
+      "objetivo": "Analisar como escolhas visuais substituem uma voz narrativa.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-cinema",
+      "requisitos": []
+    },
+    {
+      "id": "artes-conceito",
+      "nome": "Pop Art e arte conceitual",
+      "objetivo": "Diferenciar repetição de ícones de consumo e deslocamento conceitual.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-atual",
+      "requisitos": []
+    },
+    {
+      "id": "artes-instalacao",
+      "nome": "Instalação e participação",
+      "objetivo": "Relacionar percurso e escala à transformação do espaço.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-atual",
+      "requisitos": []
+    },
+    {
+      "id": "artes-cidade",
+      "nome": "Grafite e intervenção urbana",
+      "objetivo": "Investigar a disputa pelo espaço público em ações efêmeras.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-atual",
+      "requisitos": []
+    },
+    {
+      "id": "artes-digital",
+      "nome": "Arte digital e interatividade",
+      "objetivo": "Ler escolhas de navegação e participação em obras de rede.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-atual",
+      "requisitos": []
+    },
+    {
+      "id": "artes-rede",
+      "nome": "Reprodução técnica e acesso",
+      "objetivo": "Avaliar mudanças de escala e acesso na circulação em plataformas.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-atual",
+      "requisitos": []
+    },
+    {
+      "id": "artes-censura",
+      "nome": "Arte, propaganda e censura",
+      "objetivo": "Confrontar usos políticos da imagem e intervenções de resistência.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-politica",
+      "requisitos": []
+    },
+    {
+      "id": "artes-genero",
+      "nome": "Gênero e representação",
+      "objetivo": "Analisar quem produz a imagem e quem é objeto do olhar.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-politica",
+      "requisitos": []
+    },
+    {
+      "id": "artes-acesso",
+      "nome": "Mediação e inclusão cultural",
+      "objetivo": "Relacionar condições de acesso e participação estética.",
+      "disciplina": "artes",
+      "eixo": "artes-eixo-politica",
       "requisitos": []
     }
   ],
@@ -25401,6 +25999,1395 @@
       "justificativa": "Analisar como a circulação comercial transforma a leitura da obra. Popularidade não define qualidade.",
       "origem": "programa",
       "objeto": "enem-2026-lc-8-1",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-artes-funcoes",
+      "edicao": "enem-2026",
+      "topico": "artes-funcoes",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Comparar usos rituais, políticos e estéticos de uma mesma forma."
+        }
+      ],
+      "justificativa": "Comparar usos rituais, políticos e estéticos de uma mesma forma. O uso muda com o público.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-5",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-artes-recepcao",
+      "edicao": "enem-2026",
+      "topico": "artes-recepcao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Reconstituir como artista, instituição e público participam do sentido."
+        }
+      ],
+      "justificativa": "Reconstituir como artista, instituição e público participam do sentido. Intenção não encerra a interpretação.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-5",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-artes-leitura",
+      "edicao": "enem-2026",
+      "topico": "artes-leitura",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Testar hipóteses de leitura com duas marcas visuais e a legenda."
+        },
+        {
+          "id": "enem-2026-lc-h1",
+          "natureza": "interpretativa",
+          "motivo": "Testar hipóteses de leitura com duas marcas visuais e a legenda."
+        }
+      ],
+      "justificativa": "Testar hipóteses de leitura com duas marcas visuais e a legenda. Legenda não substitui observação.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-comparar",
+      "edicao": "enem-2026",
+      "topico": "artes-comparar",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Eliminar uma alternativa que descreve só uma das obras."
+        },
+        {
+          "id": "enem-2026-lc-h22",
+          "natureza": "interpretativa",
+          "motivo": "Eliminar uma alternativa que descreve só uma das obras."
+        }
+      ],
+      "justificativa": "Eliminar uma alternativa que descreve só uma das obras. Mesmo tema admite soluções distintas.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-5",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-linha",
+      "edicao": "enem-2026",
+      "topico": "artes-linha",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Seguir o percurso do olhar em repetições e contrastes."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Seguir o percurso do olhar em repetições e contrastes."
+        }
+      ],
+      "justificativa": "Seguir o percurso do olhar em repetições e contrastes. Simetria não garante repouso.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-cor",
+      "edicao": "enem-2026",
+      "topico": "artes-cor",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar contraste cromático e iluminação à hierarquia visual."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar contraste cromático e iluminação à hierarquia visual."
+        }
+      ],
+      "justificativa": "Relacionar contraste cromático e iluminação à hierarquia visual. Cor não tem significado universal.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-espaco",
+      "edicao": "enem-2026",
+      "topico": "artes-espaco",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Comparar profundidade sugerida e superfície plana."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Comparar profundidade sugerida e superfície plana."
+        }
+      ],
+      "justificativa": "Comparar profundidade sugerida e superfície plana. Planificação pode ser deliberada.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-abstracao",
+      "edicao": "enem-2026",
+      "topico": "artes-abstracao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer a transformação do referente em camadas de formas."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer a transformação do referente em camadas de formas."
+        }
+      ],
+      "justificativa": "Reconhecer a transformação do referente em camadas de formas. Abstração pode partir de observação.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-pintura",
+      "edicao": "enem-2026",
+      "topico": "artes-pintura",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Inferir gestos a partir de traços, pinceladas e recortes."
+        }
+      ],
+      "justificativa": "Inferir gestos a partir de traços, pinceladas e recortes. Reprodução altera textura e escala.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-gravura",
+      "edicao": "enem-2026",
+      "topico": "artes-gravura",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar capa xilográfica e narrativa em versos."
+        },
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Comparar capa xilográfica e narrativa em versos."
+        }
+      ],
+      "justificativa": "Comparar capa xilográfica e narrativa em versos. Imagem pode deslocar a leitura.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-9",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-escultura",
+      "edicao": "enem-2026",
+      "topico": "artes-escultura",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como vazios e volumes mudam com o ponto de vista."
+        }
+      ],
+      "justificativa": "Analisar como vazios e volumes mudam com o ponto de vista. Fotografia mostra um ângulo.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-arquitetura",
+      "edicao": "enem-2026",
+      "topico": "artes-arquitetura",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar estrutura, luz e circulação ao uso coletivo."
+        }
+      ],
+      "justificativa": "Relacionar estrutura, luz e circulação ao uso coletivo. Monumentalidade não prova acesso.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-foto",
+      "edicao": "enem-2026",
+      "topico": "artes-foto",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Detectar escolhas no registro documental."
+        }
+      ],
+      "justificativa": "Detectar escolhas no registro documental. Registro também constrói perspectiva.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-design",
+      "edicao": "enem-2026",
+      "topico": "artes-design",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h29",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar a apropriação de um texto literário na cultura de massa."
+        },
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar a apropriação de um texto literário na cultura de massa."
+        },
+        {
+          "id": "enem-2026-lc-h21",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar a apropriação de um texto literário na cultura de massa."
+        }
+      ],
+      "justificativa": "Interpretar a apropriação de um texto literário na cultura de massa. Propósito persuasivo não explica toda a composição.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-8-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-rupestre",
+      "edicao": "enem-2026",
+      "topico": "artes-rupestre",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Comparar figuras e suportes em sítios arqueológicos."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Comparar figuras e suportes em sítios arqueológicos."
+        }
+      ],
+      "justificativa": "Comparar figuras e suportes em sítios arqueológicos. Evitar atribuir ritual sem evidência.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-sagrado",
+      "edicao": "enem-2026",
+      "topico": "artes-sagrado",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar convenções de autoridade em escultura e mosaico."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar convenções de autoridade em escultura e mosaico."
+        }
+      ],
+      "justificativa": "Contrastar convenções de autoridade em escultura e mosaico. Evitar uma linha de progresso técnico.",
+      "origem": "complementar",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+      }
+    },
+    {
+      "id": "enem-2026-artes-renascimento",
+      "edicao": "enem-2026",
+      "topico": "artes-renascimento",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Comparar proporção idealizada e deformação expressiva."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Comparar proporção idealizada e deformação expressiva."
+        }
+      ],
+      "justificativa": "Comparar proporção idealizada e deformação expressiva. Distorção pode ser um projeto.",
+      "origem": "complementar",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 1"
+      }
+    },
+    {
+      "id": "enem-2026-artes-barroco",
+      "edicao": "enem-2026",
+      "topico": "artes-barroco",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar como arquitetura e imagem mobilizam o fiel."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar como arquitetura e imagem mobilizam o fiel."
+        }
+      ],
+      "justificativa": "Interpretar como arquitetura e imagem mobilizam o fiel. Distinguir encomenda religiosa e trabalho de oficina.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-academia",
+      "edicao": "enem-2026",
+      "topico": "artes-academia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar ideal clássico, invenção romântica e realismo cotidiano."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar ideal clássico, invenção romântica e realismo cotidiano."
+        }
+      ],
+      "justificativa": "Contrastar ideal clássico, invenção romântica e realismo cotidiano. Pintura histórica não documenta literalmente o evento.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-luz",
+      "edicao": "enem-2026",
+      "topico": "artes-luz",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Comparar impressão luminosa e reconstrução da paisagem pela cor."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Comparar impressão luminosa e reconstrução da paisagem pela cor."
+        }
+      ],
+      "justificativa": "Comparar impressão luminosa e reconstrução da paisagem pela cor. Pós-impressionismo reúne projetos diferentes.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-expressao",
+      "edicao": "enem-2026",
+      "topico": "artes-expressao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Distinguir usos expressivos de cor e distorção."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Distinguir usos expressivos de cor e distorção."
+        }
+      ],
+      "justificativa": "Distinguir usos expressivos de cor e distorção. Uma cor forte não identifica uma escola.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-cubismo",
+      "edicao": "enem-2026",
+      "topico": "artes-cubismo",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Diferenciar multiplicação de vistas e sugestão de velocidade."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Diferenciar multiplicação de vistas e sugestão de velocidade."
+        }
+      ],
+      "justificativa": "Diferenciar multiplicação de vistas e sugestão de velocidade. Fragmentação não implica exaltação da máquina.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-acaso",
+      "edicao": "enem-2026",
+      "topico": "artes-acaso",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Comparar acaso e automatismo como procedimentos criativos."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Comparar acaso e automatismo como procedimentos criativos."
+        }
+      ],
+      "justificativa": "Comparar acaso e automatismo como procedimentos criativos. Estranhamento não basta para atribuir um movimento.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-5",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-semana",
+      "edicao": "enem-2026",
+      "topico": "artes-semana",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar experiências plásticas e ruptura da escrita acadêmica."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar experiências plásticas e ruptura da escrita acadêmica."
+        }
+      ],
+      "justificativa": "Confrontar experiências plásticas e ruptura da escrita acadêmica. Modernismos excedem o evento paulista.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-antropofagia",
+      "edicao": "enem-2026",
+      "topico": "artes-antropofagia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Ler a transformação de referências externas entre pintura e manifesto."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Ler a transformação de referências externas entre pintura e manifesto."
+        }
+      ],
+      "justificativa": "Ler a transformação de referências externas entre pintura e manifesto. Distinguir metáfora modernista de autoria indígena.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-9",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-social",
+      "edicao": "enem-2026",
+      "topico": "artes-social",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Comparar a construção de sujeitos sociais na pintura e na prosa de 1930."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Comparar a construção de sujeitos sociais na pintura e na prosa de 1930."
+        }
+      ],
+      "justificativa": "Comparar a construção de sujeitos sociais na pintura e na prosa de 1930. Desigualdade não apaga diferenças formais.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-7",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-concreto",
+      "edicao": "enem-2026",
+      "topico": "artes-concreto",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer a passagem da construção geométrica à participação corporal."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer a passagem da construção geométrica à participação corporal."
+        }
+      ],
+      "justificativa": "Reconhecer a passagem da construção geométrica à participação corporal. Nem toda geometria requer interação.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-5",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-indigena",
+      "edicao": "enem-2026",
+      "topico": "artes-indigena",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar grafismo, cerâmica, trançado e plumária a usos situados."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar grafismo, cerâmica, trançado e plumária a usos situados."
+        }
+      ],
+      "justificativa": "Relacionar grafismo, cerâmica, trançado e plumária a usos situados. Respeitar restrições comunitárias.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-autoria",
+      "edicao": "enem-2026",
+      "topico": "artes-autoria",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar a retomada de imagens coloniais por artistas indígenas."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar a retomada de imagens coloniais por artistas indígenas."
+        }
+      ],
+      "justificativa": "Interpretar a retomada de imagens coloniais por artistas indígenas. Não confundir representação externa e autoria.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-africa",
+      "edicao": "enem-2026",
+      "topico": "artes-africa",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar funções de esculturas e objetos em comunidades distintas."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar funções de esculturas e objetos em comunidades distintas."
+        }
+      ],
+      "justificativa": "Contrastar funções de esculturas e objetos em comunidades distintas. Evitar atribuir função religiosa a todo objeto.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-negra",
+      "edicao": "enem-2026",
+      "topico": "artes-negra",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Examinar reelaborações de arquivos, símbolos e experiências negras."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Examinar reelaborações de arquivos, símbolos e experiências negras."
+        }
+      ],
+      "justificativa": "Examinar reelaborações de arquivos, símbolos e experiências negras. Autoria não determina um estilo.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-patrimonio",
+      "edicao": "enem-2026",
+      "topico": "artes-patrimonio",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Comparar preservação de bens materiais e transmissão de saberes."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Comparar preservação de bens materiais e transmissão de saberes."
+        }
+      ],
+      "justificativa": "Comparar preservação de bens materiais e transmissão de saberes. Salvaguarda admite mudança.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-5",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-popular",
+      "edicao": "enem-2026",
+      "topico": "artes-popular",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar técnicas locais e transmissão coletiva em festas e ofícios."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar técnicas locais e transmissão coletiva em festas e ofícios."
+        }
+      ],
+      "justificativa": "Relacionar técnicas locais e transmissão coletiva em festas e ofícios. Tradição viva comporta autoria individual.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-som",
+      "edicao": "enem-2026",
+      "topico": "artes-som",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Distinguir mudanças de registro, força, duração e fonte sonora."
+        }
+      ],
+      "justificativa": "Distinguir mudanças de registro, força, duração e fonte sonora. Agudo não significa forte.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-3",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-artes-ritmo",
+      "edicao": "enem-2026",
+      "topico": "artes-ritmo",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Identificar como acentos alteram a expectativa de pulsação."
+        }
+      ],
+      "justificativa": "Identificar como acentos alteram a expectativa de pulsação. Velocidade não define ritmo.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-3",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-melodia",
+      "edicao": "enem-2026",
+      "topico": "artes-melodia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Distinguir sucessão melódica e combinação simultânea de sons."
+        }
+      ],
+      "justificativa": "Distinguir sucessão melódica e combinação simultânea de sons. Dispensa transcrição especializada.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-3",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-arranjo",
+      "edicao": "enem-2026",
+      "topico": "artes-arranjo",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Comparar versões pela distribuição de funções entre vozes e instrumentos."
+        }
+      ],
+      "justificativa": "Comparar versões pela distribuição de funções entre vozes e instrumentos. Instrumento não determina gênero.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-3",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-cancao",
+      "edicao": "enem-2026",
+      "topico": "artes-cancao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Justificar como a interpretação vocal transforma o sentido verbal."
+        },
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Justificar como a interpretação vocal transforma o sentido verbal."
+        }
+      ],
+      "justificativa": "Justificar como a interpretação vocal transforma o sentido verbal. Somente a letra não documenta a execução.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-9",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-matrizes",
+      "edicao": "enem-2026",
+      "topico": "artes-matrizes",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Investigar transformações de instrumentos e repertórios indígenas, africanos e europeus."
+        },
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Investigar transformações de instrumentos e repertórios indígenas, africanos e europeus."
+        }
+      ],
+      "justificativa": "Investigar transformações de instrumentos e repertórios indígenas, africanos e europeus. Evitar origem única ou mistura sem conflito.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-3",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-samba",
+      "edicao": "enem-2026",
+      "topico": "artes-samba",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Comparar organização das rodas e funções instrumentais."
+        },
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Comparar organização das rodas e funções instrumentais."
+        }
+      ],
+      "justificativa": "Comparar organização das rodas e funções instrumentais. Evitar opor rigidamente canto e instrumento.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-3",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-baiao",
+      "edicao": "enem-2026",
+      "topico": "artes-baiao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como migração e rádio transformam repertórios."
+        },
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como migração e rádio transformam repertórios."
+        }
+      ],
+      "justificativa": "Analisar como migração e rádio transformam repertórios. Região não tem uma única música.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-3",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-bossa",
+      "edicao": "enem-2026",
+      "topico": "artes-bossa",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Comparar contenção vocal e montagem de referências sonoras."
+        },
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Comparar contenção vocal e montagem de referências sonoras."
+        }
+      ],
+      "justificativa": "Comparar contenção vocal e montagem de referências sonoras. Evitar separar repertórios por valor.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-3",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-mpb",
+      "edicao": "enem-2026",
+      "topico": "artes-mpb",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar performance, festivais e censura na MPB e no rock."
+        },
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar performance, festivais e censura na MPB e no rock."
+        }
+      ],
+      "justificativa": "Relacionar performance, festivais e censura na MPB e no rock. Contexto não comprova intenção.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-3",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-rap",
+      "edicao": "enem-2026",
+      "topico": "artes-rap",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar usos da voz e de bases gravadas na afirmação de identidades."
+        },
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar usos da voz e de bases gravadas na afirmação de identidades."
+        }
+      ],
+      "justificativa": "Contrastar usos da voz e de bases gravadas na afirmação de identidades. Não reduzir gêneros a denúncia.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-3",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-producao",
+      "edicao": "enem-2026",
+      "topico": "artes-producao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como edição e circulação transformam o som."
+        },
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como edição e circulação transformam o som."
+        }
+      ],
+      "justificativa": "Analisar como edição e circulação transformam o som. Distinguir gravação de execução ao vivo.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-3",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-teatro",
+      "edicao": "enem-2026",
+      "topico": "artes-teatro",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Inferir a relação com o espectador por voz, gesto e posição."
+        }
+      ],
+      "justificativa": "Inferir a relação com o espectador por voz, gesto e posição. Ator não equivale a personagem.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-2",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-artes-palco",
+      "edicao": "enem-2026",
+      "topico": "artes-palco",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Explicar como cenário, figurino e iluminação constroem conflitos."
+        }
+      ],
+      "justificativa": "Explicar como cenário, figurino e iluminação constroem conflitos. Ausência de cenário também é escolha.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-2",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-drama",
+      "edicao": "enem-2026",
+      "topico": "artes-drama",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar rubrica e solução de cena do teatro clássico ao moderno."
+        },
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Comparar rubrica e solução de cena do teatro clássico ao moderno."
+        }
+      ],
+      "justificativa": "Comparar rubrica e solução de cena do teatro clássico ao moderno. Texto não fixa a montagem.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-rua",
+      "edicao": "enem-2026",
+      "topico": "artes-rua",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Analisar improvisação em espaços partilhados."
+        }
+      ],
+      "justificativa": "Analisar improvisação em espaços partilhados. Improvisação pode ter estrutura.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-2",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-oprimido",
+      "edicao": "enem-2026",
+      "topico": "artes-oprimido",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer a intervenção do espectador no conflito encenado."
+        }
+      ],
+      "justificativa": "Reconhecer a intervenção do espectador no conflito encenado. Tema social não basta para identificar o método.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-2",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-performance",
+      "edicao": "enem-2026",
+      "topico": "artes-performance",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h11",
+          "natureza": "interpretativa",
+          "motivo": "Distinguir ação artística, representação e documentação."
+        },
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Distinguir ação artística, representação e documentação."
+        }
+      ],
+      "justificativa": "Distinguir ação artística, representação e documentação. Registro não substitui a experiência.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-2-5",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-movimento",
+      "edicao": "enem-2026",
+      "topico": "artes-movimento",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Descrever efeitos de trajetória, peso e ritmo."
+        },
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Descrever efeitos de trajetória, peso e ritmo."
+        }
+      ],
+      "justificativa": "Descrever efeitos de trajetória, peso e ritmo. Gesto não tem tradução fixa.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-4",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-artes-coreografia",
+      "edicao": "enem-2026",
+      "topico": "artes-coreografia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Comparar movimentos individuais e organização coletiva."
+        },
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Comparar movimentos individuais e organização coletiva."
+        }
+      ],
+      "justificativa": "Comparar movimentos individuais e organização coletiva. Repetição não exige uniformidade.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-4",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-bale",
+      "edicao": "enem-2026",
+      "topico": "artes-bale",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Comparar convenções de eixo e peso."
+        },
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Comparar convenções de eixo e peso."
+        }
+      ],
+      "justificativa": "Comparar convenções de eixo e peso. Técnicas coexistem.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-4",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-rodas",
+      "edicao": "enem-2026",
+      "topico": "artes-rodas",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h9",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar vínculos entre festa, roda e participação."
+        },
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar vínculos entre festa, roda e participação."
+        }
+      ],
+      "justificativa": "Interpretar vínculos entre festa, roda e participação. Foco na composição, sem prescrever prática física.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-2-10",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-ritual",
+      "edicao": "enem-2026",
+      "topico": "artes-ritual",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h11",
+          "natureza": "interpretativa",
+          "motivo": "Situar gestos indígenas e afro-brasileiros na comunidade pertinente."
+        },
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Situar gestos indígenas e afro-brasileiros na comunidade pertinente."
+        }
+      ],
+      "justificativa": "Situar gestos indígenas e afro-brasileiros na comunidade pertinente. Não generalizar ritos entre povos.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-2-5",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-urbana",
+      "edicao": "enem-2026",
+      "topico": "artes-urbana",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Examinar diálogo corporal em batalhas e ocupações."
+        },
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Examinar diálogo corporal em batalhas e ocupações."
+        }
+      ],
+      "justificativa": "Examinar diálogo corporal em batalhas e ocupações. Evitar confundir a dança com todo o hip-hop.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-4",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-plural",
+      "edicao": "enem-2026",
+      "topico": "artes-plural",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como diferentes corpos e tecnologias alteram a cena."
+        }
+      ],
+      "justificativa": "Analisar como diferentes corpos e tecnologias alteram a cena. Evitar reduzir deficiência a superação.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-plano",
+      "edicao": "enem-2026",
+      "topico": "artes-plano",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar distância e ângulo à perspectiva narrativa."
+        }
+      ],
+      "justificativa": "Relacionar distância e ângulo à perspectiva narrativa. Plano não determina emoção isoladamente.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-montagem",
+      "edicao": "enem-2026",
+      "topico": "artes-montagem",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Comparar sentidos gerados pela ordem de planos e trilha."
+        }
+      ],
+      "justificativa": "Comparar sentidos gerados pela ordem de planos e trilha. Trilha pode contradizer a imagem.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-5",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-cinema",
+      "edicao": "enem-2026",
+      "topico": "artes-cinema",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar estratégias documentais e ficcionais do Cinema Novo à produção recente."
+        }
+      ],
+      "justificativa": "Contrastar estratégias documentais e ficcionais do Cinema Novo à produção recente. Documentário também seleciona.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-adaptacao",
+      "edicao": "enem-2026",
+      "topico": "artes-adaptacao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como escolhas visuais substituem uma voz narrativa."
+        },
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como escolhas visuais substituem uma voz narrativa."
+        }
+      ],
+      "justificativa": "Analisar como escolhas visuais substituem uma voz narrativa. Fidelidade não é o único critério.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-9",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-conceito",
+      "edicao": "enem-2026",
+      "topico": "artes-conceito",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Diferenciar repetição de ícones de consumo e deslocamento conceitual."
+        }
+      ],
+      "justificativa": "Diferenciar repetição de ícones de consumo e deslocamento conceitual. Uso de marca não implica endosso.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-5",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-instalacao",
+      "edicao": "enem-2026",
+      "topico": "artes-instalacao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar percurso e escala à transformação do espaço."
+        }
+      ],
+      "justificativa": "Relacionar percurso e escala à transformação do espaço. Nem toda instalação é manipulável.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-cidade",
+      "edicao": "enem-2026",
+      "topico": "artes-cidade",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Investigar a disputa pelo espaço público em ações efêmeras."
+        }
+      ],
+      "justificativa": "Investigar a disputa pelo espaço público em ações efêmeras. Distinguir local e imagem divulgada.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-digital",
+      "edicao": "enem-2026",
+      "topico": "artes-digital",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h29",
+          "natureza": "interpretativa",
+          "motivo": "Ler escolhas de navegação e participação em obras de rede."
+        },
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Ler escolhas de navegação e participação em obras de rede."
+        },
+        {
+          "id": "enem-2026-lc-h1",
+          "natureza": "interpretativa",
+          "motivo": "Ler escolhas de navegação e participação em obras de rede."
+        }
+      ],
+      "justificativa": "Ler escolhas de navegação e participação em obras de rede. Digitalização não implica interatividade.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-8-3",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-rede",
+      "edicao": "enem-2026",
+      "topico": "artes-rede",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h28",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar mudanças de escala e acesso na circulação em plataformas."
+        },
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar mudanças de escala e acesso na circulação em plataformas."
+        },
+        {
+          "id": "enem-2026-lc-h30",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar mudanças de escala e acesso na circulação em plataformas."
+        }
+      ],
+      "justificativa": "Avaliar mudanças de escala e acesso na circulação em plataformas. Visibilidade não autoriza redistribuição.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-8-4",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-censura",
+      "edicao": "enem-2026",
+      "topico": "artes-censura",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h12",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar usos políticos da imagem e intervenções de resistência."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar usos políticos da imagem e intervenções de resistência."
+        },
+        {
+          "id": "enem-2026-lc-h4",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar usos políticos da imagem e intervenções de resistência."
+        }
+      ],
+      "justificativa": "Confrontar usos políticos da imagem e intervenções de resistência. Distinguir voz da obra e discurso citado.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-5",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-genero",
+      "edicao": "enem-2026",
+      "topico": "artes-genero",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Analisar quem produz a imagem e quem é objeto do olhar."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Analisar quem produz a imagem e quem é objeto do olhar."
+        }
+      ],
+      "justificativa": "Analisar quem produz a imagem e quem é objeto do olhar. Gênero da autoria não determina o sentido.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-artes-acesso",
+      "edicao": "enem-2026",
+      "topico": "artes-acesso",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar condições de acesso e participação estética."
+        },
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar condições de acesso e participação estética."
+        }
+      ],
+      "justificativa": "Relacionar condições de acesso e participação estética. Acesso físico não garante participação.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-6",
       "tratamento": "explicito"
     }
   ],
@@ -95556,6 +97543,71 @@
       "id": "literatura-eixo-artes",
       "nome": "Oralidade e outras artes",
       "disciplina": "literatura"
+    },
+    {
+      "id": "artes-eixo-leitura",
+      "nome": "Experiência e interpretação",
+      "disciplina": "artes"
+    },
+    {
+      "id": "artes-eixo-forma",
+      "nome": "Composição visual",
+      "disciplina": "artes"
+    },
+    {
+      "id": "artes-eixo-meios",
+      "nome": "Técnicas e suportes",
+      "disciplina": "artes"
+    },
+    {
+      "id": "artes-eixo-historia",
+      "nome": "Imagens em perspectiva histórica",
+      "disciplina": "artes"
+    },
+    {
+      "id": "artes-eixo-rupturas",
+      "nome": "Vanguardas e arte brasileira moderna",
+      "disciplina": "artes"
+    },
+    {
+      "id": "artes-eixo-matrizes",
+      "nome": "Matrizes culturais e autoria",
+      "disciplina": "artes"
+    },
+    {
+      "id": "artes-eixo-som",
+      "nome": "Escuta e organização musical",
+      "disciplina": "artes"
+    },
+    {
+      "id": "artes-eixo-musica",
+      "nome": "Música brasileira e circulação",
+      "disciplina": "artes"
+    },
+    {
+      "id": "artes-eixo-cena",
+      "nome": "Teatro e artes cênicas",
+      "disciplina": "artes"
+    },
+    {
+      "id": "artes-eixo-danca",
+      "nome": "Dança e expressão corporal",
+      "disciplina": "artes"
+    },
+    {
+      "id": "artes-eixo-cinema",
+      "nome": "Cinema e audiovisual",
+      "disciplina": "artes"
+    },
+    {
+      "id": "artes-eixo-atual",
+      "nome": "Arte contemporânea e tecnologia",
+      "disciplina": "artes"
+    },
+    {
+      "id": "artes-eixo-politica",
+      "nome": "Arte, poder e diversidade",
+      "disciplina": "artes"
     }
   ]
 }

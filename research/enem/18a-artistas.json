@@ -1,0 +1,203 @@
+[
+  {
+    "id": "autor-7edd930e8556",
+    "nome": "Candido Portinari",
+    "obras": [
+      "obra-5db1a3d6d589",
+      "obra-2d172b3815e0",
+      "obra-80feca0d940f"
+    ]
+  },
+  {
+    "id": "autor-1c20c0ea430e",
+    "nome": "Dalton Paula",
+    "obras": [
+      "obra-ec6fbc14df6f",
+      "obra-6363cf548fc8"
+    ]
+  },
+  {
+    "id": "autor-770a1ffd5e22",
+    "nome": "Grupo Corpo",
+    "obras": [
+      "obra-9a9db7972ff8"
+    ]
+  },
+  {
+    "id": "autor-acdf63c40613",
+    "nome": "Vincent van Gogh",
+    "obras": [
+      "obra-936398f7a35b",
+      "obra-2a01eac417c1",
+      "obra-4332df6f8738"
+    ]
+  },
+  {
+    "id": "autor-eaf686328473",
+    "nome": "Pablo Picasso",
+    "obras": [
+      "obra-5add2b748a21"
+    ]
+  },
+  {
+    "id": "autor-494af27044cd",
+    "nome": "Salvador Dalí",
+    "obras": [
+      "obra-41e312579f7a"
+    ]
+  },
+  {
+    "id": "autor-7ec8567e64fb",
+    "nome": "Katsushika Hokusai",
+    "obras": [
+      "obra-481f871641a4"
+    ]
+  },
+  {
+    "id": "autor-5ffde0adfc10",
+    "nome": "Rembrandt",
+    "obras": [
+      "obra-cb7261615fbd"
+    ]
+  },
+  {
+    "id": "autor-1fedeafbfb94",
+    "nome": "El Greco",
+    "obras": [
+      "obra-2ac06fd713e0"
+    ]
+  },
+  {
+    "id": "autor-1bbeb7150789",
+    "nome": "Donald Judd",
+    "obras": [
+      "obra-a6ed88c1ab94"
+    ]
+  },
+  {
+    "id": "autor-0fb44f74abaa",
+    "nome": "Regina Silveira",
+    "obras": [
+      "obra-2347609f571e"
+    ]
+  },
+  {
+    "id": "autor-8a0400edc7e5",
+    "nome": "Cena musical do Recife",
+    "obras": [
+      "obra-dd6b4dcef12a"
+    ]
+  },
+  {
+    "id": "autor-1cd2d034fc83",
+    "nome": "Jurandy do Sax",
+    "obras": [
+      "obra-ed8dc47c40ac"
+    ]
+  },
+  {
+    "id": "autor-df60e8732f56",
+    "nome": "Lasar Segall",
+    "obras": [
+      "obra-2678e0dc98e9"
+    ]
+  },
+  {
+    "id": "autor-92eeebd65d15",
+    "nome": "Comunidades afro-amapaenses",
+    "obras": [
+      "obra-1d8c834777c2"
+    ]
+  },
+  {
+    "id": "autor-fc9678f4dde1",
+    "nome": "Brô MCs",
+    "obras": [
+      "obra-139bfdba9c68"
+    ]
+  },
+  {
+    "id": "autor-bda259c20ea0",
+    "nome": "Músicos de diferentes tradições",
+    "obras": [
+      "obra-4823bcb8cd99"
+    ]
+  },
+  {
+    "id": "autor-3df88281456e",
+    "nome": "Povo Kayapó, identificação da prova",
+    "obras": [
+      "obra-e4c3db4eb931"
+    ]
+  },
+  {
+    "id": "autor-2d8ed0c5220d",
+    "nome": "Eliseu Visconti",
+    "obras": [
+      "obra-d1597b27b3fd"
+    ]
+  },
+  {
+    "id": "autor-6e9b9e1c2117",
+    "nome": "Amedeo Modigliani",
+    "obras": [
+      "obra-1e89f829ba8d"
+    ]
+  },
+  {
+    "id": "autor-bdb846999e4e",
+    "nome": "Regina Valkenborgh",
+    "obras": [
+      "obra-e8f9bee05018"
+    ]
+  },
+  {
+    "id": "autor-dad45f3870ba",
+    "nome": "Artistas da Ilha do Ferro",
+    "obras": [
+      "obra-de782c2ab924"
+    ]
+  },
+  {
+    "id": "autor-33d3f0221f21",
+    "nome": "Adriana Varejão",
+    "obras": [
+      "obra-179945384a29"
+    ]
+  },
+  {
+    "id": "autor-45f134ca3b26",
+    "nome": "Y. Kamayurá, crédito do Inep",
+    "obras": [
+      "obra-4671577ca169"
+    ]
+  },
+  {
+    "id": "autor-d7398895e810",
+    "nome": "Pulsar Cia. de Dança",
+    "obras": [
+      "obra-10ea76244964"
+    ]
+  },
+  {
+    "id": "autor-4eee02e6bff7",
+    "nome": "Iris Helena",
+    "obras": [
+      "obra-212fa2bdf650"
+    ]
+  },
+  {
+    "id": "autor-59597e8fe542",
+    "nome": "Renina Katz",
+    "obras": [
+      "obra-703e61eb83be"
+    ]
+  },
+  {
+    "id": "autor-7fe6911f57f3",
+    "nome": "MAHKU",
+    "obras": [
+      "obra-46a0984f9d96"
+    ]
+  }
+]

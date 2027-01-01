@@ -1,0 +1,231 @@
+[
+  {
+    "id": "leitura-historia-iphan-imaterial",
+    "titulo": "Patrimônio Imaterial",
+    "origem": [
+      "historia"
+    ],
+    "destino": "artes-patrimonio",
+    "uso": "Contextualização",
+    "justificativa": "Matrizes culturais e autoria — Comparar preservação de bens materiais e transmissão de saberes",
+    "limite": "Salvaguarda admite mudança",
+    "suplemento": "Demonstrar em exemplo identificado como comparar preservação de bens materiais e transmissão de saberes. Justificar com duas marcas formais e afastar uma leitura concorrente. Salvaguarda admite mudança."
+  },
+  {
+    "id": "literatura-leitura-10e3865f2274330e",
+    "titulo": "Introdução — Poesia Pau Brasil — prefácio",
+    "origem": [
+      "literatura"
+    ],
+    "destino": "artes-semana",
+    "uso": "Contextualização",
+    "justificativa": "Vanguardas e arte brasileira moderna — Confrontar experiências plásticas e ruptura da escrita acadêmica",
+    "limite": "Modernismos excedem o evento paulista",
+    "suplemento": "Demonstrar em exemplo identificado como confrontar experiências plásticas e ruptura da escrita acadêmica. Justificar com duas marcas formais e afastar uma leitura concorrente. Modernismos excedem o evento paulista."
+  },
+  {
+    "id": "literatura-leitura-b99bec36220e6ae6",
+    "titulo": "Estudo — “As vitrines” de Chico Buarque: exercício de análise",
+    "origem": [
+      "literatura"
+    ],
+    "destino": "artes-cancao",
+    "uso": "Contextualização",
+    "justificativa": "Escuta e organização musical — Justificar como a interpretação vocal transforma o sentido verbal",
+    "limite": "Somente a letra não documenta a execução",
+    "suplemento": "Demonstrar em exemplo identificado como justificar como a interpretação vocal transforma o sentido verbal. Justificar com duas marcas formais e afastar uma leitura concorrente. Somente a letra não documenta a execução."
+  },
+  {
+    "id": "literatura-leitura-5aa0f879a1ad3ba8",
+    "titulo": "Trecho — Morte e vida severina",
+    "origem": [
+      "literatura"
+    ],
+    "destino": "artes-drama",
+    "uso": "Contextualização",
+    "justificativa": "Teatro e artes cênicas — Comparar rubrica e solução de cena do teatro clássico ao moderno",
+    "limite": "Texto não fixa a montagem",
+    "suplemento": "Demonstrar em exemplo identificado como comparar rubrica e solução de cena do teatro clássico ao moderno. Justificar com duas marcas formais e afastar uma leitura concorrente. Texto não fixa a montagem."
+  },
+  {
+    "id": "geografia-video-6a393539365943367a6a6f",
+    "titulo": "Urbanização brasileira",
+    "origem": [
+      "geografia"
+    ],
+    "destino": "artes-cidade",
+    "uso": "Contextualização",
+    "justificativa": "Arte contemporânea e tecnologia — Investigar a disputa pelo espaço público em ações efêmeras",
+    "limite": "Distinguir local e imagem divulgada",
+    "suplemento": "Demonstrar em exemplo identificado como investigar a disputa pelo espaço público em ações efêmeras. Justificar com duas marcas formais e afastar uma leitura concorrente. Distinguir local e imagem divulgada."
+  },
+  {
+    "id": "historia-video-485778752d345256616267",
+    "titulo": "Historiografia e patrimônio cultural",
+    "origem": [
+      "historia"
+    ],
+    "destino": "artes-patrimonio",
+    "uso": "Contextualização",
+    "justificativa": "Matrizes culturais e autoria — Comparar preservação de bens materiais e transmissão de saberes",
+    "limite": "Salvaguarda admite mudança",
+    "suplemento": "Demonstrar em exemplo identificado como comparar preservação de bens materiais e transmissão de saberes. Justificar com duas marcas formais e afastar uma leitura concorrente. Salvaguarda admite mudança."
+  },
+  {
+    "id": "historia-video-5a67336b6436746c423230",
+    "titulo": "Semana de Arte Moderna",
+    "origem": [
+      "historia",
+      "literatura"
+    ],
+    "destino": "artes-semana",
+    "uso": "Contextualização",
+    "justificativa": "Vanguardas e arte brasileira moderna — Confrontar experiências plásticas e ruptura da escrita acadêmica",
+    "limite": "Modernismos excedem o evento paulista",
+    "suplemento": "Demonstrar em exemplo identificado como confrontar experiências plásticas e ruptura da escrita acadêmica. Justificar com duas marcas formais e afastar uma leitura concorrente. Modernismos excedem o evento paulista."
+  },
+  {
+    "id": "historia-video-30413866764a4b7a686363",
+    "titulo": "Ditadura militar no Brasil de 1964 a 1985",
+    "origem": [
+      "historia"
+    ],
+    "destino": "artes-censura",
+    "uso": "Contextualização",
+    "justificativa": "Arte, poder e diversidade — Confrontar usos políticos da imagem e intervenções de resistência",
+    "limite": "Distinguir voz da obra e discurso citado",
+    "suplemento": "Demonstrar em exemplo identificado como confrontar usos políticos da imagem e intervenções de resistência. Justificar com duas marcas formais e afastar uma leitura concorrente. Distinguir voz da obra e discurso citado."
+  },
+  {
+    "id": "historia-video-5875426b74436370693834",
+    "titulo": "Cultura popular e cultura de massa",
+    "origem": [
+      "historia"
+    ],
+    "destino": "artes-popular",
+    "uso": "Contextualização",
+    "justificativa": "Matrizes culturais e autoria — Relacionar técnicas locais e transmissão coletiva em festas e ofícios",
+    "limite": "Tradição viva comporta autoria individual",
+    "suplemento": "Demonstrar em exemplo identificado como relacionar técnicas locais e transmissão coletiva em festas e ofícios. Justificar com duas marcas formais e afastar uma leitura concorrente. Tradição viva comporta autoria individual."
+  },
+  {
+    "id": "filosofia-video-316868534a394435627855",
+    "titulo": "Estética em Filosofia",
+    "origem": [
+      "filosofia"
+    ],
+    "destino": "artes-funcoes",
+    "uso": "Contextualização",
+    "justificativa": "Experiência e interpretação — Comparar usos rituais, políticos e estéticos de uma mesma forma",
+    "limite": "O uso muda com o público",
+    "suplemento": "Demonstrar em exemplo identificado como comparar usos rituais, políticos e estéticos de uma mesma forma. Justificar com duas marcas formais e afastar uma leitura concorrente. O uso muda com o público."
+  },
+  {
+    "id": "filosofia-video-4b3664774c53574c387341",
+    "titulo": "Indústria cultural e Escola de Frankfurt",
+    "origem": [
+      "filosofia"
+    ],
+    "destino": "artes-conceito",
+    "uso": "Contextualização",
+    "justificativa": "Arte contemporânea e tecnologia — Diferenciar repetição de ícones de consumo e deslocamento conceitual",
+    "limite": "Uso de marca não implica endosso",
+    "suplemento": "Demonstrar em exemplo identificado como diferenciar repetição de ícones de consumo e deslocamento conceitual. Justificar com duas marcas formais e afastar uma leitura concorrente. Uso de marca não implica endosso."
+  },
+  {
+    "id": "sociologia-video-4d352d77385a674c494773",
+    "titulo": "Cultura e indústria cultural",
+    "origem": [
+      "sociologia"
+    ],
+    "destino": "artes-rede",
+    "uso": "Contextualização",
+    "justificativa": "Arte contemporânea e tecnologia — Avaliar mudanças de escala e acesso na circulação em plataformas",
+    "limite": "Visibilidade não autoriza redistribuição",
+    "suplemento": "Demonstrar em exemplo identificado como avaliar mudanças de escala e acesso na circulação em plataformas. Justificar com duas marcas formais e afastar uma leitura concorrente. Visibilidade não autoriza redistribuição."
+  },
+  {
+    "id": "portugues-video-7849552d666f7232647945",
+    "titulo": "Questões do ENEM com PROPAGANDA",
+    "origem": [
+      "portugues"
+    ],
+    "destino": "artes-design",
+    "uso": "Contextualização",
+    "justificativa": "Técnicas e suportes — Interpretar a apropriação de um texto literário na cultura de massa",
+    "limite": "Propósito persuasivo não explica toda a composição",
+    "suplemento": "Demonstrar em exemplo identificado como interpretar a apropriação de um texto literário na cultura de massa. Justificar com duas marcas formais e afastar uma leitura concorrente. Propósito persuasivo não explica toda a composição."
+  },
+  {
+    "id": "literatura-video-6c5362437351442d4e6359",
+    "titulo": "MODERNISMO no Brasil - 1ª fase - Semana de Arte Moderna de 1922 - Prof. Fagner",
+    "origem": [
+      "literatura"
+    ],
+    "destino": "artes-semana",
+    "uso": "Contextualização",
+    "justificativa": "Vanguardas e arte brasileira moderna — Confrontar experiências plásticas e ruptura da escrita acadêmica",
+    "limite": "Modernismos excedem o evento paulista",
+    "suplemento": "Demonstrar em exemplo identificado como confrontar experiências plásticas e ruptura da escrita acadêmica. Justificar com duas marcas formais e afastar uma leitura concorrente. Modernismos excedem o evento paulista."
+  },
+  {
+    "id": "literatura-video-446b7a6162324d53696855",
+    "titulo": "Ariano Suassuna e o teatro moderno",
+    "origem": [
+      "literatura"
+    ],
+    "destino": "artes-drama",
+    "uso": "Contextualização",
+    "justificativa": "Teatro e artes cênicas — Comparar rubrica e solução de cena do teatro clássico ao moderno",
+    "limite": "Texto não fixa a montagem",
+    "suplemento": "Demonstrar em exemplo identificado como comparar rubrica e solução de cena do teatro clássico ao moderno. Justificar com duas marcas formais e afastar uma leitura concorrente. Texto não fixa a montagem."
+  },
+  {
+    "id": "literatura-video-51336d55536f45536d3530",
+    "titulo": "O Que é LITERATURA DE CORDEL? (Aula Completa com Exemplo)",
+    "origem": [
+      "literatura"
+    ],
+    "destino": "artes-gravura",
+    "uso": "Contextualização",
+    "justificativa": "Técnicas e suportes — Comparar capa xilográfica e narrativa em versos",
+    "limite": "Imagem pode deslocar a leitura",
+    "suplemento": "Demonstrar em exemplo identificado como comparar capa xilográfica e narrativa em versos. Justificar com duas marcas formais e afastar uma leitura concorrente. Imagem pode deslocar a leitura."
+  },
+  {
+    "id": "literatura-video-6e5a642d6c543142687763",
+    "titulo": "Da Literatura para o Cinema: A Semiótica entre Livros e Filmes",
+    "origem": [
+      "literatura"
+    ],
+    "destino": "artes-adaptacao",
+    "uso": "Contextualização",
+    "justificativa": "Cinema e audiovisual — Analisar como escolhas visuais substituem uma voz narrativa",
+    "limite": "Fidelidade não é o único critério",
+    "suplemento": "Demonstrar em exemplo identificado como analisar como escolhas visuais substituem uma voz narrativa. Justificar com duas marcas formais e afastar uma leitura concorrente. Fidelidade não é o único critério."
+  },
+  {
+    "id": "literatura-video-7777355962414a70323559",
+    "titulo": "1/6 - modernismo no teatro brasileiro - papo xxi",
+    "origem": [
+      "literatura"
+    ],
+    "destino": "artes-palco",
+    "uso": "Contextualização",
+    "justificativa": "Teatro e artes cênicas — Explicar como cenário, figurino e iluminação constroem conflitos",
+    "limite": "Ausência de cenário também é escolha",
+    "suplemento": "Demonstrar em exemplo identificado como explicar como cenário, figurino e iluminação constroem conflitos. Justificar com duas marcas formais e afastar uma leitura concorrente. Ausência de cenário também é escolha."
+  },
+  {
+    "id": "literatura-video-3867544946643175426c38",
+    "titulo": "Indústria Cultural e Cultura de Massa",
+    "origem": [
+      "literatura"
+    ],
+    "destino": "artes-recepcao",
+    "uso": "Contextualização",
+    "justificativa": "Experiência e interpretação — Reconstituir como artista, instituição e público participam do sentido",
+    "limite": "Intenção não encerra a interpretação",
+    "suplemento": "Demonstrar em exemplo identificado como reconstituir como artista, instituição e público participam do sentido. Justificar com duas marcas formais e afastar uma leitura concorrente. Intenção não encerra a interpretação."
+  }
+]

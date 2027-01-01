@@ -5,11 +5,11 @@ import roteiro from '../research/enem/16a-topicos.json' with { type: 'json' }
 import { catalogo, exames, materiaisDoTopico } from '../src/lib/navegacao.ts'
 import { coberturaDocumental } from '../src/lib/catalogo.ts'
 
-test('Linguagens compartilha a matriz e integra Português e Literatura', () => {
+test('Linguagens compartilha a matriz e integra Português, Literatura e Artes', () => {
   const comps = catalogo.competencias.filter(c => c.area === 'linguagens')
   assert.equal(comps.length, 9)
   assert.equal(catalogo.habilidades.filter(h => comps.some(c => c.id === h.competencia)).length, 30)
-  assert.deepEqual(catalogo.disciplinas.filter(d => d.area === 'linguagens').map(d => d.id), ['portugues', 'literatura'])
+  assert.deepEqual(catalogo.disciplinas.filter(d => d.area === 'linguagens').map(d => d.id), ['portugues', 'literatura', 'artes'])
   assert.deepEqual(coberturaDocumental(catalogo, 'enem-2026-matriz', 'portugues'),
     { total: 40, mapeados: 16, percentual: 40 })
   const usados = catalogo.cobertura.flatMap(c =>

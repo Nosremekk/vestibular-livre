@@ -1,0 +1,352 @@
+[
+  {
+    "url": "https://masp.org.br/acervo/obra/abaporu",
+    "http": "404",
+    "consulta": "2027-01-01",
+    "instituicao": "masp.org.br",
+    "tipo": "referência para pesquisa",
+    "estado": "conteúdo não confirmado",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://masp.org.br/acervo/obra/retirantes",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "masp.org.br",
+    "tipo": "ficha",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://www.metmuseum.org/art/collection/search/436535",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "www.metmuseum.org",
+    "tipo": "ficha",
+    "estado": "metadados conferidos",
+    "licenca": "Public Domain / Open Access",
+    "incorporacao": false
+  },
+  {
+    "url": "https://ich.unesco.org/en/RL/samba-de-roda-of-the-reconcavo-of-bahia-00101",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "ich.unesco.org",
+    "tipo": "referência para pesquisa",
+    "estado": "conteúdo não confirmado",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://ich.unesco.org/en/RL/oral-and-graphic-expressions-of-the-wajapi-00049",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "ich.unesco.org",
+    "tipo": "referência para pesquisa",
+    "estado": "conteúdo não confirmado",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://ich.unesco.org/en/RL/frevo-performing-arts-of-the-carnival-of-recife-00603",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "ich.unesco.org",
+    "tipo": "referência para pesquisa",
+    "estado": "conteúdo não confirmado",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://www.moma.org/collection/works/79802",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "www.moma.org",
+    "tipo": "ficha",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://www.moma.org/collection/works/79766",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "www.moma.org",
+    "tipo": "ficha",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://www.inhotim.org.br/item-do-acervo/desvio-para-o-vermelho-i-impregnacao-ii-entorno-iii-desvio/",
+    "http": "404",
+    "consulta": "2027-01-01",
+    "instituicao": "www.inhotim.org.br",
+    "tipo": "referência para pesquisa",
+    "estado": "conteúdo não confirmado",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://www.portinari.org.br/",
+    "http": "503",
+    "consulta": "2027-01-01",
+    "instituicao": "www.portinari.org.br",
+    "tipo": "referência para pesquisa",
+    "estado": "conteúdo não confirmado",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://cinemateca.org.br/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "cinemateca.org.br",
+    "tipo": "referência para pesquisa",
+    "estado": "portal consultado, conferir registro individual",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://pinacoteca.org.br/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "pinacoteca.org.br",
+    "tipo": "referência para pesquisa",
+    "estado": "portal consultado, conferir registro individual",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://ims.com.br/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "ims.com.br",
+    "tipo": "referência para pesquisa",
+    "estado": "portal consultado, conferir registro individual",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://museuvillalobos.museus.gov.br/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "museuvillalobos.museus.gov.br",
+    "tipo": "referência para pesquisa",
+    "estado": "portal consultado, conferir registro individual",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://www.gov.br/iphan/pt-br",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "www.gov.br",
+    "tipo": "referência para pesquisa",
+    "estado": "portal consultado, conferir registro individual",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://museuafrobrasil.org.br/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "museuafrobrasil.org.br",
+    "tipo": "referência para pesquisa",
+    "estado": "portal consultado, conferir registro individual",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://enciclopedia.itaucultural.org.br/",
+    "http": "403",
+    "consulta": "2027-01-01",
+    "instituicao": "enciclopedia.itaucultural.org.br",
+    "tipo": "referência para pesquisa",
+    "estado": "conteúdo não confirmado",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://museus.gov.br/",
+    "http": "503",
+    "consulta": "2027-01-01",
+    "instituicao": "museus.gov.br",
+    "tipo": "referência para pesquisa",
+    "estado": "conteúdo não confirmado",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://www.gov.br/funarte/pt-br",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "www.gov.br",
+    "tipo": "referência para pesquisa",
+    "estado": "portal consultado, conferir registro individual",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://www.bbm.usp.br/pt-br/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "www.bbm.usp.br",
+    "tipo": "referência para pesquisa",
+    "estado": "portal consultado, conferir registro individual",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://bndigital.bn.gov.br/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "bndigital.bn.gov.br",
+    "tipo": "referência para pesquisa",
+    "estado": "portal consultado, conferir registro individual",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://www.moma.org/collection/works/79018",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "www.moma.org",
+    "tipo": "ficha",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://www.metmuseum.org/art/collection/search/45434",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "www.metmuseum.org",
+    "tipo": "ficha",
+    "estado": "metadados conferidos",
+    "licenca": "Public Domain / Open Access",
+    "incorporacao": false
+  },
+  {
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-C-5",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "www.rijksmuseum.nl",
+    "tipo": "ficha",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://www.si.edu/openaccess",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "www.si.edu",
+    "tipo": "referência para pesquisa",
+    "estado": "conteúdo não confirmado",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-sunflowers",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "www.nationalgallery.org.uk",
+    "tipo": "ficha",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://www.museus.gov.br/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "www.museus.gov.br",
+    "tipo": "referência para pesquisa",
+    "estado": "portal consultado, conferir registro individual",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://mam.org.br/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "mam.org.br",
+    "tipo": "referência para pesquisa",
+    "estado": "portal consultado, conferir registro individual",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://mnba.gov.br/",
+    "http": "000",
+    "consulta": "2027-01-01",
+    "instituicao": "mnba.gov.br",
+    "tipo": "referência para pesquisa",
+    "estado": "conteúdo não confirmado",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://www.grupocorpo.com.br/repertorio/gira/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "www.grupocorpo.com.br",
+    "tipo": "ficha",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://masp.org.br/acervo/obra/zeferina",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "masp.org.br",
+    "tipo": "ficha",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://masp.org.br/acervo/obra/joao-de-deus-nascimento",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "masp.org.br",
+    "tipo": "ficha",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://masp.org.br/acervo/obra/abaporu-1",
+    "http": "404",
+    "consulta": "2027-01-01",
+    "instituicao": "masp.org.br",
+    "tipo": "referência para pesquisa",
+    "estado": "conteúdo não confirmado",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://www.gov.br/iphan/pt-br/patrimonio-cultural/patrimonio-imaterial/bens-registrados",
+    "http": "401",
+    "consulta": "2027-01-01",
+    "instituicao": "www.gov.br",
+    "tipo": "referência para pesquisa",
+    "estado": "conteúdo não confirmado",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "commons.wikimedia.org",
+    "tipo": "referência para pesquisa",
+    "estado": "portal consultado, conferir registro individual",
+    "licenca": null,
+    "incorporacao": false
+  }
+]

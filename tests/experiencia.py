@@ -67,7 +67,7 @@ def conferir_curriculo(pagina, base):
     localizar = pagina.locator
     pagina.goto(base + "/enem/")
     totais = localizar("main [data-total]")
-    expect(totais).to_have_text(["0"] * 10)
+    expect(totais).to_have_text(["0"] * 11)
     localizar('main [href="/enem/biologia/"]').press("Enter")
     expect(localizar("h1")).to_have_text("Biologia")
     expect(localizar("main details")).to_have_count(24)
@@ -86,7 +86,7 @@ def conferir_curriculo(pagina, base):
     pagina.evaluate("document.documentElement.style.fontSize = '200%'")
     conferir_largura(pagina)
     pagina.goto(base + "/enem/")
-    expect(totais).to_have_text(["0", "0", "0", "1", "0", "0", "0", "0", "0", "0"])
+    expect(totais).to_have_text(["0", "0", "0", "1", "0", "0", "0", "0", "0", "0", "0"])
     localizar('main [href="/enem/historia/"]').press("Enter")
     expect(localizar("h1")).to_have_text("História")
     expect(localizar("main details")).to_have_count(19)
@@ -194,11 +194,15 @@ def conferir_curriculo(pagina, base):
     expect(localizar("main [data-topico]")).to_have_count(81)
     localizar("main [data-topico]").first.press("Space")
     pagina.goto(base + "/enem/")
-    expect(totais).to_have_text(["1"] * 10)
+    localizar('main [href="/enem/artes/"]').press("Enter")
+    expect(localizar("main [data-topico]")).to_have_count(70)
+    localizar("main [data-topico]").first.press("Space")
+    pagina.goto(base + "/enem/")
+    expect(totais).to_have_text(["1"] * 11)
     pagina.goto(base + "/enem/biologia/biologia-fotossintese/")
     controle.press("Space")
     pagina.goto(base + "/enem/")
-    expect(totais).to_have_text(["1", "1", "1", "0", "1", "1", "1", "1", "1", "1"])
+    expect(totais).to_have_text(["1", "1", "1", "0", "1", "1", "1", "1", "1", "1", "1"])
 
 
 def exercitar(pagina, base):
