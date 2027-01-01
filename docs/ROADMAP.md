@@ -103,4 +103,4 @@ A [consolidação](reports/15cde-sociologia.md) reúne 132 vídeos indicados, 52
 
 ## 16A — Linguagens e Língua Portuguesa
 
-[Auditoria e roteiro](reports/16a-portugues.md) concluídos. A próxima pesquisa externa parte dos 76 tópicos. Planejamento editorial posterior em ordem de integração: Literatura (17), Artes (18), Educação Física (19), Inglês (20), Espanhol (21) e Redação (22). A avaliação da produção escrita tem critérios próprios.
+[Auditoria e roteiro](reports/16a-portugues.md) concluídos. A [consolidação de Português](reports/16cde-portugues.md) recuperou o inventário de Linguagens e integrou prática, materiais e listas. Planejamento editorial posterior em ordem de integração: Literatura (17), Artes (18), Educação Física (19), Inglês (20), Espanhol (21) e Redação (22). A avaliação da produção escrita tem critérios próprios.

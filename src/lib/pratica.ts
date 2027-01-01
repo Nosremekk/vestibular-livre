@@ -18,6 +18,7 @@ export function montarBanco(dados: Catalogo) {
     for (const t of topicos) temas.add(t)
     return {
       id: q.id, numero: q.numero, edicao: edicao.nome, ano: edicao.ano!, vestibular: edicao.vestibular,
+      ...(q.idioma ? { idioma: q.idioma } : {}),
       topicos, paginas: q.fonte.paginas, prova: prova.id, resposta: g.resposta,
       gabarito: g.fonte.documento, paginaGabarito: g.fonte.pagina,
       comentario: g.resolucao?.estado === 'aprovada' ? g.resolucao.texto : undefined,

@@ -130,3 +130,7 @@ Conferir se a aula distingue regulação insuficiente de ausência de leis em Du
 Para afirmações quantitativas, seguir a [política de indicadores](../research/enem/sociologia-2026.md#indicadores-e-atualização). Comparar dimensões de desigualdade além da renda e exigir um mecanismo e exame de alternativas antes de aceitar uma afirmação causal.
 
 Na [curadoria 15C](../research/enem/15c-materiais.md), entrevistas e reportagens funcionam como estudos de caso. A presença de um caso não garante uma introdução à teoria. Ao rever o material sobre racismo ambiental, confrontar o gráfico com a correção informada na descrição antes de citar o dado. Para indicadores da PNAD, conferir a população de referência, o período e a definição usada no momento da divulgação.
+
+## Leitura contextualizada
+
+Nas [decisões de Português](../research/enem/16c-decisoes.json), avaliar cada associação separadamente. Uma resolução pode ilustrar uma inferência sem constituir introdução. Procurar justificativas de descarte das alternativas, adequação de registro e efeitos das escolhas linguísticas. Conferir marcas temporais na descrição antes de dirigir a um capítulo. Preservar os títulos indexados no inventário e usar rótulos descritivos quando a forma original for incerta.

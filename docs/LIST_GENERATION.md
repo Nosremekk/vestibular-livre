@@ -116,3 +116,7 @@ Os lotes locais saem em `output/lotes`. O agrupamento usa apenas questões eleg�
 5. Revisar em PR o registro e somente o PDF autorizado. O build estático oferece o download adicional. O empacotamento exige IDs, validade UTC e hash. Dados privados ficam fora do repositório. A aprovação vazia mantém apenas referências. Em caso de retirada, remover registro e PDF, revisar versões antigas, caches e possíveis reversões. Um build bloqueado não remove cópias em circulação. Antecipar a retirada antes do vencimento.
 
 O pacote assinado atual suporta até 8 MiB comprimidos, 32 MiB expandidos, 4 MiB por arquivo e 1.024 entradas. Medir os lotes, publicar apenas listas selecionadas e dividir em volumes predefinidos com gabarito próprio. Se o conjunto superar o teto global, separar futuramente os volumes em pacotes estáticos por hash com manifesto assinado e atualização compatível no consumidor antes de mudar o produtor. Nenhum serviço novo na VPS.
+
+## Português
+
+As oito listas usam 64 IDs distintos. O filtro TypeScript aceita uma opção de idioma por seleção e conserva o núcleo comum. Sem opção, exclui as duas variantes estrangeiras. Enquanto aguardam currículo, ambas ficam fora da prática. Antes da futura liberação, expor a escolha na interface e no gerador Python e imprimir o idioma junto ao número.

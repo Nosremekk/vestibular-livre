@@ -47,7 +47,7 @@ class Humanas(unittest.TestCase):
         raiz = Path(__file__).resolve().parents[1]
         dados = json.loads((raiz / "data/catalogo.json").read_text())
         disciplinas = {t["id"]: t["disciplina"] for t in dados["topicos"]}
-        questoes = {q["id"]: q for q in dados["questoes"] if "-dia1-" in q["id"]}
+        questoes = {q["id"]: q for q in dados["questoes"] if "-dia1-" in q["id"] and q["numero"] >= 46}
         chaves = {g["questao"]: g for g in dados["gabaritos"]}
         documentos = {d["id"]: d for d in dados["documentos"]}
         cadernos = json.loads((raiz / "research/enem/12a-cadernos.json").read_text())

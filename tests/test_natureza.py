@@ -43,7 +43,7 @@ class Natureza(unittest.TestCase):
         questoes = {q["id"]: q for q in catalogo["questoes"]}
         disciplinas = {t["id"]: t["disciplina"] for t in catalogo["topicos"]}
         respostas = {g["questao"]: g for g in catalogo["gabaritos"]}
-        self.assertEqual(len(questoes), 675)
+        self.assertEqual(len(questoes), 925)
         self.assertEqual(sum("-dia2-" in q for q in questoes), 450)
         self.assertEqual(set(questoes), set(respostas))
         # Coluna de Natureza dos gabaritos oficiais. Hífen indica anulação.
