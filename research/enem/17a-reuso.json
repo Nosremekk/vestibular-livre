@@ -1,0 +1,152 @@
+[
+  {
+    "id": "portugues-video-5661456e6e694e57306b51",
+    "titulo": "Figuras de Linguagem - Metonímia Professor Noslen professornoslen metonímia",
+    "origem": [
+      "portugues"
+    ],
+    "destino": "literatura-imagem",
+    "justificativa": "Usar Figuras de Linguagem - Metonímia Professor Noslen professornoslen metonímia como contexto para relacionar imagens recorrentes à transformação do tema.",
+    "limite": "A metonímia exige leitura do conjunto poético."
+  },
+  {
+    "id": "portugues-video-4f694234396e6449596f45",
+    "titulo": "O que é INTERTEXTUALIDADE paráfrase, paródia, etc.",
+    "origem": [
+      "portugues"
+    ],
+    "destino": "literatura-parodia",
+    "justificativa": "Usar O que é INTERTEXTUALIDADE paráfrase, paródia, etc. como contexto para comparar o efeito de imitar um estilo e transformar um modelo.",
+    "limite": "Testar o sentido da mudança do modelo."
+  },
+  {
+    "id": "portugues-video-614978304b4b554f466455",
+    "titulo": "Vozes narrativas e discurso relatado — fundamentos",
+    "origem": [
+      "portugues"
+    ],
+    "destino": "literatura-vozes",
+    "justificativa": "Usar Vozes narrativas e discurso relatado — fundamentos como contexto para atribuir avaliações distintas ao narrador e à personagem pela dicção.",
+    "limite": "Atribuir avaliações ao narrador e à personagem."
+  },
+  {
+    "id": "portugues-video-3557595875433772745a30",
+    "titulo": "Humor e ironia no texto  Língua Portuguesa  Encontro 10 - 10.11",
+    "origem": [
+      "portugues"
+    ],
+    "destino": "literatura-ironia",
+    "justificativa": "Usar Humor e ironia no texto  Língua Portuguesa  Encontro 10 - 10.11 como contexto para inferir o alvo da avaliação confrontando enunciado e contexto.",
+    "limite": "Demonstrar o alvo da ironia na narrativa."
+  },
+  {
+    "id": "historia-video-7573772d73356968712d49",
+    "titulo": "Amazônia indígena antes da colonização",
+    "origem": [
+      "historia"
+    ],
+    "destino": "literatura-viagem",
+    "justificativa": "Usar Amazônia indígena antes da colonização como contexto para identificar interesses coloniais no recorte da paisagem.",
+    "limite": "Contrastar a perspectiva do viajante."
+  },
+  {
+    "id": "historia-video-736a6333724f6a5f5a3941",
+    "titulo": "Escravidão na África e tráfico atlântico",
+    "origem": [
+      "historia"
+    ],
+    "destino": "literatura-firmina",
+    "justificativa": "Usar Escravidão na África e tráfico atlântico como contexto para reconhecer a agência das personagens escravizadas pelo relato de origem.",
+    "limite": "Examinar a construção ficcional da voz."
+  },
+  {
+    "id": "historia-video-7076787a6145424c484934",
+    "titulo": "Agentes da Independência do Brasil",
+    "origem": [
+      "historia"
+    ],
+    "destino": "literatura-nacao",
+    "justificativa": "Usar Agentes da Independência do Brasil como contexto para explicar como a paisagem produz pertencimento.",
+    "limite": "Distinguir imaginário nacional de cronologia política."
+  },
+  {
+    "id": "historia-video-7566415a4752366432584d",
+    "titulo": "Contexto histórico do modernismo",
+    "origem": [
+      "historia"
+    ],
+    "destino": "literatura-semana",
+    "justificativa": "Usar Contexto histórico do modernismo como contexto para relacionar o evento paulista a processos anteriores e regionais.",
+    "limite": "Faltam procedimentos textuais dos manifestos."
+  },
+  {
+    "id": "historia-video-30413866764a4b7a686363",
+    "titulo": "Ditadura militar no Brasil de 1964 a 1985",
+    "origem": [
+      "historia"
+    ],
+    "destino": "literatura-resistencia",
+    "justificativa": "Usar Ditadura militar no Brasil de 1964 a 1985 como contexto para relacionar silêncios e fragmentação ao contexto autoritário.",
+    "limite": "Identificar silêncios e montagem da memória."
+  },
+  {
+    "id": "historia-video-52574557634c473562536f",
+    "titulo": "Memória, cultura e identidade",
+    "origem": [
+      "historia"
+    ],
+    "destino": "literatura-canone",
+    "justificativa": "Usar Memória, cultura e identidade como contexto para comparar as condições de publicação e reconhecimento de duas obras.",
+    "limite": "Examinar critérios literários de seleção."
+  },
+  {
+    "id": "historia-video-5875426b74436370693834",
+    "titulo": "Cultura popular e cultura de massa",
+    "origem": [
+      "historia"
+    ],
+    "destino": "literatura-cordel",
+    "justificativa": "Usar Cultura popular e cultura de massa como contexto para distinguir circulação impressa e desafio oral por marcas compositivas.",
+    "limite": "Conferir métrica e suporte do folheto."
+  },
+  {
+    "id": "filosofia-video-4b3664774c53574c387341",
+    "titulo": "Indústria cultural e Escola de Frankfurt",
+    "origem": [
+      "filosofia"
+    ],
+    "destino": "literatura-massa",
+    "justificativa": "Usar Indústria cultural e Escola de Frankfurt como contexto para analisar como a circulação comercial transforma a leitura da obra.",
+    "limite": "Analisar uma obra e sua circulação."
+  },
+  {
+    "id": "geografia-video-6a393539365943367a6a6f",
+    "titulo": "Urbanização brasileira",
+    "origem": [
+      "geografia"
+    ],
+    "destino": "literatura-periferia",
+    "justificativa": "Usar Urbanização brasileira como contexto para interpretar a cidade a partir da posição de quem narra.",
+    "limite": "A geografia urbana não explica o foco narrativo."
+  },
+  {
+    "id": "leitura-historia-iphan-imaterial",
+    "titulo": "Patrimônio Imaterial",
+    "origem": [
+      "historia"
+    ],
+    "destino": "literatura-oral",
+    "justificativa": "Usar Patrimônio Imaterial como contexto para interpretar mudanças de uma narrativa entre versões.",
+    "limite": "Distinguir transmissão de variantes e registro patrimonial."
+  },
+  {
+    "id": "sociologia-video-624a696455557630424134",
+    "titulo": "Cultura e identidade",
+    "origem": [
+      "sociologia"
+    ],
+    "destino": "literatura-indigena",
+    "justificativa": "Usar Cultura e identidade como contexto para contrastar perspectiva de pertencimento e representação externa.",
+    "limite": "Preservar o povo e a autoria de cada narrativa."
+  }
+]

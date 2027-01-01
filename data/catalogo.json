@@ -91,6 +91,11 @@
       "id": "portugues",
       "nome": "Língua Portuguesa",
       "area": "linguagens"
+    },
+    {
+      "id": "literatura",
+      "nome": "Literatura",
+      "area": "linguagens"
     }
   ],
   "documentos": [
@@ -5921,8 +5926,7 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 2"
       },
-      "revisao": "pendente",
-      "justificativa": "O objeto de análise é a produção artística em seu contexto cultural."
+      "revisao": "mapeado"
     },
     {
       "id": "enem-2026-lc-3-3",
@@ -5933,8 +5937,7 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 3"
       },
-      "revisao": "pendente",
-      "justificativa": "O objeto de análise é a produção artística em seu contexto cultural."
+      "revisao": "mapeado"
     },
     {
       "id": "enem-2026-lc-3-4",
@@ -5945,8 +5948,7 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 4"
       },
-      "revisao": "pendente",
-      "justificativa": "O objeto de análise é a produção artística em seu contexto cultural."
+      "revisao": "mapeado"
     },
     {
       "id": "enem-2026-lc-3-5",
@@ -5957,8 +5959,7 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 5"
       },
-      "revisao": "pendente",
-      "justificativa": "O objeto de análise é a produção artística em seu contexto cultural."
+      "revisao": "mapeado"
     },
     {
       "id": "enem-2026-lc-3-6",
@@ -5969,8 +5970,7 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 6"
       },
-      "revisao": "pendente",
-      "justificativa": "O objeto de análise é a produção artística em seu contexto cultural."
+      "revisao": "mapeado"
     },
     {
       "id": "enem-2026-lc-4-1",
@@ -5981,8 +5981,7 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 1"
       },
-      "revisao": "pendente",
-      "justificativa": "O foco é a formação, circulação ou interpretação da obra literária como tal."
+      "revisao": "mapeado"
     },
     {
       "id": "enem-2026-lc-4-2",
@@ -5993,8 +5992,7 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 2"
       },
-      "revisao": "pendente",
-      "justificativa": "O foco é a formação, circulação ou interpretação da obra literária como tal."
+      "revisao": "mapeado"
     },
     {
       "id": "enem-2026-lc-4-3",
@@ -6005,8 +6003,7 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 3"
       },
-      "revisao": "pendente",
-      "justificativa": "O foco é a formação, circulação ou interpretação da obra literária como tal."
+      "revisao": "mapeado"
     },
     {
       "id": "enem-2026-lc-4-4",
@@ -6017,8 +6014,7 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 4"
       },
-      "revisao": "pendente",
-      "justificativa": "O foco é a formação, circulação ou interpretação da obra literária como tal."
+      "revisao": "mapeado"
     },
     {
       "id": "enem-2026-lc-4-5",
@@ -6029,8 +6025,7 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 5"
       },
-      "revisao": "pendente",
-      "justificativa": "O foco é a formação, circulação ou interpretação da obra literária como tal."
+      "revisao": "mapeado"
     },
     {
       "id": "enem-2026-lc-4-6",
@@ -6063,8 +6058,7 @@
         "documento": "enem-2026-matriz",
         "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 8"
       },
-      "revisao": "pendente",
-      "justificativa": "O foco é a formação, circulação ou interpretação da obra literária como tal."
+      "revisao": "mapeado"
     },
     {
       "id": "enem-2026-lc-4-9",
@@ -12222,6 +12216,663 @@
           "motivo": "Retome conversação e turnos de fala para comparar a defesa de posições em gêneros orais públicos."
         }
       ]
+    },
+    {
+      "id": "literatura-texto",
+      "nome": "Literariedade e função estética",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-leitura",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-ficcao",
+      "nome": "Ficção e verossimilhança",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-leitura",
+      "requisitos": [
+        {
+          "topico": "literatura-texto",
+          "motivo": "Retome Literariedade e função estética para explicar a coerência interna de uma situação impossível."
+        }
+      ]
+    },
+    {
+      "id": "literatura-recepcao",
+      "nome": "Autor, obra e leitor",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-leitura",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-canone",
+      "nome": "Cânone e patrimônio literário",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-leitura",
+      "requisitos": [
+        {
+          "topico": "literatura-recepcao",
+          "motivo": "Retome Autor, obra e leitor para comparar as condições de publicação e reconhecimento de duas obras."
+        }
+      ]
+    },
+    {
+      "id": "literatura-sociedade",
+      "nome": "Literatura e processo social",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-leitura",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-generos",
+      "nome": "Gêneros lírico, narrativo e dramático",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-formas",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-epica",
+      "nome": "Epopeia e memória coletiva",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-formas",
+      "requisitos": [
+        {
+          "topico": "literatura-generos",
+          "motivo": "Retome Gêneros lírico, narrativo e dramático para investigar quem a narrativa heroica inclui na comunidade."
+        }
+      ]
+    },
+    {
+      "id": "literatura-conto",
+      "nome": "Conto, fábula e microconto",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-formas",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-romance",
+      "nome": "Romance e novela",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-formas",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-cronica",
+      "nome": "Crônica e cotidiano",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-formas",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-memoria",
+      "nome": "Carta, diário e autobiografia",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-formas",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-drama",
+      "nome": "Teatro e texto dramático",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-formas",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-foco",
+      "nome": "Narrador e focalização",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-narrativa",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-suspeita",
+      "nome": "Narrador não confiável",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-narrativa",
+      "requisitos": [
+        {
+          "topico": "literatura-foco",
+          "motivo": "Retome Narrador e focalização para confrontar a versão narrada com dois indícios que a desestabilizam."
+        }
+      ]
+    },
+    {
+      "id": "literatura-personagem",
+      "nome": "Personagens e espaço social",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-narrativa",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-enredo",
+      "nome": "Enredo e conflito",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-narrativa",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-tempo",
+      "nome": "Tempo e fragmentação narrativa",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-narrativa",
+      "requisitos": [
+        {
+          "topico": "literatura-enredo",
+          "motivo": "Retome Enredo e conflito para reordenar eventos e explicar o efeito da montagem."
+        }
+      ]
+    },
+    {
+      "id": "literatura-vozes",
+      "nome": "Discurso e polifonia",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-narrativa",
+      "requisitos": [
+        {
+          "topico": "literatura-foco",
+          "motivo": "Retome Narrador e focalização para atribuir avaliações distintas ao narrador e à personagem pela dicção."
+        }
+      ]
+    },
+    {
+      "id": "literatura-interior",
+      "nome": "Monólogo interior e fluxo de consciência",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-narrativa",
+      "requisitos": [
+        {
+          "topico": "literatura-vozes",
+          "motivo": "Retome Discurso e polifonia para reconstruir o movimento do pensamento por quebras sintáticas."
+        }
+      ]
+    },
+    {
+      "id": "literatura-meta",
+      "nome": "Metaficção e metalinguagem",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-narrativa",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-eu",
+      "nome": "Voz lírica e subjetividade",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-poesia",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-verso",
+      "nome": "Verso, estrofe e formas fixas",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-poesia",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-metrica",
+      "nome": "Ritmo, medida e pausa",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-poesia",
+      "requisitos": [
+        {
+          "topico": "literatura-verso",
+          "motivo": "Retome Verso, estrofe e formas fixas para comparar pausa sintática e limite do verso na leitura em voz alta."
+        }
+      ]
+    },
+    {
+      "id": "literatura-som",
+      "nome": "Rima, musicalidade e verso livre",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-poesia",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-imagem",
+      "nome": "Imagem, símbolo e alegoria",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-poesia",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-figuras",
+      "nome": "Sintaxe expressiva e repetição",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-poesia",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-ironia",
+      "nome": "Ironia, humor e sátira",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-poesia",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-dialogo",
+      "nome": "Intertextualidade e ruptura",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-tradicao",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-parodia",
+      "nome": "Paródia e reescrita",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-tradicao",
+      "requisitos": [
+        {
+          "topico": "literatura-dialogo",
+          "motivo": "Retome Intertextualidade e ruptura para comparar o efeito de imitar um estilo e transformar um modelo."
+        }
+      ]
+    },
+    {
+      "id": "literatura-cantiga",
+      "nome": "Cantigas e sátira portuguesa",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-tradicao",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-classico",
+      "nome": "Classicismo e herança épica",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-tradicao",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-portugal",
+      "nome": "Romance português e crítica de costumes",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-tradicao",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-pessoa",
+      "nome": "Modernismo português e heteronímia",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-tradicao",
+      "requisitos": [
+        {
+          "topico": "literatura-eu",
+          "motivo": "Retome Voz lírica e subjetividade para distinguir projetos poéticos por dicção e visão de mundo."
+        }
+      ]
+    },
+    {
+      "id": "literatura-viagem",
+      "nome": "Quinhentismo e relatos de viagem",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-colonia",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-catequese",
+      "nome": "Teatro e catequese",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-colonia",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-barroco",
+      "nome": "Poesia barroca e conflito",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-colonia",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-sermao",
+      "nome": "Sermão e persuasão barroca",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-colonia",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-arcadia",
+      "nome": "Convenção árcade e vida colonial",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-colonia",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-missao",
+      "nome": "Conquista e épica colonial",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-colonia",
+      "requisitos": [
+        {
+          "topico": "literatura-epica",
+          "motivo": "Retome Epopeia e memória coletiva para confrontar representação da guerra e legitimação colonial."
+        }
+      ]
+    },
+    {
+      "id": "literatura-nacao",
+      "nome": "Independência e imaginação nacional",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-romantismo",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-indianismo",
+      "nome": "Indianismo e romance histórico",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-romantismo",
+      "requisitos": [
+        {
+          "topico": "literatura-nacao",
+          "motivo": "Retome Independência e imaginação nacional para contrastar o herói nacional com a pluralidade indígena."
+        }
+      ]
+    },
+    {
+      "id": "literatura-ultra",
+      "nome": "Subjetividade ultrarromântica",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-romantismo",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-condor",
+      "nome": "Poesia abolicionista",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-romantismo",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-urbano",
+      "nome": "Romance urbano e convenções sociais",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-romantismo",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-regional",
+      "nome": "Romance regional e costumes",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-romantismo",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-firmina",
+      "nome": "Autoria negra e romance antiescravista",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-romantismo",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-realismo",
+      "nome": "Crítica realista das instituições",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-oitocentos",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-machado",
+      "nome": "Ironia e digressão em Machado de Assis",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-oitocentos",
+      "requisitos": [
+        {
+          "topico": "literatura-suspeita",
+          "motivo": "Retome Narrador não confiável para mostrar como desvios e apelos ao leitor induzem cumplicidade."
+        }
+      ]
+    },
+    {
+      "id": "literatura-naturalismo",
+      "nome": "Naturalismo e cientificismo",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-oitocentos",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-parnaso",
+      "nome": "Forma parnasiana",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-oitocentos",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-simbolo",
+      "nome": "Sugestão simbolista",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-oitocentos",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-pre",
+      "nome": "Pré-Modernismo e desigualdade",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-ruptura",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-vanguarda",
+      "nome": "Vanguardas e experimentação",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-ruptura",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-semana",
+      "nome": "Modernismos e Semana de 1922",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-ruptura",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-antropofagia",
+      "nome": "Pau-Brasil e antropofagia",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-ruptura",
+      "requisitos": [
+        {
+          "topico": "literatura-parodia",
+          "motivo": "Retome Paródia e reescrita para explicar a inversão da dependência cultural pela paródia."
+        }
+      ]
+    },
+    {
+      "id": "literatura-fala",
+      "nome": "Oralidade e invenção modernista",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-ruptura",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-social",
+      "nome": "Poesia social e cotidiano",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-trinta",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-existencia",
+      "nome": "Tempo e experiência lírica",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-trinta",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-trinta",
+      "nome": "Romance de 1930 e trabalho",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-trinta",
+      "requisitos": [
+        {
+          "topico": "literatura-personagem",
+          "motivo": "Retome Personagens e espaço social para relacionar o deslocamento das personagens às relações de trabalho."
+        }
+      ]
+    },
+    {
+      "id": "literatura-regiao",
+      "nome": "Região e perspectivas narrativas",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-trinta",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-rigor",
+      "nome": "Geração de 45 e construção poética",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-pos",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-epifania",
+      "nome": "Epifania e narrativa intimista",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-pos",
+      "requisitos": [
+        {
+          "topico": "literatura-interior",
+          "motivo": "Retome Monólogo interior e fluxo de consciência para localizar a mudança de percepção e suas consequências formais."
+        }
+      ]
+    },
+    {
+      "id": "literatura-rosa",
+      "nome": "Sertão e invenção verbal",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-pos",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-cena",
+      "nome": "Teatro brasileiro e conflito social",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-pos",
+      "requisitos": [
+        {
+          "topico": "literatura-drama",
+          "motivo": "Retome Teatro e texto dramático para ler a tensão entre norma social e gesto cênico."
+        }
+      ]
+    },
+    {
+      "id": "literatura-concreta",
+      "nome": "Poesia concreta e neoconcreta",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-pos",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-resistencia",
+      "nome": "Ditadura, memória e resistência",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-contemporanea",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-marginal",
+      "nome": "Poesia marginal e edição independente",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-contemporanea",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-periferia",
+      "nome": "Cidade, periferia e autoria",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-contemporanea",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-auto",
+      "nome": "Autoficção e memória familiar",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-contemporanea",
+      "requisitos": [
+        {
+          "topico": "literatura-memoria",
+          "motivo": "Retome Carta, diário e autobiografia para examinar a instabilidade entre memória e ficção."
+        }
+      ]
+    },
+    {
+      "id": "literatura-digital",
+      "nome": "Microficção e hiperficção",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-contemporanea",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-negra",
+      "nome": "Autoria negra e revisão do cânone",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-vozes",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-escrevivencia",
+      "nome": "Escrevivência e experiência coletiva",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-vozes",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-mulheres",
+      "nome": "Autoria feminina e circulação",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-vozes",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-indigena",
+      "nome": "Autoria indígena e território",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-vozes",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-africa",
+      "nome": "Literaturas africanas em português",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-vozes",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-oral",
+      "nome": "Narrativas orais e transmissão",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-artes",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-cordel",
+      "nome": "Cordel, repente e cantoria",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-artes",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-slam",
+      "nome": "Poesia falada, corpo e movimento",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-artes",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-cancao",
+      "nome": "Canção e poema",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-artes",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-adaptacao",
+      "nome": "Adaptação e tradução entre linguagens",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-artes",
+      "requisitos": []
+    },
+    {
+      "id": "literatura-massa",
+      "nome": "Literatura, publicidade e cultura de massa",
+      "disciplina": "literatura",
+      "eixo": "literatura-eixo-artes",
+      "requisitos": []
     }
   ],
   "cobertura": [
@@ -23160,6 +23811,1597 @@
       "objeto": "enem-2026-lc-6-1",
       "tratamento": "desdobramento",
       "justificativa": "Comparar a defesa de posições em gêneros orais públicos."
+    },
+    {
+      "id": "enem-2026-literatura-texto",
+      "edicao": "enem-2026",
+      "topico": "literatura-texto",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar uma descrição informativa e uma literária pelo trabalho com a forma."
+        }
+      ],
+      "justificativa": "Comparar uma descrição informativa e uma literária pelo trabalho com a forma. Não confundir literário com linguagem difícil.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-8",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-ficcao",
+      "edicao": "enem-2026",
+      "topico": "literatura-ficcao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Explicar a coerência interna de uma situação impossível."
+        }
+      ],
+      "justificativa": "Explicar a coerência interna de uma situação impossível. Semelhança documental não garante verossimilhança.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-8",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-recepcao",
+      "edicao": "enem-2026",
+      "topico": "literatura-recepcao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h17",
+          "natureza": "interpretativa",
+          "motivo": "Distinguir leitor previsto e recepção histórica por marcas de interlocução."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Distinguir leitor previsto e recepção histórica por marcas de interlocução."
+        }
+      ],
+      "justificativa": "Distinguir leitor previsto e recepção histórica por marcas de interlocução. Autor empírico não controla todas as leituras.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-3",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-literatura-canone",
+      "edicao": "enem-2026",
+      "topico": "literatura-canone",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h17",
+          "natureza": "interpretativa",
+          "motivo": "Comparar as condições de publicação e reconhecimento de duas obras."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar as condições de publicação e reconhecimento de duas obras."
+        }
+      ],
+      "justificativa": "Comparar as condições de publicação e reconhecimento de duas obras. Prestígio não é valor imutável.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-3",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-sociedade",
+      "edicao": "enem-2026",
+      "topico": "literatura-sociedade",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar escolhas de voz a um conflito histórico."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar escolhas de voz a um conflito histórico."
+        }
+      ],
+      "justificativa": "Relacionar escolhas de voz a um conflito histórico. A ficção não documenta transparentemente a realidade.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-1",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-literatura-generos",
+      "edicao": "enem-2026",
+      "topico": "literatura-generos",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Justificar o modo dominante em um texto híbrido."
+        }
+      ],
+      "justificativa": "Justificar o modo dominante em um texto híbrido. Poesia e verso não são equivalentes.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-6",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-literatura-epica",
+      "edicao": "enem-2026",
+      "topico": "literatura-epica",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Investigar quem a narrativa heroica inclui na comunidade."
+        }
+      ],
+      "justificativa": "Investigar quem a narrativa heroica inclui na comunidade. O herói não representa todas as vozes.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-conto",
+      "edicao": "enem-2026",
+      "topico": "literatura-conto",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Reconstruir uma passagem omitida e testar a moral sugerida."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Reconstruir uma passagem omitida e testar a moral sugerida."
+        }
+      ],
+      "justificativa": "Reconstruir uma passagem omitida e testar a moral sugerida. Nem todo conto tem lição final.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-1-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-romance",
+      "edicao": "enem-2026",
+      "topico": "literatura-romance",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar a articulação de episódios e conflitos."
+        }
+      ],
+      "justificativa": "Comparar a articulação de episódios e conflitos. Extensão não basta para distinguir formas.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-cronica",
+      "edicao": "enem-2026",
+      "topico": "literatura-cronica",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h23",
+          "natureza": "interpretativa",
+          "motivo": "Mostrar como o relato cotidiano muda ao circular em livro."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Mostrar como o relato cotidiano muda ao circular em livro."
+        }
+      ],
+      "justificativa": "Mostrar como o relato cotidiano muda ao circular em livro. Cronista e persona podem divergir.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-1-2",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-memoria",
+      "edicao": "enem-2026",
+      "topico": "literatura-memoria",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h23",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar como a distância temporal transforma o relato de si."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Avaliar como a distância temporal transforma o relato de si."
+        }
+      ],
+      "justificativa": "Avaliar como a distância temporal transforma o relato de si. Um diário também seleciona experiências.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-1-2",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-drama",
+      "edicao": "enem-2026",
+      "topico": "literatura-drama",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Inferir uma decisão de encenação e o efeito cômico ou trágico."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Inferir uma decisão de encenação e o efeito cômico ou trágico."
+        }
+      ],
+      "justificativa": "Inferir uma decisão de encenação e o efeito cômico ou trágico. Rubrica não é fala.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-2",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-foco",
+      "edicao": "enem-2026",
+      "topico": "literatura-foco",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h22",
+          "natureza": "interpretativa",
+          "motivo": "Separar quem fala de quem percebe e delimitar o acesso às consciências."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Separar quem fala de quem percebe e delimitar o acesso às consciências."
+        }
+      ],
+      "justificativa": "Separar quem fala de quem percebe e delimitar o acesso às consciências. Terceira pessoa não implica onisciência.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-6-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-suspeita",
+      "edicao": "enem-2026",
+      "topico": "literatura-suspeita",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h22",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar a versão narrada com dois indícios que a desestabilizam."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar a versão narrada com dois indícios que a desestabilizam."
+        }
+      ],
+      "justificativa": "Confrontar a versão narrada com dois indícios que a desestabilizam. Suspeita não prova culpa.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-6-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-personagem",
+      "edicao": "enem-2026",
+      "topico": "literatura-personagem",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Inferir traços de uma personagem pelas relações com o espaço."
+        }
+      ],
+      "justificativa": "Inferir traços de uma personagem pelas relações com o espaço. O meio não determina toda conduta.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-8",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-enredo",
+      "edicao": "enem-2026",
+      "topico": "literatura-enredo",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Reconstruir a cadeia de escolhas que sustenta o conflito."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Reconstruir a cadeia de escolhas que sustenta o conflito."
+        }
+      ],
+      "justificativa": "Reconstruir a cadeia de escolhas que sustenta o conflito. Um final aberto não elimina o conflito.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-1-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-tempo",
+      "edicao": "enem-2026",
+      "topico": "literatura-tempo",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Reordenar eventos e explicar o efeito da montagem."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Reordenar eventos e explicar o efeito da montagem."
+        }
+      ],
+      "justificativa": "Reordenar eventos e explicar o efeito da montagem. Tempo vivido difere da ordem de exposição.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-5-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-vozes",
+      "edicao": "enem-2026",
+      "topico": "literatura-vozes",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h23",
+          "natureza": "interpretativa",
+          "motivo": "Atribuir avaliações distintas ao narrador e à personagem pela dicção."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Atribuir avaliações distintas ao narrador e à personagem pela dicção."
+        }
+      ],
+      "justificativa": "Atribuir avaliações distintas ao narrador e à personagem pela dicção. Alternância de fala não basta para polifonia.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-6-3",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-interior",
+      "edicao": "enem-2026",
+      "topico": "literatura-interior",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h26",
+          "natureza": "interpretativa",
+          "motivo": "Reconstruir o movimento do pensamento por quebras sintáticas."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Reconstruir o movimento do pensamento por quebras sintáticas."
+        }
+      ],
+      "justificativa": "Reconstruir o movimento do pensamento por quebras sintáticas. O fluxo não exige ausência de pontuação.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-meta",
+      "edicao": "enem-2026",
+      "topico": "literatura-meta",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Explicar como a obra encena a própria escrita."
+        }
+      ],
+      "justificativa": "Explicar como a obra encena a própria escrita. Menção a livros não basta.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-8",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-eu",
+      "edicao": "enem-2026",
+      "topico": "literatura-eu",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Inferir a posição da voz pelos pronomes e imagens."
+        }
+      ],
+      "justificativa": "Inferir a posição da voz pelos pronomes e imagens. Não converter o poema em confissão biográfica.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-verso",
+      "edicao": "enem-2026",
+      "topico": "literatura-verso",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar divisão estrófica e mudança de pensamento."
+        }
+      ],
+      "justificativa": "Relacionar divisão estrófica e mudança de pensamento. Ode e elegia não têm metro único.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-metrica",
+      "edicao": "enem-2026",
+      "topico": "literatura-metrica",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar pausa sintática e limite do verso na leitura em voz alta."
+        }
+      ],
+      "justificativa": "Comparar pausa sintática e limite do verso na leitura em voz alta. Contagem poética difere da gramatical.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-som",
+      "edicao": "enem-2026",
+      "topico": "literatura-som",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Demonstrar como retornos sonoros organizam a leitura."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Demonstrar como retornos sonoros organizam a leitura."
+        }
+      ],
+      "justificativa": "Demonstrar como retornos sonoros organizam a leitura. Verso sem rima pode ser metrificado.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-3",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-imagem",
+      "edicao": "enem-2026",
+      "topico": "literatura-imagem",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar imagens recorrentes à transformação do tema."
+        }
+      ],
+      "justificativa": "Relacionar imagens recorrentes à transformação do tema. Símbolo não tem sentido universal fixo.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-8",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-figuras",
+      "edicao": "enem-2026",
+      "topico": "literatura-figuras",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h18",
+          "natureza": "interpretativa",
+          "motivo": "Reescrever em ordem direta e medir perdas de ritmo e ênfase."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Reescrever em ordem direta e medir perdas de ritmo e ênfase."
+        }
+      ],
+      "justificativa": "Reescrever em ordem direta e medir perdas de ritmo e ênfase. Repetição pode estruturar o poema.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-2",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-ironia",
+      "edicao": "enem-2026",
+      "topico": "literatura-ironia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h26",
+          "natureza": "interpretativa",
+          "motivo": "Inferir o alvo da avaliação confrontando enunciado e contexto."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Inferir o alvo da avaliação confrontando enunciado e contexto."
+        }
+      ],
+      "justificativa": "Inferir o alvo da avaliação confrontando enunciado e contexto. Humor nem sempre é sátira.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-dialogo",
+      "edicao": "enem-2026",
+      "topico": "literatura-dialogo",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Identificar o texto retomado e a alteração de perspectiva."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Identificar o texto retomado e a alteração de perspectiva."
+        }
+      ],
+      "justificativa": "Identificar o texto retomado e a alteração de perspectiva. Tema comum não prova influência.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-5",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-parodia",
+      "edicao": "enem-2026",
+      "topico": "literatura-parodia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Comparar o efeito de imitar um estilo e transformar um modelo."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar o efeito de imitar um estilo e transformar um modelo."
+        }
+      ],
+      "justificativa": "Comparar o efeito de imitar um estilo e transformar um modelo. Paródia não exige riso.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-5",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-cantiga",
+      "edicao": "enem-2026",
+      "topico": "literatura-cantiga",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Comparar refrão medieval e sátira de costumes com usos brasileiros."
+        }
+      ],
+      "justificativa": "Contraste opcional com a tradição brasileira. Comparar refrão medieval e sátira de costumes com usos brasileiros. Antecedente comparativo sem sequência obrigatória.",
+      "origem": "complementar",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 4"
+      }
+    },
+    {
+      "id": "enem-2026-literatura-classico",
+      "edicao": "enem-2026",
+      "topico": "literatura-classico",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar o ponto de vista expansionista e uma releitura brasileira."
+        }
+      ],
+      "justificativa": "Contraste opcional com a tradição brasileira. Contrastar o ponto de vista expansionista e uma releitura brasileira. A voz épica não esgota Camões.",
+      "origem": "complementar",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 4"
+      }
+    },
+    {
+      "id": "enem-2026-literatura-portugal",
+      "edicao": "enem-2026",
+      "topico": "literatura-portugal",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Comparar a crítica à idealização em Portugal e no Brasil."
+        }
+      ],
+      "justificativa": "Contraste opcional com a tradição brasileira. Comparar a crítica à idealização em Portugal e no Brasil. As periodizações não coincidem automaticamente.",
+      "origem": "complementar",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 4"
+      }
+    },
+    {
+      "id": "enem-2026-literatura-pessoa",
+      "edicao": "enem-2026",
+      "topico": "literatura-pessoa",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Distinguir projetos poéticos por dicção e visão de mundo."
+        }
+      ],
+      "justificativa": "Contraste opcional com a tradição brasileira. Distinguir projetos poéticos por dicção e visão de mundo. Heterônimo não equivale a pseudônimo.",
+      "origem": "complementar",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 4"
+      }
+    },
+    {
+      "id": "enem-2026-literatura-viagem",
+      "edicao": "enem-2026",
+      "topico": "literatura-viagem",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Identificar interesses coloniais no recorte da paisagem."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Identificar interesses coloniais no recorte da paisagem."
+        }
+      ],
+      "justificativa": "Identificar interesses coloniais no recorte da paisagem. Relato sobre indígenas não é autoria indígena.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-2",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-catequese",
+      "edicao": "enem-2026",
+      "topico": "literatura-catequese",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer como a situação missionária orienta o diálogo."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer como a situação missionária orienta o diálogo."
+        }
+      ],
+      "justificativa": "Reconhecer como a situação missionária orienta o diálogo. Não tomar mediação colonial por transcrição neutra.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-2",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-barroco",
+      "edicao": "enem-2026",
+      "topico": "literatura-barroco",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Associar tensões entre devoção e desejo à organização verbal."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Associar tensões entre devoção e desejo à organização verbal."
+        }
+      ],
+      "justificativa": "Associar tensões entre devoção e desejo à organização verbal. Evitar reduzir o período a dualismo.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-7",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-sermao",
+      "edicao": "enem-2026",
+      "topico": "literatura-sermao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Reconstruir a passagem do exemplo à exortação."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Reconstruir a passagem do exemplo à exortação."
+        }
+      ],
+      "justificativa": "Reconstruir a passagem do exemplo à exortação. Engenho verbal e argumentativo podem coexistir.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-7",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-arcadia",
+      "edicao": "enem-2026",
+      "topico": "literatura-arcadia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar paisagem idealizada e sociedade mineradora."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar paisagem idealizada e sociedade mineradora."
+        }
+      ],
+      "justificativa": "Contrastar paisagem idealizada e sociedade mineradora. Pastor ficcional não equivale ao poeta.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-4",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-missao",
+      "edicao": "enem-2026",
+      "topico": "literatura-missao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar representação da guerra e legitimação colonial."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Confrontar representação da guerra e legitimação colonial."
+        }
+      ],
+      "justificativa": "Confrontar representação da guerra e legitimação colonial. Simpatia pelo vencido não elimina o enquadramento europeu.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-2",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-nacao",
+      "edicao": "enem-2026",
+      "topico": "literatura-nacao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Explicar como a paisagem produz pertencimento."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Explicar como a paisagem produz pertencimento."
+        }
+      ],
+      "justificativa": "Explicar como a paisagem produz pertencimento. A nação construída é seletiva.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-2",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-indianismo",
+      "edicao": "enem-2026",
+      "topico": "literatura-indianismo",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar o herói nacional com a pluralidade indígena."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar o herói nacional com a pluralidade indígena."
+        }
+      ],
+      "justificativa": "Contrastar o herói nacional com a pluralidade indígena. Separar indianismo de autoria indígena.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-2",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-ultra",
+      "edicao": "enem-2026",
+      "topico": "literatura-ultra",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar idealização e autoironia na mesma voz."
+        }
+      ],
+      "justificativa": "Comparar idealização e autoironia na mesma voz. A geração não é biografia coletiva.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-condor",
+      "edicao": "enem-2026",
+      "topico": "literatura-condor",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar a construção de um auditório contra a escravidão."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar a construção de um auditório contra a escravidão."
+        }
+      ],
+      "justificativa": "Interpretar a construção de um auditório contra a escravidão. Denunciar não equivale a ceder a voz.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-7",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-urbano",
+      "edicao": "enem-2026",
+      "topico": "literatura-urbano",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Analisar o conflito entre autonomia e contrato social."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Analisar o conflito entre autonomia e contrato social."
+        }
+      ],
+      "justificativa": "Analisar o conflito entre autonomia e contrato social. Nem toda personagem confirma a norma.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-regional",
+      "edicao": "enem-2026",
+      "topico": "literatura-regional",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Examinar a seleção de práticas locais para o público nacional."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Examinar a seleção de práticas locais para o público nacional."
+        }
+      ],
+      "justificativa": "Examinar a seleção de práticas locais para o público nacional. Região narrada não é retrato integral.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-4",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-firmina",
+      "edicao": "enem-2026",
+      "topico": "literatura-firmina",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer a agência das personagens escravizadas pelo relato de origem."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer a agência das personagens escravizadas pelo relato de origem."
+        }
+      ],
+      "justificativa": "Reconhecer a agência das personagens escravizadas pelo relato de origem. Distinguir voz ficcional de documento oral.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-realismo",
+      "edicao": "enem-2026",
+      "topico": "literatura-realismo",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Comparar aparência de virtude e motivação social."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar aparência de virtude e motivação social."
+        }
+      ],
+      "justificativa": "Comparar aparência de virtude e motivação social. Não presumir narrador imparcial.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-5",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-machado",
+      "edicao": "enem-2026",
+      "topico": "literatura-machado",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Mostrar como desvios e apelos ao leitor induzem cumplicidade."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Mostrar como desvios e apelos ao leitor induzem cumplicidade."
+        }
+      ],
+      "justificativa": "Mostrar como desvios e apelos ao leitor induzem cumplicidade. Não resolver ambiguidades do romance por biografia.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-7",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-naturalismo",
+      "edicao": "enem-2026",
+      "topico": "literatura-naturalismo",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Identificar como a linguagem naturaliza hierarquias raciais e sociais."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Identificar como a linguagem naturaliza hierarquias raciais e sociais."
+        }
+      ],
+      "justificativa": "Identificar como a linguagem naturaliza hierarquias raciais e sociais. Racismo científico é ideologia histórica refutada.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-7",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-parnaso",
+      "edicao": "enem-2026",
+      "topico": "literatura-parnaso",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Verificar como a precisão formal produz uma imagem."
+        }
+      ],
+      "justificativa": "Verificar como a precisão formal produz uma imagem. Rigor não exclui emoção.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-simbolo",
+      "edicao": "enem-2026",
+      "topico": "literatura-simbolo",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Comparar a sugestão sonora com a descrição plástica."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar a sugestão sonora com a descrição plástica."
+        }
+      ],
+      "justificativa": "Comparar a sugestão sonora com a descrição plástica. Escolas coexistem e partilham recursos.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-5",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-pre",
+      "edicao": "enem-2026",
+      "topico": "literatura-pre",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Comparar crítica urbana e representação do interior."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar crítica urbana e representação do interior."
+        }
+      ],
+      "justificativa": "Comparar crítica urbana e representação do interior. O rótulo reúne projetos heterogêneos.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-5",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-vanguarda",
+      "edicao": "enem-2026",
+      "topico": "literatura-vanguarda",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Distinguir justaposição cubista e associação surrealista na escrita."
+        }
+      ],
+      "justificativa": "Distinguir justaposição cubista e associação surrealista na escrita. Não deduzir filiação pela data.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-9",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-semana",
+      "edicao": "enem-2026",
+      "topico": "literatura-semana",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h17",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar o evento paulista a processos anteriores e regionais."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar o evento paulista a processos anteriores e regionais."
+        }
+      ],
+      "justificativa": "Relacionar o evento paulista a processos anteriores e regionais. A Semana não inaugura sozinha a renovação.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-3",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-antropofagia",
+      "edicao": "enem-2026",
+      "topico": "literatura-antropofagia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Explicar a inversão da dependência cultural pela paródia."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Explicar a inversão da dependência cultural pela paródia."
+        }
+      ],
+      "justificativa": "Explicar a inversão da dependência cultural pela paródia. Não confundir programa estético e prática etnográfica.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-4",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-fala",
+      "edicao": "enem-2026",
+      "topico": "literatura-fala",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h26",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer o trabalho formal na aparente espontaneidade."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Reconhecer o trabalho formal na aparente espontaneidade."
+        }
+      ],
+      "justificativa": "Reconhecer o trabalho formal na aparente espontaneidade. A escrita recria a fala.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-social",
+      "edicao": "enem-2026",
+      "topico": "literatura-social",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar uma imagem cotidiana à tensão coletiva."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar uma imagem cotidiana à tensão coletiva."
+        }
+      ],
+      "justificativa": "Relacionar uma imagem cotidiana à tensão coletiva. Engajamento não suprime ambivalência.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-7",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-existencia",
+      "edicao": "enem-2026",
+      "topico": "literatura-existencia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar a construção lírica da perda e do desejo."
+        }
+      ],
+      "justificativa": "Comparar a construção lírica da perda e do desejo. O tema não determina a forma.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-trinta",
+      "edicao": "enem-2026",
+      "topico": "literatura-trinta",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar o deslocamento das personagens às relações de trabalho."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar o deslocamento das personagens às relações de trabalho."
+        }
+      ],
+      "justificativa": "Relacionar o deslocamento das personagens às relações de trabalho. Evitar explicação só climática.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-regiao",
+      "edicao": "enem-2026",
+      "topico": "literatura-regiao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Comparar quem pode narrar a experiência do deslocamento."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar quem pode narrar a experiência do deslocamento."
+        }
+      ],
+      "justificativa": "Comparar quem pode narrar a experiência do deslocamento. Regionalismo não se limita ao Nordeste.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-4",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-rigor",
+      "edicao": "enem-2026",
+      "topico": "literatura-rigor",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar disciplina formal e voz social no poema."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar disciplina formal e voz social no poema."
+        }
+      ],
+      "justificativa": "Relacionar disciplina formal e voz social no poema. João Cabral não sintetiza toda a geração.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-5",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-epifania",
+      "edicao": "enem-2026",
+      "topico": "literatura-epifania",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Localizar a mudança de percepção e suas consequências formais."
+        }
+      ],
+      "justificativa": "Localizar a mudança de percepção e suas consequências formais. Epifania pode não resolver o conflito.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-8",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-rosa",
+      "edicao": "enem-2026",
+      "topico": "literatura-rosa",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h26",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar uma invenção lexical na perspectiva do narrador."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar uma invenção lexical na perspectiva do narrador."
+        }
+      ],
+      "justificativa": "Interpretar uma invenção lexical na perspectiva do narrador. Não reduzir experimentação a regionalismo lexical.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-7-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-cena",
+      "edicao": "enem-2026",
+      "topico": "literatura-cena",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Ler a tensão entre norma social e gesto cênico."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Ler a tensão entre norma social e gesto cênico."
+        }
+      ],
+      "justificativa": "Ler a tensão entre norma social e gesto cênico. O espetáculo não é mera ilustração do texto.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-2",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-concreta",
+      "edicao": "enem-2026",
+      "topico": "literatura-concreta",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Comparar percursos de leitura e intervenção do leitor."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar percursos de leitura e intervenção do leitor."
+        }
+      ],
+      "justificativa": "Comparar percursos de leitura e intervenção do leitor. Nem todo poema visual é concretista.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-5",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-resistencia",
+      "edicao": "enem-2026",
+      "topico": "literatura-resistencia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar silêncios e fragmentação ao contexto autoritário."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar silêncios e fragmentação ao contexto autoritário."
+        }
+      ],
+      "justificativa": "Relacionar silêncios e fragmentação ao contexto autoritário. Distinguir testemunho e invenção.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-marginal",
+      "edicao": "enem-2026",
+      "topico": "literatura-marginal",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h17",
+          "natureza": "interpretativa",
+          "motivo": "Comparar distribuição alternativa e circulação editorial."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar distribuição alternativa e circulação editorial."
+        }
+      ],
+      "justificativa": "Comparar distribuição alternativa e circulação editorial. Distinguir poesia marginal e produção periférica.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-3",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-periferia",
+      "edicao": "enem-2026",
+      "topico": "literatura-periferia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar a cidade a partir da posição de quem narra."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar a cidade a partir da posição de quem narra."
+        }
+      ],
+      "justificativa": "Interpretar a cidade a partir da posição de quem narra. Não tratar ficção como reportagem.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-auto",
+      "edicao": "enem-2026",
+      "topico": "literatura-auto",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Examinar a instabilidade entre memória e ficção."
+        }
+      ],
+      "justificativa": "Examinar a instabilidade entre memória e ficção. Coincidência nominal não decide o gênero.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-8",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-digital",
+      "edicao": "enem-2026",
+      "topico": "literatura-digital",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h29",
+          "natureza": "interpretativa",
+          "motivo": "Comparar ordem de leitura em rede e brevidade impressa."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar ordem de leitura em rede e brevidade impressa."
+        }
+      ],
+      "justificativa": "Comparar ordem de leitura em rede e brevidade impressa. Digitalização não implica hiperficção.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-8-3",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-negra",
+      "edicao": "enem-2026",
+      "topico": "literatura-negra",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Comparar reivindicação de voz e representação por terceiros."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar reivindicação de voz e representação por terceiros."
+        }
+      ],
+      "justificativa": "Comparar reivindicação de voz e representação por terceiros. Reconhecer também o trabalho formal.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-2",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-escrevivencia",
+      "edicao": "enem-2026",
+      "topico": "literatura-escrevivencia",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar experiência individual e construção coletiva em Evaristo."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Relacionar experiência individual e construção coletiva em Evaristo."
+        }
+      ],
+      "justificativa": "Relacionar experiência individual e construção coletiva em Evaristo. Não universalizar a categoria a toda autoria negra.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-1",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-mulheres",
+      "edicao": "enem-2026",
+      "topico": "literatura-mulheres",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h17",
+          "natureza": "interpretativa",
+          "motivo": "Comparar barreiras de publicação e estratégias de voz desde o século XIX."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar barreiras de publicação e estratégias de voz desde o século XIX."
+        }
+      ],
+      "justificativa": "Comparar barreiras de publicação e estratégias de voz desde o século XIX. Narradora não equivale à autora.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-3",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-indigena",
+      "edicao": "enem-2026",
+      "topico": "literatura-indigena",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h14",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar perspectiva de pertencimento e representação externa."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Contrastar perspectiva de pertencimento e representação externa."
+        }
+      ],
+      "justificativa": "Contrastar perspectiva de pertencimento e representação externa. Distinguir povos, idiomas e trajetórias.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-africa",
+      "edicao": "enem-2026",
+      "topico": "literatura-africa",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h15",
+          "natureza": "interpretativa",
+          "motivo": "Comparar invenção verbal e memória da guerra em contextos nacionais distintos."
+        }
+      ],
+      "justificativa": "Contraste opcional com a tradição brasileira. Comparar invenção verbal e memória da guerra em contextos nacionais distintos. Não homogeneizar países africanos.",
+      "origem": "complementar",
+      "fonte": {
+        "documento": "enem-2026-matriz",
+        "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 4"
+      }
+    },
+    {
+      "id": "enem-2026-literatura-oral",
+      "edicao": "enem-2026",
+      "topico": "literatura-oral",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h23",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar mudanças de uma narrativa entre versões."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Interpretar mudanças de uma narrativa entre versões."
+        }
+      ],
+      "justificativa": "Interpretar mudanças de uma narrativa entre versões. Variação não é corrupção do original.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-1-2",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-cordel",
+      "edicao": "enem-2026",
+      "topico": "literatura-cordel",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Distinguir circulação impressa e desafio oral por marcas compositivas."
+        }
+      ],
+      "justificativa": "Distinguir circulação impressa e desafio oral por marcas compositivas. Nem todo verso popular é cordel.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-6",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-slam",
+      "edicao": "enem-2026",
+      "topico": "literatura-slam",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Comparar o ritmo verbal à organização corporal em uma transposição para dança."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar o ritmo verbal à organização corporal em uma transposição para dança."
+        }
+      ],
+      "justificativa": "Comparar o ritmo verbal à organização corporal em uma transposição para dança. Slam não é sinônimo de dança.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-4",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-cancao",
+      "edicao": "enem-2026",
+      "topico": "literatura-cancao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h13",
+          "natureza": "interpretativa",
+          "motivo": "Examinar como a interpretação musical reorganiza a voz poética."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Examinar como a interpretação musical reorganiza a voz poética."
+        }
+      ],
+      "justificativa": "Examinar como a interpretação musical reorganiza a voz poética. Não separar letra e execução sem justificar.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-3-3",
+      "tratamento": "desdobramento"
+    },
+    {
+      "id": "enem-2026-literatura-adaptacao",
+      "edicao": "enem-2026",
+      "topico": "literatura-adaptacao",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Comparar focalização verbal e enquadramento de uma cena adaptada."
+        }
+      ],
+      "justificativa": "Comparar focalização verbal e enquadramento de uma cena adaptada. Fidelidade literal não mede o efeito estético.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-4-9",
+      "tratamento": "explicito"
+    },
+    {
+      "id": "enem-2026-literatura-massa",
+      "edicao": "enem-2026",
+      "topico": "literatura-massa",
+      "habilidades": [
+        {
+          "id": "enem-2026-lc-h29",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como a circulação comercial transforma a leitura da obra."
+        },
+        {
+          "id": "enem-2026-lc-h16",
+          "natureza": "interpretativa",
+          "motivo": "Analisar como a circulação comercial transforma a leitura da obra."
+        }
+      ],
+      "justificativa": "Analisar como a circulação comercial transforma a leitura da obra. Popularidade não define qualidade.",
+      "origem": "programa",
+      "objeto": "enem-2026-lc-8-1",
+      "tratamento": "explicito"
     }
   ],
   "materiais": [
@@ -86578,6 +88820,76 @@
       "id": "portugues-eixo-oral",
       "nome": "Oralidade e escuta",
       "disciplina": "portugues"
+    },
+    {
+      "id": "literatura-eixo-leitura",
+      "nome": "Fundamentos da leitura literária",
+      "disciplina": "literatura"
+    },
+    {
+      "id": "literatura-eixo-formas",
+      "nome": "Gêneros e formas",
+      "disciplina": "literatura"
+    },
+    {
+      "id": "literatura-eixo-narrativa",
+      "nome": "Construção da narrativa",
+      "disciplina": "literatura"
+    },
+    {
+      "id": "literatura-eixo-poesia",
+      "nome": "Leitura da poesia",
+      "disciplina": "literatura"
+    },
+    {
+      "id": "literatura-eixo-tradicao",
+      "nome": "Tradição e circulação atlântica",
+      "disciplina": "literatura"
+    },
+    {
+      "id": "literatura-eixo-colonia",
+      "nome": "Escrita e poder na América portuguesa",
+      "disciplina": "literatura"
+    },
+    {
+      "id": "literatura-eixo-romantismo",
+      "nome": "Romantismo e formação nacional",
+      "disciplina": "literatura"
+    },
+    {
+      "id": "literatura-eixo-oitocentos",
+      "nome": "Realismo e poéticas do fim do século XIX",
+      "disciplina": "literatura"
+    },
+    {
+      "id": "literatura-eixo-ruptura",
+      "nome": "República e rupturas modernistas",
+      "disciplina": "literatura"
+    },
+    {
+      "id": "literatura-eixo-trinta",
+      "nome": "Poesia e ficção dos anos 1930 e 1940",
+      "disciplina": "literatura"
+    },
+    {
+      "id": "literatura-eixo-pos",
+      "nome": "Escritas a partir de 1945",
+      "disciplina": "literatura"
+    },
+    {
+      "id": "literatura-eixo-contemporanea",
+      "nome": "Literatura contemporânea",
+      "disciplina": "literatura"
+    },
+    {
+      "id": "literatura-eixo-vozes",
+      "nome": "Autoria, memória e pertencimento",
+      "disciplina": "literatura"
+    },
+    {
+      "id": "literatura-eixo-artes",
+      "nome": "Oralidade e outras artes",
+      "disciplina": "literatura"
     }
   ]
 }

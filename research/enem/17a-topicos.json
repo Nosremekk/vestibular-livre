@@ -1,0 +1,4366 @@
+[
+  {
+    "id": "literatura-texto",
+    "nome": "Literariedade e função estética",
+    "disciplina": "literatura",
+    "ordem": 1,
+    "eixo": {
+      "id": "literatura-eixo-leitura",
+      "nome": "Fundamentos da leitura literária",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar uma descrição informativa e uma literária pelo trabalho com a forma a partir de estranhamento, plurissignificação.",
+    "objetivo": "Comparar uma descrição informativa e uma literária pelo trabalho com a forma",
+    "conceitos": [
+      "estranhamento",
+      "plurissignificação"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-8"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 8"
+    },
+    "habilidades": [
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar uma descrição informativa e uma literária pelo trabalho com a forma. Não confundir literário com linguagem difícil.",
+    "ambiguidades": [
+      "Não confundir literário com linguagem difícil"
+    ],
+    "autores": [
+      "Carlos Drummond de Andrade"
+    ],
+    "obras": [
+      "Sentimento do mundo"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Literariedade e função estética ENEM análise de texto",
+      "Carlos Drummond de Andrade Sentimento do mundo estranhamento"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar uma descrição informativa e uma literária pelo trabalho com a forma. Justificar com duas marcas formais e afastar uma leitura concorrente. Não confundir literário com linguagem difícil.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-ficcao",
+    "nome": "Ficção e verossimilhança",
+    "disciplina": "literatura",
+    "ordem": 2,
+    "eixo": {
+      "id": "literatura-eixo-leitura",
+      "nome": "Fundamentos da leitura literária",
+      "disciplina": "literatura"
+    },
+    "requisitos": [
+      "literatura-texto"
+    ],
+    "escopo": "Explicar a coerência interna de uma situação impossível a partir de mímesis, pacto ficcional.",
+    "objetivo": "Explicar a coerência interna de uma situação impossível",
+    "conceitos": [
+      "mímesis",
+      "pacto ficcional"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-8"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 8"
+    },
+    "habilidades": [
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Explicar a coerência interna de uma situação impossível. Semelhança documental não garante verossimilhança.",
+    "ambiguidades": [
+      "Semelhança documental não garante verossimilhança"
+    ],
+    "autores": [
+      "Machado de Assis"
+    ],
+    "obras": [
+      "Dom Casmurro"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Ficção e verossimilhança ENEM análise de texto",
+      "Machado de Assis Dom Casmurro mímesis"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como explicar a coerência interna de uma situação impossível. Justificar com duas marcas formais e afastar uma leitura concorrente. Semelhança documental não garante verossimilhança.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-recepcao",
+    "nome": "Autor, obra e leitor",
+    "disciplina": "literatura",
+    "ordem": 3,
+    "eixo": {
+      "id": "literatura-eixo-leitura",
+      "nome": "Fundamentos da leitura literária",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir leitor previsto e recepção histórica por marcas de interlocução a partir de circulação, horizonte de expectativas.",
+    "objetivo": "Distinguir leitor previsto e recepção histórica por marcas de interlocução",
+    "conceitos": [
+      "circulação",
+      "horizonte de expectativas"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 3"
+    },
+    "habilidades": [
+      "H17",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "Distinguir leitor previsto e recepção histórica por marcas de interlocução. Autor empírico não controla todas as leituras.",
+    "ambiguidades": [
+      "Autor empírico não controla todas as leituras"
+    ],
+    "autores": [
+      "Machado de Assis"
+    ],
+    "obras": [
+      "Dom Casmurro"
+    ],
+    "interdisciplinaridade": [
+      "Sociologia — examinar circulação e reconhecimento"
+    ],
+    "buscas": [
+      "Autor, obra e leitor ENEM análise de texto",
+      "Machado de Assis Dom Casmurro circulação"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como distinguir leitor previsto e recepção histórica por marcas de interlocução. Justificar com duas marcas formais e afastar uma leitura concorrente. Autor empírico não controla todas as leituras.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-canone",
+    "nome": "Cânone e patrimônio literário",
+    "disciplina": "literatura",
+    "ordem": 4,
+    "eixo": {
+      "id": "literatura-eixo-leitura",
+      "nome": "Fundamentos da leitura literária",
+      "disciplina": "literatura"
+    },
+    "requisitos": [
+      "literatura-recepcao"
+    ],
+    "escopo": "Comparar as condições de publicação e reconhecimento de duas obras a partir de seleção, legitimação, apagamento.",
+    "objetivo": "Comparar as condições de publicação e reconhecimento de duas obras",
+    "conceitos": [
+      "seleção",
+      "legitimação",
+      "apagamento"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 3"
+    },
+    "habilidades": [
+      "H17",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar as condições de publicação e reconhecimento de duas obras. Prestígio não é valor imutável.",
+    "ambiguidades": [
+      "Prestígio não é valor imutável"
+    ],
+    "autores": [
+      "Maria Firmina dos Reis"
+    ],
+    "obras": [
+      "Úrsula"
+    ],
+    "interdisciplinaridade": [
+      "Sociologia — examinar circulação e reconhecimento"
+    ],
+    "buscas": [
+      "Cânone e patrimônio literário ENEM análise de texto",
+      "Maria Firmina dos Reis Úrsula seleção"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar as condições de publicação e reconhecimento de duas obras. Justificar com duas marcas formais e afastar uma leitura concorrente. Prestígio não é valor imutável.",
+    "reutilizacao": [
+      "historia-video-52574557634c473562536f"
+    ]
+  },
+  {
+    "id": "literatura-sociedade",
+    "nome": "Literatura e processo social",
+    "disciplina": "literatura",
+    "ordem": 5,
+    "eixo": {
+      "id": "literatura-eixo-leitura",
+      "nome": "Fundamentos da leitura literária",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar escolhas de voz a um conflito histórico a partir de mediação, representação, identidade.",
+    "objetivo": "Relacionar escolhas de voz a um conflito histórico",
+    "conceitos": [
+      "mediação",
+      "representação",
+      "identidade"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 1"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "Relacionar escolhas de voz a um conflito histórico. A ficção não documenta transparentemente a realidade.",
+    "ambiguidades": [
+      "A ficção não documenta transparentemente a realidade"
+    ],
+    "autores": [
+      "Carolina Maria de Jesus"
+    ],
+    "obras": [
+      "Quarto de despejo"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Literatura e processo social ENEM análise de texto",
+      "Carolina Maria de Jesus Quarto de despejo mediação"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como relacionar escolhas de voz a um conflito histórico. Justificar com duas marcas formais e afastar uma leitura concorrente. A ficção não documenta transparentemente a realidade.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-generos",
+    "nome": "Gêneros lírico, narrativo e dramático",
+    "disciplina": "literatura",
+    "ordem": 6,
+    "eixo": {
+      "id": "literatura-eixo-formas",
+      "nome": "Gêneros e formas",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Justificar o modo dominante em um texto híbrido a partir de enunciação, ação, hibridismo.",
+    "objetivo": "Justificar o modo dominante em um texto híbrido",
+    "conceitos": [
+      "enunciação",
+      "ação",
+      "hibridismo"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 6"
+    },
+    "habilidades": [
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "Justificar o modo dominante em um texto híbrido. Poesia e verso não são equivalentes.",
+    "ambiguidades": [
+      "Poesia e verso não são equivalentes"
+    ],
+    "autores": [
+      "Ariano Suassuna"
+    ],
+    "obras": [
+      "Auto da Compadecida"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Gêneros lírico, narrativo e dramático ENEM análise de texto",
+      "Ariano Suassuna Auto da Compadecida enunciação"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como justificar o modo dominante em um texto híbrido. Justificar com duas marcas formais e afastar uma leitura concorrente. Poesia e verso não são equivalentes.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-epica",
+    "nome": "Epopeia e memória coletiva",
+    "disciplina": "literatura",
+    "ordem": 7,
+    "eixo": {
+      "id": "literatura-eixo-formas",
+      "nome": "Gêneros e formas",
+      "disciplina": "literatura"
+    },
+    "requisitos": [
+      "literatura-generos"
+    ],
+    "escopo": "Investigar quem a narrativa heroica inclui na comunidade a partir de herói, invocação, voz coletiva.",
+    "objetivo": "Investigar quem a narrativa heroica inclui na comunidade",
+    "conceitos": [
+      "herói",
+      "invocação",
+      "voz coletiva"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 6"
+    },
+    "habilidades": [
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Investigar quem a narrativa heroica inclui na comunidade. O herói não representa todas as vozes.",
+    "ambiguidades": [
+      "O herói não representa todas as vozes"
+    ],
+    "autores": [
+      "Luís de Camões"
+    ],
+    "obras": [
+      "Os Lusíadas"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Epopeia e memória coletiva ENEM análise de texto",
+      "Luís de Camões Os Lusíadas herói"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como investigar quem a narrativa heroica inclui na comunidade. Justificar com duas marcas formais e afastar uma leitura concorrente. O herói não representa todas as vozes.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-conto",
+    "nome": "Conto, fábula e microconto",
+    "disciplina": "literatura",
+    "ordem": 8,
+    "eixo": {
+      "id": "literatura-eixo-formas",
+      "nome": "Gêneros e formas",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Reconstruir uma passagem omitida e testar a moral sugerida a partir de concisão, elipse, alegoria.",
+    "objetivo": "Reconstruir uma passagem omitida e testar a moral sugerida",
+    "conceitos": [
+      "concisão",
+      "elipse",
+      "alegoria"
+    ],
+    "objetos": [
+      "enem-2026-lc-1-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 1"
+    },
+    "habilidades": [
+      "H18",
+      "H16"
+    ],
+    "competencias": [
+      "C5",
+      "C6"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Reconstruir uma passagem omitida e testar a moral sugerida. Nem todo conto tem lição final.",
+    "ambiguidades": [
+      "Nem todo conto tem lição final"
+    ],
+    "autores": [
+      "Machado de Assis"
+    ],
+    "obras": [
+      "Dom Casmurro"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Conto, fábula e microconto ENEM análise de texto",
+      "Machado de Assis Dom Casmurro concisão"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como reconstruir uma passagem omitida e testar a moral sugerida. Justificar com duas marcas formais e afastar uma leitura concorrente. Nem todo conto tem lição final.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-romance",
+    "nome": "Romance e novela",
+    "disciplina": "literatura",
+    "ordem": 9,
+    "eixo": {
+      "id": "literatura-eixo-formas",
+      "nome": "Gêneros e formas",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar a articulação de episódios e conflitos a partir de núcleos de ação, duração, série.",
+    "objetivo": "Comparar a articulação de episódios e conflitos",
+    "conceitos": [
+      "núcleos de ação",
+      "duração",
+      "série"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 6"
+    },
+    "habilidades": [
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar a articulação de episódios e conflitos. Extensão não basta para distinguir formas.",
+    "ambiguidades": [
+      "Extensão não basta para distinguir formas"
+    ],
+    "autores": [
+      "José de Alencar"
+    ],
+    "obras": [
+      "Iracema"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Romance e novela ENEM análise de texto",
+      "José de Alencar Iracema núcleos de ação"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar a articulação de episódios e conflitos. Justificar com duas marcas formais e afastar uma leitura concorrente. Extensão não basta para distinguir formas.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-cronica",
+    "nome": "Crônica e cotidiano",
+    "disciplina": "literatura",
+    "ordem": 10,
+    "eixo": {
+      "id": "literatura-eixo-formas",
+      "nome": "Gêneros e formas",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Mostrar como o relato cotidiano muda ao circular em livro a partir de imprensa, cena, comentário.",
+    "objetivo": "Mostrar como o relato cotidiano muda ao circular em livro",
+    "conceitos": [
+      "imprensa",
+      "cena",
+      "comentário"
+    ],
+    "objetos": [
+      "enem-2026-lc-1-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 2"
+    },
+    "habilidades": [
+      "H23",
+      "H16"
+    ],
+    "competencias": [
+      "C5",
+      "C7"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Mostrar como o relato cotidiano muda ao circular em livro. Cronista e persona podem divergir.",
+    "ambiguidades": [
+      "Cronista e persona podem divergir"
+    ],
+    "autores": [
+      "Rubem Braga"
+    ],
+    "obras": [
+      "Ai de ti, Copacabana"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Crônica e cotidiano ENEM análise de texto",
+      "Rubem Braga Ai de ti, Copacabana imprensa"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como mostrar como o relato cotidiano muda ao circular em livro. Justificar com duas marcas formais e afastar uma leitura concorrente. Cronista e persona podem divergir.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-memoria",
+    "nome": "Carta, diário e autobiografia",
+    "disciplina": "literatura",
+    "ordem": 11,
+    "eixo": {
+      "id": "literatura-eixo-formas",
+      "nome": "Gêneros e formas",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Avaliar como a distância temporal transforma o relato de si a partir de destinatário, memória, pacto autobiográfico.",
+    "objetivo": "Avaliar como a distância temporal transforma o relato de si",
+    "conceitos": [
+      "destinatário",
+      "memória",
+      "pacto autobiográfico"
+    ],
+    "objetos": [
+      "enem-2026-lc-1-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 2"
+    },
+    "habilidades": [
+      "H23",
+      "H16"
+    ],
+    "competencias": [
+      "C5",
+      "C7"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Avaliar como a distância temporal transforma o relato de si. Um diário também seleciona experiências.",
+    "ambiguidades": [
+      "Um diário também seleciona experiências"
+    ],
+    "autores": [
+      "Carolina Maria de Jesus"
+    ],
+    "obras": [
+      "Quarto de despejo"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Carta, diário e autobiografia ENEM análise de texto",
+      "Carolina Maria de Jesus Quarto de despejo destinatário"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como avaliar como a distância temporal transforma o relato de si. Justificar com duas marcas formais e afastar uma leitura concorrente. Um diário também seleciona experiências.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-drama",
+    "nome": "Teatro e texto dramático",
+    "disciplina": "literatura",
+    "ordem": 12,
+    "eixo": {
+      "id": "literatura-eixo-formas",
+      "nome": "Gêneros e formas",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Inferir uma decisão de encenação e o efeito cômico ou trágico a partir de rubrica, diálogo, tragédia, comédia.",
+    "objetivo": "Inferir uma decisão de encenação e o efeito cômico ou trágico",
+    "conceitos": [
+      "rubrica",
+      "diálogo",
+      "tragédia",
+      "comédia"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 2"
+    },
+    "habilidades": [
+      "H13",
+      "H16"
+    ],
+    "competencias": [
+      "C4",
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Inferir uma decisão de encenação e o efeito cômico ou trágico. Rubrica não é fala.",
+    "ambiguidades": [
+      "Rubrica não é fala"
+    ],
+    "autores": [
+      "Ariano Suassuna"
+    ],
+    "obras": [
+      "Auto da Compadecida"
+    ],
+    "interdisciplinaridade": [
+      "Artes — comparar meios expressivos"
+    ],
+    "buscas": [
+      "Teatro e texto dramático ENEM análise de texto",
+      "Ariano Suassuna Auto da Compadecida rubrica"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como inferir uma decisão de encenação e o efeito cômico ou trágico. Justificar com duas marcas formais e afastar uma leitura concorrente. Rubrica não é fala.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-foco",
+    "nome": "Narrador e focalização",
+    "disciplina": "literatura",
+    "ordem": 13,
+    "eixo": {
+      "id": "literatura-eixo-narrativa",
+      "nome": "Construção da narrativa",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Separar quem fala de quem percebe e delimitar o acesso às consciências a partir de autor, personagem, observação, onisciência.",
+    "objetivo": "Separar quem fala de quem percebe e delimitar o acesso às consciências",
+    "conceitos": [
+      "autor",
+      "personagem",
+      "observação",
+      "onisciência"
+    ],
+    "objetos": [
+      "enem-2026-lc-6-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 1"
+    },
+    "habilidades": [
+      "H22",
+      "H16"
+    ],
+    "competencias": [
+      "C5",
+      "C7"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Separar quem fala de quem percebe e delimitar o acesso às consciências. Terceira pessoa não implica onisciência.",
+    "ambiguidades": [
+      "Terceira pessoa não implica onisciência"
+    ],
+    "autores": [
+      "Machado de Assis"
+    ],
+    "obras": [
+      "Dom Casmurro"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Narrador e focalização ENEM análise de texto",
+      "Machado de Assis Dom Casmurro autor"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como separar quem fala de quem percebe e delimitar o acesso às consciências. Justificar com duas marcas formais e afastar uma leitura concorrente. Terceira pessoa não implica onisciência.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-suspeita",
+    "nome": "Narrador não confiável",
+    "disciplina": "literatura",
+    "ordem": 14,
+    "eixo": {
+      "id": "literatura-eixo-narrativa",
+      "nome": "Construção da narrativa",
+      "disciplina": "literatura"
+    },
+    "requisitos": [
+      "literatura-foco"
+    ],
+    "escopo": "Confrontar a versão narrada com dois indícios que a desestabilizam a partir de lacuna, interesse, contradição.",
+    "objetivo": "Confrontar a versão narrada com dois indícios que a desestabilizam",
+    "conceitos": [
+      "lacuna",
+      "interesse",
+      "contradição"
+    ],
+    "objetos": [
+      "enem-2026-lc-6-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 1"
+    },
+    "habilidades": [
+      "H22",
+      "H16"
+    ],
+    "competencias": [
+      "C5",
+      "C7"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Confrontar a versão narrada com dois indícios que a desestabilizam. Suspeita não prova culpa.",
+    "ambiguidades": [
+      "Suspeita não prova culpa"
+    ],
+    "autores": [
+      "Machado de Assis"
+    ],
+    "obras": [
+      "Dom Casmurro"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Narrador não confiável ENEM análise de texto",
+      "Machado de Assis Dom Casmurro lacuna"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como confrontar a versão narrada com dois indícios que a desestabilizam. Justificar com duas marcas formais e afastar uma leitura concorrente. Suspeita não prova culpa.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-personagem",
+    "nome": "Personagens e espaço social",
+    "disciplina": "literatura",
+    "ordem": 15,
+    "eixo": {
+      "id": "literatura-eixo-narrativa",
+      "nome": "Construção da narrativa",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Inferir traços de uma personagem pelas relações com o espaço a partir de caracterização, ambiente, interioridade.",
+    "objetivo": "Inferir traços de uma personagem pelas relações com o espaço",
+    "conceitos": [
+      "caracterização",
+      "ambiente",
+      "interioridade"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-8"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 8"
+    },
+    "habilidades": [
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Inferir traços de uma personagem pelas relações com o espaço. O meio não determina toda conduta.",
+    "ambiguidades": [
+      "O meio não determina toda conduta"
+    ],
+    "autores": [
+      "Graciliano Ramos"
+    ],
+    "obras": [
+      "Vidas secas"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Personagens e espaço social ENEM análise de texto",
+      "Graciliano Ramos Vidas secas caracterização"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como inferir traços de uma personagem pelas relações com o espaço. Justificar com duas marcas formais e afastar uma leitura concorrente. O meio não determina toda conduta.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-enredo",
+    "nome": "Enredo e conflito",
+    "disciplina": "literatura",
+    "ordem": 16,
+    "eixo": {
+      "id": "literatura-eixo-narrativa",
+      "nome": "Construção da narrativa",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Reconstruir a cadeia de escolhas que sustenta o conflito a partir de tensão, clímax, desfecho.",
+    "objetivo": "Reconstruir a cadeia de escolhas que sustenta o conflito",
+    "conceitos": [
+      "tensão",
+      "clímax",
+      "desfecho"
+    ],
+    "objetos": [
+      "enem-2026-lc-1-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 1"
+    },
+    "habilidades": [
+      "H18",
+      "H16"
+    ],
+    "competencias": [
+      "C5",
+      "C6"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Reconstruir a cadeia de escolhas que sustenta o conflito. Um final aberto não elimina o conflito.",
+    "ambiguidades": [
+      "Um final aberto não elimina o conflito"
+    ],
+    "autores": [
+      "Lygia Fagundes Telles"
+    ],
+    "obras": [
+      "As meninas"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Enredo e conflito ENEM análise de texto",
+      "Lygia Fagundes Telles As meninas tensão"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como reconstruir a cadeia de escolhas que sustenta o conflito. Justificar com duas marcas formais e afastar uma leitura concorrente. Um final aberto não elimina o conflito.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-tempo",
+    "nome": "Tempo e fragmentação narrativa",
+    "disciplina": "literatura",
+    "ordem": 17,
+    "eixo": {
+      "id": "literatura-eixo-narrativa",
+      "nome": "Construção da narrativa",
+      "disciplina": "literatura"
+    },
+    "requisitos": [
+      "literatura-enredo"
+    ],
+    "escopo": "Reordenar eventos e explicar o efeito da montagem a partir de recuo, antecipação, duração psicológica.",
+    "objetivo": "Reordenar eventos e explicar o efeito da montagem",
+    "conceitos": [
+      "recuo",
+      "antecipação",
+      "duração psicológica"
+    ],
+    "objetos": [
+      "enem-2026-lc-5-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 5, segmento 1"
+    },
+    "habilidades": [
+      "H18",
+      "H16"
+    ],
+    "competencias": [
+      "C5",
+      "C6"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Reordenar eventos e explicar o efeito da montagem. Tempo vivido difere da ordem de exposição.",
+    "ambiguidades": [
+      "Tempo vivido difere da ordem de exposição"
+    ],
+    "autores": [
+      "Clarice Lispector"
+    ],
+    "obras": [
+      "A paixão segundo G. H."
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Tempo e fragmentação narrativa ENEM análise de texto",
+      "Clarice Lispector A paixão segundo G. H. recuo"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como reordenar eventos e explicar o efeito da montagem. Justificar com duas marcas formais e afastar uma leitura concorrente. Tempo vivido difere da ordem de exposição.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-vozes",
+    "nome": "Discurso e polifonia",
+    "disciplina": "literatura",
+    "ordem": 18,
+    "eixo": {
+      "id": "literatura-eixo-narrativa",
+      "nome": "Construção da narrativa",
+      "disciplina": "literatura"
+    },
+    "requisitos": [
+      "literatura-foco"
+    ],
+    "escopo": "Atribuir avaliações distintas ao narrador e à personagem pela dicção a partir de direto, indireto, indireto livre.",
+    "objetivo": "Atribuir avaliações distintas ao narrador e à personagem pela dicção",
+    "conceitos": [
+      "direto",
+      "indireto",
+      "indireto livre"
+    ],
+    "objetos": [
+      "enem-2026-lc-6-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 6, segmento 3"
+    },
+    "habilidades": [
+      "H23",
+      "H16"
+    ],
+    "competencias": [
+      "C5",
+      "C7"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Atribuir avaliações distintas ao narrador e à personagem pela dicção. Alternância de fala não basta para polifonia.",
+    "ambiguidades": [
+      "Alternância de fala não basta para polifonia"
+    ],
+    "autores": [
+      "Graciliano Ramos"
+    ],
+    "obras": [
+      "Vidas secas"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Discurso e polifonia ENEM análise de texto",
+      "Graciliano Ramos Vidas secas direto"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como atribuir avaliações distintas ao narrador e à personagem pela dicção. Justificar com duas marcas formais e afastar uma leitura concorrente. Alternância de fala não basta para polifonia.",
+    "reutilizacao": [
+      "portugues-video-614978304b4b554f466455"
+    ]
+  },
+  {
+    "id": "literatura-interior",
+    "nome": "Monólogo interior e fluxo de consciência",
+    "disciplina": "literatura",
+    "ordem": 19,
+    "eixo": {
+      "id": "literatura-eixo-narrativa",
+      "nome": "Construção da narrativa",
+      "disciplina": "literatura"
+    },
+    "requisitos": [
+      "literatura-vozes"
+    ],
+    "escopo": "Reconstruir o movimento do pensamento por quebras sintáticas a partir de associação, fragmento, sintaxe.",
+    "objetivo": "Reconstruir o movimento do pensamento por quebras sintáticas",
+    "conceitos": [
+      "associação",
+      "fragmento",
+      "sintaxe"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "habilidades": [
+      "H26",
+      "H16"
+    ],
+    "competencias": [
+      "C5",
+      "C8"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Reconstruir o movimento do pensamento por quebras sintáticas. O fluxo não exige ausência de pontuação.",
+    "ambiguidades": [
+      "O fluxo não exige ausência de pontuação"
+    ],
+    "autores": [
+      "Clarice Lispector"
+    ],
+    "obras": [
+      "A paixão segundo G. H."
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Monólogo interior e fluxo de consciência ENEM análise de texto",
+      "Clarice Lispector A paixão segundo G. H. associação"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como reconstruir o movimento do pensamento por quebras sintáticas. Justificar com duas marcas formais e afastar uma leitura concorrente. O fluxo não exige ausência de pontuação.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-meta",
+    "nome": "Metaficção e metalinguagem",
+    "disciplina": "literatura",
+    "ordem": 20,
+    "eixo": {
+      "id": "literatura-eixo-narrativa",
+      "nome": "Construção da narrativa",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Explicar como a obra encena a própria escrita a partir de autorreflexão, comentário, criação.",
+    "objetivo": "Explicar como a obra encena a própria escrita",
+    "conceitos": [
+      "autorreflexão",
+      "comentário",
+      "criação"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-8"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 8"
+    },
+    "habilidades": [
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Explicar como a obra encena a própria escrita. Menção a livros não basta.",
+    "ambiguidades": [
+      "Menção a livros não basta"
+    ],
+    "autores": [
+      "Machado de Assis"
+    ],
+    "obras": [
+      "Dom Casmurro"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Metaficção e metalinguagem ENEM análise de texto",
+      "Machado de Assis Dom Casmurro autorreflexão"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como explicar como a obra encena a própria escrita. Justificar com duas marcas formais e afastar uma leitura concorrente. Menção a livros não basta.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-eu",
+    "nome": "Voz lírica e subjetividade",
+    "disciplina": "literatura",
+    "ordem": 21,
+    "eixo": {
+      "id": "literatura-eixo-poesia",
+      "nome": "Leitura da poesia",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Inferir a posição da voz pelos pronomes e imagens a partir de eu lírico, destinatário, imagem.",
+    "objetivo": "Inferir a posição da voz pelos pronomes e imagens",
+    "conceitos": [
+      "eu lírico",
+      "destinatário",
+      "imagem"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 6"
+    },
+    "habilidades": [
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Inferir a posição da voz pelos pronomes e imagens. Não converter o poema em confissão biográfica.",
+    "ambiguidades": [
+      "Não converter o poema em confissão biográfica"
+    ],
+    "autores": [
+      "Cecília Meireles"
+    ],
+    "obras": [
+      "Viagem"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Voz lírica e subjetividade ENEM análise de texto",
+      "Cecília Meireles Viagem eu lírico"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como inferir a posição da voz pelos pronomes e imagens. Justificar com duas marcas formais e afastar uma leitura concorrente. Não converter o poema em confissão biográfica.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-verso",
+    "nome": "Verso, estrofe e formas fixas",
+    "disciplina": "literatura",
+    "ordem": 22,
+    "eixo": {
+      "id": "literatura-eixo-poesia",
+      "nome": "Leitura da poesia",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar divisão estrófica e mudança de pensamento a partir de soneto, ode, elegia.",
+    "objetivo": "Relacionar divisão estrófica e mudança de pensamento",
+    "conceitos": [
+      "soneto",
+      "ode",
+      "elegia"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 6"
+    },
+    "habilidades": [
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Relacionar divisão estrófica e mudança de pensamento. Ode e elegia não têm metro único.",
+    "ambiguidades": [
+      "Ode e elegia não têm metro único"
+    ],
+    "autores": [
+      "Olavo Bilac"
+    ],
+    "obras": [
+      "Poesias"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Verso, estrofe e formas fixas ENEM análise de texto",
+      "Olavo Bilac Poesias soneto"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como relacionar divisão estrófica e mudança de pensamento. Justificar com duas marcas formais e afastar uma leitura concorrente. Ode e elegia não têm metro único.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-metrica",
+    "nome": "Ritmo, medida e pausa",
+    "disciplina": "literatura",
+    "ordem": 23,
+    "eixo": {
+      "id": "literatura-eixo-poesia",
+      "nome": "Leitura da poesia",
+      "disciplina": "literatura"
+    },
+    "requisitos": [
+      "literatura-verso"
+    ],
+    "escopo": "Comparar pausa sintática e limite do verso na leitura em voz alta a partir de escansão, sílaba poética, enjambement.",
+    "objetivo": "Comparar pausa sintática e limite do verso na leitura em voz alta",
+    "conceitos": [
+      "escansão",
+      "sílaba poética",
+      "enjambement"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 6"
+    },
+    "habilidades": [
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar pausa sintática e limite do verso na leitura em voz alta. Contagem poética difere da gramatical.",
+    "ambiguidades": [
+      "Contagem poética difere da gramatical"
+    ],
+    "autores": [
+      "Olavo Bilac"
+    ],
+    "obras": [
+      "Poesias"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Ritmo, medida e pausa ENEM análise de texto",
+      "Olavo Bilac Poesias escansão"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar pausa sintática e limite do verso na leitura em voz alta. Justificar com duas marcas formais e afastar uma leitura concorrente. Contagem poética difere da gramatical.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-som",
+    "nome": "Rima, musicalidade e verso livre",
+    "disciplina": "literatura",
+    "ordem": 24,
+    "eixo": {
+      "id": "literatura-eixo-poesia",
+      "nome": "Leitura da poesia",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Demonstrar como retornos sonoros organizam a leitura a partir de verso branco, aliteração, assonância.",
+    "objetivo": "Demonstrar como retornos sonoros organizam a leitura",
+    "conceitos": [
+      "verso branco",
+      "aliteração",
+      "assonância"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 3"
+    },
+    "habilidades": [
+      "H13",
+      "H16"
+    ],
+    "competencias": [
+      "C4",
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Demonstrar como retornos sonoros organizam a leitura. Verso sem rima pode ser metrificado.",
+    "ambiguidades": [
+      "Verso sem rima pode ser metrificado"
+    ],
+    "autores": [
+      "Manuel Bandeira"
+    ],
+    "obras": [
+      "Libertinagem"
+    ],
+    "interdisciplinaridade": [
+      "Artes — comparar meios expressivos"
+    ],
+    "buscas": [
+      "Rima, musicalidade e verso livre ENEM análise de texto",
+      "Manuel Bandeira Libertinagem verso branco"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como demonstrar como retornos sonoros organizam a leitura. Justificar com duas marcas formais e afastar uma leitura concorrente. Verso sem rima pode ser metrificado.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-imagem",
+    "nome": "Imagem, símbolo e alegoria",
+    "disciplina": "literatura",
+    "ordem": 25,
+    "eixo": {
+      "id": "literatura-eixo-poesia",
+      "nome": "Leitura da poesia",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar imagens recorrentes à transformação do tema a partir de metáfora, comparação, metonímia, personificação.",
+    "objetivo": "Relacionar imagens recorrentes à transformação do tema",
+    "conceitos": [
+      "metáfora",
+      "comparação",
+      "metonímia",
+      "personificação"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-8"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 8"
+    },
+    "habilidades": [
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Relacionar imagens recorrentes à transformação do tema. Símbolo não tem sentido universal fixo.",
+    "ambiguidades": [
+      "Símbolo não tem sentido universal fixo"
+    ],
+    "autores": [
+      "Carlos Drummond de Andrade"
+    ],
+    "obras": [
+      "Sentimento do mundo"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Imagem, símbolo e alegoria ENEM análise de texto",
+      "Carlos Drummond de Andrade Sentimento do mundo metáfora"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como relacionar imagens recorrentes à transformação do tema. Justificar com duas marcas formais e afastar uma leitura concorrente. Símbolo não tem sentido universal fixo.",
+    "reutilizacao": [
+      "portugues-video-5661456e6e694e57306b51"
+    ]
+  },
+  {
+    "id": "literatura-figuras",
+    "nome": "Sintaxe expressiva e repetição",
+    "disciplina": "literatura",
+    "ordem": 26,
+    "eixo": {
+      "id": "literatura-eixo-poesia",
+      "nome": "Leitura da poesia",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Reescrever em ordem direta e medir perdas de ritmo e ênfase a partir de anáfora, elipse, hipérbato, paralelismo.",
+    "objetivo": "Reescrever em ordem direta e medir perdas de ritmo e ênfase",
+    "conceitos": [
+      "anáfora",
+      "elipse",
+      "hipérbato",
+      "paralelismo"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 2"
+    },
+    "habilidades": [
+      "H18",
+      "H16"
+    ],
+    "competencias": [
+      "C5",
+      "C6"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Reescrever em ordem direta e medir perdas de ritmo e ênfase. Repetição pode estruturar o poema.",
+    "ambiguidades": [
+      "Repetição pode estruturar o poema"
+    ],
+    "autores": [
+      "João Cabral de Melo Neto"
+    ],
+    "obras": [
+      "Morte e vida severina"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Sintaxe expressiva e repetição ENEM análise de texto",
+      "João Cabral de Melo Neto Morte e vida severina anáfora"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como reescrever em ordem direta e medir perdas de ritmo e ênfase. Justificar com duas marcas formais e afastar uma leitura concorrente. Repetição pode estruturar o poema.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-ironia",
+    "nome": "Ironia, humor e sátira",
+    "disciplina": "literatura",
+    "ordem": 27,
+    "eixo": {
+      "id": "literatura-eixo-poesia",
+      "nome": "Leitura da poesia",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Inferir o alvo da avaliação confrontando enunciado e contexto a partir de ambivalência, hipérbole, eufemismo.",
+    "objetivo": "Inferir o alvo da avaliação confrontando enunciado e contexto",
+    "conceitos": [
+      "ambivalência",
+      "hipérbole",
+      "eufemismo"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "habilidades": [
+      "H26",
+      "H16"
+    ],
+    "competencias": [
+      "C5",
+      "C8"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Inferir o alvo da avaliação confrontando enunciado e contexto. Humor nem sempre é sátira.",
+    "ambiguidades": [
+      "Humor nem sempre é sátira"
+    ],
+    "autores": [
+      "Gregório de Matos"
+    ],
+    "obras": [
+      "Poemas satíricos atribuídos ao autor"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Ironia, humor e sátira ENEM análise de texto",
+      "Gregório de Matos Poemas satíricos atribuídos ao autor ambivalência"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como inferir o alvo da avaliação confrontando enunciado e contexto. Justificar com duas marcas formais e afastar uma leitura concorrente. Humor nem sempre é sátira.",
+    "reutilizacao": [
+      "portugues-video-3557595875433772745a30"
+    ]
+  },
+  {
+    "id": "literatura-dialogo",
+    "nome": "Intertextualidade e ruptura",
+    "disciplina": "literatura",
+    "ordem": 28,
+    "eixo": {
+      "id": "literatura-eixo-tradicao",
+      "nome": "Tradição e circulação atlântica",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Identificar o texto retomado e a alteração de perspectiva a partir de citação, epígrafe, alusão, dialogismo.",
+    "objetivo": "Identificar o texto retomado e a alteração de perspectiva",
+    "conceitos": [
+      "citação",
+      "epígrafe",
+      "alusão",
+      "dialogismo"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-5"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 5"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Identificar o texto retomado e a alteração de perspectiva. Tema comum não prova influência.",
+    "ambiguidades": [
+      "Tema comum não prova influência"
+    ],
+    "autores": [
+      "Oswald de Andrade"
+    ],
+    "obras": [
+      "Pau Brasil"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Intertextualidade e ruptura ENEM análise de texto",
+      "Oswald de Andrade Pau Brasil citação"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como identificar o texto retomado e a alteração de perspectiva. Justificar com duas marcas formais e afastar uma leitura concorrente. Tema comum não prova influência.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-parodia",
+    "nome": "Paródia e reescrita",
+    "disciplina": "literatura",
+    "ordem": 29,
+    "eixo": {
+      "id": "literatura-eixo-tradicao",
+      "nome": "Tradição e circulação atlântica",
+      "disciplina": "literatura"
+    },
+    "requisitos": [
+      "literatura-dialogo"
+    ],
+    "escopo": "Comparar o efeito de imitar um estilo e transformar um modelo a partir de paráfrase, pastiche, apropriação.",
+    "objetivo": "Comparar o efeito de imitar um estilo e transformar um modelo",
+    "conceitos": [
+      "paráfrase",
+      "pastiche",
+      "apropriação"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-5"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 5"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar o efeito de imitar um estilo e transformar um modelo. Paródia não exige riso.",
+    "ambiguidades": [
+      "Paródia não exige riso"
+    ],
+    "autores": [
+      "Oswald de Andrade"
+    ],
+    "obras": [
+      "Pau Brasil"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Paródia e reescrita ENEM análise de texto",
+      "Oswald de Andrade Pau Brasil paráfrase"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar o efeito de imitar um estilo e transformar um modelo. Justificar com duas marcas formais e afastar uma leitura concorrente. Paródia não exige riso.",
+    "reutilizacao": [
+      "portugues-video-4f694234396e6449596f45"
+    ]
+  },
+  {
+    "id": "literatura-cantiga",
+    "nome": "Cantigas e sátira portuguesa",
+    "disciplina": "literatura",
+    "ordem": 30,
+    "eixo": {
+      "id": "literatura-eixo-tradicao",
+      "nome": "Tradição e circulação atlântica",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar refrão medieval e sátira de costumes com usos brasileiros a partir de trovadorismo, oralidade, teatro humanista.",
+    "objetivo": "Comparar refrão medieval e sátira de costumes com usos brasileiros",
+    "conceitos": [
+      "trovadorismo",
+      "oralidade",
+      "teatro humanista"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-4"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 4"
+    },
+    "habilidades": [
+      "H15"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "complementar",
+    "justificativa": "Contraste opcional com a tradição brasileira. Comparar refrão medieval e sátira de costumes com usos brasileiros. Antecedente comparativo sem sequência obrigatória.",
+    "ambiguidades": [
+      "Antecedente comparativo sem sequência obrigatória"
+    ],
+    "autores": [
+      "Gil Vicente"
+    ],
+    "obras": [
+      "Auto da Barca do Inferno"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Cantigas e sátira portuguesa ENEM análise de texto",
+      "Gil Vicente Auto da Barca do Inferno trovadorismo"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar refrão medieval e sátira de costumes com usos brasileiros. Justificar com duas marcas formais e afastar uma leitura concorrente. Antecedente comparativo sem sequência obrigatória.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-classico",
+    "nome": "Classicismo e herança épica",
+    "disciplina": "literatura",
+    "ordem": 31,
+    "eixo": {
+      "id": "literatura-eixo-tradicao",
+      "nome": "Tradição e circulação atlântica",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Contrastar o ponto de vista expansionista e uma releitura brasileira a partir de Renascimento, imitação, viagem.",
+    "objetivo": "Contrastar o ponto de vista expansionista e uma releitura brasileira",
+    "conceitos": [
+      "Renascimento",
+      "imitação",
+      "viagem"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-4"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 4"
+    },
+    "habilidades": [
+      "H15"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "complementar",
+    "justificativa": "Contraste opcional com a tradição brasileira. Contrastar o ponto de vista expansionista e uma releitura brasileira. A voz épica não esgota Camões.",
+    "ambiguidades": [
+      "A voz épica não esgota Camões"
+    ],
+    "autores": [
+      "Luís de Camões"
+    ],
+    "obras": [
+      "Os Lusíadas"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Classicismo e herança épica ENEM análise de texto",
+      "Luís de Camões Os Lusíadas Renascimento"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como contrastar o ponto de vista expansionista e uma releitura brasileira. Justificar com duas marcas formais e afastar uma leitura concorrente. A voz épica não esgota Camões.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-portugal",
+    "nome": "Romance português e crítica de costumes",
+    "disciplina": "literatura",
+    "ordem": 32,
+    "eixo": {
+      "id": "literatura-eixo-tradicao",
+      "nome": "Tradição e circulação atlântica",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar a crítica à idealização em Portugal e no Brasil a partir de Romantismo, Realismo, família.",
+    "objetivo": "Comparar a crítica à idealização em Portugal e no Brasil",
+    "conceitos": [
+      "Romantismo",
+      "Realismo",
+      "família"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-4"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 4"
+    },
+    "habilidades": [
+      "H15"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "complementar",
+    "justificativa": "Contraste opcional com a tradição brasileira. Comparar a crítica à idealização em Portugal e no Brasil. As periodizações não coincidem automaticamente.",
+    "ambiguidades": [
+      "As periodizações não coincidem automaticamente"
+    ],
+    "autores": [
+      "Eça de Queirós"
+    ],
+    "obras": [
+      "O primo Basílio"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Romance português e crítica de costumes ENEM análise de texto",
+      "Eça de Queirós O primo Basílio Romantismo"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar a crítica à idealização em Portugal e no Brasil. Justificar com duas marcas formais e afastar uma leitura concorrente. As periodizações não coincidem automaticamente.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-pessoa",
+    "nome": "Modernismo português e heteronímia",
+    "disciplina": "literatura",
+    "ordem": 33,
+    "eixo": {
+      "id": "literatura-eixo-tradicao",
+      "nome": "Tradição e circulação atlântica",
+      "disciplina": "literatura"
+    },
+    "requisitos": [
+      "literatura-eu"
+    ],
+    "escopo": "Distinguir projetos poéticos por dicção e visão de mundo a partir de persona, estilo, despersonalização.",
+    "objetivo": "Distinguir projetos poéticos por dicção e visão de mundo",
+    "conceitos": [
+      "persona",
+      "estilo",
+      "despersonalização"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-4"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 4"
+    },
+    "habilidades": [
+      "H15"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "complementar",
+    "justificativa": "Contraste opcional com a tradição brasileira. Distinguir projetos poéticos por dicção e visão de mundo. Heterônimo não equivale a pseudônimo.",
+    "ambiguidades": [
+      "Heterônimo não equivale a pseudônimo"
+    ],
+    "autores": [
+      "Fernando Pessoa"
+    ],
+    "obras": [
+      "Poemas de Alberto Caeiro"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Modernismo português e heteronímia ENEM análise de texto",
+      "Fernando Pessoa Poemas de Alberto Caeiro persona"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como distinguir projetos poéticos por dicção e visão de mundo. Justificar com duas marcas formais e afastar uma leitura concorrente. Heterônimo não equivale a pseudônimo.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-viagem",
+    "nome": "Quinhentismo e relatos de viagem",
+    "disciplina": "literatura",
+    "ordem": 34,
+    "eixo": {
+      "id": "literatura-eixo-colonia",
+      "nome": "Escrita e poder na América portuguesa",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Identificar interesses coloniais no recorte da paisagem a partir de descrição, alteridade, conquista.",
+    "objetivo": "Identificar interesses coloniais no recorte da paisagem",
+    "conceitos": [
+      "descrição",
+      "alteridade",
+      "conquista"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 2"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Identificar interesses coloniais no recorte da paisagem. Relato sobre indígenas não é autoria indígena.",
+    "ambiguidades": [
+      "Relato sobre indígenas não é autoria indígena"
+    ],
+    "autores": [
+      "Pero Vaz de Caminha"
+    ],
+    "obras": [
+      "Carta a D. Manuel"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Quinhentismo e relatos de viagem ENEM análise de texto",
+      "Pero Vaz de Caminha Carta a D. Manuel descrição"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como identificar interesses coloniais no recorte da paisagem. Justificar com duas marcas formais e afastar uma leitura concorrente. Relato sobre indígenas não é autoria indígena.",
+    "reutilizacao": [
+      "historia-video-7573772d73356968712d49"
+    ]
+  },
+  {
+    "id": "literatura-catequese",
+    "nome": "Teatro e catequese",
+    "disciplina": "literatura",
+    "ordem": 35,
+    "eixo": {
+      "id": "literatura-eixo-colonia",
+      "nome": "Escrita e poder na América portuguesa",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Reconhecer como a situação missionária orienta o diálogo a partir de missão, língua, conversão.",
+    "objetivo": "Reconhecer como a situação missionária orienta o diálogo",
+    "conceitos": [
+      "missão",
+      "língua",
+      "conversão"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 2"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Reconhecer como a situação missionária orienta o diálogo. Não tomar mediação colonial por transcrição neutra.",
+    "ambiguidades": [
+      "Não tomar mediação colonial por transcrição neutra"
+    ],
+    "autores": [
+      "José de Anchieta"
+    ],
+    "obras": [
+      "Auto de São Lourenço"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Teatro e catequese ENEM análise de texto",
+      "José de Anchieta Auto de São Lourenço missão"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como reconhecer como a situação missionária orienta o diálogo. Justificar com duas marcas formais e afastar uma leitura concorrente. Não tomar mediação colonial por transcrição neutra.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-barroco",
+    "nome": "Poesia barroca e conflito",
+    "disciplina": "literatura",
+    "ordem": 36,
+    "eixo": {
+      "id": "literatura-eixo-colonia",
+      "nome": "Escrita e poder na América portuguesa",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Associar tensões entre devoção e desejo à organização verbal a partir de Contrarreforma, antítese, paradoxo, cultismo.",
+    "objetivo": "Associar tensões entre devoção e desejo à organização verbal",
+    "conceitos": [
+      "Contrarreforma",
+      "antítese",
+      "paradoxo",
+      "cultismo"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-7"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 7"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Associar tensões entre devoção e desejo à organização verbal. Evitar reduzir o período a dualismo.",
+    "ambiguidades": [
+      "Evitar reduzir o período a dualismo"
+    ],
+    "autores": [
+      "Gregório de Matos"
+    ],
+    "obras": [
+      "Poemas satíricos atribuídos ao autor"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Poesia barroca e conflito ENEM análise de texto",
+      "Gregório de Matos Poemas satíricos atribuídos ao autor Contrarreforma"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como associar tensões entre devoção e desejo à organização verbal. Justificar com duas marcas formais e afastar uma leitura concorrente. Evitar reduzir o período a dualismo.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-sermao",
+    "nome": "Sermão e persuasão barroca",
+    "disciplina": "literatura",
+    "ordem": 37,
+    "eixo": {
+      "id": "literatura-eixo-colonia",
+      "nome": "Escrita e poder na América portuguesa",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Reconstruir a passagem do exemplo à exortação a partir de conceptismo, analogia, púlpito.",
+    "objetivo": "Reconstruir a passagem do exemplo à exortação",
+    "conceitos": [
+      "conceptismo",
+      "analogia",
+      "púlpito"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-7"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 7"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Reconstruir a passagem do exemplo à exortação. Engenho verbal e argumentativo podem coexistir.",
+    "ambiguidades": [
+      "Engenho verbal e argumentativo podem coexistir"
+    ],
+    "autores": [
+      "Antônio Vieira"
+    ],
+    "obras": [
+      "Sermão de Santo Antônio aos Peixes"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Sermão e persuasão barroca ENEM análise de texto",
+      "Antônio Vieira Sermão de Santo Antônio aos Peixes conceptismo"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como reconstruir a passagem do exemplo à exortação. Justificar com duas marcas formais e afastar uma leitura concorrente. Engenho verbal e argumentativo podem coexistir.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-arcadia",
+    "nome": "Convenção árcade e vida colonial",
+    "disciplina": "literatura",
+    "ordem": 38,
+    "eixo": {
+      "id": "literatura-eixo-colonia",
+      "nome": "Escrita e poder na América portuguesa",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Contrastar paisagem idealizada e sociedade mineradora a partir de bucolismo, pastoralismo, Iluminismo, Inconfidência.",
+    "objetivo": "Contrastar paisagem idealizada e sociedade mineradora",
+    "conceitos": [
+      "bucolismo",
+      "pastoralismo",
+      "Iluminismo",
+      "Inconfidência"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-4"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 4"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Contrastar paisagem idealizada e sociedade mineradora. Pastor ficcional não equivale ao poeta.",
+    "ambiguidades": [
+      "Pastor ficcional não equivale ao poeta"
+    ],
+    "autores": [
+      "Tomás Antônio Gonzaga"
+    ],
+    "obras": [
+      "Marília de Dirceu"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Convenção árcade e vida colonial ENEM análise de texto",
+      "Tomás Antônio Gonzaga Marília de Dirceu bucolismo"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como contrastar paisagem idealizada e sociedade mineradora. Justificar com duas marcas formais e afastar uma leitura concorrente. Pastor ficcional não equivale ao poeta.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-missao",
+    "nome": "Conquista e épica colonial",
+    "disciplina": "literatura",
+    "ordem": 39,
+    "eixo": {
+      "id": "literatura-eixo-colonia",
+      "nome": "Escrita e poder na América portuguesa",
+      "disciplina": "literatura"
+    },
+    "requisitos": [
+      "literatura-epica"
+    ],
+    "escopo": "Confrontar representação da guerra e legitimação colonial a partir de missões, heroísmo, projeto político.",
+    "objetivo": "Confrontar representação da guerra e legitimação colonial",
+    "conceitos": [
+      "missões",
+      "heroísmo",
+      "projeto político"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 2"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Confrontar representação da guerra e legitimação colonial. Simpatia pelo vencido não elimina o enquadramento europeu.",
+    "ambiguidades": [
+      "Simpatia pelo vencido não elimina o enquadramento europeu"
+    ],
+    "autores": [
+      "Basílio da Gama"
+    ],
+    "obras": [
+      "O Uraguai"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Conquista e épica colonial ENEM análise de texto",
+      "Basílio da Gama O Uraguai missões"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como confrontar representação da guerra e legitimação colonial. Justificar com duas marcas formais e afastar uma leitura concorrente. Simpatia pelo vencido não elimina o enquadramento europeu.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-nacao",
+    "nome": "Independência e imaginação nacional",
+    "disciplina": "literatura",
+    "ordem": 40,
+    "eixo": {
+      "id": "literatura-eixo-romantismo",
+      "nome": "Romantismo e formação nacional",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Explicar como a paisagem produz pertencimento a partir de nacionalismo, exílio, paisagem.",
+    "objetivo": "Explicar como a paisagem produz pertencimento",
+    "conceitos": [
+      "nacionalismo",
+      "exílio",
+      "paisagem"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 2"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Explicar como a paisagem produz pertencimento. A nação construída é seletiva.",
+    "ambiguidades": [
+      "A nação construída é seletiva"
+    ],
+    "autores": [
+      "Gonçalves Dias"
+    ],
+    "obras": [
+      "Primeiros cantos"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Independência e imaginação nacional ENEM análise de texto",
+      "Gonçalves Dias Primeiros cantos nacionalismo"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como explicar como a paisagem produz pertencimento. Justificar com duas marcas formais e afastar uma leitura concorrente. A nação construída é seletiva.",
+    "reutilizacao": [
+      "historia-video-7076787a6145424c484934"
+    ]
+  },
+  {
+    "id": "literatura-indianismo",
+    "nome": "Indianismo e romance histórico",
+    "disciplina": "literatura",
+    "ordem": 41,
+    "eixo": {
+      "id": "literatura-eixo-romantismo",
+      "nome": "Romantismo e formação nacional",
+      "disciplina": "literatura"
+    },
+    "requisitos": [
+      "literatura-nacao"
+    ],
+    "escopo": "Contrastar o herói nacional com a pluralidade indígena a partir de heroísmo, idealização, mito de origem.",
+    "objetivo": "Contrastar o herói nacional com a pluralidade indígena",
+    "conceitos": [
+      "heroísmo",
+      "idealização",
+      "mito de origem"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 2"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Contrastar o herói nacional com a pluralidade indígena. Separar indianismo de autoria indígena.",
+    "ambiguidades": [
+      "Separar indianismo de autoria indígena"
+    ],
+    "autores": [
+      "José de Alencar"
+    ],
+    "obras": [
+      "Iracema"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Indianismo e romance histórico ENEM análise de texto",
+      "José de Alencar Iracema heroísmo"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como contrastar o herói nacional com a pluralidade indígena. Justificar com duas marcas formais e afastar uma leitura concorrente. Separar indianismo de autoria indígena.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-ultra",
+    "nome": "Subjetividade ultrarromântica",
+    "disciplina": "literatura",
+    "ordem": 42,
+    "eixo": {
+      "id": "literatura-eixo-romantismo",
+      "nome": "Romantismo e formação nacional",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar idealização e autoironia na mesma voz a partir de evasão, morte, ironia.",
+    "objetivo": "Comparar idealização e autoironia na mesma voz",
+    "conceitos": [
+      "evasão",
+      "morte",
+      "ironia"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 6"
+    },
+    "habilidades": [
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar idealização e autoironia na mesma voz. A geração não é biografia coletiva.",
+    "ambiguidades": [
+      "A geração não é biografia coletiva"
+    ],
+    "autores": [
+      "Álvares de Azevedo"
+    ],
+    "obras": [
+      "Lira dos vinte anos"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Subjetividade ultrarromântica ENEM análise de texto",
+      "Álvares de Azevedo Lira dos vinte anos evasão"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar idealização e autoironia na mesma voz. Justificar com duas marcas formais e afastar uma leitura concorrente. A geração não é biografia coletiva.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-condor",
+    "nome": "Poesia abolicionista",
+    "disciplina": "literatura",
+    "ordem": 43,
+    "eixo": {
+      "id": "literatura-eixo-romantismo",
+      "nome": "Romantismo e formação nacional",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar a construção de um auditório contra a escravidão a partir de condoreirismo, apóstrofe, denúncia.",
+    "objetivo": "Interpretar a construção de um auditório contra a escravidão",
+    "conceitos": [
+      "condoreirismo",
+      "apóstrofe",
+      "denúncia"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-7"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 7"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Interpretar a construção de um auditório contra a escravidão. Denunciar não equivale a ceder a voz.",
+    "ambiguidades": [
+      "Denunciar não equivale a ceder a voz"
+    ],
+    "autores": [
+      "Castro Alves"
+    ],
+    "obras": [
+      "Os escravos"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Poesia abolicionista ENEM análise de texto",
+      "Castro Alves Os escravos condoreirismo"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como interpretar a construção de um auditório contra a escravidão. Justificar com duas marcas formais e afastar uma leitura concorrente. Denunciar não equivale a ceder a voz.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-urbano",
+    "nome": "Romance urbano e convenções sociais",
+    "disciplina": "literatura",
+    "ordem": 44,
+    "eixo": {
+      "id": "literatura-eixo-romantismo",
+      "nome": "Romantismo e formação nacional",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Analisar o conflito entre autonomia e contrato social a partir de folhetim, casamento, dinheiro.",
+    "objetivo": "Analisar o conflito entre autonomia e contrato social",
+    "conceitos": [
+      "folhetim",
+      "casamento",
+      "dinheiro"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 1"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Analisar o conflito entre autonomia e contrato social. Nem toda personagem confirma a norma.",
+    "ambiguidades": [
+      "Nem toda personagem confirma a norma"
+    ],
+    "autores": [
+      "José de Alencar"
+    ],
+    "obras": [
+      "Senhora"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Romance urbano e convenções sociais ENEM análise de texto",
+      "José de Alencar Senhora folhetim"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como analisar o conflito entre autonomia e contrato social. Justificar com duas marcas formais e afastar uma leitura concorrente. Nem toda personagem confirma a norma.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-regional",
+    "nome": "Romance regional e costumes",
+    "disciplina": "literatura",
+    "ordem": 45,
+    "eixo": {
+      "id": "literatura-eixo-romantismo",
+      "nome": "Romantismo e formação nacional",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Examinar a seleção de práticas locais para o público nacional a partir de paisagem, oralidade, centro e margem.",
+    "objetivo": "Examinar a seleção de práticas locais para o público nacional",
+    "conceitos": [
+      "paisagem",
+      "oralidade",
+      "centro e margem"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-4"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 4"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Examinar a seleção de práticas locais para o público nacional. Região narrada não é retrato integral.",
+    "ambiguidades": [
+      "Região narrada não é retrato integral"
+    ],
+    "autores": [
+      "Visconde de Taunay"
+    ],
+    "obras": [
+      "Inocência"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Romance regional e costumes ENEM análise de texto",
+      "Visconde de Taunay Inocência paisagem"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como examinar a seleção de práticas locais para o público nacional. Justificar com duas marcas formais e afastar uma leitura concorrente. Região narrada não é retrato integral.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-firmina",
+    "nome": "Autoria negra e romance antiescravista",
+    "disciplina": "literatura",
+    "ordem": 46,
+    "eixo": {
+      "id": "literatura-eixo-romantismo",
+      "nome": "Romantismo e formação nacional",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Reconhecer a agência das personagens escravizadas pelo relato de origem a partir de memória, cativeiro, testemunho ficcional.",
+    "objetivo": "Reconhecer a agência das personagens escravizadas pelo relato de origem",
+    "conceitos": [
+      "memória",
+      "cativeiro",
+      "testemunho ficcional"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 1"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Reconhecer a agência das personagens escravizadas pelo relato de origem. Distinguir voz ficcional de documento oral.",
+    "ambiguidades": [
+      "Distinguir voz ficcional de documento oral"
+    ],
+    "autores": [
+      "Maria Firmina dos Reis"
+    ],
+    "obras": [
+      "Úrsula"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Autoria negra e romance antiescravista ENEM análise de texto",
+      "Maria Firmina dos Reis Úrsula memória"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como reconhecer a agência das personagens escravizadas pelo relato de origem. Justificar com duas marcas formais e afastar uma leitura concorrente. Distinguir voz ficcional de documento oral.",
+    "reutilizacao": [
+      "historia-video-736a6333724f6a5f5a3941"
+    ]
+  },
+  {
+    "id": "literatura-realismo",
+    "nome": "Crítica realista das instituições",
+    "disciplina": "literatura",
+    "ordem": 47,
+    "eixo": {
+      "id": "literatura-eixo-oitocentos",
+      "nome": "Realismo e poéticas do fim do século XIX",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar aparência de virtude e motivação social a partir de desidealização, interesse, análise psicológica.",
+    "objetivo": "Comparar aparência de virtude e motivação social",
+    "conceitos": [
+      "desidealização",
+      "interesse",
+      "análise psicológica"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-5"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 5"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar aparência de virtude e motivação social. Não presumir narrador imparcial.",
+    "ambiguidades": [
+      "Não presumir narrador imparcial"
+    ],
+    "autores": [
+      "Machado de Assis"
+    ],
+    "obras": [
+      "Dom Casmurro"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Crítica realista das instituições ENEM análise de texto",
+      "Machado de Assis Dom Casmurro desidealização"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar aparência de virtude e motivação social. Justificar com duas marcas formais e afastar uma leitura concorrente. Não presumir narrador imparcial.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-machado",
+    "nome": "Ironia e digressão em Machado de Assis",
+    "disciplina": "literatura",
+    "ordem": 48,
+    "eixo": {
+      "id": "literatura-eixo-oitocentos",
+      "nome": "Realismo e poéticas do fim do século XIX",
+      "disciplina": "literatura"
+    },
+    "requisitos": [
+      "literatura-suspeita"
+    ],
+    "escopo": "Mostrar como desvios e apelos ao leitor induzem cumplicidade a partir de memória, interlocução, comentário.",
+    "objetivo": "Mostrar como desvios e apelos ao leitor induzem cumplicidade",
+    "conceitos": [
+      "memória",
+      "interlocução",
+      "comentário"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-7"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 7"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Mostrar como desvios e apelos ao leitor induzem cumplicidade. Não resolver ambiguidades do romance por biografia.",
+    "ambiguidades": [
+      "Não resolver ambiguidades do romance por biografia"
+    ],
+    "autores": [
+      "Machado de Assis"
+    ],
+    "obras": [
+      "Memórias póstumas de Brás Cubas"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Ironia e digressão em Machado de Assis ENEM análise de texto",
+      "Machado de Assis Memórias póstumas de Brás Cubas memória"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como mostrar como desvios e apelos ao leitor induzem cumplicidade. Justificar com duas marcas formais e afastar uma leitura concorrente. Não resolver ambiguidades do romance por biografia.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-naturalismo",
+    "nome": "Naturalismo e cientificismo",
+    "disciplina": "literatura",
+    "ordem": 49,
+    "eixo": {
+      "id": "literatura-eixo-oitocentos",
+      "nome": "Realismo e poéticas do fim do século XIX",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Identificar como a linguagem naturaliza hierarquias raciais e sociais a partir de determinismo, zoomorfização, coletividade.",
+    "objetivo": "Identificar como a linguagem naturaliza hierarquias raciais e sociais",
+    "conceitos": [
+      "determinismo",
+      "zoomorfização",
+      "coletividade"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-7"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 7"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Identificar como a linguagem naturaliza hierarquias raciais e sociais. Racismo científico é ideologia histórica refutada.",
+    "ambiguidades": [
+      "Racismo científico é ideologia histórica refutada"
+    ],
+    "autores": [
+      "Aluísio Azevedo"
+    ],
+    "obras": [
+      "O cortiço"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Naturalismo e cientificismo ENEM análise de texto",
+      "Aluísio Azevedo O cortiço determinismo"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como identificar como a linguagem naturaliza hierarquias raciais e sociais. Justificar com duas marcas formais e afastar uma leitura concorrente. Racismo científico é ideologia histórica refutada.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-parnaso",
+    "nome": "Forma parnasiana",
+    "disciplina": "literatura",
+    "ordem": 50,
+    "eixo": {
+      "id": "literatura-eixo-oitocentos",
+      "nome": "Realismo e poéticas do fim do século XIX",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Verificar como a precisão formal produz uma imagem a partir de descrição, soneto, arte pela arte.",
+    "objetivo": "Verificar como a precisão formal produz uma imagem",
+    "conceitos": [
+      "descrição",
+      "soneto",
+      "arte pela arte"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 6"
+    },
+    "habilidades": [
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Verificar como a precisão formal produz uma imagem. Rigor não exclui emoção.",
+    "ambiguidades": [
+      "Rigor não exclui emoção"
+    ],
+    "autores": [
+      "Olavo Bilac"
+    ],
+    "obras": [
+      "Poesias"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Forma parnasiana ENEM análise de texto",
+      "Olavo Bilac Poesias descrição"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como verificar como a precisão formal produz uma imagem. Justificar com duas marcas formais e afastar uma leitura concorrente. Rigor não exclui emoção.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-simbolo",
+    "nome": "Sugestão simbolista",
+    "disciplina": "literatura",
+    "ordem": 51,
+    "eixo": {
+      "id": "literatura-eixo-oitocentos",
+      "nome": "Realismo e poéticas do fim do século XIX",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar a sugestão sonora com a descrição plástica a partir de sinestesia, musicalidade, espiritualidade.",
+    "objetivo": "Comparar a sugestão sonora com a descrição plástica",
+    "conceitos": [
+      "sinestesia",
+      "musicalidade",
+      "espiritualidade"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-5"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 5"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar a sugestão sonora com a descrição plástica. Escolas coexistem e partilham recursos.",
+    "ambiguidades": [
+      "Escolas coexistem e partilham recursos"
+    ],
+    "autores": [
+      "Cruz e Sousa"
+    ],
+    "obras": [
+      "Broquéis"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Sugestão simbolista ENEM análise de texto",
+      "Cruz e Sousa Broquéis sinestesia"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar a sugestão sonora com a descrição plástica. Justificar com duas marcas formais e afastar uma leitura concorrente. Escolas coexistem e partilham recursos.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-pre",
+    "nome": "Pré-Modernismo e desigualdade",
+    "disciplina": "literatura",
+    "ordem": 52,
+    "eixo": {
+      "id": "literatura-eixo-ruptura",
+      "nome": "República e rupturas modernistas",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar crítica urbana e representação do interior a partir de República, exclusão, denúncia.",
+    "objetivo": "Comparar crítica urbana e representação do interior",
+    "conceitos": [
+      "República",
+      "exclusão",
+      "denúncia"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-5"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 5"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar crítica urbana e representação do interior. O rótulo reúne projetos heterogêneos.",
+    "ambiguidades": [
+      "O rótulo reúne projetos heterogêneos"
+    ],
+    "autores": [
+      "Lima Barreto"
+    ],
+    "obras": [
+      "Triste fim de Policarpo Quaresma"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Pré-Modernismo e desigualdade ENEM análise de texto",
+      "Lima Barreto Triste fim de Policarpo Quaresma República"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar crítica urbana e representação do interior. Justificar com duas marcas formais e afastar uma leitura concorrente. O rótulo reúne projetos heterogêneos.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-vanguarda",
+    "nome": "Vanguardas e experimentação",
+    "disciplina": "literatura",
+    "ordem": 53,
+    "eixo": {
+      "id": "literatura-eixo-ruptura",
+      "nome": "República e rupturas modernistas",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir justaposição cubista e associação surrealista na escrita a partir de montagem, automatismo, fragmentação.",
+    "objetivo": "Distinguir justaposição cubista e associação surrealista na escrita",
+    "conceitos": [
+      "montagem",
+      "automatismo",
+      "fragmentação"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-9"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 9"
+    },
+    "habilidades": [
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Distinguir justaposição cubista e associação surrealista na escrita. Não deduzir filiação pela data.",
+    "ambiguidades": [
+      "Não deduzir filiação pela data"
+    ],
+    "autores": [
+      "Oswald de Andrade"
+    ],
+    "obras": [
+      "Pau Brasil"
+    ],
+    "interdisciplinaridade": [
+      "Artes — comparar meios expressivos"
+    ],
+    "buscas": [
+      "Vanguardas e experimentação ENEM análise de texto",
+      "Oswald de Andrade Pau Brasil montagem"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como distinguir justaposição cubista e associação surrealista na escrita. Justificar com duas marcas formais e afastar uma leitura concorrente. Não deduzir filiação pela data.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-semana",
+    "nome": "Modernismos e Semana de 1922",
+    "disciplina": "literatura",
+    "ordem": 54,
+    "eixo": {
+      "id": "literatura-eixo-ruptura",
+      "nome": "República e rupturas modernistas",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar o evento paulista a processos anteriores e regionais a partir de manifesto, circulação, recepção.",
+    "objetivo": "Relacionar o evento paulista a processos anteriores e regionais",
+    "conceitos": [
+      "manifesto",
+      "circulação",
+      "recepção"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 3"
+    },
+    "habilidades": [
+      "H17",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Relacionar o evento paulista a processos anteriores e regionais. A Semana não inaugura sozinha a renovação.",
+    "ambiguidades": [
+      "A Semana não inaugura sozinha a renovação"
+    ],
+    "autores": [
+      "Mário de Andrade"
+    ],
+    "obras": [
+      "A escrava que não é Isaura"
+    ],
+    "interdisciplinaridade": [
+      "Sociologia — examinar circulação e reconhecimento"
+    ],
+    "buscas": [
+      "Modernismos e Semana de 1922 ENEM análise de texto",
+      "Mário de Andrade A escrava que não é Isaura manifesto"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como relacionar o evento paulista a processos anteriores e regionais. Justificar com duas marcas formais e afastar uma leitura concorrente. A Semana não inaugura sozinha a renovação.",
+    "reutilizacao": [
+      "historia-video-7566415a4752366432584d"
+    ]
+  },
+  {
+    "id": "literatura-antropofagia",
+    "nome": "Pau-Brasil e antropofagia",
+    "disciplina": "literatura",
+    "ordem": 55,
+    "eixo": {
+      "id": "literatura-eixo-ruptura",
+      "nome": "República e rupturas modernistas",
+      "disciplina": "literatura"
+    },
+    "requisitos": [
+      "literatura-parodia"
+    ],
+    "escopo": "Explicar a inversão da dependência cultural pela paródia a partir de apropriação, nacionalismo crítico, humor.",
+    "objetivo": "Explicar a inversão da dependência cultural pela paródia",
+    "conceitos": [
+      "apropriação",
+      "nacionalismo crítico",
+      "humor"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-4"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 4"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Explicar a inversão da dependência cultural pela paródia. Não confundir programa estético e prática etnográfica.",
+    "ambiguidades": [
+      "Não confundir programa estético e prática etnográfica"
+    ],
+    "autores": [
+      "Oswald de Andrade"
+    ],
+    "obras": [
+      "Pau Brasil"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Pau-Brasil e antropofagia ENEM análise de texto",
+      "Oswald de Andrade Pau Brasil apropriação"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como explicar a inversão da dependência cultural pela paródia. Justificar com duas marcas formais e afastar uma leitura concorrente. Não confundir programa estético e prática etnográfica.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-fala",
+    "nome": "Oralidade e invenção modernista",
+    "disciplina": "literatura",
+    "ordem": 56,
+    "eixo": {
+      "id": "literatura-eixo-ruptura",
+      "nome": "República e rupturas modernistas",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Reconhecer o trabalho formal na aparente espontaneidade a partir de coloquialismo, verso livre, fala urbana.",
+    "objetivo": "Reconhecer o trabalho formal na aparente espontaneidade",
+    "conceitos": [
+      "coloquialismo",
+      "verso livre",
+      "fala urbana"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "habilidades": [
+      "H26",
+      "H16"
+    ],
+    "competencias": [
+      "C5",
+      "C8"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Reconhecer o trabalho formal na aparente espontaneidade. A escrita recria a fala.",
+    "ambiguidades": [
+      "A escrita recria a fala"
+    ],
+    "autores": [
+      "Manuel Bandeira"
+    ],
+    "obras": [
+      "Libertinagem"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Oralidade e invenção modernista ENEM análise de texto",
+      "Manuel Bandeira Libertinagem coloquialismo"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como reconhecer o trabalho formal na aparente espontaneidade. Justificar com duas marcas formais e afastar uma leitura concorrente. A escrita recria a fala.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-social",
+    "nome": "Poesia social e cotidiano",
+    "disciplina": "literatura",
+    "ordem": 57,
+    "eixo": {
+      "id": "literatura-eixo-trinta",
+      "nome": "Poesia e ficção dos anos 1930 e 1940",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar uma imagem cotidiana à tensão coletiva a partir de ironia, indivíduo, história.",
+    "objetivo": "Relacionar uma imagem cotidiana à tensão coletiva",
+    "conceitos": [
+      "ironia",
+      "indivíduo",
+      "história"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-7"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 7"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Relacionar uma imagem cotidiana à tensão coletiva. Engajamento não suprime ambivalência.",
+    "ambiguidades": [
+      "Engajamento não suprime ambivalência"
+    ],
+    "autores": [
+      "Carlos Drummond de Andrade"
+    ],
+    "obras": [
+      "Sentimento do mundo"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Poesia social e cotidiano ENEM análise de texto",
+      "Carlos Drummond de Andrade Sentimento do mundo ironia"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como relacionar uma imagem cotidiana à tensão coletiva. Justificar com duas marcas formais e afastar uma leitura concorrente. Engajamento não suprime ambivalência.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-existencia",
+    "nome": "Tempo e experiência lírica",
+    "disciplina": "literatura",
+    "ordem": 58,
+    "eixo": {
+      "id": "literatura-eixo-trinta",
+      "nome": "Poesia e ficção dos anos 1930 e 1940",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar a construção lírica da perda e do desejo a partir de finitude, subjetividade, musicalidade.",
+    "objetivo": "Comparar a construção lírica da perda e do desejo",
+    "conceitos": [
+      "finitude",
+      "subjetividade",
+      "musicalidade"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 6"
+    },
+    "habilidades": [
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar a construção lírica da perda e do desejo. O tema não determina a forma.",
+    "ambiguidades": [
+      "O tema não determina a forma"
+    ],
+    "autores": [
+      "Cecília Meireles"
+    ],
+    "obras": [
+      "Viagem"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Tempo e experiência lírica ENEM análise de texto",
+      "Cecília Meireles Viagem finitude"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar a construção lírica da perda e do desejo. Justificar com duas marcas formais e afastar uma leitura concorrente. O tema não determina a forma.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-trinta",
+    "nome": "Romance de 1930 e trabalho",
+    "disciplina": "literatura",
+    "ordem": 59,
+    "eixo": {
+      "id": "literatura-eixo-trinta",
+      "nome": "Poesia e ficção dos anos 1930 e 1940",
+      "disciplina": "literatura"
+    },
+    "requisitos": [
+      "literatura-personagem"
+    ],
+    "escopo": "Relacionar o deslocamento das personagens às relações de trabalho a partir de seca, migração, exploração.",
+    "objetivo": "Relacionar o deslocamento das personagens às relações de trabalho",
+    "conceitos": [
+      "seca",
+      "migração",
+      "exploração"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 1"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Relacionar o deslocamento das personagens às relações de trabalho. Evitar explicação só climática.",
+    "ambiguidades": [
+      "Evitar explicação só climática"
+    ],
+    "autores": [
+      "Graciliano Ramos"
+    ],
+    "obras": [
+      "Vidas secas"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Romance de 1930 e trabalho ENEM análise de texto",
+      "Graciliano Ramos Vidas secas seca"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como relacionar o deslocamento das personagens às relações de trabalho. Justificar com duas marcas formais e afastar uma leitura concorrente. Evitar explicação só climática.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-regiao",
+    "nome": "Região e perspectivas narrativas",
+    "disciplina": "literatura",
+    "ordem": 60,
+    "eixo": {
+      "id": "literatura-eixo-trinta",
+      "nome": "Poesia e ficção dos anos 1930 e 1940",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar quem pode narrar a experiência do deslocamento a partir de paisagem, classe, fala coletiva.",
+    "objetivo": "Comparar quem pode narrar a experiência do deslocamento",
+    "conceitos": [
+      "paisagem",
+      "classe",
+      "fala coletiva"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-4"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 4"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar quem pode narrar a experiência do deslocamento. Regionalismo não se limita ao Nordeste.",
+    "ambiguidades": [
+      "Regionalismo não se limita ao Nordeste"
+    ],
+    "autores": [
+      "Rachel de Queiroz"
+    ],
+    "obras": [
+      "O quinze"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Região e perspectivas narrativas ENEM análise de texto",
+      "Rachel de Queiroz O quinze paisagem"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar quem pode narrar a experiência do deslocamento. Justificar com duas marcas formais e afastar uma leitura concorrente. Regionalismo não se limita ao Nordeste.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-rigor",
+    "nome": "Geração de 45 e construção poética",
+    "disciplina": "literatura",
+    "ordem": 61,
+    "eixo": {
+      "id": "literatura-eixo-pos",
+      "nome": "Escritas a partir de 1945",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar disciplina formal e voz social no poema a partir de contenção, arquitetura, ritmo.",
+    "objetivo": "Relacionar disciplina formal e voz social no poema",
+    "conceitos": [
+      "contenção",
+      "arquitetura",
+      "ritmo"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-5"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 5"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Relacionar disciplina formal e voz social no poema. João Cabral não sintetiza toda a geração.",
+    "ambiguidades": [
+      "João Cabral não sintetiza toda a geração"
+    ],
+    "autores": [
+      "João Cabral de Melo Neto"
+    ],
+    "obras": [
+      "Morte e vida severina"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Geração de 45 e construção poética ENEM análise de texto",
+      "João Cabral de Melo Neto Morte e vida severina contenção"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como relacionar disciplina formal e voz social no poema. Justificar com duas marcas formais e afastar uma leitura concorrente. João Cabral não sintetiza toda a geração.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-epifania",
+    "nome": "Epifania e narrativa intimista",
+    "disciplina": "literatura",
+    "ordem": 62,
+    "eixo": {
+      "id": "literatura-eixo-pos",
+      "nome": "Escritas a partir de 1945",
+      "disciplina": "literatura"
+    },
+    "requisitos": [
+      "literatura-interior"
+    ],
+    "escopo": "Localizar a mudança de percepção e suas consequências formais a partir de estranhamento, cotidiano, percepção.",
+    "objetivo": "Localizar a mudança de percepção e suas consequências formais",
+    "conceitos": [
+      "estranhamento",
+      "cotidiano",
+      "percepção"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-8"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 8"
+    },
+    "habilidades": [
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Localizar a mudança de percepção e suas consequências formais. Epifania pode não resolver o conflito.",
+    "ambiguidades": [
+      "Epifania pode não resolver o conflito"
+    ],
+    "autores": [
+      "Clarice Lispector"
+    ],
+    "obras": [
+      "A paixão segundo G. H."
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Epifania e narrativa intimista ENEM análise de texto",
+      "Clarice Lispector A paixão segundo G. H. estranhamento"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como localizar a mudança de percepção e suas consequências formais. Justificar com duas marcas formais e afastar uma leitura concorrente. Epifania pode não resolver o conflito.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-rosa",
+    "nome": "Sertão e invenção verbal",
+    "disciplina": "literatura",
+    "ordem": 63,
+    "eixo": {
+      "id": "literatura-eixo-pos",
+      "nome": "Escritas a partir de 1945",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar uma invenção lexical na perspectiva do narrador a partir de neologismo, sintaxe, oralidade.",
+    "objetivo": "Interpretar uma invenção lexical na perspectiva do narrador",
+    "conceitos": [
+      "neologismo",
+      "sintaxe",
+      "oralidade"
+    ],
+    "objetos": [
+      "enem-2026-lc-7-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 7, segmento 1"
+    },
+    "habilidades": [
+      "H26",
+      "H16"
+    ],
+    "competencias": [
+      "C5",
+      "C8"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Interpretar uma invenção lexical na perspectiva do narrador. Não reduzir experimentação a regionalismo lexical.",
+    "ambiguidades": [
+      "Não reduzir experimentação a regionalismo lexical"
+    ],
+    "autores": [
+      "João Guimarães Rosa"
+    ],
+    "obras": [
+      "Grande sertão: veredas"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Sertão e invenção verbal ENEM análise de texto",
+      "João Guimarães Rosa Grande sertão: veredas neologismo"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como interpretar uma invenção lexical na perspectiva do narrador. Justificar com duas marcas formais e afastar uma leitura concorrente. Não reduzir experimentação a regionalismo lexical.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-cena",
+    "nome": "Teatro brasileiro e conflito social",
+    "disciplina": "literatura",
+    "ordem": 64,
+    "eixo": {
+      "id": "literatura-eixo-pos",
+      "nome": "Escritas a partir de 1945",
+      "disciplina": "literatura"
+    },
+    "requisitos": [
+      "literatura-drama"
+    ],
+    "escopo": "Ler a tensão entre norma social e gesto cênico a partir de auto, comicidade, encenação.",
+    "objetivo": "Ler a tensão entre norma social e gesto cênico",
+    "conceitos": [
+      "auto",
+      "comicidade",
+      "encenação"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 2"
+    },
+    "habilidades": [
+      "H13",
+      "H16"
+    ],
+    "competencias": [
+      "C4",
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Ler a tensão entre norma social e gesto cênico. O espetáculo não é mera ilustração do texto.",
+    "ambiguidades": [
+      "O espetáculo não é mera ilustração do texto"
+    ],
+    "autores": [
+      "Ariano Suassuna"
+    ],
+    "obras": [
+      "Auto da Compadecida"
+    ],
+    "interdisciplinaridade": [
+      "Artes — comparar meios expressivos"
+    ],
+    "buscas": [
+      "Teatro brasileiro e conflito social ENEM análise de texto",
+      "Ariano Suassuna Auto da Compadecida auto"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como ler a tensão entre norma social e gesto cênico. Justificar com duas marcas formais e afastar uma leitura concorrente. O espetáculo não é mera ilustração do texto.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-concreta",
+    "nome": "Poesia concreta e neoconcreta",
+    "disciplina": "literatura",
+    "ordem": 65,
+    "eixo": {
+      "id": "literatura-eixo-pos",
+      "nome": "Escritas a partir de 1945",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar percursos de leitura e intervenção do leitor a partir de espaço gráfico, som, participação.",
+    "objetivo": "Comparar percursos de leitura e intervenção do leitor",
+    "conceitos": [
+      "espaço gráfico",
+      "som",
+      "participação"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-5"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 5"
+    },
+    "habilidades": [
+      "H13",
+      "H16"
+    ],
+    "competencias": [
+      "C4",
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar percursos de leitura e intervenção do leitor. Nem todo poema visual é concretista.",
+    "ambiguidades": [
+      "Nem todo poema visual é concretista"
+    ],
+    "autores": [
+      "Augusto de Campos"
+    ],
+    "obras": [
+      "Poetamenos"
+    ],
+    "interdisciplinaridade": [
+      "Artes — comparar meios expressivos"
+    ],
+    "buscas": [
+      "Poesia concreta e neoconcreta ENEM análise de texto",
+      "Augusto de Campos Poetamenos espaço gráfico"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar percursos de leitura e intervenção do leitor. Justificar com duas marcas formais e afastar uma leitura concorrente. Nem todo poema visual é concretista.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-resistencia",
+    "nome": "Ditadura, memória e resistência",
+    "disciplina": "literatura",
+    "ordem": 66,
+    "eixo": {
+      "id": "literatura-eixo-contemporanea",
+      "nome": "Literatura contemporânea",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar silêncios e fragmentação ao contexto autoritário a partir de censura, trauma, testemunho.",
+    "objetivo": "Relacionar silêncios e fragmentação ao contexto autoritário",
+    "conceitos": [
+      "censura",
+      "trauma",
+      "testemunho"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 1"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Relacionar silêncios e fragmentação ao contexto autoritário. Distinguir testemunho e invenção.",
+    "ambiguidades": [
+      "Distinguir testemunho e invenção"
+    ],
+    "autores": [
+      "Lygia Fagundes Telles"
+    ],
+    "obras": [
+      "As meninas"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Ditadura, memória e resistência ENEM análise de texto",
+      "Lygia Fagundes Telles As meninas censura"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como relacionar silêncios e fragmentação ao contexto autoritário. Justificar com duas marcas formais e afastar uma leitura concorrente. Distinguir testemunho e invenção.",
+    "reutilizacao": [
+      "historia-video-30413866764a4b7a686363"
+    ]
+  },
+  {
+    "id": "literatura-marginal",
+    "nome": "Poesia marginal e edição independente",
+    "disciplina": "literatura",
+    "ordem": 67,
+    "eixo": {
+      "id": "literatura-eixo-contemporanea",
+      "nome": "Literatura contemporânea",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar distribuição alternativa e circulação editorial a partir de mimeógrafo, circuito, coloquialismo.",
+    "objetivo": "Comparar distribuição alternativa e circulação editorial",
+    "conceitos": [
+      "mimeógrafo",
+      "circuito",
+      "coloquialismo"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 3"
+    },
+    "habilidades": [
+      "H17",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar distribuição alternativa e circulação editorial. Distinguir poesia marginal e produção periférica.",
+    "ambiguidades": [
+      "Distinguir poesia marginal e produção periférica"
+    ],
+    "autores": [
+      "Ana Cristina Cesar"
+    ],
+    "obras": [
+      "A teus pés"
+    ],
+    "interdisciplinaridade": [
+      "Sociologia — examinar circulação e reconhecimento"
+    ],
+    "buscas": [
+      "Poesia marginal e edição independente ENEM análise de texto",
+      "Ana Cristina Cesar A teus pés mimeógrafo"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar distribuição alternativa e circulação editorial. Justificar com duas marcas formais e afastar uma leitura concorrente. Distinguir poesia marginal e produção periférica.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-periferia",
+    "nome": "Cidade, periferia e autoria",
+    "disciplina": "literatura",
+    "ordem": 68,
+    "eixo": {
+      "id": "literatura-eixo-contemporanea",
+      "nome": "Literatura contemporânea",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar a cidade a partir da posição de quem narra a partir de território, desigualdade, perspectiva.",
+    "objetivo": "Interpretar a cidade a partir da posição de quem narra",
+    "conceitos": [
+      "território",
+      "desigualdade",
+      "perspectiva"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 6"
+    },
+    "habilidades": [
+      "H14",
+      "H16"
+    ],
+    "competencias": [
+      "C4",
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Interpretar a cidade a partir da posição de quem narra. Não tratar ficção como reportagem.",
+    "ambiguidades": [
+      "Não tratar ficção como reportagem"
+    ],
+    "autores": [
+      "Ferréz"
+    ],
+    "obras": [
+      "Capão Pecado"
+    ],
+    "interdisciplinaridade": [
+      "Sociologia — examinar circulação e reconhecimento"
+    ],
+    "buscas": [
+      "Cidade, periferia e autoria ENEM análise de texto",
+      "Ferréz Capão Pecado território"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como interpretar a cidade a partir da posição de quem narra. Justificar com duas marcas formais e afastar uma leitura concorrente. Não tratar ficção como reportagem.",
+    "reutilizacao": [
+      "geografia-video-6a393539365943367a6a6f"
+    ]
+  },
+  {
+    "id": "literatura-auto",
+    "nome": "Autoficção e memória familiar",
+    "disciplina": "literatura",
+    "ordem": 69,
+    "eixo": {
+      "id": "literatura-eixo-contemporanea",
+      "nome": "Literatura contemporânea",
+      "disciplina": "literatura"
+    },
+    "requisitos": [
+      "literatura-memoria"
+    ],
+    "escopo": "Examinar a instabilidade entre memória e ficção a partir de arquivo, invenção, pacto.",
+    "objetivo": "Examinar a instabilidade entre memória e ficção",
+    "conceitos": [
+      "arquivo",
+      "invenção",
+      "pacto"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-8"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 8"
+    },
+    "habilidades": [
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Examinar a instabilidade entre memória e ficção. Coincidência nominal não decide o gênero.",
+    "ambiguidades": [
+      "Coincidência nominal não decide o gênero"
+    ],
+    "autores": [
+      "Julián Fuks"
+    ],
+    "obras": [
+      "A resistência"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Autoficção e memória familiar ENEM análise de texto",
+      "Julián Fuks A resistência arquivo"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como examinar a instabilidade entre memória e ficção. Justificar com duas marcas formais e afastar uma leitura concorrente. Coincidência nominal não decide o gênero.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-digital",
+    "nome": "Microficção e hiperficção",
+    "disciplina": "literatura",
+    "ordem": 70,
+    "eixo": {
+      "id": "literatura-eixo-contemporanea",
+      "nome": "Literatura contemporânea",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar ordem de leitura em rede e brevidade impressa a partir de hiperlink, percurso, concisão.",
+    "objetivo": "Comparar ordem de leitura em rede e brevidade impressa",
+    "conceitos": [
+      "hiperlink",
+      "percurso",
+      "concisão"
+    ],
+    "objetos": [
+      "enem-2026-lc-8-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 3"
+    },
+    "habilidades": [
+      "H29",
+      "H16"
+    ],
+    "competencias": [
+      "C5",
+      "C9"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar ordem de leitura em rede e brevidade impressa. Digitalização não implica hiperficção.",
+    "ambiguidades": [
+      "Digitalização não implica hiperficção"
+    ],
+    "autores": [
+      "Marina Colasanti"
+    ],
+    "obras": [
+      "Contos de amor rasgados"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Microficção e hiperficção ENEM análise de texto",
+      "Marina Colasanti Contos de amor rasgados hiperlink"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar ordem de leitura em rede e brevidade impressa. Justificar com duas marcas formais e afastar uma leitura concorrente. Digitalização não implica hiperficção.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-negra",
+    "nome": "Autoria negra e revisão do cânone",
+    "disciplina": "literatura",
+    "ordem": 71,
+    "eixo": {
+      "id": "literatura-eixo-vozes",
+      "nome": "Autoria, memória e pertencimento",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar reivindicação de voz e representação por terceiros a partir de sátira, resistência, escravidão.",
+    "objetivo": "Comparar reivindicação de voz e representação por terceiros",
+    "conceitos": [
+      "sátira",
+      "resistência",
+      "escravidão"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 2"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar reivindicação de voz e representação por terceiros. Reconhecer também o trabalho formal.",
+    "ambiguidades": [
+      "Reconhecer também o trabalho formal"
+    ],
+    "autores": [
+      "Luís Gama"
+    ],
+    "obras": [
+      "Primeiras trovas burlescas de Getulino"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Autoria negra e revisão do cânone ENEM análise de texto",
+      "Luís Gama Primeiras trovas burlescas de Getulino sátira"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar reivindicação de voz e representação por terceiros. Justificar com duas marcas formais e afastar uma leitura concorrente. Reconhecer também o trabalho formal.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-escrevivencia",
+    "nome": "Escrevivência e experiência coletiva",
+    "disciplina": "literatura",
+    "ordem": 72,
+    "eixo": {
+      "id": "literatura-eixo-vozes",
+      "nome": "Autoria, memória e pertencimento",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Relacionar experiência individual e construção coletiva em Evaristo a partir de ancestralidade, memória, voz.",
+    "objetivo": "Relacionar experiência individual e construção coletiva em Evaristo",
+    "conceitos": [
+      "ancestralidade",
+      "memória",
+      "voz"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 1"
+    },
+    "habilidades": [
+      "H15",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Relacionar experiência individual e construção coletiva em Evaristo. Não universalizar a categoria a toda autoria negra.",
+    "ambiguidades": [
+      "Não universalizar a categoria a toda autoria negra"
+    ],
+    "autores": [
+      "Conceição Evaristo"
+    ],
+    "obras": [
+      "Ponciá Vicêncio"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Escrevivência e experiência coletiva ENEM análise de texto",
+      "Conceição Evaristo Ponciá Vicêncio ancestralidade"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como relacionar experiência individual e construção coletiva em Evaristo. Justificar com duas marcas formais e afastar uma leitura concorrente. Não universalizar a categoria a toda autoria negra.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-mulheres",
+    "nome": "Autoria feminina e circulação",
+    "disciplina": "literatura",
+    "ordem": 73,
+    "eixo": {
+      "id": "literatura-eixo-vozes",
+      "nome": "Autoria, memória e pertencimento",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar barreiras de publicação e estratégias de voz desde o século XIX a partir de publicação, autonomia, gênero.",
+    "objetivo": "Comparar barreiras de publicação e estratégias de voz desde o século XIX",
+    "conceitos": [
+      "publicação",
+      "autonomia",
+      "gênero"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 3"
+    },
+    "habilidades": [
+      "H17",
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar barreiras de publicação e estratégias de voz desde o século XIX. Narradora não equivale à autora.",
+    "ambiguidades": [
+      "Narradora não equivale à autora"
+    ],
+    "autores": [
+      "Maria Firmina dos Reis"
+    ],
+    "obras": [
+      "Úrsula"
+    ],
+    "interdisciplinaridade": [
+      "Sociologia — examinar circulação e reconhecimento"
+    ],
+    "buscas": [
+      "Autoria feminina e circulação ENEM análise de texto",
+      "Maria Firmina dos Reis Úrsula publicação"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar barreiras de publicação e estratégias de voz desde o século XIX. Justificar com duas marcas formais e afastar uma leitura concorrente. Narradora não equivale à autora.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-indigena",
+    "nome": "Autoria indígena e território",
+    "disciplina": "literatura",
+    "ordem": 74,
+    "eixo": {
+      "id": "literatura-eixo-vozes",
+      "nome": "Autoria, memória e pertencimento",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Contrastar perspectiva de pertencimento e representação externa a partir de memória coletiva, ancestralidade, oralidade.",
+    "objetivo": "Contrastar perspectiva de pertencimento e representação externa",
+    "conceitos": [
+      "memória coletiva",
+      "ancestralidade",
+      "oralidade"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 6"
+    },
+    "habilidades": [
+      "H14",
+      "H16"
+    ],
+    "competencias": [
+      "C4",
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Contrastar perspectiva de pertencimento e representação externa. Distinguir povos, idiomas e trajetórias.",
+    "ambiguidades": [
+      "Distinguir povos, idiomas e trajetórias"
+    ],
+    "autores": [
+      "Daniel Munduruku"
+    ],
+    "obras": [
+      "Histórias de índio"
+    ],
+    "interdisciplinaridade": [
+      "Sociologia — examinar circulação e reconhecimento"
+    ],
+    "buscas": [
+      "Autoria indígena e território ENEM análise de texto",
+      "Daniel Munduruku Histórias de índio memória coletiva"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como contrastar perspectiva de pertencimento e representação externa. Justificar com duas marcas formais e afastar uma leitura concorrente. Distinguir povos, idiomas e trajetórias.",
+    "reutilizacao": [
+      "sociologia-video-624a696455557630424134"
+    ]
+  },
+  {
+    "id": "literatura-africa",
+    "nome": "Literaturas africanas em português",
+    "disciplina": "literatura",
+    "ordem": 75,
+    "eixo": {
+      "id": "literatura-eixo-vozes",
+      "nome": "Autoria, memória e pertencimento",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar invenção verbal e memória da guerra em contextos nacionais distintos a partir de colonialismo, independências, hibridismo.",
+    "objetivo": "Comparar invenção verbal e memória da guerra em contextos nacionais distintos",
+    "conceitos": [
+      "colonialismo",
+      "independências",
+      "hibridismo"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-4"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 4, segmento 4"
+    },
+    "habilidades": [
+      "H15"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "complementar",
+    "justificativa": "Contraste opcional com a tradição brasileira. Comparar invenção verbal e memória da guerra em contextos nacionais distintos. Não homogeneizar países africanos.",
+    "ambiguidades": [
+      "Não homogeneizar países africanos"
+    ],
+    "autores": [
+      "Mia Couto"
+    ],
+    "obras": [
+      "Terra sonâmbula"
+    ],
+    "interdisciplinaridade": [
+      "História — situar a forma no período de produção"
+    ],
+    "buscas": [
+      "Literaturas africanas em português ENEM análise de texto",
+      "Mia Couto Terra sonâmbula colonialismo"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar invenção verbal e memória da guerra em contextos nacionais distintos. Justificar com duas marcas formais e afastar uma leitura concorrente. Não homogeneizar países africanos.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-oral",
+    "nome": "Narrativas orais e transmissão",
+    "disciplina": "literatura",
+    "ordem": 76,
+    "eixo": {
+      "id": "literatura-eixo-artes",
+      "nome": "Oralidade e outras artes",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Interpretar mudanças de uma narrativa entre versões a partir de mito, lenda, performance.",
+    "objetivo": "Interpretar mudanças de uma narrativa entre versões",
+    "conceitos": [
+      "mito",
+      "lenda",
+      "performance"
+    ],
+    "objetos": [
+      "enem-2026-lc-1-2"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 1, segmento 2"
+    },
+    "habilidades": [
+      "H23",
+      "H16"
+    ],
+    "competencias": [
+      "C5",
+      "C7"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Interpretar mudanças de uma narrativa entre versões. Variação não é corrupção do original.",
+    "ambiguidades": [
+      "Variação não é corrupção do original"
+    ],
+    "autores": [
+      "Daniel Munduruku"
+    ],
+    "obras": [
+      "Histórias de índio"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Narrativas orais e transmissão ENEM análise de texto",
+      "Daniel Munduruku Histórias de índio mito"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como interpretar mudanças de uma narrativa entre versões. Justificar com duas marcas formais e afastar uma leitura concorrente. Variação não é corrupção do original.",
+    "reutilizacao": [
+      "leitura-historia-iphan-imaterial"
+    ]
+  },
+  {
+    "id": "literatura-cordel",
+    "nome": "Cordel, repente e cantoria",
+    "disciplina": "literatura",
+    "ordem": 77,
+    "eixo": {
+      "id": "literatura-eixo-artes",
+      "nome": "Oralidade e outras artes",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Distinguir circulação impressa e desafio oral por marcas compositivas a partir de folheto, improviso, ritmo.",
+    "objetivo": "Distinguir circulação impressa e desafio oral por marcas compositivas",
+    "conceitos": [
+      "folheto",
+      "improviso",
+      "ritmo"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-6"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 6"
+    },
+    "habilidades": [
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Distinguir circulação impressa e desafio oral por marcas compositivas. Nem todo verso popular é cordel.",
+    "ambiguidades": [
+      "Nem todo verso popular é cordel"
+    ],
+    "autores": [
+      "Leandro Gomes de Barros"
+    ],
+    "obras": [
+      "O cachorro dos mortos"
+    ],
+    "interdisciplinaridade": [
+      "Português — distinguir procedimento linguístico e efeito estético"
+    ],
+    "buscas": [
+      "Cordel, repente e cantoria ENEM análise de texto",
+      "Leandro Gomes de Barros O cachorro dos mortos folheto"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como distinguir circulação impressa e desafio oral por marcas compositivas. Justificar com duas marcas formais e afastar uma leitura concorrente. Nem todo verso popular é cordel.",
+    "reutilizacao": [
+      "historia-video-5875426b74436370693834"
+    ]
+  },
+  {
+    "id": "literatura-slam",
+    "nome": "Poesia falada, corpo e movimento",
+    "disciplina": "literatura",
+    "ordem": 78,
+    "eixo": {
+      "id": "literatura-eixo-artes",
+      "nome": "Oralidade e outras artes",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar o ritmo verbal à organização corporal em uma transposição para dança a partir de slam, gesto, coreografia.",
+    "objetivo": "Comparar o ritmo verbal à organização corporal em uma transposição para dança",
+    "conceitos": [
+      "slam",
+      "gesto",
+      "coreografia"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-4"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 4"
+    },
+    "habilidades": [
+      "H13",
+      "H16"
+    ],
+    "competencias": [
+      "C4",
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Comparar o ritmo verbal à organização corporal em uma transposição para dança. Slam não é sinônimo de dança.",
+    "ambiguidades": [
+      "Slam não é sinônimo de dança"
+    ],
+    "autores": [
+      "Mel Duarte"
+    ],
+    "obras": [
+      "Negra nua crua"
+    ],
+    "interdisciplinaridade": [
+      "Artes — comparar meios expressivos"
+    ],
+    "buscas": [
+      "Poesia falada, corpo e movimento ENEM análise de texto",
+      "Mel Duarte Negra nua crua slam"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar o ritmo verbal à organização corporal em uma transposição para dança. Justificar com duas marcas formais e afastar uma leitura concorrente. Slam não é sinônimo de dança.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-cancao",
+    "nome": "Canção e poema",
+    "disciplina": "literatura",
+    "ordem": 79,
+    "eixo": {
+      "id": "literatura-eixo-artes",
+      "nome": "Oralidade e outras artes",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Examinar como a interpretação musical reorganiza a voz poética a partir de melodia, entonação, refrão.",
+    "objetivo": "Examinar como a interpretação musical reorganiza a voz poética",
+    "conceitos": [
+      "melodia",
+      "entonação",
+      "refrão"
+    ],
+    "objetos": [
+      "enem-2026-lc-3-3"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 14, Anexo 1, grupo 3, segmento 3"
+    },
+    "habilidades": [
+      "H13",
+      "H16"
+    ],
+    "competencias": [
+      "C4",
+      "C5"
+    ],
+    "tratamento": "desdobramento",
+    "justificativa": "Examinar como a interpretação musical reorganiza a voz poética. Não separar letra e execução sem justificar.",
+    "ambiguidades": [
+      "Não separar letra e execução sem justificar"
+    ],
+    "autores": [
+      "João Cabral de Melo Neto"
+    ],
+    "obras": [
+      "Morte e vida severina"
+    ],
+    "interdisciplinaridade": [
+      "Artes — comparar meios expressivos"
+    ],
+    "buscas": [
+      "Canção e poema ENEM análise de texto",
+      "João Cabral de Melo Neto Morte e vida severina melodia"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como examinar como a interpretação musical reorganiza a voz poética. Justificar com duas marcas formais e afastar uma leitura concorrente. Não separar letra e execução sem justificar.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-adaptacao",
+    "nome": "Adaptação e tradução entre linguagens",
+    "disciplina": "literatura",
+    "ordem": 80,
+    "eixo": {
+      "id": "literatura-eixo-artes",
+      "nome": "Oralidade e outras artes",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Comparar focalização verbal e enquadramento de uma cena adaptada a partir de cinema, quadrinhos, pintura, fotografia.",
+    "objetivo": "Comparar focalização verbal e enquadramento de uma cena adaptada",
+    "conceitos": [
+      "cinema",
+      "quadrinhos",
+      "pintura",
+      "fotografia"
+    ],
+    "objetos": [
+      "enem-2026-lc-4-9"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 4, segmento 9"
+    },
+    "habilidades": [
+      "H16"
+    ],
+    "competencias": [
+      "C5"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "Comparar focalização verbal e enquadramento de uma cena adaptada. Fidelidade literal não mede o efeito estético.",
+    "ambiguidades": [
+      "Fidelidade literal não mede o efeito estético"
+    ],
+    "autores": [
+      "Graciliano Ramos"
+    ],
+    "obras": [
+      "Vidas secas"
+    ],
+    "interdisciplinaridade": [
+      "Artes — comparar meios expressivos"
+    ],
+    "buscas": [
+      "Adaptação e tradução entre linguagens ENEM análise de texto",
+      "Graciliano Ramos Vidas secas cinema"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como comparar focalização verbal e enquadramento de uma cena adaptada. Justificar com duas marcas formais e afastar uma leitura concorrente. Fidelidade literal não mede o efeito estético.",
+    "reutilizacao": []
+  },
+  {
+    "id": "literatura-massa",
+    "nome": "Literatura, publicidade e cultura de massa",
+    "disciplina": "literatura",
+    "ordem": 81,
+    "eixo": {
+      "id": "literatura-eixo-artes",
+      "nome": "Oralidade e outras artes",
+      "disciplina": "literatura"
+    },
+    "requisitos": [],
+    "escopo": "Analisar como a circulação comercial transforma a leitura da obra a partir de suporte, serialização, consumo.",
+    "objetivo": "Analisar como a circulação comercial transforma a leitura da obra",
+    "conceitos": [
+      "suporte",
+      "serialização",
+      "consumo"
+    ],
+    "objetos": [
+      "enem-2026-lc-8-1"
+    ],
+    "fonte": {
+      "documento": "enem-2026-matriz",
+      "localizador": "PDF p. 15, Anexo 1, grupo 8, segmento 1"
+    },
+    "habilidades": [
+      "H29",
+      "H16"
+    ],
+    "competencias": [
+      "C5",
+      "C9"
+    ],
+    "tratamento": "explicito",
+    "justificativa": "Analisar como a circulação comercial transforma a leitura da obra. Popularidade não define qualidade.",
+    "ambiguidades": [
+      "Popularidade não define qualidade"
+    ],
+    "autores": [
+      "José de Alencar"
+    ],
+    "obras": [
+      "Senhora"
+    ],
+    "interdisciplinaridade": [
+      "Sociologia — examinar circulação e reconhecimento"
+    ],
+    "buscas": [
+      "Literatura, publicidade e cultura de massa ENEM análise de texto",
+      "José de Alencar Senhora suporte"
+    ],
+    "suficiencia": "Demonstrar em passagem identificada como analisar como a circulação comercial transforma a leitura da obra. Justificar com duas marcas formais e afastar uma leitura concorrente. Popularidade não define qualidade.",
+    "reutilizacao": [
+      "filosofia-video-4b3664774c53574c387341"
+    ]
+  }
+]
