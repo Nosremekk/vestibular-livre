@@ -138,3 +138,7 @@ Nas [decisões de Português](../research/enem/16c-decisoes.json), avaliar cada 
 ### Literatura
 
 Para a 17B usar os esquemas separados de [aulas](../research/enem/17a-candidatas.schema.json) e [leituras](../research/enem/17a-leituras.schema.json). Exigir que o exemplo explique como um recurso produz sentido. Distinguir análise de resumo de enredo. Antes de sugerir leitura, registrar o acesso e as condições da edição, inclusive tradução e paratextos.
+
+## Literatura
+
+Conferir o recorte de cada associação. Uma resolução de Português pode mostrar um procedimento sem ensinar a análise da obra. Para leituras, distinguir obra, excerto, introdução e crítica, identificar a edição e limitar a indicação ao trecho acessível. A resposta HTTP não comprova acesso integral. Consultar as [decisões por vínculo](../research/enem/17c-decisoes.json) e os [limites de reutilização](../research/enem/17c-reuso.md).

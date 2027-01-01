@@ -167,3 +167,5 @@ Para o ENEM do primeiro dia, as posições 1 a 5 exigem o campo `idioma` e sufix
 ### Pesquisa de Literatura
 
 Os arquivos 17A ficam fora do catálogo público. Em [tópicos](../research/enem/17a-topicos.json), objetos de complementos indicam afinidade, sem gerar associação de programa. Em [questões](../research/enem/17a-questoes.json), estado e principal são herdados da 16D. Usar papelLiteratura e propostaLiteratura para a fila de revisão, sem tratar esses campos como elegibilidade.
+
+A [decisão 17D](../research/enem/17d-questoes.json) registra o resultado da fila. A classificação pública continua no registro único da questão. O tipo livro aparece com as leituras, inclusive quando o tópico também tem vídeos.

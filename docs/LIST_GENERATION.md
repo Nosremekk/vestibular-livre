@@ -120,3 +120,5 @@ O pacote assinado atual suporta até 8 MiB comprimidos, 32 MiB expandidos, 4 MiB
 ## Português
 
 As oito listas usam 64 IDs distintos. O filtro TypeScript aceita uma opção de idioma por seleção e conserva o núcleo comum. Sem opção, exclui as duas variantes estrangeiras. Enquanto aguardam currículo, ambas ficam fora da prática. Antes da futura liberação, expor a escolha na interface e no gerador Python e imprimir o idioma junto ao número.
+
+As [cinco listas de Literatura](../research/enem/17e-listas.md) incluem questões compartilhadas. Na seleção manual, habilitar “Incluir tópicos secundários” em Mais filtros para alcançar esses itens. O gabarito acompanha a ordem da seleção e cada ID entra uma vez.
