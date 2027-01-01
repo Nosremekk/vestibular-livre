@@ -4665,17 +4665,17 @@
   },
   {
     "tipo": "artigo",
-    "url": "https://masp.org.br/acervo/obra/retirantes?author=2026",
+    "url": "https://masp.org.br/acervo/obra/retirantes",
     "titulo": "Retirantes — texto de acervo",
-    "material": "artes-artigo-60811f8051d16b4ff6",
+    "material": "artes-obra-8700a0a0209cae5a8a",
     "http": "200",
-    "decisao": "selecionada",
+    "decisao": "rejeitada",
     "associacoes": [
       {
         "topico": "artes-social",
         "prioridade": "complementar",
-        "decisao": "selecionada",
-        "motivo": "Texto de acervo sobre Retirantes e representação da pobreza; comparar com prosa de 1930. Recorte de apoio, sem substituir a explicação."
+        "decisao": "rejeitada",
+        "motivo": "Texto de acervo sobre Retirantes e representação da pobreza; comparar com prosa de 1930. Associação já contemplada pela mesma publicação."
       }
     ]
   },
@@ -4789,17 +4789,17 @@
   },
   {
     "tipo": "artigo",
-    "url": "https://www.labiennale.org/en/art/2024/nucleo-contemporaneo/mahku-movimento-dos-artistas-huni-kuin?trk=article-ssr-frontend-pulse_little-text-block",
+    "url": "https://www.labiennale.org/en/art/2024/nucleo-contemporaneo/mahku-movimento-dos-artistas-huni-kuin",
     "titulo": "Biennale Arte 2024 | MAHKU (Movimento dos Artistas Huni Kuin)",
-    "material": "artes-artigo-c56cec63308f660b38",
+    "material": "artes-obra-4c11f36962fe43a2b0",
     "http": "200",
-    "decisao": "selecionada",
+    "decisao": "rejeitada",
     "associacoes": [
       {
         "topico": "artes-autoria",
         "prioridade": "complementar",
-        "decisao": "selecionada",
-        "motivo": "Texto em inglês sobre MAHKU e a narrativa Huni Kuin do mural de 2024; leitura de apoio. Recorte de apoio, sem substituir a explicação."
+        "decisao": "rejeitada",
+        "motivo": "Texto em inglês sobre MAHKU e a narrativa Huni Kuin do mural de 2024; leitura de apoio. Associação já contemplada pela mesma publicação."
       }
     ]
   },

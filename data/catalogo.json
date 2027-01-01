@@ -72339,26 +72339,6 @@
       ]
     },
     {
-      "id": "artes-artigo-60811f8051d16b4ff6",
-      "nome": "Retirantes — texto de acervo",
-      "autor": "MASP",
-      "tipo": "artigo",
-      "endereco": "https://masp.org.br/acervo/obra/retirantes?author=2026",
-      "direitos": "Somente referência externa. Sem autorização presumida de reprodução.",
-      "verificacao": {
-        "data": "2027-01-01",
-        "publicacao": "confirmada",
-        "metodo": "descricao"
-      },
-      "associacoes": [
-        {
-          "topico": "artes-social",
-          "prioridade": "complementar",
-          "justificativa": "Texto de acervo sobre Retirantes e representação da pobreza; comparar com prosa de 1930. Recorte de apoio, sem substituir a explicação."
-        }
-      ]
-    },
-    {
       "id": "artes-artigo-c82f9f8885843ebdac",
       "nome": "Objeto ativo — texto de acervo",
       "autor": "MASP",
@@ -72395,26 +72375,6 @@
           "topico": "artes-indigena",
           "prioridade": "complementar",
           "justificativa": "Categorias do acervo etnográfico e diversidade de povos; não atribuir uma função comum a todos. Recorte de apoio, sem substituir a explicação."
-        }
-      ]
-    },
-    {
-      "id": "artes-artigo-c56cec63308f660b38",
-      "nome": "Biennale Arte 2024 | MAHKU (Movimento dos Artistas Huni Kuin)",
-      "autor": "La Biennale di Venezia",
-      "tipo": "artigo",
-      "endereco": "https://www.labiennale.org/en/art/2024/nucleo-contemporaneo/mahku-movimento-dos-artistas-huni-kuin?trk=article-ssr-frontend-pulse_little-text-block",
-      "direitos": "Somente referência externa. Sem autorização presumida de reprodução.",
-      "verificacao": {
-        "data": "2027-01-01",
-        "publicacao": "confirmada",
-        "metodo": "descricao"
-      },
-      "associacoes": [
-        {
-          "topico": "artes-autoria",
-          "prioridade": "complementar",
-          "justificativa": "Texto em inglês sobre MAHKU e a narrativa Huni Kuin do mural de 2024; leitura de apoio. Recorte de apoio, sem substituir a explicação."
         }
       ]
     },
@@ -99496,6 +99456,51 @@
         "enem-2026-regular-dia1-azul-20",
         "enem-2026-regular-dia1-azul-25",
         "enem-2026-regular-dia1-azul-29"
+      ]
+    },
+    {
+      "id": "artes-forma",
+      "nome": "Artes — Forma, espaço e experimentação",
+      "disciplina": "artes",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-38",
+        "enem-2022-regular-dia1-azul-39",
+        "enem-2022-regular-dia1-azul-44",
+        "enem-2024-regular-dia1-azul-25",
+        "enem-2024-regular-dia1-azul-36",
+        "enem-2024-regular-dia1-azul-43",
+        "enem-2026-regular-dia1-azul-7",
+        "enem-2026-regular-dia1-azul-24"
+      ]
+    },
+    {
+      "id": "artes-cultura",
+      "nome": "Artes — Memória, autoria e representação",
+      "disciplina": "artes",
+      "questoes": [
+        "enem-2023-regular-dia1-azul-33",
+        "enem-2024-regular-dia1-azul-16",
+        "enem-2024-regular-dia1-azul-21",
+        "enem-2025-regular-dia1-azul-15",
+        "enem-2025-regular-dia1-azul-23",
+        "enem-2025-regular-dia1-azul-41",
+        "enem-2026-regular-dia1-azul-27",
+        "enem-2026-regular-dia1-azul-37"
+      ]
+    },
+    {
+      "id": "artes-praticas",
+      "nome": "Artes — Música, dança e práticas culturais",
+      "disciplina": "artes",
+      "questoes": [
+        "enem-2022-regular-dia1-azul-45",
+        "enem-2023-regular-dia1-azul-32",
+        "enem-2023-regular-dia1-azul-34",
+        "enem-2023-regular-dia1-azul-36",
+        "enem-2023-regular-dia1-azul-38",
+        "enem-2024-regular-dia1-azul-8",
+        "enem-2025-regular-dia1-azul-22",
+        "enem-2026-regular-dia1-azul-6"
       ]
     }
   ],

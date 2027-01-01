@@ -22,7 +22,7 @@ test('Artes mapeia 14 unidades sem duplicar a área ou contar complementos', () 
   }
 })
 
-test('Roteiro de Artes tem rotas próprias e não habilita prática nem materiais', () => {
+test('Roteiro de Artes tem rotas próprias e materiais associados', () => {
   const enem = exames.find(e => e.id === 'enem')!
   const itens = enem.disciplinas.find(d => d.id === 'artes')!.itens
   assert.equal(itens.length, 70)
@@ -35,7 +35,51 @@ test('Roteiro de Artes tem rotas próprias e não habilita prática nem materiai
     assert.equal(t.eixo, r.eixo.id)
     assert.deepEqual(t.requisitos.map(x => x.topico), r.requisitos)
     assert.ok(r.requisitos.every(id => itens.slice(0, i).some(x => x.id === id)))
-    assert.deepEqual(materiaisDoTopico(catalogo, t.id), [])
+    assert.ok(materiaisDoTopico(catalogo, t.id).length)
   }
-  assert.ok(!montarBanco(catalogo).disciplinas.some(d => d.id === 'artes'))
+  assert.ok(montarBanco(catalogo).disciplinas.some(d => d.id === 'artes'))
+})
+
+import { filtrar } from '../src/lib/listas.ts'
+import decisoes from '../research/enem/18c-decisoes.json' with { type: 'json' }
+import aulas from '../research/enem/18b-candidatas-artes.json' with { type: 'json' }
+import obras from '../research/enem/18b-obras-artes.json' with { type: 'json' }
+import leituras from '../research/enem/18b-leituras-artes.json' with { type: 'json' }
+import registros from '../research/enem/18b-audiovisuais-artes.json' with { type: 'json' }
+
+test('Artes reconcilia as quatro pesquisas com cada associação pública', () => {
+  const fontes = [...aulas, ...obras, ...leituras, ...registros]
+  assert.equal(decisoes.length, fontes.length)
+  const aceitos = new Set<string>()
+  for (const [i, d] of decisoes.entries()) {
+    const x = fontes[i]
+    const url = new URL(x.urlOficial)
+    if (['masp.org.br', 'www.labiennale.org'].includes(url.hostname)) url.search = ''
+    assert.equal(d.url, url.href)
+    assert.deepEqual(d.associacoes.map(a => a.topico), x.associacoes.map(a => a.topico))
+    for (const a of d.associacoes) {
+      assert.ok(a.motivo.trim())
+      if (!['selecionada', 'reutilizada'].includes(a.decisao)) continue
+      const m = catalogo.materiais.find(m => m.id === d.material)!
+      assert.equal(m.endereco, d.url)
+      assert.equal(m.associacoes.find(v => v.topico === a.topico)?.prioridade, a.prioridade)
+      if (m.plataforma === 'YouTube') assert.equal(m.verificacao.reproducao, 'pendente')
+      aceitos.add(m.id + '/' + a.topico)
+    }
+  }
+  const reais = catalogo.materiais.flatMap(m => m.associacoes
+    .filter(a => a.topico.startsWith('artes-')).map(a => m.id + '/' + a.topico))
+  assert.equal(reais.length, 361)
+  assert.deepEqual(new Set(reais), aceitos)
+})
+
+test('Artes preserva os focos de Português e distribui os 24 principais sem repetição', () => {
+  const b = montarBanco(catalogo)
+  const principais = filtrar(b, { disciplinas: ['artes'] })
+  assert.equal(principais.length, 24)
+  assert.equal(filtrar(b, { disciplinas: ['artes'], secundarios: true }).length, 26)
+  assert.equal(filtrar(b, { disciplinas: ['artes', 'portugues', 'literatura'], secundarios: true }).length, 178)
+  const listas = b.listas.filter(l => l.disciplina === 'artes')
+  assert.deepEqual(listas.map(l => l.questoes.length), [8, 8, 8])
+  assert.deepEqual(new Set(listas.flatMap(l => l.questoes)), new Set(principais.map(i => i.id)))
 })

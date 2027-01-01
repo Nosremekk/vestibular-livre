@@ -43,7 +43,7 @@ test('reconcilia cada decisão com a publicação, o destino e o capítulo efeti
     if (retomada) {
       assert.equal(d.decisao, 'rejeitada')
       assert.ok(aulas[0].id.startsWith('sociologia-video-'))
-      assert.ok(aulas[0].associacoes.every(a => a.topico.startsWith('sociologia-')))
+      assert.ok(aulas[0].associacoes.every(a => a.topico.startsWith('sociologia-') || (v.youtubeId === 'Mt4i4IfVzCw' && a.topico === 'artes-patrimonio')))
     }
     if (!aceitas.length) {
       assert.equal(d.material, null)

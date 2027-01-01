@@ -91,7 +91,7 @@ test('mantém as opções estrangeiras e seus gabaritos independentes', () => {
     assert.equal(q.numero, i.numero)
     assert.deepEqual(q.fonte, i.fonte)
     assert.ok(g.situacao === 'valida' && g.resposta === i.resposta)
-    assert.equal(banco.questoes.some(x => x.id === i.id), i.estado === 'classificada' || i.disciplinas[0] === 'literatura')
+    assert.equal(banco.questoes.some(x => x.id === i.id), i.estado === 'classificada' || i.disciplinas[0] === 'literatura' || i.disciplinas[0] === 'artes' || i.id === 'enem-2025-regular-dia1-azul-41')
   }
   const copia = structuredClone(catalogo)
   const ingles = copia.questoes.find(q => q.idioma === 'ingles')!
