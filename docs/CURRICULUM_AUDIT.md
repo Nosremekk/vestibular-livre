@@ -64,3 +64,7 @@ Para Literatura, revisar os 30 focos preliminares e os 23 cruzamentos com Portug
 ## Literatura
 
 Execute `python scripts/audit/enem_literatura.py caminho-da-matriz.pdf`. O script reutiliza a conferência das pp. 2–4 e 14–15, confronta a segmentação histórica de 16A, os tópicos, as obras, o reuso e a triagem de Linguagens. Para recalcular a união, contar IDs distintos de objetos com origem programa. A fonte de um complemento explica o recorte e não soma cobertura.
+
+## Artes
+
+Executar `python scripts/audit/enem_artes.py caminho-da-matriz.pdf` e `python scripts/audit/enem_linguagens.py pasta-dos-cadernos`. A [revisão de pertinência](../research/enem/18a-area.json) conserva a classificação original e distingue apoio de programa. Validar os quatro esquemas com a suíte Python e as dependências de teste em scripts/lists/requirements-test.txt.

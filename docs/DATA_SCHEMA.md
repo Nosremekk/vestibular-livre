@@ -169,3 +169,7 @@ Para o ENEM do primeiro dia, as posições 1 a 5 exigem o campo `idioma` e sufix
 Os arquivos 17A ficam fora do catálogo público. Em [tópicos](../research/enem/17a-topicos.json), objetos de complementos indicam afinidade, sem gerar associação de programa. Em [questões](../research/enem/17a-questoes.json), estado e principal são herdados da 16D. Usar papelLiteratura e propostaLiteratura para a fila de revisão, sem tratar esses campos como elegibilidade.
 
 A [decisão 17D](../research/enem/17d-questoes.json) registra o resultado da fila. A classificação pública continua no registro único da questão. O tipo livro aparece com as leituras, inclusive quando o tópico também tem vídeos.
+
+## Artes e pesquisa externa
+
+O campo opcional `objetivo` de tópico é uma frase exibida após o título. A rota continua derivada do ID. Metadados de pesquisa e permissões permanecem nos [inventários externos](../research/enem/artes-2026.md). As referências de autoria em 18A incluem povos e grupos. O campo cobertura da matriz 18A informa as disciplinas com vínculo de programa. Não somar vínculos para contar unidades.

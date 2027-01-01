@@ -142,3 +142,7 @@ Para a 17B usar os esquemas separados de [aulas](../research/enem/17a-candidatas
 ## Literatura
 
 Conferir o recorte de cada associação. Uma resolução de Português pode mostrar um procedimento sem ensinar a análise da obra. Para leituras, distinguir obra, excerto, introdução e crítica, identificar a edição e limitar a indicação ao trecho acessível. A resposta HTTP não comprova acesso integral. Consultar as [decisões por vínculo](../research/enem/17c-decisoes.json) e os [limites de reutilização](../research/enem/17c-reuso.md).
+
+## Artes
+
+Na [pesquisa em quatro frentes](../research/enem/artes-2026.md), separar criação, execução, registro e reprodução digital. Para cada camada, distinguir possibilidade de consulta, inclusão e redistribuição. Conservar limitações de uso e mediação da comunidade. Na dúvida, manter o vínculo em pesquisa.
