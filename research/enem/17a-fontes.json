@@ -1,0 +1,240 @@
+{
+  "consulta": "2027-01-01",
+  "consultas": [
+    {
+      "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/legislacao/enem/2026",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://mecnormas.mec.gov.br/pesquisa/detalhar/11900",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://download.inep.gov.br/download/enem/matriz_referencia.pdf",
+      "http": "503",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://mecnormas.mec.gov.br/pesquisa/detalhar/12113",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://mecnormas.mec.gov.br/pesquisa/detalhar/15620",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://mecnormas.mec.gov.br/pesquisa/detalhar/15959",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/outros-documentos",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2022_PV_impresso_D1_CD1.pdf",
+      "http": "503",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2022_GB_impresso_D1_CD1.pdf",
+      "http": "503",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2023_PV_impresso_D1_CD1.pdf",
+      "http": "503",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2023_GB_impresso_D1_CD1.pdf",
+      "http": "503",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_PV_impresso_D1_CD1.pdf",
+      "http": "503",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2024_GB_impresso_D1_CD1.pdf",
+      "http": "200",
+      "sha256Pdf": "673d3d060156d6ad610ecf96c3dd0b8c61f361e16c57860c4ca5b5fecc8be050"
+    },
+    {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_PV_impresso_D1_CD1.pdf",
+      "http": "200",
+      "sha256Pdf": "a0f19f878d4ef3ba94c3e0f5ef9e57c13fb046d4bb362f72651898b473ddb7c8"
+    },
+    {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2025_GB_impresso_D1_CD1.pdf",
+      "http": "200",
+      "sha256Pdf": "583ac1950cd1927c42c971c270f96c0e33816844084fd5866a13bf94d8e08a81"
+    },
+    {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2026_PV_impresso_D1_CD1.pdf",
+      "http": "200",
+      "sha256Pdf": "a3619d4d70cf62e47c07a5b53d3319de8b34d5766a90e0e690db5a2c2647d9ea"
+    },
+    {
+      "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2026_GB_impresso_D1_CD1.pdf",
+      "http": "200",
+      "sha256Pdf": "fa646f7a4ba5a43e1202f720572092b70d225eca420bed891153e93c3f6c887e"
+    },
+    {
+      "url": "https://bndigital.bn.gov.br/",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.bbm.usp.br/",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.dominiopublico.gov.br/",
+      "http": "403",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://machado.mec.gov.br/",
+      "http": "403",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.letras.ufmg.br/literafro/",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+      "http": "000",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.academia.org.br/academicos/machado-de-assis/biografia",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.brasiliana.usp.br/",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+      "http": "200",
+      "sha256Pdf": "4f540d5439df00f88e13363ecaff3d884b83d16c1ae6cedbe5c2c3aabbf288b6"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+      "http": "000",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1998/lei-9610-19-fevereiro-1998-365399-normaatualizada-pl.html",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.academia.org.br/academicos/machado-de-assis/bibliografia",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.bbm.usp.br/pt-br/",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.machadodeassis.org.br/",
+      "http": "503",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://machadodeassis.net/",
+      "http": "403",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.dominiopublico.gov.br/download/texto/bv00180a.pdf",
+      "http": "403",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.dominiopublico.gov.br/download/texto/bv00102a.pdf",
+      "http": "403",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.brasiliana.usp.br/simple-search?query=Dom+Casmurro",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://pt.wikisource.org/wiki/Dom_Casmurro",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.academia.org.br/academicos/machado-de-assis/textos-escolhidos",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.gov.br/bn/pt-br",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.bbm.usp.br/pt-br/",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.cervantesvirtual.com/obra/dom-casmurro--0/",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.brasiliana.usp.br/handle/bbm/4828",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.cervantesvirtual.com/obra-visor/dom-casmurro--0/html/",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.cervantesvirtual.com/obra/memorias-postumas-de-bras-cubas--0/",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.brasiliana.usp.br/simple-search?query=Inoc%C3%AAncia",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.brasiliana.usp.br/simple-search?query=Senhora",
+      "http": "200",
+      "sha256Pdf": null
+    },
+    {
+      "url": "https://www.brasiliana.usp.br/simple-search?query=Iracema",
+      "http": "200",
+      "sha256Pdf": null
+    }
+  ]
+}

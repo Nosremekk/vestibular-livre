@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Candidatas a leitura de Literatura por edição",
+  "type": "array",
+  "uniqueItems": true,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["titulo","autor","tipo","urlOficial","instituicao","edicao","tradutor","ano","dataPesquisa","evidenciaDocumental","acesso","direitosOriginal","direitosEdicao","associacoes"],
+    "properties": {
+      "titulo": {"$ref":"#/$defs/texto"},
+      "autor": {"$ref":"#/$defs/opcional"},
+      "instituicao": {"$ref":"#/$defs/texto"},
+      "tipo": {"enum":["obra","excerto","critica","introducao"]},
+      "urlOficial": {"type":"string","format":"uri","pattern":"^https?://"},
+      "edicao": {"$ref":"#/$defs/opcional"},
+      "tradutor": {"$ref":"#/$defs/opcional"},
+      "ano": {"type":["integer","null"]},
+      "dataPesquisa": {"type":"string","format":"date"},
+      "evidenciaDocumental": {"$ref":"#/$defs/texto"},
+      "acesso": {"enum":["integral-gratuito","parcial","restrito","pendente"]},
+      "direitosOriginal": {"$ref":"#/$defs/texto"},
+      "direitosEdicao": {"$ref":"#/$defs/texto"},
+      "associacoes": {
+        "type":"array","minItems":1,"uniqueItems":true,
+        "items":{
+          "type":"object","additionalProperties":false,
+          "required":["topico","escopo","localizador","prioridade"],
+          "properties":{
+            "topico":{"type":"string","pattern":"^literatura-[a-z0-9-]+$"},
+            "escopo":{"$ref":"#/$defs/texto"},
+            "localizador":{"$ref":"#/$defs/opcional"},
+            "prioridade":{"enum":["principal","alternativa","complementar"]}
+          }
+        }
+      }
+    }
+  },
+  "$defs":{
+    "texto":{"type":"string","pattern":"\\S"},
+    "opcional":{"anyOf":[{"type":"null"},{"$ref":"#/$defs/texto"}]}
+  }
+}
