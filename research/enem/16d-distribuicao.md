@@ -174,3 +174,6 @@ Conversação e turnos de fala | 1 | 0
 Entonação e transcrição da fala | 1 | 0
 Debate, exposição oral e podcast | 0 | 2
 
+## Verificação futura
+
+Ao retomar uma questão, buscar o ID no [inventário individual](16d-questoes.json) e abrir primeiro a página inicial do localizador. Manter a classificação secundária apenas quando ela mudar o raciocínio de resolução. Antes de associar uma obra a Literatura, explicitar que recurso estético ou relação com o contexto literário é necessário para distinguir as alternativas.
