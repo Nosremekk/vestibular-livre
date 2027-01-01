@@ -7,7 +7,7 @@
     "periodo": "1944",
     "tecnica": "óleo sobre tela",
     "contexto": "Migração e pobreza no Brasil",
-    "linguagem": "Vanguardas e arte brasileira moderna",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-social"
     ],
@@ -29,7 +29,7 @@
     "periodo": "2018",
     "tecnica": "retrato",
     "contexto": "Reparação de ausências no retrato oficial",
-    "linguagem": "Matrizes culturais e autoria",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-negra"
     ],
@@ -51,7 +51,7 @@
     "periodo": "2018",
     "tecnica": "retrato",
     "contexto": "Visibilidade de sujeitos negros na memória nacional",
-    "linguagem": "Matrizes culturais e autoria",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-negra"
     ],
@@ -73,7 +73,7 @@
     "periodo": "2017",
     "tecnica": "dança cênica",
     "contexto": "Reelaboração de referências afro-brasileiras",
-    "linguagem": "Dança e expressão corporal",
+    "linguagem": "Dança",
     "topicos": [
       "artes-ritual"
     ],
@@ -95,7 +95,7 @@
     "periodo": "1889",
     "tecnica": "pintura",
     "contexto": "Experimentação da paisagem no fim do século XIX",
-    "linguagem": "Imagens em perspectiva histórica",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-luz"
     ],
@@ -117,7 +117,7 @@
     "periodo": "1889",
     "tecnica": "pintura",
     "contexto": "Ritmo na paisagem pós-impressionista",
-    "linguagem": "Composição visual",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-linha"
     ],
@@ -139,7 +139,7 @@
     "periodo": "1907",
     "tecnica": "pintura",
     "contexto": "Fragmentação do corpo e apropriações europeias",
-    "linguagem": "Vanguardas e arte brasileira moderna",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-cubismo"
     ],
@@ -161,7 +161,7 @@
     "periodo": "1931",
     "tecnica": "pintura",
     "contexto": "Imagem onírica surrealista",
-    "linguagem": "Vanguardas e arte brasileira moderna",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-acaso"
     ],
@@ -183,7 +183,7 @@
     "periodo": "século XIX",
     "tecnica": "xilogravura",
     "contexto": "Circulação de estampas no Japão Edo",
-    "linguagem": "Técnicas e suportes",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-gravura"
     ],
@@ -205,7 +205,7 @@
     "periodo": "1642",
     "tecnica": "pintura",
     "contexto": "Retrato coletivo de uma milícia urbana",
-    "linguagem": "Composição visual",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-cor"
     ],
@@ -227,7 +227,7 @@
     "periodo": "1888",
     "tecnica": "pintura",
     "contexto": "Variações de amarelo em natureza-morta",
-    "linguagem": "Composição visual",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-cor"
     ],
@@ -249,7 +249,7 @@
     "periodo": "c. 1610–1614",
     "tecnica": "óleo sobre tela",
     "contexto": "Releitura maneirista de mito antigo",
-    "linguagem": "Imagens em perspectiva histórica",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-renascimento"
     ],
@@ -271,7 +271,7 @@
     "periodo": "1969",
     "tecnica": "volume no espaço",
     "contexto": "Minimalismo",
-    "linguagem": "Arte contemporânea e tecnologia",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-instalacao"
     ],
@@ -293,7 +293,7 @@
     "periodo": "1983",
     "tecnica": "instalação",
     "contexto": "Bienal de São Paulo e crítica institucional",
-    "linguagem": "Arte contemporânea e tecnologia",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-conceito"
     ],
@@ -315,7 +315,7 @@
     "periodo": "década de 1990",
     "tecnica": "prática musical",
     "contexto": "Reinvenção de tradições locais em rede",
-    "linguagem": "Música brasileira e circulação",
+    "linguagem": "Música",
     "topicos": [
       "artes-matrizes"
     ],
@@ -337,7 +337,7 @@
     "periodo": "contemporâneo",
     "tecnica": "execução instrumental",
     "contexto": "Encontro de repertórios na Paraíba",
-    "linguagem": "Escuta e organização musical",
+    "linguagem": "Música",
     "topicos": [
       "artes-arranjo"
     ],
@@ -359,7 +359,7 @@
     "periodo": "1919",
     "tecnica": "óleo sobre tela",
     "contexto": "Recepção política do expressionismo",
-    "linguagem": "Arte, poder e diversidade",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-censura"
     ],
@@ -381,7 +381,7 @@
     "periodo": "tradição viva",
     "tecnica": "dança e música",
     "contexto": "Memória coletiva e ressignificação da violência",
-    "linguagem": "Dança e expressão corporal",
+    "linguagem": "Dança",
     "topicos": [
       "artes-rodas"
     ],
@@ -403,7 +403,7 @@
     "periodo": "desde 2009",
     "tecnica": "rap",
     "contexto": "Criação indígena em Mato Grosso do Sul",
-    "linguagem": "Música brasileira e circulação",
+    "linguagem": "Música",
     "topicos": [
       "artes-rap"
     ],
@@ -425,7 +425,7 @@
     "periodo": "circulação histórica",
     "tecnica": "instrumento de cordas",
     "contexto": "Intercâmbio entre Portugal e Brasil",
-    "linguagem": "Música brasileira e circulação",
+    "linguagem": "Música",
     "topicos": [
       "artes-matrizes"
     ],
@@ -447,7 +447,7 @@
     "periodo": "sem data",
     "tecnica": "arte plumária",
     "contexto": "Adornos e cosmologia",
-    "linguagem": "Matrizes culturais e autoria",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-indigena"
     ],
@@ -469,7 +469,7 @@
     "periodo": "virada dos séculos XIX e XX, contexto",
     "tecnica": "óleo sobre tela",
     "contexto": "Experiências impressionistas no Brasil",
-    "linguagem": "Imagens em perspectiva histórica",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-luz"
     ],
@@ -491,7 +491,7 @@
     "periodo": "c. 1910–1911",
     "tecnica": "escultura em calcário",
     "contexto": "Comparação com escultura antiga",
-    "linguagem": "Técnicas e suportes",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-escultura"
     ],
@@ -513,7 +513,7 @@
     "periodo": "século XXI",
     "tecnica": "fotografia",
     "contexto": "Acaso e duração da exposição",
-    "linguagem": "Técnicas e suportes",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-foto"
     ],
@@ -535,7 +535,7 @@
     "periodo": "tradição viva",
     "tecnica": "madeira",
     "contexto": "Reinterpretação da matéria às margens do São Francisco",
-    "linguagem": "Matrizes culturais e autoria",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-popular"
     ],
@@ -557,7 +557,7 @@
     "periodo": "1999",
     "tecnica": "óleo, poliuretano, madeira e alumínio",
     "contexto": "Violência colonial inscrita no revestimento",
-    "linguagem": "Arte, poder e diversidade",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-censura"
     ],
@@ -579,7 +579,7 @@
     "periodo": "sem data",
     "tecnica": "madeira",
     "contexto": "Xingu, função simbólica e utilitária",
-    "linguagem": "Matrizes culturais e autoria",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-indigena"
     ],
@@ -601,7 +601,7 @@
     "periodo": "contemporâneo",
     "tecnica": "dança, foto de Mauro Kury",
     "contexto": "Diversidade corporal na criação",
-    "linguagem": "Dança e expressão corporal",
+    "linguagem": "Dança",
     "topicos": [
       "artes-plural"
     ],
@@ -623,7 +623,7 @@
     "periodo": "2011–2015",
     "tecnica": "impressão sobre cartelas metálicas",
     "contexto": "Deslocamento de objetos cotidianos",
-    "linguagem": "Arte contemporânea e tecnologia",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-conceito"
     ],
@@ -645,7 +645,7 @@
     "periodo": "1998",
     "tecnica": "litografia",
     "contexto": "Transição entre referência e abstração",
-    "linguagem": "Composição visual",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-abstracao"
     ],
@@ -667,7 +667,7 @@
     "periodo": "2024",
     "tecnica": "mural",
     "contexto": "Protagonismo indígena em circuito internacional",
-    "linguagem": "Matrizes culturais e autoria",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-autoria"
     ],
@@ -689,7 +689,7 @@
     "periodo": "1957",
     "tecnica": "óleo sobre tela",
     "contexto": "Infância e liberdade de movimento",
-    "linguagem": "Experiência e interpretação",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-comparar"
     ],
@@ -711,7 +711,7 @@
     "periodo": "1935",
     "tecnica": "óleo sobre tela",
     "contexto": "Brincadeira ao ar livre",
-    "linguagem": "Experiência e interpretação",
+    "linguagem": "Artes visuais",
     "topicos": [
       "artes-comparar"
     ],
@@ -720,6 +720,380 @@
     "url": "https://download.inep.gov.br/enem/provas_e_gabaritos/2026_PV_impresso_D1_CD1.pdf#page=15",
     "localizador": "enem-2026-regular-dia1-azul-37 p. 15",
     "verificacao": "referência na prova",
+    "acesso": "consulta externa",
+    "direitos": "Sem licença confirmada para reprodução",
+    "redistribuir": false,
+    "cuidado": "Manter créditos e distinguir registro e criação."
+  },
+  {
+    "id": "obra-8848bd49bced",
+    "autoria": "autor-0e275d84b476",
+    "nome": "Anita Malfatti",
+    "titulo": "A estudante",
+    "periodo": "1915–16",
+    "tecnica": "óleo sobre tela",
+    "contexto": "Retrato anterior à Semana de 1922",
+    "linguagem": "Artes visuais",
+    "topicos": [
+      "artes-expressao"
+    ],
+    "justificativa": "Distinguir usos expressivos de cor e distorção",
+    "fonte": "masp.org.br",
+    "url": "https://masp.org.br/acervo/obra/a-estudante",
+    "localizador": "Ficha da instituição",
+    "verificacao": "ficha consultada",
+    "acesso": "consulta externa",
+    "direitos": "Sem licença confirmada para reprodução",
+    "redistribuir": false,
+    "cuidado": "Manter créditos e distinguir registro e criação."
+  },
+  {
+    "id": "obra-dae3b839c1ab",
+    "autoria": "autor-7edd930e8556",
+    "nome": "Candido Portinari",
+    "titulo": "O lavrador de café",
+    "periodo": "1934",
+    "tecnica": "óleo sobre tela",
+    "contexto": "Trabalho rural e monumentalização da figura",
+    "linguagem": "Artes visuais",
+    "topicos": [
+      "artes-social"
+    ],
+    "justificativa": "Comparar a construção de sujeitos sociais na pintura e na prosa de 1930",
+    "fonte": "masp.org.br",
+    "url": "https://masp.org.br/acervo/obra/o-lavrador-de-cafe",
+    "localizador": "Ficha da instituição",
+    "verificacao": "ficha consultada",
+    "acesso": "consulta externa",
+    "direitos": "Sem licença confirmada para reprodução",
+    "redistribuir": false,
+    "cuidado": "Manter créditos e distinguir registro e criação."
+  },
+  {
+    "id": "obra-926dae3252f1",
+    "autoria": "autor-f4942ce7e6a2",
+    "nome": "Delfim Martins",
+    "titulo": "Café",
+    "periodo": "2001",
+    "tecnica": "processo cromógeno",
+    "contexto": "Registro fotográfico contemporâneo em contraste com pintura",
+    "linguagem": "Artes visuais",
+    "topicos": [
+      "artes-foto"
+    ],
+    "justificativa": "Detectar escolhas no registro documental",
+    "fonte": "masp.org.br",
+    "url": "https://masp.org.br/acervo/obra/cafe",
+    "localizador": "Ficha da instituição",
+    "verificacao": "ficha consultada",
+    "acesso": "consulta externa",
+    "direitos": "Sem licença confirmada para reprodução",
+    "redistribuir": false,
+    "cuidado": "Manter créditos e distinguir registro e criação."
+  },
+  {
+    "id": "obra-873344ce7e68",
+    "autoria": "autor-5ff006b8896d",
+    "nome": "Piero Sierra",
+    "titulo": "São Paulo",
+    "periodo": "1988",
+    "tecnica": "fotografia analógica",
+    "contexto": "Paisagem urbana nos anos 1980",
+    "linguagem": "Artes visuais",
+    "topicos": [
+      "artes-foto"
+    ],
+    "justificativa": "Detectar escolhas no registro documental",
+    "fonte": "masp.org.br",
+    "url": "https://masp.org.br/acervo/obra/sao-paulo",
+    "localizador": "Ficha da instituição",
+    "verificacao": "ficha consultada",
+    "acesso": "consulta externa",
+    "direitos": "Sem licença confirmada para reprodução",
+    "redistribuir": false,
+    "cuidado": "Manter créditos e distinguir registro e criação."
+  },
+  {
+    "id": "obra-33d79f9b4503",
+    "autoria": "autor-dd9c9c9ad6a0",
+    "nome": "Claude Monet",
+    "titulo": "A canoa sobre o Epte",
+    "periodo": "c. 1890",
+    "tecnica": "óleo sobre tela",
+    "contexto": "Impressionismo francês e reflexos na água",
+    "linguagem": "Artes visuais",
+    "topicos": [
+      "artes-luz"
+    ],
+    "justificativa": "Comparar impressão luminosa e reconstrução da paisagem pela cor",
+    "fonte": "masp.org.br",
+    "url": "https://masp.org.br/acervo/obra/a-canoa-sobre-o-epte",
+    "localizador": "Ficha da instituição",
+    "verificacao": "ficha consultada",
+    "acesso": "consulta externa",
+    "direitos": "Sem licença confirmada para reprodução",
+    "redistribuir": false,
+    "cuidado": "Manter créditos e distinguir registro e criação."
+  },
+  {
+    "id": "obra-a630dfa1b8bf",
+    "autoria": "autor-7edd930e8556",
+    "nome": "Candido Portinari",
+    "titulo": "A ressurreição de Lázaro",
+    "periodo": "1944",
+    "tecnica": "têmpera sobre tela",
+    "contexto": "Reinterpretação moderna de tema religioso",
+    "linguagem": "Artes visuais",
+    "topicos": [
+      "artes-pintura"
+    ],
+    "justificativa": "Inferir gestos a partir de traços, pinceladas e recortes",
+    "fonte": "masp.org.br",
+    "url": "https://masp.org.br/acervo/obra/a-ressurreicao-de-lazaro",
+    "localizador": "Ficha da instituição",
+    "verificacao": "ficha consultada",
+    "acesso": "consulta externa",
+    "direitos": "Sem licença confirmada para reprodução",
+    "redistribuir": false,
+    "cuidado": "Manter créditos e distinguir registro e criação."
+  },
+  {
+    "id": "obra-c6c876d92a75",
+    "autoria": "autor-c24378c8d267",
+    "nome": "Cildo Meireles",
+    "titulo": "Desvio para o Vermelho",
+    "periodo": "1967–84",
+    "tecnica": "instalação",
+    "contexto": "Imersão cromática e experiência espacial",
+    "linguagem": "Artes visuais",
+    "topicos": [
+      "artes-instalacao"
+    ],
+    "justificativa": "Relacionar percurso e escala à transformação do espaço",
+    "fonte": "www.inhotim.org.br",
+    "url": "https://www.inhotim.org.br/item-do-acervo/desvio-para-o-vermelho/",
+    "localizador": "Ficha da instituição",
+    "verificacao": "ficha consultada",
+    "acesso": "consulta externa",
+    "direitos": "Sem licença confirmada para reprodução",
+    "redistribuir": false,
+    "cuidado": "Manter créditos e distinguir registro e criação."
+  },
+  {
+    "id": "obra-c498d16710d0",
+    "autoria": "autor-b50cf791b028",
+    "nome": "Augusto Boal",
+    "titulo": "Teatro do Oprimido",
+    "periodo": "século XX em diante",
+    "tecnica": "práticas teatrais",
+    "contexto": "Intervenção pública nos conflitos encenados",
+    "linguagem": "Teatro",
+    "topicos": [
+      "artes-oprimido"
+    ],
+    "justificativa": "Reconhecer a intervenção do espectador no conflito encenado",
+    "fonte": "augustoboal.com.br",
+    "url": "https://augustoboal.com.br/",
+    "localizador": "Perfil do artista, localizar pelo título",
+    "verificacao": "perfil consultado",
+    "acesso": "consulta externa",
+    "direitos": "Sem licença confirmada para reprodução",
+    "redistribuir": false,
+    "cuidado": "Manter créditos e distinguir registro e criação."
+  },
+  {
+    "id": "obra-367f514ef597",
+    "autoria": "autor-b2959fcfd875",
+    "nome": "Pixinguinha",
+    "titulo": "Carinhoso, composição instrumental",
+    "periodo": "século XX",
+    "tecnica": "choro",
+    "contexto": "Circuitos do choro, distinguir letra posterior",
+    "linguagem": "Música",
+    "topicos": [
+      "artes-samba"
+    ],
+    "justificativa": "Comparar organização das rodas e funções instrumentais",
+    "fonte": "dicionariompb.com.br",
+    "url": "https://dicionariompb.com.br/artista/pixinguinha/",
+    "localizador": "Perfil do artista, localizar pelo título",
+    "verificacao": "perfil consultado",
+    "acesso": "consulta externa",
+    "direitos": "Sem licença confirmada para reprodução",
+    "redistribuir": false,
+    "cuidado": "Manter créditos e distinguir registro e criação."
+  },
+  {
+    "id": "obra-b0023569bb39",
+    "autoria": "autor-ced1ff432e69",
+    "nome": "Chiquinha Gonzaga",
+    "titulo": "Ó Abre Alas",
+    "periodo": "fim do século XIX",
+    "tecnica": "marcha",
+    "contexto": "Criação feminina no carnaval",
+    "linguagem": "Música",
+    "topicos": [
+      "artes-ritmo"
+    ],
+    "justificativa": "Identificar como acentos alteram a expectativa de pulsação",
+    "fonte": "dicionariompb.com.br",
+    "url": "https://dicionariompb.com.br/artista/chiquinha-gonzaga/",
+    "localizador": "Perfil do artista, localizar pelo título",
+    "verificacao": "perfil consultado",
+    "acesso": "consulta externa",
+    "direitos": "Sem licença confirmada para reprodução",
+    "redistribuir": false,
+    "cuidado": "Manter créditos e distinguir registro e criação."
+  },
+  {
+    "id": "obra-28829d721fbd",
+    "autoria": "autor-3db340313ecc",
+    "nome": "Luiz Gonzaga e Humberto Teixeira",
+    "titulo": "Asa branca",
+    "periodo": "século XX",
+    "tecnica": "toada",
+    "contexto": "Seca, migração e circulação pelo rádio",
+    "linguagem": "Música",
+    "topicos": [
+      "artes-baiao"
+    ],
+    "justificativa": "Analisar como migração e rádio transformam repertórios",
+    "fonte": "dicionariompb.com.br",
+    "url": "https://dicionariompb.com.br/artista/luiz-gonzaga/",
+    "localizador": "Perfil do artista, localizar pelo título",
+    "verificacao": "perfil consultado",
+    "acesso": "consulta externa",
+    "direitos": "Sem licença confirmada para reprodução",
+    "redistribuir": false,
+    "cuidado": "Manter créditos e distinguir registro e criação."
+  },
+  {
+    "id": "obra-07924d42c279",
+    "autoria": "autor-41a271d73982",
+    "nome": "Elza Soares, intérprete",
+    "titulo": "A mulher do fim do mundo",
+    "periodo": "2015",
+    "tecnica": "álbum",
+    "contexto": "Performance vocal e produção coletiva",
+    "linguagem": "Música",
+    "topicos": [
+      "artes-arranjo"
+    ],
+    "justificativa": "Comparar versões pela distribuição de funções entre vozes e instrumentos",
+    "fonte": "dicionariompb.com.br",
+    "url": "https://dicionariompb.com.br/artista/elza-soares/",
+    "localizador": "Perfil do artista, localizar pelo título",
+    "verificacao": "perfil consultado",
+    "acesso": "consulta externa",
+    "direitos": "Sem licença confirmada para reprodução",
+    "redistribuir": false,
+    "cuidado": "Manter créditos e distinguir registro e criação."
+  },
+  {
+    "id": "obra-351011d6d0ea",
+    "autoria": "autor-03ac06a6065c",
+    "nome": "Cartola",
+    "titulo": "As rosas não falam",
+    "periodo": "século XX",
+    "tecnica": "samba",
+    "contexto": "Canção popular entre roda e gravação",
+    "linguagem": "Música",
+    "topicos": [
+      "artes-cancao"
+    ],
+    "justificativa": "Justificar como a interpretação vocal transforma o sentido verbal",
+    "fonte": "dicionariompb.com.br",
+    "url": "https://dicionariompb.com.br/artista/cartola/",
+    "localizador": "Perfil do artista, localizar pelo título",
+    "verificacao": "perfil consultado",
+    "acesso": "consulta externa",
+    "direitos": "Sem licença confirmada para reprodução",
+    "redistribuir": false,
+    "cuidado": "Manter créditos e distinguir registro e criação."
+  },
+  {
+    "id": "obra-1f4d5d83dca5",
+    "autoria": "autor-5cd2eec7747f",
+    "nome": "Gilberto Gil e coletivo tropicalista",
+    "titulo": "Tropicália ou Panis et Circensis",
+    "periodo": "1968",
+    "tecnica": "álbum coletivo",
+    "contexto": "Montagem e experimentação na cultura de massa",
+    "linguagem": "Música",
+    "topicos": [
+      "artes-bossa"
+    ],
+    "justificativa": "Comparar contenção vocal e montagem de referências sonoras",
+    "fonte": "dicionariompb.com.br",
+    "url": "https://dicionariompb.com.br/artista/gilberto-gil/",
+    "localizador": "Perfil do artista, localizar pelo título",
+    "verificacao": "perfil consultado",
+    "acesso": "consulta externa",
+    "direitos": "Sem licença confirmada para reprodução",
+    "redistribuir": false,
+    "cuidado": "Manter créditos e distinguir registro e criação."
+  },
+  {
+    "id": "obra-b9c032257697",
+    "autoria": "autor-f6f844c9e79b",
+    "nome": "Caetano Veloso",
+    "titulo": "Alegria, alegria",
+    "periodo": "década de 1960",
+    "tecnica": "canção em festival",
+    "contexto": "Instrumentação elétrica na televisão",
+    "linguagem": "Música",
+    "topicos": [
+      "artes-bossa"
+    ],
+    "justificativa": "Comparar contenção vocal e montagem de referências sonoras",
+    "fonte": "dicionariompb.com.br",
+    "url": "https://dicionariompb.com.br/artista/caetano-veloso/",
+    "localizador": "Perfil do artista, localizar pelo título",
+    "verificacao": "perfil consultado",
+    "acesso": "consulta externa",
+    "direitos": "Sem licença confirmada para reprodução",
+    "redistribuir": false,
+    "cuidado": "Manter créditos e distinguir registro e criação."
+  },
+  {
+    "id": "obra-ffea7cca22cd",
+    "autoria": "autor-354c3ee63c9f",
+    "nome": "Chico Buarque",
+    "titulo": "Construção",
+    "periodo": "1971",
+    "tecnica": "álbum",
+    "contexto": "Poética social durante a ditadura",
+    "linguagem": "Música",
+    "topicos": [
+      "artes-mpb"
+    ],
+    "justificativa": "Relacionar performance, festivais e censura na MPB e no rock",
+    "fonte": "dicionariompb.com.br",
+    "url": "https://dicionariompb.com.br/artista/chico-buarque/",
+    "localizador": "Perfil do artista, localizar pelo título",
+    "verificacao": "perfil consultado",
+    "acesso": "consulta externa",
+    "direitos": "Sem licença confirmada para reprodução",
+    "redistribuir": false,
+    "cuidado": "Manter créditos e distinguir registro e criação."
+  },
+  {
+    "id": "obra-ec9b45630612",
+    "autoria": "autor-ac988040da94",
+    "nome": "Milton Nascimento e Lô Borges",
+    "titulo": "Clube da Esquina",
+    "periodo": "1972",
+    "tecnica": "álbum duplo",
+    "contexto": "Criação coletiva e cena mineira",
+    "linguagem": "Música",
+    "topicos": [
+      "artes-arranjo"
+    ],
+    "justificativa": "Comparar versões pela distribuição de funções entre vozes e instrumentos",
+    "fonte": "dicionariompb.com.br",
+    "url": "https://dicionariompb.com.br/artista/milton-nascimento/",
+    "localizador": "Perfil do artista, localizar pelo título",
+    "verificacao": "perfil consultado",
     "acesso": "consulta externa",
     "direitos": "Sem licença confirmada para reprodução",
     "redistribuir": false,

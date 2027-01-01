@@ -348,5 +348,245 @@
     "estado": "portal consultado, conferir registro individual",
     "licenca": null,
     "incorporacao": false
+  },
+  {
+    "url": "https://masp.org.br/acervo/obra/a-escolar",
+    "http": "404",
+    "consulta": "2027-01-01",
+    "instituicao": "masp.org.br",
+    "tipo": "referência para pesquisa",
+    "estado": "conteúdo não confirmado",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://masp.org.br/acervo/obra/a-estudante",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "masp.org.br",
+    "tipo": "ficha",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://masp.org.br/acervo/obra/a-boba",
+    "http": "404",
+    "consulta": "2027-01-01",
+    "instituicao": "masp.org.br",
+    "tipo": "referência para pesquisa",
+    "estado": "conteúdo não confirmado",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://masp.org.br/acervo/obra/o-lavrador-de-cafe",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "masp.org.br",
+    "tipo": "ficha",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://masp.org.br/acervo/obra/cafe",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "masp.org.br",
+    "tipo": "ficha",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://masp.org.br/acervo/obra/o-mestico",
+    "http": "404",
+    "consulta": "2027-01-01",
+    "instituicao": "masp.org.br",
+    "tipo": "referência para pesquisa",
+    "estado": "conteúdo não confirmado",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://masp.org.br/acervo/obra/sao-paulo",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "masp.org.br",
+    "tipo": "ficha",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://masp.org.br/acervo/obra/paisagem-com-touro",
+    "http": "404",
+    "consulta": "2027-01-01",
+    "instituicao": "masp.org.br",
+    "tipo": "referência para pesquisa",
+    "estado": "conteúdo não confirmado",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://masp.org.br/acervo/obra/a-canoa-sobre-o-epte",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "masp.org.br",
+    "tipo": "ficha",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://masp.org.br/acervo/obra/a-ressurreicao-de-lazaro",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "masp.org.br",
+    "tipo": "ficha",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://enciclopedia.itaucultural.org.br/pessoa824/tarsila-do-amaral",
+    "http": "403",
+    "consulta": "2027-01-01",
+    "instituicao": "enciclopedia.itaucultural.org.br",
+    "tipo": "referência para pesquisa",
+    "estado": "conteúdo não confirmado",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://www.inhotim.org.br/item-do-acervo/desvio-para-o-vermelho/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "www.inhotim.org.br",
+    "tipo": "ficha",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://www.gov.br/iphan/pt-br/assuntos/noticias/marabaixo-e-reconhecido-como-patrimonio-cultural-do-brasil",
+    "http": "404",
+    "consulta": "2027-01-01",
+    "instituicao": "www.gov.br",
+    "tipo": "referência para pesquisa",
+    "estado": "conteúdo não confirmado",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://augustoboal.com.br/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "augustoboal.com.br",
+    "tipo": "verbete de artista",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://dicionariompb.com.br/artista/pixinguinha/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "dicionariompb.com.br",
+    "tipo": "verbete de artista",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://dicionariompb.com.br/artista/chiquinha-gonzaga/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "dicionariompb.com.br",
+    "tipo": "verbete de artista",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://dicionariompb.com.br/artista/luiz-gonzaga/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "dicionariompb.com.br",
+    "tipo": "verbete de artista",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://dicionariompb.com.br/artista/elza-soares/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "dicionariompb.com.br",
+    "tipo": "verbete de artista",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://dicionariompb.com.br/artista/racionais-mcs/",
+    "http": "404",
+    "consulta": "2027-01-01",
+    "instituicao": "dicionariompb.com.br",
+    "tipo": "referência para pesquisa",
+    "estado": "conteúdo não confirmado",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://dicionariompb.com.br/artista/cartola/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "dicionariompb.com.br",
+    "tipo": "verbete de artista",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://dicionariompb.com.br/artista/gilberto-gil/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "dicionariompb.com.br",
+    "tipo": "verbete de artista",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://dicionariompb.com.br/artista/caetano-veloso/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "dicionariompb.com.br",
+    "tipo": "verbete de artista",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://dicionariompb.com.br/artista/chico-buarque/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "dicionariompb.com.br",
+    "tipo": "verbete de artista",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
+  },
+  {
+    "url": "https://dicionariompb.com.br/artista/milton-nascimento/",
+    "http": "200",
+    "consulta": "2027-01-01",
+    "instituicao": "dicionariompb.com.br",
+    "tipo": "verbete de artista",
+    "estado": "metadados conferidos",
+    "licenca": null,
+    "incorporacao": false
   }
 ]

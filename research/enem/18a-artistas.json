@@ -5,7 +5,9 @@
     "obras": [
       "obra-5db1a3d6d589",
       "obra-2d172b3815e0",
-      "obra-80feca0d940f"
+      "obra-80feca0d940f",
+      "obra-dae3b839c1ab",
+      "obra-a630dfa1b8bf"
     ]
   },
   {
@@ -198,6 +200,111 @@
     "nome": "MAHKU",
     "obras": [
       "obra-46a0984f9d96"
+    ]
+  },
+  {
+    "id": "autor-0e275d84b476",
+    "nome": "Anita Malfatti",
+    "obras": [
+      "obra-8848bd49bced"
+    ]
+  },
+  {
+    "id": "autor-f4942ce7e6a2",
+    "nome": "Delfim Martins",
+    "obras": [
+      "obra-926dae3252f1"
+    ]
+  },
+  {
+    "id": "autor-5ff006b8896d",
+    "nome": "Piero Sierra",
+    "obras": [
+      "obra-873344ce7e68"
+    ]
+  },
+  {
+    "id": "autor-dd9c9c9ad6a0",
+    "nome": "Claude Monet",
+    "obras": [
+      "obra-33d79f9b4503"
+    ]
+  },
+  {
+    "id": "autor-c24378c8d267",
+    "nome": "Cildo Meireles",
+    "obras": [
+      "obra-c6c876d92a75"
+    ]
+  },
+  {
+    "id": "autor-b50cf791b028",
+    "nome": "Augusto Boal",
+    "obras": [
+      "obra-c498d16710d0"
+    ]
+  },
+  {
+    "id": "autor-b2959fcfd875",
+    "nome": "Pixinguinha",
+    "obras": [
+      "obra-367f514ef597"
+    ]
+  },
+  {
+    "id": "autor-ced1ff432e69",
+    "nome": "Chiquinha Gonzaga",
+    "obras": [
+      "obra-b0023569bb39"
+    ]
+  },
+  {
+    "id": "autor-3db340313ecc",
+    "nome": "Luiz Gonzaga e Humberto Teixeira",
+    "obras": [
+      "obra-28829d721fbd"
+    ]
+  },
+  {
+    "id": "autor-41a271d73982",
+    "nome": "Elza Soares, intérprete",
+    "obras": [
+      "obra-07924d42c279"
+    ]
+  },
+  {
+    "id": "autor-03ac06a6065c",
+    "nome": "Cartola",
+    "obras": [
+      "obra-351011d6d0ea"
+    ]
+  },
+  {
+    "id": "autor-5cd2eec7747f",
+    "nome": "Gilberto Gil e coletivo tropicalista",
+    "obras": [
+      "obra-1f4d5d83dca5"
+    ]
+  },
+  {
+    "id": "autor-f6f844c9e79b",
+    "nome": "Caetano Veloso",
+    "obras": [
+      "obra-b9c032257697"
+    ]
+  },
+  {
+    "id": "autor-354c3ee63c9f",
+    "nome": "Chico Buarque",
+    "obras": [
+      "obra-ffea7cca22cd"
+    ]
+  },
+  {
+    "id": "autor-ac988040da94",
+    "nome": "Milton Nascimento e Lô Borges",
+    "obras": [
+      "obra-ec9b45630612"
     ]
   }
 ]
