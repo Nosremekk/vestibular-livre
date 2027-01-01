@@ -28,10 +28,21 @@ def conferir():
     fila = ler('18a-questoes')
     exigir(len(fila) == len({q['id'] for q in fila}) == 200, 'Fila')
     exigir({q['id'] for q in fila} == {q['id'] for q in ler('17a-questoes')}, 'IDs')
-    for q in fila:
+    finais = ler('18d-questoes')
+    for q, decisao in zip(fila, finais, strict=True):
+        final = decisao.pop('classificacaoFinal')
+        exigir(q == decisao, q['id'])
         item = banco[q['id']]
         exigir(q['resposta'] == respostas[q['id']] and q['fonte'] == item['fonte'], q['id'])
-        exigir(q['classificacaoAnterior'] == item['classificacao'], q['id'])
+        exigir(final == item['classificacao'], q['id'])
+        anterior = q['classificacaoAnterior']
+        if not q['topico']:
+            exigir(final == anterior, q['id'])
+        elif anterior['estado'] == 'classificada':
+            exigir(final['principal'] == anterior['principal'] and
+                   final['secundarios'] == anterior['secundarios'] + [q['topico']], q['id'])
+        else:
+            exigir(final['principal'] == q['topico'], q['id'])
         exigir(q['topico'] is None or q['topico'] in ids, q['id'])
     obras = ler('18a-obras')
     autores = {a['id']: a['obras'] for a in ler('18a-artistas')}

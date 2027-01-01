@@ -85617,9 +85617,11 @@
       },
       "classificacao": {
         "estado": "classificada",
-        "justificativa": "A circulação digital dificulta proteger a criação.",
+        "justificativa": "A circulação digital dificulta proteger a criação. A proteção da criação digital, em vez de apenas alcance ou velocidade, explica o risco. Interpretar a posição dos autores é o foco de Português.",
         "principal": "portugues-impacto",
-        "secundarios": []
+        "secundarios": [
+          "artes-rede"
+        ]
       }
     },
     {
@@ -86079,8 +86081,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Distinguir a deformação maneirista da figura humana."
+        "estado": "classificada",
+        "justificativa": "O alongamento e a tensão das figuras explicam a ruptura com a proporção ideal. Narrar o mito não identifica o procedimento.",
+        "principal": "artes-renascimento",
+        "secundarios": []
       }
     },
     {
@@ -86093,8 +86097,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar forma minimalista e uso do espaço."
+        "estado": "classificada",
+        "justificativa": "A relação entre a geometria do objeto e seu espaço de exposição sustenta a leitura minimalista. O título não resolve a questão.",
+        "principal": "artes-instalacao",
+        "secundarios": []
       }
     },
     {
@@ -86171,8 +86177,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Comparar as operações estéticas das duas instalações."
+        "estado": "classificada",
+        "justificativa": "Comparar a ausência projetada por Silveira ao deslocamento do objeto industrial em Duchamp. A operação sobre o estatuto da arte supera a semelhança material.",
+        "principal": "artes-conceito",
+        "secundarios": [
+          "artes-instalacao"
+        ]
       }
     },
     {
@@ -86185,8 +86195,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar matrizes musicais e invenção do manguebeat."
+        "estado": "classificada",
+        "justificativa": "A cena recifense recria tradições locais em diálogo com circuitos contemporâneos. A hipótese de preservação intacta perde esse intercâmbio.",
+        "principal": "artes-matrizes",
+        "secundarios": []
       }
     },
     {
@@ -86785,8 +86797,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar o diálogo entre repertórios musicais."
+        "estado": "classificada",
+        "justificativa": "A sequência de repertórios no sax aproxima tradições e lugares. A identificação isolada de um compositor não explica a escolha do conjunto.",
+        "principal": "artes-arranjo",
+        "secundarios": []
       }
     },
     {
@@ -86799,8 +86813,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Situar a condenação de uma estética pelo regime."
+        "estado": "classificada",
+        "justificativa": "A condenação de Segall exige relacionar a representação dos sujeitos à norma estética imposta pelo regime. Evitar atribuir ao artista a avaliação do censor.",
+        "principal": "artes-censura",
+        "secundarios": []
       }
     },
     {
@@ -86813,8 +86829,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar a reelaboração cênica de práticas religiosas."
+        "estado": "classificada",
+        "justificativa": "A cena de Gira transforma gestos em material coreográfico. A leitura como cópia de um ritual extinto contradiz a recriação indicada.",
+        "principal": "artes-ritual",
+        "secundarios": []
       }
     },
     {
@@ -86841,8 +86859,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Analisar a ressignificação cultural pelo Marabaixo."
+        "estado": "classificada",
+        "justificativa": "Memórias traumáticas reaparecem na prática cultural do Marabaixo. Uma hipótese puramente imitativa dos gestos não explica a função coletiva.",
+        "principal": "artes-rodas",
+        "secundarios": []
       }
     },
     {
@@ -86856,9 +86876,11 @@
       },
       "classificacao": {
         "estado": "classificada",
-        "justificativa": "A plataforma amplia a visibilidade da obra além das fronteiras.",
+        "justificativa": "A plataforma amplia a visibilidade da obra além das fronteiras. A finalidade da publicação é ampliar o público das obras, não demonstrar inovação técnica. A circulação artística complementa a leitura da intenção.",
         "principal": "portugues-impacto",
-        "secundarios": []
+        "secundarios": [
+          "artes-rede"
+        ]
       }
     },
     {
@@ -86871,8 +86893,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar o encontro do rap com a criação indígena."
+        "estado": "classificada",
+        "justificativa": "A criação do Brô MCs articula códigos urbanos e identidade indígena. A alternativa de oposição simples entre os repertórios perde a combinação.",
+        "principal": "artes-rap",
+        "secundarios": [
+          "artes-autoria"
+        ]
       }
     },
     {
@@ -87179,8 +87205,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Analisar transformações culturais de instrumentos musicais."
+        "estado": "classificada",
+        "justificativa": "A trajetória do cavaquinho relaciona alterações de prática instrumental aos contextos de uso, em vez de fixar um modelo de origem.",
+        "principal": "artes-matrizes",
+        "secundarios": []
       }
     },
     {
@@ -87305,8 +87333,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar as experiências pessoais na criação afro-brasileira."
+        "estado": "classificada",
+        "justificativa": "A diversidade de experiências pessoais na construção de imagens religiosas impede inferir um estilo único de autoria afro-brasileira.",
+        "principal": "artes-negra",
+        "secundarios": []
       }
     },
     {
@@ -87385,8 +87415,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar a arte plumária em seu contexto ritual."
+        "estado": "classificada",
+        "justificativa": "A associação entre adorno, posição social e cosmologia exige considerar forma e ritual juntos. O material natural isolado não basta.",
+        "principal": "artes-indigena",
+        "secundarios": []
       }
     },
     {
@@ -87453,8 +87485,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer a representação impressionista da luz."
+        "estado": "classificada",
+        "justificativa": "A luz variável na pintura de Visconti sustenta a leitura impressionista. A identificação das figuras no jardim não explica a solução pictórica.",
+        "principal": "artes-luz",
+        "secundarios": []
       }
     },
     {
@@ -87635,8 +87669,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Comparar permanências estéticas nas esculturas."
+        "estado": "classificada",
+        "justificativa": "Comparar a redução formal dos rostos em esculturas distantes no tempo. Afinidade plástica não comprova descendência direta.",
+        "principal": "artes-escultura",
+        "secundarios": [
+          "artes-comparar"
+        ]
       }
     },
     {
@@ -87753,8 +87791,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar o acaso como procedimento de criação."
+        "estado": "classificada",
+        "justificativa": "A duração imprevista da exposição passa a participar da invenção fotográfica. Tratar o acaso como simples falha descarta a obra resultante.",
+        "principal": "artes-acaso",
+        "secundarios": [
+          "artes-foto"
+        ]
       }
     },
     {
@@ -88106,8 +88148,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Avaliar a afirmação identitária construída pelo artista."
+        "estado": "classificada",
+        "justificativa": "Dar nome e presença pictórica a Zeferina e João de Deus questiona a memória seletiva do retrato. Isso não implica ascensão econômica dos retratados.",
+        "principal": "artes-negra",
+        "secundarios": []
       }
     },
     {
@@ -88212,8 +88256,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer a transformação artística da matéria local."
+        "estado": "classificada",
+        "justificativa": "Na Ilha do Ferro, o olhar sobre galhos e troncos transforma sua função. Reaproveitamento não prova uma motivação ambiental.",
+        "principal": "artes-popular",
+        "secundarios": []
       }
     },
     {
@@ -88226,8 +88272,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar as referências à violência colonial na obra."
+        "estado": "classificada",
+        "justificativa": "As incisões no revestimento de Varejão expõem a violência colonial. Uma descrição decorativa das superfícies não explica o corpo ferido.",
+        "principal": "artes-censura",
+        "secundarios": []
       }
     },
     {
@@ -88526,8 +88574,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "A relação natureza e herança cultural exige delimitar a abordagem artística."
+        "estado": "classificada",
+        "justificativa": "B relaciona a herança cultural à nova função da forma animal. Identificar grafismos isolados não explica a sacralidade. O relato Tukano e o banco Kamayurá têm procedências distintas.",
+        "principal": "artes-indigena",
+        "secundarios": []
       }
     },
     {
@@ -88760,8 +88810,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Reconhecer pluralidade corporal na dança contemporânea."
+        "estado": "classificada",
+        "justificativa": "A variedade dos corpos em Diploos transforma possibilidades de composição. Ler a cena só como atividade física omite o problema estético.",
+        "principal": "artes-plural",
+        "secundarios": []
       }
     },
     {
@@ -88774,8 +88826,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Interpretar a mudança de função de objetos na obra."
+        "estado": "classificada",
+        "justificativa": "O uso de cartelas como suporte para fotografias urbanas altera a função do objeto. A associação com remédios não determina uma denúncia sanitária.",
+        "principal": "artes-conceito",
+        "secundarios": []
       }
     },
     {
@@ -89063,8 +89117,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Identificar a construção abstrata por camadas."
+        "estado": "classificada",
+        "justificativa": "Dilúvio exige interpretar a construção por camadas em diálogo com a trajetória da artista. Abstração relativa não exige apagar toda referência.",
+        "principal": "artes-abstracao",
+        "secundarios": []
       }
     },
     {
@@ -89107,8 +89163,12 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Relacionar participação indígena e visibilidade artística."
+        "estado": "classificada",
+        "justificativa": "A ocupação da fachada pelo MAHKU altera a visibilidade em circuito institucional. A escala monumental isolada não responde à pergunta.",
+        "principal": "artes-autoria",
+        "secundarios": [
+          "artes-recepcao"
+        ]
       }
     },
     {
@@ -89269,8 +89329,10 @@
         ]
       },
       "classificacao": {
-        "estado": "pendente",
-        "justificativa": "Comparar cenas infantis nas pinturas."
+        "estado": "classificada",
+        "justificativa": "A comparação pede a experiência de infância representada nas duas pinturas. Fisionomia ou classificação automática como impressionismo desviam do comando.",
+        "principal": "artes-comparar",
+        "secundarios": []
       }
     },
     {
