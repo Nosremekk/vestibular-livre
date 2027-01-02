@@ -107,8 +107,8 @@ A [consolidação](reports/15cde-sociologia.md) reúne 132 vídeos indicados, 52
 
 ## 17 — Literatura
 
-[Roteiro curricular e matriz compartilhada](reports/17a-literatura.md) em 14 eixos. [Materiais, prática e listas](reports/17cde-literatura.md) disponíveis. Revisar os 23 pareceres parciais e as edições pendentes. A próxima auditoria será de Artes.
+[Roteiro curricular e matriz compartilhada](reports/17a-literatura.md) em 14 eixos. [Materiais, prática e listas](reports/17cde-literatura.md) disponíveis. Revisar os 23 pareceres parciais e as edições pendentes.
 
 ## 18 — Artes
 
-[18A](reports/18a-artes.md) estabelece o roteiro. A pesquisa 18B separa aulas, obras, leituras e registros audiovisuais. A 18C decide sobre materiais e licenças. A 18D revê as propostas de classificação antes de qualquer lista da 18E.
+[Roteiro](reports/18a-artes.md) e [consolidação](reports/18cde-artes.md) disponíveis. Revisar os 50 pareceres parciais, priorizando comparação de obras, e conferir a reprodução e a acessibilidade dos registros.

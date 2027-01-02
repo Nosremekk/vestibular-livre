@@ -21,7 +21,7 @@ test('Física cobre o anexo e usa os descritores compartilhados de Natureza', ()
   assert.equal(fisica.grupos.length, 17)
   assert.equal(new Set(fisica.itens.map(t => t.id)).size, 83)
   assert.equal(fisica.itens.flatMap(t => t.requisitos).length, 20)
-  assert.deepEqual(montarBanco(catalogo).disciplinas.map(d => d.id), ['matematica', 'fisica', 'quimica', 'biologia', 'historia', 'geografia', 'filosofia', 'sociologia', 'portugues', 'literatura'])
+  assert.deepEqual(montarBanco(catalogo).disciplinas.map(d => d.id), ['matematica', 'fisica', 'quimica', 'biologia', 'historia', 'geografia', 'filosofia', 'sociologia', 'portugues', 'literatura', 'artes'])
 })
 
 test('eixos homônimos mantêm filtros independentes em uma questão interdisciplinar', () => {

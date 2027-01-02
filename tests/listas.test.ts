@@ -7,11 +7,11 @@ import { apresentar, filtrar, ordenar, predefinida, resumo } from '../src/lib/li
 
 const banco = montarBanco(catalogo)
 
-test('restringe a prática às 796 questões válidas e classificadas', () => {
-  assert.equal(banco.questoes.length, 796)
-  assert.equal(new Set(banco.questoes.map(q => q.id)).size, 796)
+test('restringe a prática às 820 questões válidas e classificadas', () => {
+  assert.equal(banco.questoes.length, 820)
+  assert.equal(new Set(banco.questoes.map(q => q.id)).size, 820)
   assert.deepEqual(banco.vestibulares.map(v => v.id), ['enem'])
-  assert.deepEqual(banco.disciplinas.map(d => d.id), ['matematica', 'fisica', 'quimica', 'biologia', 'historia', 'geografia', 'filosofia', 'sociologia', 'portugues', 'literatura'])
+  assert.deepEqual(banco.disciplinas.map(d => d.id), ['matematica', 'fisica', 'quimica', 'biologia', 'historia', 'geografia', 'filosofia', 'sociologia', 'portugues', 'literatura', 'artes'])
   assert.equal(filtrar(banco, { anos: [] }).length, 0)
   assert.equal(filtrar(banco, { vestibulares: ['unesp'] }).length, 0)
   const excluidas = catalogo.gabaritos.filter(g => g.situacao === 'anulada').map(g => g.questao)
@@ -122,7 +122,7 @@ test('seleção de Natureza combina áreas, eixos, anos e vínculos sem duplica�
   })
   assert.deepEqual(restrito.map(i => i.id), ['enem-2025-regular-dia2-azul-122'])
   const quimica = filtrar(banco, { disciplinas: ['quimica'] })
-  assert.equal(banco.listas.length, 49)
+  assert.equal(banco.listas.length, 52)
   const sociologia = filtrar(banco, { disciplinas: ['sociologia'], secundarios: true })
   const novasSoc = banco.listas.filter(l => l.disciplina === 'sociologia')
   assert.equal(novasSoc.length, 5)
@@ -151,7 +151,8 @@ test('seleção de Natureza combina áreas, eixos, anos e vínculos sem duplica�
   assert.equal(new Set(novas.flatMap(l => l.questoes)).size, 32)
   for (const l of banco.listas) {
     assert.equal(l.questoes.length, 8)
-    const base = l.disciplina === 'literatura' ? filtrar(banco, { disciplinas: ['literatura'], secundarios: true })
+    const base = l.disciplina === 'artes' ? filtrar(banco, { disciplinas: ['artes'] })
+      : l.disciplina === 'literatura' ? filtrar(banco, { disciplinas: ['literatura'], secundarios: true })
       : l.disciplina === 'portugues' ? filtrar(banco, { disciplinas: ['portugues'] })
       : l.disciplina === 'sociologia' ? sociologia
       : l.id.startsWith('filosofia-') ? filosofia
@@ -176,8 +177,8 @@ test('mantém espalhamento em Física e usa apenas Química para as duas fontes 
 test('combina os dois dias sem repetir vínculos e localiza o texto comum de Humanas', () => {
   const disciplinas = banco.disciplinas.map(d => d.id)
   const total = filtrar(banco, { disciplinas, secundarios: true })
-  assert.equal(total.length, 796)
-  assert.equal(new Set(total.map(q => q.id)).size, 796)
+  assert.equal(total.length, 820)
+  assert.equal(new Set(total.map(q => q.id)).size, 820)
   const historia = filtrar(banco, { disciplinas: ['historia'] })
   assert.equal(historia.length, 76)
   assert.ok(historia.every(q => q.id.includes('-dia1-')))

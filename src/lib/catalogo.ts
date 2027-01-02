@@ -87,7 +87,7 @@ const esquema = z.strictObject({
       topico: id, prioridade: z.enum(['principal', 'alternativa', 'complementar', 'resolucao']), justificativa: texto,
       capitulos: tabela({ nome: texto, inicioSegundos: z.int().nonnegative() }).min(1).optional(),
     }).min(1),
-    tipo: z.enum(['videoaula', 'playlist', 'artigo', 'livro', 'apostila',
+    tipo: z.enum(['videoaula', 'playlist', 'obra', 'audiovisual', 'artigo', 'livro', 'apostila',
       'pdf', 'exercicio', 'prova', 'gabarito']),
     endereco: z.union([url, arquivo]), direitos: texto, fonte: fonte.optional(),
   }),
@@ -241,13 +241,13 @@ export function validar(entrada: unknown): Catalogo {
   for (const m of dados.materiais) {
     const link = /^https?:/i.test(m.endereco) ? new URL(m.endereco) : undefined
     if (link?.username || link?.password) throw Error('Credenciais no endereço de ' + m.id)
-    const video = m.tipo === 'videoaula' || m.tipo === 'playlist'
+    const video = m.tipo === 'videoaula' || m.tipo === 'audiovisual' || m.tipo === 'playlist'
     const { publicacao, reproducao, metodo } = m.verificacao
     if (publicacao === 'documentada-externamente' &&
         (!video || reproducao !== 'pendente' || !['referencia-externa', 'capitulos'].includes(metodo))) {
       throw Error('Evidência externa incompatível com a verificação em ' + m.id)
     }
-    const youtube = m.tipo === 'videoaula' && link?.hostname === 'www.youtube.com'
+    const youtube = (m.tipo === 'videoaula' || m.tipo === 'audiovisual') && link?.hostname === 'www.youtube.com'
     if (youtube && !/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/.test(m.endereco)) {
       throw Error('Use o endereço canônico do vídeo do YouTube em ' + m.id)
     }

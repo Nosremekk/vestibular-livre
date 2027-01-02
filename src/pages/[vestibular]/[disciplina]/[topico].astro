@@ -25,7 +25,7 @@ const total = filtrar(banco, { ...pratica, secundarios: true }).length
 const parametros = new URLSearchParams({ vestibular: exame.id, topico: topico.id })
 const recursos = materiaisDoTopico(catalogo, topico.id)
 const leituras = recursos.filter(m => m.tipo === 'artigo' || m.tipo === 'livro' || (m.tipo === 'pdf' && /^https?:/i.test(m.endereco)))
-const materiais = recursos.filter(m => !leituras.includes(m))
+const materiais = recursos.filter(m => !leituras.includes(m) && m.tipo !== 'obra' && m.tipo !== 'audiovisual')
 const autorComum = materiais.length > 1 && materiais.every(m => m.autor === materiais[0].autor)
   ? materiais[0].autor : undefined
 const rotulos = {
@@ -88,12 +88,16 @@ const pai = exame.topicos.find(t => t.id === topico.pai)
         )
       })}
     </section>
-  ) : !leituras.length && <p class="vazio secundario">Materiais ainda não cadastrados.</p>}
-  {leituras.length > 0 && (
+  ) : !recursos.length && <p class="vazio secundario">Materiais ainda não cadastrados.</p>}
+  {[
+    { titulo: 'Obras e acervos', itens: recursos.filter(m => m.tipo === 'obra') },
+    { titulo: 'Registros audiovisuais', itens: recursos.filter(m => m.tipo === 'audiovisual') },
+    { titulo: 'Leitura', itens: leituras },
+  ].filter(g => g.itens.length).map(({ titulo, itens }) => (
     <section>
-      <h2>Leitura</h2>
+      <h2>{titulo}</h2>
       <div class="materiais">
-        {leituras.map(m => (
+        {itens.map(m => (
           <div class="material">
             <LinkExterno href={m.endereco} nome={m.nome} />
             <span class="autor secundario">{m.autor}</span>
@@ -101,7 +105,7 @@ const pai = exame.topicos.find(t => t.id === topico.pai)
         ))}
       </div>
     </section>
-  )}
+  ))}
   <section>
     <h2>Exercícios</h2>
     {total ? (

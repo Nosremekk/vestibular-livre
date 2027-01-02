@@ -16,6 +16,7 @@ class Artes(unittest.TestCase):
                 schema = ler('18a-' + nome + '.schema')
                 Draft202012Validator.check_schema(schema)
                 validador = Draft202012Validator(schema, format_checker=Draft202012Validator.FORMAT_CHECKER)
+                validador.validate(ler('18b-' + nome + '-artes'))
                 campos = schema['items']['properties']
                 vinculo = campos['associacoes']['items']['properties']
                 self.assertEqual(vinculo['topico']['enum'], ids)

@@ -173,3 +173,5 @@ A [decisão 17D](../research/enem/17d-questoes.json) registra o resultado da fil
 ## Artes e pesquisa externa
 
 O campo opcional `objetivo` de tópico é uma frase exibida após o título. A rota continua derivada do ID. Metadados de pesquisa e permissões permanecem nos [inventários externos](../research/enem/artes-2026.md). As referências de autoria em 18A incluem povos e grupos. O campo cobertura da matriz 18A informa as disciplinas com vínculo de programa. Não somar vínculos para contar unidades.
+
+Em 18C, `obra` identifica a ficha externa de obra ou acervo e `audiovisual` identifica um registro para observação, separado de `videoaula`. Ambos usam associações por tópico. Registros audiovisuais seguem os controles de plataforma, reprodução e URL canônica dos vídeos. A instituição identifica a fonte da ficha, sem transferência de autoria ou licença.

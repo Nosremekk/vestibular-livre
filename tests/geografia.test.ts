@@ -48,7 +48,7 @@ test('o roteiro de Geografia segue a navegação, os pré-requisitos e as evidê
 
 test('Geografia acrescenta 68 itens e compartilha dez com História sem duplicar a prática', () => {
   const banco = montarBanco(catalogo)
-  const anteriores = banco.disciplinas.map(d => d.id).filter(id => id !== 'geografia' && id !== 'filosofia' && id !== 'sociologia' && id !== 'portugues' && id !== 'literatura')
+  const anteriores = banco.disciplinas.map(d => d.id).filter(id => id !== 'geografia' && id !== 'filosofia' && id !== 'sociologia' && id !== 'portugues' && id !== 'literatura' && id !== 'artes')
   assert.equal(filtrar(banco, { disciplinas: anteriores }).length, 509)
   const consultar = (disciplinas: string[], secundarios = true) =>
     filtrar(banco, { disciplinas, secundarios }).map(q => q.id)
